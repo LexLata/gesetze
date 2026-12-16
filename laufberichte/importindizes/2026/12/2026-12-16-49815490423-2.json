@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "basiscommit": "c8f6ac6e20456e3ad9b341dfb0b8be209dd04f76",
+  "release": "commit:7f91743671bdfb15f16483b44f49a2fd05700a31",
+  "laufkennung": "49815490423",
+  "versuch": "2",
+  "beginn": "2026-12-16T14:09:51.727Z",
+  "ende": "2026-12-16T14:10:26.810Z",
+  "dauerMs": 35083,
+  "normgeber": {
+    "de-bund": {
+      "dauerMs": 25527,
+      "herkunft": {
+        "datenquelle": "quantlaw",
+        "status": "quellenfehler",
+        "fehler": {
+          "art": "zeit",
+          "beschreibung": "Archivierungsbeginn nicht bestätigt: Archivstand ist älter als 72 Stunden."
+        }
+      },
+      "importindizes": {
+        "soll": 1,
+        "erfolg": 0,
+        "aenderungen": 0,
+        "ergebnisse": {
+          "fehler": 1
+        }
+      }
+    },
+    "de-bw": {
+      "status": "nicht-vorgesehen",
+      "grund": "landesrecht-deaktiviert"
+    },
+    "eu": {
+      "dauerMs": 30699,
+      "importindizes": {
+        "soll": 1,
+        "erfolg": 1,
+        "aenderungen": 1,
+        "ergebnisse": {
+          "neu": 1
+        }
+      }
+    }
+  },
+  "publikation": {
+    "status": "nur-bericht",
+    "erstfreigabe": true,
+    "zurueckgehalten": 1,
+    "basiscommit": "c8f6ac6e20456e3ad9b341dfb0b8be209dd04f76",
+    "pruefstatus": "pruefbranch-vorgesehen"
+  },
+  "ergebnisse": [
+    {
+      "art": "fehler",
+      "normgeber": "de-bund",
+      "publikation": "altstand-beibehalten",
+      "letztesBestaetigtesQ": null,
+      "fehler": {
+        "kategorie": "quelle",
+        "meldung": "Die Bundesquelle konnte nicht geöffnet oder bestätigt werden."
+      }
+    },
+    {
+      "art": "neu",
+      "normgeber": "eu",
+      "neu": {
+        "quellabrufzeit": "2026-12-16T14:10:00.000Z",
+        "letzteNeuerung": "2026-12-16T14:10:00.000Z"
+      },
+      "publikation": "erstfreigabe-erforderlich",
+      "letztesBestaetigtesQ": null,
+      "plausibilitaet": {
+        "anzahlAlt": 17707,
+        "anzahlNeu": 17725,
+        "gleicheEintraege": 17698,
+        "gruende": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,1225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EU) 2022/1925 des Europäischen Parlaments und des Rates vom 14. September 2022 über bestreitbare und faire Märkte im digitalen Sektor und zur Änderung der Richtlinien (EU) 2019/1937 und (EU) 2020/1828 (Gesetz über digitale Märkte)</langtitel>
+    <kurztitel>DMA</kurztitel>
+    <fundstelle>ABl. L 265 vom 12.10.2022, S. 1</fundstelle>
+    <ausfertigung>2022-09-14</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2022-10-12"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02022R1925-20221012"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:48:37Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Gegenstand, Anwendungsbereich und Begriffsbestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand und Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Zweck dieser Verordnung ist es, zum reibungslosen Funktionieren des Binnenmarkts beizutragen, indem harmonisierte Vorschriften festgelegt werden, die in der gesamten Union zum Nutzen von gewerblichen Nutzern und Endnutzern für alle Unternehmen bestreitbare und faire Märkte im digitalen Sektor, auf denen Torwächter tätig sind, gewährleisten.</absatz>
+        <absatz zahl="(2)">Diese Verordnung gilt für zentrale Plattformdienste, die Torwächter für in der Union niedergelassene gewerbliche Nutzer oder in der Union niedergelassene oder aufhältige Endnutzer bereitstellen oder anbieten, ungeachtet des Niederlassungsorts und Standorts der Torwächter und ungeachtet des sonstigen auf die Erbringung von Dienstleistungen anwendbaren Rechts.</absatz>
+        <absatz zahl="(3)">Diese Verordnung gilt nicht für Märkte im Zusammenhang mit
+          <litera buchstabe="a)">elektronischen Kommunikationsnetzen im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 1 der Richtlinie (EU) 2018/1972;</litera>
+          <litera buchstabe="b)">elektronischen Kommunikationsdiensten im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 4 der Richtlinie (EU) 2018/1972, ausgenommen nummernunabhängige interpersonelle Kommunikationsdienste.</litera>
+        </absatz>
+        <absatz zahl="(4)">Was interpersonelle Kommunikationsdienste im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 5 der Richtlinie (EU) 2018/1972 betrifft, so berührt diese Verordnung nicht die Befugnisse und Zuständigkeiten, die den nationalen Regulierungsbehörden und anderen zuständigen Behörden nach Artikel <verweis norm="Art. 61">61</verweis> der genannten Richtlinie übertragen werden.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Um eine Fragmentierung des Binnenmarkts zu vermeiden, erlegen die Mitgliedstaaten Torwächtern keine weiteren Verpflichtungen im Wege von Rechts- oder Verwaltungsvorschriften auf, um bestreitbare und faire Märkte zu gewährleisten.</satz>
+          <satz zahl="2">Diese Verordnung hindert die Mitgliedstaaten nicht daran, Unternehmen – einschließlich solcher, die zentrale Plattformdienste bereitstellen – für Angelegenheiten, die nicht in den Anwendungsbereich dieser Verordnung fallen, Verpflichtungen aufzuerlegen, sofern diese Verpflichtungen mit dem Unionsrecht vereinbar sind und nicht darauf zurückzuführen sind, dass die betreffenden Unternehmen den Status eines Torwächters im Sinne dieser Verordnung haben.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Diese Verordnung berührt nicht die Anwendung der Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 101">101</verweis> und <verweis gesetz="AEUV" normgeber="eu" norm="Art. 102">102</verweis> AEUV.</satz>
+          <satz zahl="2">Sie lässt auch die Anwendung der folgenden Vorschriften unberührt:
+            <litera buchstabe="a)">nationaler Wettbewerbsvorschriften zum Verbot von wettbewerbswidrigen Vereinbarungen, Beschlüssen von Unternehmensvereinigungen, aufeinander abgestimmten Verhaltensweisen und der missbräuchlichen Ausnutzung einer beherrschenden Stellung,</litera>
+            <litera buchstabe="b)">nationaler Wettbewerbsvorschriften, mit denen andere Formen einseitiger Verhaltensweisen verboten werden, soweit sie auf andere Unternehmen als Torwächter angewandt werden oder Torwächtern damit weitere Verpflichtungen auferlegt werden, und</litera>
+            <litera buchstabe="c)">der Verordnung (EG) Nr. 139/2004 des Rates und nationaler Fusionskontrollvorschriften.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Die nationalen Behörden erlassen keine Entscheidungen, die einem von der Kommission nach dieser Verordnung erlassenen Beschluss zuwiderlaufen.</satz>
+          <satz zahl="2">Die Kommission und die Mitgliedstaaten arbeiten eng zusammen und koordinieren ihre Durchsetzungsmaßnahmen auf der Grundlage der in den Artikeln <verweis norm="Art. 37">37</verweis> und <verweis norm="Art. 38">38</verweis> genannten Grundsätze.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Verordnung bezeichnet der Ausdruck
+        <nummer zahl="1.">„Torwächter“ ein Unternehmen, das zentrale Plattformdienste bereitstellt und nach Artikel <verweis norm="Art. 3">3</verweis> benannt worden ist;</nummer>
+        <nummer zahl="2.">„zentraler Plattformdienst“ die folgenden Dienste:
+          <litera buchstabe="a)">Online-Vermittlungsdienste,</litera>
+          <litera buchstabe="b)">Online-Suchmaschinen,</litera>
+          <litera buchstabe="c)">Online-Dienste sozialer Netzwerke,</litera>
+          <litera buchstabe="d)">Video-Sharing-Plattform-Dienste,</litera>
+          <litera buchstabe="e)">nummernunabhängige interpersonelle Kommunikationsdienste,</litera>
+          <litera buchstabe="f)">Betriebssysteme,</litera>
+          <litera buchstabe="g)">Webbrowser,</litera>
+          <litera buchstabe="h)">virtuelle Assistenten,</litera>
+          <litera buchstabe="i)">Cloud-Computing-Dienste,</litera>
+          <litera buchstabe="j)">Online-Werbedienste, einschließlich Werbenetzwerken, Werbebörsen und sonstiger Werbevermittlungsdienste, die von einem Unternehmen, das einen der unter den Buchstaben a bis i genannten zentralen Plattformdienste bereitstellt, bereitgestellt werden;</litera>
+        </nummer>
+        <nummer zahl="3.">„Dienst der Informationsgesellschaft“ einen Dienst im Sinne des Artikels <verweis norm="Art. 1">1</verweis> Absatz 1 Buchstabe b der Richtlinie (EU) 2015/1535;</nummer>
+        <nummer zahl="4.">„digitaler Sektor“ den Sektor der Produkte und Dienstleistungen, die durch Dienste der Informationsgesellschaft bereitgestellt werden;</nummer>
+        <nummer zahl="5.">„Online-Vermittlungsdienste“ Online-Vermittlungsdienste im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 2 der Verordnung (EU) 2019/1150;</nummer>
+        <nummer zahl="6.">„Online-Suchmaschine“ eine Online-Suchmaschine im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 5 der Verordnung (EU) 2019/1150;</nummer>
+        <nummer zahl="7.">„Online-Dienst eines sozialen Netzwerks“ eine Plattform, auf der Endnutzer mit unterschiedlichen Geräten insbesondere durch Unterhaltungen, Beiträge, Videos und Empfehlungen miteinander in Kontakt treten und kommunizieren sowie Inhalte teilen und andere Nutzer und Inhalte entdecken können;</nummer>
+        <nummer zahl="8.">„Video-Sharing-Plattform-Dienst“ einen Video-Sharing-Plattform-Dienst im Sinne des Artikels <verweis norm="Art. 1">1</verweis> Absatz 1 Buchstabe aa der Richtlinie 2010/13/EU;</nummer>
+        <nummer zahl="9.">„nummernunabhängiger interpersoneller Kommunikationsdienst“ einen nummernunabhängigen interpersonellen Kommunikationsdienst im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 7 der Richtlinie (EU) 2018/1972;</nummer>
+        <nummer zahl="10.">„Betriebssystem“ eine Systemsoftware, die die Grundfunktionen der Hardware oder Software steuert und die Ausführung von Software-Anwendungen ermöglicht;</nummer>
+        <nummer zahl="11.">„Webbrowser“ eine Software-Anwendung, die Endnutzern den Zugriff auf und die Interaktion mit Web-Inhalten ermöglicht, die auf Servern gehostet werden, welche mit Netzwerken wie dem Internet verbunden sind, einschließlich eigenständiger Webbrowser sowie in Software integrierter oder eingebetteter oder vergleichbarer Webbrowser;</nummer>
+        <nummer zahl="12.">„virtueller Assistent“ eine Software, die Aufträge, Aufgaben oder Fragen verarbeiten kann, auch aufgrund von Eingaben in Ton-, Bild- und Schriftform, Gesten oder Bewegungen, und die auf der Grundlage dieser Aufträge, Aufgaben oder Fragen den Zugang zu anderen Diensten ermöglicht oder angeschlossene physische Geräte steuert;</nummer>
+        <nummer zahl="13.">„Cloud-Computing-Dienst“ einen Cloud-Computing-Dienst im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Nummer 19 der Richtlinie (EU) 2016/1148 des Europäischen Parlaments und des Rates;</nummer>
+        <nummer zahl="14.">„Geschäfte für Software-Anwendungen“ Online-Vermittlungsdienste, durch die in erster Linie Software-Anwendungen als Produkt oder Dienstleistung vermittelt werden;</nummer>
+        <nummer zahl="15.">„Software-Anwendung“ ein digitales Produkt oder eine digitale Dienstleistung, das bzw. die über ein Betriebssystem genutzt wird;</nummer>
+        <nummer zahl="16.">„Zahlungsdienst“ einen Zahlungsdienst im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Nummer 3 der Richtlinie (EU) 2015/2366;</nummer>
+        <nummer zahl="17.">„technischer Dienst zur Unterstützung von Zahlungsdiensten“ einen Dienst im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Buchstabe j der Richtlinie (EU) 2015/2366;</nummer>
+        <nummer zahl="18.">„Zahlungssystem für in der Software-Anwendung integrierte Käufe“ eine Software-Anwendung, einen Dienst oder eine Benutzeroberfläche, die den Kauf digitaler Inhalte oder digitaler Dienste innerhalb einer Software-Anwendung, einschließlich Inhalten, Abonnements, Merkmalen oder Funktionen, und die Zahlungen für solche Käufe ermöglicht;</nummer>
+        <nummer zahl="19.">„Identifizierungsdienst“ einen Dienst, der zusammen mit oder zur Unterstützung von zentralen Plattformdiensten erbracht wird und unabhängig von der verwendeten Technologie eine Überprüfung der Identität von Endnutzern oder gewerblichen Nutzern ermöglicht;</nummer>
+        <nummer zahl="20.">„Endnutzer“ eine natürliche oder juristische Person, die zentrale Plattformdienste nutzt und nicht als gewerblicher Nutzer auftritt;</nummer>
+        <nummer zahl="21.">„gewerblicher Nutzer“ eine natürliche oder juristische Person, die im Rahmen einer geschäftlichen oder beruflichen Tätigkeit zentrale Plattformdienste zum Zweck oder im Zuge der Bereitstellung von Waren oder Dienstleistungen für Endnutzer nutzt;</nummer>
+        <nummer zahl="22.">„Ranking“ die relative Hervorhebung von Waren und Dienstleistungen, die über Online-Vermittlungsdienste, Online-Dienste sozialer Netzwerke, Video-Sharing-Plattform-Dienste oder virtuelle Assistenten angeboten werden, oder die Relevanz, die den Suchergebnissen von Online-Suchmaschinen mittels entsprechender Darstellung, Organisation oder Kommunikation durch die Unternehmen, die Online-Vermittlungsdienste, Online-Dienste sozialer Netzwerke, Video-Sharing-Plattform-Dienste, virtuelle Assistenten oder Online-Suchmaschinen anbieten, zugemessen wird, unabhängig von den für diese Darstellung, Organisation oder Kommunikation verwendeten technischen Mitteln und unabhängig davon, ob nur ein einziges Ergebnis dargestellt oder kommuniziert wird;</nummer>
+        <nummer zahl="23.">„Suchergebnisse“ alle Informationen in beliebigem Format, darunter in Text-, grafischer, gesprochener oder sonstiger Form, die als Antwort auf eine Suchanfrage ausgegeben werden und sich auf diese beziehen, unabhängig davon, ob es sich bei den ausgegebenen Informationen um ein bezahltes oder ein unbezahltes Ergebnis, eine direkte Antwort oder ein Produkt, eine Dienstleistung oder eine Information handelt, das bzw. die in Verbindung mit den organischen Ergebnissen angeboten oder zusammen mit diesen angezeigt wird oder teilweise oder vollständig in diese eingebettet ist;</nummer>
+        <nummer zahl="24.">„Daten“ jegliche digitale Darstellung von Handlungen, Tatsachen oder Informationen sowie jegliche Zusammenstellung solcher Handlungen, Tatsachen oder Informationen, auch in Form von Ton-, Bild- oder audiovisuellem Material;</nummer>
+        <nummer zahl="25.">„personenbezogene Daten“ personenbezogene Daten im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 4">4</verweis> Nummer 1 der Verordnung (EU) 2016/679;</nummer>
+        <nummer zahl="26.">„nicht personenbezogene Daten“ Daten, bei denen es sich nicht um personenbezogene Daten handelt;</nummer>
+        <nummer zahl="27.">„Unternehmen“ eine Einheit, die eine wirtschaftliche Tätigkeit ausübt, unabhängig von ihrer Rechtsform und der Art ihrer Finanzierung, einschließlich aller verbundenen Unternehmen, die durch die unmittelbare oder mittelbare Kontrolle eines Unternehmens durch ein anderes Unternehmen eine Gruppe bilden;</nummer>
+        <nummer zahl="28.">„Kontrolle“ die Möglichkeit, im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Absatz 2 der Verordnung (EG) Nr. 139/2004 bestimmenden Einfluss auf ein Unternehmen auszuüben;</nummer>
+        <nummer zahl="29.">„Interoperabilität“ die Fähigkeit, Informationen auszutauschen und die über Schnittstellen oder andere Lösungen ausgetauschten Informationen beiderseitig zu nutzen, sodass alle Hardware- oder Softwarekomponenten mit anderer Hardware und Software auf die vorgesehene Weise zusammenwirken und bei Nutzern auf die vorgesehene Weise funktionieren;</nummer>
+        <nummer zahl="30.">„Umsatz“ den von einem Unternehmen erzielten Umsatz im Sinne des Artikels <verweis norm="Art. 5">5</verweis> Absatz 1 der Verordnung (EG) Nr. 139/2004;</nummer>
+        <nummer zahl="31.">„Profiling“ ein Profiling im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 4">4</verweis> Nummer 4 der Verordnung (EU) 2016/679;</nummer>
+        <nummer zahl="32.">„Einwilligung“ eine Einwilligung im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 4">4</verweis> Nummer 11 der Verordnung (EU) 2016/679;</nummer>
+        <nummer zahl="33.">„nationales Gericht“ ein Gericht eines Mitgliedstaats im Sinne des Artikels <verweis gesetz="AEUV" normgeber="eu" norm="Art. 267">267</verweis> AEUV.</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Torwächter</titel>
+    </gliederung>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Benennung von Torwächtern</titel>
+      <text>
+        <absatz zahl="(1)">Ein Unternehmen wird als Torwächter benannt, wenn es
+          <litera buchstabe="a)">erheblichen Einfluss auf den Binnenmarkt hat,</litera>
+          <litera buchstabe="b)">einen zentralen Plattformdienst bereitstellt, der gewerblichen Nutzern als wichtiges Zugangstor zu Endnutzern dient, und</litera>
+          <litera buchstabe="c)">hinsichtlich seiner Tätigkeiten eine gefestigte und dauerhafte Position innehat oder absehbar ist, dass es eine solche Position in naher Zukunft erlangen wird.</litera>
+        </absatz>
+        <absatz zahl="(2)">Es wird davon ausgegangen, dass ein Unternehmen die jeweiligen Anforderungen des Absatzes 1 erfüllt, wenn es
+          <litera buchstabe="a)">
+            <satz zahl="1">in Bezug auf Absatz 1 Buchstabe a in jedem der vergangenen drei Geschäftsjahre in der Union einen Jahresumsatz von mindestens 7,5 Mrd.</satz>
+            <satz zahl="2">EUR erzielt hat oder wenn seine durchschnittliche Marktkapitalisierung oder sein entsprechender Marktwert im vergangenen Geschäftsjahr mindestens 75 Mrd.</satz>
+            <satz zahl="3">EUR betrug und es in mindestens drei Mitgliedstaaten denselben zentralen Plattformdienst bereitstellt;</satz>
+          </litera>
+          <litera buchstabe="b)">in Bezug auf Absatz 1 Buchstabe b einen zentralen Plattformdienst bereitstellt, der im vergangenen Geschäftsjahr mindestens 45 Millionen in der Union niedergelassene oder aufhältige monatlich aktive Endnutzer und mindestens 10000 in der Union niedergelassene jährlich aktive gewerbliche Nutzer hatte, wobei die Ermittlung und Berechnung gemäß der Methode und den Indikatoren im Anhang erfolgt;</litera>
+          <litera buchstabe="c)">in Bezug auf Absatz 1 Buchstabe c die unter Buchstabe b des vorliegenden Absatzes genannten Schwellenwerte in jedem der vergangenen drei Geschäftsjahre erreicht hat.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Wenn ein Unternehmen, das zentrale Plattformdienste bereitstellt, alle in Absatz 2 genannten Schwellenwerte erreicht, teilt es dies der Kommission unverzüglich, in jedem Fall aber innerhalb von zwei Monaten nach Erreichen der Schwellenwerte mit und übermittelt ihr die in Absatz 2 genannten einschlägigen Angaben.</satz>
+            <satz zahl="2">Die entsprechende Mitteilung muss die in Absatz 2 genannten einschlägigen Angaben für jeden zentralen Plattformdienst des Unternehmens enthalten, der die in Absatz 2 Buchstabe b genannten Schwellenwerte erreicht.</satz>
+            <satz zahl="3">Erreicht ein weiterer zentraler Plattformdienst, der von dem zuvor als Torwächter benannten Unternehmen erbracht wird, die in Absatz 2 Buchstaben b und c genannten Schwellenwerte, so teilt das Unternehmen dies der Kommission innerhalb von zwei Monaten nach Erreichen dieser Schwellenwerte mit.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Versäumt es das Unternehmen, das den zentralen Plattformdienst bereitstellt, die Kommission gemäß Unterabsatz 1 des vorliegenden Absatzes zu benachrichtigen und innerhalb der von der Kommission in dem Auskunftsverlangen gemäß Artikel <verweis norm="Art. 21">21</verweis> gesetzten Frist alle einschlägigen Angaben zu übermitteln, die die Kommission benötigt, um das betroffene Unternehmen gemäß Absatz 4 des vorliegenden Artikels als Torwächter zu benennen, so ist die Kommission dennoch berechtigt, das Unternehmen auf der Grundlage der ihr vorliegenden Angaben als Torwächter zu benennen.</unterabsatz>
+          <unterabsatz zahl="[3]">Kommt das Unternehmen, das zentrale Plattformdienste bereitstellt, dem Auskunftsverlangen gemäß Unterabsatz 2 des vorliegenden Absatzes nach oder werden die Informationen übermittelt nachdem die in jenem Unterabsatz genannte Frist abgelaufen ist, so wendet die Kommission das Verfahren nach Absatz 4 an.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Kommission benennt ein Unternehmen, das zentrale Plattformdienste bereitstellt und alle in Absatz 2 genannten Schwellenwerte erreicht, unverzüglich und spätestens innerhalb von 45 Arbeitstagen nach Erhalt der vollständigen Angaben nach Absatz 3 als Torwächter.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Das Unternehmen, das zentrale Plattformdienste bereitstellt, kann im Rahmen seiner Mitteilung hinreichend substanziierte Argumente dafür vorbringen, dass es in Anbetracht der Umstände, unter denen der betreffende zentrale Plattformdienst bereitgestellt wird, die in Absatz 1 aufgeführten Anforderungen ausnahmsweise nicht erfüllt, obwohl es alle in Absatz 2 genannten Schwellenwerte erreicht.</unterabsatz>
+          <unterabsatz zahl="[2]">Ist die Kommission der Auffassung, dass die von dem Unternehmen, das zentrale Plattformdienste bereitstellt, gemäß Unterabsatz 1 vorgebrachten Argumente nicht hinreichend substanziiert sind, weil sie die Vermutungen nach Absatz 2 dieses Artikels nicht eindeutig entkräften, so kann sie diese Argumente innerhalb der in Absatz 4 genannten Frist zurückweisen, ohne das Verfahren nach Artikel <verweis norm="Art. 17">17</verweis> Absatz 3 anzuwenden.</unterabsatz>
+          <unterabsatz zahl="[3]">Bringt das Unternehmen, das zentrale Plattformdienste bereitstellt, solche hinreichend substanziierten Argumente vor, die die Vermutungen nach Absatz 2 des vorliegenden Artikels eindeutig entkräften, so kann die Kommission ungeachtet des Unterabsatzes 1 des vorliegenden Absatzes innerhalb der in Absatz 4 dieses Artikels genannten Frist das Verfahren nach Artikel <verweis norm="Art. 17">17</verweis> Absatz 3 eröffnen.</unterabsatz>
+          <unterabsatz zahl="[4]">Kommt die Kommission zu dem Schluss, dass das Unternehmen, das zentrale Plattformdienste bereitstellt, nicht nachweisen konnte, dass die von ihm erbrachten einschlägigen zentralen Plattformdienste die Anforderungen des Absatzes 1 des vorliegenden Artikels nicht erfüllen, so benennt sie dieses Unternehmen gemäß dem Verfahren nach Artikel <verweis norm="Art. 17">17</verweis> Absatz 3 als Torwächter.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Der Kommission wird gemäß Artikel <verweis norm="Art. 49">49</verweis> die Befugnis übertragen, delegierte Rechtsakte zu erlassen, um diese Verordnung durch Festlegung der Methode zu ergänzen, anhand deren bestimmt wird, ob die in Absatz 2 des vorliegenden Artikels genannten quantitativen Schwellenwerte erreicht sind, und um diese Methode bei Bedarf regelmäßig an Marktentwicklungen und technologische Entwicklungen anzupassen.</absatz>
+        <absatz zahl="(7)">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 49">49</verweis> delegierte Rechtsakte zu erlassen, um diese Verordnung durch Aktualisierung der Methode und der Liste der Indikatoren im Anhang zu ändern.</absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Die Kommission benennt jedes Unternehmen, das zentrale Plattformdienste bereitstellt und sämtliche in Absatz 1 des vorliegenden Artikels genannten Anforderungen erfüllt, aber nicht jeden der in Absatz 2 des vorliegenden Artikels genannten Schwellenwerte erreicht, nach dem Verfahren des Artikels <verweis norm="Art. 17">17</verweis> als Torwächter.</unterabsatz>
+          <unterabsatz zahl="[2]">Dafür berücksichtigt die Kommission einige oder alle der folgenden Aspekte, soweit sie für das betreffende Unternehmen, das zentrale Plattformdienste bereitstellt, relevant sind:
+            <litera buchstabe="a)">die Größe dieses Unternehmens, einschließlich seines Umsatzes, seiner Marktkapitalisierung, seiner Tätigkeiten und seiner Position,</litera>
+            <litera buchstabe="b)">die Zahl der gewerblichen Nutzer, die den zentralen Plattformdienst nutzen, um Endnutzer zu erreichen, und die Zahl der Endnutzer,</litera>
+            <litera buchstabe="c)">Netzwerkeffekte und Datenvorteile, insbesondere im Zusammenhang mit dem Zugang des Unternehmens zu personenbezogenen und nicht personenbezogenen Daten und deren Erhebung sowie Analysefähigkeiten,</litera>
+            <litera buchstabe="d)">etwaige Skalen- und Verbundeffekte, von denen das Unternehmen profitiert, auch in Bezug auf Daten und gegebenenfalls auf seine Tätigkeiten außerhalb der Union,</litera>
+            <litera buchstabe="e)">die Bindung von gewerblichen Nutzern und Endnutzern, einschließlich Kosten für einen Wechsel und Verhaltensverzerrungen, die die Fähigkeit von gewerblichen Nutzern und Endnutzern zum Wechsel oder zur Parallelverwendung mehrerer Dienste einschränken,</litera>
+            <litera buchstabe="f)">eine konglomeratsartige Unternehmensstruktur oder vertikale Integration des Unternehmens, die es ihm beispielsweise ermöglicht, Quersubventionen vorzunehmen, Daten aus verschiedenen Quellen zusammenzuführen oder seine Position zu seinem Vorteil zu nutzen, oder</litera>
+            <litera buchstabe="g)">sonstige strukturelle Geschäfts- oder Dienstmerkmale.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Bei ihrer Bewertung nach diesem Absatz trägt die Kommission auch der absehbaren Entwicklung in Bezug auf die in Unterabsatz 2 aufgeführten Aspekte Rechnung, einschließlich etwaiger geplanter Zusammenschlüsse, an denen ein weiteres Unternehmen beteiligt ist, das zentrale Plattformdienste oder andere Dienste im digitalen Sektor bereitstellt oder die Erhebung von Daten ermöglicht.</unterabsatz>
+          <unterabsatz zahl="[4]">Wenn ein Unternehmen, das einen zentralen Plattformdienst bereitstellt und die in Absatz 2 genannten quantitativen Schwellenwerte nicht erreicht, den von der Kommission angeordneten Untersuchungsmaßnahmen nicht hinreichend nachkommt und dieser Verstoß andauert, nachdem das Unternehmen aufgefordert wurde, den Maßnahmen innerhalb einer angemessenen Frist nachzukommen und dazu Stellung zu nehmen, darf die Kommission das Unternehmen auf der Grundlage der ihr vorliegenden Informationen als Torwächter benennen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">Bei jedem Unternehmen, das gemäß Absatz 4 oder 8 als Torwächter benannt wurde, führt die Kommission im Benennungsbeschluss die einschlägigen zentralen Plattformdienste auf, die von dem Unternehmen bereitgestellt werden und für sich genommen gemäß Absatz 1 Buchstabe b gewerblichen Nutzern als wichtiges Zugangstor zu Endnutzern dienen.</absatz>
+        <absatz zahl="(10)">Der Torwächter muss die in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> genannten Verpflichtungen spätestens sechs Monate, nachdem einer seiner zentralen Plattformdienste im Benennungsbeschluss nach Absatz 9 des vorliegenden Artikels aufgeführt wurde, erfüllen.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Überprüfung des Torwächter-Status</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission kann auf Antrag oder von Amts wegen jederzeit einen nach Artikel <verweis norm="Art. 3">3</verweis> erlassenen Benennungsbeschluss überprüfen, ändern oder aufheben,
+          <litera buchstabe="a)">wenn sich der Sachverhalt, auf den sich der Benennungsbeschluss stützte, in einem wesentlichen Punkt geändert hat oder</litera>
+          <litera buchstabe="b)">wenn der Benennungsbeschluss auf unvollständigen, unrichtigen oder irreführenden Angaben beruhte.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Kommission überprüft regelmäßig, mindestens jedoch alle drei Jahre, ob die Torwächter die in Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 genannten Anforderungen nach wie vor erfüllen.</satz>
+            <satz zahl="2">Diese Überprüfung prüft, ob die Liste der zentralen Plattformdienste des Torwächters, die jeweils für sich genommen gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe b gewerblichen Nutzern als wichtiges Zugangstor zu Endnutzern dienen, geändert werden muss.</satz>
+            <satz zahl="3">Diese Überprüfungen haben keine aufschiebende Wirkung auf die Verpflichtungen des Torwächters.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission überprüft außerdem mindestens einmal jährlich, ob neue Unternehmen, die zentrale Plattformdienste bereitstellen, die genannten Anforderungen erfüllen.</unterabsatz>
+          <unterabsatz zahl="[3]">Stellt die Kommission anhand der Überprüfungen nach Unterabsatz 1 fest, dass sich der Sachverhalt, auf den sich die Benennung der Unternehmen, die zentrale Plattformdienste bereitstellen, als Torwächter stützte, geändert hat, so erlässt sie einen Beschluss zur Bestätigung, Änderung oder Aufhebung des Benennungsbeschlusses.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission veröffentlicht und aktualisiert laufend eine Liste der Torwächter und die Liste der zentralen Plattformdienste, in Bezug auf welche die Torwächter die in Kapitel III genannten Verpflichtungen einhalten müssen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Unfaire oder die Bestreitbarkeit Beschränkende Praktiken von Torwächtern</titel>
+    </gliederung>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Verpflichtungen von Torwächtern</titel>
+      <text>
+        <absatz zahl="(1)">Der Torwächter hält alle Verpflichtungen nach diesem Artikel in Bezug auf jeden seiner zentralen Plattformdienste ein, die im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführt sind.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Der Torwächter darf
+            <litera buchstabe="a)">personenbezogene Daten von Endnutzern, die Dienste Dritter nutzen, welche zentrale Plattformdienste des Torwächters in Anspruch nehmen, nicht zum Zweck des Betriebs von Online-Werbediensten verarbeiten,</litera>
+            <litera buchstabe="b)">personenbezogene Daten aus dem betreffenden zentralen Plattformdienst nicht mit personenbezogenen Daten aus weiteren zentralen Plattformdiensten oder aus anderen vom Torwächter bereitgestellten Diensten oder mit personenbezogenen Daten aus Diensten Dritter zusammenführen,</litera>
+            <litera buchstabe="c)">personenbezogene Daten aus dem betreffenden zentralen Plattformdienst nicht in anderen vom Torwächter getrennt bereitgestellten Diensten, einschließlich anderer zentraler Plattformdienste, weiterverwenden und umgekehrt und</litera>
+            <litera buchstabe="d)">Endnutzer nicht in anderen Diensten des Torwächters anmelden, um personenbezogene Daten zusammenzuführen,</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">außer wenn dem Endnutzer die spezifische Wahl gegeben wurde und er im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Nummer 11 und des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 7">7</verweis> der Verordnung (EU) 2016/679 eingewilligt hat.</unterabsatz>
+          <unterabsatz zahl="[3]">Wurde die für die Zwecke des Unterabsatz 1 gegebene Einwilligung vom Endnutzer verweigert oder widerrufen, so darf der Torwächter sein Ersuchen um Einwilligung für denselben Zweck innerhalb eines Jahres nicht mehr als einmal wiederholen.</unterabsatz>
+          <unterabsatz zahl="[4]">Dieser Absatz berührt nicht die Möglichkeit des Torwächters, sich gegebenenfalls auf Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 Buchstaben c, d und e der Verordnung (EU) 2016/679 zu berufen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Der Torwächter darf die gewerbliche Nutzer nicht daran hindern, Endnutzern dieselben Produkte oder Dienstleistungen über Online-Vermittlungsdienste Dritter oder über ihre eigenen direkten Online-Vertriebskanäle zu anderen Preisen oder Bedingungen anzubieten als über die Online-Vermittlungsdienste des Torwächters.</absatz>
+        <absatz zahl="(4)">Der Torwächter gibt gewerblichen Nutzern die Möglichkeit, Angebote gegenüber Endnutzern, die über seinen zentralen Plattformdienst oder über andere Kanäle akquiriert wurden, kostenlos zu kommunizieren und zu bewerben – auch zu anderen Bedingungen – und mit diesen Endnutzern Verträge zu schließen, unabhängig davon, ob sie zu diesem Zweck die zentralen Plattformdienste des Torwächters nutzen.</absatz>
+        <absatz zahl="(5)">Der Torwächter gibt Endnutzern die Möglichkeit, über seine zentralen Plattformdienste durch Nutzung der Software-Anwendung eines gewerblichen Nutzers auf Inhalte, Abonnements, Funktionen oder andere Elemente zuzugreifen und diese zu nutzen, auch wenn diese Endnutzer diese Elemente bei dem betreffenden gewerblichen Nutzer ohne Nutzung der zentralen Plattformdienste des Torwächters erworben haben.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Der Torwächter darf gewerbliche Nutzer oder Endnutzer nicht direkt oder indirekt daran hindern, einer zuständigen Behörde, einschließlich nationaler Gerichte, eine etwaige Nichteinhaltung des einschlägigen Unionsrechts oder nationalen Rechts durch den Torwächter im Zusammenhang mit den Praktiken des Torwächters mitzuteilen, oder sie in dieser Hinsicht einschränken.</satz>
+          <satz zahl="2">Dies berührt nicht das Recht von gewerblichen Nutzern und Torwächtern, in ihren Vereinbarungen die Nutzungsbedingungen von Mechanismen für die Behandlung von rechtmäßigen Beschwerden festzulegen.</satz>
+        </absatz>
+        <absatz zahl="(7)">Der Torwächter darf von Endnutzern oder gewerblichen Nutzern nicht verlangen, dass sie einen Identifizierungsdienst, eine Webbrowser-Engine oder einen Zahlungsdienst, oder technische Dienste zur Unterstützung der Erbringung von Zahlungsdiensten, beispielsweise Zahlungssysteme für in der Software-Anwendung integrierte Käufe, des Torwächters im Zusammenhang mit Diensten, die von den gewerblichen Nutzern, die zentrale Plattformdienste des Torwächters nutzen, erbracht werden, nutzen bzw. – im Falle von gewerblichen Nutzern – nutzen, anbieten oder mit ihnen interoperieren.</absatz>
+        <absatz zahl="(8)">Der Torwächter darf von gewerblichen Nutzern oder Endnutzern nicht verlangen, dass sie weitere zentrale Plattformdienste, die im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführt sind oder die die in Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstabe b genannten Schwellenwerte erreichen, abonnieren oder sich bei diesen registrieren, um gemäß dem genannten Artikel aufgeführte zentrale Plattformdienste des Torwächters nutzen, darauf zugreifen, sich bei diesen anmelden oder sich bei diesen registrieren zu können.</absatz>
+        <absatz zahl="(9)">
+          <unterabsatz zahl="[1]">Der Torwächter gibt jedem Werbetreibenden, für den er Online-Werbedienste erbringt, oder von Werbetreibenden bevollmächtigten Dritten auf Anfrage des Werbetreibenden hin täglich kostenlos Auskunft über jede vom Werbetreibenden geschaltete Anzeige, und zwar über
+            <litera buchstabe="a)">die vom Werbetreibenden gezahlten Preise und Gebühren, einschließlich etwaiger Abzüge und Aufschläge, für jede der vom Torwächter bereitgestellten einschlägigen Online-Werbedienste,</litera>
+            <litera buchstabe="b)">die vom Herausgeber erhaltene Vergütung, einschließlich etwaiger Abzüge und Aufschläge, vorbehaltlich der Zustimmung des Herausgebers, und</litera>
+            <litera buchstabe="c)">die Kennzahlen, anhand deren die einzelnen Preise, Gebühren und Vergütungen berechnet werden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Stimmt ein Herausgeber der Weitergabe von Informationen über die erhaltene Vergütung gemäß Unterabsatz 1 Buchstabe b nicht zu, so gibt der Torwächter jedem Werbetreibenden kostenlos Auskunft über die durchschnittliche tägliche Vergütung, die dieser Herausgeber für die betreffenden Anzeigen erhält, einschließlich etwaiger Abzüge und Aufschläge.</unterabsatz>
+        </absatz>
+        <absatz zahl="(10)">
+          <unterabsatz zahl="[1]">Der Torwächter gibt jedem Herausgeber, für den er Online-Werbedienste erbringt, oder von Herausgebern bevollmächtigten Dritten auf Anfrage des Herausgebers hin täglich kostenlos Auskunft über jede auf dem Inventar des Herausgebers angezeigte Anzeige, und zwar über
+            <litera buchstabe="a)">die vom Herausgeber erhaltene Vergütung und die von ihm gezahlten Gebühren, einschließlich etwaiger Abzüge und Aufschläge, für jede der vom Torwächter bereitgestellten einschlägigen Online-Werbedienste,</litera>
+            <litera buchstabe="b)">den vom Werbetreibendem gezahlten Preis, einschließlich etwaiger Abzüge und Aufschläge, vorbehaltlich der Zustimmung des Werbetreibenden, und</litera>
+            <litera buchstabe="c)">die Kennzahlen, anhand dessen die einzelnen Preise und Vergütungen berechnet werden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Stimmt ein Werbetreibender der Weitergabe von Informationen nicht zu, so gibt der Torwächter jedem Herausgeber kostenlos Auskunft über den durchschnittlichen täglichen Preis, den dieser Werbetreibende für die betreffenden Anzeigen zahlt, einschließlich etwaiger Abzüge und Aufschläge.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Verpflichtungen von Torwächtern, die möglicherweise noch durch Artikel 8 näher ausgeführt werden</titel>
+      <text>
+        <absatz zahl="(1)">Der Torwächter hält alle Verpflichtungen nach diesem Artikel in Bezug auf jeden seiner zentralen Plattformdienste ein, die im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführt sind.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Der Torwächter darf im Wettbewerb mit gewerblichen Nutzern keine nicht öffentlich zugänglichen Daten verwenden, die von diesen gewerblichen Nutzern im Zusammenhang mit der Nutzung der betreffenden zentralen Plattformdienste oder der zusammen mit den betreffenden zentralen Plattformdiensten oder zu deren Unterstützung erbrachten Dienste generiert oder bereitgestellt werden, einschließlich der von den Kunden dieser gewerblichen Nutzer generierten oder bereitgestellten Daten.</unterabsatz>
+          <unterabsatz zahl="[2]">Für die Zwecke des Unterabsatzes 1 umfassen die nicht öffentlich zugänglichen Daten alle von gewerblichen Nutzern generierten aggregierten und nichtaggregierten Daten, die aus den kommerziellen Tätigkeiten gewerblicher Nutzer oder ihrer Kunden auf den betreffenden zentralen Plattformdiensten oder auf Diensten, die zusammen mit den betreffenden zentralen Plattformdiensten des Torwächters oder zu deren Unterstützung erbracht werden, abgeleitet oder durch diese erhoben werden können, einschließlich Klick-, Anfrage-, Ansichts- und Sprachdaten.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Der Torwächter gestattet es Endnutzern und ermöglicht es ihnen technisch, Software-Anwendungen auf dem Betriebssystem des Torwächters auf einfache Weise zu deinstallieren; dies gilt unbeschadet der Möglichkeit des Torwächters, die Deinstallation von Software-Anwendungen zu beschränken, die für das Funktionieren des Betriebssystems oder des Geräts unabdingbar sind und die aus technischen Gründen nicht von Dritten eigenständig angeboten werden können.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Der Torwächter gestattet es Endnutzern und ermöglicht es ihnen technisch, Standardeinstellungen des Betriebssystems, virtuellen Assistenten und Webbrowsers des Torwächters, die Endnutzer zu vom Torwächter angebotenen Produkten oder Dienstleistungen leiten oder lenken, auf einfache Weise zu ändern.</satz>
+            <satz zahl="2">Dazu gehört, dass Endnutzer bei der ersten Nutzung einer Online-Suchmaschine, eines virtuellen Assistenten oder eines Webbrowsers des Torwächters, die bzw. der im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführt sind, aufgefordert werden, aus einer Liste der wesentlichen verfügbaren Diensteanbieter die Online-Suchmaschine, den virtuellen Assistenten oder den Webbrowser, auf die bzw. den das Betriebssystem des Torwächters Nutzer standardmäßig leitet oder lenkt, sowie die Online-Suchmaschine, auf die der virtuelle Assistent und der Webbrowser des Torwächters Nutzer standardmäßig leitet oder lenkt, auszuwählen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Der Torwächter gestattet es und ermöglicht es technisch, Software-Anwendungen Dritter und von Dritten betriebene Geschäfte für Software-Anwendungen, die sein Betriebssystem nutzen oder mit diesem interoperieren, zu installieren und effektiv zu nutzen und auf diese Software-Anwendungen bzw. Geschäfte für Software-Anwendungen auf anderem Wege als über die betreffenden zentralen Plattformdienste des Torwächters zuzugreifen.</satz>
+            <satz zahl="2">Der Torwächter darf gegebenenfalls nicht verhindern, dass die heruntergeladenen Software-Anwendungen Dritter oder von Dritten betriebenen Geschäfte für Software-Anwendungen Endnutzer auffordern, zu entscheiden, ob sie die heruntergeladene Software-Anwendung oder das heruntergeladene Geschäft für Software-Anwendungen als Standard festlegen wollen.</satz>
+            <satz zahl="3">Der Torwächter muss es Endnutzern, die beschließen, die heruntergeladene Software-Anwendung oder das heruntergeladene Geschäft für Software-Anwendungen als Standard festzulegen, technisch ermöglichen, diese Änderung auf einfache Weise vorzunehmen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Der Torwächter wird nicht daran gehindert, Maßnahmen zu ergreifen, soweit sie unbedingt erforderlich und angemessen sind, um sicherzustellen, dass Software-Anwendungen Dritter oder von Dritten betriebene Geschäfte für Software-Anwendungen die Integrität der vom Torwächter bereitgestellten Hardware oder des vom Torwächter bereitgestellten Betriebssystems nicht gefährden, sofern die Maßnahmen vom Torwächter hinreichend begründet werden.</unterabsatz>
+          <unterabsatz zahl="[3]">Darüber hinaus wird der Torwächter nicht daran gehindert, Maßnahmen und Einstellungen, die keine Standardeinstellungen sind, vorzunehmen, soweit sie unbedingt erforderlich und angemessen sind, die es Endnutzern ermöglichen, die Sicherheit in Bezug auf Software-Anwendungen Dritter oder von Dritten betriebene Geschäfte für Software-Anwendungen wirksam zu schützen, sofern die Maßnahmen und Einstellungen keine Standardeinstellungen sind und vom Torwächter hinreichend begründet werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der Torwächter darf von ihm selbst angebotene Dienstleistungen und Produkte beim Ranking sowie bei der damit verbundenen Indexierung und dem damit verbundenen Auffinden gegenüber ähnlichen Dienstleistungen oder Produkten eines Dritten nicht bevorzugen.</satz>
+          <satz zahl="2">Der Torwächter muss das Ranking anhand transparenter, fairer und diskriminierungsfreier Bedingungen vornehmen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Der Torwächter darf die Möglichkeiten der Endnutzer, zwischen verschiedenen Software-Anwendungen und Diensten, auf die über die zentralen Plattformdienste des Torwächters zugegriffen wird, zu wechseln oder solche zu abonnieren, weder technisch noch anderweitig beschränken; dies gilt auch für die Wahl der Internetzugangsdienste für Endnutzer.</absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Der Torwächter ermöglicht Diensteanbietern und Anbietern von Hardware kostenlos wirksame Interoperabilität mit – und Zugang für Zwecke der Interoperabilität zu – denselben über das Betriebssystem oder den virtuellen Assistenten, das bzw. der im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführt ist, zugegriffenen oder gesteuerten Hardware- und Software-Funktionen, die für die vom Torwächter bereitgestellten Dienste oder die von ihm bereitgestellte Hardware zur Verfügung stehen.</satz>
+            <satz zahl="2">Darüber hinaus ermöglicht der Torwächter gewerblichen Nutzern und alternativen Anbietern von Diensten, die zusammen mit zentralen Plattformdiensten oder zu deren Unterstützung erbracht werden, kostenlos wirksame Interoperabilität mit – und Zugang für Zwecke der Interoperabilität zu – denselben Betriebssystem-, Hardware- oder Software-Funktionen, die der Torwächter bei der Erbringung solcher Dienste zur Verfügung hat oder verwendet, unabhängig davon, ob die Funktionen Teil des Betriebssystems sind.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Der Torwächter wird nicht daran gehindert, unbedingt erforderliche und angemessene Maßnahmen zu ergreifen, um sicherzustellen, dass die Integrität des Betriebssystems, des virtuellen Assistenten, der Hardware oder der Software-Funktionen, die vom Torwächter bereitgestellt werden, durch Interoperabilität nicht beeinträchtigt werden, sofern der Torwächter solche Maßnahmen hinreichend begründet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Der Torwächter gewährt Werbetreibenden und Herausgebern sowie von Werbetreibenden und Herausgebern beauftragten Dritten auf ihren Antrag hin kostenlos Zugang zu seinen Instrumenten zur Leistungsmessung und zu den Daten, die sie benötigen, um ihre eigene unabhängige Überprüfung des Werbeinventars vorzunehmen, einschließlich aggregierter und nichtaggregierter Daten.</satz>
+          <satz zahl="2">Diese Daten werden so bereitgestellt, dass Werbetreibende und Herausgeber ihre eigenen Überprüfungs- und Messinstrumente einsetzen können, um die Leistung der von den Torwächtern bereitgestellten zentralen Plattformdienste zu bewerten.</satz>
+        </absatz>
+        <absatz zahl="(9)">Der Torwächter ermöglicht Endnutzern und von ihnen beauftragten Dritten auf ihren Antrag hin kostenlos die effektive Übertragbarkeit der Daten, die vom Endnutzer bereitgestellt oder durch die Tätigkeit des Endnutzers im Zusammenhang mit der Nutzung des betreffenden zentralen Plattformdienstes generiert werden, auch indem kostenlos Instrumente bereitgestellt werden, die die effektive Nutzung dieser Datenübertragbarkeit erleichtern, und indem unter anderem ein permanenter Echtzeitzugang zu diesen Daten gewährleistet wird.</absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Der Torwächter gewährt gewerblichen Nutzern und von einem gewerblichen Nutzer zugelassenen Dritten auf ihren Antrag hin kostenlos einen effektiven, hochwertigen und permanenten Echtzeitzugang zu aggregierten und nichtaggregierten Daten, einschließlich personenbezogener Daten, die im Zusammenhang mit der Nutzung der betreffenden zentralen Plattformdienste oder von Diensten, die zusammen mit den betreffenden zentralen Plattformdiensten oder zu deren Unterstützung erbracht werden, durch diese gewerblichen Nutzer und die Endnutzer, die die Produkte oder Dienstleistungen dieser gewerblichen Nutzer in Anspruch nehmen, bereitgestellt oder generiert werden, und ermöglicht die Nutzung solcher Daten.</satz>
+          <satz zahl="2">In Bezug auf personenbezogene Daten darf der Torwächter diesen Zugang zu den und die Nutzung von personenbezogenen Daten nur dann gewähren bzw. ermöglichen, wenn sie unmittelbar mit der Nutzung der vom betreffenden gewerblichen Nutzer über den betreffenden zentralen Plattformdienst angebotenen Produkte oder Dienstleistungen durch die Endnutzer im Zusammenhang stehen und sofern die Endnutzer einer solchen Weitergabe durch eine Einwilligung zustimmt.</satz>
+        </absatz>
+        <absatz zahl="(11)">
+          <satz zahl="1">Der Torwächter gewährt Drittunternehmen, die Online-Suchmaschinen bereitstellen, auf ihren Antrag hin zu fairen, zumutbaren und diskriminierungsfreien Bedingungen Zugang zu Ranking-, Anfrage-, Klick- und Ansichtsdaten in Bezug auf unbezahlte und bezahlte Suchergebnisse, die von Endnutzern über seine Online-Suchmaschinen generiert werden.</satz>
+          <satz zahl="2">Alle derartigen Anfrage-, Klick- und Ansichtsdaten, bei denen es sich um personenbezogene Daten handelt, werden anonymisiert.</satz>
+        </absatz>
+        <absatz zahl="(12)">
+          <unterabsatz zahl="[1]">Der Torwächter wendet für den Zugang gewerblicher Nutzer zu seinen im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführten Geschäften für Software-Anwendungen, Online-Suchmaschinen und Online-Diensten sozialer Netzwerke faire, zumutbare und diskriminierungsfreie allgemeine Bedingungen an.</unterabsatz>
+          <unterabsatz zahl="[2]">Zu diesem Zweck veröffentlicht der Torwächter allgemeine Zugangsbedingungen, einschließlich eines alternativen Streitbeilegungsmechanismus.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission prüft, ob die veröffentlichten allgemeinen Zugangsbedingungen dem vorliegenden Absatz entsprechen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(13)">
+          <satz zahl="1">Die allgemeinen Bedingungen des Torwächters für die Kündigung eines zentralen Plattformdienstes dürfen nicht unverhältnismäßig sein.</satz>
+          <satz zahl="2">Der Torwächter stellt sicher, dass die Kündigungsbedingungen ohne übermäßige Schwierigkeiten eingehalten werden können.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Verpflichtung von Torwächtern zur Interoperabilität nummernunabhängiger interpersoneller Kommunikationsdienste</titel>
+      <text>
+        <absatz zahl="(1)">Erbringt ein Torwächter nummernunabhängige interpersonelle Kommunikationsdienste, die im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführt sind, so sorgt er für die Interoperabilität der grundlegenden Funktionen seiner nummernunabhängigen interpersonellen Kommunikationsdienste mit den nummernunabhängigen interpersonellen Kommunikationsdiensten anderer Anbieter, die solche Dienste in der Union anbieten oder anzubieten beabsichtigen, indem er auf Antrag kostenlos die im Sinne der Interoperabilität erforderlichen technischen Schnittstellen oder ähnliche Lösungen bereitstellt.</absatz>
+        <absatz zahl="(2)">Der Torwächter sorgt, wenn er diese Funktionen für die eigenen Endnutzer selbst bereitstellt, zumindest für die Interoperabilität der folgenden grundlegenden Funktionen nach Absatz 1:
+          <litera buchstabe="a)">im Anschluss an die Aufführung im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9:
+            <litera buchstabe="i)">Ende-zu-Ende-Textnachrichten zwischen zwei einzelnen Endnutzern;</litera>
+            <litera buchstabe="ii)">Austausch von Bildern, Sprachnachrichten, Videos und anderen angehängten Dateien bei der Ende-zu-Ende-Kommunikation zwischen zwei einzelnen Endnutzern;</litera>
+          </litera>
+          <litera buchstabe="b)">innerhalb von zwei Jahren nach der Benennung:
+            <litera buchstabe="i)">Ende-zu-Ende-Textnachrichten innerhalb von Gruppen einzelner Endnutzer;</litera>
+            <litera buchstabe="ii)">Austausch von Bildern, Sprachnachrichten, Videos und anderen angehängten Dateien bei der Ende-zu-Ende-Kommunikation zwischen einer Gruppenunterhaltung und einem einzelnen Endnutzer;</litera>
+          </litera>
+          <litera buchstabe="c)">innerhalb von vier Jahren nach der Benennung:
+            <litera buchstabe="i)">Ende-zu-Ende-Sprachanrufe zwischen zwei einzelnen Endnutzern;</litera>
+            <litera buchstabe="ii)">Ende-zu-Ende-Videoanrufe zwischen zwei einzelnen Endnutzern;</litera>
+            <litera buchstabe="iii)">Ende-zu-Ende-Sprachanrufe zwischen einer Gruppenunterhaltung und einem einzelnen Endnutzer;</litera>
+            <litera buchstabe="iv)">Ende-zu-Ende-Videoanrufe zwischen einer Gruppenunterhaltung und einem einzelnen Endnutzer.</litera>
+          </litera>
+        </absatz>
+        <absatz zahl="(3)">Das Sicherheitsniveau, gegebenenfalls einschließlich der Ende-zu-Ende-Verschlüsselung, das der Torwächter seinen eigenen Endnutzern bietet, muss bei allen interoperablen Diensten beibehalten werden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Torwächter veröffentlicht ein Referenzangebot mit den technischen Einzelheiten und allgemeinen Bedingungen für die Interoperabilität mit seinen nummernunabhängigen interpersonellen Kommunikationsdiensten, einschließlich der erforderlichen Einzelheiten zum Sicherheitsniveau und zur Ende-zu-Ende-Verschlüsselung.</satz>
+          <satz zahl="2">Der Torwächter veröffentlicht dieses Referenzangebot innerhalb der in Artikel <verweis norm="Art. 3">3</verweis> Absatz 10 festgelegten Frist und aktualisiert es erforderlichenfalls.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Nach der Veröffentlichung des Referenzangebots gemäß Absatz 4 kann jeder Anbieter nummernunabhängiger interpersoneller Kommunikationsdienste, der solche Dienste in der Union anbietet oder anzubieten beabsichtigt, Interoperabilität mit den vom Torwächter erbrachten nummernunabhängigen interpersonellen Kommunikationsdiensten beantragen.</satz>
+          <satz zahl="2">Ein solcher Antrag kann sich auf einige oder alle der in Absatz 2 aufgeführten grundlegenden Funktionen erstrecken.</satz>
+          <satz zahl="3">Der Torwächter kommt jedem zumutbaren Antrag auf Interoperabilität innerhalb von drei Monaten nach Eingang des Antrags nach, indem er die beantragten grundlegenden Funktionen bereitstellt.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die Kommission kann die Fristen für die Einhaltung der Verpflichtungen nach Absatz 2 oder 5 auf begründeten Antrag des Torwächters ausnahmsweise verlängern, wenn der Torwächter nachweist, dass dies zur Gewährleistung wirksamer Interoperabilität und zur Aufrechterhaltung des erforderlichen Sicherheitsniveaus, gegebenenfalls einschließlich Ende-zu-Ende-Verschlüsselung, erforderlich ist.</absatz>
+        <absatz zahl="(7)">Den Endnutzern der nummernunabhängigen interpersonellen Kommunikationsdienste des Torwächters und des antragstellenden Anbieters nummernunabhängiger interpersoneller Kommunikationsdienste bleibt freigestellt, ob sie sich für die Nutzung der interoperablen grundlegenden Funktionen, die der Torwächter gemäß Absatz 1 bereitstellen kann, entscheiden.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Nur diejenigen personenbezogenen Daten von Endnutzern, die für wirksame Interoperabilität unbedingt erforderlich sind, werden vom Torwächter erhoben und mit dem Anbieter nummernunabhängiger interpersoneller Kommunikationsdienste, der einen Antrag auf Interoperabilität stellt, ausgetauscht.</satz>
+          <satz zahl="2">Bei der Erhebung und dem Austausch der personenbezogenen Daten von Endnutzern sind die Verordnung (EU) 2016/679 und die Richtlinie 2002/58/EG vollumfänglich einzuhalten.</satz>
+        </absatz>
+        <absatz zahl="(9)">Der Torwächter wird nicht daran gehindert, Maßnahmen zu ergreifen, um sicherzustellen, dass Dritte, die nummernunabhängige interpersonelle Kommunikationsdienste erbringen und Interoperabilität beantragen, die Integrität, die Sicherheit und den Schutz der Privatsphäre seiner Dienste nicht gefährden, sofern diese Maßnahmen unbedingt erforderlich und angemessen sind und vom Torwächter hinreichend begründet werden.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Einhaltung der Verpflichtungen durch Torwächter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Torwächter hat die Einhaltung der Verpflichtungen aus den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> dieser Verordnung sicherzustellen und weist diese nach.</satz>
+          <satz zahl="2">Die Maßnahmen, die der Torwächter ergreift, um die Einhaltung der genannten Artikel sicherzustellen, müssen dazu führen, dass die Zielsetzungen dieser Verordnung und der jeweiligen Verpflichtung wirksam erreicht werden.</satz>
+          <satz zahl="3">Der Torwächter stellt sicher, dass diese Maßnahmen im Einklang mit dem anwendbaren Recht, insbesondere der Verordnung (EU) 2016/679, der Richtlinie 2002/58/EG, den Rechtsvorschriften in Bezug auf Cybersicherheit, Verbraucherschutz, Produktsicherheit sowie den Anforderungen an die Barrierefreiheit durchgeführt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Kommission kann von Amts wegen oder auf Antrag des Torwächters gemäß Absatz 3 des vorliegenden Artikels ein Verfahren nach Artikel <verweis norm="Art. 20">20</verweis> einleiten.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission kann Durchführungsrechtsakte erlassen, in denen die Maßnahmen festgelegt werden, die der betreffende Torwächter zu ergreifen hat, um den Verpflichtungen aus Artikel <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> wirksam nachzukommen.</satz>
+            <satz zahl="2">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen innerhalb von sechs Monaten nach Einleitung des Verfahrens nach Artikel <verweis norm="Art. 20">20</verweis>.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Leitet die Kommission von Amts wegen ein Verfahren wegen Umgehung nach Artikel <verweis norm="Art. 13">13</verweis> ein, so können diese Maßnahmen die Verpflichtungen aus den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> betreffen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Ein Torwächter kann die Kommission ersuchen, ein Verfahren einzuleiten, um festzustellen, ob das Ziel der betreffenden Verpflichtung durch die Maßnahmen, die der Torwächter zur Gewährleistung der Einhaltung der Artikel <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> zu ergreifen beabsichtigt oder ergriffen hat, in Anbetracht der besonderen Umstände des Torwächters wirksam erreicht wird.</satz>
+            <satz zahl="2">Die Kommission entscheidet nach eigenem Ermessen über die Einleitung eines solchen Verfahrens, unter Wahrung der Grundsätze der Gleichbehandlung, der Verhältnismäßigkeit und der guten Verwaltungspraxis.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Der Torwächter fügt seinem Ersuchen einen mit Gründen versehenen Schriftsatz bei, in dem er die Maßnahmen erläutert, die er zu ergreifen beabsichtigt oder ergriffen hat.</satz>
+            <satz zahl="2">Darüber hinaus stellt der Torwächter eine nichtvertrauliche Fassung seines mit Gründen versehenen Schriftsatzes zur Verfügung, die gemäß Absatz 6 an Dritte weitergegeben werden kann.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Absätze 2 und 3 des vorliegenden Artikels lassen die Befugnisse der Kommission nach den Artikeln <verweis norm="Art. 29">29</verweis>, <verweis norm="Art. 30">30</verweis> und <verweis norm="Art. 31">31</verweis> unberührt.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Im Hinblick auf den Erlass eines Beschlusses nach Absatz 2 gibt die Kommission dem Torwächter innerhalb von drei Monaten nach Einleitung des Verfahrens nach Artikel <verweis norm="Art. 20">20</verweis> ihre vorläufige Beurteilung bekannt.</satz>
+          <satz zahl="2">In dieser vorläufigen Beurteilung erläutert die Kommission, welche Maßnahmen sie zu ergreifen beabsichtigt bzw. der betreffende Torwächter ihrer Ansicht nach ergreifen sollte, um der vorläufigen Beurteilung wirksam Rechnung zu tragen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Um interessierten Dritten wirksam Gelegenheit zur Stellungnahme zu geben, veröffentlicht die Kommission bei Mitteilung ihrer vorläufigen Beurteilung an den Torwächter nach Absatz 5 oder so bald wie möglich danach eine nichtvertrauliche Zusammenfassung des Falls und der Maßnahmen, die sie zu ergreifen beabsichtigt oder die der betreffende Torwächter ihrer Ansicht nach ergreifen sollte.</satz>
+          <satz zahl="2">Die Kommission legt für die Abgabe der Stellungnahmen einen angemessenen Zeitraum fest.</satz>
+        </absatz>
+        <absatz zahl="(7)">Bei der Festlegung der Maßnahmen nach Absatz 2 stellt die Kommission sicher, dass die Ziele dieser Verordnung und der betreffenden Verpflichtung durch diese Maßnahmen wirksam erreicht werden und die Maßnahmen in Anbetracht der besonderen Umstände des Torwächters und der betreffenden Dienstleistung verhältnismäßig sind.</absatz>
+        <absatz zahl="(8)">Für die Zwecke der Festlegung der Verpflichtungen nach Artikel <verweis norm="Art. 6">6</verweis> Absätze 11 und 12 prüft die Kommission auch, ob die beabsichtigten bzw. durchgeführten Maßnahmen sicherstellen, dass kein Ungleichgewicht zwischen den Rechten und Pflichten der gewerblichen Nutzer mehr besteht und dass die Maßnahmen dem Torwächter keinen Vorteil verschaffen, der in Anbetracht seiner Dienstleistung für die gewerblichen Nutzer unverhältnismäßig wäre.</absatz>
+        <absatz zahl="(9)">Bei Verfahren nach Absatz 2 kann die Kommission auf Antrag oder von Amts wegen beschließen, das Verfahren wieder aufzunehmen, wenn
+          <litera buchstabe="a)">sich der Sachverhalt, auf den sich der Beschluss stützte, in einem wesentlichen Punkt geändert hat oder</litera>
+          <litera buchstabe="b)">der Beschluss auf unvollständigen, unrichtigen oder irreführenden Angaben beruhte oder</litera>
+          <litera buchstabe="c)">die im Beschluss genannten Maßnahmen nicht wirksam sind.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Aussetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Weist der Torwächter in einem mit Gründen versehenen Antrag nach, dass die Einhaltung einer bestimmten Verpflichtung nach den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> für einen im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführten zentralen Plattformdienst aufgrund außergewöhnlicher Umstände, auf die der Torwächter keinen Einfluss hat, die Rentabilität der Geschäftstätigkeit des Torwächters in der Union gefährden würde, so kann die Kommission einen Durchführungsrechtsakt erlassen, mit dem sie beschließt, die in dem mit Gründen versehenen Antrag genannte bestimmte Verpflichtung ausnahmsweise ganz oder teilweise auszusetzen.</satz>
+          <satz zahl="2">In diesem Durchführungsrechtsakt begründet die Kommission ihren Aussetzungsbeschluss, indem sie die außergewöhnlichen Umstände angibt, die die Aussetzung rechtfertigen.</satz>
+          <satz zahl="3">Dieser Durchführungsrechtsakt wird auf den Umfang und die Geltungsdauer beschränkt, die für die Beseitigung der Gefährdung der Rentabilität des Torwächters erforderlich sind.</satz>
+          <satz zahl="4">Die Kommission bemüht sich, diesen Durchführungsrechtsakt unverzüglich, spätestens jedoch drei Monate nach Eingang eines vollständigen mit Gründen versehenen Antrags, zu erlassen.</satz>
+          <satz zahl="5">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird eine Aussetzung nach Absatz 1 gewährt, so überprüft die Kommission ihren Aussetzungsbeschluss jedes Jahr, es sei denn, in dem Beschluss ist ein kürzerer Zeitraum festgelegt.</satz>
+          <satz zahl="2">Infolge einer solchen Überprüfung hebt die Kommission die Aussetzung ganz oder teilweise auf oder beschließt, dass die Voraussetzungen des Absatzes 1 nach wie vor erfüllt sind.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">In dringenden Fällen kann die Kommission auf mit Gründen versehenen Antrag eines Torwächters die Anwendung einer bestimmten Verpflichtung nach Absatz 1 auf einen oder mehrere einzelne zentrale Plattformdienste bereits vor dem Erlass eines Beschlusses nach dem genannten Absatz vorläufig aussetzen.</satz>
+          <satz zahl="2">Ein solcher Antrag kann jederzeit gestellt und bewilligt werden, bis die Kommission über den Antrag nach Absatz 1 befunden hat.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Bei der Prüfung eines Antrags nach den Absätzen 1 und 3 berücksichtigt die Kommission insbesondere die Auswirkungen der Einhaltung der betreffenden Verpflichtung auf die Rentabilität der Geschäftstätigkeit des Torwächters in der Union sowie auf Dritte, insbesondere KMU und Verbraucher.</satz>
+          <satz zahl="2">Die Kommission kann die Aussetzung von geeigneten Bedingungen und Auflagen abhängig machen, um ein ausgewogenes Gleichgewicht zwischen diesen Interessen und den Zielen der vorliegenden Verordnung zu erreichen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Befreiung aus Gründen der öffentlichen Gesundheit und der öffentlichen Sicherheit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission kann auf einen mit Gründen versehenen Antrag eines Torwächters hin oder von Amts wegen einen Durchführungsrechtsakt erlassen, in dem sie ihren Beschluss darlegt, den Torwächter ganz oder teilweise von einer bestimmten Verpflichtung nach den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> in Bezug auf einen im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführten zentralen Plattformdienst zu befreien, falls die Befreiung aus den in Absatz 3 des vorliegenden Artikels genannten Gründen gerechtfertigt ist (im Folgenden „Befreiungsbeschluss“).</satz>
+          <satz zahl="2">Die Kommission erlässt einen solchen Befreiungsbeschluss innerhalb von drei Monaten nach Eingang eines vollständigen mit Gründen versehenen Antrags und legt eine Begründung vor, in der die Gründe für die Befreiung erläutert werden.</satz>
+          <satz zahl="3">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird eine Befreiung gemäß Absatz 1 gewährt, so überprüft die Kommission ihren Befreiungsbeschluss, falls der Grund für die Befreiung nicht mehr besteht, mindestens aber einmal jährlich.</satz>
+          <satz zahl="2">Infolge einer solchen Überprüfung hebt die Kommission die Befreiung entweder ganz oder teilweise auf oder beschließt, dass die Voraussetzungen des Absatzes 1 nach wie vor erfüllt sind.</satz>
+        </absatz>
+        <absatz zahl="(3)">Eine Befreiung nach Absatz 1 kann ausschließlich aus Gründen der öffentlichen Gesundheit oder der öffentlichen Sicherheit gewährt werden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">In dringenden Fällen kann die Kommission auf einen mit Gründen versehenen Antrag eines Torwächters oder von Amts wegen die Anwendung einer bestimmten Verpflichtung nach Absatz 1 auf einen oder mehrere einzelne zentrale Plattformdienste bereits vor dem Erlass eines Beschlusses nach dem genannten Absatz vorläufig aussetzen.</satz>
+          <satz zahl="2">Ein solcher Antrag kann jederzeit gestellt und bewilligt werden, bis die Kommission über den Antrag nach Absatz 1 befunden hat.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Bei der Prüfung eines Antrags nach den Absätzen 1 und 4 berücksichtigt die Kommission insbesondere die Auswirkungen der Einhaltung der betreffenden Verpflichtung auf die in Absatz 3 genannten Gründe sowie die Auswirkungen auf den betreffenden Torwächter und auf Dritte.</satz>
+          <satz zahl="2">Die Kommission kann die Aussetzung von Bedingungen und Auflagen abhängig machen, um ein ausgewogenes Gleichgewicht zwischen den Zielen hinter den in Absatz 3 genannten Gründen und den Zielen der vorliegenden Verordnung zu erreichen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Berichterstattung</titel>
+      <text>
+        <absatz zahl="(1)">Innerhalb von sechs Monaten nach seiner Benennung gemäß Artikel <verweis norm="Art. 3">3</verweis> und im Einklang mit Artikel <verweis norm="Art. 3">3</verweis> Absatz 10 legt der Torwächter der Kommission einen Bericht vor, in dem er ausführlich und transparent beschreibt, welche Maßnahmen er ergriffen hat, um die Einhaltung der Verpflichtungen aus den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> sicherzustellen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Innerhalb der in Absatz 1 genannten Frist veröffentlicht der Torwächter eine nichtvertrauliche Zusammenfassung des Berichts und übermittelt sie der Kommission.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Torwächter aktualisiert diesen Bericht und diese nichtvertrauliche Zusammenfassung mindestens einmal jährlich.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission stellt auf ihrer Internetseite einen Link zu der nichtvertraulichen Zusammenfassung bereit.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Aktualisierung der Verpflichtungen der Torwächter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 49">49</verweis> delegierte Rechtsakte zu erlassen, um diese Verordnung in Bezug auf die in den Artikeln <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> festgelegten Verpflichtungen zu ergänzen.</satz>
+          <satz zahl="2">Diese delegierten Rechtsakte stützen sich auf eine Marktuntersuchung nach Artikel <verweis norm="Art. 19">19</verweis>, in deren Rahmen festgestellt wurde, dass diese Verpflichtungen aktualisiert werden müssen, um Praktiken zu begegnen, die die Bestreitbarkeit zentraler Plattformdienste beschränken oder in gleicher Weise unfair sind wie die Praktiken, denen mit den in den Artikeln <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> genannten Verpflichtungen begegnet werden soll.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Anwendungsbereich eines delegierten Rechtsakts, der gemäß Absatz 1 erlassen wird, ist auf Folgendes beschränkt:
+          <litera buchstabe="a)">die Ausweitung einer Verpflichtung, die nur für bestimmte zentrale Plattformdienste gilt, auf andere in Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 aufgeführte zentrale Plattformdienste,</litera>
+          <litera buchstabe="b)">die Ausweitung einer Verpflichtung, die bestimmten gewerblichen Nutzern oder Endnutzern zugutekommt, sodass sie auch anderen gewerblichen Nutzern oder Endnutzern zugutekommt,</litera>
+          <litera buchstabe="c)">die Festlegung der Art und Weise, in der Torwächter die in den Artikeln <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> festgelegten Verpflichtungen erfüllen müssen, um die wirksame Einhaltung dieser Verpflichtungen zu gewährleisten,</litera>
+          <litera buchstabe="d)">die Ausweitung einer Verpflichtung, die nur für bestimmte Dienste gilt, die zusammen mit oder zur Unterstützung von zentralen Plattformdiensten erbracht werden, auf andere Dienste, die zusammen mit oder zur Unterstützung von zentralen Plattformdiensten erbracht werden,</litera>
+          <litera buchstabe="e)">die Ausweitung einer Verpflichtung, die nur für bestimmte Arten von Daten gilt, auf andere Arten von Daten,</litera>
+          <litera buchstabe="f)">die Aufnahme weiterer Bedingungen, wenn durch eine Verpflichtung bestimmte Bedingungen für das Verhalten eines Torwächters festgelegt werden, oder</litera>
+          <litera buchstabe="g)">die Anwendung einer Verpflichtung, die das Verhältnis zwischen mehreren zentralen Plattformdiensten des Torwächters regelt, auf das Verhältnis zwischen einem zentralen Plattformdienst und anderen Diensten des Torwächters.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 49">49</verweis> delegierte Rechtsakte zu erlassen, um diese Verordnung in Bezug auf die Liste grundlegender Funktionen nach Artikel <verweis norm="Art. 7">7</verweis> Absatz 2 zu ändern, indem Funktionen nummernunabhängiger interpersoneller Kommunikationsdienste aufgenommen oder gestrichen werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Diese delegierten Rechtsakte stützen sich auf eine Marktuntersuchung nach Artikel <verweis norm="Art. 19">19</verweis>, in deren Rahmen festgestellt wurde, dass diese Verpflichtungen aktualisiert werden müssen, um Praktiken zu begegnen, die die Bestreitbarkeit zentraler Plattformdienste beschränken oder in gleicher Weise unfair sind wie die Praktiken, denen mit den in Artikel <verweis norm="Art. 7">7</verweis> festgelegten Verpflichtungen begegnet werden soll.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 49">49</verweis> delegierte Rechtsakte zu erlassen, um diese Verordnung in Bezug auf die Verpflichtungen aus Artikel <verweis norm="Art. 7">7</verweis> zu ergänzen, indem sie festlegt, auf welche Art und Weise diese Verpflichtungen zu erfüllen sind, damit ihre wirksame Einhaltung gewährleistet ist.</satz>
+          <satz zahl="2">Diese delegierten Rechtsakte stützen sich auf eine Marktuntersuchung nach Artikel <verweis norm="Art. 19">19</verweis>, in deren Rahmen festgestellt wurde, dass diese Verpflichtungen aktualisiert werden müssen, um Praktiken zu begegnen, die die Bestreitbarkeit zentraler Plattformdienste beschränken oder in gleicher Weise unfair sind wie die Praktiken, denen mit den in Artikel <verweis norm="Art. 7">7</verweis> festgelegten Verpflichtungen begegnet werden soll.</satz>
+        </absatz>
+        <absatz zahl="(5)">Eine Praktik nach den Absätzen 1, 3 und 4 gilt als die Bestreitbarkeit zentraler Plattformdienste beschränkend oder unfair, wenn
+          <litera buchstabe="a)">sie von Torwächtern angewandt wird und Innovationen behindern und die Wahlmöglichkeiten für gewerbliche Nutzer und Endnutzer einschränken kann, da sie
+            <litera buchstabe="i)">die Bestreitbarkeit eines zentralen Plattformdienstes oder anderer Dienste im digitalen Sektor dauerhaft beeinträchtigt oder zu beeinträchtigen droht, indem Hindernisse geschaffen oder verstärkt werden, die anderen Unternehmen den Markteintritt oder eine Expansion als Anbieter eines zentralen Plattformdienstes oder anderer Dienste im digitalen Sektor erschweren, oder</litera>
+            <litera buchstabe="ii)">andere Betreiber daran hindert, denselben Zugang zu entscheidendem Input zu haben wie der Torwächter, oder</litera>
+          </litera>
+          <litera buchstabe="b)">ein Ungleichgewicht zwischen den Rechten und Pflichten der gewerblichen Nutzer besteht und der Torwächter von den gewerblichen Nutzern einen Vorteil erhält, der in Anbetracht seiner Dienstleistung für diese gewerblichen Nutzer unverhältnismäßig wäre, oder</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Umgehungsverbot</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Unternehmen, das zentrale Plattformdienste bereitstellt, darf diese Dienste nicht auf vertraglichem, kommerziellem, technischem oder anderem Wege segmentieren, aufteilen, unterteilen, fragmentieren oder aufspalten, um dadurch die quantitativen Schwellenwerte nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 zu umgehen.</satz>
+          <satz zahl="2">Eine solche Praktik eines Unternehmens hindert die Kommission nicht daran, es gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 4 als Torwächter zu benennen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Hat die Kommission den Verdacht, dass ein Unternehmen, das zentrale Plattformdienste bereitstellt, eine in Absatz 1 genannte Praktik anwendet, so kann sie von diesem Unternehmen alle Informationen verlangen, die sie für erforderlich hält, um feststellen zu können, ob das Unternehmen eine solche Praktik angewandt hat.</absatz>
+        <absatz zahl="(3)">Der Torwächter stellt sicher, dass die Verpflichtungen aus den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> vollständig und wirksam eingehalten werden.</absatz>
+        <absatz zahl="(4)">Der Torwächter darf kein Verhalten an den Tag legen, das die wirksame Einhaltung der Verpflichtungen aus den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> untergräbt, unabhängig davon, ob das Verhalten vertraglicher, kommerzieller, technischer oder sonstiger Art ist oder in der Verwendung von Verhaltenslenkungsmethoden oder Schnittstellengestaltung besteht.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Wenn eine Einwilligung zur Erhebung, Verarbeitung, Weiterverwendung und Weitergabe personenbezogener Daten erforderlich ist, um die Einhaltung der vorliegenden Verordnung zu gewährleisten, trifft der Torwächter geeignete Maßnahmen, damit gewerbliche Nutzer die für ihre Verarbeitung erforderliche Einwilligung unmittelbar erhalten können, sofern eine solche Einwilligung nach der Verordnung (EU) 2016/679 oder der Richtlinie 2002/58/EG erforderlich ist, oder damit er die Vorschriften und Grundsätze der Union in Bezug auf den Datenschutz und den Schutz der Privatsphäre auf andere Weise einhalten kann, beispielsweise indem er den gewerblichen Nutzern gegebenenfalls ordnungsgemäß anonymisierte Daten zur Verfügung stellt.</satz>
+          <satz zahl="2">Der Torwächter darf die Einholung dieser Einwilligung durch den gewerblichen Nutzer nicht aufwendiger machen, als sie es bei seinen eigenen Diensten ist.</satz>
+        </absatz>
+        <absatz zahl="(6)">Der Torwächter darf weder die Bedingungen oder die Qualität der zentralen Plattformdienste für gewerbliche Nutzer oder Endnutzer, die von den in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> festgelegten Rechten bzw. Möglichkeiten Gebrauch machen, verschlechtern noch die Ausübung dieser Rechte bzw. Möglichkeiten übermäßig erschweren, auch nicht dadurch, dass er dem Endnutzer Wahlmöglichkeiten in einer nicht neutralen Weise anbietet oder die Autonomie, Entscheidungsfreiheit oder freie Auswahl von Endnutzern oder gewerblichen Nutzern durch die Struktur, Gestaltung, Funktion oder Art der Bedienung einer Benutzerschnittstelle oder eines Teils davon untergräbt.</absatz>
+        <absatz zahl="(7)">Umgeht der Torwächter eine der Verpflichtungen aus Artikel <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> in einer in den Absätzen 4, 5 und 6 des vorliegenden Artikels beschriebenen Weise oder versucht er, sie derart zu umgehen, so kann die Kommission ein Verfahren nach Artikel <verweis norm="Art. 20">20</verweis> einleiten und einen Durchführungsrechtsakt nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 2 erlassen, um die Maßnahmen festzulegen, die der Torwächter zu ergreifen hat.</absatz>
+        <absatz zahl="(8)">Absatz 7 des vorliegenden Artikels lässt die Befugnisse der Kommission nach den Artikeln <verweis norm="Art. 29">29</verweis>, <verweis norm="Art. 30">30</verweis> und <verweis norm="Art. 31">31</verweis> unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Verpflichtung zur Unterrichtung über Zusammenschlüsse</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Der Torwächter unterrichtet die Kommission über jeden geplanten Zusammenschluss im Sinne des Artikels <verweis norm="Art. 3">3</verweis> der Verordnung (EG) Nr. 139/2004, wenn die sich zusammenschließenden Unternehmen oder das Zielunternehmen zentrale Plattformdienste bereitstellen oder sonstige Dienste im digitalen Sektor erbringen oder die Erhebung von Daten ermöglichen; dies gilt unabhängig davon, ob der Zusammenschluss nach jener Verordnung bei der Kommission oder nach den nationalen Fusionskontrollvorschriften bei einer zuständigen nationalen Wettbewerbsbehörde anmeldepflichtig ist.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Torwächter unterrichtet die Kommission vor Vollzug des Zusammenschlusses und nach Vertragsabschluss, Veröffentlichung des Übernahmeangebots oder Erwerb einer die Kontrolle begründenden Beteiligung über den Zusammenschluss.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die vom Torwächter bereitgestellten Informationen nach Absatz 1 umfassen mindestens eine Beschreibung der an dem Zusammenschluss beteiligten Unternehmen, ihre unionsweiten und weltweiten Jahresumsätze, ihre Tätigkeitsbereiche, einschließlich der unmittelbar mit dem Zusammenschluss in Verbindung stehenden Tätigkeiten, und der Transaktionswert des Vertrags oder einen entsprechenden Schätzwert sowie eine zusammenfassende Beschreibung des Zusammenschlusses, einschließlich seiner Art und der ihm zugrunde liegenden Beweggründe und einer Aufstellung der von dem Zusammenschluss betroffenen Mitgliedstaaten.</unterabsatz>
+          <unterabsatz zahl="[2]">Die vom Torwächter bereitgestellten Informationen umfassen auch den unionsweiten Jahresumsatz, die Zahl der jährlich aktiven gewerblichen Nutzer und die Zahl der monatlich aktiven Endnutzer jedes betreffenden zentralen Plattformdienstes.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Erreichen infolge eines Zusammenschlusses nach Absatz 1 des vorliegenden Artikels weitere zentrale Plattformdienste für sich genommen die in Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstabe b genannten Schwellenwerte, so teilt der betreffende Torwächter dies der Kommission innerhalb von zwei Monaten nach Vollzug des Zusammenschlusses mit und übermittelt ihr die in Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 genannten Angaben.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die Kommission unterrichtet die zuständigen Behörden der Mitgliedstaaten über alle nach Absatz 1 erhaltenen Informationen und veröffentlicht jährlich die Liste der Übernahmen, über die sie von Torwächtern gemäß dem genannten Absatz unterrichtet wurde.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission trägt den berechtigten Interessen der Unternehmen an der Wahrung ihrer Geschäftsgeheimnisse Rechnung.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die zuständigen Behörden der Mitgliedstaaten können die nach Absatz 1 des vorliegenden Artikels erhaltenen Informationen verwenden, um die Kommission gemäß Artikel <verweis norm="Art. 22">22</verweis> der Verordnung (EG) Nr. 139/2004 um Prüfung des Zusammenschlusses zu ersuchen.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Prüfungspflicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Torwächter legt der Kommission innerhalb von sechs Monaten nach seiner Benennung gemäß Artikel <verweis norm="Art. 3">3</verweis> eine von unabhängiger Stelle geprüfte Beschreibung aller Techniken zum Verbraucher-Profiling vor, die er für einzelne oder alle seiner im Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführten zentralen Plattformdienste verwendet.</satz>
+          <satz zahl="2">Die Kommission übermittelt diese geprüfte Beschreibung dem Europäischen Datenschutzausschuss.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission kann einen Durchführungsrechtsakt nach Artikel <verweis norm="Art. 46">46</verweis> Absatz 1 Buchstabe g erlassen, um die Methodik und das Verfahren für die Prüfung auszugestalten.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Torwächter veröffentlicht eine Übersicht über die geprüfte Beschreibung nach Absatz 1. Dabei ist der Torwächter berechtigt, der Notwendigkeit der Wahrung seiner Geschäftsgeheimnisse Rechnung zu tragen.</satz>
+          <satz zahl="2">Der Torwächter aktualisiert die Beschreibung und die Übersicht mindestens einmal jährlich.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Marktuntersuchung</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Einleitung einer Marktuntersuchung</titel>
+      <text>
+        <absatz zahl="(1)">Beabsichtigt die Kommission, eine Marktuntersuchung im Hinblick auf den möglichen Erlass von Beschlüssen nach Artikel <verweis norm="Art. 17">17</verweis>, <verweis norm="Art. 18">18</verweis> oder <verweis norm="Art. 19">19</verweis> einzuleiten, so erlässt sie einen Beschluss zur Einleitung einer Marktuntersuchung.</absatz>
+        <absatz zahl="(2)">Ungeachtet des Absatzes 1 kann die Kommission ihre Untersuchungsbefugnisse nach dieser Verordnung ausüben, bevor sie eine Marktuntersuchung gemäß dem genannten Absatz einleitet.</absatz>
+        <absatz zahl="(3)">In dem in Absatz 1 genannten Beschluss wird Folgendes festgelegt:
+          <litera buchstabe="a)">der Tag der Einleitung der Marktuntersuchung;</litera>
+          <litera buchstabe="b)">der Gegenstand der Marktuntersuchung;</litera>
+          <litera buchstabe="c)">der Zweck der Marktuntersuchung.</litera>
+        </absatz>
+        <absatz zahl="(4)">Die Kommission kann eine von ihr abgeschlossene Marktuntersuchung wieder aufnehmen, wenn
+          <litera buchstabe="a)">sich der Sachverhalt, auf den sich ein nach Artikel <verweis norm="Art. 17">17</verweis>, <verweis norm="Art. 18">18</verweis> oder <verweis norm="Art. 19">19</verweis> erlassener Beschluss stützte, in einem wesentlichen Punkt geändert hat, oder</litera>
+          <litera buchstabe="b)">der nach Artikel <verweis norm="Art. 17">17</verweis>, <verweis norm="Art. 18">18</verweis> oder <verweis norm="Art. 19">19</verweis> erlassene Beschluss auf unvollständigen, unrichtigen oder irreführenden Angaben beruhte.</litera>
+        </absatz>
+        <absatz zahl="(5)">Die Kommission kann eine oder mehrere zuständige nationale Behörden um Hilfe bei ihrer Marktuntersuchung ersuchen.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Marktuntersuchung zur Benennung von Torwächtern</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission kann eine Marktuntersuchung durchführen, um zu prüfen, ob ein Unternehmen, das zentrale Plattformdienste bereitstellt, nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 8 als Torwächter zu benennen ist, oder um die zentralen Plattformdienste zu ermitteln, die in dem Benennungsbeschluss nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufzuführen sind.</satz>
+          <satz zahl="2">Die Kommission bemüht sich, ihre Marktuntersuchung innerhalb von zwölf Monaten nach dem in Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 Buchstabe a genannten Zeitpunkt abzuschließen.</satz>
+          <satz zahl="3">Zum Abschluss ihrer Marktuntersuchung erlässt die Kommission einen Durchführungsrechtsakt, in dem ihre Entscheidung dargelegt wird.</satz>
+          <satz zahl="4">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im Zuge einer Marktuntersuchung nach Absatz 1 dieses Artikels bemüht sich die Kommission, dem betreffenden Unternehmen, das zentrale Plattformdienste bereitstellt, innerhalb von sechs Monaten nach dem in Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 Buchstabe a genannten Zeitpunkt ihre vorläufige Beurteilung mitzuteilen.</satz>
+          <satz zahl="2">In der vorläufigen Beurteilung erläutert die Kommission, ob sie der vorläufigen Auffassung ist, dass es angezeigt ist, dieses Unternehmen als Torwächter im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Absatz 8 zu benennen und die relevanten zentralen Plattformdienste in der Liste nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 zu führen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Wenn das Unternehmen, das zentrale Plattformdienste bereitstellt, die in Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 genannten Schwellenwerte erreicht, aber hinreichend substanziierte Argumente nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 5 vorgebracht hat, die die Vermutung nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 eindeutig entkräften, bemüht sich die Kommission, die Marktuntersuchung innerhalb von fünf Monaten nach dem in Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 Buchstabe a genannten Zeitpunkt zum Abschluss zu bringen.</unterabsatz>
+          <unterabsatz zahl="[2]">In diesem Fall bemüht sich die Kommission, dem betreffenden Unternehmen innerhalb von drei Monaten nach dem in Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 Buchstabe a genannten Zeitpunkt ihre vorläufige Beurteilung nach Absatz 2 des vorliegenden Artikels mitzuteilen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Benennt die Kommission nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 8 ein Unternehmen, das zentrale Plattformdienste bereitstellt, als Torwächter, das hinsichtlich seiner Tätigkeiten noch keine gefestigte und dauerhafte Position innehat, bei dem aber absehbar ist, dass es eine solche Position in naher Zukunft erlangen wird, so kann sie lediglich eine oder mehrere der Verpflichtungen des Artikels <verweis norm="Art. 5">5</verweis> Absätze 3 bis 6 und des Artikels <verweis norm="Art. 6">6</verweis> Absätze 4, 7, 9, 10 und 13, die im Benennungsbeschluss aufgeführt werden, für diesen Torwächter für anwendbar erklären.</satz>
+          <satz zahl="2">Die Kommission erklärt nur diejenigen Verpflichtungen für anwendbar, die angemessen und erforderlich sind, um zu verhindern, dass der betreffende Torwächter auf unfaire Weise hinsichtlich seiner Tätigkeiten eine gefestigte und dauerhafte Position erlangt.</satz>
+          <satz zahl="3">Die Kommission überprüft solche Benennungen im Einklang mit dem in Artikel <verweis norm="Art. 4">4</verweis> dargelegten Verfahren.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Marktuntersuchung bei systematischer Nichteinhaltung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission kann eine Marktuntersuchung durchführen, um zu prüfen, ob ein Torwächter seine Verpflichtungen systematisch nicht einhält.</satz>
+          <satz zahl="2">Die Kommission schließt diese Marktuntersuchung innerhalb von zwölf Monaten nach dem in Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 Buchstabe a genannten Zeitpunkt ab.</satz>
+          <satz zahl="3">Ergibt die Marktuntersuchung, dass ein Torwächter eine oder mehrere der in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> festgelegten Verpflichtungen systematisch nicht einhält und seine Torwächter-Position im Hinblick auf die in Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 genannten Anforderungen beibehalten, gestärkt oder ausgeweitet hat, so kann die Kommission Durchführungsrechtsakte erlassen, mit denen verhaltensbezogenen oder strukturellen Abhilfemaßnahmen gegen den Torwächter verhängt werden, die angemessen und erforderlich sind, um die wirksame Einhaltung der Vorgaben dieser Verordnung zu gewährleisten.</satz>
+          <satz zahl="4">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die nach Absatz 1 dieses Artikels verhängte Abhilfemaßnahme kann, insofern sie angemessen und erforderlich ist, zur Aufrechterhaltung oder Wiederherstellung der durch die systematische Nichteinhaltung beeinträchtigten Fairness und Bestreitbarkeit das für einen begrenzten Zeitraum geltende Verbot für den Torwächter beinhalten, einen Zusammenschluss im Sinne des Artikels <verweis norm="Art. 3">3</verweis> der Verordnung (EG) Nr. 139/2004 bezüglich der zentralen Plattformdienste oder der anderen im digitalen Sektor erbrachten oder die Datenerhebung ermöglichenden Dienste einzugehen, die durch die systematische Nichteinhaltung betroffen sind.</absatz>
+        <absatz zahl="(3)">Es ist davon auszugehen, dass ein Torwächter Verpflichtungen des Artikels <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> systematisch nicht einhält, wenn die Kommission in einem Zeitraum von acht Jahren vor Erlass des Beschlusses zur Einleitung einer Marktuntersuchung im Hinblick auf den möglichen Erlass eines Beschlusses nach diesem Artikel mindestens drei Nichteinhaltungsbeschlüsse nach Artikel <verweis norm="Art. 29">29</verweis> gegen den Torwächter bezüglich eines seiner zentralen Plattformdienste erlassen hat.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission teilt dem betreffenden Torwächter ihre vorläufige Beurteilung innerhalb von sechs Monaten nach dem in Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 Buchstabe a genannten Zeitpunkt mit.</satz>
+          <satz zahl="2">In ihrer vorläufigen Beurteilung erläutert die Kommission, ob sie die vorläufige Auffassung vertritt, dass die Voraussetzungen des Absatzes 1 dieses Artikels erfüllt sind, und welche Abhilfemaßnahme(n) sie vorläufig für erforderlich und angemessen erachtet.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Damit interessierte Dritte wirksam Stellung nehmen können, veröffentlicht die Kommission zeitgleich mit der Mitteilung ihrer vorläufigen Beurteilung an den Torwächter nach Absatz 4 oder so bald wie möglich danach eine nichtvertrauliche Zusammenfassung des Falls und der Abhilfemaßnahmen, deren Verhängung sie in Erwägung zieht.</satz>
+          <satz zahl="2">Die Kommission legt einen angemessenen Zeitraum fest, in dem diese Stellungnahmen abzugeben sind.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Beabsichtigt die Kommission, einen Beschluss nach Absatz 1 dieses Artikels zu erlassen, indem sie die vom Torwächter nach Artikel <verweis norm="Art. 25">25</verweis> angebotenen Verpflichtungszusagen für bindend erklärt, so veröffentlicht sie eine nichtvertrauliche Zusammenfassung des Falls und der wichtigsten Inhalte der Verpflichtungszusagen.</satz>
+          <satz zahl="2">Interessierte Dritte können ihre Stellungnahmen innerhalb eines von der Kommission festzulegenden angemessenen Zeitraums abgeben.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Während der Marktuntersuchung kann die Kommission deren Dauer jederzeit verlängern, wenn dies aus objektiven Gründen gerechtfertigt und angemessen ist.</satz>
+          <satz zahl="2">Die Verlängerung kann sich auf die Frist beziehen, innerhalb deren die Kommission ihre vorläufige Beurteilung mitteilen muss, oder auf die Frist für den Erlass des abschließenden Beschlusses.</satz>
+          <satz zahl="3">Verlängerungen im Sinne dieses Absatzes dürfen zusammengenommen die Dauer von sechs Monaten nicht übersteigen.</satz>
+        </absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Kommission überprüft regelmäßig die nach den Absätzen 1 und 2 dieses Artikels verhängten Abhilfemaßnahmen, um sicherzustellen, dass der Torwächter seinen Verpflichtungen nach den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> tatsächlich nachkommt.</satz>
+          <satz zahl="2">Die Kommission ist berechtigt, diese Abhilfemaßnahmen zu ändern, wenn sie nach einer neuen Marktuntersuchung feststellt, dass sie nicht wirksam sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Marktuntersuchung in Bezug auf neue Dienste und neue Praktiken</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission kann eine Marktuntersuchung durchführen, um zu prüfen, ob ein oder mehrere Dienste des digitalen Sektors in die Liste der zentralen Plattformdienste nach Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 aufgenommen werden sollten, oder um Praktiken aufzudecken, die die Bestreitbarkeit zentraler Plattformdienste beschränken oder unfair sind, und denen durch diese Verordnung nicht wirksam begegnet wird.</satz>
+          <satz zahl="2">In ihrer Bewertung berücksichtigt die Kommission alle einschlägigen Ergebnisse der Verfahren nach den Artikeln <verweis gesetz="AEUV" normgeber="eu" norm="Art. 101">101</verweis> und <verweis gesetz="AEUV" normgeber="eu" norm="Art. 102">102</verweis> AEUV in Bezug auf digitale Märkte sowie alle sonstigen relevanten Entwicklungen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission kann bei der Durchführung einer Marktuntersuchung nach Absatz 1 Dritte konsultieren, unter anderem gewerbliche Nutzer und Endnutzer von Diensten des digitalen Sektors, die Gegenstand der Untersuchung sind, sowie gewerbliche Nutzer und Endnutzer, die Praktiken unterliegen, die Gegenstand der Untersuchung sind.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Kommission veröffentlicht ihre Beurteilung innerhalb von 18 Monaten nach dem in Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 Buchstabe a genannten Zeitpunkt in einem Bericht.</unterabsatz>
+          <unterabsatz zahl="[2]">Dieser Bericht wird gegebenenfalls dem Europäischen Parlament und dem Rat zusammen mit Folgendem übermittelt:
+            <litera buchstabe="a)">einem Gesetzgebungsvorschlag zur Änderung dieser Verordnung, um zusätzliche Dienste des digitalen Sektors in die Liste der zentralen Plattformdienste nach Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 oder neue Verpflichtungen in Kapitel III aufzunehmen, oder</litera>
+            <litera buchstabe="b)">einem Entwurf eines delegierten Rechtsakts zur Ergänzung dieser Verordnung in Bezug auf die in den Artikeln <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> festgelegten Verpflichtungen, oder einem Entwurf eines delegierten Rechtsakts zur Änderung oder Ergänzung dieser Verordnung in Bezug auf die in Artikel <verweis norm="Art. 7">7</verweis> festgelegten Verpflichtungen, wie in Artikel <verweis norm="Art. 12">12</verweis> vorgesehen.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Gegebenenfalls kann in dem unter Unterabsatz 2 Buchstabe a genannten Gesetzgebungsvorschlag zur Änderung dieser Verordnung auch vorgeschlagen werden, bestehende Dienste aus der Liste der zentralen Plattformdienste nach Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 zu streichen oder bestehende Verpflichtungen aus Artikel <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> zu streichen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Untersuchungs-, Durchsetzungs- und Überwachungsbefugnisse</titel>
+    </gliederung>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Einleitung eines Verfahrens</titel>
+      <text>
+        <absatz zahl="(1)">Beabsichtigt die Kommission, ein Verfahren im Hinblick auf den möglichen Erlass von Beschlüssen nach Artikel <verweis norm="Art. 8">8</verweis>, <verweis norm="Art. 29">29</verweis> oder <verweis norm="Art. 30">30</verweis> einzuleiten, so erlässt sie einen Beschluss zur Einleitung eines Verfahrens.</absatz>
+        <absatz zahl="(2)">Ungeachtet des Absatzes 1 kann die Kommission ihre Untersuchungsbefugnisse nach dieser Verordnung ausüben, bevor sie ein Verfahren gemäß dem genannten Absatz einleitet.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Auskunftsverlangen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission kann zur Erfüllung ihrer Aufgaben nach dieser Verordnung Unternehmen und Unternehmensvereinigungen durch einfaches Auskunftsverlangen oder im Wege eines Beschlusses auffordern, alle erforderlichen Auskünfte zu erteilen.</satz>
+          <satz zahl="2">Die Kommission kann durch einfaches Auskunftsverlangen oder im Wege eines Beschlusses auch Zugang zu allen Daten und Algorithmen von Unternehmen und Informationen über Tests verlangen sowie diesbezügliche Erläuterungen anfordern.</satz>
+        </absatz>
+        <absatz zahl="(2)">Bei der Übermittlung eines einfachen Auskunftsverlangens an ein Unternehmen oder eine Unternehmensvereinigung gibt die Kommission die Rechtsgrundlage und den Zweck des Auskunftsverlangens an, führt auf, welche Auskünfte erforderlich sind, legt die Frist für die Übermittlung der Auskünfte fest und weist auf die in Artikel <verweis norm="Art. 30">30</verweis> vorgesehenen Geldbußen hin, die für den Fall der Erteilung unvollständiger, unrichtiger oder irreführender Auskünfte oder Erläuterungen gelten.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wenn die Kommission Unternehmen und Unternehmensvereinigungen im Wege eines Beschlusses zur Erteilung von Auskünften verpflichtet, gibt sie die Rechtsgrundlage und den Zweck des Auskunftsverlangens an, führt auf, welche Auskünfte erforderlich sind, und legt die Frist für die Übermittlung der Auskünfte fest.</satz>
+          <satz zahl="2">Verpflichtet sie Unternehmen dazu, Zugang zu allen Daten, Algorithmen und Informationen über Tests zu gewähren, so gibt sie den Zweck des Verlangens an und legt die Frist für die Gewährung des Zugangs fest.</satz>
+          <satz zahl="3">Ferner weist sie auf die in Artikel <verweis norm="Art. 30">30</verweis> vorgesehenen Geldbußen sowie auf die in Artikel <verweis norm="Art. 31">31</verweis> vorgesehenen Zwangsgelder hin oder erlegt letztere auf.</satz>
+          <satz zahl="4">Außerdem weist sie auf das Recht hin, den Beschluss vom Gerichtshof überprüfen zu lassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Unternehmen oder Unternehmensvereinigungen oder ihre Vertreter erteilen die verlangten Auskünfte im Namen des betreffenden Unternehmens oder der betreffenden Unternehmensvereinigung.</satz>
+          <satz zahl="2">Ordnungsgemäß bevollmächtigte Rechtsanwälte können die Auskünfte im Namen ihrer Mandanten erteilen.</satz>
+          <satz zahl="3">Letztere bleiben in vollem Umfang dafür verantwortlich, dass die erteilten Auskünfte vollständig, sachlich richtig und nicht irreführend sind.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die zuständigen Behörden der Mitgliedstaaten erteilen der Kommission auf Verlangen alle ihnen vorliegenden Auskünfte, die sie für die Erfüllung der ihr mit dieser Verordnung übertragenen Aufgaben benötigt.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Befugnis zur Befragung und zur Aufnahme von Aussagen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission kann zur Erfüllung ihrer Aufgaben nach dieser Verordnung jede natürliche oder juristische Person befragen, die in die Befragung zum Zweck der Einholung von Informationen, die mit dem Gegenstand einer Untersuchung im Zusammenhang stehen, einwilligt.</satz>
+          <satz zahl="2">Die Kommission ist berechtigt, diese Befragungen mit beliebigen technischen Mitteln aufzuzeichnen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird eine Befragung gemäß Absatz 1 dieses Artikels in den Räumlichkeiten eines Unternehmens durchgeführt, so unterrichtet die Kommission die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde des Mitgliedstaats, in dessen Hoheitsgebiet die Befragung stattfindet.</satz>
+          <satz zahl="2">Auf Verlangen dieser Behörde können deren Bedienstete die Bediensteten der Kommission und die anderen von der Kommission ermächtigten Begleitpersonen bei der Durchführung der Befragung unterstützen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Befugnis zur Durchführung von Nachprüfungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission kann zur Erfüllung ihrer Aufgaben nach dieser Verordnung alle erforderlichen Nachprüfungen bezüglich Unternehmen oder Unternehmensvereinigungen durchführen.</absatz>
+        <absatz zahl="(2)">Die mit den Nachprüfungen beauftragten Bediensteten der Kommission und die anderen von ihr ermächtigten Begleitpersonen sind befugt,
+          <litera buchstabe="a)">alle Räumlichkeiten, Grundstücke und Transportmittel der Unternehmen und Unternehmensvereinigungen zu betreten,</litera>
+          <litera buchstabe="b)">die Bücher und sonstigen Geschäftsunterlagen, unabhängig davon, in welcher Form sie vorliegen, zu prüfen,</litera>
+          <litera buchstabe="c)">Kopien oder Auszüge gleich in welcher Form aus diesen Büchern und Geschäftsunterlagen anzufertigen oder zu verlangen,</litera>
+          <litera buchstabe="d)">von dem Unternehmen oder der Unternehmensvereinigung Erläuterungen zu der Organisation, der Funktionsweise, dem IT-System, den Algorithmen, der Datenverwaltung und dem Geschäftsgebaren sowie einen entsprechenden Zugang zu verlangen sowie die abgegebenen Erläuterungen mit beliebigen technischen Mitteln aufzuzeichnen oder zu dokumentieren,</litera>
+          <litera buchstabe="e)">betriebliche Räumlichkeiten und Bücher oder Unterlagen jeder Art für die Dauer der Nachprüfung in dem hierfür erforderlichen Ausmaß zu versiegeln,</litera>
+          <litera buchstabe="f)">von allen Vertretern oder Beschäftigten des Unternehmens oder der Unternehmensvereinigung Erläuterungen zu Fakten oder Unterlagen zu verlangen, die mit Gegenstand und Zweck der Nachprüfung in Zusammenhang stehen, und ihre Antworten mit beliebigen technischen Mitteln zu Protokoll zu nehmen.</litera>
+        </absatz>
+        <absatz zahl="(3)">Zur Durchführung von Nachprüfungen kann die Kommission die Unterstützung von nach Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 benannten Prüfern oder Sachverständigen anfordern sowie die Unterstützung der für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständigen nationalen Behörde des Mitgliedstaats, in dessen Hoheitsgebiet die Nachprüfung durchgeführt werden soll.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Bei Nachprüfungen können die Kommission und die von ihr benannten Prüfer oder Sachverständigen und die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde des Mitgliedstaats, in dessen Hoheitsgebiet die Nachprüfung durchgeführt werden soll, von dem Unternehmen oder der Unternehmensvereinigung Erläuterungen zur Organisation, der Funktionsweise, dem IT-System, den Algorithmen, der Datenverwaltung und dem Geschäftsgebaren sowie einen entsprechenden Zugang verlangen.</satz>
+          <satz zahl="2">Die Kommission und die von ihr benannten Prüfer oder Sachverständigen und die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde des Mitgliedstaats, in dessen Hoheitsgebiet die Nachprüfung durchgeführt werden soll, können alle Vertreter oder Beschäftigten des Unternehmens befragen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die mit Nachprüfungen beauftragten Bediensteten der Kommission und die anderen von ihr ermächtigten Begleitpersonen üben ihre Befugnisse unter Vorlage eines schriftlichen Auftrags aus, in dem der Gegenstand und der Zweck der Nachprüfung bezeichnet sind und auf die in Artikel <verweis norm="Art. 30">30</verweis> vorgesehenen Geldbußen für den Fall hingewiesen wird, dass die angeforderten Bücher oder sonstigen Geschäftsunterlagen nicht vollständig vorgelegt werden oder die Antworten auf die nach den Absätzen 2 und 4 des vorliegenden Artikels gestellten Fragen unrichtig oder irreführend sind.</satz>
+          <satz zahl="2">Die Kommission unterrichtet die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde des Mitgliedstaats, in dessen Hoheitsgebiet die Nachprüfung durchgeführt werden soll, über die Nachprüfung rechtzeitig vor deren Beginn.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Unternehmen oder Unternehmensvereinigungen sind verpflichtet, Nachprüfungen zu dulden, die durch einen Beschluss der Kommission angeordnet wurden.</satz>
+          <satz zahl="2">In diesem Beschluss werden Gegenstand und Zweck der Nachprüfung genannt, das Datum des Beginns der Nachprüfung festgelegt und auf die in den Artikeln <verweis norm="Art. 30">30</verweis> bzw. <verweis norm="Art. 31">31</verweis> vorgesehenen Geldbußen und Zwangsgelder sowie auf das Recht hingewiesen, diesen Beschluss vom Gerichtshof überprüfen zu lassen.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Bedienstete der für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständigen nationalen Behörde des Mitgliedstaats, in dessen Hoheitsgebiet die Nachprüfung durchgeführt werden soll, sowie die von dieser Behörde ermächtigten oder benannten Personen unterstützen auf Ersuchen dieser Behörde oder der Kommission die Bediensteten und die anderen von der Kommission ermächtigten Begleitpersonen aktiv.</satz>
+          <satz zahl="2">Sie verfügen hierzu über die in den Absätzen 2 und 4 des vorliegenden Artikels genannten Befugnisse.</satz>
+        </absatz>
+        <absatz zahl="(8)">Stellen die beauftragten Bediensteten der Kommission und die anderen von ihr ermächtigten Begleitpersonen fest, dass sich ein Unternehmen oder eine Unternehmensvereinigung einer nach Maßgabe dieses Artikels angeordneten Nachprüfung widersetzt, so gewährt der betreffende Mitgliedstaat die erforderliche Unterstützung, gegebenenfalls unter Einsatz von Polizeikräften oder einer entsprechenden vollziehenden Behörde, damit die Bediensteten der Kommission ihren Nachprüfungsauftrag erfüllen können.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Setzt die Amtshilfe nach Absatz 8 dieses Artikels nach nationalen Vorschriften eine gerichtliche Genehmigung voraus, so ist diese von der Kommission oder der für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständigen nationalen Behörde des Mitgliedstaats oder von von diesen Behörden dazu ermächtigen Bediensteten zu beantragen.</satz>
+          <satz zahl="2">Die Genehmigung kann auch vorsorglich beantragt werden.</satz>
+        </absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Wird die in Absatz 9 dieses Artikels genannte Genehmigung beantragt, so überprüft das nationale Gericht, ob der Beschluss der Kommission echt ist und die beantragten Zwangsmaßnahmen weder willkürlich noch, gemessen am Gegenstand der Nachprüfung, unverhältnismäßig sind.</satz>
+          <satz zahl="2">Bei der Prüfung der Verhältnismäßigkeit der Zwangsmaßnahmen kann das nationale Gericht die Kommission direkt oder über die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde des Mitgliedstaats, um ausführliche Erläuterungen ersuchen, insbesondere zu den Gründen, aus denen die Kommission eine Zuwiderhandlung gegen diese Verordnung vermutet, sowie zur Schwere des mutmaßlichen Verstoßes und zur Art der Beteiligung des betreffenden Unternehmens.</satz>
+          <satz zahl="3">Das nationale Gericht darf jedoch weder die Notwendigkeit der Nachprüfung in Frage stellen noch Auskünfte aus den Akten der Kommission verlangen.</satz>
+          <satz zahl="4">Die Prüfung der Rechtmäßigkeit des Kommissionsbeschlusses ist dem Gerichtshof vorbehalten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Einstweilige Maßnahmen</titel>
+      <text>
+        <satz zahl="1">Die Kommission kann in dringenden Fällen, wenn die Gefahr eines schweren und nicht wiedergutzumachenden Schadens für gewerbliche Nutzer oder Endnutzer von Torwächtern besteht, auf der Grundlage einer prima facie festgestellten Zuwiderhandlung gegen Artikel <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> einen Durchführungsrechtsakt zur Anordnung einstweiliger Maßnahmen gegen einen Torwächter erlassen.</satz>
+        <satz zahl="2">Dieser Durchführungsrechtsakt wird ausschließlich im Rahmen eines Verfahrens erlassen, das im Hinblick auf den möglichen Erlass eines Nichteinhaltungsbeschlusses nach Artikel <verweis norm="Art. 29">29</verweis> Absatz 1 eingeleitet wurde.</satz>
+        <satz zahl="3">Er hat nur eine befristete Geltungsdauer und kann verlängert werden, soweit dies erforderlich und angemessen ist.</satz>
+        <satz zahl="4">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</satz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Verpflichtungszusagen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bietet der betreffende Torwächter während eines Verfahrens nach Artikel <verweis norm="Art. 18">18</verweis> Verpflichtungszusagen in Bezug auf die betreffenden zentralen Plattformdienste an, um die Einhaltung der in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> festgelegten Verpflichtungen zu gewährleisten, so kann die Kommission einen Durchführungsrechtsakt erlassen, mit dem diese Verpflichtungszusagen für den Torwächter für bindend erklärt werden, und feststellen, dass für ein Tätigwerden der Kommission kein Anlass mehr besteht.</satz>
+          <satz zahl="2">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission kann das Verfahren auf Antrag oder von Amts wegen per Beschluss wieder aufnehmen, wenn
+          <litera buchstabe="a)">sich der Sachverhalt, auf den sich der Beschluss stützte, in einem wesentlichen Punkt geändert hat,</litera>
+          <litera buchstabe="b)">der betreffende Torwächter seine Verpflichtungszusagen nicht einhält,</litera>
+          <litera buchstabe="c)">der Beschluss auf unvollständigen, unrichtigen oder irreführenden Angaben der beteiligten Unternehmen beruhte, oder</litera>
+          <litera buchstabe="d)">die Verpflichtungszusagen sich nicht als wirksam erweisen.</litera>
+        </absatz>
+        <absatz zahl="(3)">Ist die Kommission der Auffassung, dass die von dem betreffenden Torwächter angebotenen Verpflichtungszusagen nicht geeignet sind, die wirksame Einhaltung der in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> festgelegten Verpflichtungen sicherzustellen, so erläutert sie in dem Beschluss, mit dem das Verfahren abgeschlossen wird, weshalb sie die Verpflichtungszusagen nicht für bindend erklärt.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Überwachung von Verpflichtungen und Maßnahmen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission ergreift die erforderlichen Maßnahmen, um die wirksame Umsetzung und Einhaltung der in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> genannten Verpflichtungen und der nach den Artikeln <verweis norm="Art. 8">8</verweis>, <verweis norm="Art. 18">18</verweis>, <verweis norm="Art. 24">24</verweis>, <verweis norm="Art. 25">25</verweis> und <verweis norm="Art. 29">29</verweis> erlassenen Beschlüsse zu überwachen.</satz>
+          <satz zahl="2">Zu diesen Maßnahmen kann insbesondere gehören, dass dem Torwächter die Verpflichtung auferlegt wird, alle Dokumente aufzubewahren, die für die Bewertung der Umsetzung und Einhaltung dieser Verpflichtungen und Beschlüsse als relevant erachtet werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Maßnahmen nach Absatz 1 können die Benennung unabhängiger externer Sachverständiger und Prüfer sowie die Benennung von Bediensteten der zuständigen nationalen Behörden der Mitgliedstaaten umfassen, die die Kommission bei der Überwachung der Verpflichtungen und Maßnahmen unterstützen und ihr mit spezifischem Fachwissen oder Kenntnissen zur Seite stehen.</absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Informationen von Dritten</titel>
+      <text>
+        <absatz zahl="(1)">Dritte – einschließlich gewerbliche Nutzer, Wettbewerber oder Endnutzer der in dem Benennungsbeschluss gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 9 aufgeführten zentralen Plattformdienste sowie ihre Vertreter – können die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde des Mitgliedstaats oder direkt die Kommission über Praktiken oder Verhaltensweisen von Torwächtern informieren, die in den Anwendungsbereich dieser Verordnung fallen.</absatz>
+        <absatz zahl="(2)">Die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde des Mitgliedstaats und die Kommission können nach freiem Ermessen über geeignete Maßnahmen entscheiden und sind in keiner Weise verpflichtet, Folgemaßnahmen zu den erhaltenen Informationen zu ergreifen.</absatz>
+        <absatz zahl="(3)">Kommt die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde des Mitgliedstaats auf der Grundlage der nach Absatz 1 des vorliegenden Artikels erhaltenen Informationen zu dem Schluss, dass möglicherweise eine Nichteinhaltung dieser Verordnung vorliegt, so übermittelt sie diese Informationen der Kommission.</absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Compliance-Funktion</titel>
+      <text>
+        <absatz zahl="(1)">Torwächter führen eine Compliance-Funktion ein, die unabhängig von den operativen Funktionen des Torwächters ist und aus einem oder mehreren Compliance-Beauftragten besteht, einschließlich des Leiters der Compliance-Funktion.</absatz>
+        <absatz zahl="(2)">Der Torwächter stellt sicher, dass die in Absatz 1 genannte Compliance-Funktion über ausreichend Befugnisse, Status und Ressourcen sowie über Zugang zum Leitungsorgan des Torwächters verfügt, um die Einhaltung dieser Verordnung durch den Torwächter zu überwachen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Das Leitungsorgan des Torwächters stellt sicher, dass die nach Absatz 1 benannten Compliance-Beauftragten über die zur Erfüllung der in Absatz 5 genannten Aufgaben erforderlichen beruflichen Qualifikationen, Kenntnisse, Erfahrungen und Fähigkeiten verfügen.</unterabsatz>
+          <unterabsatz zahl="[2]">Das Leitungsorgan des Torwächters stellt ferner sicher, dass es sich beim Leiter der Compliance-Funktion um eine unabhängige Führungskraft handelt, die eigens für die Compliance-Funktion zuständig ist.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Der Leiter der Compliance-Funktion untersteht direkt dem Leitungsorgan des Torwächters und kann Bedenken äußern und dieses Organ warnen, falls die Gefahr einer Nichteinhaltung dieser Verordnung besteht, unbeschadet der Zuständigkeiten des Leitungsorgans in seinen Aufsichts- und Leitungsfunktionen.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Leiter der Compliance-Funktion darf nicht ohne vorherige Zustimmung des Leitungsorgans des Torwächters abgelöst werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die vom Torwächter gemäß Absatz 1 ernannten Compliance-Beauftragten haben folgende Aufgaben:
+          <litera buchstabe="a)">Organisation, Überwachung und Beaufsichtigung der Maßnahmen und Tätigkeiten des Torwächters, mit denen die Einhaltung dieser Verordnung sichergestellt werden soll;</litera>
+          <litera buchstabe="b)">Information und Beratung des Managements und der Mitarbeiter des Torwächters über die einschlägigen Verpflichtungen aus dieser Verordnung;</litera>
+          <litera buchstabe="c)">gegebenenfalls Überwachung der Einhaltung der gemäß Artikel <verweis norm="Art. 25">25</verweis> für bindend erklärten Verpflichtungszusagen, unbeschadet der Möglichkeit der Kommission, gemäß Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 unabhängige externe Sachverständige zu benennen;</litera>
+          <litera buchstabe="d)">Zusammenarbeit mit der Kommission für die Zwecke dieser Verordnung.</litera>
+        </absatz>
+        <absatz zahl="(6)">Die Torwächter teilen der Kommission den Namen und die Kontaktdaten des Leiters der Compliance-Funktion mit.</absatz>
+        <absatz zahl="(7)">Das Leitungsorgan des Torwächters übernimmt die Festlegung, Beaufsichtigung und Haftung der bzw. für die Umsetzung der Unternehmensführungsregelungen des Torwächters, die für die Unabhängigkeit der Compliance-Funktion sorgen, einschließlich der Kompetenzaufteilung in der Organisation des Torwächters und der Vermeidung von Interessenkonflikten.</absatz>
+        <absatz zahl="(8)">Das Leitungsorgan billigt und überprüft regelmäßig, mindestens jedoch einmal jährlich, die Strategien und Maßnahmen für das Angehen, das Management und die Überwachung der Einhaltung dieser Verordnung.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Das Leitungsorgan widmet dem Management und der Überwachung der Einhaltung dieser Verordnung ausreichend Zeit.</satz>
+          <satz zahl="2">Es beteiligt sich aktiv an den Entscheidungen im Zusammenhang mit dem Management und der Durchsetzung dieser Verordnung und sorgt dafür, dass angemessene Ressourcen dafür zugewiesen werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Nichteinhaltung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Kommission erlässt einen Durchführungsrechtsakt, in dem ihre Feststellung der Nichteinhaltung dargelegt wird (im Folgenden „Nichteinhaltungsbeschluss“), wenn sie feststellt, dass ein Torwächter
+            <litera buchstabe="a)">eine der in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> genannten Verpflichtungen nicht erfüllt,</litera>
+            <litera buchstabe="b)">den von der Kommission durch einen nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 2 erlassenen Beschluss festgelegten Maßnahmen nicht nachkommt,</litera>
+            <litera buchstabe="c)">nach Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 verhängten Abhilfemaßnahmen nicht nachkommt,</litera>
+            <litera buchstabe="d)">nach Artikel <verweis norm="Art. 24">24</verweis> angeordneten einstweiligen Maßnahmen nicht nachkommt, oder</litera>
+            <litera buchstabe="e)">Verpflichtungszusagen, die nach Artikel <verweis norm="Art. 25">25</verweis> für bindend erklärt wurden, nicht einhält.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission bemüht sich, ihren Nichteinhaltungsbeschluss innerhalb von zwölf Monaten nach Einleitung des Verfahrens gemäß Artikel <verweis norm="Art. 20">20</verweis> zu erlassen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Vor Erlass des Nichteinhaltungsbeschlusses teilt die Kommission dem betreffenden Torwächter ihre vorläufige Beurteilung mit.</satz>
+          <satz zahl="2">In dieser vorläufigen Beurteilung erläutert die Kommission, welche Maßnahmen sie zu ergreifen beabsichtigt bzw. der Torwächter ergreifen sollte, um der vorläufigen Beurteilung wirksam Rechnung zu tragen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Kommission kann Dritte konsultieren, wenn sie beabsichtigt, einen Nichteinhaltungsbeschluss zu erlassen.</absatz>
+        <absatz zahl="(5)">In dem Nichteinhaltungsbeschluss fordert die Kommission den Torwächter auf, die Nichteinhaltung innerhalb einer angemessenen Frist abzustellen und zu erläutern, wie er diesem Beschluss nachzukommen gedenkt.</absatz>
+        <absatz zahl="(6)">Der Torwächter übermittelt der Kommission eine Beschreibung der Maßnahmen, die er ergriffen hat, um die Einhaltung des Nichteinhaltungsbeschlusses sicherzustellen.</absatz>
+        <absatz zahl="(7)">Entscheidet die Kommission, keinen Nichteinhaltungsbeschluss zu erlassen, so schließt sie das Verfahren im Wege eines Beschlusses ab.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Geldbußen</titel>
+      <text>
+        <absatz zahl="(1)">In ihrem Nichteinhaltungsbeschluss kann die Kommission gegen den betreffenden Torwächter Geldbußen bis zu einem Höchstbetrag von 10 % seines im vorausgegangenen Geschäftsjahr weltweit erzielten Gesamtumsatzes verhängen, wenn sie feststellt, dass der Torwächter vorsätzlich oder fahrlässig
+          <litera buchstabe="a)">eine der in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> genannten Verpflichtungen nicht erfüllt,</litera>
+          <litera buchstabe="b)">den von der Kommission durch einen nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 2 erlassenen Beschluss festgelegten Maßnahmen nicht nachkommt,</litera>
+          <litera buchstabe="c)">nach Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 verhängten Abhilfemaßnahmen nicht nachkommt,</litera>
+          <litera buchstabe="d)">nach Artikel <verweis norm="Art. 24">24</verweis> angeordneten einstweiligen Maßnahmen nicht nachkommt, oder</litera>
+          <litera buchstabe="e)">Verpflichtungszusagen, die nach Artikel <verweis norm="Art. 25">25</verweis> für bindend erklärt wurden, nicht einhält.</litera>
+        </absatz>
+        <absatz zahl="(2)">Ungeachtet des Absatzes 1 dieses Artikels kann die Kommission im Nichteinhaltungsbeschluss gegen einen Torwächter Geldbußen in Höhe von bis zu 20 % seines im vorausgegangenen Geschäftsjahr weltweit erzielten Gesamtumsatzes verhängen, wenn sie feststellt, dass der Torwächter eine identische oder ähnliche Zuwiderhandlung gegen eine in Artikel <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> festgelegte Verpflichtung in Bezug auf denselben zentralen Plattformdienst begangen hat wie eine bereits im Wege eines in den vorangegangenen acht Jahren erlassenen Nichteinhaltungsbeschlusses festgestellte von ihm begangene Zuwiderhandlung.</absatz>
+        <absatz zahl="(3)">Die Kommission kann einen Beschluss erlassen, mit dem gegen Unternehmen, einschließlich gegebenenfalls Torwächter, und Unternehmensvereinigungen Geldbußen bis zu einem Höchstbetrag von 1 % ihres im vorausgegangenen Geschäftsjahr weltweit erzielten Gesamtumsatzes verhängt werden, wenn sie vorsätzlich oder fahrlässig
+          <litera buchstabe="a)">die für die Beurteilung ihrer Benennung als Torwächter nach Artikel <verweis norm="Art. 3">3</verweis> erforderlichen Auskünfte nicht innerhalb der gesetzten Frist erteilen oder unrichtige, unvollständige oder irreführende Angaben machen,</litera>
+          <litera buchstabe="b)">der Verpflichtung zur Mitteilung an die Kommission gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 3 nicht nachkommen,</litera>
+          <litera buchstabe="c)">die nach Artikel <verweis norm="Art. 14">14</verweis> erforderlichen Auskünfte nicht erteilen oder unrichtige, unvollständige oder irreführende Angaben machen,</litera>
+          <litera buchstabe="d)">die nach Artikel <verweis norm="Art. 15">15</verweis> erforderliche Beschreibung nicht übermitteln oder unrichtige, unvollständige oder irreführende Angaben machen,</litera>
+          <litera buchstabe="e)">als Antwort auf einen Antrag nach Artikel <verweis norm="Art. 21">21</verweis> Absatz 3 den verlangten Zugang zu Daten, Algorithmen und Informationen über Tests nicht erteilen,</litera>
+          <litera buchstabe="f)">die nach Artikel <verweis norm="Art. 21">21</verweis> Absatz 3 verlangten Angaben nicht innerhalb der gesetzten Frist erteilen oder unrichtige, unvollständige oder irreführende Angaben und Erläuterungen machen, die nach Artikel <verweis norm="Art. 21">21</verweis> verlangt wurden oder im Rahmen einer Befragung nach Artikel <verweis norm="Art. 22">22</verweis> gegeben wurden;</litera>
+          <litera buchstabe="g)">unrichtige, unvollständige oder irreführende Angaben eines Vertreters oder Beschäftigten des Unternehmens nicht innerhalb der von der Kommission gesetzten Frist berichtigen oder in Bezug auf Sachverhalte, die mit dem Gegenstand und dem Zweck einer Nachprüfung nach Artikel <verweis norm="Art. 23">23</verweis> im Zusammenhang stehen, keine vollständigen Auskünfte erteilen oder die Erteilung vollständiger Auskünfte verweigern,</litera>
+          <litera buchstabe="h)">eine Nachprüfung nach Artikel <verweis norm="Art. 23">23</verweis> nicht dulden,</litera>
+          <litera buchstabe="i)">die von der Kommission gemäß Artikel <verweis norm="Art. 26">26</verweis> verhängten Verpflichtungen nicht einhalten,</litera>
+          <litera buchstabe="j)">eine Compliance-Funktion gemäß Artikel <verweis norm="Art. 28">28</verweis> nicht einführen, oder</litera>
+          <litera buchstabe="k)">die Bedingungen für die Einsicht in die Akten der Kommission gemäß Artikel <verweis norm="Art. 34">34</verweis> Absatz 4 nicht erfüllen.</litera>
+        </absatz>
+        <absatz zahl="(4)">Bei der Festsetzung der Höhe einer Geldbuße berücksichtigt die Kommission die Schwere, die Dauer und eine etwaige Wiederholung der Zuwiderhandlung sowie bei nach Absatz 3 verhängten Geldbußen die im Verfahren verursachte Verzögerung.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Wird gegen eine Unternehmensvereinigung eine Geldbuße unter Berücksichtigung des weltweit erzielten Umsatzes ihrer Mitglieder verhängt und ist diese Unternehmensvereinigung selbst nicht zahlungsfähig, so ist sie verpflichtet, von ihren Mitgliedern Beiträge zur Deckung des Betrags dieser Geldbuße zu fordern.</unterabsatz>
+          <unterabsatz zahl="[2]">Werden diese Beiträge innerhalb einer von der Kommission gesetzten Frist nicht geleistet, so kann die Kommission die Zahlung der Geldbuße unmittelbar von jedem Unternehmen verlangen, dessen Vertreter Mitglieder in den betreffenden Entscheidungsgremien dieser Unternehmensvereinigung waren.</unterabsatz>
+          <unterabsatz zahl="[3]">Nachdem die Kommission die Zahlung nach Unterabsatz 2 verlangt hat, kann sie die Zahlung des Restbetrags von jedem Mitglied der Unternehmensvereinigung verlangen, soweit dies für die vollständige Zahlung der Geldbuße erforderlich ist.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Kommission darf jedoch Zahlungen nach Unterabsatz 2 oder 3 nicht von Unternehmen verlangen, die nachweisen, dass sie den Beschluss der Unternehmensvereinigung, mit dem gegen diese Verordnung verstoßen wurde, nicht umgesetzt haben und entweder von dessen Existenz keine Kenntnis hatten oder sich aktiv davon distanziert haben, noch ehe die Kommission das Verfahren nach Artikel <verweis norm="Art. 20">20</verweis> eingeleitet hat.</unterabsatz>
+          <unterabsatz zahl="[5]">Die finanzielle Haftung eines Unternehmens für die Zahlung der Geldbuße darf 20 % seines im vorausgegangenen Geschäftsjahr weltweit erzielten Gesamtumsatzes nicht übersteigen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Zwangsgelder</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission kann einen Beschluss erlassen, mit dem gegen Unternehmen, einschließlich gegebenenfalls Torwächter, und Unternehmensvereinigungen tägliche Zwangsgelder bis zu einem Höchstbetrag von 5 % des im vorausgegangenen Geschäftsjahr weltweit erzielten durchschnittlichen Tagesumsatzes, berechnet ab dem im Beschluss genannten Tag, verhängt werden, um sie dazu zu zwingen,
+          <litera buchstabe="a)">den von der Kommission durch einen nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 2 erlassenen Beschluss festgelegten Maßnahmen nachzukommen,</litera>
+          <litera buchstabe="b)">einem Beschluss nach Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 nachzukommen,</litera>
+          <litera buchstabe="c)">in Beantwortung eines im Wege eines Beschlusses nach Artikel <verweis norm="Art. 21">21</verweis> ergangenen Auskunftsverlangens innerhalb der gesetzten Frist richtige und vollständige Auskünfte zu erteilen,</litera>
+          <litera buchstabe="d)">im den Zugang zu Daten, Algorithmen und Informationen über Tests als Antwort auf einen Antrag nach Artikel <verweis norm="Art. 21">21</verweis> Absatz 3 zu gewährleisten und diesbezügliche Erläuterungen zu geben, wie in einem Beschlusses nach Artikel <verweis norm="Art. 21">21</verweis> verlangt,</litera>
+          <litera buchstabe="e)">eine Nachprüfung zu dulden, die mit einem Beschluss nach Artikel <verweis norm="Art. 23">23</verweis> angeordnet wurde,</litera>
+          <litera buchstabe="f)">einem nach Artikel <verweis norm="Art. 24">24</verweis> erlassenen Beschluss zur Anordnung einstweiliger Maßnahmen nachzukommen,</litera>
+          <litera buchstabe="g)">per Beschluss nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 für bindend erklärte Verpflichtungszusagen einzuhalten, oder</litera>
+          <litera buchstabe="h)">einem Beschluss nach Artikel <verweis norm="Art. 29">29</verweis> Absatz 1 nachzukommen.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Sind die Unternehmen oder Unternehmensvereinigungen der Verpflichtung nachgekommen, die mit dem Zwangsgeld durchgesetzt werden sollte, so kann die Kommission einen Durchführungsrechtsakt erlassen, mit dem die endgültige Höhe des Zwangsgelds auf einen niedrigeren Betrag festgesetzt wird als den, der sich aus dem ursprünglichen Beschluss ergeben würde.</satz>
+          <satz zahl="2">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <titel>Verjährungsfrist für die Verhängung von Sanktionen</titel>
+      <text>
+        <absatz zahl="(1)">Für die der Kommission mit den Artikeln <verweis norm="Art. 30">30</verweis> und <verweis norm="Art. 31">31</verweis> übertragenen Befugnisse gilt eine Verjährungsfrist von fünf Jahren.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Frist läuft ab dem Tag, an dem die Zuwiderhandlung begangen worden ist.</satz>
+          <satz zahl="2">Im Fall andauernder oder wiederholter Zuwiderhandlungen läuft die Frist jedoch erst ab dem Tag, an dem die Zuwiderhandlung beendet wird.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Jede Handlung der Kommission zum Zwecke einer Marktuntersuchung oder Verfolgung einer Zuwiderhandlung unterbricht die Verjährungsfrist für die Verhängung von Geldbußen oder Zwangsgeldern.</satz>
+          <satz zahl="2">Die Unterbrechung tritt mit dem Tag ein, an dem die Handlung mindestens einem an der Zuwiderhandlung beteiligten Unternehmen oder einer beteiligten Unternehmensvereinigung bekannt gegeben wird.</satz>
+          <satz zahl="3">Die Verjährung wird unter anderem unterbrochen durch
+            <litera buchstabe="a)">Auskunftsverlangen der Kommission,</litera>
+            <litera buchstabe="b)">schriftliche Nachprüfungsaufträge, die die Kommission ihren Bediensteten erteilt hat,</litera>
+            <litera buchstabe="c)">die Einleitung eines Verfahrens nach Artikel <verweis norm="Art. 20">20</verweis> durch die Kommission.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Nach jeder Unterbrechung beginnt die Frist von Neuem.</satz>
+          <satz zahl="2">Die Verjährung tritt jedoch spätestens mit dem Tag ein, an dem die doppelte Verjährungsfrist verstrichen ist, ohne dass die Kommission eine Geldbuße oder ein Zwangsgeld verhängt hat.</satz>
+          <satz zahl="3">Diese Frist verlängert sich um den Zeitraum, in dem die Verjährung nach Absatz 5 ruht.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Verjährungsfrist für die Verhängung von Geldbußen oder Zwangsgeldern ruht, solange zu dem Beschluss der Kommission ein Verfahren vor dem Gerichtshof anhängig ist.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <titel>Verjährungsfrist für die Durchsetzung von Sanktionen</titel>
+      <text>
+        <absatz zahl="(1)">Für die Befugnis der Kommission zur Durchsetzung von nach Artikel <verweis norm="Art. 30">30</verweis> oder Artikel <verweis norm="Art. 31">31</verweis> erlassenen Beschlüssen gilt eine Verjährungsfrist von fünf Jahren.</absatz>
+        <absatz zahl="(2)">Die Frist läuft ab dem Tag, an dem der Beschluss rechtskräftig wird.</absatz>
+        <absatz zahl="(3)">Die Verjährungsfrist für die Durchsetzung von Sanktionen wird unterbrochen durch
+          <litera buchstabe="a)">die Bekanntgabe eines Beschlusses, durch den der ursprüngliche Betrag der Geldbuße oder des Zwangsgelds geändert oder ein Antrag auf eine solche Änderung abgelehnt wird, oder</litera>
+          <litera buchstabe="b)">jede auf zwangsweise Beitreibung der Geldbuße oder des Zwangsgelds gerichtete Maßnahme der Kommission oder eines Mitgliedstaats, der auf Ersuchen der Kommission handelt.</litera>
+        </absatz>
+        <absatz zahl="(4)">Nach jeder Unterbrechung beginnt die Frist von Neuem.</absatz>
+        <absatz zahl="(5)">Die Verjährungsfrist für die Durchsetzung von Sanktionen ruht, solange
+          <litera buchstabe="a)">eine Zahlungsfrist bewilligt ist oder</litera>
+          <litera buchstabe="b)">die Zwangsvollstreckung durch eine Entscheidung des Gerichtshofs oder eine Entscheidung eines nationalen Gerichts ausgesetzt ist.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>Artikel 34</bezeichnung>
+      <titel>Anspruch auf rechtliches Gehör und Recht auf Akteneinsicht</titel>
+      <text>
+        <absatz zahl="(1)">Vor Erlass eines Beschlusses nach Artikel <verweis norm="Art. 8">8</verweis>, Artikel <verweis norm="Art. 9">9</verweis> Absatz 1, Artikel <verweis norm="Art. 10">10</verweis> Absatz 1, den Artikeln <verweis norm="Art. 17">17</verweis>, <verweis norm="Art. 18">18</verweis>, <verweis norm="Art. 24">24</verweis>, <verweis norm="Art. 25">25</verweis>, <verweis norm="Art. 29">29</verweis>, <verweis norm="Art. 30">30</verweis> oder Artikel <verweis norm="Art. 31">31</verweis> Absatz 2 gibt die Kommission dem Torwächter oder dem betreffenden Unternehmen bzw. der betreffenden Unternehmensvereinigung Gelegenheit, sich zu Folgendem zu äußern:
+          <litera buchstabe="a)">der vorläufigen Beurteilung der Kommission, einschließlich der Beschwerdepunkte, und</litera>
+          <litera buchstabe="b)">den Maßnahmen, die die Kommission in Anbetracht der vorläufigen Beurteilung nach Buchstabe a dieses Absatzes zu treffen beabsichtigt.</litera>
+        </absatz>
+        <absatz zahl="(2)">Der Torwächter, das Unternehmen oder die Unternehmensvereinigung kann der Kommission seine bzw. ihre Stellungnahme zu der vorläufigen Beurteilung der Kommission innerhalb einer von der Kommission in ihrer vorläufigen Beurteilung festgesetzten Frist, die mindestens 14 Tage betragen muss, übermitteln.</absatz>
+        <absatz zahl="(3)">Die Kommission stützt ihre Beschlüsse nur auf vorläufige Beurteilungen, einschließlich der Beschwerdepunkte, zu denen sich der Torwächter, das Unternehmen bzw. die Unternehmensvereinigung äußern konnte.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Verteidigungsrechte des Torwächters, des Unternehmens oder der Unternehmensvereinigung müssen während des Verfahrens in vollem Umfang gewahrt werden.</satz>
+          <satz zahl="2">Der Torwächter, das Unternehmen oder die Unternehmensvereinigung hat vorbehaltlich des berechtigten Interesses von Unternehmen an der Wahrung ihrer Geschäftsgeheimnisse das Recht auf Einsicht in die Akte der Kommission im Rahmen der Offenlegungsbedingungen.</satz>
+          <satz zahl="3">Im Falle von Meinungsverschiedenheiten zwischen den Parteien kann die Kommission Beschlüsse erlassen, in denen diese Offenlegungsbedingungen festgelegt werden.</satz>
+          <satz zahl="4">Von der Einsicht in die Akte der Kommission ausgenommen sind vertrauliche Informationen sowie interne Schriftstücke der Kommission und der zuständigen Behörden der Mitgliedstaaten.</satz>
+          <satz zahl="5">Insbesondere die Korrespondenz zwischen der Kommission und den zuständigen Behörden der Mitgliedstaaten ist von der Akteneinsicht ausgenommen.</satz>
+          <satz zahl="6">Dieser Absatz steht der Offenlegung und Nutzung der für den Nachweis einer Zuwiderhandlung notwendigen Informationen durch die Kommission in keiner Weise entgegen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>Artikel 35</bezeichnung>
+      <titel>Jährliche Berichterstattung</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission übermittelt dem Europäischen Parlament und dem Rat einen jährlichen Bericht über die Umsetzung dieser Verordnung und die Fortschritte bei der Erreichung ihrer Ziele.</absatz>
+        <absatz zahl="(2)">Der in Absatz 1 genannte Bericht enthält Folgendes:
+          <litera buchstabe="a)">eine Zusammenfassung der Tätigkeiten der Kommission, einschließlich etwaiger angenommener Maßnahmen oder Beschlüsse und laufender Marktuntersuchungen im Zusammenhang mit dieser Verordnung;</litera>
+          <litera buchstabe="b)">die Ergebnisse aus der Überwachung der Umsetzung der Verpflichtungen nach dieser Verordnung durch die Torwächter;</litera>
+          <litera buchstabe="c)">eine Bewertung der in Artikel <verweis norm="Art. 15">15</verweis> genannten geprüften Beschreibung;</litera>
+          <litera buchstabe="d)">eine Übersicht über die Zusammenarbeit zwischen der Kommission und den nationalen Behörden im Zusammenhang mit dieser Verordnung;</litera>
+          <litera buchstabe="e)">eine Übersicht über die Tätigkeiten und Aufgaben der hochrangigen Gruppe digitaler Regulierungsbehörden, einschließlich der Art und Weise, wie ihre Empfehlungen bezüglich der Durchsetzung dieser Verordnung umzusetzen sind.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission veröffentlicht den Bericht auf ihrer Internetseite.</absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>Artikel 36</bezeichnung>
+      <titel>Berufsgeheimnis</titel>
+      <text>
+        <absatz zahl="(1)">Die nach dieser Verordnung erhobenen Informationen werden für die Zwecke dieser Verordnung verwendet.</absatz>
+        <absatz zahl="(2)">Die gemäß Artikel <verweis norm="Art. 14">14</verweis> erhobenen Informationen werden für die Zwecke dieser Verordnung, der Verordnung (EG) Nr. 139/2004 und der nationalen Fusionskontrollvorschriften verwendet.</absatz>
+        <absatz zahl="(3)">Die gemäß Artikel <verweis norm="Art. 15">15</verweis> erhobenen Informationen werden für die Zwecke dieser Verordnung und der Verordnung (EU) 2016/679 verwendet.</absatz>
+        <absatz zahl="(4)">Unbeschadet des Austauschs und der Verwendung der Informationen, die für die in den Artikeln <verweis norm="Art. 38">38</verweis>, <verweis norm="Art. 39">39</verweis>, <verweis norm="Art. 41">41</verweis> und <verweis norm="Art. 43">43</verweis> genannten Zwecke bereitgestellt werden, dürfen die Kommission, die zuständigen Behörden der Mitgliedstaaten und ihre Beamten, Bediensteten und andere unter ihrer Aufsicht tätige Personen sowie sonstige beteiligte natürliche oder juristische Personen einschließlich der nach Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 benannten Prüfer und Sachverständigen keine Informationen preisgeben, die sie im Rahmen der Anwendung dieser Verordnung erlangt oder ausgetauscht haben und die ihrem Wesen nach unter das Berufsgeheimnis fallen.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>Artikel 37</bezeichnung>
+      <titel>Zusammenarbeit mit nationalen Behörden</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission und die Mitgliedstaaten arbeiten eng zusammen und koordinieren ihre Durchsetzungsmaßnahmen, um eine kohärente, wirksame und komplementäre Durchsetzung von Rechtsinstrumenten, die auf Torwächter im Sinne dieser Verordnung angewendet werden, zu gewährleisten.</absatz>
+        <absatz zahl="(2)">Die Kommission kann soweit erforderlich nationale Behörden zu allen Angelegenheiten im Zusammenhang mit der Anwendung dieser Verordnung konsultieren.</absatz>
+      </text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>Artikel 38</bezeichnung>
+      <titel>Zusammenarbeit und Koordinierung mit für die Durchsetzung von Wettbewerbsvorschriften zuständigen nationalen Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission und die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständigen nationalen Behörden der Mitgliedstaaten arbeiten zusammen und unterrichten einander über das Europäische Wettbewerbsnetz (ECN) über ihre jeweiligen Durchsetzungsmaßnahmen.</satz>
+          <satz zahl="2">Sie sind befugt, einander alle Informationen über tatsächliche oder rechtliche Umstände, einschließlich vertraulicher Informationen, mitzuteilen.</satz>
+          <satz zahl="3">Ist die zuständige Behörde nicht Mitglied des ECN, so trifft die Kommission die erforderlichen Vorkehrungen für die Zusammenarbeit und den Informationsaustausch in Fällen im Zusammenhang mit der Durchsetzung dieser Verordnung und der Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Fälle durch diese Behörden.</satz>
+          <satz zahl="4">Die Kommission kann diese Vorkehrungen in einem Durchführungsrechtsakt gemäß Artikel <verweis norm="Art. 46">46</verweis> Absatz 1 Buchstabe l festlegen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Beabsichtigt eine für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde eines Mitgliedstaats eine Untersuchung von Torwächtern auf der Grundlage der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten nationalen Rechtsvorschriften einzuleiten, so unterrichtet sie die Kommission vor oder unmittelbar nach dem Beginn einer solchen Maßnahme schriftlich über die erste förmliche Untersuchungsmaßnahme.</satz>
+          <satz zahl="2">Diese Informationen können auch den für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständigen nationalen Behörden der anderen Mitgliedstaaten zur Verfügung gestellt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Beabsichtigt eine für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde eines Mitgliedstaats, Torwächtern Verpflichtungen aufzuerlegen, die sich auf die in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten nationalen Rechtsvorschriften stützen, so teilt sie der Kommission den Entwurf der Maßnahme spätestens 30 Tage vor deren Erlass unter Angabe der Gründe für die Maßnahme mit.</satz>
+          <satz zahl="2">Im Falle einstweiliger Maßnahmen teilt die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde eines Mitgliedstaats der Kommission einen Entwurf der beabsichtigten Maßnahmen so bald wie möglich und spätestens unmittelbar nach dem Erlass dieser Maßnahmen mit.</satz>
+          <satz zahl="3">Diese Informationen können auch den für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständigen nationalen Behörden der anderen Mitgliedstaaten zur Verfügung gestellt werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die in den Absätzen 2 und 3 vorgesehenen Informationsmechanismen gelten nicht für beabsichtigte Beschlüsse gemäß den nationalen Fusionskontrollvorschriften.</absatz>
+        <absatz zahl="(5)">Die gemäß den Absätzen 1 bis 3 dieses Artikels ausgetauschten Informationen dürfen ausschließlich für die Zwecke der Koordinierung der Durchsetzung dieser Verordnung und der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften ausgetauscht und verwendet werden.</absatz>
+        <absatz zahl="(6)">Die Kommission kann die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständigen nationalen Behörden der Mitgliedstaaten ersuchen, ihre Marktuntersuchungen gemäß dieser Verordnung zu unterstützen.</absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Eine für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständige nationale Behörde eines Mitgliedstaats kann bei einer möglichen Nichteinhaltung der Artikel <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> dieser Verordnung von Amts wegen eine Untersuchung in ihrem Hoheitsgebiet durchführen, wenn sie nach nationalem Recht hierfür zuständig ist und entsprechende Untersuchungsbefugnisse besitzt.</satz>
+            <satz zahl="2">Bevor sie eine erste förmliche Untersuchungsmaßnahme ergreift, unterrichtet sie die Kommission schriftlich.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Einleitung eines Verfahrens durch die Kommission nach Artikel <verweis norm="Art. 20">20</verweis> entbindet die für die Durchsetzung der in Artikel <verweis norm="Art. 1">1</verweis> Absatz 6 genannten Vorschriften zuständigen nationalen Behörden der Mitgliedstaaten von der Möglichkeit, eine solche Untersuchung durchzuführen, oder beendet eine solche Untersuchung, wenn sie bereits läuft.</satz>
+            <satz zahl="2">Diese Behörden erstatten der Kommission Bericht über die Ergebnisse dieser Untersuchung, um die Kommission in ihrer Rolle als alleinige Durchsetzungsbehörde dieser Verordnung zu unterstützen.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>Artikel 39</bezeichnung>
+      <titel>Zusammenarbeit mit nationalen Gerichten</titel>
+      <text>
+        <absatz zahl="(1)">Im Rahmen von Verfahren zur Anwendung dieser Verordnung können die nationalen Gerichte die Kommission um die Übermittlung von Informationen, die sich in ihrem Besitz befinden, oder um Stellungnahmen zu Fragen im Zusammenhang mit der Anwendung dieser Verordnung bitten.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten übermitteln der Kommission eine Kopie jedes schriftlichen Urteils eines nationalen Gerichtes betreffend die Anwendung dieser Verordnung.</satz>
+          <satz zahl="2">Die betreffende Kopie wird unverzüglich übermittelt, nachdem das vollständige schriftliche Urteil den Parteien zugestellt wurde.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wenn die kohärente Anwendung dieser Verordnung dies erfordert, kann die Kommission von Amts wegen den nationalen Gerichten eine schriftliche Stellungnahme übermitteln.</satz>
+          <satz zahl="2">Sie kann mit Erlaubnis des betreffenden Gerichts auch mündlich Stellung nehmen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Kommission kann ausschließlich für die Ausarbeitung ihrer Stellungnahmen das betreffende nationale Gericht ersuchen, ihr alle zur Beurteilung des Falls notwendigen Schriftstücke zu übermitteln oder für deren Übermittlung zu sorgen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die nationalen Gerichte erlassen keine Entscheidungen, die einem von der Kommission nach dieser Verordnung erlassenen Beschluss zuwiderlaufen.</satz>
+          <satz zahl="2">Sie vermeiden es auch, Entscheidungen zu erlassen, die einer Entscheidung zuwiderlaufen, die die Kommission in einem von ihr nach dieser Verordnung eingeleiteten Verfahren zu erlassen beabsichtigt.</satz>
+          <satz zahl="3">Zu diesem Zweck kann das nationale Gericht prüfen, ob es notwendig ist, das vor ihm anhängige Verfahren auszusetzen.</satz>
+          <satz zahl="4">Dies berührt nicht die Möglichkeit nationaler Gerichte, gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 267">267</verweis> AEUV um eine Vorabentscheidung zu ersuchen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>Artikel 40</bezeichnung>
+      <titel>Hochrangige Gruppe</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission richtet eine hochrangige Gruppe für das Gesetz über digitale Märkte (im Folgenden „hochrangige Gruppe“) ein.</absatz>
+        <absatz zahl="(2)">Die hochrangige Gruppe setzt sich aus den folgenden europäischen Gremien und Netzwerken zusammen:
+          <litera buchstabe="a)">Gremium europäischer Regulierungsstellen für elektronische Kommunikation;</litera>
+          <litera buchstabe="b)">Europäischer Datenschutzbeauftragter und Europäischer Datenschutzausschuss;</litera>
+          <litera buchstabe="c)">Europäisches Wettbewerbsnetz;</litera>
+          <litera buchstabe="d)">Netzwerk für die Zusammenarbeit im Verbraucherschutz;</litera>
+          <litera buchstabe="e)">Gruppe europäischer Regulierungsstellen für audiovisuelle Mediendienste.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die in Absatz 2 genannten europäischen Gremien und Netzwerke verfügen jeweils über die gleiche Zahl von Vertretern in der hochrangigen Gruppe.</satz>
+          <satz zahl="2">Die Gesamtzahl der Mitglieder der hochrangigen Gruppe darf 30 nicht überschreiten.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission stellt Sekretariatsdienste für die hochrangige Gruppe bereit, um ihre Arbeit zu erleichtern.</satz>
+          <satz zahl="2">Die Kommission führt den Vorsitz der hochrangigen Gruppe und nimmt an ihren Sitzungen teil.</satz>
+          <satz zahl="3">Die hochrangige Gruppe tagt mindestens einmal pro Kalenderjahr auf Ersuchen der Kommission.</satz>
+          <satz zahl="4">Die Kommission beruft ferner eine Sitzung der Gruppe ein, wenn dies von einer Mehrheit der Mitglieder der Gruppe beantragt wird, um eine spezifische Frage zu erörtern.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die hochrangige Gruppe kann der Kommission Beratung und Fachwissen in den Bereichen, die in die Zuständigkeit ihrer Mitglieder fallen, bereitstellen; dazu gehören unter anderem:
+          <litera buchstabe="a)">Beratung und Empfehlungen innerhalb ihres Fachbereichs, die für alle allgemeinen Fragen im Zusammenhang mit der Anwendung oder Durchsetzung dieser Verordnung von Belang sind; oder</litera>
+          <litera buchstabe="b)">Beratung und Fachwissen zur Förderung eines einheitlichen Regulierungsansatzes in Bezug auf verschiedene Regulierungsinstrumente.</litera>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die hochrangige Gruppe kann insbesondere die bestehenden und potenziellen Wechselwirkungen zwischen dieser Verordnung und den sektorspezifischen Vorschriften, die von den nationalen Behörden, aus denen die in Absatz 2 genannten europäischen Gremien und Netzwerke zusammengesetzt sind, angewandt werden, ermitteln und beurteilen und der Kommission einen jährlichen Bericht vorlegen, in dem diese Beurteilung dargelegt wird und potenzielle regulierungsübergreifende Fragen ermittelt werden.</satz>
+          <satz zahl="2">Diesem Bericht können Empfehlungen beigefügt werden, die auf einheitliche fachübergreifende Ansätze und Synergien zwischen der Anwendung dieser Verordnung und anderer sektorspezifischer Vorschriften abzielen.</satz>
+          <satz zahl="3">Der Bericht wird dem Europäischen Parlament und dem Rat übermittelt.</satz>
+        </absatz>
+        <absatz zahl="(7)">Im Kontext von Marktuntersuchungen in Bezug auf neue Dienste und neue Praktiken kann die hochrangige Gruppe der Kommission Fachwissen zur Notwendigkeit der Änderung, Ergänzung oder Streichung von Bestimmungen dieser Verordnung bereitstellen, damit sichergestellt wird, dass die digitalen Märkte in der gesamten Union bestreitbar und fair sind.</absatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>Artikel 41</bezeichnung>
+      <titel>Ersuchen um Einleitung einer Marktuntersuchung</titel>
+      <text>
+        <absatz zahl="(1)">Drei oder mehr Mitgliedstaaten können die Kommission ersuchen, eine Marktuntersuchung nach Artikel <verweis norm="Art. 17">17</verweis> einzuleiten, weil ihres Erachtens hinreichende Gründe dafür sprechen, dass ein Unternehmen als Torwächter benannt werden sollte.</absatz>
+        <absatz zahl="(2)">Ein oder mehrere Mitgliedstaaten können die Kommission ersuchen, eine Marktuntersuchung nach Artikel <verweis norm="Art. 18">18</verweis> einzuleiten, weil ihres Erachtens hinreichende Gründe dafür sprechen, dass ein Torwächter eine oder mehrere der in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> festgelegten Verpflichtungen systematisch nicht einhält und seine Torwächter-Position im Hinblick auf die in Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 genannten Anforderungen beibehalten, gestärkt oder ausgeweitet hat.</absatz>
+        <absatz zahl="(3)">Drei oder mehr Mitgliedstaaten können die Kommission ersuchen, eine Marktuntersuchung nach Artikel <verweis norm="Art. 19">19</verweis> durchzuführen, weil ihres Erachtens hinreichende Gründe dafür sprechen, dass
+          <litera buchstabe="a)">ein oder mehrere Dienste des digitalen Sektors in die Liste der zentralen Plattformdienste nach Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 aufgenommen werden sollten oder</litera>
+          <litera buchstabe="b)">eine oder mehrere Praktiken nicht wirksam durch diese Verordnung angegangen werden und die Bestreitbarkeit zentraler Plattformdienste beschränken oder unfair sein könnten.</litera>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Mitgliedstaaten legen Belege zur Untermauerung ihres Ersuchens nach den Absätzen 1, 2 und 3 vor.</satz>
+          <satz zahl="2">Bei Ersuchen nach Absatz 3 können diese Belege Informationen über neu eingeführte Angebote von Produkten, Diensten, Software oder Merkmalen umfassen, die Bedenken hinsichtlich der Bestreitbarkeit oder Fairness aufwerfen, unabhängig davon, ob sie im Zusammenhang mit bestehenden zentralen Plattformdiensten oder auf andere Weise umgesetzt werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Innerhalb von vier Monaten nach Erhalt eines Ersuchens gemäß diesem Artikel prüft die Kommission, ob hinreichende Gründe dafür sprechen, eine Marktuntersuchung nach den Absätzen 1, 2 oder 3 einzuleiten.</satz>
+          <satz zahl="2">Die Kommission veröffentlicht die Ergebnisse ihrer Bewertung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>Artikel 42</bezeichnung>
+      <titel>Verbandsklagen</titel>
+      <text>Richtlinie (EU) 2020/1828 findet Anwendung auf Verbandsklagen gegen Zuwiderhandlungen durch Torwächter gegen Bestimmungen dieser Verordnung, die die Kollektivinteressen der Verbraucher beeinträchtigen oder zu beeinträchtigen drohen.</text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>Artikel 43</bezeichnung>
+      <titel>Meldung von Verstößen und Schutz von Hinweisgebern</titel>
+      <text>Für die Meldung von Verstößen gegen diese Verordnung und den Schutz von Personen, die solche Verstöße melden, gilt die Richtlinie (EU) 2019/1937.</text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="44">
+      <bezeichnung>Artikel 44</bezeichnung>
+      <titel>Veröffentlichung von Beschlüssen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission veröffentlicht die Beschlüsse, die sie nach Artikel <verweis norm="Art. 3">3</verweis>, Artikel <verweis norm="Art. 4">4</verweis>, Artikel <verweis norm="Art. 8">8</verweis> Absatz 2, Artikel <verweis norm="Art. 9">9</verweis>, Artikel <verweis norm="Art. 10">10</verweis>, Artikel <verweis norm="Art. 16">16</verweis> bis <verweis norm="Art. 20">20</verweis>, Artikel <verweis norm="Art. 24">24</verweis>, Artikel <verweis norm="Art. 25">25</verweis> Absatz 1, Artikel <verweis norm="Art. 29">29</verweis>, Artikel <verweis norm="Art. 30">30</verweis> und Artikel <verweis norm="Art. 31">31</verweis> erlässt.</satz>
+          <satz zahl="2">In dieser Veröffentlichung sind die Namen der beteiligten Unternehmen und der wesentliche Inhalt des Beschlusses, einschließlich der gegebenenfalls verhängten Sanktionen, anzugeben.</satz>
+        </absatz>
+        <absatz zahl="(2)">Bei der Veröffentlichung ist dem berechtigten Interesse der Torwächter oder Dritter am Schutz ihrer vertraulichen Informationen Rechnung zu tragen.</absatz>
+      </text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>Artikel 45</bezeichnung>
+      <titel>Ermessensnachprüfung durch den Gerichtshof</titel>
+      <text>
+        <satz zahl="1">Nach Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 261">261</verweis> AEUV hat der Gerichtshof die Befugnis zu unbeschränkter Ermessensnachprüfung von Beschlüssen, mit denen die Kommission Geldbußen oder Zwangsgelder verhängt hat.</satz>
+        <satz zahl="2">Er kann die verhängten Geldbußen oder Zwangsgelder aufheben, herabsetzen oder erhöhen.</satz>
+      </text>
+    </norm>
+    <norm id="46">
+      <bezeichnung>Artikel 46</bezeichnung>
+      <titel>Durchführungsvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission kann Durchführungsrechtsakte zur Festlegung detaillierter Regelungen für die Anwendung von Folgendem erlassen:
+          <litera buchstabe="a)">Form, Inhalt und sonstigen Einzelheiten der nach Artikel <verweis norm="Art. 3">3</verweis> zu übermittelnden Mitteilungen und Schriftsätze;</litera>
+          <litera buchstabe="b)">Form, Inhalt und sonstigen Einzelheiten der technischen Maßnahmen, die von den Torwächtern durchzuführen sind, um die Einhaltung der Vorgaben des Artikels <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> oder <verweis norm="Art. 7">7</verweis> zu gewährleisten;</litera>
+          <litera buchstabe="c)">operativen und technischen Vorkehrungen im Hinblick auf die Umsetzung der Interoperabilität nummernunabhängiger interpersoneller Kommunikationsdienste nach Artikel <verweis norm="Art. 7">7</verweis>;</litera>
+          <litera buchstabe="d)">Form, Inhalt und sonstigen Einzelheiten der mit Gründen versehenen Anträge nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 3;</litera>
+          <litera buchstabe="e)">Form, Inhalt und sonstigen Einzelheiten der mit Gründen versehenen Anträge nach den Artikeln <verweis norm="Art. 9">9</verweis> und <verweis norm="Art. 10">10</verweis>;</litera>
+          <litera buchstabe="f)">Form, Inhalt und sonstigen Einzelheiten der nach Artikel <verweis norm="Art. 11">11</verweis> vorzulegenden Berichte über die Regulierungsmaßnahmen;</litera>
+          <litera buchstabe="g)">Methodik und Verfahren der in Artikel <verweis norm="Art. 15">15</verweis> Absatz 1 vorgesehenen geprüften Beschreibung der Techniken zum Verbraucher-Profiling; bei der Ausarbeitung des Entwurfs eines Durchführungsrechtsakts für diesen Zweck konsultiert die Kommission den Europäischen Datenschutzbeauftragten, und sie kann den Europäischen Datenschutzausschuss, die Zivilgesellschaft und andere einschlägige Sachverständige konsultieren;</litera>
+          <litera buchstabe="h)">Form, Inhalt und sonstigen Einzelheiten der nach den Artikeln <verweis norm="Art. 14">14</verweis> und <verweis norm="Art. 15">15</verweis> zu übermittelnden Mitteilungen und Schriftsätze;</litera>
+          <litera buchstabe="i)">der praktischen Modalitäten der Einleitung von Verfahren zum Zwecke von Marktuntersuchungen im Sinne der Artikel <verweis norm="Art. 17">17</verweis>, <verweis norm="Art. 18">18</verweis> und <verweis norm="Art. 19">19</verweis> sowie von Verfahren nach den Artikeln <verweis norm="Art. 24">24</verweis>, <verweis norm="Art. 25">25</verweis> und <verweis norm="Art. 29">29</verweis>;</litera>
+          <litera buchstabe="j)">der praktischen Modalitäten der Ausübung des Anspruchs auf rechtliches Gehör nach Artikel <verweis norm="Art. 34">34</verweis>;</litera>
+          <litera buchstabe="k)">der praktischen Modalitäten der Offenlegungsbedingungen nach Artikel <verweis norm="Art. 34">34</verweis>;</litera>
+          <litera buchstabe="l)">der praktischen Modalitäten der Zusammenarbeit und Koordinierung zwischen der Kommission und den nationalen Behörden nach den Artikeln <verweis norm="Art. 37">37</verweis> und <verweis norm="Art. 38">38</verweis>; und</litera>
+          <litera buchstabe="m)">der praktischen Modalitäten für die Berechnung und Verlängerung von Fristen.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Durchführungsrechtsakte im Sinne von Absatz 1 Buchstaben a bis k und m dieses Artikels werden gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Durchführungsrechtsakt im Sinne von Absatz 1 Buchstabe l dieses Artikels wird gemäß dem in Artikel <verweis norm="Art. 50">50</verweis> Absatz 3 genannten Prüfverfahren erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Vor dem Erlass von Durchführungsrechtsakten nach Absatz 1 veröffentlicht die Kommission einen Entwurf davon und fordert alle Beteiligten auf, innerhalb einer Frist, die mindestens einen Monat betragen muss, zu dem Entwurf Stellung zu nehmen.</absatz>
+      </text>
+    </norm>
+    <norm id="47">
+      <bezeichnung>Artikel 47</bezeichnung>
+      <titel>Leitlinien</titel>
+      <text>Die Kommission kann Leitlinien zu allen Aspekten dieser Verordnung erlassen, um ihre wirksame Durchführung und Durchsetzung zu erleichtern.</text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>Artikel 48</bezeichnung>
+      <titel>Festlegung von Normen</titel>
+      <text>Soweit angemessen und erforderlich, kann die Kommission die europäischen Normungsgremien beauftragen, die Umsetzung der in dieser Verordnung festgelegten Verpflichtungen durch die Entwicklung geeigneter Normen zu erleichtern.</text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>Artikel 49</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel festgelegten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 3">3</verweis> Absätze 6 und 7 und Artikel <verweis norm="Art. 12">12</verweis> Absätze 1, 3 und 4 wird der Kommission für einen Zeitraum von fünf Jahren ab dem 1. November 2022 übertragen.</satz>
+          <satz zahl="2">Die Kommission erstellt spätestens neun Monate vor Ablauf des Zeitraums von fünf Jahren einen Bericht über die Befugnisübertragung.</satz>
+          <satz zahl="3">Die Befugnisübertragung verlängert sich stillschweigend um Zeiträume gleicher Länge, es sei denn, das Europäische Parlament oder der Rat widersprechen einer solchen Verlängerung spätestens drei Monate vor Ablauf des jeweiligen Zeitraums.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 3">3</verweis> Absätze 6 und 7und Artikel <verweis norm="Art. 12">12</verweis> Absätze 1, 3 und 4 kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="3">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem im Beschluss über den Widerruf angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="4">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Vor dem Erlass eines delegierten Rechtsakts konsultiert die Kommission die von den einzelnen Mitgliedstaaten benannten Sachverständigen im Einklang mit den in der Interinstitutionellen Vereinbarung vom 13. April 2016 über bessere Rechtsetzung enthaltenen Grundsätzen.</absatz>
+        <absatz zahl="(5)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 3">3</verweis> Absätze 6 und 7 und Artikel <verweis norm="Art. 12">12</verweis> Absätze 1, 3 und 4 erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von zwei Monaten nach Übermittlung dieses Rechtsakts an das Europäische Parlament und den Rat Einwände erhoben haben oder wenn vor Ablauf dieser Frist das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>Artikel 50</bezeichnung>
+      <titel>Ausschussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird von einem Ausschuss („Beratender Ausschuss für digitale Märkte“) unterstützt.</satz>
+          <satz zahl="2">Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 4">4</verweis> der Verordnung (EU) Nr. 182/2011.</unterabsatz>
+          <unterabsatz zahl="[2]">Wird die Stellungnahme des Ausschusses im schriftlichen Verfahren eingeholt, so wird das Verfahren ohne Ergebnis abgeschlossen, wenn der Vorsitz des Ausschusses dies innerhalb der Frist zur Abgabe der Stellungnahme beschließt oder eine einfache Mehrheit der Ausschussmitglieder dies verlangt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission übermittelt dem Adressaten eines Einzelbeschlusses zusammen mit diesem Beschluss die Stellungnahme des Ausschusses.</satz>
+          <satz zahl="2">Sie veröffentlicht die Stellungnahme zusammen mit dem Einzelbeschluss unter Berücksichtigung der berechtigten Interessen an der Wahrung von Geschäftsgeheimnissen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>Artikel 51</bezeichnung>
+      <titel>Änderung der Richtlinie (EU) 2019/1937</titel>
+      <text>In Teil I Abschnitt J des Anhangs der Richtlinie (EU) 2019/1937 wird folgende Ziffer angefügt:
+        <litera buchstabe="„iv)">Verordnung (EU) 2022/1925 des Europäischen Parlaments und des Rates vom 14. September 2022 über bestreitbare und faire Märkte im digitalen Sektor und zur Änderung der Richtlinien (EU) 2019/1937 und (EU) 2020/1828 (Gesetz über digitale Märkte) (ABl. L 265 vom 21.9.2022, S. 1).“</litera>
+      </text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>Artikel 52</bezeichnung>
+      <titel>Änderung der Richtlinie (EU) 2020/1828</titel>
+      <text>In Anhang I der Richtlinie (EU) 2020/1828 wird folgende Nummer angefügt:
+        <litera buchstabe="„67.">Verordnung (EU) 2022/1925 des Europäischen Parlaments und des Rates vom 14. September 2022 über bestreitbare und faire Märkte im digitalen Sektor und zur Änderung der Richtlinien (EU) 2019/1937 und (EU) 2020/1828 (Gesetz über digitale Märkte) (ABl. L 265 vom 21.9.2022, S. 1).“</litera>
+      </text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>Artikel 53</bezeichnung>
+      <titel>Evaluierung</titel>
+      <text>
+        <absatz zahl="(1)">Bis zum 3. Mai 2026 und danach alle drei Jahre wird die Kommission diese Verordnung evaluieren und dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht vorlegen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In den Evaluierungen wird beurteilt, ob das Ziel dieser Verordnung, nämlich die Gewährleistung bestreitbarer und fairer Märkte, erreicht wurde, und ferner werden die Auswirkungen dieser Verordnung auf gewerbliche Nutzer, insbesondere KMU, und Endnutzer beurteilt.</satz>
+          <satz zahl="2">Darüber hinaus evaluiert die Kommission, ob der Geltungsbereich des Artikels <verweis norm="Art. 7">7</verweis> auf Online-Dienste sozialer Netzwerke ausgeweitet werden kann.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Im Rahmen der Evaluierungen wird ermittelt, ob Vorschriften geändert werden müssen, etwa in Bezug auf die in Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 aufgeführte Liste zentraler Plattformdienste und die in den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> genannten Verpflichtungen und deren Durchsetzung, um sicherzustellen, dass die digitalen Märkte in der gesamten Union bestreitbar und fair sind.</satz>
+          <satz zahl="2">Im Anschluss an die Evaluierungen ergreift die Kommission geeignete Maßnahmen, wozu auch Gesetzgebungsvorschläge gehören können.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die zuständigen Behörden der Mitgliedstaaten übermitteln der Kommission alle ihnen vorliegenden einschlägigen Informationen, die diese für die Ausarbeitung des in Absatz 1 genannten Berichts benötigt.</absatz>
+      </text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>Artikel 54</bezeichnung>
+      <titel>Inkrafttreten und Geltungsbeginn</titel>
+      <text>
+        <unterabsatz zahl="[1]">Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</unterabsatz>
+        <unterabsatz zahl="[2]">Sie gilt ab dem 2. Mai 2023.</unterabsatz>
+        <unterabsatz zahl="[3]">Artikel <verweis norm="Art. 3">3</verweis> Absätze 6 und 7 und die Artikel <verweis norm="Art. 40">40</verweis>, <verweis norm="Art. 46">46</verweis>, <verweis norm="Art. 47">47</verweis>, <verweis norm="Art. 48">48</verweis>, <verweis norm="Art. 49">49</verweis> und <verweis norm="Art. 50">50</verweis> gelten jedoch ab dem 1. November 2022, und die Artikel <verweis norm="Art. 42">42</verweis> und <verweis norm="Art. 43">43</verweis> gelten ab dem 25. Juni 2023.</unterabsatz>
+        <unterabsatz zahl="[4]">Liegt das Datum des 25. Juni 2023 jedoch vor dem in Unterabsatz 2 des vorliegenden Artikels genannten Datum des Geltungsbeginns, so wird die Anwendung der Artikel <verweis norm="Art. 42">42</verweis> und <verweis norm="Art. 43">43</verweis> bis zu dem in Unterabsatz 2 des vorliegenden Artikels genannten Datum des Geltungsbeginns verschoben.</unterabsatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

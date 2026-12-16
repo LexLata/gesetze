@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EG) Nr. 1896/2006 des Europäischen Parlaments und des Rates vom 12. Dezember 2006 zur Einführung eines Europäischen Mahnverfahrens</langtitel>
+    <kurztitel>EuMVVO</kurztitel>
+    <fundstelle>ABl. L 399 vom 30.12.2006, S. 1</fundstelle>
+    <ausfertigung>2006-12-12</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32006R1896"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:49:13Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>
+        <satz zahl="1">Die Gemeinschaft hat sich zum Ziel gesetzt, einen Raum der Freiheit, der Sicherheit und des Rechts, in dem der freie Personenverkehr gewährleistet ist, zu erhalten und weiterzuentwickeln.</satz>
+        <satz zahl="2">Zur schrittweisen Schaffung eines solchen Raums erlässt die Gemeinschaft unter anderem im Bereich der justiziellen Zusammenarbeit in Zivilsachen mit grenzüberschreitendem Bezug die für das reibungslose Funktionieren des Binnenmarkts erforderlichen Maßnahmen.</satz>
+      </text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>Gemäß Artikel <verweis norm="Art. 65">65</verweis> Buchstabe c des Vertrags schließen diese Maßnahmen die Beseitigung der Hindernisse für eine reibungslose Abwicklung von Zivilverfahren ein, erforderlichenfalls durch Förderung der Vereinbarkeit der in den Mitgliedstaaten geltenden zivilrechtlichen Verfahrensvorschriften.</text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>Auf seiner Tagung am 15. und 16. Oktober 1999 in Tampere forderte der Europäische Rat den Rat und die Kommission auf, neue Vorschriften zu jenen Aspekten auszuarbeiten, die unabdingbar für eine reibungslose justizielle Zusammenarbeit und einen verbesserten Zugang zum Recht sind, und nannte in diesem Zusammenhang ausdrücklich auch das Mahnverfahren.</text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>
+        <satz zahl="1">Am 30. November 2000 verabschiedete der Rat ein gemeinsames Programm der Kommission und des Rates über Maßnahmen zur Umsetzung des Grundsatzes der gegenseitigen Anerkennung gerichtlicher Entscheidungen in Zivil- und Handelssachen.</satz>
+        <satz zahl="2">Darin wird die Schaffung eines besonderen, gemeinschaftsweit einheitlichen oder harmonisierten Verfahrens zur Erwirkung einer gerichtlichen Entscheidung in speziellen Bereichen, darunter die Beitreibung unbestrittener Forderungen, in Erwägung gezogen.</satz>
+        <satz zahl="3">Dies wurde durch das vom Europäischen Rat am 5. November 2004 angenommene Haager Programm, in dem eine zügige Durchführung der Arbeiten am Europäischen Zahlungsbefehl gefordert wird, weiter vorangebracht.</satz>
+      </text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Am 20. Dezember 2002 nahm die Kommission ein Grünbuch über ein Europäisches Mahnverfahren und über Maßnahmen zur einfacheren und schnelleren Beilegung von Streitigkeiten mit geringem Streitwert an.</satz>
+        <satz zahl="2">Mit dem Grünbuch wurde eine Anhörung zu den möglichen Zielen und Merkmalen eines einheitlichen oder harmonisierten Europäischen Mahnverfahrens zur Beitreibung unbestrittener Forderungen eingeleitet.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>Für die Wirtschaftsbeteiligten der Europäischen Union ist die rasche und effiziente Beitreibung ausstehender Forderungen, die nicht Gegenstand eines Rechtsstreits sind, von größter Bedeutung, da Zahlungsverzug eine der Hauptursachen für Zahlungsunfähigkeit ist, die vor allem die Existenz von kleinen und mittleren Unternehmen bedroht und für den Verlust zahlreicher Arbeitsplätze verantwortlich ist.</text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>
+        <satz zahl="1">Alle Mitgliedstaaten versuchen, dem Problem der Beitreibung unzähliger unbestrittener Forderungen beizukommen, die meisten Mitgliedstaaten im Wege eines vereinfachten Mahnverfahrens, doch gibt es bei der inhaltlichen Ausgestaltung der einzelstaatlichen Vorschriften und der Effizienz der Verfahren erhebliche Unterschiede.</satz>
+        <satz zahl="2">Überdies sind die derzeitigen Verfahren in grenzüberschreitenden Rechtssachen häufig entweder unzulässig oder praktisch undurchführbar.</satz>
+      </text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>Der daraus resultierende erschwerte Zugang zu einer effizienten Rechtsprechung bei grenzüberschreitenden Rechtssachen und die Verfälschung des Wettbewerbs im Binnenmarkt aufgrund des unterschiedlichen Funktionierens der verfahrensrechtlichen Instrumente, die den Gläubigern in den einzelnen Mitgliedstaaten zur Verfügung stehen, machen eine Gemeinschaftsregelung erforderlich, die für Gläubiger und Schuldner in der gesamten Europäischen Union gleiche Bedingungen gewährleistet.</text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>Diese Verordnung hat Folgendes zum Ziel: die Vereinfachung und Beschleunigung grenzüberschreitender Verfahren im Zusammenhang mit unbestrittenen Geldforderungen und die Verringerung der Verfahrenskosten durch Einführung eines Europäischen Mahnverfahrens sowie die Ermöglichung des freien Verkehrs Europäischer Zahlungsbefehle in den Mitgliedstaaten durch Festlegung von Mindestvorschriften, bei deren Einhaltung die Zwischenverfahren im Vollstreckungsmitgliedstaat, die bisher für die Anerkennung und Vollstreckung erforderlich waren, entfallen.</text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">Das durch diese Verordnung geschaffene Verfahren sollte eine zusätzliche und fakultative Alternative für den Antragsteller darstellen, dem es nach wie vor freisteht, sich für die im nationalen Recht vorgesehenen Verfahren zu entscheiden.</satz>
+        <satz zahl="2">Durch diese Verordnung sollen mithin die nach nationalem Recht vorgesehenen Mechanismen zur Beitreibung unbestrittener Forderungen weder ersetzt noch harmonisiert werden.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>Der Schriftverkehr zwischen dem Gericht und den Parteien sollte soweit wie möglich mit Hilfe von Formblättern abgewickelt werden, um die Abwicklung der Verfahren zu erleichtern und eine automatisierte Verarbeitung der Daten zu ermöglichen.</text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>Bei der Entscheidung darüber, welche Gerichte dafür zuständig sind, einen Europäischen Zahlungsbefehl zu erlassen, sollten die Mitgliedstaaten dem Erfordernis, den Zugang der Bürger zur Justiz zu gewährleisten, gebührend Rechnung tragen.</text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>Der Antragsteller sollte verpflichtet sein, in dem Antrag auf Erlass eines Europäischen Zahlungsbefehls Angaben zu machen, aus denen die geltend gemachte Forderung und ihre Begründung klar zu entnehmen sind, damit der Antragsgegner anhand fundierter Informationen entscheiden kann, ob er Einspruch einlegen oder die Forderung nicht bestreiten will.</text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>
+        <satz zahl="1">Dabei muss der Antragsteller auch eine Bezeichnung der Beweise, der zum Nachweis der Forderung herangezogen wird, beifügen.</satz>
+        <satz zahl="2">Zu diesem Zweck sollte in dem Antragsformular eine möglichst erschöpfende Liste der Arten von Beweisen enthalten sein, die üblicherweise zur Geltendmachung von Geldforderungen angeboten werden.</satz>
+      </text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>Die Einreichung eines Antrags auf Erlass eines Europäischen Zahlungsbefehls sollte mit der Entrichtung der gegebenenfalls fälligen Gerichtsgebühren verbunden sein.</text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>
+        <satz zahl="1">Das Gericht sollte den Antrag, einschließlich der Frage der gerichtlichen Zuständigkeit und der Bezeichnung der Beweise, auf der Grundlage der im Antragsformular enthaltenen Angaben prüfen.</satz>
+        <satz zahl="2">Dies ermöglicht es dem Gericht, schlüssig zu prüfen, ob die Forderung begründet ist, und unter anderem offensichtlich unbegründete Forderungen oder unzulässige Anträge auszuschließen.</satz>
+        <satz zahl="3">Die Prüfung muss nicht von einem Richter durchgeführt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>
+        <satz zahl="1">Gegen die Zurückweisung des Antrags kann kein Rechtsmittel eingelegt werden.</satz>
+        <satz zahl="2">Dies schließt allerdings eine mögliche Überprüfung der zurückweisenden Entscheidung in derselben Instanz im Einklang mit dem nationalen Recht nicht aus.</satz>
+      </text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>
+        <satz zahl="1">Der Europäische Zahlungsbefehl sollte den Antragsgegner darüber aufklären, dass er entweder den zuerkannten Betrag an den Antragsteller zu zahlen hat oder, wenn er die Forderung bestreiten will, innerhalb von 30 Tagen eine Einspruchsschrift versenden muss.</satz>
+        <satz zahl="2">Neben der vollen Aufklärung über die vom Antragsteller geltend gemachte Forderung sollte der Antragsgegner auf die rechtliche Bedeutung des Europäischen Zahlungsbefehls und die Folgen eines Verzichts auf Einspruch hingewiesen werden.</satz>
+      </text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>
+        <satz zahl="1">Wegen der Unterschiede im Zivilprozessrecht der Mitgliedstaaten, insbesondere bei den Zustellungsvorschriften, ist es notwendig, die im Rahmen des Europäischen Mahnverfahrens anzuwendenden Mindestvorschriften präzise und detailliert zu definieren.</satz>
+        <satz zahl="2">So sollte insbesondere eine Zustellungsform, die auf einer juristischen Fiktion beruht, im Hinblick auf die Einhaltung der Mindestvorschriften nicht als ausreichend für die Zustellung eines Europäischen Zahlungsbefehls angesehen werden.</satz>
+      </text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>Alle in den Artikeln <verweis norm="Art. 13">13</verweis> und <verweis norm="Art. 14">14</verweis> aufgeführten Zustellungsformen gewähren entweder eine absolute Gewissheit (Artikel <verweis norm="Art. 13">13</verweis>) oder ein hohes Maß an Wahrscheinlichkeit (Artikel <verweis norm="Art. 14">14</verweis>) dafür, dass das zugestellte Schriftstück dem Empfänger zugegangen ist.</text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>Die persönliche Zustellung an bestimmte andere Personen als den Antragsgegner selbst gemäß Artikel <verweis norm="Art. 14">14</verweis> Absatz 1 Buchstaben a und b sollte die Anforderungen der genannten Vorschriften nur dann erfüllen, wenn diese Personen den Europäischen Zahlungsbefehl auch tatsächlich erhalten haben.</text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>Artikel <verweis norm="Art. 15">15</verweis> sollte auf Situationen Anwendung finden, in denen der Antragsgegner sich nicht selbst vor Gericht vertreten kann, etwa weil er eine juristische Person ist, und in denen er durch einen gesetzlichen Vertreter vertreten wird, sowie auf Situationen, in denen der Antragsgegner eine andere Person, insbesondere einen Rechtsanwalt, ermächtigt hat, ihn in dem betreffenden gerichtlichen Verfahren zu vertreten.</text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>
+        <satz zahl="1">Der Antragsgegner kann seinen Einspruch unter Verwendung des in dieser Verordnung enthaltenen Formblatts einreichen.</satz>
+        <satz zahl="2">Die Gerichte sollten allerdings auch einen in anderer Form eingereichten schriftlichen Einspruch berücksichtigen, sofern dieser klar erklärt ist.</satz>
+      </text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Ein fristgerecht eingereichter Einspruch sollte das Europäische Mahnverfahren beenden und zur automatischen Überleitung der Sache in einen ordentlichen Zivilprozess führen, es sei denn, der Antragsteller hat ausdrücklich erklärt, dass das Verfahren in diesem Fall beendet sein soll.</satz>
+        <satz zahl="2">Für die Zwecke dieser Verordnung sollte der Begriff „ordentlicher Zivilprozess“ nicht notwendigerweise im Sinne des nationalen Rechts ausgelegt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>
+        <satz zahl="1">Nach Ablauf der Frist für die Einreichung des Einspruchs sollte der Antragsgegner in bestimmten Ausnahmefällen berechtigt sein, eine Überprüfung des Europäischen Zahlungsbefehls zu beantragen.</satz>
+        <satz zahl="2">Die Überprüfung in Ausnahmefällen sollte nicht bedeuten, dass der Antragsgegner eine zweite Möglichkeit hat, Einspruch gegen die Forderung einzulegen.</satz>
+        <satz zahl="3">Während des Überprüfungsverfahrens sollte die Frage, ob die Forderung begründet ist, nur im Rahmen der sich aus den vom Antragsgegner angeführten außergewöhnlichen Umständen ergebenden Begründungen geprüft werden.</satz>
+        <satz zahl="4">Zu den anderen außergewöhnlichen Umständen könnte auch der Fall zählen, dass der Europäische Zahlungsbefehl auf falschen Angaben im Antragsformular beruht.</satz>
+      </text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>Gerichtsgebühren nach Artikel <verweis norm="Art. 25">25</verweis> sollten beispielsweise keine Anwaltshonorare oder Zustellungskosten einer außergerichtlichen Stelle enthalten.</text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>
+        <satz zahl="1">Ein Europäischer Zahlungsbefehl, der in einem Mitgliedstaat ausgestellt wurde und der vollstreckbar geworden ist, sollte für die Zwecke der Vollstreckung so behandelt werden, als ob er in dem Mitgliedstaat ausgestellt worden wäre, in dem die Vollstreckung betrieben wird.</satz>
+        <satz zahl="2">Gegenseitiges Vertrauen in die ordnungsgemäße Rechtspflege in den Mitgliedstaaten rechtfertigt es, dass das Gericht nur eines Mitgliedstaats beurteilt, ob alle Voraussetzungen für den Erlass eines Europäischen Zahlungsbefehls vorliegen und der Zahlungsbefehl in allen anderen Mitgliedstaaten vollstreckbar ist, ohne dass im Vollstreckungsmitgliedstaat zusätzlich von einem Gericht geprüft werden muss, ob die prozessualen Mindestvorschriften eingehalten worden sind.</satz>
+        <satz zahl="3">Unbeschadet der in dieser Verordnung enthaltenen Vorschriften, insbesondere der in Artikel <verweis norm="Art. 22">22</verweis> Absätze 1 und 2 und in Artikel <verweis norm="Art. 23">23</verweis> enthaltenen Mindestvorschriften, sollte das Verfahren der Vollstreckung des Europäischen Zahlungsbefehls nach wie vor im nationalen Recht geregelt bleiben.</satz>
+      </text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>
+        <satz zahl="1">Die Berechnung der Fristen sollte nach Maßgabe der Verordnung (EWG, Euratom) Nr. 1182/71 des Rates vom 3. Juni 1971 zur Festlegung der Regeln für die Fristen, Daten und Termine erfolgen.</satz>
+        <satz zahl="2">Der Antragsgegner sollte darüber unterrichtet sowie darauf hingewiesen werden, dass dabei die gesetzlichen Feiertage in dem Mitgliedstaat des Gerichts, das den Europäischen Zahlungsbefehl erlässt, berücksichtigt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>
+        <satz zahl="1">Da die Ziele dieser Verordnung, nämlich die Schaffung eines einheitlichen, zeitsparenden und effizienten Instruments zur Beitreibung unbestrittener Geldforderungen in der Europäischen Union, auf Ebene der Mitgliedstaaten nicht ausreichend verwirklicht werden können und wegen ihres Umfangs und ihrer Wirkung daher besser auf Gemeinschaftsebene zu verwirklichen sind, kann die Gemeinschaft im Einklang mit dem in Artikel <verweis norm="Art. 5">5</verweis> des Vertrags niedergelegten Subsidiaritätsprinzip tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Verordnung nicht über das für die Erreichung dieser Ziele erforderliche Maß hinaus.</satz>
+      </text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>Die zur Durchführung dieser Verordnung erforderlichen Maßnahmen sind nach Maßgabe des Beschlusses 1999/468/EG des Rates vom 28. Juni 1999 zur Festlegung der Modalitäten für die Ausübung der der Kommission übertragenen Durchführungsbefugnisse zu erlassen.</text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>Das Vereinigte Königreich und Irland haben gemäß Artikel <verweis norm="Art. 3">3</verweis> des dem Vertrag über die Europäische Union und dem Vertrag zur Gründung der Europäischen Gemeinschaft beigefügten Protokolls über die Position des Vereinigten Königreichs und Irlands mitgeteilt, dass sie sich an der Annahme und Anwendung der vorliegenden Verordnung beteiligen möchten.</text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>Gemäß den Artikeln <verweis norm="Art. 1">1</verweis> und <verweis norm="Art. 2">2</verweis> des dem Vertrag über die Europäische Union und dem Vertrag zur Gründung der Europäischen Gemeinschaft beigefügten Protokolls über die Position Dänemarks beteiligt sich Dänemark nicht an der Annahme dieses Beschlusses, der für Dänemark nicht bindend und nicht auf Dänemark anwendbar ist —</text>
+    </norm>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung hat Folgendes zum Ziel:
+          <litera buchstabe="a)">Vereinfachung und Beschleunigung der grenzüberschreitenden Verfahren im Zusammenhang mit unbestrittenen Geldforderungen und Verringerung der Verfahrenskosten durch Einführung eines Europäischen Mahnverfahrens, und</litera>
+          <litera buchstabe="b)">Ermöglichung des freien Verkehrs Europäischer Zahlungsbefehle in den Mitgliedstaaten durch Festlegung von Mindestvorschriften, bei deren Einhaltung die Zwischenverfahren im Vollstreckungsmitgliedstaat, die bisher für die Anerkennung und Vollstreckung erforderlich waren, entfallen.</litera>
+        </absatz>
+        <absatz zahl="(2)">Diese Verordnung stellt es dem Antragsteller frei, eine Forderung im Sinne von Artikel <verweis norm="Art. 4">4</verweis> im Wege eines anderen Verfahrens nach dem Recht eines Mitgliedstaats oder nach Gemeinschaftsrecht durchzusetzen.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Diese Verordnung ist in grenzüberschreitenden Rechtssachen in Zivil- und Handelssachen anzuwenden, ohne dass es auf die Art der Gerichtsbarkeit.ankommt.</satz>
+          <satz zahl="2">Sie erfasst insbesondere nicht Steuer- und Zollsachen, verwaltungsrechtliche Angelegenheiten sowie die Haftung des Staates für Handlungen oder Unterlassungen im Rahmen der Ausübung hoheitlicher Rechte („acta jure imperii“).</satz>
+        </absatz>
+        <absatz zahl="(2)">Diese Verordnung ist nicht anzuwenden auf
+          <litera buchstabe="a)">die ehelichen Güterstände, das Gebiet des Erbrechts einschließlich des Testamentsrechts,</litera>
+          <litera buchstabe="b)">Konkurse, Verfahren im Zusammenhang mit dem Abwickeln zahlungsunfähiger Unternehmen oder anderer juristischer Personen, gerichtliche Vergleiche, Vergleiche und ähnliche Verfahren,</litera>
+          <litera buchstabe="c)">die soziale Sicherheit,</litera>
+          <litera buchstabe="d)">Ansprüche aus außervertraglichen Schuldverhältnissen, soweit
+            <litera buchstabe="i)">diese nicht Gegenstand einer Vereinbarung zwischen den Parteien oder eines Schuldanerkenntnisses sind, oder</litera>
+            <litera buchstabe="ii)">diese sich nicht auf bezifferte Schuldbeträge beziehen, die sich aus gemeinsamem Eigentum an unbeweglichen Sachen ergeben.</litera>
+          </litera>
+        </absatz>
+        <absatz zahl="(3)">In dieser Verordnung bedeutet der Begriff „Mitgliedstaat“ die Mitgliedstaaten mit Ausnahme Dänemarks.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Grenzüberschreitende Rechtssachen</titel>
+      <text>
+        <absatz zahl="(1)">Eine grenzüberschreitende Rechtssache im Sinne dieser Verordnung liegt vor, wenn mindestens eine der Parteien ihren Wohnsitz oder gewöhnlichen Aufenthalt in einem anderen Mitgliedstaat als dem des befassten Gerichts hat.</absatz>
+        <absatz zahl="(2)">Der Wohnsitz wird nach den Artikeln <verweis norm="Art. 59">59</verweis> und <verweis norm="Art. 60">60</verweis> der Verordnung (EG) Nr. 44/2001 des Rates vom 22. Dezember 2000 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen bestimmt.</absatz>
+        <absatz zahl="(3)">Der maßgebliche Augenblick zur Feststellung, ob eine grenzüberschreitende Rechtssache vorliegt, ist der Zeitpunkt, zu dem der Antrag auf Erlass eines Europäischen Zahlungsbefehls nach dieser Verordnung eingereicht wird.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Europäisches Mahnverfahren</titel>
+      <text>Das Europäische Mahnverfahren gilt für die Beitreibung bezifferter Geldforderungen, die zum Zeitpunkt der Einreichung des Antrags auf Erlass eines Europäischen Zahlungsbefehls fällig sind.</text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Im Sinne dieser Verordnung bezeichnet der Ausdruck
+        <nummer zahl="1.">„Ursprungsmitgliedstaat“ den Mitgliedstaat, in dem ein Europäischer Zahlungsbefehl erlassen wird,</nummer>
+        <nummer zahl="2.">„Vollstreckungsmitgliedstaat“ den Mitgliedstaat, in dem die Vollstreckung eines Europäischen Zahlungsbefehls betrieben wird,</nummer>
+        <nummer zahl="3.">„Gericht“ alle Behörden der Mitgliedstaaten, die für einen Europäischen Zahlungsbefehl oder jede andere damit zusammenhängende Angelegenheit zuständig sind,</nummer>
+        <nummer zahl="4.">„Ursprungsgericht“ das Gericht, das einen Europäischen Zahlungsbefehl erlässt.</nummer>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Zuständigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke der Anwendung dieser Verordnung wird die Zuständigkeit nach den hierfür geltenden Vorschriften des Gemeinschaftsrechts bestimmt, insbesondere der Verordnung (EG) Nr. 44/2001.</absatz>
+        <absatz zahl="(2)">Betrifft die Forderung jedoch einen Vertrag, den eine Person, der Verbraucher, zu einem Zweck geschlossen hat, der nicht der beruflichen oder gewerblichen Tätigkeit dieser Person zugerechnet werden kann, und ist der Verbraucher Antragsgegner, so sind nur die Gerichte des Mitgliedstaats zuständig, in welchem der Antragsgegner seinen Wohnsitz im Sinne des Artikels <verweis norm="Art. 59">59</verweis> der Verordnung (EG) Nr. 44/2001 hat.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Antrag auf Erlass eines Europäischen Zahlungsbefehls</titel>
+      <text>
+        <absatz zahl="(1)">Der Antrag auf Erlass eines Europäischen Zahlungsbefehls ist unter Verwendung des Formblatts A gemäß Anhang I zu stellen.</absatz>
+        <absatz zahl="(2)">Der Antrag muss Folgendes beinhalten:
+          <litera buchstabe="a)">die Namen und Anschriften der Verfahrensbeteiligten und gegebenenfalls ihrer Vertreter sowie des Gerichts, bei dem der Antrag eingereicht wird;</litera>
+          <litera buchstabe="b)">die Höhe der Forderung einschließlich der Hauptforderung und gegebenenfalls der Zinsen, Vertragsstrafen und Kosten;</litera>
+          <litera buchstabe="c)">bei Geltendmachung von Zinsen der Zinssatz und der Zeitraum, für den Zinsen verlangt werden, es sei denn, gesetzliche Zinsen werden nach dem Recht des Ursprungsmitgliedstaats automatisch zur Hauptforderung hinzugerechnet;</litera>
+          <litera buchstabe="d)">den Streitgegenstand einschließlich einer Beschreibung des Sachverhalts, der der Hauptforderung und gegebenenfalls der Zinsforderung zugrunde liegt;</litera>
+          <litera buchstabe="e)">eine Bezeichnung der Beweise, die zur Begründung der Forderung herangezogen werden;</litera>
+          <litera buchstabe="f)">die Gründe für die Zuständigkeit, und</litera>
+          <litera buchstabe="g)">den grenzüberschreitenden Charakter der Rechtssache im Sinne von Artikel <verweis norm="Art. 3">3</verweis>.</litera>
+        </absatz>
+        <absatz zahl="(3)">In dem Antrag hat der Antragsteller zu erklären, dass er die Angaben nach bestem Wissen und Gewissen gemacht hat, und anerkannt, dass jede vorsätzliche falsche Auskunft angemessene Sanktionen nach dem Recht des Ursprungsmitgliedstaats nach sich ziehen kann.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Antragsteller kann in einer Anlage zu dem Antrag dem Gericht gegenüber erklären, dass er die Überleitung in ein ordentliches Verfahren im Sinne des Artikels <verweis norm="Art. 17">17</verweis> für den Fall ablehnt, dass der Antragsgegner Einspruch einlegt.</satz>
+          <satz zahl="2">Dies hindert den Antragsteller nicht daran, das Gericht zu einem späteren Zeitpunkt, in jedem Fall aber vor Erlass des Zahlungsbefehls, hierüber zu informieren.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Einreichung des Antrags erfolgt in Papierform oder durch andere — auch elektronische — Kommunikationsmittel, die im Ursprungsmitgliedstaat zulässig sind und dem Ursprungsgericht zur Verfügung stehen.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Der Antrag ist vom Antragsteller oder gegebenenfalls von seinem Vertreter zu unterzeichnen.</satz>
+          <satz zahl="2">Wird der Antrag gemäß Absatz 5 auf elektronischem Weg eingereicht, so ist er nach Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 der Richtlinie 1999/93/EG des Europäischen Parlaments und des Rates vom 13. Dezember 1999 über gemeinschaftliche Rahmenbedingungen für elektronische Signaturen zu unterzeichnen.</satz>
+          <satz zahl="3">Diese Signatur wird im Ursprungsmitgliedstaat anerkannt, ohne dass weitere Bedingungen festgelegt werden können.</satz>
+          <satz zahl="4">Eine solche elektronische Signatur ist jedoch nicht erforderlich, wenn und insoweit es bei den Gerichten des Ursprungsmitgliedstaats ein alternatives elektronisches Kommunikationssystem gibt, das einer bestimmten Gruppe von vorab registrierten und authentifizierten Nutzern zur Verfügung steht und die sichere Identifizierung dieser Nutzer ermöglicht.</satz>
+          <satz zahl="5">Die Mitgliedstaaten unterrichten die Kommission über derartige Kommunikationssysteme.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Prüfung des Antrags</titel>
+      <text>
+        <satz zahl="1">Das mit einem Antrag auf Erlass eines Europäischen Zahlungsbefehls befasste Gericht prüft so bald wie möglich anhand des Antragsformulars, ob die in den Artikeln <verweis norm="Art. 2">2</verweis>, <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> genannten Voraussetzungen erfüllt sind und ob die Forderung begründet erscheint.</satz>
+        <satz zahl="2">Diese Prüfung kann im Rahmen eines automatisierten Verfahrens erfolgen.</satz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Vervollständigung und Berichtigung des Antrags</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Gericht räumt dem Antragsteller die Möglichkeit ein, den Antrag zu vervollständigen oder zu berichtigen, wenn die in Artikel <verweis norm="Art. 7">7</verweis> genannten Voraussetzungen nicht erfüllt sind und die Forderung nicht offensichtlich unbegründet oder der Antrag unzulässig ist.</satz>
+          <satz zahl="2">Das Gericht verwendet dazu das Formblatt B gemäß Anhang II.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Fordert das Gericht den Antragsteller auf, den Antrag zu vervollständigen oder zu berichtigen, so legt es dafür eine Frist fest, die ihm den Umständen nach angemessen erscheint.</satz>
+          <satz zahl="2">Das Gericht kann diese Frist nach eigenem Ermessen verlängern.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Änderung des Antrags</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Sind die in Artikel <verweis norm="Art. 8">8</verweis> genannten Voraussetzungen nur für einen Teil der Forderung erfüllt, so unterrichtet das Gericht den Antragsteller hiervon unter Verwendung des Formblatts C gemäß Anhang III.</satz>
+          <satz zahl="2">Der Antragsteller wird aufgefordert, den Europäischen Zahlungsbefehl über den von dem Gericht angegebenen Betrag anzunehmen oder abzulehnen; er wird zugleich über die Folgen seiner Entscheidung belehrt.</satz>
+          <satz zahl="3">Die Antwort des Antragstellers erfolgt durch Rücksendung des von dem Gericht übermittelten Formblatts C innerhalb der von dem Gericht gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 2 festgelegten Frist.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Nimmt der Antragsteller den Vorschlag des Gerichts an, so erlässt das Gericht gemäß Artikel <verweis norm="Art. 12">12</verweis> einen Europäischen Zahlungsbefehl für den Teil der Forderung, dem der Antragesteller zugestimmt hat.</satz>
+          <satz zahl="2">Die Folgen hinsichtlich des verbleibenden Teils der ursprünglichen Forderung unterliegen nationalem Recht.</satz>
+        </absatz>
+        <absatz zahl="(3)">Antwortet der Antragsteller nicht innerhalb der von dem Gericht festgelegten Frist oder lehnt er den Vorschlag des Gerichts ab, so weist das Gericht den Antrag auf Erlass eines Europäischen Zahlungsbefehls insgesamt zurück.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Zurückweisung des Antrags</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Gericht weist den Antrag zurück,
+            <litera buchstabe="a)">wenn die in den Artikeln <verweis norm="Art. 2">2</verweis>, <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> genannten Voraussetzungen nicht erfüllt sind, oder</litera>
+            <litera buchstabe="b)">wenn die Forderung offensichtlich unbegründet ist, oder</litera>
+            <litera buchstabe="c)">wenn der Antragsteller nicht innerhalb der von dem Gericht gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 2 gesetzten Frist seine Antwort übermittelt, oder</litera>
+            <litera buchstabe="d)">wenn der Antragsteller gemäß Artikel <verweis norm="Art. 10">10</verweis> nicht innerhalb der von dem Gericht gesetzten Frist antwortet oder den Vorschlag des Gerichts ablehnt.</litera>
+          </satz>
+          <satz zahl="2">Der Antragsteller wird anhand des Formblatts D gemäß Anhang IV von den Gründen der Zurückweisung in Kenntnis gesetzt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Gegen die Zurückweisung des Antrags kann kein Rechtsmittel eingelegt werden.</absatz>
+        <absatz zahl="(3)">Die Zurückweisung des Antrags hindert den Antragsteller nicht, die Forderung mittels eines neuen Antrags auf Erlass eines Europäischen Zahlungsbefehls oder eines anderen Verfahrens nach dem Recht eines Mitgliedstaats geltend zu machen.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Erlass eines Europäischen Zahlungsbefehls</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Sind die in Artikel <verweis norm="Art. 8">8</verweis> genannten Voraussetzungen erfüllt, so erlässt das Gericht so bald wie möglich und in der Regel binnen 30 Tagen nach Einreichung eines entsprechenden Antrags einen Europäischen Zahlungsbefehl unter Verwendung des Formblatts E gemäß Anhang V.</satz>
+          <satz zahl="2">Bei der Berechnung der 30-tägigen Frist wird die Zeit, die der Antragsteller zur Vervollständigung, Berichtigung oder Änderung des Antrags benötigt, nicht berücksichtigt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Europäische Zahlungsbefehl wird zusammen mit einer Abschrift des Antragsformulars ausgestellt.</satz>
+          <satz zahl="2">Er enthält nicht die vom Antragsteller in den Anlagen 1 und 2 des Formblatts A gemachten Angaben.</satz>
+        </absatz>
+        <absatz zahl="(3)">In dem Europäischen Zahlungsbefehl wird der Antragsgegner davon in Kenntnis gesetzt, dass er
+          <litera buchstabe="a)">entweder den im Zahlungsbefehl aufgeführten Betrag an den Antragsteller zahlen kann, oder</litera>
+          <litera buchstabe="b)">gegen den Europäischen Zahlungsbefehl bei dem Ursprungsgericht Einspruch einlegen kann, indem er innerhalb von 30 Tagen ab dem Zeitpunkt der Zustellung des Zahlungsbefehls an ihn seinen Einspruch versendet.</litera>
+        </absatz>
+        <absatz zahl="(4)">In dem Europäischen Zahlungsbefehl wird der Antragsgegner davon unterrichtet, dass
+          <litera buchstabe="a)">der Zahlungsbefehl ausschließlich auf der Grundlage der Angaben des Antragstellers erlassen und vom Gericht nicht nachgeprüft wurde,</litera>
+          <litera buchstabe="b)">der Zahlungsbefehl vollstreckbar wird, wenn nicht bei dem Gericht nach Artikel <verweis norm="Art. 16">16</verweis> Einspruch eingelegt wird,</litera>
+          <litera buchstabe="c)">im Falle eines Einspruchs das Verfahren von den zuständigen Gerichten des Ursprungsmitgliedstaats gemäß den Regeln eines ordentlichen Zivilprozesses weitergeführt wird, es sei denn, der Antragsteller hat ausdrücklich beantragt, das Verfahren in diesem Fall zu beenden.</litera>
+        </absatz>
+        <absatz zahl="(5)">Das Gericht stellt sicher, dass der Zahlungsbefehl dem Antragsgegner gemäß den nationalen Rechtsvorschriften in einer Weise zugestellt wird, die den Mindestvorschriften der Artikel <verweis norm="Art. 13">13</verweis>, <verweis norm="Art. 14">14</verweis> und <verweis norm="Art. 15">15</verweis> genügen muss.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Zustellung mit Nachweis des Empfangs durch den Antragsgegner</titel>
+      <text>Der Europäische Zahlungsbefehl kann nach dem Recht des Staats, in dem die Zustellung erfolgen soll, dem Antragsgegner in einer der folgenden Formen zugestellt werden:
+        <litera buchstabe="a)">durch persönliche Zustellung, bei der der Antragsgegner eine Empfangsbestätigung unter Angabe des Empfangsdatums unterzeichnet,</litera>
+        <litera buchstabe="b)">durch persönliche Zustellung, bei der die zuständige Person, die die Zustellung vorgenommen hat, ein Dokument unterzeichnet, in dem angegeben ist, dass der Antragsgegner das Schriftstück erhalten hat oder dessen Annahme unberechtigt verweigert hat und an welchem Datum die Zustellung erfolgt ist,</litera>
+        <litera buchstabe="c)">durch postalische Zustellung, bei der der Antragsgegner die Empfangsbestätigung unter Angabe des Empfangsdatums unterzeichnet und zurückschickt,</litera>
+        <litera buchstabe="d)">durch elektronische Zustellung wie beispielsweise per Fax oder E-Mail, bei der der Antragsgegner eine Empfangsbestätigung unter Angabe des Empfangsdatums unterzeichnet und zurückschickt.</litera>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Zustellung ohne Nachweis des Empfangs durch den Antragsgegner</titel>
+      <text>
+        <absatz zahl="(1)">Der Europäische Zahlungsbefehl kann nach dem Recht des Staats, in dem die Zustellung erfolgen soll, dem Antragsgegner auch in einer der folgenden Formen zugestellt werden:
+          <litera buchstabe="a)">persönliche Zustellung unter der Privatanschrift des Antragsgegners an eine in derselben Wohnung wie der Antragsgegner lebende Person oder an eine dort beschäftigte Person;</litera>
+          <litera buchstabe="b)">wenn der Antragsgegner Selbstständiger oder eine juristische Person ist, persönliche Zustellung in den Geschäftsräumen des Antragsgegners an eine Person, die vom Antragsgegner beschäftigt wird;</litera>
+          <litera buchstabe="c)">Hinterlegung des Zahlungsbefehls im Briefkasten des Antragsgegners;</litera>
+          <litera buchstabe="d)">Hinterlegung des Zahlungsbefehls beim Postamt oder bei den zuständigen Behörden mit entsprechender schriftlicher Benachrichtigung im Briefkasten des Antragsgegners, sofern in der schriftlichen Benachrichtigung das Schriftstück eindeutig als gerichtliches Schriftstück bezeichnet oder darauf hingewiesen wird, dass die Zustellung durch die Benachrichtigung als erfolgt gilt und damit Fristen zu laufen beginnen;</litera>
+          <litera buchstabe="e)">postalisch ohne Nachweis gemäß Absatz 3, wenn der Antragsgegner seine Anschrift im Ursprungsmitgliedstaat hat;</litera>
+          <litera buchstabe="f)">elektronisch, mit automatisch erstellter Sendebestätigung, sofern sich der Antragsgegner vorab ausdrücklich mit dieser Art der Zustellung einverstanden erklärt hat.</litera>
+        </absatz>
+        <absatz zahl="(2)">Für die Zwecke dieser Verordnung ist eine Zustellung nach Absatz 1 nicht zulässig, wenn die Anschrift des Antragsgegners nicht mit Sicherheit ermittelt werden kann.</absatz>
+        <absatz zahl="(3)">Die Zustellung nach Absatz 1 Buchstaben a, b, c und d wird bescheinigt durch
+          <litera buchstabe="a)">ein von der zuständigen Person, die die Zustellung vorgenommen hat, unterzeichnetes Schriftstück mit den folgenden Angaben:
+            <litera buchstabe="i)">die gewählte Form der Zustellung, und</litera>
+            <litera buchstabe="ii)">das Datum der Zustellung sowie, und</litera>
+            <litera buchstabe="iii)">falls der Zahlungsbefehl einer anderen Person als dem Antragsgegner zugestellt wurde, der Name dieser Person und die Angabe ihres Verhältnisses zum Antragsgegner,</litera>
+            <zeilenumbruch/>oder
+          </litera>
+          <litera buchstabe="b)">eine Empfangsbestätigung der Person, der der Zahlungsbefehl zugestellt wurde, für die Zwecke von Absatz 1 Buchstaben a und b.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Zustellung an einen Vertreter</titel>
+      <text>Die Zustellung nach den Artikeln <verweis norm="Art. 13">13</verweis> oder <verweis norm="Art. 14">14</verweis> kann auch an den Vertreter des Antragsgegners bewirkt werden.</text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Einspruch gegen den Europäischen Zahlungsbefehl</titel>
+      <text>
+        <absatz zahl="(1)">Der Antragsgegner kann beim Ursprungsgericht Einspruch gegen den Europäischen Zahlungsbefehl unter Verwendung des Formblatts F gemäß Anhang VI einlegen, das dem Antragsgegner zusammen mit dem Europäischen Zahlungsbefehl zugestellt wird.</absatz>
+        <absatz zahl="(2)">Der Einspruch muss innerhalb von 30 Tagen ab dem Tag der Zustellung des Zahlungsbefehls an den Antragsgegner versandt werden.</absatz>
+        <absatz zahl="(3)">Der Antragsgegner gibt in dem Einspruch an, dass er die Forderung bestreitet, ohne dass er dafür eine Begründung liefern muss.</absatz>
+        <absatz zahl="(4)">Der Einspruch ist in Papierform oder durch andere — auch elektronische — Kommunikationsmittel, die im Ursprungsmitgliedstaat zulässig sind und dem Ursprungsgericht zur Verfügung stehen, einzulegen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der Einspruch ist vom Antragsgegner oder gegebenenfalls von seinem Vertreter zu unterzeichnen.</satz>
+          <satz zahl="2">Wird der Einspruch gemäß Absatz 4 auf elektronischem Weg eingelegt, so ist er nach Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 der Richtlinie 1999/93/EG zu unterzeichnen.</satz>
+          <satz zahl="3">Diese Signatur wird im Ursprungsmitgliedstaat anerkannt, ohne dass weitere Bedingungen festgelegt werden können.</satz>
+          <satz zahl="4">Eine solche elektronische Signatur ist jedoch nicht erforderlich, wenn und insoweit es bei den Gerichten des Ursprungsmitgliedstaats ein alternatives elektronisches Kommunikationssystem gibt, das einer bestimmten Gruppe von vorab registrierten und authentifizierten Nutzern zur Verfügung steht und die sichere Identifizierung dieser Nutzer ermöglicht.</satz>
+          <satz zahl="5">Die Mitgliedstaaten unterrichten die Kommission über derartige Kommunikationssysteme.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Wirkungen der Einlegung eines Einspruchs</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wird innerhalb der in Artikel <verweis norm="Art. 16">16</verweis> Absatz 2 genannten Frist Einspruch eingelegt, so wird das Verfahren vor den zuständigen Gerichten des Ursprungsmitgliedstaats gemäß den Regeln eines ordentlichen Zivilprozesses weitergeführt, es sei denn, der Antragsteller hat ausdrücklich beantragt, das Verfahren in einem solchen Fall zu beenden.</satz>
+          <satz zahl="2">Hat der Antragsteller seine Forderung im Wege des Europäischen Mahnverfahrens geltend gemacht, so wird seine Stellung in nachfolgenden ordentlichen Zivilprozessen durch keine Maßnahme nach nationalem Recht präjudiziert.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Überleitung in ein ordentliches Zivilverfahren im Sinne des Absatzes 1 erfolgt nach dem Recht des Ursprungsmitgliedstaats.</absatz>
+        <absatz zahl="(3)">Dem Antragsteller wird mitgeteilt, ob der Antragsgegner Einspruch eingelegt hat und ob das Verfahren als ordentlicher Zivilprozess weitergeführt wird.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Vollstreckbarkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wurde innerhalb der Frist des Artikels <verweis norm="Art. 16">16</verweis> Absatz 2 unter Berücksichtigung eines angemessenen Zeitraums für die Übermittlung kein Einspruch beim Ursprungsgericht eingelegt, so erklärt das Gericht den Europäischen Zahlungsbefehl unter Verwendung des Formblatts G gemäß Anhang VII unverzüglich für vollstreckbar.</satz>
+          <satz zahl="2">Das Ursprungsgericht überprüft das Zustellungsdatum des Europäischen Zahlungsbefehls.</satz>
+        </absatz>
+        <absatz zahl="(2)">Unbeschadet des Absatzes 1 richten sich die Voraussetzungen der Zwangsvollstreckung für die Vollstreckbarkeit nach den Rechtsvorschriften des Ursprungsmitgliedstaats.</absatz>
+        <absatz zahl="(3)">Das Gericht übersendet dem Antragsteller den vollstreckbaren Europäischen Zahlungsbefehl.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Abschaffung des Exequaturverfahrens</titel>
+      <text>Der im Ursprungsmitgliedstaat vollstreckbar gewordene Europäische Zahlungsbefehl wird in den anderen Mitgliedstaaten anerkannt und vollstreckt, ohne dass es einer Vollstreckbarerklärung bedarf und ohne dass seine Anerkennung angefochten werden kann.</text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Überprüfung in Ausnahmefällen</titel>
+      <text>
+        <absatz zahl="(1)">Nach Ablauf der in Artikel <verweis norm="Art. 16">16</verweis> Absatz 2 genannten Frist ist der Antragsgegner berechtigt, bei dem zuständigen Gericht des Ursprungsmitgliedstaats eine Überprüfung des Europäischen Zahlungsbefehls zu beantragen, falls
+          <litera buchstabe="a)">
+            <litera buchstabe="i)">der Zahlungsbefehl in einer der in Artikel <verweis norm="Art. 14">14</verweis> genannten Formen zugestellt wurde, und</litera>
+            <litera buchstabe="ii)">die Zustellung ohne Verschulden des Antragsgegners nicht so rechtzeitig erfolgt ist, dass er Vorkehrungen für seine Verteidigung hätte treffen können,</litera>
+            <zeilenumbruch/>oder
+          </litera>
+          <litera buchstabe="b)">der Antragsgegner aufgrund höherer Gewalt oder aufgrund außergewöhnlicher Umstände ohne eigenes Verschulden keinen Einspruch gegen die Forderung einlegen konnte,</litera>
+wobei in beiden Fällen vorausgesetzt wird, dass er unverzüglich tätig wird.
+        </absatz>
+        <absatz zahl="(2)">Ferner ist der Antragsgegner nach Ablauf der in Artikel <verweis norm="Art. 16">16</verweis> Absatz 2 genannten Frist berechtigt, bei dem zuständigen Gericht des Ursprungsmitgliedstaats eine Überprüfung des Europäischen Zahlungsbefehls zu beantragen, falls der Europäische Zahlungsbefehl gemessen an den in dieser Verordnung festgelegten Voraussetzungen oder aufgrund von anderen außergewöhnlichen Umständen offensichtlich zu Unrecht erlassen worden ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Weist das Gericht den Antrag des Antragsgegners mit der Begründung zurück, dass keine der Voraussetzungen für die Überprüfung nach den Absätzen 1 und 2 gegeben ist, bleibt der Europäische Zahlungsbefehl in Kraft.</satz>
+          <satz zahl="2">Entscheidet das Gericht, dass die Überprüfung aus einem der in den Absätzen 1 und 2 genannten Gründe gerechtfertigt ist, wird der Europäische Zahlungsbefehl für nichtig erklärt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Vollstreckung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Unbeschadet der Bestimmungen dieser Verordnung gilt für das Vollstreckungsverfahren das Recht des Vollstreckungsmitgliedstaats.</satz>
+          <satz zahl="2">Ein vollstreckbar gewordener Europäischer Zahlungsbefehl wird unter den gleichen Bedingungen vollstreckt wie eine im Vollstreckungsmitgliedstaat vollstreckbar gewordene Entscheidung.</satz>
+        </absatz>
+        <absatz zahl="(2)">Zur Vollstreckung in einem anderen Mitgliedstaat legt der Antragsteller den zuständigen Vollstreckungsbehörden dieses Mitgliedstaats folgende Dokumente vor:
+          <litera buchstabe="a)">eine Ausfertigung des von dem Ursprungsgericht für vollstreckbar erklärten Europäischen Zahlungsbefehls, die die für seine Beweiskraft erforderlichen Voraussetzungen erfüllt, und</litera>
+          <litera buchstabe="b)">
+            <satz zahl="1">gegebenenfalls eine Übersetzung des Europäischen Zahlungsbefehls in die Amtssprache des Vollstreckungsmitgliedstaats oder — falls es in diesem Mitgliedstaat mehrere Amtssprachen gibt — nach Maßgabe der Rechtsvorschriften dieses Mitgliedstaats in die Verfahrenssprache oder eine der Verfahrenssprachen des Ortes, an dem die Vollstreckung betrieben wird, oder in eine sonstige Sprache, die der Vollstreckungsmitgliedstaat zulässt.</satz>
+            <satz zahl="2">Jeder Mitgliedstaat kann angeben, welche Amtssprache oder Amtssprachen der Organe der Europäischen Union er neben seiner oder seinen eigenen für den Europäischen Zahlungsbefehl zulässt.</satz>
+            <satz zahl="3">Die Übersetzung ist von einer hierzu in einem der Mitgliedstaaten befugten Person zu beglaubigen.</satz>
+          </litera>
+        </absatz>
+        <absatz zahl="(3)">Einem Antragsteller, der in einem Mitgliedstaat die Vollstreckung eines in einem anderen Mitgliedstaat erlassenen Europäischen Zahlungsbefehls beantragt, darf wegen seiner Eigenschaft als Ausländer oder wegen Fehlens eines inländischen Wohnsitzes oder Aufenthaltsorts im Vollstreckungsmitgliedstaat eine Sicherheitsleistung oder Hinterlegung, unter welcher Bezeichnung es auch sei, nicht auferlegt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Verweigerung der Vollstreckung</titel>
+      <text>
+        <absatz zahl="(1)">Auf Antrag des Antragsgegners wird die Vollstreckung vom zuständigen Gericht im Vollstreckungsmitgliedstaat verweigert, wenn der Europäische Zahlungsbefehl mit einer früheren Entscheidung oder einem früheren Zahlungsbefehl unvereinbar ist, die bzw. der in einem Mitgliedstaat oder einem Drittland ergangen ist, sofern
+          <litera buchstabe="a)">die frühere Entscheidung oder der frühere Zahlungsbefehl zwischen denselben Parteien wegen desselben Streitgegenstands ergangen ist, und</litera>
+          <litera buchstabe="b)">die frühere Entscheidung oder der frühere Zahlungsbefehl die notwendigen Voraussetzungen für die Anerkennung im Vollstreckungsmitgliedstaat erfüllt, und</litera>
+          <litera buchstabe="c)">die Unvereinbarkeit im gerichtlichen Verfahren des Ursprungsmitgliedstaats nicht geltend gemacht werden konnte.</litera>
+        </absatz>
+        <absatz zahl="(2)">Auf Antrag wird die Vollstreckung ebenfalls verweigert, sofern und insoweit der Antragsgegner den Betrag, der dem Antragsteller in einem Europäischen Zahlungsbefehl zuerkannt worden ist, an diesen entrichtet hat.</absatz>
+        <absatz zahl="(3)">Ein Europäischer Zahlungsbefehl darf im Vollstreckungsmitgliedstaat in der Sache selbst nicht nachgeprüft werden.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Aussetzung oder Beschränkung der Vollstreckung</titel>
+      <text>Hat der Antragsgegner eine Überprüfung nach Artikel <verweis norm="Art. 20">20</verweis> beantragt, so kann das zuständige Gericht im Vollstreckungsmitgliedstaat auf Antrag des Antragsgegners
+        <litera buchstabe="a)">das Vollstreckungsverfahren auf Sicherungsmaßnahmen beschränken, oder</litera>
+        <litera buchstabe="b)">die Vollstreckung von der Leistung einer von dem Gericht zu bestimmenden Sicherheit abhängig machen, oder</litera>
+        <litera buchstabe="c)">unter außergewöhnlichen Umständen das Vollstreckungsverfahren aussetzen.</litera>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Rechtliche Vertretung</titel>
+      <text>Die Vertretung durch einen Rechtsanwalt oder sonstigen Rechtsbeistand ist nicht zwingend
+        <litera buchstabe="a)">für den Antragsteller im Hinblick auf die Beantragung eines Europäischen Zahlungsbefehls,</litera>
+        <litera buchstabe="b)">für den Antragsgegner bei Einlegung des Einspruchs gegen einen Europäischen Zahlungsbefehl.</litera>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Gerichtsgebühren</titel>
+      <text>
+        <absatz zahl="(1)">Die Gerichtsgebühren eines Europäischen Mahnverfahrens und eines ordentlichen Zivilprozesses, der sich an die Einlegung eines Einspruchs gegen den Europäischen Zahlungsbefehl in einem Mitgliedstaat anschließt, dürfen insgesamt nicht höher sein als die Gerichtsgebühren eines ordentlichen Zivilprozesses ohne vorausgehendes Europäisches Mahnverfahren in diesem Mitgliedstaat.</absatz>
+        <absatz zahl="(2)">Für die Zwecke dieser Verordnung umfassen die Gerichtsgebühren die dem Gericht zu entrichtenden Gebühren und Abgaben, deren Höhe nach dem nationalen Recht festgelegt wird.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Verhältnis zum nationalen Prozessrecht</titel>
+      <text>Sämtliche verfahrensrechtlichen Fragen, die in dieser Verordnung nicht ausdrücklich geregelt sind, richten sich nach den nationalen Rechtsvorschriften.</text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Verhältnis zur Verordnung (EG) Nr. 1348/2000</titel>
+      <text>Diese Verordnung berührt nicht die Anwendung der Verordnung (EG) Nr. 1348/2000 des Rates vom 29. Mai 2000 über die Zustellung gerichtlicher und außergerichtlicher Schriftstücke in Zivil- und Handelssachen in den Mitgliedstaaten.</text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Informationen zu den Zustellungskosten und zur Vollstreckung</titel>
+      <text>Die Mitgliedstaaten arbeiten zusammen, um der Öffentlichkeit und den Fachkreisen folgende Informationen zur Verfügung zu stellen:
+        <litera buchstabe="a)">Informationen zu den Zustellungskosten, und</litera>
+        <litera buchstabe="b)">Information darüber, welche Behörden im Zusammenhang mit der Vollstreckung für die Anwendung der Artikel <verweis norm="Art. 21">21</verweis>, <verweis norm="Art. 22">22</verweis> und <verweis norm="Art. 23">23</verweis> zuständig sind,</litera>
+insbesondere über das mit der Entscheidung 2001/470/EG des Rates eingerichtete Europäische Justizielle Netz für Zivil- und Handelssachen.
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Angaben zu den zuständigen Gerichten, den Überprüfungsverfahren, den Kommunikationsmitteln und den Sprachen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten teilen der Kommission bis zum 12. Juni 2008 Folgendes mit:
+            <litera buchstabe="a)">die Gerichte, die dafür zuständig sind, einen Europäischen Zahlungsbefehl zu erlassen;</litera>
+            <litera buchstabe="b)">Informationen über das Überprüfungsverfahren und die für die Anwendung des Artikels <verweis norm="Art. 20">20</verweis> zuständigen Gerichte;</litera>
+            <litera buchstabe="c)">die Kommunikationsmittel, die im Hinblick auf das Europäische Mahnverfahren zulässig sind und den Gerichten zur Verfügung stehen;</litera>
+            <litera buchstabe="d)">die nach Artikel <verweis norm="Art. 21">21</verweis> Absatz 2 Buchstabe b zulässigen Sprachen.</litera>
+          </satz>
+          <satz zahl="2">Die Mitgliedstaaten unterrichten die Kommission über alle späteren Änderungen dieser Angaben.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission macht die nach Absatz 1 mitgeteilten Angaben durch Veröffentlichung im Amtsblatt der Europäischen Union und durch andere geeignete Mittel öffentlich zugänglich.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Änderung der Anhänge</titel>
+      <text>Die Formblätter in den Anhängen werden nach dem in Artikel <verweis norm="Art. 31">31</verweis> Absatz 2 vorgesehenen Verfahren aktualisiert oder in technischer Hinsicht angepasst; solche Änderungen müssen den Vorschriften dieser Verordnung vollständig entsprechen.</text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Ausschuss</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission wird von dem nach Artikel <verweis norm="Art. 75">75</verweis> der Verordnung (EG) Nr. 44/2001 eingesetzten Ausschuss unterstützt.</absatz>
+        <absatz zahl="(2)">Wird auf diesen Absatz Bezug genommen, so gelten Artikel <verweis norm="Art. 5a">5a</verweis> Absätze 1 bis 4 und Artikel <verweis norm="Art. 7">7</verweis> des Beschlusses 1999/468/EG, unter Beachtung von dessen Artikel <verweis norm="Art. 8">8</verweis>.</absatz>
+        <absatz zahl="(3)">Der Ausschuss gibt sich eine Geschäftsordnung.</absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <titel>Überprüfung</titel>
+      <text>
+        <satz zahl="1">Die Kommission legt dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss bis zum 12. Dezember 2013 einen detaillierten Bericht über die Überprüfung des Funktionierens des Europäischen Mahnverfahrens vor.</satz>
+        <satz zahl="2">Dieser Bericht enthält eine Bewertung des Funktionierens des Verfahrens und eine erweiterte Folgenabschätzung für jeden Mitgliedstaat.</satz>
+        <satz zahl="3">Zu diesem Zweck und damit gewährleistet ist, dass die vorbildliche Praxis in der Europäischen Union gebührend berücksichtigt wird und die Grundsätze der besseren Rechtsetzung zum Tragen kommen, stellen die Mitgliedstaaten der Kommission Angaben zum grenzüberschreitenden Funktionieren des Europäischen Zahlungsbefehls zur Verfügung.</satz>
+        <satz zahl="4">Diese Angaben beziehen sich auf die Gerichtsgebühren, die Schnelligkeit des Verfahrens, die Effizienz, die Benutzerfreundlichkeit und die internen Mahnverfahren der Mitgliedstaaten.</satz>
+        <satz zahl="5">Dem Bericht der Kommission werden gegebenenfalls Vorschläge zur Anpassung der Verordnung beigefügt.</satz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>
+        <satz zahl="1">Diese Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</satz>
+        <satz zahl="2">Sie gilt ab dem 12. Dezember 2008 mit Ausnahme der Artikel <verweis norm="Art. 28">28</verweis>, <verweis norm="Art. 29">29</verweis>, <verweis norm="Art. 30">30</verweis> und <verweis norm="Art. 31">31</verweis>, die ab dem 12. Juni 2008 gelten.</satz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie (EU) 2019/771 des Europäischen Parlaments und des Rates vom 20. Mai 2019 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG</langtitel>
+    <kurztitel>Warenkauf-RL</kurztitel>
+    <fundstelle>ABl. L 136 vom 22.5.2019, S. 28</fundstelle>
+    <ausfertigung>2019-05-20</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L0771"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:51:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>
+        <satz zahl="1">Um auf dem Weltmarkt wettbewerbsfähig zu bleiben, muss die Union das Funktionieren des Binnenmarktes verbessern und sich den zahlreichen Herausforderungen einer zunehmend technologiegestützten Wirtschaft erfolgreich stellen.</satz>
+        <satz zahl="2">Mit der Strategie für einen digitalen Binnenmarkt für Europa wurde ein umfassender Rahmen geschaffen, der es einfacher machen wird, die digitale Dimension in den Binnenmarkt zu integrieren.</satz>
+        <satz zahl="3">Mit der ersten Säule der Strategie für einen digitalen Binnenmarkt soll die Fragmentierung des Handels innerhalb der EU überwunden werden, indem alle größeren Hindernisse für die Entwicklung des grenzüberschreitenden elektronischen Handels, auf den der bedeutendste Anteil des grenzüberschreitenden Warenkaufs zwischen Unternehmen und Verbrauchern entfällt, ins Visier genommen werden.</satz>
+      </text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>
+        <satz zahl="1">Artikel <verweis norm="Art. 26">26</verweis> Absätze 1 und 2 des Vertrags über die Arbeitsweise der Europäischen Union (AEUV) sehen vor, dass die Union Maßnahmen erlässt, um den Binnenmarkt, der einen Raum ohne Binnengrenzen umfasst, in dem der freie Verkehr von Waren und Dienstleistungen gewährleistet ist, zu verwirklichen oder dessen Funktionieren zu gewährleisten.</satz>
+        <satz zahl="2">Artikel <verweis norm="Art. 169">169</verweis> Absatz 1 und Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 169">169</verweis> Absatz 2 Buchstabe a AEUV sehen vor, dass die Union durch die Maßnahmen, die sie im Rahmen der Verwirklichung des Binnenmarkts nach Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 114">114</verweis> AEUV erlässt, einen Beitrag zur Erreichung eines hohen Verbraucherschutzniveaus leistet.</satz>
+        <satz zahl="3">Mit dieser Richtlinie soll für ein ausgewogenes Verhältnis zwischen dem Erreichen eines hohen Verbraucherschutzniveaus und der Förderung der Wettbewerbsfähigkeit von Unternehmen bei gleichzeitiger Wahrung des Subsidiaritätsprinzips gesorgt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>Bestimmte Aspekte von Verträgen über den Warenkauf sollten harmonisiert werden, wobei ein hohes Verbraucherschutzniveau grundlegende Voraussetzung ist, damit ein echter digitaler Binnenmarkt erreicht wird, für mehr Rechtssicherheit gesorgt wird und die Transaktionskosten, insbesondere für kleine und mittlere Unternehmen (KMU), gesenkt werden.</text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>
+        <satz zahl="1">Der elektronische Handel ist ein ausschlaggebender Wachstumsfaktor im Binnenmarkt.</satz>
+        <satz zahl="2">Sein Wachstumspotenzial wird jedoch bei weitem nicht voll genutzt.</satz>
+        <satz zahl="3">Um die Wettbewerbsfähigkeit der Union zu stärken und das Wachstum zu fördern, muss die Union schnell handeln und die Wirtschaftsteilnehmer dazu ermutigen, sich das volle Potenzial des Binnenmarkts zunutze zu machen.</satz>
+        <satz zahl="4">Dieses kann nur freigesetzt werden, wenn alle Marktteilnehmer einen reibungslosen Zugang zum grenzüberschreitenden Warenkauf, einschließlich Online-Geschäften haben.</satz>
+        <satz zahl="5">Die vertragsrechtlichen Regeln, auf denen die Geschäfte der Marktteilnehmer beruhen, gehören zu den wichtigsten Faktoren für die Entscheidung eines Unternehmens, Waren im grenzüberschreitenden Handel anzubieten.</satz>
+        <satz zahl="6">Diese Regeln beeinflussen auch die Verbraucher in ihrer Bereitschaft, dieser Art von Einkäufen Vertrauen entgegenzubringen.</satz>
+      </text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Die technologische Entwicklung hat zu einem wachsenden Markt für Waren geführt, die digitale Inhalte oder digitale Dienstleistungen enthalten oder mit diesen verbunden sind.</satz>
+        <satz zahl="2">Wegen der wachsenden Anzahl dieser Produkte und der schnell steigenden Akzeptanz der Verbraucher müssen auf Unionsebene Maßnahmen ergriffen werden, um ein hohes Verbraucherschutzniveau zu gewährleisten und die Rechtssicherheit bezüglich der Vorschriften, denen Kaufverträge für solche Produkte unterliegen, zu erhöhen.</satz>
+        <satz zahl="3">Die Erhöhung der Rechtssicherheit würde helfen, das Vertrauen der Verbraucher und Händler zu stärken.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>
+        <satz zahl="1">Trotz der vollständigen Harmonisierung der Vorschriften über die Lieferbedingungen und — hinsichtlich Fernabsatzverträgen oder außerhalb von Geschäftsräumen geschlossenen Verträgen — über vorvertragliche Informationspflichten und das Widerrufsrecht durch die Richtlinie 2011/83/EU des Europäischen Parlaments und des Rates ist bei den Vorschriften der Union für den Warenkauf nach wie vor eine starke Fragmentierung festzustellen.</satz>
+        <satz zahl="2">Andere zentrale Vertragsbestandteile wie die Anforderungen an die Vertragsmäßigkeit, Abhilfemaßnahmen im Falle einer Vertragswidrigkeit und die wesentlichen Modalitäten für deren Anwendung unterliegen zurzeit einer Mindestharmonisierung auf der Grundlage der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates.</satz>
+        <satz zahl="3">Den Mitgliedstaaten wurde die Möglichkeit gegeben, über die Unionsstandards hinauszugehen und Regeln einzuführen oder beizubehalten, die gewährleisten, dass ein noch höheres Verbraucherschutzniveau erreicht wird.</satz>
+        <satz zahl="4">Diese Möglichkeit wurde in Bezug auf verschiedene Elemente und in unterschiedlichem Ausmaß wahrgenommen.</satz>
+        <satz zahl="5">Bei den nationalen Vorschriften zur Umsetzung der Richtlinie 1999/44/EG kam es daher zu erheblichen Abweichungen bezüglich wesentlicher Elemente, wie etwa dem Bestehen oder Nichtbestehen einer Hierarchie der bestehenden Abhilfemöglichkeiten.</satz>
+      </text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>
+        <satz zahl="1">Die bestehenden Unterschiede können Unternehmen und Verbrauchern gleichermaßen schaden.</satz>
+        <satz zahl="2">Gemäß der Verordnung (EG) Nr. 593/2008 des Europäischen Parlaments und des Rates müssen Unternehmen, die ihre Tätigkeiten auf Verbraucher in anderen Mitgliedstaaten ausrichten, die zwingenden Verbrauchervertragsvorschriften des Staates erfüllen, in dem der Verbraucher seinen gewöhnlichen Aufenthalt hat.</satz>
+        <satz zahl="3">Aufgrund der Abweichungen zwischen diesen Vorschriften in den einzelnen Mitgliedstaaten können Unternehmen zusätzliche Kosten entstehen.</satz>
+        <satz zahl="4">Folglich könnten es viele Unternehmen vorziehen, nur im Inland tätig zu werden bzw. Ausfuhren auf einen oder zwei Mitgliedstaaten zu beschränken.</satz>
+        <satz zahl="5">Diese Entscheidung zur Minimierung von Kosten und Risiken im Zusammenhang mit dem grenzüberschreitenden Handel führt im Ergebnis zu entgangenen Möglichkeiten für eine Ausweitung der Geschäftstätigkeit und ungenutzten Größenvorteilen.</satz>
+        <satz zahl="6">KMU sind davon besonders stark betroffen.</satz>
+      </text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>
+        <satz zahl="1">Obwohl die Verbraucher bei Käufen im Ausland infolge der Anwendung der Verordnung (EG) Nr. 593/2008 ein hohes Schutzniveau genießen, leidet auch das Vertrauen der Verbraucher in grenzüberschreitende Geschäfte unter der bestehenden rechtlichen Fragmentierung.</satz>
+        <satz zahl="2">Zwar gründet dieses Misstrauen auf mehreren Faktoren, doch nimmt die Ungewissheit hinsichtlich der vertraglichen Rechte der Verbraucher einen besonderen Stellenwert unter den Bedenken von Verbrauchern ein.</satz>
+        <satz zahl="3">Bei dieser Ungewissheit spielt es keine Rolle, ob die Verbraucher gegenüber Verkäufern, die ihre grenzüberschreitenden Tätigkeiten auf sie ausrichten, durch die zwingenden Verbrauchervertragsvorschriften ihres eigenen Landes geschützt sind, oder ob sie mit Verkäufern, einen grenzüberschreitenden Vertrag abschließen, auch wenn der jeweilige Verkäufer nicht im Land des Verbrauchers gewerblich tätig ist.</satz>
+      </text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>
+        <satz zahl="1">Wenngleich der weitaus größte Anteil des grenzüberschreitenden Handels in der Union auf den Online-Warenkauf entfällt, behindern Unterschiede im nationalen Vertragsrecht sowohl Einzelhändler, die Kanäle des Fernabsatzes nutzen, als auch klassische Einzelhändler und hindern sie an einer grenzüberschreitenden Ausweitung ihrer Tätigkeit.</satz>
+        <satz zahl="2">Um gleiche Ausgangsbedingungen für alle Unternehmen, die Waren an Verbraucher verkaufen, zu schaffen, sollte diese Richtlinie alle Absatzkanäle erfassen.</satz>
+        <satz zahl="3">Durch die Festlegung einheitlicher Vorschriften für alle Absatzkanäle dürfte die Richtlinie Abweichungen verhindern, die zu unverhältnismäßigen Belastungen für die wachsende Zahl von Einzelhändlern in der Union, die alle Absatzkanäle nutzen, führen würden.</satz>
+        <satz zahl="4">Die Notwendigkeit, einheitliche Regeln für Verkäufe und Garantien für alle Absatzkanäle beizubehalten, wurde in der am 29. Mai 2017 veröffentlichten Eignungsprüfung der Kommission des Verbraucher- und Marketingrechts bestätigt, die auch die Richtlinie 1999/44/EG betraf.</satz>
+      </text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte die Vorschriften für den Kauf von Waren, einschließlich Waren mit digitalen Elementen, nur in Bezug auf die Vertragselemente abdecken, die im Hinblick auf die Überwindung der vertragsrechtlichen Hindernisse im Binnenmarkt besonders wichtig sind.</satz>
+        <satz zahl="2">Zu diesem Zweck sollten die Anforderungen an die Vertragsmäßigkeit, Abhilfen, die Verbrauchern im Falle nicht vertragsgemäßer Waren zur Verfügung stehen, sowie die wesentlichen Modalitäten für deren Inanspruchnahme vollständig harmonisiert und das Niveau des Verbraucherschutzes im Vergleich zu der Richtlinie 1999/44/EG angehoben werden.</satz>
+        <satz zahl="3">Die vollständige Harmonisierung einiger wesentlicher Elemente des Verbrauchervertragsrechts würde es Unternehmen — und insbesondere KMU — einfacher machen, ihre Produkte in anderen Mitgliedstaaten anzubieten.</satz>
+        <satz zahl="4">Die Verbraucher würden aufgrund einer vollständigen Harmonisierung der wesentlichsten Vorschriften von einem hohen Verbraucherschutzniveau und Wohlfahrtsgewinnen profitieren.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie ergänzt die Richtlinie 2011/83/EU.</satz>
+        <satz zahl="2">Während die Richtlinie 2011/83/EU hauptsächlich Vorschriften über vorvertragliche Informationspflichten, das Widerrufsrecht bei Fernabsatz- oder außerhalb von Geschäftsräumen geschlossenen Verträgen sowie Bestimmungen über Warenlieferung und Risikoübergang enthält, werden mit der vorliegenden Richtlinie Vorschriften über die Vertragsmäßigkeit der Waren, die Abhilfen bei nicht vertragsgemäßen Waren und die Modalitäten für deren Inanspruchnahme eingeführt.</satz>
+      </text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte nur für bewegliche körperliche Gegenstände gelten, die Waren im Sinne dieser Richtlinie darstellen.</satz>
+        <satz zahl="2">Den Mitgliedstaaten sollte es daher freistehen, Verträge über den Verkauf unbeweglicher Gegenstände, beispielsweise von Wohngebäuden, und ihrer Hauptkomponenten, die einen wesentlichen Teil dieser unbeweglichen Gegenstände bilden sollen, zu regeln.</satz>
+      </text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>
+        <satz zahl="1">Die vorliegende Richtlinie und die Richtlinie 2019/770 des Europäischen Parlaments und des Rates sollten einander ergänzen.</satz>
+        <satz zahl="2">Während in der vorliegenden Richtlinie Vorschriften über bestimmte Anforderungen an Verträge für den Warenkauf festgelegt werden, enthält die Richtlinie (EU) 2019/770 Vorschriften über bestimmte Anforderungen an Verträge für die Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen.</satz>
+        <satz zahl="3">Um den Erwartungen der Verbraucher zu entsprechen und einen klaren und einfachen Rechtsrahmen für Unternehmer, die digitale Inhalte anbieten, sicherzustellen, gilt die Richtlinie (EU) 2019/770 auch für digitale Inhalte, die auf körperlichen Datenträgern wie DVDs, CDs, USB-Sticks und Speicherkarten bereitgestellt werden, sowie für den körperlichen Datenträger selbst, sofern die körperlichen Datenträger ausschließlich als Träger der digitalen Inhalte dienen.</satz>
+        <satz zahl="4">Im Unterschied dazu sollte die vorliegende Richtlinie für Verträge über den Verkauf von Waren, einschließlich Waren mit digitalen Elementen, gelten, die einen digitalen Inhalt oder eine digitale Dienstleistung benötigen, um ihre Funktionen erfüllen zu können.</satz>
+      </text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>
+        <satz zahl="1">Der Begriff „Waren“ gemäß dieser Richtlinie sollte auch „Waren mit digitalen Elementen“ einschließen und sich dadurch auch auf alle digitalen Inhalte oder digitalen Dienstleistungen beziehen, die in diesen Waren enthalten sind oder so mit diesen Waren verbunden sind, dass die Waren ohne diese digitalen Inhalte oder digitalen Dienstleistungen ihre Funktionen nicht erfüllen könnten.</satz>
+        <satz zahl="2">Digitale Inhalte, die in einer Ware enthalten sind oder mit ihr verbunden sind, können alle Daten sein, die in digitaler Form erzeugt und bereitgestellt werden, wie Betriebssysteme, Anwendungen und andere Software.</satz>
+        <satz zahl="3">Digitale Inhalte können zum Zeitpunkt des Abschlusses des Kaufvertrags bereits installiert sein oder diesem Vertrag entsprechend erst später installiert werden.</satz>
+        <satz zahl="4">Zu digitalen Dienstleistungen, die mit einer Ware verbunden sind, können Dienstleistungen zählen, die die Erstellung, Verarbeitung, die Speicherung von oder den Zugang zu Daten in digitaler Form erlauben, wie Software as a Service, die in einer Cloud-Computing-Umgebung bereitgestellt wird, die fortlaufende Bereitstellung von Verkehrsdaten in einem Navigationssystem oder die fortlaufende Bereitstellung von individuell angepassten Trainingsplänen im Falle einer intelligenten Armbanduhr (smart watch).</satz>
+      </text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte für Verträge über den Verkauf von Waren gelten, einschließlich von Waren mit digitalen Elementen, bei denen das Fehlen von darin enthaltenen oder damit verbundenen digitalen Inhalten oder Dienstleistungen die Ware daran hindert, ihre Funktionen zu erfüllen und bei denen die digitalen Inhalte oder Dienstleistungen gemäß dem Kaufvertrag über diese Waren mit den Waren bereitgestellt werden.</satz>
+        <satz zahl="2">Ob die Bereitstellung enthaltener oder verbundener digitaler Inhalte oder Dienstleistungen Bestandteil des Kaufvertrags mit dem Verkäufer ist, sollte vom Inhalt dieses Kaufvertrags abhängen.</satz>
+        <satz zahl="3">Dies sollte für enthaltene oder verbundene digitale Inhalte oder Dienstleistungen gelten, deren Bereitstellung im Vertrag ausdrücklich vorgesehen ist.</satz>
+        <satz zahl="4">Dies sollte zudem für Kaufverträge gelten, die dahin gehend verstanden werden können, dass sie die Bereitstellung spezifischer digitaler Inhalte oder einer spezifischen digitalen Dienstleistung abdecken, weil diese bei Waren der gleichen Art üblich sind und der Verbraucher sie — in Anbetracht der Beschaffenheit der Waren und unter Berücksichtigung öffentlicher Erklärungen, die im Vorfeld des Vertragsschlusses von dem Verkäufer oder im Auftrag des Verkäufers oder anderen Personen in vorhergehenden Gliedern der Vertragskette, einschließlich des Herstellers abgegeben wurden — vernünftigerweise erwarten könnte.</satz>
+        <satz zahl="5">Würde beispielsweise in der betreffenden Werbung angegeben, dass ein Smart-TV eine bestimmte Video-Anwendung enthält, so würde diese Video-Anwendung als Bestandteil des Kaufvertrags angesehen werden.</satz>
+        <satz zahl="6">Dies sollte unabhängig davon gelten, ob der digitale Inhalt oder die digitale Dienstleistung auf der Ware selbst vorinstalliert ist oder anschließend auf einem anderen Gerät heruntergeladen werden muss und mit der Ware nur verbunden ist.</satz>
+        <satz zahl="7">Beispielsweise könnten auf einem Smartphone gemäß Kaufvertrag standardisierte vorinstallierte Anwendungen zu finden sein wie beispielsweise eine Alarmfunktion oder eine Kameraanwendung.</satz>
+        <satz zahl="8">Ein anderes mögliches Beispiel ist die intelligente Armbanduhr.</satz>
+        <satz zahl="9">In einem solchen Fall würde die Uhr selbst als die Ware mit digitalen Elementen gelten, die ihre Funktionen nur mittels einer Anwendung erfüllen kann, die gemäß Kaufvertrag bereitgestellt wird, aber vom Verbraucher auf ein Smartphone heruntergeladen werden muss.</satz>
+        <satz zahl="10">Die Anwendung wäre dann das verbundene digitale Element.</satz>
+        <satz zahl="11">Dies sollte auch gelten, wenn die enthaltenen oder verbundenen digitalen Inhalte oder Dienstleistungen nicht vom Verkäufer selbst, sondern gemäß Kaufvertrag von einem Dritten bereitgestellt werden.</satz>
+        <satz zahl="12">Bestehen Zweifel, ob die Bereitstellung von digitalen Inhalten oder Dienstleistungen Teil des Kaufvertrags ist, sollten die Bestimmungen dieser Richtlinie gelten, um Unsicherheit sowohl bei den Händlern als auch bei den Verbrauchern zu vermeiden.</satz>
+        <satz zahl="13">Darüber hinaus sollte das Bestehen einer bilateralen Vertragsbeziehung zwischen dem Verkäufer und dem Verbraucher, zu der die Bereitstellung enthaltener oder verbundener digitaler Inhalte oder digitaler Dienstleistungen gehört, nicht allein dadurch in Frage gestellt werden, dass der Verbraucher einer Lizenzvereinbarung mit einem Dritten zustimmen muss, um digitaler Inhalte oder digitaler Dienstleistungen nutzen zu können.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>
+        <satz zahl="1">Wenn hingegen die Waren ihre Funktionen auch ohne diese enthaltenen oder verbundenen digitalen Inhalte oder digitalen Dienstleistungen erfüllen können, oder wenn der Verbraucher einen Vertrag für die Bereitstellung der digitalen Inhalte oder Dienstleistungen abschließt, die nicht Bestandteil des Vertrags über den Verkauf von Waren mit digitalen Elementen ist, wäre dieser Vertrag als vom Vertrag über den Verkauf der Waren getrennt anzusehen, auch wenn der Verkäufer als Vermittler dieses zweiten Vertrags mit dem Drittanbieter fungiert und dieser Vertrag könnte in den Anwendungsbereich der Richtlinie (EU) 2019/770 fallen, sofern die Bedingungen der genannten Richtlinie erfüllt sind.</satz>
+        <satz zahl="2">Wenn der Verbraucher beispielsweise eine Spielanwendung aus einem App-Store auf ein Smartphone herunterlädt, ist der Vertrag über die Bereitstellung der Spielanwendung nicht Bestandteil des Kaufvertrags über das Smartphone selbst.</satz>
+        <satz zahl="3">Daher sollte die vorliegende Richtlinie nur für den Kaufvertrag über das Smartphone gelten, während die Bereitstellung der Spielanwendung unter die Richtlinie (EU) 2019/770 fallen sollte, sofern die Bedingungen der genannten Richtlinie erfüllt sind.</satz>
+        <satz zahl="4">Ein anderes Beispiel wäre eine Vereinbarung, wonach der Verbraucher ein Smartphone ausdrücklich ohne ein bestimmtes Betriebssystem kauft, und der Verbraucher anschließend einen Vertrag für die Bereitstellung eines Betriebssystems durch einen Dritten abschließt.</satz>
+        <satz zahl="5">In einem solchen Fall wäre die Bereitstellung des getrennt erworbenen Betriebssystems nicht Bestandteil des Kaufvertrags und würde daher nicht in den Geltungsbereich der vorliegenden Richtlinie, könnte aber in den Anwendungsbereich der Richtlinie (EU) 2019/770 fallen, sofern die Bedingungen der genannten Richtlinie erfüllt sind.</satz>
+      </text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>
+        <satz zahl="1">Für die Zwecke der Rechtssicherheit sollte diese Richtlinie eine Definition des Begriffs „Kaufvertrag“ enthalten und auch ihren Anwendungsbereich eindeutig festlegen.</satz>
+        <satz zahl="2">Der Anwendungsbereich dieser Richtlinie sollte auch Verträge über Waren einschließen, die — gegebenenfalls nach Vorgaben des Verbrauchers — noch hergestellt oder erzeugt werden müssen.</satz>
+        <satz zahl="3">Außerdem könnte die Montage oder Installierung von Waren in den Anwendungsbereich der Richtlinie fallen, wenn die Montage oder Installierung Bestandteil des Kaufvertrags ist und vom Verkäufer oder unter seiner Verantwortung ausgeführt werden muss.</satz>
+        <satz zahl="4">Wenn ein Vertrag sowohl Elemente eines Warenverkaufs als auch der Bereitstellung von Dienstleistungen enthält, soll das nationale Recht bestimmen, ob der ganze Vertrag als Kaufvertrag im Sinne dieser Richtlinie gelten kann.</satz>
+      </text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte nationales Recht unberührt lassen, soweit die betreffenden Angelegenheiten nicht durch diese Richtlinie geregelt sind, insbesondere die Rechtmäßigkeit der Waren, Schadensersatz und Aspekte des allgemeinen Vertragsrechts wie das Zustandekommen, die Gültigkeit, die Nichtigkeit oder die Wirkungen von Verträgen.</satz>
+        <satz zahl="2">Dasselbe sollte sowohl für die Folgen der Vertragsbeendigung und auch für bestimmte Aspekte der Nachbesserung und Ersatzlieferung gelten, die nicht in dieser Richtlinie geregelt werden.</satz>
+        <satz zahl="3">Bei der Regelung der Rechte der Parteien auf Zurückhaltung der Erfüllung ihrer Verpflichtungen oder von Teilen davon, bis die andere Partei ihre Verpflichtungen erfüllt, sollte es den Mitgliedstaaten nach wie vor freistehen, die Bedingungen und Modalitäten zu regeln, unter denen der Verbraucher die Zahlung des Preises zurückhalten kann.</satz>
+        <satz zahl="4">Die Mitgliedstaaten sollten außerdem die Ansprüche des Verbrauchers auf Entschädigung für Schäden, die durch Verstoß des Verkäufers gegen diese Richtlinie entstanden sind, weiterhin regeln können.</satz>
+        <satz zahl="5">Diese Richtlinie sollte nationale Vorschriften, die nicht im Besonderen für Verbraucherverträge gelten und spezifische Abhilfen für bestimmte Arten von Mängeln vorsehen, die zum Zeitpunkt des Abschlusses des Kaufvertrags nicht offenbar waren, ebenfalls unberührt lassen; gemeint sind nationale Bestimmungen die mitunter besondere Vorschriften für die Haftung des Verkäufers für versteckte Mängel festlegen.</satz>
+        <satz zahl="6">Ebenso wenig sollte diese Richtlinie nationale Vorschriften berühren, die dem Verbraucher im Fall einer Vertragswidrigkeit der Waren außervertragliche Rechtsbehelfe gegen Personen in vorhergehenden Gliedern der Vertragskette, beispielsweise Herstellern oder anderen Personen, die die Pflichten solcher Personen erfüllen, ermöglichen.</satz>
+      </text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>Diese Richtlinie sollte nicht die Freiheit der Mitgliedstaaten berühren, den Verbrauchern die Wahl einer spezifischen Abhilfe zu überlassen, wenn die Vertragswidrigkeit der Waren kurz nach der Lieferung offenbar wird, falls nationale Bestimmungen dem Verbraucher das Recht einräumen, mangelhafte Waren abzulehnen und den Vertrag als aufgelöst zu betrachten oder einen sofortigen Ersatz zu fordern, und zwar innerhalb einer bestimmten kurzen Frist nach der Lieferung der Waren, die 30 Tage nicht überschreiten sollte.</text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>Es sollte den Mitgliedstaaten nach wie vor freistehen, Informationspflichten des Verkäufers festzulegen, was den Abschluss des Vertrags oder die Pflicht des Verkäufers betrifft, den Verbraucher beispielsweise auf bestimmte Eigenschaften der Ware, auf die Eignung von vom Verbraucher zur Verfügung gestellten Materialien oder auf mögliche Nachteile bestimmter Wünsche des Verbrauchers, beispielsweise des Wunsches, einen bestimmten Stoff für die Fertigung eines Ballkleids zu verwenden, aufmerksam zu machen.</text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>
+        <satz zahl="1">Den Mitgliedstaaten sollte es zudem nach wie vor freistehen, die Anwendung der Vorschriften dieser Richtlinie auf Verträge auszudehnen, die vom Anwendungsbereich dieser Richtlinie ausgenommen sind, oder derartige Verträge auf andere Weise zu regeln.</satz>
+        <satz zahl="2">So sollte es den Mitgliedstaaten zum Beispiel nach wie vor freistehen, den Schutz, der durch diese Richtlinie den Verbrauchern gebotenen wird, auch auf natürliche oder juristische Personen auszudehnen, die keine Verbraucher im Sinne dieser Richtlinie sind, beispielsweise Nichtregierungsorganisationen, neu gegründete Unternehmen oder KMU.</satz>
+      </text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>
+        <satz zahl="1">Die Definition des Begriffs „Verbraucher“ sollte natürliche Personen, die außerhalb ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit handeln, umfassen.</satz>
+        <satz zahl="2">Jedoch sollte es den Mitgliedstaaten bei Verträgen mit doppeltem Zweck, wenn der Vertrag teilweise für gewerbliche und teilweise für nichtgewerbliche Zwecke geschlossen wird und der gewerbliche Zweck im Gesamtzusammenhang des Vertrags nicht überwiegend ist, nach wie vor freistehen, festzulegen, ob und unter welchen Bedingungen diese Person auch als Verbraucher betrachtet werden sollte.</satz>
+      </text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte für alle Verträge gelten, auf deren Grundlage der Verkäufer das Eigentum an einer Ware auf den Verbraucher überträgt oder sich zur Übertragung des Eigentums an dieser Ware auf den Verbraucher verpflichtet.</satz>
+        <satz zahl="2">Im Rahmen dieser Richtlinie könnten Plattformbetreiber als Verkäufer gelten, wenn sie bei dem Verkauf von Waren für die Zwecke ihrer eigenen geschäftlichen Tätigkeit und als direkte Vertragspartner des Verbrauchers tätig sind.</satz>
+        <satz zahl="3">Den Mitgliedstaaten sollte es nach wie vor freistehen, die Anwendung dieser Richtlinie auf Plattformbetreiber auszudehnen, die nicht den Anforderungen der Begriffsbestimmung für „Verkäufer“ im Sinne dieser Richtlinie entsprechen.</satz>
+      </text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Im Interesse eines ausgewogenen Gleichgewichts zwischen dem Erfordernis der Rechtssicherheit und einer angemessenen Flexibilität der Rechtsvorschriften sollte der Verweis in dieser Richtlinie darauf, was eine Person erwarten kann bzw. was von einer Person erwartet werden kann, als Verweis darauf verstanden werden, was „vernünftigerweise“ erwartet werden darf.</satz>
+        <satz zahl="2">Der Standard für „Vernünftigkeit“ bzw. „Angemessenheit“ sollte objektiv unter Berücksichtigung der Art und des Zwecks des Vertrags, der Umstände des Einzelfalls und der Gebräuche und Gepflogenheiten der Vertragsparteien bestimmt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>
+        <satz zahl="1">Um Klarheit darüber zu schaffen, was Verbraucher von Waren erwarten können und welcher Haftung der Verkäufer unterliegt, wenn er nicht liefert, was erwartet wird, müssen die Vorschriften zur Bestimmung der Vertragsmäßigkeit der Waren unbedingt vollständig harmonisiert werden.</satz>
+        <satz zahl="2">Alle Hinweise auf Vertragsmäßigkeit in dieser Richtlinie beziehen sich auf die Übereinstimmung der Waren mit dem Kaufvertrag.</satz>
+        <satz zahl="3">Um die berechtigten Interessen beider Parteien eines Kaufvertrags zu wahren, sollte die Vertragsmäßigkeit auf Grundlage von subjektiven und objektiven Anforderungen an die Vertragsmäßigkeit beurteilt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>
+        <satz zahl="1">Deshalb sollten die Waren den Anforderungen entsprechen, die der Verkäufer und der Verbraucher im Kaufvertrag vereinbart haben.</satz>
+        <satz zahl="2">Solche Anforderungen könnten unter anderem die Menge, die Qualität, die Art und Beschreibung der Waren, ihre Eignung für bestimmte Zwecke sowie die Lieferung von Waren mit dem vereinbarten Zubehör und etwaigen Anleitungen einschließen.</satz>
+        <satz zahl="3">Zu den Anforderungen des Kaufvertrags sollten die Anforderungen gehören, die sich aus vorvertraglichen Informationen ergeben, die gemäß der Richtlinie 2011/83/EU fester Bestandteil des Kaufvertrags sind.</satz>
+      </text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>
+        <satz zahl="1">Der Begriff „Funktionalität“ sollte so verstanden werden, dass er sich darauf bezieht, wie Waren ihre Funktionen ihrem Zweck entsprechend erfüllen können.</satz>
+        <satz zahl="2">Der Begriff „Interoperabilität“ bezieht sich auf die Frage, ob und in welchem Umfang die Waren mit einer anderen Hardware oder Software als derjenigen, mit der Waren derselben Art in der Regel benutzt werden, funktionieren.</satz>
+        <satz zahl="3">Das erfolgreiche Funktionieren könnte beispielsweise die Fähigkeit der Waren umfassen, Informationen mit einer solchen Software oder Hardware auszutauschen und die ausgetauschten Informationen zu nutzen.</satz>
+      </text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>
+        <satz zahl="1">Da die digitalen Inhalte oder digitalen Dienstleistungen, die in den Waren enthalten oder mit ihnen verbunden sind, ständig weiterentwickelt werden, könnten Verkäufer und Verbraucher vereinbaren, Aktualisierungen (Updates) für derartige Waren bereitzustellen.</satz>
+        <satz zahl="2">Die im Kaufvertrag vereinbarten Aktualisierungen können die digitalen Inhalte oder die digitalen Dienstleistungen der Waren verbessern, ihre Funktionen erweitern, sie an die technischen Entwicklungen anpassen, sie gegen neue Sicherheitsbedrohungen schützen oder anderen Zwecken dienen.</satz>
+        <satz zahl="3">Die Vertragsmäßigkeit von Waren mit digitalen Inhalten oder digitalen Dienstleistungen, die in den Waren enthalten oder mit ihnen verbunden sind, sollte daher auch hinsichtlich der Frage geprüft werden, ob die digitalen Inhalte oder die digitalen Dienstleistungen dieser Waren gemäß dem Kaufvertrag aktualisiert werden.</satz>
+        <satz zahl="4">Die unterbliebene Bereitstellung von im Kaufvertrag vereinbarten Aktualisierungen sollte als Vertragswidrigkeit der Waren betrachtet werden.</satz>
+        <satz zahl="5">Darüber hinaus sollten fehlerhafte oder unvollständige Aktualisierungen ebenfalls als Vertragswidrigkeit der Waren betrachtet werden, da dies bedeuten würde, dass solche Aktualisierungen nicht so ausgeführt werden, wie im Kaufvertrag festgelegt wurde.</satz>
+      </text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>
+        <satz zahl="1">Damit Waren vertragsgemäß sind, sollten sie nicht nur die subjektiven Anforderungen an die Vertragsmäßigkeit, sondern darüber hinaus die objektiven Anforderungen dieser Richtlinie an die Vertragsmäßigkeit erfüllen.</satz>
+        <satz zahl="2">Die Vertragsmäßigkeit sollte unter anderem anhand des Zwecks, für den Waren dieser Art üblicherweise verwendet werden, ob sie mit dem Zubehör und den Anleitungen geliefert werden, die der Verbraucher vernünftigerweise erwarten kann, und ob sie der Probe oder dem Muster entsprechen, das der Verkäufer dem Verbraucher zur Verfügung gestellt hat, beurteilt werden.</satz>
+        <satz zahl="3">Die Waren sollten auch die Eigenschaften und Merkmale aufweisen, die bei Waren derselben Art normal sind und die der Verbraucher angesichts der Art der Waren und unter Berücksichtigung etwaiger öffentlicher Aussagen, die von dem Verkäufer oder im Auftrag des Verkäufers oder einer anderen Person in vorhergehenden Gliedern der Vertragskette gemacht wurden, vernünftigerweise erwarten kann.</satz>
+      </text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>
+        <satz zahl="1">Zusätzlich zu vertraglich vereinbarten Aktualisierungen sollte der Verkäufer auch Aktualisierungen einschließlich Sicherheitsaktualisierungen bereitstellen, damit die Waren mit digitalen Elementen in vertragsgemäßem Zustand bleiben.</satz>
+        <satz zahl="2">Die Pflicht des Verkäufers sollte sich auf die Aktualisierungen beschränken, die notwendig sind, damit diese Waren den in dieser Richtlinie festgelegten objektiven und subjektiven Anforderungen an die Vertragsmäßigkeit weiterhin genügen.</satz>
+        <satz zahl="3">Sofern die Parteien vertraglich nichts anderes vereinbart haben, sollte der Verkäufer weder verpflichtet sein, verbesserte Versionen des digitalen Inhalts oder der digitalen Dienstleistung der Waren zur Verfügung zu stellen, noch die Funktionen der Waren zu verbessern oder auszuweiten, soweit dies über die Anforderungen an die Vertragsmäßigkeit hinausgeht.</satz>
+        <satz zahl="4">Wenn eine Aktualisierung seitens des Verkäufers oder eines Dritten, der gemäß Kaufvertrag den digitalen Inhalt oder die digitale Dienstleistung bereitstellt, die Vertragswidrigkeit einer Ware mit digitalen Elementen verursacht, sollte der Verkäufer für die Wiederherstellung der Vertragsmäßigkeit der Ware haften.</satz>
+        <satz zahl="5">Es sollte den Verbrauchern freistehen, die bereitgestellten Aktualisierungen zu installieren.</satz>
+        <satz zahl="6">Entscheidet sich der Verbraucher dafür, die Aktualisierungen nicht zu installieren, die notwendig sind, damit die Waren mit digitalen Elementen ihre Vertragsmäßigkeit beibehalten, sollte er jedoch nicht erwarten, dass die Vertragsmäßigkeit der Waren gewahrt bleibt.</satz>
+        <satz zahl="7">Der Verkäufer sollte den Verbraucher darüber informieren, dass sich die Entscheidung des Verbrauchers, Aktualisierungen nicht zu installieren, die für die Aufrechterhaltung der Vertragsmäßigkeit der Waren mit digitalen Elementen erforderlich sind, einschließlich der Sicherheitsaktualisierungen, auf die Haftung des Unternehmers für die Vertragsmäßigkeit dieser Merkmale der Waren mit digitalen Elementen, die durch die betreffenden Aktualisierungen gewahrt werden soll, auswirkt.</satz>
+        <satz zahl="8">Diese Richtlinie sollte die im Unionsrecht oder im nationalen Recht festgelegten Verpflichtungen zur Bereitstellung von Sicherheitsaktualisierungen unberührt lassen.</satz>
+      </text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>
+        <satz zahl="1">Grundsätzlich sollte der Verkäufer bei Waren mit digitalen Elementen, bei denen die digitalen Inhalte oder Dienstleistungen, die in den Waren enthalten sind oder mit ihnen verbunden sind, durch eine einmalige Bereitstellung verfügbar gemacht werden, nur für Vertragswidrigkeiten haften, die zum Zeitpunkt der Lieferung bestehen.</satz>
+        <satz zahl="2">Bei der Pflicht zur Bereitstellung von Aktualisierungen ist jedoch zu berücksichtigen, dass sich das digitale Umfeld derartiger Waren fortlaufend ändert.</satz>
+        <satz zahl="3">Daher sind Aktualisierungen ein notwendiges Instrument, das sicherstellt, dass die Waren genauso funktionieren wie zum Zeitpunkt der Lieferung.</satz>
+        <satz zahl="4">Zudem sind Waren mit digitalen Elementen im Gegensatz zu herkömmlichen Waren nicht vollständig außerhalb der Sphäre des Verkäufers, da der Verkäufer oder ein Dritter, der nach Kaufvertrag den digitalen Inhalt oder die digitale Dienstleistung bereitstellt, die Waren aus der Entfernung aktualisieren kann, in der Regel über das Internet.</satz>
+        <satz zahl="5">Deshalb sollte der Verkäufer in Fällen, in denen die digitalen Inhalte oder Dienstleistungen durch eine einmalige Bereitstellung verfügbar gemacht werden, für die Bereitstellung der Aktualisierungen haften, die erforderlich sind, um die Vertragsmäßigkeit der Waren mit digitalen Elementen während eines Zeitraums, den der Verbraucher vernünftigerweise erwarten kann, aufrechtzuerhalten, auch wenn die Waren zum Zeitpunkt der Lieferung vertragsgemäß waren.</satz>
+        <satz zahl="6">Der Zeitraum, innerhalb dessen der Verbraucher vernünftigerweise erwarten kann, Aktualisierungen zu erhalten, sollte auf der Grundlage der Art und des Zwecks der Waren und der digitalen Elemente und unter Berücksichtigung der Umstände und der Art des Kaufvertrags beurteilt werden.</satz>
+        <satz zahl="7">Ein Verbraucher würde normalerweise erwarten, Aktualisierungen zumindest so lange zu erhalten, wie der Zeitraum andauert, in dem der Verkäufer für Vertragswidrigkeiten haftet.</satz>
+        <satz zahl="8">In einigen Fällen könnte sich allerdings die vernünftige Erwartung des Verbrauchers über diesen Zeitraum hinaus erstrecken, was insbesondere hinsichtlich Sicherheitsaktualisierungen der Fall sein könnte.</satz>
+        <satz zahl="9">In anderen Fällen, beispielsweise bei Waren mit digitalen Elementen, deren Zweck zeitlich befristet ist, wäre die Pflicht des Verkäufers, Aktualisierungen bereitzustellen, regelmäßig auf diesen Zeitraum beschränkt.</satz>
+      </text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>
+        <satz zahl="1">Die Gewährleistung einer längeren Haltbarkeit von Waren ist wichtig für die Förderung nachhaltigerer Verbrauchergewohnheiten und einer Kreislaufwirtschaft.</satz>
+        <satz zahl="2">Zur Stärkung des Vertrauens in das Funktionieren des Binnenmarkts ist es gleichermaßen von zentraler Bedeutung, dass Produkte, die nicht den Anforderungen genügen, aus dem Unionsmarkt ausgeschlossen werden, was durch eine bessere Marktüberwachung und das Setzen der richtigen Anreize für die Wirtschaftsteilnehmer erreicht werden kann.</satz>
+        <satz zahl="3">Vor diesem Hintergrund sind produktspezifische Rechtsvorschriften der Union das am besten geeignete Instrument, um für bestimmte Arten oder Gruppen von Produkten unter Zugrundelegung geeigneter Kriterien Anforderungen an die Haltbarkeit und andere Produkteigenschaften einzuführen.</satz>
+        <satz zahl="4">Die Ziele dieser Richtlinie sollten daher die mit solchen produktspezifischen Rechtsvorschriften der Union verfolgten Ziele ergänzen, und die Haltbarkeit sollte als objektives Kriterium für die Beurteilung der Vertragsmäßigkeit von Waren in die Richtlinie aufgenommen werden.</satz>
+        <satz zahl="5">Dabei sollte sich die Haltbarkeit in dieser Richtlinie auf die Fähigkeit der Waren beziehen, ihre erforderlichen Funktionen und ihre Leistung bei normaler Verwendung zu behalten.</satz>
+        <satz zahl="6">Damit Waren vertragsgemäß sind, sollten sie eine Haltbarkeit haben, die für Waren derselben Art üblich ist und die der Verbraucher in Anbetracht der Art der spezifischen Waren, einschließlich der möglichen Notwendigkeit einer vernünftigen Wartung der Waren, wie etwa der regelmäßigen Inspektion oder des Austausches von Filtern in einem Auto, und unter Berücksichtigung öffentlicher Erklärungen, die von dem Verkäufer oder im Auftrag des Verkäufers oder einer anderen Person in vorhergehenden Gliedern der Vertragskette abgegeben wurden, vernünftigerweise erwarten kann.</satz>
+        <satz zahl="7">Bei der Beurteilung sollten auch alle anderen maßgeblichen Umstände berücksichtigt werden, wie beispielsweise der Preis der Ware und die Intensität oder Häufigkeit der Verwendung seitens des Verbrauchers.</satz>
+        <satz zahl="8">Darüber hinaus sollte sich der Verbraucher, soweit eine etwaige vorvertragliche Erklärung, die Bestandteil des Kaufvertrags ist, spezifische Angaben zur Haltbarkeit enthält, darauf als Bestandteil der subjektiven Anforderungen an die Vertragsmäßigkeit berufen können.</satz>
+      </text>
+    </norm>
+    <norm id="E33" typ="erwaegungsgrund">
+      <bezeichnung>E33</bezeichnung>
+      <text>
+        <satz zahl="1">Gemäß dieser Richtlinie sollte der Verkäufer verpflichtet sein, dem Verbraucher Waren zu liefern, die zum Zeitpunkt der Lieferung vertragsgemäß sind.</satz>
+        <satz zahl="2">Falls zum Zeitpunkt der Lieferung eine Vertragswidrigkeit vorliegt, ist es möglich, dass Verkäufer Ersatzteile verwenden, um ihre Pflicht zur Nachbesserung der Waren zu erfüllen.</satz>
+        <satz zahl="3">Diese Richtlinie sollte die Verkäufer zwar nicht — als objektive Anforderung an die Vertragsmäßigkeit — dazu verpflichten die Verfügbarkeit von Ersatzteilen während eines Zeitraums zu gewährleisten, doch sollte sie anderen Bestimmungen im nationalen Recht, die den Verkäufer, den Hersteller oder andere Personen in vorhergehenden Gliedern der Vertragskette verpflichten, die Verfügbarkeit von Ersatzteilen zu gewährleisten oder Verbraucher über diese Verfügbarkeit zu unterrichten, nicht berühren.</satz>
+      </text>
+    </norm>
+    <norm id="E34" typ="erwaegungsgrund">
+      <bezeichnung>E34</bezeichnung>
+      <text>
+        <satz zahl="1">Viele Waren müssen montiert oder installiert werden, bevor sie vom Verbraucher bestimmungsgemäß verwendet werden können.</satz>
+        <satz zahl="2">Darüber hinaus ist bei Waren mit digitalen Elementen die Installierung des digitalen Inhalts oder der digitalen Dienstleistung in der Regel Voraussetzung dafür, dass der Verbraucher diese Waren für den vorgesehenen Zweck verwenden kann.</satz>
+        <satz zahl="3">Aus diesem Grund sollte eine etwaige Vertragswidrigkeit, die auf eine unsachgemäße Montage oder Installierung der Waren, auch auf die unsachgemäße Installierung der digitalen Inhalte oder digitalen Dienstleistungen, die in den Waren enthalten oder mit ihnen verbunden sind, zurückzuführen ist, als Vertragswidrigkeit angesehen werden, wenn die Montage oder Installierung durch den Verkäufer oder unter seiner Verantwortung vorgenommen wurde.</satz>
+        <satz zahl="4">Wenn vorgesehen ist, dass die Waren vom Verbraucher montiert oder installiert werden, ist die Vertragswidrigkeit aufgrund einer unsachgemäßen Montage oder Installierung als Vertragswidrigkeit der Waren anzusehen, unabhängig davon, ob die Montage oder Installierung vom Verbraucher oder von einem Dritten unter der Verantwortung des Verbrauchers durchgeführt wurde, sofern die unsachgemäße Montage oder Installierung auf Mängel in den Anleitungen zurückzuführen ist, etwa auf unvollständige oder unklare Anleitungen, die die Verwendung dieser Anleitungen für den Durchschnittsverbraucher erschweren.</satz>
+      </text>
+    </norm>
+    <norm id="E35" typ="erwaegungsgrund">
+      <bezeichnung>E35</bezeichnung>
+      <text>
+        <satz zahl="1">Vertragsmäßigkeit sollte die Abwesenheit von Sachmängeln und Rechtsmängeln umfassen.</satz>
+        <satz zahl="2">Beschränkungen, die sich aus einer Verletzung von Rechten Dritter ergeben, insbesondere von Rechten des geistigen Eigentums, könnten die vertragsgemäße Nutzung von Waren verhindern oder einschränken.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sollten sicherstellen, dass der Verbraucher in derartigen Fällen Anspruch auf in der vorliegenden Richtlinie für Fälle von Vertragswidrigkeit vorgesehene Abhilfen hat, es sei denn, nationales Recht sieht in solchen Fällen die Nichtigkeit oder die Auflösung des Vertrags vor.</satz>
+      </text>
+    </norm>
+    <norm id="E36" typ="erwaegungsgrund">
+      <bezeichnung>E36</bezeichnung>
+      <text>
+        <satz zahl="1">Um für ausreichende Flexibilität der Vorschriften zu sorgen, beispielsweise im Hinblick auf den Verkauf von gebrauchten Waren, sollten die Parteien die Möglichkeit haben, von den in dieser Richtlinie vorgesehenen objektiven Anforderungen an die Vertragsmäßigkeit abzuweichen.</satz>
+        <satz zahl="2">Eine solche Abweichung sollte nur möglich sein, wenn der Verbraucher eigens davon unterrichtet wurde und wenn er ihr gesondert von anderen Erklärungen oder Vereinbarungen und durch sein aktives und eindeutiges Verhalten zugestimmt hat.</satz>
+      </text>
+    </norm>
+    <norm id="E37" typ="erwaegungsgrund">
+      <bezeichnung>E37</bezeichnung>
+      <text>
+        <satz zahl="1">Im Interesse einer höheren Rechtssicherheit sowohl für den Verbraucher als auch für den Verkäufer bedarf es einer klaren Angabe des Zeitpunkts, zu dem die Vertragsmäßigkeit der Waren beurteilt werden sollte.</satz>
+        <satz zahl="2">Für die Beurteilung der Vertragsmäßigkeit der Waren sollte der Zeitpunkt der Warenlieferung maßgeblich sein.</satz>
+        <satz zahl="3">Dies sollte auch gelten, wenn in den Waren digitale Inhalte oder digitale Dienstleistungen enthalten oder mit den Waren digitale Inhalte oder digitale Dienstleistungen verbunden sind, die durch eine einmalige Bereitstellung verfügbar gemacht werden.</satz>
+        <satz zahl="4">In Fällen, in denen die digitalen Inhalte oder digitalen Dienstleistungen, die in den Waren enthalten oder mit ihnen verbunden sind, jedoch fortlaufend über einen Zeitraum bereitgestellt werden müssen, sollte der maßgebliche Zeitpunkt für die Feststellung der Vertragsmäßigkeit dieser digitalen Inhalte oder digitalen Dienstleistungen nicht ein bestimmter Zeitpunkt, sondern ein Zeitraum, der mit dem Zeitpunkt der Lieferung beginnt, sein.</satz>
+        <satz zahl="5">Aus Gründen der Rechtssicherheit sollte sich dieser Zeitraum mit dem Zeitraum decken, in dem der Verkäufer für Vertragswidrigkeiten haftet.</satz>
+      </text>
+    </norm>
+    <norm id="E38" typ="erwaegungsgrund">
+      <bezeichnung>E38</bezeichnung>
+      <text>
+        <satz zahl="1">Die Bedeutung des Begriffs „Lieferung“ sollte nicht in dieser Richtlinie, sondern weiterhin im nationalen Recht geregelt werden.</satz>
+        <satz zahl="2">Dies gilt insbesondere für die Frage, was der Verkäufer tun muss, um seine Pflicht zur Lieferung der Waren zu erfüllen.</satz>
+        <satz zahl="3">Darüber hinaus sollten Verweise auf den Lieferzeitpunkt in dieser Richtlinie nicht die Vorschriften über den Risikoübergang berühren, die in der Richtlinie 2011/83/EU festgelegt und entsprechend in das Recht der Mitgliedstaaten umgesetzt wurden.</satz>
+      </text>
+    </norm>
+    <norm id="E39" typ="erwaegungsgrund">
+      <bezeichnung>E39</bezeichnung>
+      <text>
+        <satz zahl="1">Waren mit digitalen Elementen sollten dann als an den Verbraucher geliefert gelten, wenn sowohl die körperlichen Bestandteile der Waren geliefert wurden als auch die einmalige Bereitstellung der digitalen Inhalte oder digitalen Dienstleistungen erfolgt ist oder die fortlaufende Bereitstellung der digitalen Inhalte oder digitalen Dienstleistungen über einen Zeitraum begonnen hat.</satz>
+        <satz zahl="2">Dies bedeutet, dass der Verkäufer auch die digitalen Inhalte oder digitalen Dienstleistungen so für den Verbraucher verfügbar oder zugänglich machen sollte, dass die digitalen Inhalte oder digitalen Dienstleistungen oder etwaige Mittel, mit denen sie heruntergeladen werden können oder auf sie zugegriffen werden kann, in der Sphäre des Verbrauchers sind und keine weiteren Handlungen vonseiten des Verkäufers — beispielsweise die Bereitstellung eines Links oder einer Download-Option — erforderlich sind, damit der Verbraucher die digitalen Inhalte oder digitalen Dienstleistungen vertragsgemäß nutzen kann.</satz>
+        <satz zahl="3">Für die Feststellung der Vertragsmäßigkeit sollte in Fällen, in denen die körperlichen Bestandteile bereits zuvor geliefert wurden, daher der Zeitpunkt maßgeblich sein, zu dem die digitalen Inhalte oder digitalen Dienstleistungen bereitgestellt werden.</satz>
+        <satz zahl="4">Auf diese Weise kann sichergestellt werden, dass es einen einheitlichen Zeitpunkt des Beginns der Haftung für die körperlichen Bestandteile einerseits und die digitalen Elemente andererseits gibt.</satz>
+        <satz zahl="5">Darüber hinaus ist der Verbraucher in vielen Fällen nicht in der Lage, Mängel der körperlichen Bestandteile zu erkennen, bevor die digitalen Inhalte oder digitalen Dienstleistungen bereitgestellt sind.</satz>
+      </text>
+    </norm>
+    <norm id="E40" typ="erwaegungsgrund">
+      <bezeichnung>E40</bezeichnung>
+      <text>
+        <satz zahl="1">Wenn die Waren eine Montage oder Installierung durch den Verkäufer erfordern, ist der Verbraucher in bestimmten Fällen nicht in der Lage, die Waren zu verwenden oder Mängel zu erkennen, bevor die Montage oder Installierung abgeschlossen ist.</satz>
+        <satz zahl="2">Aus diesem Grund sollten die Waren in Fällen, in denen im Kaufvertrag vorgesehen ist, dass diese vom Verkäufer oder unter Verantwortung des Verkäufers montiert oder installiert werden, dann als an den Verbraucher geliefert betrachtet werden, wenn die Montage oder Installierung abgeschlossen ist.</satz>
+      </text>
+    </norm>
+    <norm id="E41" typ="erwaegungsgrund">
+      <bezeichnung>E41</bezeichnung>
+      <text>
+        <satz zahl="1">Zur Gewährleistung der Rechtssicherheit für den Verkäufer und zur Förderung des allgemeinen Vertrauens der Verbraucher in grenzüberschreitende Kaufgeschäfte muss ein Zeitraum festgelegt werden, in dem der Verbraucher Anspruch auf Abhilfen für Vertragswidrigkeiten hat, die zu dem für die Feststellung der Vertragsmäßigkeit maßgeblichen Zeitpunkt bestehen.</satz>
+        <satz zahl="2">Da eine überwiegende Mehrheit der Mitgliedstaaten bei der Umsetzung der Richtlinie 1999/44/EG einen Zeitraum von zwei Jahren vorgesehen hat und dieser Zeitraum von den Marktteilnehmern in der Praxis für angemessen erachtet wird, sollte daran festgehalten werden.</satz>
+        <satz zahl="3">Derselbe Zeitraum sollte für Waren mit digitalen Elementen gelten.</satz>
+        <satz zahl="4">Ist im Vertrag jedoch die fortlaufende Bereitstellung über einen Zeitraum von mehr als zwei Jahren vorgesehen, so sollte der Verbraucher Anspruch auf Abhilfen für jede Vertragswidrigkeit eines digitalen Inhalts oder einer digitalen Dienstleistung haben, die innerhalb des Zeitraums eintritt oder offenbar wird, in dem der digitale Inhalt oder die digitale Dienstleistung laut Vertrag bereitzustellen ist.</satz>
+        <satz zahl="5">Um den Mitgliedstaaten eine gewisse Flexibilität einzuräumen, sodass sie in ihrem nationalen Recht ein höheres Verbraucherschutzniveau festlegen können, sollte es ihnen freistehen, längere Fristen für die Haftung des Verkäufers vorzuschreiben als in dieser Richtlinie vorgesehen.</satz>
+      </text>
+    </norm>
+    <norm id="E42" typ="erwaegungsgrund">
+      <bezeichnung>E42</bezeichnung>
+      <text>
+        <satz zahl="1">Aus Gründen der Kohärenz mit den bestehenden nationalen Rechtssystemen sollte es den Mitgliedstaaten freistehen vorzusehen, dass Verkäufer für eine Vertragswidrigkeit, die innerhalb eines Zeitraums auftritt, haften, wobei für diesen Zeitraum gleichzeitig auch eine Verjährungsfrist vorgesehen sein kann, oder dass die Abhilfen der Verbraucher nur einer Verjährungsfrist unterliegen.</satz>
+        <satz zahl="2">Im erstgenannten Fall sollten die Mitgliedstaaten sicherstellen, dass der Zeitraum, in dem der Verkäufer haftet, nicht durch die Verjährungsfrist für die Abhilfen des Verbrauchers umgangen wird.</satz>
+        <satz zahl="3">Wenn durch diese Richtlinie deshalb auch nicht der Zeitpunkt des Beginns der nationalen Verjährungsfristen harmonisiert werden sollte, sollte sie doch sicherstellen, dass solche Verjährungsfristen nicht das Recht der Verbraucher einschränken, ihre Abhilfen für eine Vertragswidrigkeit auszuüben, die während des Zeitraums offenbar wird, in dem der Verkäufer für eine Vertragswidrigkeit haftet.</satz>
+        <satz zahl="4">Im letzteren Fall sollten die Mitgliedstaaten in der Lage sein, nur eine Verjährungsfrist für die Abhilfen des Verbrauchers beizubehalten oder einzuführen, ohne einen bestimmten Zeitraum festzulegen, in dem die Vertragswidrigkeit offenbar werden muss, damit der Verkäufer haftet.</satz>
+        <satz zahl="5">Um sicherzustellen, dass die Verbraucher auch in solchen Fällen gleichermaßen geschützt sind, sollten die Mitgliedstaaten dafür sorgen, dass in den Fällen, in denen nur eine Verjährungsfrist gilt, diese es den Verbrauchern ermöglichen sollte, ihre Abhilfen für eine Vertragswidrigkeit in Anspruch zu nehmen, die zumindest während des Zeitraums offenbar wird, der in dieser Richtlinie als Haftungszeitraum vorgesehen ist.</satz>
+      </text>
+    </norm>
+    <norm id="E43" typ="erwaegungsgrund">
+      <bezeichnung>E43</bezeichnung>
+      <text>
+        <satz zahl="1">Unter bestimmten Gesichtspunkten könnte es gerechtfertigt sein, gebrauchte Waren anders zu behandeln.</satz>
+        <satz zahl="2">Auch wenn eine Gewährleistungs- oder Verjährungsfrist von zwei Jahren oder länger grundsätzlich die Interessen sowohl des Verkäufers als auch des Verbrauchers in Einklang bringt, könnte dies bei gebrauchten Waren nicht zutreffen.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sollten es daher den Parteien ermöglichen dürfen, sich auf eine kürzere Gewährleistungs- oder Verjährungsfrist für derartige Waren zu einigen.</satz>
+        <satz zahl="4">Der Umstand, dass es den Parteien überlassen bleibt, diese Frage in einer vertraglichen Vereinbarung zu regeln, erhöht die Vertragsfreiheit und stellt sicher, dass der Verbraucher darüber informiert werden muss, dass es sich bei der Ware um eine gebrauchte Ware handelt und dass für sie eine kürzere Gewährleistungs- oder Verjährungsfrist gilt.</satz>
+        <satz zahl="5">Eine derartige vertraglich vereinbarte Frist sollte jedoch nicht weniger als ein Jahr betragen.</satz>
+      </text>
+    </norm>
+    <norm id="E44" typ="erwaegungsgrund">
+      <bezeichnung>E44</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte nicht die Bedingungen regeln, unter denen der in dieser Richtlinie vorgesehene Haftungszeitraum oder eine Verjährungsfrist gehemmt oder unterbrochen werden kann.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten daher eine Hemmung oder Unterbrechung der Gewährleistungs- oder Verjährungsfrist vorsehen können, beispielsweise im Falle einer Nachbesserung, Ersatzlieferung oder von Verhandlungen zwischen dem Verkäufer und dem Verbraucher im Hinblick auf eine gütliche Einigung.</satz>
+      </text>
+    </norm>
+    <norm id="E45" typ="erwaegungsgrund">
+      <bezeichnung>E45</bezeichnung>
+      <text>
+        <satz zahl="1">Innerhalb eines Zeitraums von einem Jahr oder eines Zeitraums von zwei Jahren — falls sich die Mitgliedstaaten für diese Frist entscheiden — sollte der Verbraucher lediglich nachweisen müssen, dass die Ware vertragswidrig ist, ohne jedoch auch nachweisen zu müssen, dass die Vertragswidrigkeit tatsächlich bereits zu dem für die Feststellung der Vertragsmäßigkeit maßgebenden Zeitpunkt bestand.</satz>
+        <satz zahl="2">Um den Anspruch eines Verbrauchers abzuwehren, müsste der Verkäufer nachweisen, dass die Vertragswidrigkeit zu diesem Zeitpunkt nicht bestand.</satz>
+        <satz zahl="3">Zudem könnte in manchen Fällen die Vermutung, dass die Vertragswidrigkeit zu dem für die Feststellung der Vertragsmäßigkeit maßgebenden Zeitpunkt bestand, mit der Art der Waren oder der Art der Vertragswidrigkeit unvereinbar sein.</satz>
+        <satz zahl="4">Ersteres könnte bei Waren der Fall sein, die aufgrund ihrer Art eine Qualitätsminderung erfahren, etwa verderbliche Produkte wie beispielsweise Blumen oder Waren, die nur zur einmaligen Verwendung bestimmt sind.</satz>
+        <satz zahl="5">Ein Beispiel für Letzteres würde eine Vertragswidrigkeit sein, die ausschließlich auf eine Handlung des Verbrauchers oder eine eindeutige externe Ursache zurückzuführen ist, die erst nach der Lieferung der Waren an den Verbraucher eingetreten ist.</satz>
+        <satz zahl="6">Im Falle von Waren mit digitalen Elementen sollte, wenn im Vertrag die fortlaufende Lieferung des digitalen Inhalts oder der digitalen Dienstleistung vorgesehen ist, der Verbraucher nicht nachweisen müssen, dass der digitale Inhalt oder die digitale Dienstleistung während des für die Feststellung der Vertragsmäßigkeit maßgebenden Zeitraums vertragswidrig war.</satz>
+        <satz zahl="7">Um den Anspruch eines Verbrauchers abzuwehren, müsste der Verkäufer nachweisen, dass der digitale Inhalt oder die digitale Dienstleistung während dieses Zeitraums vertragsgemäß war.</satz>
+      </text>
+    </norm>
+    <norm id="E46" typ="erwaegungsgrund">
+      <bezeichnung>E46</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten Bestimmungen beibehalten oder einführen dürfen, nach denen der Verbraucher seine Rechte nur geltend machen kann, wenn er den Verkäufer innerhalb eines Zeitraums von nicht weniger als zwei Monaten ab dem Zeitpunkt, zu dem er die Vertragswidrigkeit festgestellt hat, über die Vertragswidrigkeit unterrichtet.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten ein höheres Verbraucherschutzniveau gewährleisten dürfen, indem sie keine derartige Verpflichtung einführen.</satz>
+      </text>
+    </norm>
+    <norm id="E47" typ="erwaegungsgrund">
+      <bezeichnung>E47</bezeichnung>
+      <text>
+        <satz zahl="1">Zur Erhöhung der Rechtssicherheit und zur Beseitigung eines der größten Hindernisse für die Entwicklung des Binnenmarkts sollten die Abhilfen, die Verbrauchern bei einer Vertragswidrigkeit von Waren zur Verfügung stehen, und die Bedingungen, unter denen sie solche Abhilfen in Anspruch nehmen können, mit dieser Richtlinie vollständig harmonisiert werden.</satz>
+        <satz zahl="2">Insbesondere sollte der Verbraucher bei Vertragswidrigkeit Anspruch auf Herstellung des vertragsgemäßen Zustands der Waren, auf eine anteilige Minderung des Preises oder auf Beendigung des Vertrags haben.</satz>
+      </text>
+    </norm>
+    <norm id="E48" typ="erwaegungsgrund">
+      <bezeichnung>E48</bezeichnung>
+      <text>
+        <satz zahl="1">Im Hinblick auf die Herstellung des vertragsgemäßen Zustands der Waren sollten Verbraucher zwischen Nachbesserung und Ersatzlieferung wählen können.</satz>
+        <satz zahl="2">Wird dem Verbraucher die Möglichkeit geboten, eine Nachbesserung zu verlangen, dürfte dies einen nachhaltigen Verbrauch fördern und zur Verlängerung der Haltbarkeit von Produkten beitragen.</satz>
+        <satz zahl="3">Die Möglichkeit für den Verbraucher, zwischen Nachbesserung und Ersatzlieferung zu wählen, sollte nur dann beschränkt werden, wenn die gewählte Möglichkeit rechtlich oder tatsächlich unmöglich wäre oder wenn sie dem Verkäufer im Vergleich zu der anderen in Betracht kommenden Option unverhältnismäßige Kosten verursachen würde.</satz>
+        <satz zahl="4">So könnte es beispielsweise unverhältnismäßig sein, wegen eines kleinen Kratzers die Ersetzung einer Ware zu verlangen, wenn eine solche Ersatzlieferung erhebliche Kosten verursachen würde und der Kratzer ohne Probleme beseitigt werden könnte.</satz>
+      </text>
+    </norm>
+    <norm id="E49" typ="erwaegungsgrund">
+      <bezeichnung>E49</bezeichnung>
+      <text>
+        <satz zahl="1">Der Verkäufer sollte die Möglichkeit haben, die Herstellung des vertragsgemäßen Zustands der Waren zu verweigern, wenn ihm sowohl eine Nachbesserung als auch eine Ersatzlieferung unmöglich sind oder unverhältnismäßige Kosten verursachen würden.</satz>
+        <satz zahl="2">Dasselbe sollte gelten, wenn entweder eine Nachbesserung oder eine Ersatzlieferung nicht möglich ist und die alternative Abhilfe dem Verkäufer unverhältnismäßige Kosten verursachen würde.</satz>
+        <satz zahl="3">Wenn sich die Waren beispielsweise an einem anderen Ort befinden als dem, von dem aus sie ursprünglich geliefert wurden, könnten dem Verkäufer unverhältnismäßige Versand- und Beförderungskosten entstehen.</satz>
+      </text>
+    </norm>
+    <norm id="E50" typ="erwaegungsgrund">
+      <bezeichnung>E50</bezeichnung>
+      <text>
+        <satz zahl="1">Wenn eine Vertragswidrigkeit offenbar wird, sollte der Verbraucher den Verkäufer darüber informieren, um dem Verkäufer die Möglichkeit zu geben, den vertragsgemäßen Zustand der Waren herzustellen.</satz>
+        <satz zahl="2">Der Verkäufer sollte dies innerhalb eines angemessenen Zeitraums tun.</satz>
+        <satz zahl="3">Daher sollte der Verbraucher grundsätzlich nicht sofort Anspruch auf eine Preisminderung oder die Beendigung des Vertrags haben, sondern dem Verkäufer eine angemessene Frist für die Nachbesserung der vertragswidrigen Ware oder eine Ersatzlieferung einräumen.</satz>
+        <satz zahl="4">Ist die angemessene Frist verstrichen, ohne dass der Verkäufer die Ware nachgebessert oder ersetzt hat, sollte der Verbraucher Anspruch darauf haben, ohne weiteres Warten eine Preisminderung oder die Beendigung des Vertrags zu fordern und zu erhalten.</satz>
+      </text>
+    </norm>
+    <norm id="E51" typ="erwaegungsgrund">
+      <bezeichnung>E51</bezeichnung>
+      <text>
+        <satz zahl="1">Hat die Nachbesserung oder die Ersatzlieferung dem Verbraucher keine sachgemäße Abhilfe für die Vertragswidrigkeit gebracht, sollte der Verbraucher Anspruch auf eine Preisminderung oder die Beendigung des Vertrags haben.</satz>
+        <satz zahl="2">Dies sollte besonders dann der Fall sein, wenn der Verkäufer die Nachbesserung oder die Ersatzlieferung nicht vorgenommen hat, wenn aus den Umständen klar zu erkennen ist, dass der Verkäufer die Nachbesserung oder die Ersatzlieferung nicht vornehmen wird, oder wenn der Verkäufer die Herstellung des vertragsgemäßen Zustands der Waren verweigert hat, weil Nachbesserung oder Ersatzlieferung nicht möglich sind oder ihm unverhältnismäßige Kosten verursachen würden.</satz>
+      </text>
+    </norm>
+    <norm id="E52" typ="erwaegungsgrund">
+      <bezeichnung>E52</bezeichnung>
+      <text>
+        <satz zahl="1">In bestimmten Fällen könnte es gerechtfertigt sein, dass der Verbraucher Anspruch auf eine sofortige Preisminderung oder Beendigung des Vertrags haben sollte.</satz>
+        <satz zahl="2">Wenn der Verkäufer Schritte unternommen hat, um den vertragsgemäßen Zustand der Waren herzustellen, anschließend jedoch eine Vertragswidrigkeit offenbar wird, sollte objektiv bestimmt werden, ob der Verbraucher weitere Bemühungen des Verkäufers, den vertragsgemäßen Zustand der Waren herzustellen, akzeptieren sollte, wobei alle Umstände des Falles wie Art und Wert der Waren und Art und Bedeutung der Vertragswidrigkeit zu berücksichtigen sind.</satz>
+        <satz zahl="3">Insbesondere bei teuren oder komplexen Waren könnte es gerechtfertigt sein, dem Verkäufer einen weiteren Versuch zur Behebung der Vertragswidrigkeit zu gestatten.</satz>
+        <satz zahl="4">Außerdem sollte berücksichtigt werden, ob vom Verbraucher erwartet werden kann, dass er weiterhin darauf vertraut, dass der Verkäufer in der Lage ist, den vertragsgemäßen Zustand der Waren herzustellen, beispielsweise weil dasselbe Problem zum zweiten Mal auftritt.</satz>
+        <satz zahl="5">Gleichermaßen könnte die Vertragswidrigkeit in bestimmten Fällen so schwerwiegend sein, dass der Verbraucher nicht mehr darauf vertrauen kann, dass der Verkäufer in der Lage ist, den vertragsgemäßen Zustand der Waren herzustellen, beispielsweise wenn die Vertragswidrigkeit die Möglichkeit des Verbrauchers zur normalen Verwendung der Waren ernsthaft beeinträchtigt und von ihm nicht erwartet werden kann, darauf zu vertrauen, dass eine Nachbesserung oder Ersatzlieferung durch den Verkäufer dem Problem abhelfen würde.</satz>
+      </text>
+    </norm>
+    <norm id="E53" typ="erwaegungsgrund">
+      <bezeichnung>E53</bezeichnung>
+      <text>Um ein ausgewogenes Verhältnis zwischen den Rechten und Pflichten der Vertragsparteien zu wahren, sollte der Verbraucher nur dann Anspruch auf Beendigung des Vertrags haben, wenn die Vertragswidrigkeit nicht geringfügig ist.</text>
+    </norm>
+    <norm id="E54" typ="erwaegungsgrund">
+      <bezeichnung>E54</bezeichnung>
+      <text>Die Mitgliedstaaten sollten die Bedingungen regeln können, unter denen die Leistung des Schuldners von einer anderen Person erbracht werden kann, beispielsweise die Bedingungen, unter denen die Pflicht des Verkäufers zur Nachbesserung einer Ware vom Verbraucher oder einem Dritten auf Kosten des Verkäufers erfüllt werden kann.</text>
+    </norm>
+    <norm id="E55" typ="erwaegungsgrund">
+      <bezeichnung>E55</bezeichnung>
+      <text>
+        <satz zahl="1">Damit die Verbraucher vor erheblichen Verzögerungen geschützt sind, sollten Nachbesserungen oder Ersatzlieferungen innerhalb einer angemessenen Frist erfolgreich vorgenommen werden.</satz>
+        <satz zahl="2">Die als angemessen erachtete Frist für die Vornahme einer Nachbesserung oder Ersatzlieferung sollte der kürzesten Frist entsprechen, in der eine Nachbesserung oder Ersatzlieferung vorgenommen werden kann.</satz>
+        <satz zahl="3">Diese Frist sollte objektiv unter Berücksichtigung der Art und der Komplexität der Waren, der Art und der Schwere der Vertragswidrigkeit sowie des für eine Nachbesserung oder Ersatzlieferung erforderlichen Aufwands festgestellt werden.</satz>
+        <satz zahl="4">Bei der Umsetzung dieser Richtlinie sollten die Mitgliedstaaten auslegen können, was unter einer angemessenen Frist für die Nachbesserung oder Ersatzlieferung zu verstehen ist, indem sie feste Fristen festlegen, die für die Nachbesserung oder Ersatzlieferung, insbesondere bei bestimmten Produktkategorien, allgemein als angemessen gelten könnten.</satz>
+      </text>
+    </norm>
+    <norm id="E56" typ="erwaegungsgrund">
+      <bezeichnung>E56</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte keine Bestimmungen darüber enthalten, wo die Pflichten eines Schuldners zu erfüllen sind.</satz>
+        <satz zahl="2">In dieser Richtlinie sollte daher weder der Ort der Lieferung festgelegt noch vorgeschrieben werden, wo die Nachbesserung oder Ersatzlieferung stattfinden sollte; diese Fragen sollten dem nationalen Recht überlassen bleiben.</satz>
+      </text>
+    </norm>
+    <norm id="E57" typ="erwaegungsgrund">
+      <bezeichnung>E57</bezeichnung>
+      <text>
+        <satz zahl="1">Stellt der Verkäufer den vertragsgemäßen Zustand der Ware durch eine Ersatzlieferung her, sollte der Verbraucher nicht verpflichtet sein, für die normale Verwendung der Waren zu zahlen, bevor diese ersetzt wurden.</satz>
+        <satz zahl="2">Die Verwendung der Waren sollte als normal gelten, wenn sie der Art und dem Zweck der Waren entspricht.</satz>
+      </text>
+    </norm>
+    <norm id="E58" typ="erwaegungsgrund">
+      <bezeichnung>E58</bezeichnung>
+      <text>Um in Fällen, in denen der Verbraucher mehrere Waren erwirbt und die Vertragswidrigkeit nur einige der aufgrund des Vertrags gelieferten Waren betrifft, dem Recht des Verbrauchers auf Vertragsbeendigung effektiv Geltung zu verschaffen, sollte dieser das Recht haben, den Vertrag auch in Bezug auf die anderen, zusammen mit den vertragswidrigen Waren erworbenen Waren zu beenden, obwohl diese anderen Waren vertragsgemäß geliefert wurden, sofern vom Verbraucher nicht vernünftigerweise erwartet werden kann, dass er akzeptiert, lediglich die vertragsgemäßen Waren zu behalten.</text>
+    </norm>
+    <norm id="E59" typ="erwaegungsgrund">
+      <bezeichnung>E59</bezeichnung>
+      <text>
+        <satz zahl="1">Für den Fall, dass ein Verbraucher einen Vertrag wegen Vertragswidrigkeit einer Ware beendet, sollte diese Richtlinie nur Vorschriften über die Hauptwirkungen und die Modalitäten der Ausübung des Rechts auf Vertragsbeendigung vorschreiben, insbesondere über die Verpflichtung der Parteien zur Rückgabe dessen, was sie bereits erhalten haben.</satz>
+        <satz zahl="2">So sollte der Verkäufer verpflichtet sein, den vom Verbraucher gezahlten Preis zurückzuerstatten, und der Verbraucher sollte die empfangenen Waren zurückgeben.</satz>
+      </text>
+    </norm>
+    <norm id="E60" typ="erwaegungsgrund">
+      <bezeichnung>E60</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte die Freiheit der Mitgliedstaaten nicht einschränken, andere als die in dieser Richtlinie vorgesehenen Folgen der Vertragsbeendigung zu regeln, beispielsweise die Folgen der Wertminderung der Waren oder die Folgen ihrer Zerstörung oder ihres Verlusts.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten außerdem die Modalitäten der Erstattung des Preises an den Verbraucher regeln dürfen, etwa die Modalitäten bezüglich der für eine solche Erstattung verwendeten Mittel oder der aufgrund der Erstattung möglicherweise anfallenden Kosten und Gebühren.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sollten beispielsweise auch die Freiheit haben, bestimmte Fristen für die Erstattung des Preises oder die Rückgabe der Ware vorzusehen.</satz>
+      </text>
+    </norm>
+    <norm id="E61" typ="erwaegungsgrund">
+      <bezeichnung>E61</bezeichnung>
+      <text>
+        <satz zahl="1">Das Prinzip der Haftung des Verkäufers für Schäden ist ein wesentliches Element von Kaufverträgen.</satz>
+        <satz zahl="2">Deshalb sollten Verbraucher einen Anspruch auf Entschädigung für alle Schäden haben, die durch einen Verstoß des Verkäufers gegen diese Richtlinie entstanden sind, einschließlich Schäden, die als Folge einer Vertragswidrigkeit entstanden sind.</satz>
+        <satz zahl="3">Eine solche Entschädigung sollte den Verbraucher so weit wie möglich in die Lage versetzen, in der er sich befunden hätte, wenn die Waren vertragsgemäß gewesen wären.</satz>
+        <satz zahl="4">Da ein solcher Schadensersatzanspruch bereits in allen Mitgliedstaaten gewährleistet ist, sollte diese Richtlinie die nationalen Vorschriften über die Entschädigung von Verbrauchern für Schäden, die sich aus dem Verstoß gegen diese Vorschriften ergeben, unberührt lassen.</satz>
+        <satz zahl="5">Die Mitgliedstaaten sollten außerdem die Ansprüche von Verbrauchern auf Entschädigung in Fällen weiterhin regeln können, in denen die Nachbesserung oder Ersatzlieferung erhebliche Unannehmlichkeiten verursacht hat oder zu spät kam.</satz>
+      </text>
+    </norm>
+    <norm id="E62" typ="erwaegungsgrund">
+      <bezeichnung>E62</bezeichnung>
+      <text>
+        <satz zahl="1">Zur Gewährleistung von Transparenz sollten bestimmte Anforderungen an gewerbliche Garantien vorgesehen werden, neben den vorvertraglichen Informationspflichten in Bezug auf das Bestehen und die Bedingungen von gewerblichen Garantien gemäß der Richtlinie 2011/83/EU.</satz>
+        <satz zahl="2">Zur Erhöhung der Rechtssicherheit und zur Vermeidung einer Irreführung der Verbraucher sollte diese Richtlinie darüber hinaus vorsehen, dass in Fällen, in denen die gewerbliche Garantie für den Verbraucher weniger günstige Bedingungen als die einschlägige Werbung enthält, die günstigeren Bedingungen gelten sollten.</satz>
+        <satz zahl="3">Schließlich sollte diese Richtlinie Bestimmungen über den Inhalt der Garantieerklärung und darüber, wie diese den Verbrauchern zur Verfügung gestellt wird, enthalten.</satz>
+        <satz zahl="4">Beispielsweise sollte die Garantieerklärung die Bestimmungen der gewerblichen Garantie enthalten und darlegen, dass die gesetzliche Gewährleistung der Vertragsmäßigkeit durch die gewerbliche Garantie nicht berührt wird, wobei deutlich hervorzuheben ist, dass die gewerbliche Garantie eine Verpflichtung darstellt, die zusätzlich zur gesetzlichen Gewährleistung besteht.</satz>
+        <satz zahl="5">Es sollte den Mitgliedstaaten freigestellt sein, Bestimmungen über andere, nicht in dieser Richtlinie geregelte Aspekte von gewerblichen Garantien festzulegen, beispielsweise andere Schuldner als den Garantiegeber in die gewerbliche Garantie einzubeziehen, soweit diese Bestimmungen den Schutz, den Verbraucher aufgrund der vollständig harmonisierten Bestimmungen dieser Richtlinie über gewerbliche Garantien genießen, nicht beeinträchtigen.</satz>
+        <satz zahl="6">Während es den Mitgliedstaaten freistehen sollte, festzulegen, dass gewerbliche Garantien kostenlos sein sollten, sollten sie jedoch sicherstellen, dass alle vom Verkäufer oder Hersteller eingegangenen Verpflichtungen, die unter die in dieser Richtlinie festgelegte Definition des Begriffs „gewerbliche Garantie“ fallen, den harmonisierten Bestimmungen dieser Richtlinie entsprechen.</satz>
+      </text>
+    </norm>
+    <norm id="E63" typ="erwaegungsgrund">
+      <bezeichnung>E63</bezeichnung>
+      <text>
+        <satz zahl="1">Da der Verkäufer dem Verbraucher gegenüber für Vertragswidrigkeiten der Waren haftet, die auf eine Handlung oder Unterlassung des Verkäufers oder eines Dritten zurückzuführen sind, sollte der Verkäufer auf die verantwortliche Person in vorhergehenden Gliedern der Vertragskette Rückgriff nehmen können.</satz>
+        <satz zahl="2">Dies sollte Abhilfen für eine Vertragswidrigkeit umfassen, die auf das Unterlassen einer Aktualisierung, einschließlich einer Sicherheitsaktualisierung, zurückzuführen ist, die notwendig gewesen wäre, um die Vertragsmäßigkeit der Ware mit digitalen Elementen beizubehalten.</satz>
+        <satz zahl="3">Diese Richtlinie sollte jedoch den Grundsatz der Vertragsfreiheit zwischen dem Verkäufer und anderen Parteien innerhalb der Vertragskette unberührt lassen.</satz>
+        <satz zahl="4">Die Einzelheiten der Ausübung dieses Rechts, insbesondere gegen wen und auf welche Weise Rückgriffsansprüche geltend zu machen sind und ob diese zwingend vorgeschrieben sind, sollten von den Mitgliedstaaten festgelegt werden.</satz>
+        <satz zahl="5">Außer in Fällen, in denen der Hersteller dem Verbraucher eine gewerbliche Garantie anbietet, sollte die Frage, ob der Verbraucher auch direkt Ansprüche gegen eine Person in vorhergehenden Gliedern der Vertragskette geltend machen kann, in dieser Richtlinie nicht geregelt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E64" typ="erwaegungsgrund">
+      <bezeichnung>E64</bezeichnung>
+      <text>Personen oder Organisationen, die nach nationalem Recht ein berechtigtes Interesse daran haben, die vertraglichen Rechte der Verbraucher zu schützen, sollten das Recht erhalten, sich an ein Gericht oder eine Verwaltungsbehörde, die über Beschwerden entscheiden oder geeignete gerichtliche Schritte einleiten kann, zu wenden.</text>
+    </norm>
+    <norm id="E65" typ="erwaegungsgrund">
+      <bezeichnung>E65</bezeichnung>
+      <text>Diese Richtlinie sollte die Anwendung der Vorschriften des internationalen Privatrechts, insbesondere der Verordnung (EG) Nr. 593/2008 und der Verordnung (EU) Nr. 1215/2012 des Europäischen Parlaments und des Rates, unberührt lassen.</text>
+    </norm>
+    <norm id="E66" typ="erwaegungsgrund">
+      <bezeichnung>E66</bezeichnung>
+      <text>
+        <satz zahl="1">Die Richtlinie 1999/44/EG sollte aufgehoben werden.</satz>
+        <satz zahl="2">Das Datum der Aufhebung sollte auf das Datum der Umsetzung der vorliegenden Richtlinie abgestimmt sein.</satz>
+        <satz zahl="3">Um die einheitliche Anwendung der erforderlichen Rechts- und Verwaltungsvorschriften der Mitgliedstaaten, die für die Befolgung dieser Richtlinie erforderlich sind, auf nach dem Umsetzungsdatum geschlossene Verträge sicherzustellen, sollte diese Richtlinie nicht für vor ihrem Umsetzungsdatum geschlossene Verträge gelten.</satz>
+      </text>
+    </norm>
+    <norm id="E67" typ="erwaegungsgrund">
+      <bezeichnung>E67</bezeichnung>
+      <text>Der Anhang der Verordnung (EU) 2017/2394 des Europäischen Parlaments und des Rates sollte durch Aufnahme eines Verweises auf die vorliegende Richtlinie geändert werden, damit die grenzüberschreitende Zusammenarbeit bei der Durchsetzung dieser Richtlinie erleichtert wird.</text>
+    </norm>
+    <norm id="E68" typ="erwaegungsgrund">
+      <bezeichnung>E68</bezeichnung>
+      <text>Anhang I der Richtlinie 2009/22/EG des Europäischen Parlaments und des Rates sollte durch Aufnahme eines Verweises auf die vorliegende Richtlinie geändert werden, damit der Schutz der in dieser Richtlinie genannten Kollektivinteressen der Verbraucher gewährleistet wird.</text>
+    </norm>
+    <norm id="E69" typ="erwaegungsgrund">
+      <bezeichnung>E69</bezeichnung>
+      <text>
+        <satz zahl="1">Gemäß der Gemeinsamen Politischen Erklärung der Mitgliedstaaten und der Kommission vom 28. September 2011 zu erläuternden Dokumenten haben sich die Mitgliedstaaten verpflichtet, in begründeten Fällen zusätzlich zur Mitteilung ihrer Umsetzungsmaßnahmen ein oder mehrere Dokumente zu übermitteln, in denen der Zusammenhang zwischen den Bestandteilen einer Richtlinie und den entsprechenden Teilen nationaler Umsetzungsinstrumente erläutert wird.</satz>
+        <satz zahl="2">In Bezug auf diese Richtlinie hält der Gesetzgeber die Übermittlung derartiger Dokumente für gerechtfertigt.</satz>
+      </text>
+    </norm>
+    <norm id="E70" typ="erwaegungsgrund">
+      <bezeichnung>E70</bezeichnung>
+      <text>
+        <satz zahl="1">Da das Ziel dieser Richtlinie, nämlich einen Beitrag zum Funktionieren des Binnenmarkts zu leisten, indem vertragsrechtliche Hindernisse für den grenzüberschreitenden Warenkauf in der Union in kohärenter Weise angegangen werden, von den Mitgliedstaaten nicht ausreichend verwirklicht werden kann, weil die einzelnen Mitgliedstaaten auf sich alleine gestellt nicht in der Lage sind, die bestehende Fragmentierung der rechtlichen Rahmenbedingungen durch Gewährleistung der Kohärenz ihres Rechts mit dem anderer Mitgliedstaaten zu bewältigen, sondern vielmehr wegen der Möglichkeit der Beseitigung der zentralen vertragsrechtlichen Hindernisse durch vollständige Harmonisierung auf Unionsebene besser zu verwirklichen ist, kann die Union im Einklang mit dem in Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 5">5</verweis> des Vertrags über die Europäische Union verankerten Subsidiaritätsprinzip tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Richtlinie nicht über das für die Erreichung dieses Ziels erforderliche Maß hinaus.</satz>
+      </text>
+    </norm>
+    <norm id="E71" typ="erwaegungsgrund">
+      <bezeichnung>E71</bezeichnung>
+      <text>
+        <satz zahl="1">Es ist angebracht, dass die Kommission die Anwendung dieser Richtlinie fünf Jahre nach ihrem Inkrafttreten überprüft, einschließlich insbesondere der Bestimmungen, die Abhilfen und die Beweislast — auch hinsichtlich gebrauchter Waren und Waren, die bei öffentlichen Versteigerungen verkauft werden — sowie die gewerbliche Haltbarkeitsgarantie des Herstellers betreffen.</satz>
+        <satz zahl="2">Die Kommission sollte auch bewerten, ob die Anwendung dieser Richtlinie und der Richtlinie (EU) 2019/770 einen einheitlichen und kohärenten Rahmen für die Bereitstellung von digitalen Inhalten oder digitalen Dienstleistungen und Waren mit digitalen Elementen gewährleistet.</satz>
+      </text>
+    </norm>
+    <norm id="E72" typ="erwaegungsgrund">
+      <bezeichnung>E72</bezeichnung>
+      <text>Diese Richtlinie wahrt die Grundrechte und Grundfreiheiten und die Grundsätze, wie sie unter anderem in der Charta der Grundrechte der Europäischen Union verankert sind, insbesondere in deren Artikeln <verweis norm="Art. 16">16</verweis>, <verweis norm="Art. 38">38</verweis> und <verweis norm="Art. 47">47</verweis> —</text>
+    </norm>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand und Zweck</titel>
+      <text>Zweck dieser Richtlinie ist es, zum ordnungsgemäßen Funktionieren des Binnenmarkts beizutragen und gleichzeitig für ein hohes Verbraucherschutzniveau zu sorgen, indem gemeinsame Vorschriften über bestimmte Anforderungen an Kaufverträge zwischen Verkäufern und Verbrauchern festgelegt werden, insbesondere Vorschriften über die Vertragsmäßigkeit der Waren, die Abhilfen im Falle einer Vertragswidrigkeit, die Modalitäten für die Inanspruchnahme dieser Abhilfen sowie über gewerbliche Garantien.</text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Im Sinne dieser Richtlinie bezeichnet der Ausdruck
+        <nummer zahl="1.">„Kaufvertrag“ jeden Vertrag, durch den der Verkäufer das Eigentum an Waren auf einen Verbraucher überträgt oder die Übertragung des Eigentums an dieser Ware auf den Verbraucher zusagt und der Verbraucher hierfür den Preis dafür zahlt oder dessen Zahlung zusagt;</nummer>
+        <nummer zahl="2.">„Verbraucher“ jede natürliche Person, die in Bezug auf von dieser Richtlinie erfasste Verträge zu Zwecken handelt, die außerhalb ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit liegen;</nummer>
+        <nummer zahl="3.">„Verkäufer“ jede natürliche oder juristische Person, unabhängig davon, ob letztere öffentlicher oder privater Natur ist, die in Bezug auf von dieser Richtlinie erfasste Verträge selbst oder durch eine andere Person, die in ihrem Namen oder Auftrag handelt, zu Zwecken handelt, die innerhalb ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit liegen;</nummer>
+        <nummer zahl="4.">„Hersteller“ den Hersteller von Waren, den Importeur von Waren in die Union oder jede andere Person, die sich dadurch, dass sie ihren Namen, ihre Marke oder ein anderes Kennzeichen an den Waren anbringt, als Hersteller bezeichnet;</nummer>
+        <nummer zahl="5.">„Waren“
+          <litera buchstabe="a)">bewegliche körperliche Gegenstände; Wasser, Gas und Strom gelten als Waren im Sinne dieser Richtlinie, wenn sie in einem begrenzten Volumen oder in einer bestimmten Menge zum Verkauf angeboten werden;</litera>
+          <litera buchstabe="b)">bewegliche körperliche Gegenstände, die in einer Weise digitale Inhalte oder digitale Dienstleistungen enthalten oder mit ihnen verbunden sind, dass die Waren ihre Funktionen ohne diese digitalen Inhalte oder digitalen Dienstleistungen nicht erfüllen könnten (im Folgenden „Waren mit digitalen Elementen“);</litera>
+        </nummer>
+        <nummer zahl="6.">„digitale Inhalte“ Daten, die in digitaler Form erstellt und bereitgestellt werden;</nummer>
+        <nummer zahl="7.">„digitale Dienstleistung“
+          <litera buchstabe="a)">eine Dienstleistung, die dem Verbraucher die Erstellung, Verarbeitung und Speicherung von Daten in digitaler Form oder den Zugang zu Daten in digitaler Form ermöglicht, oder</litera>
+          <litera buchstabe="b)">eine Dienstleistung, die die gemeinsame Nutzung der von dem Verbraucher oder von anderen Nutzern der entsprechenden Dienstleistung in digitaler Form hochgeladenen oder erstellten Daten oder sonstige Interaktion mit diesen Daten, ermöglicht;</litera>
+        </nummer>
+        <nummer zahl="8.">„Kompatibilität“ die Fähigkeit der Waren, mit der Hardware oder Software zu funktionieren, mit der Waren derselben Art in der Regel benutzt werden, ohne dass die Waren, die Hardware oder die Software verändert werden müssen;</nummer>
+        <nummer zahl="9.">„Funktionalität“ die Fähigkeit der Waren, ihre Funktionen ihrem Zweck entsprechend zu erfüllen;</nummer>
+        <nummer zahl="10.">„Interoperabilität“ die Fähigkeit der Waren, mit einer anderen Hardware oder Software zu funktionieren als derjenigen, mit den Waren derselben Art in der Regel benutzt werden;</nummer>
+        <nummer zahl="11.">„dauerhafter Datenträger“ jedes Medium, das es dem Verbraucher oder dem Verkäufer gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht;</nummer>
+        <nummer zahl="12.">„gewerbliche Garantie“ jede dem Verbraucher gegenüber zusätzlich zur gesetzlichen Gewährleistung eingegangene Verpflichtung des Verkäufers oder eines Herstellers (Garantiegebers), den Kaufpreis zu erstatten oder die Waren zu ersetzen, nachzubessern oder in sonstiger Weise Abhilfe zu schaffen, falls sie nicht die Eigenschaften aufweisen oder andere nicht mit der Vertragsmäßigkeit verbundene Anforderungen erfüllen sollten, die in der Garantieerklärung oder der einschlägigen Werbung, wie sie bei oder vor Abschluss des Vertrags verfügbar war, beschrieben sind;</nummer>
+        <nummer zahl="13.">„Haltbarkeit“ die Fähigkeit der Waren, ihre erforderlichen Funktionen und ihre Leistung bei normaler Verwendung zu behalten;</nummer>
+        <nummer zahl="14.">„unentgeltlich“ ohne die für die Herstellung des vertragsgemäßen Zustands der Waren, insbesondere Versand-, Beförderungs-, Arbeits- oder Materialkosten notwendigen Kosten;</nummer>
+        <nummer zahl="15.">„öffentliche Versteigerung“ eine Verkaufsmethode, bei der der Verkäufer Verbrauchern, die bei der Versteigerung persönlich anwesend sind oder denen diese Möglichkeit gewährt wird, Waren oder Dienstleistungen anbietet, und zwar in einem von einem Versteigerer durchgeführten, auf konkurrierenden Geboten basierenden transparenten Verfahren, bei dem der Bieter, der den Zuschlag erhalten hat, zum Erwerb der Waren oder Dienstleistungen verpflichtet ist.</nummer>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Richtlinie gilt für Kaufverträge zwischen einem Verbraucher und einem Verkäufer.</absatz>
+        <absatz zahl="(2)">Verträge zwischen einem Verbraucher und einem Verkäufer zur Bereitstellung von Waren, die noch hergestellt oder erzeugt werden müssen, gelten auch als Kaufverträge im Sinne dieser Richtlinie.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Diese Richtlinie gilt nicht für Verträge über die Bereitstellung von digitalen Inhalten oder digitalen Dienstleistungen.</satz>
+          <satz zahl="2">Sie gilt jedoch für digitale Inhalte oder digitale Dienstleistungen, die im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 5 Buchstabe b in Waren enthalten oder mit ihnen verbunden sind und gemäß dem Kaufvertrag mit diesen Waren bereitgestellt werden, unabhängig davon, ob diese digitalen Inhalte oder digitalen Dienstleistungen vom Verkäufer oder von einem Dritten bereitgestellt werden.</satz>
+          <satz zahl="3">Bestehen Zweifel, ob die Bereitstellung enthaltener oder verbundener digitaler Inhalte oder digitaler Dienstleistungen Bestandteil des Kaufvertrags ist, so wird vermutet, dass die digitalen Inhalte oder digitalen Dienstleistungen vom Kaufvertrag umfasst sind.</satz>
+        </absatz>
+        <absatz zahl="(4)">Diese Richtlinie gilt nicht für
+          <litera buchstabe="a)">körperliche Datenträger, die lediglich als Träger digitaler Inhalte dienen;</litera>
+          <litera buchstabe="b)">Waren, die aufgrund von Zwangsvollstreckungsmaßnahmen oder anderen gerichtlichen Maßnahmen verkauft werden.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten können Verträge über den Verkauf folgender Waren vom Anwendungsbereich dieser Richtlinie ausschließen:
+            <litera buchstabe="a)">gebrauchte Waren, die in einer öffentlichen Versteigerung verkauft werden, und</litera>
+            <litera buchstabe="b)">lebende Tiere.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Im Falle des Buchstabens a müssen klare und umfassende Informationen darüber, dass die aus dieser Richtlinie herrührenden Rechte nicht gelten, für Verbraucher leicht verfügbar gemacht werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Diese Richtlinie berührt nicht die Freiheit der Mitgliedstaaten zur Regelung von Aspekten des allgemeinen Vertragsrechts, wie der Bestimmungen über das Zustandekommen, die Wirksamkeit, die Nichtigkeit oder die Wirkungen eines Vertrags einschließlich der Folgen der Vertragsbeendigung, soweit diese Aspekte nicht in dieser Richtlinie geregelt werden, oder zur Regelung des Rechts auf Schadensersatz.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Diese Richtlinie berührt nicht die Freiheit der Mitgliedstaaten, den Verbrauchern zu gestatten, eine spezielle Abhilfemaßnahme zu wählen, wenn die Vertragswidrigkeit der Waren innerhalb eines kurzen Zeitraums nach der Lieferung, der 30 Tage nicht überschreitet, offenbar wird.</satz>
+          <satz zahl="2">Diese Richtlinie berührt darüber hinaus auch nicht nationale Vorschriften, die nicht speziell für Verbraucherverträge gelten und spezifische Abhilfen für bestimmte Arten von Mängeln vorsehen, die zum Zeitpunkt des Abschlusses des Kaufvertrags nicht offenbar waren.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Grad der Harmonisierung</titel>
+      <text>Sofern in dieser Richtlinie nichts anderes bestimmt ist, dürfen die Mitgliedstaaten in ihrem nationalen Recht keine von den Bestimmungen dieser Richtlinie abweichenden Vorschriften aufrechterhalten oder einführen; dies gilt auch für strengere oder weniger strenge Vorschriften zur Gewährleistung eines anderen Verbraucherschutzniveaus.</text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Vertragsmäßigkeit von Waren</titel>
+      <text>Unbeschadet des Artikels <verweis norm="Art. 9">9</verweis> liefert der Verkäufer dem Verbraucher Waren, die — soweit anwendbar — die Anforderungen der Artikel <verweis norm="Art. 6">6</verweis>, <verweis norm="Art. 7">7</verweis> und <verweis norm="Art. 8">8</verweis> erfüllen.</text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Subjektive Anforderungen an die Vertragsmäßigkeit</titel>
+      <text>Die Waren entsprechen dem Kaufvertrag, insbesondere wenn sie, soweit dies anwendbar ist,
+        <litera buchstabe="a)">hinsichtlich der Beschreibung, der Art, der Menge und der Qualität, der Funktionalität, der Kompatibilität, der Interoperabilität und sonstiger Merkmale den Anforderungen entsprechen, die sich aus dem Kaufvertrag ergeben;</litera>
+        <litera buchstabe="b)">sich für einen bestimmten vom Verbraucher angestrebten Zweck eignen, den der Verbraucher dem Verkäufer spätestens bei Abschluss des Kaufvertrags zur Kenntnis gebracht und dem der Verkäufer zugestimmt hat,</litera>
+        <litera buchstabe="c)">wie im Kaufvertrag bestimmt mit sämtlichem Zubehör und Anleitungen, einschließlich Montage- oder Installationsanleitungen, geliefert werden und</litera>
+        <litera buchstabe="d)">wie im Kaufvertrag bestimmt Aktualisierungen erhalten.</litera>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Objektive Anforderungen an die Vertragsmäßigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Zusätzlich zur Einhaltung der subjektiven Anforderungen an die Vertragsmäßigkeit müssen die Waren
+          <litera buchstabe="a)">für die Zwecke geeignet sein, für die Waren der gleichen Art in der Regel gebraucht werden, gegebenenfalls unter Berücksichtigung des bestehenden Unionsrechts und nationalen Rechts, technischer Normen oder — in Ermangelung solcher technischer Normen — anwendbarer sektorspezifischer Verhaltenskodizes,</litera>
+          <litera buchstabe="b)">soweit anwendbar, der Qualität und der Beschreibung einer Probe oder eines Musters entsprechen, das der Verkäufer dem Verbraucher vor Vertragsschluss zur Verfügung gestellt hat,</litera>
+          <litera buchstabe="c)">soweit anwendbar, mit solchem Zubehör einschließlich Verpackung, Montage- oder Installationsanleitungen und anderen Anleitungen geliefert werden, deren Erhalt der Verbraucher vernünftigerweise erwarten kann, und</litera>
+          <litera buchstabe="d)">hinsichtlich ihrer Menge, Qualität und sonstigen Merkmale — einschließlich ihrer Haltbarkeit, Funktionalität, Kompatibilität und Sicherheit — dem entsprechen, was bei Waren der gleichen Art üblich ist und was der Verbraucher in Anbetracht der Art der Waren und unter Berücksichtigung öffentlicher Erklärungen, die von dem Verkäufer oder im Auftrag des Verkäufers oder einer anderen Person in vorhergehenden Gliedern der Vertragskette einschließlich des Herstellers, insbesondere in der Werbung oder auf dem Etikett, abgegeben wurden, vernünftigerweise erwarten kann.</litera>
+        </absatz>
+        <absatz zahl="(2)">Der Verkäufer ist durch die in Absatz 1 Buchstabe d genannten öffentlichen Erklärungen nicht gebunden, wenn er nachweisen kann, dass
+          <litera buchstabe="a)">er die betreffende öffentliche Erklärung nicht kannte und vernünftigerweise nicht kennen konnte,</litera>
+          <litera buchstabe="b)">die betreffende öffentliche Erklärung bis zum Zeitpunkt des Vertragsschlusses in derselben oder einer vergleichbaren Weise wie jener, in der sie abgegeben wurde, berichtigt worden ist, oder</litera>
+          <litera buchstabe="c)">die Kaufentscheidung nicht durch die öffentliche Erklärung beeinflusst worden sein konnte.</litera>
+        </absatz>
+        <absatz zahl="(3)">Im Falle von Waren mit digitalen Elementen sorgt der Verkäufer dafür, dass der Verbraucher über Aktualisierungen, einschließlich Sicherheitsaktualisierungen, die für den Erhalt der Vertragsmäßigkeit dieser Waren erforderlich sind, informiert wird und solche erhält
+          <litera buchstabe="a)">während des Zeitraums, den der Verbraucher aufgrund der Art und des Zwecks der Waren und der digitalen Elemente und unter Berücksichtigung der Umstände und der Art des Vertrags vernünftigerweise erwarten kann, wenn im Kaufvertrag die einmalige Bereitstellung des digitalen Inhalts oder der digitalen Dienstleistung vorgesehen ist, oder</litera>
+          <litera buchstabe="b)">während des gesamten in Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 oder Absatz 5 genannten Zeitraums, wenn im Kaufvertrag die fortlaufende Bereitstellung des digitalen Inhalts oder der digitalen Dienstleistung über einen Zeitraum vorgesehen ist.</litera>
+        </absatz>
+        <absatz zahl="(4)">Unterlässt es der Verbraucher Aktualisierungen, die er gemäß Absatz 3 erhalten hat, innerhalb einer angemessenen Frist zu installieren, haftet der Verkäufer nicht für eine etwaige Vertragswidrigkeit, die allein auf das Fehlen der entsprechenden Aktualisierung zurückzuführen ist, sofern
+          <litera buchstabe="a)">der Verkäufer den Verbraucher über die Verfügbarkeit der Aktualisierung und darüber, welche Folgen es hat, wenn der Verbraucher diese nicht installiert, informiert hat und</litera>
+          <litera buchstabe="b)">die Tatsache, dass der Verbraucher die Aktualisierung nicht oder unsachgemäß installiert hat, nicht auf eine mangelhafte dem Verbraucher bereitgestellte Installationsanleitung zurückzuführen ist.</litera>
+        </absatz>
+        <absatz zahl="(5)">Es liegt keine Vertragswidrigkeit im Sinne der Absätze 1 oder 3 vor, wenn der Verbraucher zum Zeitpunkt des Abschlusses des Kaufvertrags eigens darüber in Kenntnis gesetzt wurde, dass ein bestimmtes Merkmal der Waren von den in den Absätzen 1 und 3 vorgesehenen objektiven Anforderungen an die Vertragsmäßigkeit abweicht, und er bei Abschluss des Kaufvertrags dieser Abweichung ausdrücklich und gesondert zugestimmt hat.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Unsachgemäße Montage oder Installierung der Waren</titel>
+      <text>Jede Vertragswidrigkeit, die durch die unsachgemäße Montage oder Installierung der Waren verursacht wird, ist als Vertragswidrigkeit der Waren anzusehen, wenn
+        <litera buchstabe="a)">die Montage oder Installierung Teil des Kaufvertrags ist und vom Verkäufer oder unter seiner Verantwortung vorgenommen wurde oder</litera>
+        <litera buchstabe="b)">die vom Verbraucher vorzunehmende Montage oder Installierung von diesem getätigt wurde und die unsachgemäße Montage oder Installierung auf einen Mangel in der vom Verkäufer oder, im Falle von Waren mit digitalen Elementen, vom Verkäufer oder vom Anbieter der digitalen Inhalte oder digitalen Dienstleistungen mitgelieferten Anleitung zurückzuführen ist.</litera>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Rechte Dritter</titel>
+      <text>Wenn eine Beschränkung, die sich aus einer Verletzung von Rechten Dritter, insbesondere von Rechten des geistigen Eigentums, ergibt, die Nutzung der Waren im Sinne der Artikel <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> verhindert oder einschränkt, stellen die Mitgliedstaaten sicher, dass der Verbraucher Anspruch auf die Abhilfen bei Vertragswidrigkeit gemäß Artikel <verweis norm="Art. 13">13</verweis> hat, es sei denn, im nationalen Recht ist die Nichtigkeit oder Auflösung des Kaufvertrags für solche Fälle vorgesehen.</text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Haftung des Verkäufers</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Verkäufer haftet dem Verbraucher für jede Vertragswidrigkeit, die zum Zeitpunkt der Lieferung der Waren besteht und innerhalb von zwei Jahren nach diesem Zeitpunkt offenbar wird.</satz>
+          <satz zahl="2">Unbeschadet des Artikels <verweis norm="Art. 7">7</verweis> Absatz 3 gilt dieser Absatz auch für Waren mit digitalen Elementen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist im Falle von Waren mit digitalen Elementen im Kaufvertrag die fortlaufende Bereitstellung des digitalen Inhalts oder der digitalen Dienstleistung über einen Zeitraum hinweg vorgesehen, haftet der Verkäufer auch für jede Vertragswidrigkeit des digitalen Inhalts oder der digitalen Dienstleistung, die innerhalb von zwei Jahren nach dem Zeitpunkt der Lieferung der Waren mit digitalen Elementen eintritt oder offenbar wird.</satz>
+          <satz zahl="2">Ist im Vertrag eine fortlaufende Bereitstellung über einen Zeitraum von mehr als zwei Jahren vorgesehen, haftet der Verkäufer für jede Vertragswidrigkeit des digitalen Inhalts oder der digitalen Dienstleistung, die innerhalb des Zeitraums eintritt oder offenbar wird, über den der digitale Inhalt oder die digitale Dienstleistung laut Kaufvertrag bereitzustellen ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten können längere Fristen beibehalten oder einführen als in den Absätzen 1 und 2 vorgesehen.</absatz>
+        <absatz zahl="(4)">Unterliegen die Abhilfen nach Artikel <verweis norm="Art. 13">13</verweis> gemäß nationalem Recht auch einer Verjährungsfrist, stellen die Mitgliedstaaten sicher, dass diese Verjährungsfrist dem Verbraucher ermöglicht, die Abhilfen nach Artikel <verweis norm="Art. 13">13</verweis> bei einer Vertragswidrigkeit, für die der Verkäufer gemäß den Absätzen 1 und 2 des vorliegenden Artikels haftet und die innerhalb des in diesen Absätzen genannten Zeitraums offenbar wird, in Anspruch zu nehmen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ungeachtet der Absätze 1 und 2 des vorliegenden Artikels kann ein Mitgliedstaat nur eine Verjährungsfrist für die Abhilfen nach Artikel <verweis norm="Art. 13">13</verweis> beibehalten oder einführen.</satz>
+          <satz zahl="2">Die Mitgliedstaaten stellen sicher, dass es diese Verjährungsfrist dem Verbraucher ermöglicht, die Abhilfen nach Artikel <verweis norm="Art. 13">13</verweis> bei einer Vertragswidrigkeit, für die der Verkäufer gemäß den Absätzen 1 und 2 des vorliegenden Artikels haftet und die innerhalb des in diesen Absätzen genannten Zeitraums offenbar wird, in Anspruch zu nehmen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die Mitgliedstaaten können vorsehen, dass sich der Verkäufer und der Verbraucher im Falle von gebrauchten Waren auf Vertragsklauseln oder Vereinbarungen über kürzere Haftungszeiträume oder Verjährungsfristen als in den Absätzen 1, 2 und 5 genannt einigen können, sofern diese kürzeren Fristen ein Jahr nicht unterschreiten.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Beweislast</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei Vertragswidrigkeiten, die innerhalb eines Jahres nach dem Zeitpunkt der Lieferung der Waren offenbar werden, wird vermutet, dass sie bereits zu dem Zeitpunkt der Lieferung der Waren bestanden haben, es sei denn, das Gegenteil wird bewiesen oder diese Vermutung ist mit der Art der Waren oder der Art der Vertragswidrigkeit unvereinbar.</satz>
+          <satz zahl="2">Dieser Absatz gilt auch für Waren mit digitalen Elementen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Statt der Frist von einem Jahr gemäß Absatz 1 können die Mitgliedstaaten eine Frist von zwei Jahren ab dem Zeitpunkt der Lieferung der Waren beibehalten oder einführen.</absatz>
+        <absatz zahl="(3)">Ist im Falle von Waren mit digitalen Elementen im Kaufvertrag die fortlaufende Bereitstellung des digitalen Inhalts oder der digitalen Dienstleistung über einen Zeitraum vorgesehen, so trägt bei einer Vertragswidrigkeit, die innerhalb des in Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 genannten Zeitraums offenbar wird, der Verkäufer die Beweislast dafür, dass der digitale Inhalt oder die digitale Dienstleistung innerhalb des in dem angeführten Artikel genannten Zeitraums vertragsgemäß war.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Rügeobliegenheit</titel>
+      <text>Die Mitgliedstaaten können Bestimmungen beibehalten oder einführen, nach denen der Verbraucher zur Inanspruchnahme seiner Rechte den Verkäufer innerhalb eines Zeitraums von mindestens zwei Monaten ab dem Zeitpunkt, zu dem er die Vertragswidrigkeit festgestellt hat, über diese Vertragswidrigkeit unterrichten muss.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Abhilfen bei Vertragswidrigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Bei Vertragswidrigkeit ist der Verbraucher berechtigt, unter den in diesem Artikel genannten Bedingungen entweder die Herstellung des vertragsgemäßen Zustands der Waren zu verlangen oder eine anteilige Minderung des Preises zu erhalten oder aber den Vertrag zu beenden.</absatz>
+        <absatz zahl="(2)">Für die Herstellung des vertragsgemäßen Zustands der Waren kann der Verbraucher zwischen Nachbesserung und Ersatzlieferung wählen, es sei denn, die gewählte Abhilfe wäre unmöglich oder würde dem Verkäufer im Vergleich zu der anderen Abhilfemöglichkeit unverhältnismäßig hohe Kosten verursachen, und zwar unter Berücksichtigung aller Umstände, wie unter anderem
+          <litera buchstabe="a)">des Werts, den die Waren hätten, wenn sie vertragsgemäß wären,</litera>
+          <litera buchstabe="b)">der Bedeutung der Vertragswidrigkeit, und</litera>
+          <litera buchstabe="c)">des Umstands, ob die alternative Abhilfe ohne erhebliche Unannehmlichkeiten für den Verbraucher durchgeführt werden kann.</litera>
+        </absatz>
+        <absatz zahl="(3)">Der Verkäufer kann die Herstellung des vertragsgemäßen Zustands der Waren verweigern, wenn ihm sowohl Nachbesserung als auch Ersatzlieferung unter Berücksichtigung aller Umstände, einschließlich der in Absatz 2 Buchstaben a und b genannten, unmöglich wären oder unverhältnismäßige Kosten verursachen würden.</absatz>
+        <absatz zahl="(4)">Der Verbraucher hat entweder Anspruch auf eine anteilige Minderung des Preises nach Maßgabe des Artikels <verweis norm="Art. 15">15</verweis> oder auf die Beendigung des Kaufvertrags nach Maßgabe des Artikels <verweis norm="Art. 16">16</verweis>, wenn einer der folgenden Fälle vorliegt:
+          <litera buchstabe="a)">Der Verkäufer hat die Nachbesserung oder die Ersatzlieferung nicht vorgenommen oder hat gegebenenfalls die Nachbesserung oder die Ersatzlieferung nicht im Einklang mit Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 und Absatz 3 vorgenommen oder aber der Verkäufer hat die Herstellung des vertragsgemäßen Zustands der Waren nach Absatz 3 des vorliegenden Artikels verweigert;</litera>
+          <litera buchstabe="b)">eine Vertragswidrigkeit tritt auf, obwohl der Verkäufer versucht hat, den vertragsgemäßen Zustand der Waren herzustellen;</litera>
+          <litera buchstabe="c)">die Vertragswidrigkeit ist derart schwerwiegend, dass eine sofortige Preisminderung oder eine Beendigung des Kaufvertrags gerechtfertigt ist; oder</litera>
+          <litera buchstabe="d)">der Verkäufer hat erklärt oder es ist nach den Umständen offensichtlich, dass er den vertragsgemäßen Zustand der Waren nicht innerhalb einer angemessenen Frist oder nicht ohne erhebliche Unannehmlichkeiten für den Verbraucher herstellen wird.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der Verbraucher hat keinen Anspruch auf die Beendigung des Vertrags, wenn die Vertragswidrigkeit nur geringfügig ist.</satz>
+          <satz zahl="2">Die Beweislast dafür, ob es sich um eine geringfügige Vertragswidrigkeit handelt trägt der Verkäufer.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Der Verbraucher ist berechtigt, die Zahlung eines ausstehenden Teiles des Preises oder eines Teils davon so lange zurückzuhalten, bis der Verkäufer seine Verpflichtungen nach dieser Richtlinie erfüllt hat.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können die Bedingungen und Modalitäten festlegen, unter denen der Verbraucher die Zahlung zurückhalten kann.</satz>
+        </absatz>
+        <absatz zahl="(7)">Die Mitgliedstaaten können regeln, ob und in welchem Umfang ein Beitrag des Verbrauchers zu der Vertragswidrigkeit dessen Recht auf Abhilfe beeinträchtigt.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Nachbesserung der Waren oder Ersatzlieferung</titel>
+      <text>
+        <absatz zahl="(1)">Eine Nachbesserung oder die Ersatzlieferung wird wie folgt vorgenommen:
+          <litera buchstabe="a)">unentgeltlich,</litera>
+          <litera buchstabe="b)">innerhalb einer angemessenen Frist ab dem Zeitpunkt, zu dem der Verbraucher den Verkäufer über die Vertragswidrigkeit unterrichtet hat, und</litera>
+          <litera buchstabe="c)">ohne erhebliche Unannehmlichkeiten für den Verbraucher, wobei die Art der Waren sowie der Zweck, für den der Verbraucher die Waren benötigt, zu berücksichtigen sind.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Hat die Abhilfe der Vertragswidrigkeit durch Nachbesserung der Waren oder durch Ersatzlieferung zu erfolgen, so stellt der Verbraucher dem Verkäufer die Waren zur Verfügung.</satz>
+          <satz zahl="2">Der Verkäufer nimmt die ersetzten Waren auf seine Kosten zurück.</satz>
+        </absatz>
+        <absatz zahl="(3)">Erfordert die Nachbesserung die Entfernung von Waren, die entsprechend ihrer Art und ihrem Zweck montiert oder installiert wurden, bevor die Vertragswidrigkeit offenbar wurde, oder sind solche Waren zu ersetzen, so umfasst die Pflicht zur Nachbesserung oder Ersatzlieferung die Entfernung der nicht vertragsgemäßen Waren und die Montage oder Installierung der Ersatzwaren oder der nachgebesserten Waren oder die Übernahme der Kosten dieser Entfernung und Montage oder Installierung.</absatz>
+        <absatz zahl="(4)">Der Verbraucher ist nicht verpflichtet, für die normale Verwendung der ersetzten Waren in der Zeit vor ihrer Ersetzung zu zahlen.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Preisminderung</titel>
+      <text>Die Preisminderung bemisst sich nach dem Verhältnis, in dem der verminderte Wert der vom Verbraucher entgegengenommenen Waren zu dem Wert steht, den die Waren gehabt hätten, wenn sie vertragsgemäß gewesen wären.</text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Beendigung des Kaufvertrags</titel>
+      <text>
+        <absatz zahl="(1)">Der Verbraucher übt sein Recht auf Beendigung des Kaufvertrags durch eine Erklärung an den Verkäufer aus die seinen Entschluss zur Beendigung des Kaufvertrags zum Ausdruck bringt.</absatz>
+        <absatz zahl="(2)">Bezieht sich die Vertragswidrigkeit nur auf einen Teil der aufgrund des Kaufvertrags gelieferten Waren und besteht ein Grund für die Beendigung des Kaufvertrags nach Artikel <verweis norm="Art. 13">13</verweis>, so kann der Verbraucher den Kaufvertrag nur in Bezug auf diese Waren beenden, sowie in Bezug auf andere Waren, die er zusammen mit den nicht vertragsgemäßen Waren erworben hat, sofern vom Verbraucher nicht vernünftigerweise erwartet werden kann, dass er akzeptiert, nur die vertragsgemäßen Waren zu behalten.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Beendet der Verbraucher den Kaufvertrag insgesamt oder in Bezug auf einen Teil der gelieferten Waren gemäß Absatz 2, gilt Folgendes:
+            <litera buchstabe="a)">Der Verbraucher hat dem Verkäufer die Waren auf dessen Kosten zurückzugeben, und</litera>
+            <litera buchstabe="b)">der Verkäufer hat dem Verbraucher den für die Waren gezahlten Preis zu erstatten, sobald er die Waren erhält oder der Verbraucher einen Nachweis erbringt, dass er die Waren zurückgesandt hat.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Für die Zwecke dieses Absatzes können die Mitgliedstaaten die Modalitäten der Rückgabe und Erstattung festlegen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Gewerbliche Garantien</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Jede gewerbliche Garantie ist für den Garantiegeber zu den Bedingungen verbindlich, die in der entsprechenden Garantieerklärung und einschlägiger Werbung, die zum Zeitpunkt des Vertragsschlusses oder davor verfügbar war, angegeben sind.</satz>
+            <satz zahl="2">Zu den Bedingungen, die in diesem Artikel festgelegt sind, und unbeschadet sonstiger anwendbarer Vorschriften der Union oder des nationalen Rechts haftet der Hersteller in dem Fall, dass der Hersteller dem Verbraucher eine gewerbliche Haltbarkeitsgarantie für bestimmte Waren für einen bestimmten Zeitraum anbietet, dem Verbraucher direkt während des gesamten Zeitraums der gewerblichen Haltbarkeitsgarantie auf Nachbesserung der Waren oder Ersatzlieferung gemäß Artikel <verweis norm="Art. 14">14</verweis>. Der Hersteller kann dem Verbraucher in der Haltbarkeitsgarantieerklärung günstigere Bedingungen anbieten.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Sind die in der Garantieerklärung genannten Bedingungen weniger vorteilhaft für den Verbraucher als die in der einschlägigen Werbung angegebenen, ist die gewerbliche Garantie zu den in der Werbung für diese Garantie angegebenen Bedingungen verbindlich, es sei denn die einschlägige Werbung wurde vor Abschluss des Vertrags in der gleichen oder einer vergleichbaren Weise berichtigt, in der sie gemacht wurde.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Garantieerklärung wird dem Verbraucher auf einem dauerhaften Datenträger spätestens zum Zeitpunkt der Lieferung der Waren zur Verfügung gestellt.</satz>
+          <satz zahl="2">Die Garantieerklärung muss in klarer und verständlicher Sprache formuliert sein.</satz>
+          <satz zahl="3">Sie muss Folgendes enthalten:
+            <litera buchstabe="a)">einen klaren Hinweis, dass der Verbraucher bei Vertragswidrigkeit der Waren ein gesetzliches Recht auf unentgeltliche Abhilfen des Verkäufers hat und dass diese Abhilfen von der gewerblichen Garantie nicht berührt werden;</litera>
+            <litera buchstabe="b)">Name und Anschrift des Garantiegebers;</litera>
+            <litera buchstabe="c)">das vom Verbraucher einzuhaltende Verfahren für die Geltendmachung der gewerblichen Garantie;</litera>
+            <litera buchstabe="d)">die Nennung der Waren, auf die sich die gewerbliche Garantie bezieht; sowie</litera>
+            <litera buchstabe="e)">die Bestimmungen der gewerblichen Garantie.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">Die gewerbliche Garantie bindet den Garantiegeber auch dann, wenn die Anforderungen des Absatzes 2 nicht eingehalten werden.</absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten können für andere Aspekte in Bezug auf gewerbliche Garantien, die nicht in diesem Artikel geregelt sind, Vorschriften einführen, einschließlich Vorschriften zu der Sprache oder den Sprachen, in denen die Garantieerklärung dem Verbraucher zur Verfügung gestellt werden muss.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Rückgriffsrechte</titel>
+      <text>
+        <satz zahl="1">Haftet der Verkäufer dem Verbraucher aufgrund einer Vertragswidrigkeit infolge eines Handelns oder Unterlassens einer Person in vorhergehenden Gliedern der Vertragskette, einschließlich des Unterlassens, Aktualisierungen für Waren mit digitalen Elementen gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 3 zur Verfügung zu stellen, ist der Verkäufer berechtigt, bei den oder dem innerhalb der Vertragskette Haftenden Rückgriff zu nehmen.</satz>
+        <satz zahl="2">Bei welcher Person der Verkäufer Rückgriff nehmen kann, sowie die diesbezüglichen Maßnahmen und Bedingungen für die Geltendmachung der Rückgriffsansprüche bestimmt das nationale Recht.</satz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Rechtsdurchsetzung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass angemessene und wirksame Mittel vorhanden sind, mit denen die Einhaltung dieser Richtlinie sichergestellt wird.</absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannten Mittel schließen Vorschriften ein, nach denen eine oder mehrere der folgenden nach den nationalen Rechtsvorschriften bestimmten Einrichtungen die Gerichte oder die zuständigen Verwaltungsbehörden nach Maßgabe des jeweiligen nationalen Rechts anrufen kann oder können, um die Anwendung der nationalen Vorschriften zur Umsetzung dieser Richtlinie sicherzustellen:
+          <litera buchstabe="a)">öffentliche Einrichtungen oder ihre Vertreter,</litera>
+          <litera buchstabe="b)">Verbraucherverbände, die ein berechtigtes Interesse am Schutz der Verbraucher haben,</litera>
+          <litera buchstabe="c)">Berufsverbände, die ein berechtigtes Interesse daran haben, tätig zu werden.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Information der Verbraucher</titel>
+      <text>Die Mitgliedstaaten ergreifen angemessene Maßnahmen um sicherzustellen, dass Verbrauchern Informationen über ihre Rechte nach dieser Richtlinie, und über die Mittel für die Durchsetzung dieser Rechte, zur Verfügung stehen.</text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Zwingender Charakter</titel>
+      <text>
+        <absatz zahl="(1)">Sofern diese Richtlinie nichts anderes bestimmt, ist jede vertragliche Vereinbarung, die die Anwendung nationaler Maßnahmen zur Umsetzung dieser Richtlinie zum Nachteil des Verbrauchers ausschließt, davon abweicht oder deren Wirkungen abändert, bevor der Verbraucher dem Verkäufer die Vertragswidrigkeit der Waren zur Kenntnis gebracht hat, für den Verbraucher nicht bindend.</absatz>
+        <absatz zahl="(2)">Diese Richtlinie hindert den Verkäufer nicht daran, dem Verbraucher Vertragsbedingungen anzubieten, die über den in dieser Richtlinie vorgesehenen Schutz hinausgehen.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Änderungen der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG</titel>
+      <text>
+        <absatz zahl="(1)">Im Anhang der Verordnung (EU) 2017/2394 erhält Nummer 3 folgende Fassung:
+          <litera buchstabe="„3.">Richtlinie (EU) 2019/771 des Europäischen Parlaments und des Rates vom 20. Mai 2019 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG und zur Aufhebung der Richtlinie 1999/44/EG (ABl. L 136 vom 22.5.2019, S. 28).“</litera>
+        </absatz>
+        <absatz zahl="(2)">In Anhang I der Richtlinie 2009/22/EG erhält Nummer 7 folgende Fassung:
+          <litera buchstabe="„7.">Richtlinie (EU) 2019/771 des Europäischen Parlaments und des Rates vom 20. Mai 2019 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG und zur Aufhebung der Richtlinie 1999/44/EG (ABl. L 136 vom 22.5.2019, S. 28).“</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Aufhebung der Richtlinie 1999/44/EG</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Richtlinie 1999/44/EG wird ab dem 1. Januar 2022 aufgehoben.</unterabsatz>
+        <unterabsatz zahl="[2]">Bezugnahmen auf die aufgehobene Richtlinie gelten als Bezugnahmen auf die vorliegende Richtlinie und sind gemäß der Entsprechungstabelle im Anhang zu lesen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Bis zum 1. Juli 2021 erlassen und veröffentlichen die Mitgliedstaaten die erforderlichen Vorschriften, um dieser Richtlinie nachzukommen.</satz>
+            <satz zahl="2">Sie setzen die Kommission umgehend davon in Kenntnis.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Sie wenden diese Vorschriften ab dem 1. Januar 2022 an.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Bei Erlass dieser Vorschriften nehmen die Mitgliedstaaten in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf die vorliegende Richtlinie Bezug.</satz>
+            <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten Vorschriften des nationalen Rechts mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Bestimmungen dieser Richtlinie gelten nicht für vor dem 1. Januar 2022 geschlossene Verträge.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Überprüfung</titel>
+      <text>
+        <satz zahl="1">Die Kommission überprüft spätestens am 12. Juni 2024 die Anwendung dieser Richtlinie, einschließlich der Bestimmungen über Abhilfen und Beweislast — auch hinsichtlich gebrauchter Waren und Waren, die bei öffentlichen Versteigerungen verkauft werden — sowie der gewerblichen Haltbarkeitsgarantie des Herstellers, und legt dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht vor.</satz>
+        <satz zahl="2">Darin bewertet sie insbesondere, ob die Anwendung dieser Richtlinie und der Richtlinie (EU) 2019/770 einen einheitlichen und kohärenten Rahmen für das ordnungsgemäße Funktionieren des Binnenmarkts hinsichtlich der Bereitstellung von digitalen Inhalten, digitalen Dienstleistungen und Waren mit digitalen Elementen im Einklang mit den für die Politikbereiche der Union maßgeblichen Grundsätzen gewährleistet.</satz>
+        <satz zahl="3">Dem Bericht werden gegebenenfalls Gesetzgebungsvorschläge beigefügt.</satz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>
+        <unterabsatz zahl="[1]">Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</unterabsatz>
+        <unterabsatz zahl="[2]">Artikel <verweis norm="Art. 22">22</verweis> gilt jedoch ab dem 1. Januar 2022.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

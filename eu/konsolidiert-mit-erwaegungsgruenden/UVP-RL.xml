@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie 2011/92/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 über die Umweltverträglichkeitsprüfung bei bestimmten öffentlichen und privaten Projekten (Kodifizierter Text)</langtitel>
+    <kurztitel>UVP-RL</kurztitel>
+    <fundstelle>ABl. L 026 vom 28.1.2012, S. 1</fundstelle>
+    <ausfertigung>2011-12-13</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2014-05-15"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02011L0092-20140515"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:51:03Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>
+        <satz zahl="1">Die Richtlinie 85/337/EWG des Rates vom 27. Juni 1985 über die Umweltverträglichkeitsprüfung bei bestimmten öffentlichen und privaten Projekten ist mehrfach und in wesentlichen Punkten geändert worden.</satz>
+        <satz zahl="2">Aus Gründen der Übersichtlichkeit und Klarheit empfiehlt es sich, die genannte Richtlinie zu kodifizieren.</satz>
+      </text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>
+        <satz zahl="1">Gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 191">191</verweis> des Vertrags über die Arbeitsweise der Europäischen Union beruht die Umweltpolitik der Union auf den Grundsätzen der Vorsorge und Vorbeugung und auf dem Grundsatz, Umweltbeeinträchtigungen mit Vorrang an ihrem Ursprung zu bekämpfen, sowie auf dem Verursacherprinzip.</satz>
+        <satz zahl="2">Bei allen technischen Planungs- und Entscheidungsprozessen sollten die Auswirkungen auf die Umwelt so früh wie möglich berücksichtigt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>
+        <satz zahl="1">Es sollte eine Harmonisierung der Grundsätze für die Umweltverträglichkeitsprüfung vorgenommen werden, insbesondere hinsichtlich der Art der zu prüfenden Projekte, der Hauptauflagen für den Projektträger und des Inhalts der Prüfung.</satz>
+        <satz zahl="2">Die Mitgliedstaaten können jedoch strengere Umweltschutzvorschriften festlegen.</satz>
+      </text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>Es erscheint ferner erforderlich, eines der Ziele der Union im Bereich des Schutzes der Umwelt und der Lebensqualität zu verwirklichen.</text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>Die Umweltrechtsvorschriften der Union enthalten auch Bestimmungen, die es Behörden und anderen Stellen ermöglichen, Entscheidungen zu treffen, die erhebliche Auswirkungen auf die Umwelt und auf die Gesundheit und das Wohlbefinden des Einzelnen haben können.</text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>Zur Ergänzung und Koordinierung der Genehmigungsverfahren für öffentliche und private Projekte, die möglicherweise erhebliche Auswirkungen auf die Umwelt haben, sollten allgemeine Grundsätze für Umweltverträglichkeitsprüfungen eingeführt werden.</text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>
+        <satz zahl="1">Die Genehmigung für öffentliche und private Projekte, bei denen mit erheblichen Auswirkungen auf die Umwelt zu rechnen ist, sollte erst nach einer Prüfung der möglichen erheblichen Umweltauswirkungen dieser Projekte erteilt werden.</satz>
+        <satz zahl="2">Diese Prüfung sollte anhand sachgerechter Angaben des Projektträgers erfolgen, die gegebenenfalls von den Behörden und von der Öffentlichkeitdie möglicherweise von dem Projekt betroffen ist, ergänzt werden können.</satz>
+      </text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>Projekte bestimmter Klassen haben erhebliche Auswirkungen auf die Umwelt und sollten grundsätzlich einer systematischen Prüfung unterzogen werden.</text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>Projekte anderer Klassen haben nicht unter allen Umständen zwangsläufig erhebliche Auswirkungen auf die Umwelt; sie sollten einer Prüfung unterzogen werden, wenn sie nach Auffassung der Mitgliedstaaten möglicherweise erhebliche Auswirkungen auf die Umwelt haben.</text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>Die Mitgliedstaaten können Schwellenwerte oder Kriterien festlegen, um zu bestimmen, welche dieser Projekte wegen der Erheblichkeit ihrer Auswirkungen auf die Umwelt einer Prüfung unterzogen werden sollten; die Mitgliedstaaten sollten nicht verpflichtet sein, Projekte, bei denen diese Schwellenwerte nicht erreicht werden bzw. diese Kriterien nicht erfüllt sind, in jedem Einzelfall zu prüfen.</text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>
+        <satz zahl="1">Legen die Mitgliedstaaten derartige Schwellenwerte oder Kriterien fest oder nehmen sie Einzelfalluntersuchungen vor, um zu bestimmen, welche Projekte wegen der Erheblichkeit ihrer Auswirkungen auf die Umwelt einer Prüfung unterzogen werden sollten, so sollten sie den in dieser Richtlinie aufgestellten relevanten Auswahlkriterien Rechnung tragen.</satz>
+        <satz zahl="2">Entsprechend dem Subsidiaritätsprinzip werden diese Kriterien in konkreten Fällen am besten durch die Mitgliedstaaten angewandt.</satz>
+      </text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>Bei Projekten, die einer Prüfung unterzogen werden, sollten bestimmte Mindestangaben über das Projekt und seine Auswirkungen gemacht werden.</text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>
+        <satz zahl="1">Es ist angebracht, ein Verfahren vorzusehen, damit der Projektträger von den zuständigen Behörden eine Stellungnahme zu Inhalt und Umfang der Angaben erhalten kann, die für die Umweltverträglichkeitsprüfung erstellt und vorgelegt werden müssen.</satz>
+        <satz zahl="2">Die Mitgliedstaaten können im Rahmen dieses Verfahrens den Projektträger verpflichten, auch Alternativen für die Projekte vorzulegen, für die er einen Antrag stellen will.</satz>
+      </text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>Die Umweltauswirkungen eines Projekts sollten mit Rücksicht auf folgende Bestrebungen geprüft werden: die menschliche Gesundheit zu schützen, durch eine Verbesserung der Umweltbedingungen zur Lebensqualität beizutragen, für die Erhaltung der Artenvielfalt zu sorgen und die Reproduktionsfähigkeit des Ökosystems als Grundlage allen Lebens zu erhalten.</text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Es ist ratsam, strengere Bestimmungen über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen vorzusehen, um den Entwicklungen auf internationaler Ebene Rechnung zu tragen.</satz>
+        <satz zahl="2">Die Europäische Gemeinschaft hat am 25. Februar 1991 das Übereinkommen über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen unterzeichnet und am 24. Juni 1997 ratifiziert.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>Eine effektive Beteiligung der Öffentlichkeit bei Entscheidungen ermöglicht es der Öffentlichkeit, Meinungen und Bedenken zu äußern, die für diese Entscheidungen von Belang sein können, und ermöglicht es den Entscheidungsträgern, diese Meinungen und Bedenken zu berücksichtigen; dadurch wird der Entscheidungsprozess nachvollziehbarer und transparenter, und in der Öffentlichkeit wächst das Bewusstsein für Umweltbelange sowie die Unterstützung für die getroffenen Entscheidungen.</text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>Die Beteiligung — einschließlich die Beteiligung von Verbänden, Organisationen und Gruppen, insbesondere Nichtregierungsorganisationen, die sich für den Umweltschutz einsetzen —, sollte daher gefördert werden, unter anderem auch durch Förderung der Umwelterziehung der Öffentlichkeit.</text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>Die Europäische Gemeinschaft hat das UN/ECE-Übereinkommen über den Zugang zu Informationen, die Öffentlichkeitsbeteiligung an Entscheidungsverfahren und den Zugang zu Gerichten in Umweltangelegenheiten („Übereinkommen von Aarhus“) am 25. Juni 1998 unterzeichnet und am 17. Februar 2005 ratifiziert.</text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>Eines der Ziele des Übereinkommens von Aarhus ist es, das Recht auf Beteiligung der Öffentlichkeit an Entscheidungsverfahren in Umweltangelegenheiten zu gewährleisten und somit dazu beizutragen, dass das Recht des Einzelnen auf ein Leben in einer der Gesundheit und dem Wohlbefinden zuträglichen Umwelt geschützt wird.</text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>Artikel <verweis norm="Art. 6">6</verweis> des Übereinkommens von Aarhus sieht die Beteiligung der Öffentlichkeit an Entscheidungen über bestimmte Tätigkeiten, die in Anhang I des Übereinkommens aufgeführt sind, sowie über dort nicht aufgeführte Tätigkeiten, die eine erhebliche Auswirkung auf die Umwelt haben können, vor.</text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>Artikel <verweis norm="Art. 9">9</verweis> Absätze 2 und 4 des Übereinkommens von Aarhus sieht Bestimmungen über den Zugang zu gerichtlichen oder anderen Verfahren zwecks Anfechtung der materiell- und verfahrensrechtlichen Rechtmäßigkeit von Entscheidungen, Handlungen oder Unterlassungen in Fällen vor, in denen gemäß Artikel <verweis norm="Art. 6">6</verweis> des genannten Übereinkommens eine Öffentlichkeitsbeteiligung vorgesehen ist.</text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>Hingegen sollte diese Richtlinie nicht auf Projekte angewendet werden, die im einzelnen durch einen besonderen einzelstaatlichen Gesetzgebungsakt genehmigt werden, da die mit dieser Richtlinie verfolgten Ziele, einschließlich desjenigen der Bereitstellung von Informationen, im Wege des Gesetzgebungsverfahrens erreicht werden.</text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>Im Übrigen kann es sich in Ausnahmefällen als sinnvoll erweisen, ein spezifisches Projekt von den in dieser Richtlinie vorgesehenen Prüfungsverfahren zu befreien, sofern die Kommission und die betroffene Öffentlichkeit hiervon in geeigneter Weise unterrichtet werden.</text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Da die Ziele dieser Richtlinie auf Ebene der Mitgliedstaaten nicht ausreichend erreicht werden können und daher wegen des Umfangs und der Wirkungen der Maßnahme besser auf Unionsebene zu erreichen sind, kann die Union im Einklang mit dem in Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 5">5</verweis> des Vertrags über die Europäische Union niedergelegten Subsidiaritätsprinzip tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel genannten Verhältnismäßigkeitsprinzip geht diese Richtlinie nicht über das für die Erreichung dieser Ziele erforderliche Maß hinaus.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>Diese Richtlinie sollte die Verpflichtung der Mitgliedstaaten hinsichtlich der Fristen für die Umsetzung in innerstaatliches Recht der in Anhang V Teil B aufgeführten Richtlinien unberührt lassen —</text>
+    </norm>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Gegenstand dieser Richtlinie ist die Umweltverträglichkeitsprüfung bei öffentlichen und privaten Projekten, die möglicherweise erhebliche Auswirkungen auf die Umwelt haben.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im Sinne dieser Richtlinie gelten folgende Begriffsbestimmungen: a)„Projekt“
+            <litera buchstabe="-">die Errichtung von baulichen oder sonstigen Anlagen,</litera>
+            <litera buchstabe="-">sonstige Eingriffe in Natur und Landschaft einschließlich derjenigen zum Abbau von Bodenschätzen;</litera>
+b)„Projektträger“Person, die die Genehmigung für ein privates Projekt beantragt, oder die Behörde, die ein Projekt betreiben will;c)„Genehmigung“Entscheidung der zuständigen Behörde oder der zuständigen Behörden, aufgrund deren der Projektträger das Recht zur Durchführung des Projekts erhält;d)„Öffentlichkeit“eine oder mehrere natürliche oder juristische Personen und, in Übereinstimmung mit den innerstaatlichen Rechtsvorschriften oder der innerstaatlichen Praxis, deren Vereinigungen, Organisationen oder Gruppen;e)„betroffene Öffentlichkeit“die von umweltbezogenen Entscheidungsverfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 betroffene oder wahrscheinlich betroffene Öffentlichkeit oder die Öffentlichkeit mit einem Interesse daran.
+          </satz>
+          <satz zahl="2">Im Sinne dieser Begriffsbestimmung haben Nichtregierungsorganisationen, die sich für den Umweltschutz einsetzen und alle nach innerstaatlichem Recht geltenden Voraussetzungen erfüllen, ein Interesse;f)„zuständige Behörde(n)“die Behörde(n), die von den Mitgliedstaaten für die Durchführung der sich aus dieser Richtlinie ergebenden Aufgaben bestimmt wird (werden);g)„Umweltverträglichkeitsprüfung“ ein aus den folgenden Schritten bestehendes Verfahren:</satz>
+          <satz zahl="3">
+            <litera buchstabe="i)">Ausarbeitung eines Berichts über die Umweltverträglichkeitsprüfung (im Folgenden „UVP-Bericht“) durch den Projektträger gemäß Artikel <verweis norm="Art. 5">5</verweis> Absätze 1 und 2;</litera>
+            <litera buchstabe="ii)">Durchführung von Konsultationen gemäß Artikel <verweis norm="Art. 6">6</verweis> und, soweit relevant, Artikel <verweis norm="Art. 7">7</verweis>;</litera>
+            <litera buchstabe="iii)">Prüfung der im Rahmen des UVP-Berichts vom Projektträger gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 3 vorgelegten Informationen und erforderlichenfalls vorgelegten ergänzenden Informationen sowie der aus den Konsultationen gemäß Artikeln <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> gewonnenen einschlägigen Informationen durch die zuständige Behörde;</litera>
+            <litera buchstabe="iv)">begründete Schlussfolgerung der zuständigen Behörde in Bezug auf die erheblichen Auswirkungen des Projekts auf die Umwelt unter Berücksichtigung der Ergebnisse der Prüfung gemäß Ziffer iii und gegebenenfalls ihrer eigenen ergänzenden Prüfung; und</litera>
+            <litera buchstabe="v)">die Integration der begründeten Schlussfolgerung der zuständigen Behörde in alle Entscheidungen gemäß Artikel <verweis norm="Art. 8a">8a</verweis>.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten können — auf Grundlage einer Einzelfallbeurteilung und sofern dies nach innerstaatlichem Recht vorgesehen ist — entscheiden, diese Richtlinie nicht auf Projekte oder Teile von Projekten anzuwenden, die ausschließlich Zwecken der Verteidigung dienen, oder auf Projekte, die ausschließlich der Bewältigung von Katastrophenfällen dienen, wenn sie der Auffassung sind, dass sich eine derartige Anwendung negativ auf diese Zwecke auswirken würde.</absatz>
+        <absatz zahl="(4)">Diese Richtlinie gilt nicht für Projekte, die im einzelnen durch einen besonderen einzelstaatlichen Gesetzgebungsakt genehmigt werden, da die mit dieser Richtlinie verfolgten Ziele, einschließlich desjenigen der Bereitstellung von Informationen, im Wege des Gesetzgebungsverfahrens erreicht werden.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, damit vor Erteilung der Genehmigung die Projekte, bei denen unter anderem aufgrund ihrer Art, ihrer Größe oder ihres Standortes mit erheblichen Auswirkungen auf die Umwelt zu rechnen ist, einer Genehmigungspflicht unterworfen und einer Prüfung in Bezug auf ihre Auswirkungen auf die Umwelt unterzogen werden.</satz>
+          <satz zahl="2">Diese Projekte sind in Artikel <verweis norm="Art. 4">4</verweis> definiert.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Umweltverträglichkeitsprüfung kann in den Mitgliedstaaten im Rahmen der bestehenden Verfahren zur Genehmigung der Projekte durchgeführt werden oder, falls solche nicht bestehen, im Rahmen anderer Verfahren oder der Verfahren, die einzuführen sind, um den Zielen dieser Richtlinie zu entsprechen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Für Projekte, bei denen die Verpflichtung zur Durchführung einer Prüfung der Umweltauswirkungen sowohl aufgrund dieser Richtlinie als auch aufgrund der Richtlinie 92/43/EWG des Rates und/oder der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates besteht, stellen die Mitgliedstaaten sicher, dass gegebenenfalls koordinierte und/oder gemeinsame Verfahren durchgeführt werden, die die Anforderungen dieser Unionsgesetzgebung erfüllen.</unterabsatz>
+          <unterabsatz zahl="[2]">Für Projekte, bei denen die Verpflichtung zur Durchführung einer Prüfung der Umweltauswirkungen sowohl aufgrund dieser Richtlinie als auch aufgrund anderer Unionsgesetzgebung als den in Unterabsatz 1 genannten Richtlinien besteht, können die Mitgliedstaaten koordinierte und/oder gemeinsame Verfahren vorsehen.</unterabsatz>
+          <unterabsatz zahl="[3]">Im Rahmen des koordinierten Verfahrens nach den Unterabsätzen 1 und 2 sind die Mitgliedstaaten bestrebt, die verschiedenen aufgrund der einschlägigen Unionsgesetzgebung vorgeschriebenen Einzelprüfungen der Auswirkungen eines bestimmten Projekts auf die Umwelt unbeschadet anders lautender Bestimmungen anderer einschlägiger Unionsgesetzgebung zu koordinieren, indem sie zu diesem Zweck eine Behörde benennen.</unterabsatz>
+          <unterabsatz zahl="[4]">Im Rahmen des gemeinsamen Verfahrens nach den Unterabsätzen 1 und 2 sind die Mitgliedstaaten bestrebt, dafür zu sorgen, dass unbeschadet anders lautender Bestimmungen anderer einschlägiger Unionsgesetzgebung eine einzige Prüfung der Umweltauswirkungen eines bestimmten Projekts auf die Umwelt erstellt wird, die der einschlägigen Unionsgesetzgebung entspricht.</unterabsatz>
+          <unterabsatz zahl="[5]">Die Kommission formuliert Leitlinien zur Einführung koordinierter oder gemeinsamer Verfahren für Projekte, für die sowohl gemäß dieser Richtlinie als auch gemäß den Richtlinien 92/43/EWG, 2000/60/EG, 2009/147/EG und 2010/75/EU eine Bewertung erforderlich ist.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Unbeschadet des Artikels <verweis norm="Art. 7">7</verweis> können die Mitgliedstaaten in Ausnahmefällen ein bestimmtes Projekt von den Bestimmungen dieser Richtlinie ausnehmen, wenn sich die Anwendung dieser Bestimmungen nachteilig auf den Zweck des Projekts auswirken würde, jedoch unter der Voraussetzung, dass die Ziele dieser Richtlinie verwirklicht werden.</unterabsatz>
+          <unterabsatz zahl="[2]">In diesem Fall müssen die Mitgliedstaaten:
+            <litera buchstabe="a)">prüfen, ob eine andere Form der Prüfung angemessen ist;</litera>
+            <litera buchstabe="b)">der betroffenen Öffentlichkeit die im Rahmen anderer Formen der Prüfung nach Buchstabe a gewonnenen Informationen, die Informationen betreffend die Entscheidung, die die Ausnahme gewährt, und die Gründe für die Gewährung der Ausnahme zugänglich machen;</litera>
+            <litera buchstabe="c)">die Kommission vor Erteilung der Genehmigung über die Gründe für die Gewährung dieser Ausnahme unterrichten und ihr die Informationen übermitteln, die sie gegebenenfalls ihren eigenen Staatsangehörigen zur Verfügung stellen.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission übermittelt den anderen Mitgliedstaaten unverzüglich die ihr zugegangenen Unterlagen.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Kommission erstattet dem Europäischen Parlament und dem Rat jährlich über die Anwendung dieses Absatzes Bericht.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Unbeschadet des Artikels <verweis norm="Art. 7">7</verweis> können die Mitgliedstaaten ein Projekt, das durch einen besonderen einzelstaatlichen Gesetzgebungsakt zugelassen wird, von den Bestimmungen dieser Richtlinie, die sich auf die Beteiligung der Öffentlichkeit beziehen, ausnehmen, jedoch unter der Voraussetzung, dass die Ziele dieser Richtlinie verwirklicht werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Alle zwei Jahre ab dem 16. Mai 2017 unterrichten die Mitgliedstaaten die Kommission über die Fälle, in denen sie die in Unterabsatz 1 genannte Ausnahme angewandt haben.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Die Umweltverträglichkeitsprüfung identifiziert, beschreibt und bewertet in geeigneter Weise nach Maßgabe eines jeden Einzelfalls die unmittelbaren und mittelbaren erheblichen Auswirkungen eines Projekts auf folgende Faktoren:
+          <litera buchstabe="a)">Bevölkerung und menschliche Gesundheit;</litera>
+          <litera buchstabe="b)">biologische Vielfalt, unter besonderer Berücksichtigung der gemäß der Richtlinie 92/43/EWG und der Richtlinie 2009/147/EG geschützten Arten und Lebensräume;</litera>
+          <litera buchstabe="c)">Fläche, Boden, Wasser, Luft und Klima;</litera>
+          <litera buchstabe="d)">Sachgüter, kulturelles Erbe und Landschaft;</litera>
+          <litera buchstabe="e)">Wechselbeziehung zwischen den unter den Buchstaben a bis d genannten Faktoren.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannten Auswirkungen auf die dort genannten Faktoren schließen die Auswirkungen ein, die aufgrund der Anfälligkeit des Projekts für schwere Unfälle und/oder Katastrophen zu erwarten sind, die für das betroffene Projekt relevant sind.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Projekte des Anhangs I werden vorbehaltlich des Artikels <verweis norm="Art. 2">2</verweis> Absatz 4 einer Prüfung gemäß den Artikeln <verweis norm="Art. 5">5</verweis> bis <verweis norm="Art. 10">10</verweis> unterzogen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Bei Projekten des Anhangs II bestimmen die Mitgliedstaaten vorbehaltlich des Artikels <verweis norm="Art. 2">2</verweis> Absatz 4, ob das Projekt einer Prüfung gemäß den Artikeln <verweis norm="Art. 5">5</verweis> bis <verweis norm="Art. 10">10</verweis> unterzogen werden muss.</satz>
+            <satz zahl="2">Die Mitgliedstaaten treffen diese Entscheidung anhand
+              <litera buchstabe="a)">einer Einzelfalluntersuchung oder</litera>
+              <litera buchstabe="b)">der von den Mitgliedstaaten festgelegten Schwellenwerte bzw. Kriterien.</litera>
+            </satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten können entscheiden, beide unter den Buchstaben a und b genannten Verfahren anzuwenden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bei der Einzelfalluntersuchung oder der Festlegung von Schwellenwerten bzw. Kriterien für die Zwecke des Absatzes 2 sind die relevanten Auswahlkriterien des Anhangs III zu berücksichtigen.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können Schwellenwerte oder Kriterien festlegen, bei deren Erfüllung Projekte weder der Feststellung gemäß den Absätzen 4 und 5 noch einer Umweltverträglichkeitsprüfung unterliegen, und/oder Schwellenwerte oder Kriterien, bei deren Erfüllung Projekte in jedem Fall einer Umweltverträglichkeitsprüfung ohne Durchführung einer Feststellung gemäß den Absätzen 4 und 5 unterliegen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Beschließen Mitgliedstaaten, eine Feststellung für in Anhang II aufgeführte Projekte zu verlangen, liefert der Projektträger Informationen über die Merkmale des Projekts und die damit verbundenen möglichen erheblichen Auswirkungen auf die Umwelt.</satz>
+          <satz zahl="2">Anhang II.A enthält eine detaillierte Aufstellung der zu liefernden Informationen.</satz>
+          <satz zahl="3">Der Projektträger berücksichtigt gegebenenfalls verfügbare Ergebnisse anderer einschlägiger Bewertungen der Auswirkungen auf die Umwelt, die aufgrund anderer Unionsgesetzgebung als dieser Richtlinie durchgeführt wurden.</satz>
+          <satz zahl="4">Der Projektträger kann darüber hinaus eine Beschreibung aller Aspekte des Projekts und/oder aller Maßnahmen zur Verfügung stellen, mit denen erhebliche nachteilige Auswirkungen auf die Umwelt vermieden oder verhindert werden sollen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die zuständige Behörde trifft die Feststellung auf der Grundlage der vom Projektträger gemäß Absatz 4 gelieferten Informationen, wobei sie gegebenenfalls die Ergebnisse von vorgelagerten Prüfungen oder aufgrund anderer Unionsgesetzgebung als dieser Richtlinie durchgeführten Prüfungen der Umweltauswirkungen berücksichtigt.</satz>
+          <satz zahl="2">Die Feststellung wird der Öffentlichkeit zugänglich gemacht und es werden darin
+            <litera buchstabe="a)">unter Verweis auf die einschlägigen Kriterien in Anhang III die wesentlichen Gründe für die Entscheidung angegeben, eine Umweltverträglichkeitsprüfung vorzuschreiben, oder</litera>
+            <litera buchstabe="b)">unter Verweis auf die einschlägigen Kriterien in Anhang III die wesentlichen Gründe für die Entscheidung angegeben, keine Umweltverträglichkeitsprüfung vorzuschreiben, und, sofern vom Projektträger vorgelegt, alle Aspekte des Projekts und/oder Maßnahmen, mit denen erhebliche nachteilige Auswirkungen auf die Umwelt vermieden oder verhindert werden sollen.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Mitgliedstaaten stellen sicher, dass die zuständige Behörde die Feststellung so bald als möglich und innerhalb eines Zeitraums von höchstens 90 Tagen ab dem Tag trifft, an dem der Projektträger alle gemäß Absatz 4 erforderlichen Informationen vorgelegt hat.</satz>
+          <satz zahl="2">In Ausnahmefällen, beispielsweise aufgrund der Art, der Komplexität, des Standorts und des Umfangs des Projekts, kann die zuständige Behörde die Frist für die Feststellung verlängern; in diesem Fall teilt sie dem Projektträger schriftlich mit, aus welchen Gründen die Frist verlängert wurde und wann mit ihrer Entscheidung zu rechnen ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Ist eine Umweltverträglichkeitsprüfung durchzuführen, so erstellt der Projektträger einen UVP-Bericht und legt diesen vor.</satz>
+            <satz zahl="2">Die durch den Projektträger bereitzustellenden Informationen umfassen mindestens
+              <litera buchstabe="a)">eine Beschreibung des Projekts mit Angaben zum Standort, zur Ausgestaltung, zur Größe und zu anderen einschlägigen Aspekten des Projekts,</litera>
+              <litera buchstabe="b)">eine Beschreibung der möglichen erheblichen Auswirkungen des Projekts auf die Umwelt,</litera>
+              <litera buchstabe="c)">eine Beschreibung der Aspekte des Projekts und/oder der Maßnahmen, mit denen mögliche erhebliche nachteilige Auswirkungen auf die Umwelt vermieden, verhindert oder verringert und, wenn möglich, ausgeglichen werden sollen,</litera>
+              <litera buchstabe="d)">eine Beschreibung der vom Projektträger untersuchten vernünftigen Alternativen, die für das Projekt und seine spezifischen Merkmale relevant sind, und die Angabe der wesentlichen Gründe für die getroffene Wahl unter Berücksichtigung der Auswirkungen des Projekts auf die Umwelt,</litera>
+              <litera buchstabe="e)">eine nichttechnische Zusammenfassung der unter den Buchstaben a bis d genannten Angaben und</litera>
+              <litera buchstabe="f)">ergänzende Informationen gemäß Anhang IV, die für die spezifischen Merkmale eines bestimmten Projekts oder einer bestimmten Projektart und der Umweltfaktoren, die möglicherweise beeinträchtigt werden, von Bedeutung sind.</litera>
+            </satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Wurde eine Stellungnahme gemäß Absatz 2 abgegeben, so stützt sich der UVP-Bericht auf diese Stellungnahme und enthält die Angaben, die vernünftigerweise für eine begründete Schlussfolgerung in Bezug auf die erheblichen Auswirkungen des Projekts auf die Umwelt verlangt werden können, und berücksichtigt dabei den gegenwärtigen Wissensstand und aktuelle Prüfmethoden.</satz>
+            <satz zahl="2">Der Projektträger berücksichtigt bei der Ausarbeitung des UVP-Berichts die vorhandenen Ergebnisse anderer einschlägiger Prüfungen, die gemäß anderer Unionsgesetzgebung oder nationaler Gesetzgebung durchgeführt wurden, um Mehrfachprüfungen zu vermeiden.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die zuständige Behörde gibt auf Antrag des Projektträgers unter Berücksichtigung der von diesem vorgelegten Informationen, insbesondere zu den spezifischen Merkmalen des Projekts (einschließlich seines Standorts und der technischen Kapazität) und den möglichen Auswirkungen auf die Umwelt, eine Stellungnahme zum Umfang und zur Detailtiefe der Informationen ab, die gemäß Absatz 1 dieses Artikels vom Projektträger in den UVP-Bericht aufzunehmen sind.</satz>
+            <satz zahl="2">Die zuständige Behörde hört vor Abgabe ihrer Stellungnahme die in Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 genannten Behörden an.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten können ferner vorschreiben, dass die zuständigen Behörden eine Stellungnahme gemäß Unterabsatz 1 abgeben, unabhängig davon, ob der Projektträger dies beantragt hat.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Zur Sicherstellung der Vollständigkeit und Qualität des UVP-Berichts
+          <litera buchstabe="a)">stellt der Projektträger sicher, dass der UVP-Bericht von kompetenten Fachleuten erstellt wird,</litera>
+          <litera buchstabe="b)">stellt die zuständige Behörde sicher, dass sie über Personal mit ausreichenden Fachkenntnissen verfügt oder erforderlichenfalls Fachkenntnisse einholt, um den UVP-Bericht zu prüfen, und</litera>
+          <litera buchstabe="c)">fordert die zuständige Behörde von dem Projektträger erforderlichenfalls ergänzende Informationen gemäß Anhang IV an, die für die Erstellung der begründeten Schlussfolgerung in Bezug auf die erheblichen Auswirkungen des Projekts auf die Umwelt unmittelbar relevant sind.</litera>
+        </absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten sorgen erforderlichenfalls dafür, dass die Behörden, die über relevante Informationen, insbesondere hinsichtlich des Artikels <verweis norm="Art. 3">3</verweis>, verfügen, diese dem Projektträger zur Verfügung stellen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, damit die Behörden, die in ihrem umweltbezogenen Aufgabenbereich oder in ihrer lokalen oder regionalen Zuständigkeit voraussichtlich von dem Projekt berührt sein könnten, die Möglichkeit haben, ihre Stellungnahme zu den Angaben des Projektträgers und zu dem Antrag auf Genehmigung abzugeben, wobei gegebenenfalls den Fällen gemäß Artikel <verweis norm="Art. 8a">8a</verweis> Absatz 3 Rechnung zu tragen ist.</satz>
+          <satz zahl="2">Zu diesem Zweck benennen die Mitgliedstaaten — allgemein oder von Fall zu Fall — die Behörden, die anzuhören sind.</satz>
+          <satz zahl="3">Diesen Behörden werden die nach Artikel <verweis norm="Art. 5">5</verweis> eingeholten Informationen übermittelt.</satz>
+          <satz zahl="4">Die Einzelheiten der Anhörung werden von den Mitgliedstaaten festgelegt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Um eine wirksame Beteiligung der betroffenen Öffentlichkeit an den Entscheidungsverfahren zu gewährleisten, wird die Öffentlichkeit elektronisch und durch öffentliche Bekanntmachung oder auf anderem geeigneten Wege im Rahmen umweltbezogener Entscheidungsverfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 frühzeitig über Folgendes informiert, spätestens jedoch, sobald die Informationen nach vernünftigem Ermessen zur Verfügung gestellt werden können:
+          <litera buchstabe="a)">den Genehmigungsantrag;</litera>
+          <litera buchstabe="b)">die Tatsache, dass das Projekt Gegenstand einer Umweltverträglichkeitsprüfung ist, und gegebenenfalls die Tatsache, dass Artikel <verweis norm="Art. 7">7</verweis> Anwendung findet;</litera>
+          <litera buchstabe="c)">genaue Angaben zu den jeweiligen Behörden, die für die Entscheidung zuständig sind, bei denen relevante Informationen erhältlich sind bzw. bei denen Stellungnahmen oder Fragen eingereicht werden können, sowie zu vorgesehenen Fristen für die Übermittlung von Stellungnahmen oder Fragen;</litera>
+          <litera buchstabe="d)">die Art möglicher Entscheidungen, oder, soweit vorhanden, den Entscheidungsentwurf;</litera>
+          <litera buchstabe="e)">die Angaben über die Verfügbarkeit der Informationen, die gemäß Artikel <verweis norm="Art. 5">5</verweis> eingeholt wurden;</litera>
+          <litera buchstabe="f)">die Angaben, wann, wo und in welcher Weise die relevanten Informationen zugänglich gemacht werden;</litera>
+          <litera buchstabe="g)">Einzelheiten zu den Vorkehrungen für die Beteiligung der Öffentlichkeit nach Absatz 5 dieses Artikels.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten stellen sicher, dass der betroffenen Öffentlichkeit innerhalb eines angemessenen zeitlichen Rahmens Folgendes zugänglich gemacht wird:
+          <litera buchstabe="a)">alle Informationen, die gemäß Artikel <verweis norm="Art. 5">5</verweis> eingeholt wurden;</litera>
+          <litera buchstabe="b)">in Übereinstimmung mit den nationalen Rechtsvorschriften die wichtigsten Berichte und Empfehlungen, die der bzw. den zuständigen Behörden zu dem Zeitpunkt vorliegen, zu dem die betroffene Öffentlichkeit nach Absatz 2 dieses Artikels informiert wird;</litera>
+          <litera buchstabe="c)">in Übereinstimmung mit den Bestimmungen der Richtlinie 2003/4/EG des Europäischen Parlaments und des Rates vom 28. Januar 2003 über den Zugang der Öffentlichkeit zu Umweltinformationen andere als die in Absatz 2 dieses Artikels genannten Informationen, die für die Entscheidung nach Artikel <verweis norm="Art. 8">8</verweis> dieser Richtlinie von Bedeutung sind und die erst zugänglich werden, nachdem die betroffene Öffentlichkeit nach Absatz 2 dieses Artikels informiert wurde.</litera>
+        </absatz>
+        <absatz zahl="(4)">Die betroffene Öffentlichkeit erhält frühzeitig und in effektiver Weise die Möglichkeit, sich an den umweltbezogenen Entscheidungsverfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 zu beteiligen, und hat zu diesem Zweck das Recht, der zuständigen Behörde bzw. den zuständigen Behörden gegenüber Stellung zu nehmen und Meinungen zu äußern, wenn alle Optionen noch offen stehen und bevor die Entscheidung über den Genehmigungsantrag getroffen wird.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die genauen Vorkehrungen für die Unterrichtung der Öffentlichkeit (beispielsweise durch Anschläge innerhalb eines gewissen Umkreises oder Veröffentlichung in Lokalzeitungen) und Anhörung der betroffenen Öffentlichkeit (beispielsweise durch Aufforderung zu schriftlichen Stellungnahmen oder durch eine öffentliche Anhörung) werden von den Mitgliedstaaten festgelegt.</satz>
+          <satz zahl="2">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen um sicherzustellen, dass die einschlägigen Informationen der Öffentlichkeit auf der angemessenen Verwaltungsebene elektronisch zugänglich sind, wenigstens über ein zentrales Portal oder über einfach zugängliche Zugangspunkte.</satz>
+        </absatz>
+        <absatz zahl="(6)">Der Zeitrahmen für die verschiedenen Phasen muss so gewählt werden, dass ausreichend Zeit zur Verfügung steht, um
+          <litera buchstabe="a)">die Behörden gemäß Absatz 1 und die Öffentlichkeit zu informieren und</litera>
+          <litera buchstabe="b)">den Behörden gemäß Absatz 1 und der betroffenen Öffentlichkeit die Möglichkeit zu geben, sich vorzubereiten und effektiv an dem umweltbezogenen Entscheidungsverfahren gemäß diesem Artikel teilzunehmen.</litera>
+        </absatz>
+        <absatz zahl="(7)">Die Frist, innerhalb der die betroffene Öffentlichkeit zu dem in Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 genannten UVP-Bericht zu konsultieren ist, beträgt mindestens 30 Tage.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Stellt ein Mitgliedstaat fest, dass ein Projekt erhebliche Auswirkungen auf die Umwelt eines anderen Mitgliedstaats haben könnte, oder stellt ein Mitgliedstaat, der möglicherweise davon erheblich betroffen ist, einen entsprechenden Antrag, so übermittelt der Mitgliedstaat, in dessen Hoheitsgebiet das Projekt durchgeführt werden soll, dem betroffenen Mitgliedstaat so bald wie möglich, spätestens aber zu dem Zeitpunkt, zu dem er in seinem eigenen Land die Öffentlichkeit unterrichtet, unter anderem
+            <litera buchstabe="a)">eine Beschreibung des Projekts zusammen mit allen verfügbaren Angaben über dessen mögliche grenzüberschreitende Auswirkungen;</litera>
+            <litera buchstabe="b)">Angaben über die Art der möglichen Entscheidung.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Der Mitgliedstaat, in dessen Hoheitsgebiet das Projekt durchgeführt werden soll, räumt dem anderen Mitgliedstaat eine angemessene Frist für dessen Mitteilung ein, ob er an dem umweltbezogenen Entscheidungsverfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 teilzunehmen wünscht oder nicht; ferner kann er die in Absatz 2 dieses Artikels genannten Angaben beifügen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Teilt ein Mitgliedstaat nach Erhalt der in Absatz 1 genannten Angaben mit, dass er an dem umweltbezogenen Entscheidungsverfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 teilzunehmen beabsichtigt, so übermittelt der Mitgliedstaat, in dessen Hoheitsgebiet das Projekt durchgeführt werden soll, sofern noch nicht geschehen, dem betroffenen Mitgliedstaat die nach Artikel <verweis norm="Art. 6">6</verweis> Absatz 2 erforderlichen und nach Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 Buchstaben a und b bereitgestellten Informationen.</absatz>
+        <absatz zahl="(3)">Ferner haben die beteiligten Mitgliedstaaten, soweit sie jeweils berührt sind,
+          <litera buchstabe="a)">dafür Sorge zu tragen, dass die Angaben gemäß den Absätzen 1 und 2 innerhalb einer angemessenen Frist den in Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 genannten Behörden sowie der betroffenen Öffentlichkeit im Hoheitsgebiet des möglicherweise von dem Projekt erheblich betroffenen Mitgliedstaats zur Verfügung gestellt werden, und</litera>
+          <litera buchstabe="b)">sicherzustellen, dass den in Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 genannten Behörden und der betroffenen Öffentlichkeit Gelegenheit gegeben wird, der zuständigen Behörde des Mitgliedstaats, in dessen Hoheitsgebiet das Projekt durchgeführt werden soll, vor der Genehmigung des Projekts innerhalb einer angemessenen Frist ihre Stellungnahme zu den vorgelegten Angaben zuzuleiten.</litera>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die beteiligten Mitgliedstaaten nehmen Konsultationen auf, die unter anderem die potenziellen grenzüberschreitenden Auswirkungen des Projekts und die Maßnahmen zum Gegenstand haben, die der Verringerung oder Vermeidung dieser Auswirkungen dienen sollen, und vereinbaren einen angemessenen Zeitrahmen für die Dauer der Konsultationsphase.</unterabsatz>
+          <unterabsatz zahl="[2]">Diese Konsultationen können von einem geeigneten gemeinsamen Gremium durchgeführt werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Einzelheiten der Durchführung der Absätze 1 bis 4 des vorliegenden Artikels, einschließlich der Festlegung von Fristen für Konsultationen, werden von den betroffenen Mitgliedstaaten auf der Grundlage der Regelungen und Zeitrahmen gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 5 bis 7 festgelegt; sie müssen derart beschaffen sein, dass die betroffene Öffentlichkeit im Hoheitsgebiet des betroffenen Mitgliedstaats die Möglichkeit erhält, effektiv an den umweltbezogenen Entscheidungsverfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 für das Projekt teilzunehmen.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <text>Die Ergebnisse der Konsultationen und die gemäß den Artikeln <verweis norm="Art. 5">5</verweis> bis <verweis norm="Art. 7">7</verweis> eingeholten Angaben sind beim Genehmigungsverfahren gebührend zu berücksichtigen.</text>
+    </norm>
+    <norm id="8a">
+      <bezeichnung>Artikel 8a</bezeichnung>
+      <text>
+        <absatz zahl="(1)">In die Entscheidung über die Erteilung einer Genehmigung werden mindestens folgende Angaben aufgenommen:
+          <litera buchstabe="a)">die begründete Schlussfolgerung gemäß Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe g Ziffer iv;</litera>
+          <litera buchstabe="b)">etwaige Umweltauflagen, die mit der Entscheidung verbunden sind, sowie eine Beschreibung der Aspekte des Projekts und/oder der Maßnahmen, mit denen erhebliche nachteilige Auswirkungen auf die Umwelt vermieden, verhindert oder verringert und soweit möglich ausgeglichen werden sollen, und, soweit angemessen, eine Beschreibung der Überwachungsmaßnahmen.</litera>
+        </absatz>
+        <absatz zahl="(2)">Wird die Entscheidung getroffen, die Genehmigung nicht zu erteilen, so werden in dieser Entscheidung die wesentlichen Gründe hierfür erläutert.</absatz>
+        <absatz zahl="(3)">Wenden die Mitgliedstaaten Verfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 an, die keine Genehmigungsverfahren sind, gelten die Anforderungen von Absatz 1 bzw. Absatz 2 des vorliegenden Artikels als erfüllt, wenn eine im Rahmen dieser Verfahren getroffene Entscheidung die in diesen Absätzen genannten Informationen umfasst und Mechanismen bestehen, die für die Erfüllung der Anforderungen gemäß Absatz 6 des vorliegenden Artikels geeignet sind.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Im Einklang mit den Anforderungen gemäß Absatz 1 Buchstabe b stellen die Mitgliedstaaten sicher, dass die Aspekte des Projekts und/oder die Maßnahmen, mit denen erhebliche nachteilige Auswirkungen auf die Umwelt vermieden, verhindert, verringert und soweit möglich ausgeglichen werden sollen, vom Projektträger umgesetzt werden, und legen die Verfahren zur Überwachung erheblicher nachteiliger Auswirkungen auf die Umwelt fest.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Art der zu überwachenden Parameter und die Dauer der Überwachung müssen der Art, dem Standort und dem Umfang des Projekts sowie dem Ausmaß seiner Auswirkungen auf die Umwelt angemessen sein.</unterabsatz>
+          <unterabsatz zahl="[3]">Geeignete Überwachungsmechanismen, die aufgrund anderer Unionsgesetzgebung als dieser Richtlinie und nationaler Gesetzgebung bestehen, können angewandt werden, um Doppelgleisigkeiten bei der Überwachung zu vermeiden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten stellen sicher, dass die zuständige Behörde alle Entscheidungen gemäß den Absätzen 1 bis 3 innerhalb eines angemessenen Zeitraums trifft.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die zuständige Behörde muss der Auffassung sein, dass die begründete Schlussfolgerung gemäß Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe g Ziffer iv oder Entscheidungen gemäß Absatz 3 des vorliegenden Artikels aktuell sind, wenn sie eine Entscheidung zur Erteilung einer Genehmigung trifft.</satz>
+          <satz zahl="2">Zu diesem Zweck können die Mitgliedstaaten Fristen für die Gültigkeit der begründeten Schlussfolgerungen gemäß Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe g Ziffer iv oder der Entscheidungen gemäß Absatz 3 des vorliegenden Artikels festlegen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Wurde eine Entscheidung über die Erteilung oder die Ablehnung einer Genehmigung getroffen, so gibt/geben die zuständige(n) Behörde(n) dies unverzüglich der Öffentlichkeit und den in Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 genannten Behörden nach den entsprechenden nationalen Verfahren bekannt und stellt/stellen sicher, dass die folgenden Informationen der Öffentlichkeit und den in Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 genannten Behörden zugänglich sind, wobei gegebenenfalls den Fällen gemäß Artikel <verweis norm="Art. 8a">8a</verweis> Absatz 3 Rechnung zu tragen ist:
+          <litera buchstabe="a)">den Inhalt der Entscheidung und etwaige mit der Entscheidung verbundenen Auflagen gemäß Artikel <verweis norm="Art. 8a">8a</verweis> Absätze 1 und 2;</litera>
+          <litera buchstabe="b)">
+            <satz zahl="1">die Hauptgründe und -erwägungen, auf denen die Entscheidung beruht, einschließlich Angaben über das Verfahren zur Beteiligung der Öffentlichkeit.</satz>
+            <satz zahl="2">Dies umfasst auch die Zusammenfassung der Ergebnisse der Anhörungen und der gemäß den Artikeln <verweis norm="Art. 5">5</verweis> bis <verweis norm="Art. 7">7</verweis> erhaltenen Informationen sowie der Art und Weise, wie diese einbezogen wurden oder wie ihnen anderweitig Rechnung getragen wurde, insbesondere, was die Stellungnahmen der betroffenen Mitgliedstaaten gemäß Artikel <verweis norm="Art. 7">7</verweis> angeht.</satz>
+          </litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die zuständige(n) Behörde(n) unterrichtet/unterrichten die gemäß Artikel <verweis norm="Art. 7">7</verweis> konsultierten Mitgliedstaaten und übermittelt/übermitteln ihnen die in Absatz 1 dieses Artikels genannten Angaben.</unterabsatz>
+          <unterabsatz zahl="[2]">Die konsultierten Mitgliedstaaten stellen sicher, dass diese Informationen der betroffenen Öffentlichkeit in ihrem eigenen Hoheitsgebiet in geeigneter Weise zugänglich gemacht werden.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9a">
+      <bezeichnung>Artikel 9a</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Die Mitgliedstaaten stellen sicher, dass die zuständige Behörde oder die zuständigen Behörden den ihr bzw. ihnen aus dieser Richtlinie erwachsenden Pflichten auf objektive Weise nachkommt bzw. nachkommen und sich nicht in einer Situation befindet bzw. befinden, die Anlass zu einem Interessenkonflikt geben könnte.</unterabsatz>
+        <unterabsatz zahl="[2]">Ist die zuständige Behörde auch Projektträger, so sorgen die Mitgliedstaaten im Rahmen der Organisation der Verwaltungszuständigkeiten zumindest für eine angemessene Trennung solcher Funktionen, die bei der Durchführung der sich aus dieser Richtlinie ergebenden Aufgaben nicht miteinander vereinbar sind.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Unbeschadet der Richtlinie 2003/4/EG berühren die Bestimmungen dieser Richtlinie nicht die Verpflichtung der zuständigen Behörden, die von den einzelstaatlichen Rechts- und Verwaltungsvorschriften auferlegten Beschränkungen und die herrschende Rechtspraxis zur Wahrung der gewerblichen und handelsbezogenen Geheimnisse einschließlich des geistigen Eigentums und des öffentlichen Interesses zu beachten.</unterabsatz>
+        <unterabsatz zahl="[2]">Soweit Artikel <verweis norm="Art. 7">7</verweis> Anwendung findet, unterliegen die Übermittlung von Angaben an einen anderen Mitgliedstaat und der Empfang von Angaben eines anderen Mitgliedstaats den Beschränkungen, die in dem Mitgliedstaat gelten, in dem das Projekt durchgeführt werden soll.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="10a">
+      <bezeichnung>Artikel 10a</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten legen fest, welche Sanktionen bei Verstößen gegen innerstaatliche Vorschriften zur Umsetzung dieser Richtlinie zu verhängen sind.</satz>
+        <satz zahl="2">Die Sanktionen müssen wirksam und verhältnismäßig sein und eine abschreckende Wirkung haben.</satz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen im Rahmen ihrer innerstaatlichen Rechtsvorschriften sicher, dass Mitglieder der betroffenen Öffentlichkeit, die
+          <litera buchstabe="a)">ein ausreichendes Interesse haben oder alternativ</litera>
+          <litera buchstabe="b)">eine Rechtsverletzung geltend machen, sofern das Verwaltungsverfahrensrecht bzw. Verwaltungsprozessrecht eines Mitgliedstaats dies als Voraussetzung erfordert,</litera>
+Zugang zu einem Überprüfungsverfahren vor einem Gericht oder einer anderen auf gesetzlicher Grundlage geschaffenen unabhängigen und unparteiischen Stelle haben, um die materiellrechtliche und verfahrensrechtliche Rechtmäßigkeit von Entscheidungen, Handlungen oder Unterlassungen anzufechten, für die die Bestimmungen dieser Richtlinie über die Öffentlichkeitsbeteiligung gelten.
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten legen fest, in welchem Verfahrensstadium die Entscheidungen, Handlungen oder Unterlassungen angefochten werden können.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Was als ausreichendes Interesse und als Rechtsverletzung gilt, bestimmen die Mitgliedstaaten im Einklang mit dem Ziel, der betroffenen Öffentlichkeit einen weiten Zugang zu Gerichten zu gewähren.</satz>
+          <satz zahl="2">Zu diesem Zweck gilt das Interesse jeder Nichtregierungsorganisation, welche die in Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 genannten Voraussetzungen erfüllt, als ausreichend im Sinne von Absatz 1 Buchstabe a dieses Artikels.</satz>
+          <satz zahl="3">Derartige Organisationen gelten auch als Träger von Rechten, die im Sinne von Absatz 1 Buchstabe b dieses Artikels verletzt werden können.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Dieser Artikel schließt die Möglichkeit eines vorausgehenden Überprüfungsverfahrens bei einer Verwaltungsbehörde nicht aus und lässt das Erfordernis einer Ausschöpfung der verwaltungsbehördlichen Überprüfungsverfahren vor der Einleitung gerichtlicher Überprüfungsverfahren unberührt, sofern ein derartiges Erfordernis nach innerstaatlichem Recht besteht.</unterabsatz>
+          <unterabsatz zahl="[2]">Die betreffenden Verfahren werden fair, gerecht, zügig und nicht übermäßig teuer durchgeführt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Um die Effektivität dieses Artikels zu fördern, stellen die Mitgliedstaaten sicher, dass der Öffentlichkeit praktische Informationen über den Zugang zu verwaltungsbehördlichen und gerichtlichen Überprüfungsverfahren zugänglich gemacht werden.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten und die Kommission tauschen Angaben über ihre Erfahrungen bei der Anwendung dieser Richtlinie aus.</absatz>
+        <absatz zahl="(2)">Insbesondere teilen die Mitgliedstaaten der Kommission alle sechs Jahre ab dem 16. Mai 2017 Folgendes mit, sofern entsprechende Angaben verfügbar sind:
+          <litera buchstabe="a)">die Anzahl der in den Anhängen I und II genannten Projekte, die einer Umweltverträglichkeitsprüfung gemäß den Artikeln <verweis norm="Art. 5">5</verweis> bis <verweis norm="Art. 10">10</verweis> unterzogen wurden;</litera>
+          <litera buchstabe="b)">eine Aufschlüsselung der Umweltverträglichkeitsprüfungen nach den in den Anhängen I und II beschriebenen Projektkategorien;</litera>
+          <litera buchstabe="c)">die Anzahl der in Anhang II genannten Projekte, für die eine Feststellung gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 getroffen wurde;</litera>
+          <litera buchstabe="d)">die durchschnittliche Dauer der Verfahren der Umweltverträglichkeitsprüfungen;</litera>
+          <litera buchstabe="e)">allgemeine Abschätzungen der durchschnittlichen unmittelbaren Kosten von Umweltverträglichkeitsprüfungen, einschließlich der Auswirkungen infolge der Anwendung dieser Richtlinie auf KMU.</litera>
+        </absatz>
+        <absatz zahl="(3)">Falls notwendig, unterbreitet die Kommission auf der Grundlage dieses Informationsaustauschs dem Europäischen Parlament und dem Rat zusätzliche Vorschläge im Hinblick darauf, dass diese Richtlinie hinreichend koordiniert angewendet wird.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <text>Die Mitgliedstaaten teilen der Kommission den Wortlaut der innerstaatlichen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Die Richtlinie 85/337/EWG, in der Fassung der in Anhang V Teil A aufgeführten Richtlinien, wird unbeschadet der Verpflichtung der Mitgliedstaaten hinsichtlich der in Anhang V Teil B genannten Fristen für die Umsetzung in innerstaatliches Recht aufgehoben.</unterabsatz>
+        <unterabsatz zahl="[2]">Bezugnahmen auf die aufgehobene Richtlinie gelten als Bezugnahmen auf die vorliegende Richtlinie und sind nach Maßgabe der Entsprechungstabelle in Anhang VI zu lesen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

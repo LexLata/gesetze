@@ -1,0 +1,1143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EU) 2025/2518 des Europäischen Parlaments und des Rates vom 26. November 2025 zur Festlegung zusätzlicher Verfahrensregeln für die Durchsetzung der Verordnung (EU) 2016/679</langtitel>
+    <kurztitel>DSGVO-Verfahrens-VO</kurztitel>
+    <fundstelle>ABl. L, 2025/2518 vom 12.12.2025</fundstelle>
+    <ausfertigung>2025-11-26</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32025R2518"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:48:44Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>
+        <satz zahl="1">Mit der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates wird ein dezentrales Durchsetzungssystem eingeführt, mit dem eine einheitliche Auslegung und Anwendung der genannten Verordnung in Fällen, die grenzüberschreitende Verarbeitungen betreffen, sichergestellt werden soll.</satz>
+        <satz zahl="2">In diesen Fällen ist gemäß dem dezentralisierten Durchsetzungssystem eine Zusammenarbeit zwischen den Aufsichtsbehörden erforderlich, um einen Konsens zu erzielen.</satz>
+        <satz zahl="3">Für den Fall, dass die Aufsichtsbehörden keinen Konsens erzielen können, ist in der Verordnung (EU) 2016/679 eine Streitbeilegung durch den Europäischen Datenschutzausschuss (im Folgenden „der Ausschuss“) vorgesehen.</satz>
+      </text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>
+        <satz zahl="1">Damit die Verfahren für die Zusammenarbeit und die Streitbeilegung gemäß den Artikeln <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> und <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> der Verordnung (EU) 2016/679 reibungslos und wirksam funktionieren, müssen Regeln für die Durchführung der Verfahren durch die Aufsichtsbehörden in Fällen, die grenzüberschreitende Verarbeitungen betreffen, und durch den Ausschuss im Rahmen des Streitbeilegungsverfahrens, einschließlich der Behandlung von Beschwerden, festgelegt werden.</satz>
+        <satz zahl="2">Aus diesem Grund ist es auch notwendig, Vorschriften für die Wahrnehmung des Rechts auf rechtliches Gehör, bevor die Aufsichtsbehörden und gegebenenfalls der Ausschuss Beschlüsse fassen, festzulegen.</satz>
+      </text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>
+        <satz zahl="1">Mangels einschlägiger Unionsregeln ist es nach dem Grundsatz der Verfahrensautonomie der Mitgliedstaaten Sache jedes Mitgliedstaats, die Modalitäten der Verwaltungs- und Gerichtsverfahren festzulegen, mit denen ein hohes Maß an Schutz der dem Einzelnen aus dem Unionsrecht erwachsenden Rechte sichergestellt werden soll.</satz>
+        <satz zahl="2">Für die Aufsichtsbehörden sollte daher das Verfahrensrecht der einzelnen Mitgliedstaaten gelten, sofern diese Verordnung keine Harmonisierung bestimmter Fragen bewirkt und solange die Grundsätze der Effektivität und der Äquivalenz des Unionsrechts durch diese nationalen Verfahrensvorschriften nicht beeinträchtigt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>
+        <satz zahl="1">Mit dieser Verordnung soll sichergestellt werden, dass Untersuchungen in Fällen, die grenzüberschreitende Verarbeitungen betreffen, im Einklang mit dem Grundsatz der guten Verwaltungspraxis und insbesondere unparteiisch, gerecht und innerhalb einer angemessenen Frist durchgeführt werden.</satz>
+        <satz zahl="2">Mit der vorliegenden Verordnung werden daher einige horizontale Grundsätze bezüglich der Verfahren zur Durchsetzung der Verordnung (EU) 2016/679 in solchen Fällen festgelegt.</satz>
+      </text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Beschwerden stellen eine wesentliche Informationsquelle zur Aufdeckung von Verstößen gegen Datenschutzbestimmungen dar.</satz>
+        <satz zahl="2">Informationen, die ein Beschwerdeführer im Rahmen der eingereichten Beschwerde oder bei der Darlegung seines Standpunkts vorlegt, können Argumente und Beweise enthalten, die dazu beitragen können, die Untersuchung voranzubringen.</satz>
+        <satz zahl="3">Die Festlegung klarer und effizienter Verfahren für die Behandlung von Beschwerden in Fällen, die grenzüberschreitende Verarbeitungen betreffen, ist erforderlich, da die Beschwerde möglicherweise von einer anderen Aufsichtsbehörde als der, bei der die Beschwerde eingereicht wurde, behandelt wird.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>
+        <satz zahl="1">Unter einer Beschwerde ist eine von einer betroffenen Person bei einer Aufsichtsbehörde gemäß Artikel <verweis norm="Art. 77">77</verweis> Absatz 1 oder Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 80">80</verweis> der Verordnung (EU) 2016/679 erhobene Forderung zu verstehen.</satz>
+        <satz zahl="2">Die bloße Meldung mutmaßlicher Verstöße, die nicht die Verarbeitung personenbezogener Daten der betroffenen Person betreffen, Ersuchen um Rat von Verantwortlichen oder Auftragsverarbeitern oder allgemeine Anfragen zur Anwendung der Verordnung (EU) 2016/679 von Verantwortlichen, Auftragsverarbeitern oder natürlichen Personen sind nicht als Beschwerden anzusehen.</satz>
+      </text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>
+        <satz zahl="1">Damit eine Beschwerde, die eine grenzüberschreitende Verarbeitung betrifft, zulässig ist, sollte sie bestimmte Angaben enthalten.</satz>
+        <satz zahl="2">Für die Zulässigkeit einer solchen Beschwerde sollten keine Angaben erforderlich sein, die über die in dieser Verordnung festgelegten Angaben hinausgehen.</satz>
+        <satz zahl="3">Verwaltungsmodalitäten und -anforderungen an die Zulässigkeit von Beschwerden gemäß dem nationalen Recht der Aufsichtsbehörde, bei der eine Beschwerde eingereicht wurde, etwa betreffend die Sprache, die Verjährungsfrist, Identifizierungsmittel, ein elektronisches Formular, eine spezifische Vorlage oder die Unterschrift, gelten weiterhin.</satz>
+      </text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>
+        <satz zahl="1">Die Kontaktdaten der Person, die die Beschwerde einreicht, können eine Postanschrift, ihren Wohnort und, soweit vorhanden, eine E-Mail-Adresse umfassen.</satz>
+        <satz zahl="2">Wenn ein Beschwerdeführer eine natürliche Person ist, die nicht in der Lage ist, ihr Beschwerderecht ohne Unterstützung eines gesetzlichen Vertreters auszuüben, z. B. weil sie ein Kind ist oder weil sie eine Behinderung hat oder schutzbedürftig ist, und die daher ihre Rechte über eine andere Person wie einen Elternteil, einen gesetzlichen Vormund oder ein Familienmitglied ausübt, sofern eine solche Vertretung nach nationalem Recht zulässig ist, muss dies zum Zeitpunkt der Einreichung der Beschwerde eindeutig angegeben werden.</satz>
+      </text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>
+        <satz zahl="1">Wird die Beschwerde von einer Einrichtung, Organisation oder Vereinigung ohne Gewinnerzielungsabsicht im Sinne von Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 80">80</verweis> der Verordnung (EU) 2016/679 eingereicht, so sollten ein Nachweis darüber, dass die Einrichtung, Organisation oder Vereinigung ordnungsgemäß gemäß dem Recht eines Mitgliedstaats gegründet wurde zusammen mit dem Namen und den Kontaktdaten der Einrichtung, Organisation oder Vereinigung sowie ein Nachweis darüber vorgelegt werden, dass diese Einrichtung, Organisation oder Vereinigung aufgrund eines Mandats der betroffenen Person handelt.</satz>
+        <satz zahl="2">Die Modalitäten und Verfahren für die Erbringung dieser Nachweise werden gemäß dem Recht des Mitgliedstaats der Aufsichtsbehörde festgelegt, bei der die Beschwerde eingereicht wurde.</satz>
+      </text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">Der Beschwerdeführer sollte nicht verpflichtet sein, sich vor Einreichung einer Beschwerde an die untersuchte Partei zu wenden, damit die Beschwerde zulässig ist.</satz>
+        <satz zahl="2">Wenn eine Beschwerde die Wahrnehmung eines Rechts der betroffenen Person betrifft, und ist dafür Voraussetzung, dass die betroffene Person ein Ersuchen an den Verantwortlichen richten muss, so sollte dieses Ersuchen an den Verantwortlichen gerichtet werden, bevor die Beschwerde eingereicht wird.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>
+        <satz zahl="1">Die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, sollte im Wege einer vorläufigen Schlussfolgerung feststellen, ob die Beschwerde eine grenzüberschreitende Verarbeitung betrifft, welche Aufsichtsbehörde gemäß Artikel <verweis norm="Art. 56">56</verweis> Absatz 1 der genannten Verordnung die mutmaßlich zuständige federführende Aufsichtsbehörde ist und ob Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 56">56</verweis> Absatz 2 der Verordnung (EU) 2016/679 Anwendung findet.</satz>
+        <satz zahl="2">Wurde kein Verfahren zur frühzeitigen Beilegung eingeleitet, sollte die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, zulässige Beschwerden an die Aufsichtsbehörde weiterleiten, welche mutmaßlich die zuständige federführende Aufsichtsbehörde ist, und den Beschwerdeführer davon in Kenntnis setzen.</satz>
+        <satz zahl="3">Die Feststellung der Zulässigkeit der Beschwerde durch die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, sollte für die federführende Aufsichtsbehörde verbindlich sein.</satz>
+      </text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>
+        <satz zahl="1">Es ist wichtig, dass die Aufsichtsbehörden dem Beschwerdeführer die Übermittlung aller erforderlichen Informationen, beispielsweise durch die Bereitstellung von Vorlagen oder elektronischen Formularen, unter Berücksichtigung der einschlägigen Leitlinien des Ausschusses erleichtern.</satz>
+        <satz zahl="2">Die Aufsichtsbehörden können die Einreichung von Beschwerden in einem benutzerfreundlichen elektronischen Format und unter Berücksichtigung der Bedürfnisse von Menschen mit Behinderungen erleichtern, sofern die von dem Beschwerdeführer abverlangten Angaben mit den aufgeführten erforderlichen Informationen übereinstimmen.</satz>
+        <satz zahl="3">Es sollten keine weiteren Angaben erforderlich sein, um die Beschwerde für zulässig zu erachten.</satz>
+      </text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>
+        <satz zahl="1">Um sich die Behandlung einer Beschwerde zu erleichtern, sollten die Aufsichtsbehörden vom Beschwerdeführer zusätzliche Informationen anfordern können.</satz>
+        <satz zahl="2">Fehlt teilweise Informationen, die für die Erachtung der Beschwerde als zulässig erforderlich sind, könnte die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, mit dem Beschwerdeführer Kontakt aufnehmen, um die fehlenden Informationen einzuholen, sofern dies möglich ist.</satz>
+        <satz zahl="3">Ist eine Beschwerde unzulässig, sollte die Aufsichtsbehörde sie unzulässig erklären und den Beschwerdeführer innerhalb der in dieser Verordnung vorgesehenen Frist über das Fehlen der Informationen unterrichten, damit dieser die Möglichkeit erhält, eine zulässige Beschwerde einzureichen.</satz>
+      </text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>Benötigt die federführende Aufsichtsbehörde nach der Übermittlung einer zulässigen Beschwerde, die eine grenzüberschreitende Verarbeitung betrifft, durch eine Aufsichtsbehörde zusätzliche Informationen vom Beschwerdeführer, um eine umfassende Untersuchung auf der Grundlage der Beschwerde durchzuführen, so sollte die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, die federführende Aufsichtsbehörde, erforderlichenfalls auch durch Kontaktaufnahme mit dem Beschwerdeführer, dabei unterstützen, die erforderlichen Informationen einzuholen.</text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Leitet die federführende Aufsichtsbehörde eine Untersuchung auf der Grundlage einer Beschwerde ein, so sollten die untersuchten Parteien unverzüglich über die Einreichung dieser Beschwerde und ihre wichtigsten Elemente unterrichtet werden.</satz>
+        <satz zahl="2">Die Bereitstellung solcher Informationen durch die federführende Aufsichtsbehörde könnte jedoch so lange aufgeschoben werden, wie dies erforderlich ist, um die Integrität der Untersuchung zu schützen und die wirksame Durchführung von Untersuchungsmaßnahmen zu ermöglichen.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>
+        <satz zahl="1">Für das wirksame Funktionieren der in Kapitel VII der Verordnung (EU) 2016/679 festgelegten Verfahren der Zusammenarbeit und Kohärenz müssen Fälle, die die grenzüberschreitende Verarbeitung betreffen, zügig und im Geiste der aufrichtigen und wirksamen Zusammenarbeit, der Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> der Verordnung (EU) 2016/679 zugrunde liegt, gelöst werden.</satz>
+        <satz zahl="2">Die federführende Aufsichtsbehörde sollte ihre Zuständigkeit in enger Zusammenarbeit mit den anderen betroffenen Aufsichtsbehörden ausüben.</satz>
+        <satz zahl="3">Ebenso sollten sich die betroffenen Aufsichtsbehörden an einer Untersuchung in einem frühen Stadium aktiv beteiligen, um einen Konsens zu erzielen, und dabei die in der Verordnung (EU) 2016/679 vorgesehenen Instrumente in vollem Umfang nutzen.</satz>
+        <satz zahl="4">Es ist wichtig, dass die Zusammenarbeit zwischen den betroffenen Aufsichtsbehörden auf einem offenen Dialog beruht, der es den betroffenen Aufsichtsbehörden ermöglicht, den Verlauf der Untersuchung durch den Austausch von Erfahrungen und Standpunkten mit der federführenden Aufsichtsbehörde wesentlich zu beeinflussen, wobei dem Ermessensspielraum der einzelnen Aufsichtsbehörden gebührend Rechnung zu tragen ist.</satz>
+        <satz zahl="5">Die Aufsichtsbehörden sollten die Verfahren zügig und effizient durchführen und aufrichtig und wirksam zusammenarbeiten, etwa, indem sie sich bei Bedarf gegenseitig unterstützen und auf Ersuchen unverzüglich reagieren.</satz>
+      </text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>
+        <satz zahl="1">Die Aufsichtsbehörden sollten innerhalb einer angemessenen Frist über Beschwerden entscheiden.</satz>
+        <satz zahl="2">Zu diesem Zweck werden in dieser Verordnung Fristen festgelegt.</satz>
+        <satz zahl="3">Was als angemessene Frist anzusehen ist, hängt von den Umständen des Einzelfalls ab, insbesondere von dessen Kontext, den einzelnen Verfahrensschritten der federführenden Aufsichtsbehörde, dem Verhalten der untersuchten Parteien und des Beschwerdeführers während des Verfahrens und der Komplexität des Falls.</satz>
+        <satz zahl="4">Damit die Grundrechte und Grundfreiheiten der betroffenen Personen bei der Verarbeitung personenbezogener Daten wirksam geschützt werden, müssen Beschwerden effizient und zügig behandelt werden.</satz>
+        <satz zahl="5">Je nach den Umständen eines Falls kann der für die Behandlung einer Beschwerde erforderliche Zeitrahmen kürzer sein als die in dieser Verordnung vorgesehene Frist.</satz>
+        <satz zahl="6">Eine effiziente Zusammenarbeit zwischen der federführenden Aufsichtsbehörde und den anderen betroffenen Aufsichtsbehörden kann sich auch im Hinblick auf eine zügige Behandlung von Fällen positiv auswirken.</satz>
+      </text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>
+        <satz zahl="1">Beschwerdeführer sollten die Möglichkeit haben, ausschließlich mit der Aufsichtsbehörde zu kommunizieren, bei der ihre Beschwerde eingereicht wurde.</satz>
+        <satz zahl="2">Diese Möglichkeit schließt nicht aus, dass sie auch mit einer anderen Aufsichtsbehörde, einschließlich der federführenden Aufsichtsbehörde, in direkten Kontakt treten.</satz>
+      </text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>Es ist wichtig, dass die verarbeiteten personenbezogenen Daten und die Situation der betroffenen Person berücksichtigt werden, beispielsweise, wenn sich eine Beschwerde auf die Verarbeitung personenbezogener Daten von Kindern bezieht.</text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>Die federführende Aufsichtsbehörde sollte der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, die erforderlichen Informationen über den Fortgang der Untersuchung übermitteln, damit diese den Beschwerdeführer auf dem Laufenden halten kann.</text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>
+        <satz zahl="1">Um Verstöße gegen die Verordnung (EU) 2016/679 zügig abzustellen und eine rasche Lösung für die Beschwerdeführer zu finden, sollten sich die Aufsichtsbehörden, soweit angemessen, bemühen, Beschwerden im Wege eines vorgesehenen Verfahrens zur frühzeitigen Beilegung gemäß dieser Verordnung beizulegen.</satz>
+        <satz zahl="2">Zu diesem Zweck sollte die Aufsichtsbehörde prüfen, ob der in der Beschwerde gerügte Verstoß in einer Weise abgestellt wurde, die die Beschwerde gegenstandslos macht.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sind nicht verpflichtet, nach nationalem Recht neue Verfahren einzuführen, die es ihren Aufsichtsbehörden ermöglichen, eine Beschwerde im Wege eines Verfahrens zur frühzeitigen Beilegung beizulegen.</satz>
+      </text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>
+        <satz zahl="1">Eine Beschwerde sollte nur dann in einem Verfahren zur frühzeitigen Beilegung beigelegt werden, wenn der Beschwerdeführer nicht rechtzeitig Einspruch gegen die Feststellung, dass der mutmaßliche Verstoß abgestellt wurde und die Beschwerde daher gegenstandslos ist, erhoben hat.</satz>
+        <satz zahl="2">Die frühzeitige Beilegung einer Beschwerde sollte daher in Fällen angewandt werden, in denen der Beschwerdeführer in der Lage ist, das vorgeschlagene Ergebnis gebührend zu bewerten.</satz>
+      </text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>
+        <satz zahl="1">Die frühzeitige Beilegung einer Beschwerde kann besonders nützlich sein, um Beschwerden über Verletzungen der Rechte der betroffenen Person im Sinne von Kapitel III der Verordnung (EU) 2016/679 zur Zufriedenheit des Beschwerdeführers zügig beizulegen.</satz>
+        <satz zahl="2">Diese frühzeitige Beilegung sollte es der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, oder der federführenden Aufsichtsbehörde ermöglichen, auf der Grundlage einer vorläufigen Zusammenarbeit mit dem Verantwortlichen und unter der Voraussetzung, dass entsprechende Beweise erhoben wurden, festzustellen, dass die Beschwerde gegenstandslos ist.</satz>
+      </text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>Die frühzeitige Beilegung einer Beschwerde im Wege eines Verfahrens zur frühzeitigen Beilegung sollte die federführende Aufsichtsbehörde nicht daran hindern, z. B. im Falle systemischer oder wiederholter Verstöße gegen die Verordnung (EU) 2016/679, ihre Befugnisse gemäß der genannten Verordnung betreffend den gleichen Gegenstand auszuüben.</text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>
+        <satz zahl="1">Ist die federführende Aufsichtsbehörde, welcher die Beschwerde übermittelt wurde, der Auffassung, dass eine Beschwerde im Wege eines Verfahrens zur frühzeitigen Beilegung beigelegt werden kann, so sollte den anderen betroffenen Aufsichtsbehörden ein Beschlussentwurf gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 vorgelegt werden, damit ein endgültiger Beschluss gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 7 der Verordnung (EU) 2016/679 erlassen werden kann, mit dem festgestellt wird, dass der mutmaßliche Verstoß abgestellt wurde und dass die Beschwerde oder ein Teil der Beschwerde durch die federführende Aufsichtsbehörde beigelegt wurde.</satz>
+        <satz zahl="2">Der vorgelegte Beschlussentwurf könnte daher vereinfacht und auf die Information beschränkt werden, dass die Beschwerde vollständig oder teilweise im Wege eines Verfahrens zur frühzeitigen Beilegung beigelegt wurde, wobei die Gründe für den Beschluss und der Umfang der Beilegung anzugeben sind und zu bestätigen ist, dass die Beschwerde daher gegenstandslos ist.</satz>
+        <satz zahl="3">In solchen Fällen sollte die federführende Aufsichtsbehörde den betroffenen Aufsichtsbehörden ihren Beschlussentwurf direkt vorlegen, ohne eine Zusammenfassung der wichtigsten Aspekte oder vorläufige Feststellungen erstellen und übermitteln zu müssen.</satz>
+      </text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>
+        <satz zahl="1">Ist die federführende Aufsichtsbehörde zu einem vorläufigen Standpunkt zu den wichtigsten Fragen einer Untersuchung gelangt, so sollte es ihr möglich sein, mit den anderen betroffenen Aufsichtsbehörden im Rahmen eines vereinfachten Verfahrens der Zusammenarbeit zusammenzuarbeiten.</satz>
+        <satz zahl="2">Das vereinfachte Verfahren der Zusammenarbeit sollte auf Einzelfallbasis angewandt werden, sofern die federführende Aufsichtsbehörde der Ansicht ist, dass es mit Blick auf den Umfang der Untersuchung keine begründeten Zweifel gibt und die identifizierten rechtlichen und sachlichen Fragen keine zusätzliche Zusammenarbeit erfordern, die für die Zwecke einer komplexen Untersuchung erforderlich wäre, insbesondere, wenn diese Fragen auf der Grundlage der Merkmale des Falls und früherer Beschlüsse in ähnlichen Fällen behandelt werden können.</satz>
+        <satz zahl="3">Darüber hinaus ist es wichtig, dass die bestehende Rechtsprechung und die vom Ausschuss angenommenen Leitlinien zu den mutmaßlichen Verstößen gegen die Verordnung (EU) 2016/679, die untersucht werden sollen, auch von der federführenden Aufsichtsbehörde bei ihrer Erwägung berücksichtigt werden, dass sich wahrscheinlich ein Konsens über die wichtigsten Elemente eines Falls erzielen lässt.</satz>
+        <satz zahl="4">Grundsätzlich findet das vereinfachte Verfahren der Zusammenarbeit keine Anwendung, wenn der Fall systemische oder wiederkehrende Probleme in mehreren Mitgliedstaaten aufwirft, eine allgemeine Rechtsfrage in Bezug auf die Auslegung, Anwendung oder Durchsetzung der Verordnung (EU) 2016/679 betrifft, mit der Verzahnung des Datenschutzes mit anderen Rechtsbereichen in Zusammenhang steht, eine große Zahl betroffener Personen in mehreren Mitgliedstaaten betrifft oder mit einer großen Zahl von Beschwerden in mehreren Mitgliedstaaten zusammenhängt oder wenn ein hohes Risiko für die Rechte und Freiheiten von betroffenen Personen bestehen könnte.</satz>
+      </text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>
+        <satz zahl="1">Beabsichtigt die federführende Aufsichtsbehörde, das vereinfachte Verfahren der Zusammenarbeit anzuwenden, so sollte sie die anderen betroffenen Aufsichtsbehörden von ihrer Absicht in Kenntnis setzen und alle einschlägigen Informationen zu den Merkmalen des Falls und der Beschwerde, einschließlich der wichtigsten relevanten Tatsachen und des mutmaßlichen Verstoßes, der untersucht werden soll, zur Verfügung stellen.</satz>
+        <satz zahl="2">Wird das vereinfachte Verfahren der Zusammenarbeit angewandt, so sollte die federführende Aufsichtsbehörde weiterhin mit den anderen betroffenen Aufsichtsbehörden zusammenarbeiten und innerhalb der in dieser Verordnung vorgesehenen Fristen einen Beschlussentwurf vorlegen.</satz>
+      </text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>
+        <satz zahl="1">Ist eine Aufsichtsbehörde verpflichtet, bestimmte Verfahrensschritte innerhalb bestimmter Fristen zu unternehmen, so soll mit diesen Fristen sichergestellt werden, dass das Verfahren innerhalb einer angemessenen Frist fortgesetzt und abgeschlossen wird.</satz>
+        <satz zahl="2">Diese Fristen hindern die Aufsichtsbehörden nicht daran, die erforderlichen Verfahrensschritte nach dem Ablauf dieser Fristen zu unternehmen.</satz>
+        <satz zahl="3">Es muss daher sichergestellt werden, dass das Unternehmen solcher Verfahrensschritte nach Ablauf der entsprechenden Fristen nicht als Grund für die Rechtswidrigkeit oder Ungültigkeit des betreffenden Verfahrensschritts oder des endgültigen Beschlusses angesehen werden kann.</satz>
+      </text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>
+        <satz zahl="1">Die federführende Aufsichtsbehörde sollte die Frist für die Vorlage eines Beschlussentwurfs verlängern können.</satz>
+        <satz zahl="2">Eine solche Verlängerung sollte nur in Ausnahmefällen aufgrund der Komplexität eines Falls erfolgen.</satz>
+        <satz zahl="3">Die anderen betroffenen Aufsichtsbehörden sollten unterrichtet werden und die Möglichkeit haben, gegen die Verlängerung Einspruch zu erheben, den die federführende Aufsichtsbehörde bei der Entscheidung über die Anwendung einer Fristverlängerung und gegebenenfalls die Dauer dieser Verlängerung berücksichtigen sollte.</satz>
+      </text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>
+        <satz zahl="1">Verlängert die federführende Aufsichtsbehörde die Frist für die Vorlage eines Beschlussentwurfs, so sollten die anderen betroffenen Aufsichtsbehörden die federführende Aufsichtsbehörde von ihrer Auffassung in Kenntnis setzen können, dass Handlungsbedarf besteht, um die Rechte und Freiheiten von betroffenen Personen zu schützen.</satz>
+        <satz zahl="2">Wurde die federführende Aufsichtsbehörde über eine solche Auffassung unterrichtet und legt sie innerhalb der verlängerten Frist keinen Beschlussentwurf vor, so sollte davon ausgegangen werden, dass dringender Handlungsbedarf im Sinne von Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 1 der Verordnung (EU) 2016/679 besteht.</satz>
+        <satz zahl="3">Ungeachtet dieser Möglichkeit steht den Aufsichtsbehörden unter den in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> der Verordnung (EU) 2016/679 genannten Bedingungen weiterhin das Dringlichkeitsverfahren zur Verfügung.</satz>
+      </text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>Damit das Verfahren unbeschadet der Verfahrensautonomie der Mitgliedstaaten effizient geführt wird, sollten Rechtsbehelfe gegen Verfahrensschritte der Aufsichtsbehörden vorzugsweise nur in Verbindung mit einem Rechtsbehelf gegen einen endgültigen Beschluss zur Verfügung stehen, es sei denn, der Verfahrensschritt an sich beeinträchtigt die Rechte der untersuchten Partei oder des Beschwerdeführers unabhängig von dem endgültigen Beschluss unwiederbringlich.</text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>Für die Aufsichtsbehörden ist es besonders wichtig, dass möglichst frühzeitig und vor der Annahme des Beschlussentwurfs gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> der Verordnung (EU) 2016/679 ein Konsens über die wichtigsten Aspekte des Falls erzielt wird.</text>
+    </norm>
+    <norm id="E33" typ="erwaegungsgrund">
+      <bezeichnung>E33</bezeichnung>
+      <text>
+        <satz zahl="1">Der Austausch zweckdienlicher Informationen zwischen der federführenden Aufsichtsbehörde und den anderen betroffenen Aufsichtsbehörden ist ein wichtiges Element, um den Geist einer aufrichtigen und wirksamen Zusammenarbeit zu unterstützen.</satz>
+        <satz zahl="2">Dieser Austausch und die rechtzeitige Bereitstellung spezifischer Informationen durch die federführende Aufsichtsbehörde sind ein kontinuierlicher Prozess im gesamten Verlauf einer Untersuchung, und die Unterlagen und Detailinformationen, die erforderlich sind, können sich in Abhängigkeit von der Komplexität der Fälle unterscheiden.</satz>
+        <satz zahl="3">Je nach dem Stadium der Untersuchung und den Umständen eines Falls könnten zu den zweckdienlichen Informationen unter anderem der Schriftwechsel mit dem Verantwortlichen oder der betroffenen Person in Bezug auf eine Beschwerde oder Untersuchung, die vorbereitenden Unterlagen für eine Prüfung oder Inspektion oder eine vorläufige technische oder rechtliche Bewertung durch die federführende Aufsichtsbehörde als Ergebnis eines bestimmten Schritts im Rahmen ihrer Untersuchung gehören.</satz>
+      </text>
+    </norm>
+    <norm id="E34" typ="erwaegungsgrund">
+      <bezeichnung>E34</bezeichnung>
+      <text>
+        <satz zahl="1">Während die federführende Aufsichtsbehörde den anderen betroffenen Aufsichtsbehörden unverzüglich alle zweckdienlichen Informationen bereitstellen sollte, sobald diese Informationen verfügbar sind, sollten die anderen betroffenen Aufsichtsbehörden ebenfalls proaktiv alle relevanten Informationen zur Verfügung stellen, die als zweckdienlich für die Bewertung der rechtlichen und sachlichen Elemente eines Falls erachtet werden.</satz>
+        <satz zahl="2">Mit dem Austausch zweckdienlicher Informationen sollte die rasche und wirksame Zusammenarbeit zwischen Aufsichtsbehörden gefördert werden, und er kann in bestimmten Fällen durch Zusammenfassungen, Auszüge oder Kopien von Dokumenten unterstützt werden, um das rasche Verständnis eines Falls zu erleichtern, wobei zugleich die Möglichkeit bestehen sollte, erforderlichenfalls ergänzende Informationen bereitzustellen.</satz>
+        <satz zahl="3">Um den wirksamen und angemessenen Austausch zweckdienlicher Informationen zwischen den Aufsichtsbehörden zu erleichtern, sollte der Ausschuss Modalitäten und Anforderungen für den Austausch solcher Informationen festlegen können.</satz>
+      </text>
+    </norm>
+    <norm id="E35" typ="erwaegungsgrund">
+      <bezeichnung>E35</bezeichnung>
+      <text>
+        <satz zahl="1">Als Teil der zweckdienlichen Informationen zu einem bestimmten Fall sollte die federführende Aufsichtsbehörde den anderen betroffenen Aufsichtsbehörden eine Zusammenfassung der wichtigsten Aspekte übermitteln, in der sie ihren vorläufigen Standpunkt zu den wichtigsten Fragen einer Untersuchung darlegt.</satz>
+        <satz zahl="2">Diese Zusammenfassung sollte zu einem Zeitpunkt vorgelegt werden, der früh genug ist, um die wirksame Einbeziehung der von den anderen betroffenen Aufsichtsbehörden vorgelegten Standpunkte zu ermöglichen, aber auch zu einem Zeitpunkt, zu dem die federführende Aufsichtsbehörde über ausreichende Elemente verfügt, um, erforderlichenfalls mittels einer vorläufigen Analyse und möglicher erster Untersuchungsmaßnahmen, ihren Standpunkt zu dem Fall zu erarbeiten.</satz>
+        <satz zahl="3">Die Zusammenfassung der wichtigsten Aspekte sollte gegebenenfalls auch eine vorläufige Übersicht über mögliche Abhilfemaßnahmen umfassen, wenn die federführende Aufsichtsbehörde über ausreichende Elemente verfügt, um einen vorläufigen Standpunkt zu diesen Maßnahmen zu erarbeiten, insbesondere, wenn die von dem mutmaßlichen Verstoß betroffenen Bestimmungen der Verordnung (EU) 2016/679 in einem frühen Stadium leicht identifiziert werden können.</satz>
+      </text>
+    </norm>
+    <norm id="E36" typ="erwaegungsgrund">
+      <bezeichnung>E36</bezeichnung>
+      <text>
+        <satz zahl="1">Die betroffenen Aufsichtsbehörden sollten die Möglichkeit haben, zur Zusammenfassung der wichtigsten Aspekte Stellung zu nehmen, einschließlich zu einem breiten Spektrum von Angelegenheiten wie z. B. zum Umfang der Untersuchung, zur Identifikation der mutmaßlichen Verstöße und zur Identifikation sachlicher und rechtlicher Aspekte, die für die Untersuchung relevant sind.</satz>
+        <satz zahl="2">Da der Umfang der Untersuchung die von der federführenden Aufsichtsbehörde zu untersuchenden Fragen bestimmt, sollten sich die Aufsichtsbehörden bemühen, so früh wie möglich einen Konsens über den Umfang der Untersuchung zu erzielen.</satz>
+      </text>
+    </norm>
+    <norm id="E37" typ="erwaegungsgrund">
+      <bezeichnung>E37</bezeichnung>
+      <text>
+        <satz zahl="1">Im Interesse einer wirksamen und umfassenden Zusammenarbeit zwischen der federführenden Aufsichtsbehörde und allen anderen betroffenen Aufsichtsbehörden ist es wichtig, dass die Zusammenfassung der wichtigsten Aspekte und die Stellungnahmen der betroffenen Aufsichtsbehörden kurzgefasst und so klar und präzise formuliert werden, dass sie für alle Aufsichtsbehörden leicht verständlich sind.</satz>
+        <satz zahl="2">Die rechtlichen Argumente sind unter Bezugnahme auf den Teil der Zusammenfassung der wichtigsten Aspekte, auf den sie sich beziehen, zu gruppieren.</satz>
+        <satz zahl="3">Die Zusammenfassung der wichtigsten Aspekte und die Stellungnahmen der betroffenen Aufsichtsbehörden können durch zusätzliche Dokumente ergänzt werden.</satz>
+        <satz zahl="4">Ein bloßer Verweis auf ergänzende Dokumente in der Stellungnahme einer betroffenen Aufsichtsbehörde kann jedoch das Fehlen wesentlicher rechtlicher oder sachlicher Argumente, die in der Stellungnahme enthalten sein sollten, nicht ausgleichen.</satz>
+        <satz zahl="5">Die wesentlichen rechtlichen und sachlichen Umstände, auf die in diesen Dokumenten Bezug genommen wird, müssen zumindest in zusammengefasster, kohärenter und verständlicher Form in der Stellungnahme selbst dargelegt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E38" typ="erwaegungsgrund">
+      <bezeichnung>E38</bezeichnung>
+      <text>
+        <satz zahl="1">Die Aufsichtsbehörden sollten alle Mittel einsetzen können, die erforderlich sind, um im Geiste einer aufrichtigen und wirksamen Zusammenarbeit einen Konsens zu erzielen.</satz>
+        <satz zahl="2">Bestehen zwischen der federführenden Aufsichtsbehörde und den betroffenen Aufsichtsbehörden Unterschiede in der Auffassung über den Umfang einer Untersuchung, die aufgrund einer Beschwerde eingeleitet wurde, einschließlich der Bestimmungen der Verordnung (EU) 2016/679, die von dem zu untersuchenden mutmaßlichen Verstoß betroffen sind, oder beziehen sich die Stellungnahmen der betroffenen Aufsichtsbehörden auf eine wesentliche Änderung der komplexen rechtlichen oder sachlichen Bewertung oder auf die erste Übersicht über mögliche Abhilfemaßnahmen, können die betroffenen Aufsichtsbehörden die in den Artikeln <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 61">61</verweis> und <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 62">62</verweis> der Verordnung (EU) 2016/679 vorgesehenen Instrumente in Anspruch nehmen.</satz>
+      </text>
+    </norm>
+    <norm id="E39" typ="erwaegungsgrund">
+      <bezeichnung>E39</bezeichnung>
+      <text>
+        <satz zahl="1">Die Verordnung (EU) 2016/679 ermöglicht es der Aufsichtsbehörde, um einen verbindlichen Beschluss des Ausschusses im Dringlichkeitsverfahren zu ersuchen, wenn eine zuständige Aufsichtsbehörde trotz dringenden Handlungsbedarfs keine geeignete Maßnahme getroffen hat, um die Rechte und Freiheiten von betroffenen Personen zu schützen.</satz>
+        <satz zahl="2">Gemäß der vorliegenden Verordnung sollten, wenn die Aufsichtsbehörden nach Anwendung der in der vorliegenden Verordnung vorgesehenen Mittel keinen Konsens über den Umfang einer Untersuchung, die aufgrund einer Beschwerde eingeleitet wurde, erzielen, die in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 3 der Verordnung (EU) 2016/679 genannten Bedingungen für das Ersuchen um einen verbindlichen Beschluss im Dringlichkeitsverfahren als erfüllt gelten, und die federführende Aufsichtsbehörde sollte um einen verbindlichen Beschluss des Ausschusses im Dringlichkeitsverfahren ersuchen.</satz>
+        <satz zahl="3">Mit einem in einem Dringlichkeitsverfahren gefassten verbindlichen Beschluss des Ausschusses über den Umfang einer Untersuchung, die aufgrund einer Beschwerde eingeleitet wurde, kann weder dem Ergebnis der Untersuchung der federführenden Aufsichtsbehörde noch der Wirksamkeit des Rechts der untersuchten Parteien auf rechtliches Gehör vorgegriffen werden.</satz>
+      </text>
+    </norm>
+    <norm id="E40" typ="erwaegungsgrund">
+      <bezeichnung>E40</bezeichnung>
+      <text>
+        <satz zahl="1">Einem Beschwerdeführer sollten Verfahrensrechte eingeräumt werden, soweit seine Rechte und Freiheiten als betroffene Person betroffen sind.</satz>
+        <satz zahl="2">Mit den in dieser Verordnung festgelegten Verfahrensschritten in Bezug auf die Zusammenarbeit zwischen Aufsichtsbehörden werden dem Beschwerdeführer oder den untersuchten Parteien keine Rechte verliehen.</satz>
+        <satz zahl="3">Daher wird in dieser Verordnung klargestellt, mit welchen Bestimmungen über Verfahrensschritte natürlichen Personen oder den untersuchten Parteien weder Rechte verliehen werden noch ihre Rechte eingeschränkt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E41" typ="erwaegungsgrund">
+      <bezeichnung>E41</bezeichnung>
+      <text>
+        <satz zahl="1">Beschwerdeführer sollten die Möglichkeit haben, ihren Standpunkt darzulegen, bevor ein für sie nachteiliger Beschluss gefasst wird.</satz>
+        <satz zahl="2">Wird eine Beschwerde in einem Fall, der eine grenzüberschreitende Verarbeitung betrifft, vollständig oder teilweise abgewiesen oder abgelehnt, sollte der Beschwerdeführer daher die Möglichkeit haben, seinen Standpunkt darzulegen, bevor ein Beschlussentwurf gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679, ein überarbeiteter Beschlussentwurf gemäß Artikel <verweis norm="Art. 60">60</verweis> Absatz 5 der genannten Verordnung oder ein verbindlicher Beschluss des Ausschusses gemäß Artikel <verweis norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der genannten Verordnung vorgelegt wird.</satz>
+      </text>
+    </norm>
+    <norm id="E42" typ="erwaegungsgrund">
+      <bezeichnung>E42</bezeichnung>
+      <text>
+        <satz zahl="1">Es ist erforderlich, die Aufteilung der Zuständigkeiten zwischen der federführenden Aufsichtsbehörde und der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, im Falle der vollständigen oder teilweisen Abweisung oder Ablehnung einer Beschwerde in einem Fall, der eine grenzüberschreitende Verarbeitung betrifft, zu klären.</satz>
+        <satz zahl="2">Als Kontaktstelle für den Beschwerdeführer während der Untersuchung sollte die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, dem Beschwerdeführer die Möglichkeit einräumen, seinen Standpunkt zu der vorgeschlagenen vollständigen oder teilweisen Abweisung oder Ablehnung der Beschwerde darzulegen, und diese Behörde sollte für die gesamte Kommunikation mit dem Beschwerdeführer zuständig sein.</satz>
+        <satz zahl="3">Die gesamte Kommunikation sollte an die federführende Aufsichtsbehörde weitergeleitet werden.</satz>
+        <satz zahl="4">Da gemäß Artikel <verweis norm="Art. 60">60</verweis> Absätze 8 und 9 der Verordnung (EU) 2016/679 die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, für den Erlass des endgültigen Beschlusses über die vollständige oder teilweise Abweisung oder Ablehnung der Beschwerde zuständig ist, sollte die federführende Aufsichtsbehörde in Zusammenarbeit mit der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, einen Beschlussentwurf gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 erstellen.</satz>
+        <satz zahl="5">Diese Zusammenarbeit umfasst die Möglichkeit, die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, bei der Ausarbeitung eines solchen Entwurfs um Unterstützung zu ersuchen.</satz>
+      </text>
+    </norm>
+    <norm id="E43" typ="erwaegungsgrund">
+      <bezeichnung>E43</bezeichnung>
+      <text>Bei der wirksamen Durchsetzung der Datenschutzvorschriften der Union sollten die Verteidigungsrechte der untersuchten Parteien uneingeschränkt gewahrt werden, was ein Grundprinzip des Unionsrechts darstellt, das unter allen Umständen zu beachten ist, und diese Rechte sind von besonderer Bedeutung in Verfahren, die Sanktionen nach sich ziehen könnten.</text>
+    </norm>
+    <norm id="E44" typ="erwaegungsgrund">
+      <bezeichnung>E44</bezeichnung>
+      <text>Um das Recht auf eine gute Verwaltung und die Verteidigungsrechte, wie sie in der Charta der Grundrechte der Europäischen Union (im Folgenden „Charta“) verankert sind, wirksam zu schützen, ist es wichtig, klare Regeln für die Wahrnehmung des Anspruchs jeder Person auf rechtliches Gehör, bevor eine für sie nachteilige individuelle Maßnahme getroffen wird, vorzusehen.</text>
+    </norm>
+    <norm id="E45" typ="erwaegungsgrund">
+      <bezeichnung>E45</bezeichnung>
+      <text>
+        <satz zahl="1">Mit den Vorschriften für das Verwaltungsverfahren, die die Aufsichtsbehörden bei der Durchsetzung der Verordnung (EU) 2016/679 anwenden, sollte sichergestellt werden, dass die untersuchten Parteien während des gesamten Verfahrens tatsächlich Gelegenheit haben, sich zum Vorliegen und zur Erheblichkeit der von der Aufsichtsbehörde angeführten Tatsachen und vorgebrachten Einsprüche und Umstände zu äußern, damit sie ihre Verteidigungsrechte wahrnehmen können.</satz>
+        <satz zahl="2">Die vorläufigen Feststellungen geben den vorläufigen Standpunkt zu dem mutmaßlichen Verstoß gegen die Verordnung (EU) 2016/679 nach Abschluss einer Untersuchung wieder.</satz>
+        <satz zahl="3">Sie stellen somit eine wesentliche Verfahrensgarantie zur Wahrung des Rechts auf rechtliches Gehör dar.</satz>
+        <satz zahl="4">Damit die untersuchten Parteien sich wirksam verteidigen und zu den gegen sie erhobenen Vorwürfen Stellung nehmen können, sollten ihnen die dafür erforderlichen Dokumente zur Verfügung gestellt werden, indem sie Zugang zur Verwaltungsakte erhalten.</satz>
+      </text>
+    </norm>
+    <norm id="E46" typ="erwaegungsgrund">
+      <bezeichnung>E46</bezeichnung>
+      <text>Diese Vorschriften sollten die Möglichkeit der Aufsichtsbehörden unberührt lassen, gemäß dem nationalen Recht der federführenden Aufsichtsbehörde einen weitreichenderen Zugang zur Verwaltungsakte zu gewähren, um die Standpunkte etwaiger untersuchter Parteien oder des Beschwerdeführers im Zuge des Verfahrens zu hören.</text>
+    </norm>
+    <norm id="E47" typ="erwaegungsgrund">
+      <bezeichnung>E47</bezeichnung>
+      <text>
+        <satz zahl="1">Die vorläufigen Feststellungen bestimmen den Umfang der Untersuchung und damit den Geltungsbereich eines künftigen endgültigen Beschlusses, der gegebenenfalls auf der Grundlage eines verbindlichen Beschlusses des Ausschusses nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der Verordnung (EU) 2016/679 gefasst wird und an Verantwortliche oder Auftragsverarbeiter gerichtet werden kann.</satz>
+        <satz zahl="2">Die vorläufigen Feststellungen sollten knapp, aber hinreichend klar formuliert sein, damit die untersuchten Parteien die Art des mutmaßlichen Verstoßes gegen die Verordnung (EU) 2016/679 richtig erkennen können.</satz>
+        <satz zahl="3">Die Verpflichtung, den von einer Untersuchung betroffenen Parteien alle erforderlichen Informationen zur Verfügung zu stellen, damit sie sich angemessen verteidigen können, ist erfüllt, wenn im endgültigen Beschluss den untersuchten Parteien keine anderen als die in den vorläufigen Feststellungen genannten Verstöße zur Last gelegt werden und nur Tatsachen berücksichtigt werden, zu denen sich die untersuchten Parteien äußern konnten.</satz>
+        <satz zahl="4">Der endgültige Beschluss der federführenden Aufsichtsbehörde muss jedoch nicht notwendigerweise den vorläufigen Feststellungen entsprechen.</satz>
+        <satz zahl="5">Der federführenden Aufsichtsbehörde sollte es in ihrem endgültigen Beschluss erlaubt sein, die Antworten der untersuchten Parteien auf die vorläufigen Feststellungen und gegebenenfalls auf den überarbeiteten Beschlussentwurf nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 5 der Verordnung (EU) 2016/679 zu berücksichtigen.</satz>
+        <satz zahl="6">Die federführende Aufsichtsbehörde sollte in der Lage sein, eine eigene Bewertung der von den untersuchten Parteien vorgebrachten Tatsachen und rechtlichen Argumente vorzunehmen, um entweder die Argumente zurückzuweisen, wenn sie diese für unbegründet hält, oder ihre Feststellungen zur Stützung der von ihr aufrechterhaltenen Argumente sowohl in sachlicher als auch in rechtlicher Hinsicht zu ergänzen und neu zu formulieren.</satz>
+        <satz zahl="7">Wird beispielsweise ein Argument, das eine untersuchte Partei im Verwaltungsverfahren vorgebracht hat, berücksichtigt, ohne dass ihr vor Erlass des endgültigen Beschlusses Gelegenheit gegeben wurde, sich dazu zu äußern, so kann dies allein keine Verletzung ihrer Verteidigungsrechte darstellen.</satz>
+      </text>
+    </norm>
+    <norm id="E48" typ="erwaegungsgrund">
+      <bezeichnung>E48</bezeichnung>
+      <text>Diese Verordnung enthält Vorschriften für Situationen, in denen die federführende Aufsichtsbehörde nach nationalem Recht verpflichtet ist, sich weiter an nachfolgenden innerstaatlichen Verfahren im Zusammenhang mit demselben Fall, wie z. B. verwaltungsrechtlichen Berufungsverfahren, zu beteiligen.</text>
+    </norm>
+    <norm id="E49" typ="erwaegungsgrund">
+      <bezeichnung>E49</bezeichnung>
+      <text>
+        <satz zahl="1">Die untersuchten Parteien sollten Recht auf rechtliches Gehör haben, bevor ein überarbeiteter Beschlussentwurf nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 5 der Verordnung (EU) 2016/679 vorgelegt wird oder der Ausschuss einen verbindlichen Beschluss nach Artikel <verweis norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der genannten Verordnung erlässt.</satz>
+        <satz zahl="2">Neue rechtliche Elemente umfassen maßgebliche und begründete Einsprüche, wenn diese Einsprüche andere rechtliche Bewertungen enthalten als jene, die die federführende Aufsichtsbehörde in dem gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 4 der Verordnung (EU) 2016/679 vorgelegten Beschlussentwurf vorgeschlagen hat.</satz>
+      </text>
+    </norm>
+    <norm id="E50" typ="erwaegungsgrund">
+      <bezeichnung>E50</bezeichnung>
+      <text>
+        <satz zahl="1">Beschwerdeführer sollten an einem Verfahren beteiligt werden können, das von einer Aufsichtsbehörde eingeleitet wurde, um Fragen im Zusammenhang mit einem möglichen Verstoß gegen die Verordnung (EU) 2016/679 zu identifizieren oder zu klären.</satz>
+        <satz zahl="2">Der Möglichkeit einer betroffenen Person, als Beschwerdeführer aufzutreten, steht nicht entgegen, dass eine Aufsichtsbehörde in Bezug auf den Gegenstand der Beschwerde bereits eine Untersuchung eingeleitet hat oder sich nach Eingang der Beschwerde im Rahmen einer Untersuchung von Amts wegen mit der Beschwerde befassen wird.</satz>
+        <satz zahl="3">Bei der Untersuchung eines möglichen Verstoßes gegen die Verordnung (EU) 2016/679 durch eine Aufsichtsbehörde, der durch einen Verantwortlichen oder Auftragsverarbeiter begangen wurde, handelt es sich um ein Verfahren, das eine Aufsichtsbehörde in Erfüllung ihrer Aufgaben nach Artikel <verweis norm="Art. 57">57</verweis> Absatz 1 der genannten Verordnung von sich aus oder aufgrund einer Beschwerde einleitet.</satz>
+        <satz zahl="4">Die untersuchten Parteien und der Beschwerdeführer befinden sich nicht in derselben verfahrensrechtlichen Situation, und es ist von wesentlicher Bedeutung, dass die Verteidigungsrechte der untersuchten Partei gewahrt werden.</satz>
+        <satz zahl="5">Die untersuchten Parteien und der Beschwerdeführer können sich auf das Grundrecht auf rechtliches Gehör berufen, wenn der Beschluss ihre Rechtsstellung beeinträchtigt.</satz>
+      </text>
+    </norm>
+    <norm id="E51" typ="erwaegungsgrund">
+      <bezeichnung>E51</bezeichnung>
+      <text>
+        <satz zahl="1">Beschwerdeführern sollte die Möglichkeit eingeräumt werden, zu den vorläufigen Feststellungen schriftlich Stellung zu nehmen, soweit sich diese Stellungnahmen auf ihre Beschwerde über die Verarbeitung ihrer personenbezogenen Daten beziehen.</satz>
+        <satz zahl="2">Sie sollten jedoch keinen Zugang zu Geschäftsgeheimnissen oder anderen vertraulichen Informationen der Verfahrensbeteiligten oder anderer Personen haben.</satz>
+      </text>
+    </norm>
+    <norm id="E52" typ="erwaegungsgrund">
+      <bezeichnung>E52</bezeichnung>
+      <text>Bei der Festsetzung von Fristen für die Stellungnahme der untersuchten Parteien und der Beschwerdeführer zu den vorläufigen Feststellungen ist es wichtig, dass die Aufsichtsbehörden die Komplexität der in den vorläufigen Feststellungen aufgeworfenen Fragen berücksichtigen, um sicherzustellen, dass die untersuchten Parteien und die Beschwerdeführer ausreichend Gelegenheit haben, zu den aufgeworfenen Fragen in angemessener Weise Stellung zu nehmen.</text>
+    </norm>
+    <norm id="E53" typ="erwaegungsgrund">
+      <bezeichnung>E53</bezeichnung>
+      <text>
+        <satz zahl="1">Der Meinungsaustausch zwischen den Aufsichtsbehörden vor der Vorlage eines Beschlussentwurfs umfasst einen offenen Dialog und einen umfassenden Meinungsaustausch, bei dem sich die Aufsichtsbehörden bestmöglich bemühen sollten, einen Konsens über das weitere Vorgehen im Rahmen einer Untersuchung zu erzielen.</satz>
+        <satz zahl="2">Umgekehrt sollten Meinungsverschiedenheiten, die in maßgeblichen und begründeten Einsprüchen gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 4 der Verordnung (EU) 2016/679 zum Ausdruck gebracht werden, die das Potenzial für ein Streitbeilegungsverfahren zwischen den Aufsichtsbehörden gemäß Artikel <verweis norm="Art. 65">65</verweis> der genannten Verordnung erhöhen und die Annahme eines endgültigen Beschlusses durch die zuständige Aufsichtsbehörde verzögern, nur in Fällen auftreten, in denen die Aufsichtsbehörden keinen Konsens erzielen können, und wenn dies erforderlich ist, um eine einheitliche Auslegung der Verordnung (EU) 2016/679 sicherzustellen.</satz>
+        <satz zahl="3">Von solchen Einsprüchen sollte Gebrauch gemacht werden, wenn es darum geht, die Verordnung (EU) 2016/679 einheitlich durchzusetzen.</satz>
+      </text>
+    </norm>
+    <norm id="E54" typ="erwaegungsgrund">
+      <bezeichnung>E54</bezeichnung>
+      <text>Im Interesse eines effizienten und umfassenden Abschlusses des Streitbeilegungsverfahrens, bei dem alle Aufsichtsbehörden die Möglichkeit haben sollten, ihren Standpunkt darzulegen, und unter Berücksichtigung der zeitlichen Einschränkungen während des Streitbeilegungsverfahrens sollten Form und Struktur der maßgeblichen und begründeten Einsprüche bestimmten Anforderungen genügen.</text>
+    </norm>
+    <norm id="E55" typ="erwaegungsgrund">
+      <bezeichnung>E55</bezeichnung>
+      <text>
+        <satz zahl="1">Der Zugang zur Verwaltungsakte ist in der Charta als Teil der Verteidigungsrechte und des Rechts auf eine gute Verwaltung verankert.</satz>
+        <satz zahl="2">Den untersuchten Parteien sollte Zugang zur Verwaltungsakte gewährt werden, wenn ihnen die vorläufigen Feststellungen mitgeteilt werden, und es sollte die Frist für die Übermittlung ihrer schriftlichen Antwort gesetzt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E56" typ="erwaegungsgrund">
+      <bezeichnung>E56</bezeichnung>
+      <text>
+        <satz zahl="1">Wenn den untersuchten Parteien und dem Beschwerdeführer Zugang zur Verwaltungsakte gewährt wird, sollten die Aufsichtsbehörden den Schutz von Geschäftsgeheimnissen und anderen vertraulichen Informationen sicherstellen.</satz>
+        <satz zahl="2">Die Kategorie „andere vertrauliche Informationen“ umfasst Informationen, die keine Geschäftsgeheimnisse sind, aber gemäß Unionsrecht und nationalem Recht insoweit als vertraulich angesehen werden könnten, als durch ihre Offenlegung einem Verantwortlichen, einem Auftragsverarbeiter oder einer natürlichen oder juristischen Person erheblicher Schaden zugefügt würde.</satz>
+        <satz zahl="3">Als vertrauliche Informationen sollten insbesondere Informationen gelten, die nur einer begrenzten Zahl von Personen bekannt sind und durch deren Offenlegung der Person, die sie bereitgestellt hat, oder dritten Personen schwerer Schaden zugefügt werden könnte und bei denen die Interessen, die durch die Offenlegung dieser Informationen beeinträchtigt werden könnten, objektiv schutzwürdig sind.</satz>
+        <satz zahl="4">Die Aufsichtsbehörden sollten von den untersuchten Parteien, die Dokumente oder Erklärungen vorlegen oder vorgelegt haben, verlangen können, vertrauliche Informationen kenntlich zu machen.</satz>
+      </text>
+    </norm>
+    <norm id="E57" typ="erwaegungsgrund">
+      <bezeichnung>E57</bezeichnung>
+      <text>Sind Geschäftsgeheimnisse oder andere vertrauliche Informationen zum Nachweis eines Verstoßes erforderlich, sollte die Aufsichtsbehörde bei jedem einzelnen Dokument auf verhältnismäßige Weise prüfen, ob das Erfordernis, sie offenzulegen, größer ist als der Schaden, der aus ihrer Offenlegung entstehen könnte.</text>
+    </norm>
+    <norm id="E58" typ="erwaegungsgrund">
+      <bezeichnung>E58</bezeichnung>
+      <text>
+        <satz zahl="1">Der Zugang zu Dokumenten, die in der Verwaltungsakte auf der Grundlage des Zugangs zu öffentlichen Dokumenten enthalten sind, wird gemäß dem nationalen Recht der Mitgliedstaaten gewährt.</satz>
+        <satz zahl="2">In diesem Zusammenhang ist es wichtig, dass die Integrität des Entscheidungsprozesses geschützt wird, bis die zuständige Aufsichtsbehörde den endgültigen Beschluss erlässt.</satz>
+      </text>
+    </norm>
+    <norm id="E59" typ="erwaegungsgrund">
+      <bezeichnung>E59</bezeichnung>
+      <text>
+        <satz zahl="1">Es ist wichtig, dass der Ausschuss den Zugang zu den entsprechend den Verfahren der Zusammenarbeit und Kohärenz gefassten Beschlüssen erleichtert, indem er den Wortlaut der endgültigen Beschlüsse der nationalen Aufsichtsbehörden online über leicht zugängliche Register zur Verfügung stellt.</satz>
+        <satz zahl="2">Im Einklang mit dem geltenden nationalen Recht können die Aufsichtsbehörden Namen und andere Informationen, die die Identifizierung der untersuchten Parteien oder des Beschwerdeführers ermöglichen, sowie sonstige nach geltendem Unionsrecht und nationalem Recht geschützte Informationen redigieren.</satz>
+      </text>
+    </norm>
+    <norm id="E60" typ="erwaegungsgrund">
+      <bezeichnung>E60</bezeichnung>
+      <text>Es ist wichtig, dass die Übermittlung einer Fassung des endgültigen Beschlusses gemäß dieser Verordnung an den Beschwerdeführer die Möglichkeit einer Aufsichtsbehörde unberührt lässt, im Rahmen ihrer Abhilfebefugnisse zu entscheiden, ob sie den Beschluss veröffentlicht.</text>
+    </norm>
+    <norm id="E61" typ="erwaegungsgrund">
+      <bezeichnung>E61</bezeichnung>
+      <text>
+        <satz zahl="1">Wenn die federführende Aufsichtsbehörde eine Angelegenheit gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> der Verordnung (EU) 2016/679 an den Ausschuss zur Streitbeilegung verweist, sollte sie dem Ausschuss alle erforderlichen Dokumente und Informationen zur Verfügung stellen, damit dieser die Zulässigkeit der maßgeblichen und begründeten Einsprüche beurteilen und den Beschluss gemäß Artikel <verweis norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der genannten Verordnung erlassen kann.</satz>
+        <satz zahl="2">Sobald dem Ausschuss alle erforderlichen Dokumente und Informationen vorliegen, sollte der Vorsitzende des Ausschusses die Befassung mit der Angelegenheit gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 2 der Verordnung (EU) 2016/679 registrieren.</satz>
+      </text>
+    </norm>
+    <norm id="E62" typ="erwaegungsgrund">
+      <bezeichnung>E62</bezeichnung>
+      <text>Der verbindliche Beschluss des Ausschusses gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der Verordnung (EU) 2016/679 sollte sich ausschließlich auf die Angelegenheiten beziehen, die zur Einleitung des Streitbeilegungsverfahrens geführt haben, und so formuliert sein, dass die federführende Aufsichtsbehörde ihren endgültigen Beschluss auf der Grundlage des Beschlusses des Ausschusses erlassen kann.</text>
+    </norm>
+    <norm id="E63" typ="erwaegungsgrund">
+      <bezeichnung>E63</bezeichnung>
+      <text>
+        <satz zahl="1">Um die Beilegung von Streitigkeiten zwischen Aufsichtsbehörden, die dem Ausschuss gemäß Artikel <verweis norm="Art. 65">65</verweis> Absatz 1 Buchstaben b und c der Verordnung (EU) 2016/679 vorgelegt werden, zu erleichtern, ist es erforderlich, Verfahrensregeln für die Dokumente und Informationen festzulegen, die dem Ausschuss vorzulegen sind und auf die der Ausschuss seinen Beschluss stützen sollte.</satz>
+        <satz zahl="2">Ferner sollte der Zeitpunkt für die Registrierung der Verweisung der Angelegenheit an die Streitbeilegung festgelegt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E64" typ="erwaegungsgrund">
+      <bezeichnung>E64</bezeichnung>
+      <text>Um das Dringlichkeitsverfahren für Stellungnahmen und verbindliche Beschlüsse des Ausschusses gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 2 der Verordnung (EU) 2016/679 zu straffen, ist es erforderlich, Verfahrensregeln festzulegen in Bezug auf den Zeitpunkt, zu dem Ersuchen um eine Stellungnahme oder einen verbindlichen Beschluss im Dringlichkeitsverfahren zu stellen sind, und auf die dem Ausschuss vorzulegenden Dokumente und Informationen, auf die der Ausschuss seinen Beschluss stützen sollte.</text>
+    </norm>
+    <norm id="E65" typ="erwaegungsgrund">
+      <bezeichnung>E65</bezeichnung>
+      <text>
+        <satz zahl="1">In der Verordnung (EU) 2016/679 ist vorgesehen, dass die betroffene Person das Recht auf einen wirksamen gerichtlichen Rechtsbehelf hat, wenn eine zuständige Aufsichtsbehörde sich nicht mit einer Beschwerde befasst.</satz>
+        <satz zahl="2">Mit dieser Verordnung werden weder neue gerichtliche Rechtsbehelfe geschaffen, die über die bereits mit der Verordnung (EU) 2016/679 geschaffenen Rechtsbehelfe hinausgehen, noch wird die Anwendung der in der genannten Verordnung vorgesehenen Rechtsbehelfe eingeschränkt.</satz>
+        <satz zahl="3">Gewisse Bestimmungen der vorliegenden Verordnung sind von besonderer Bedeutung für die rechtzeitige Übermittlung des endgültigen Beschlusses durch die Aufsichtsbehörden im Rahmen der Behandlung von Beschwerden.</satz>
+        <satz zahl="4">Bei der Feststellung, ob eine Aufsichtsbehörde sich mit einer Beschwerde befasst hat, sollte geprüft werden, ob die Aufsichtsbehörde bestimmte in der vorliegenden Verordnung und in der Verordnung (EU) 2016/679 festgelegte Fristen eingehalten hat.</satz>
+        <satz zahl="5">Bei dieser Feststellung ist es unerlässlich, dass das Recht des Beschwerdeführers darauf, dass seine Beschwerde innerhalb einer angemessenen Frist behandelt wird, gewahrt wird.</satz>
+        <satz zahl="6">Die Bestimmungen dieser Verordnung lassen die Möglichkeit unberührt, im nationalen Recht Rechtsbehelfe für die untersuchte Partei vorzusehen, im Hinblick auf ihr Recht auf Behandlung ihrer Angelegenheiten innerhalb einer angemessenen Frist.</satz>
+      </text>
+    </norm>
+    <norm id="E66" typ="erwaegungsgrund">
+      <bezeichnung>E66</bezeichnung>
+      <text>
+        <satz zahl="1">Für die Durchführung dieser Verordnung sind zur Unterstützung eines raschen und sicheren Informationsaustauschs geeignete digitale Instrumente erforderlich.</satz>
+        <satz zahl="2">Es ist wichtig, dass allen Datenschutzbehörden ein geeignetes elektronisches Instrument zur Verfügung steht, das sicher ist und gemeinsam genutzt werden kann, wobei die Erfahrungen zu berücksichtigen sind, die mit der Nutzung bestehender Instrumente gemacht wurden.</satz>
+        <satz zahl="3">Es ist auch wichtig, dass die für die Einführung eines solchen elektronischen Instruments erforderlichen Ressourcen bereitgestellt werden und dass dieses Instrument die Erhebung und Konsolidierung von Durchsetzungsstatistiken über Fälle, die die grenzüberschreitende Verarbeitung betreffen, durch den Ausschuss erleichtert.</satz>
+      </text>
+    </norm>
+    <norm id="E67" typ="erwaegungsgrund">
+      <bezeichnung>E67</bezeichnung>
+      <text>
+        <satz zahl="1">Die Kapitel III und IV der vorliegenden Verordnung betreffen die Zusammenarbeit zwischen den Aufsichtsbehörden, die Verfahrensrechte der untersuchten Parteien und die Beteiligung der Beschwerdeführer.</satz>
+        <satz zahl="2">Aus Gründen der Rechtssicherheit sollten diese Bestimmungen nicht für Untersuchungen gelten, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits im Gange sind.</satz>
+        <satz zahl="3">Sie sollten für Untersuchungen gelten, die von Amts wegen mindestens 15 Monate nach dem Inkrafttreten der vorliegenden Verordnung eingeleitet werden, sowie für Untersuchungen, die aufgrund einer Beschwerde eingeleitet werden, wenn die Beschwerde mindestens 15 Monate nach dem Inkrafttreten dieser Verordnung eingereicht wird.</satz>
+        <satz zahl="4">Die Kapitel V und VI der vorliegenden Verordnung enthalten Verfahrensregeln für Fälle, die nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> der Verordnung (EU) 2016/679 zur Streitbeilegung verwiesen werden, und für Ersuchen um eine Stellungnahme im Dringlichkeitsverfahren oder einen verbindlichen Beschluss im Dringlichkeitsverfahren gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> der Verordnung (EU) 2016/679.</satz>
+        <satz zahl="5">Aus Gründen der Rechtssicherheit sollten diese Kapitel nicht für Fälle gelten, die vor Inkrafttreten dieser Verordnung an die Streitbeilegung verwiesen wurden.</satz>
+        <satz zahl="6">Sie sollten für alle Fälle gelten, die mindestens 15 Monate nach Inkrafttreten dieser Verordnung in die Streitbeilegung verwiesen wurden.</satz>
+      </text>
+    </norm>
+    <norm id="E68" typ="erwaegungsgrund">
+      <bezeichnung>E68</bezeichnung>
+      <text>Der Europäische Datenschutzbeauftragte und der Ausschuss wurden gemäß Artikel <verweis norm="Art. 42">42</verweis> Absätze 1 und 2 der Verordnung (EU) 2018/1725 des Europäischen Parlaments und des Rates angehört und haben am 19. September 2023 eine gemeinsame Stellungnahme abgegeben—</text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand und Anwendungsbereich</titel>
+      <text>
+        <satz zahl="1">In dieser Verordnung werden Verfahrensvorschriften für die Behandlung von Beschwerden und die Durchführung von Untersuchungen in Beschwerdefällen und von Amts wegen durch Aufsichtsbehörden bei der Durchsetzung der Verordnung (EU) 2016/679 festgelegt, wenn diese Fälle eine grenzüberschreitende Verarbeitung betreffen.</satz>
+        <satz zahl="2">Die Behandlung von Beschwerden und die Durchführung von Untersuchungen in Fällen, die eine grenzüberschreitende Verarbeitung betreffen, umfassen die Feststellung, ob ein Fall eine grenzüberschreitende Verarbeitung betrifft.</satz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <unterabsatz zahl="[1]">Für die Zwecke dieser Verordnung gelten die Begriffsbestimmungen des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 4">4</verweis> der Verordnung (EU) 2016/679.</unterabsatz>
+        <unterabsatz zahl="[2]">Darüber hinaus gilt die folgende Begriffsbestimmung: „untersuchte Partei“ bezeichnet den Verantwortlichen oder den Auftragsverarbeiter, der wegen eines mutmaßlichen Verstoßes gegen die Verordnung (EU) 2016/679, der eine grenzüberschreitende Verarbeitung betrifft, einer Untersuchung unterzogen wird;</unterabsatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Grundsätze für die Durchsetzung der Verordnung (EU) 2016/679 in Fällen, die eine grenzüberschreitende Verarbeitung betreffen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Aufsichtsbehörden führen die in den Anwendungsbereich dieser Verordnung fallenden Verfahren zügig und effizient durch.</satz>
+          <satz zahl="2">Sie arbeiten untereinander aufrichtig und wirksam zusammen, indem sie bei Bedarf Unterstützung leisten und unverzüglich auf Ersuchen einer jeweils anderen Aufsichtsbehörde antworten.</satz>
+        </absatz>
+        <absatz zahl="(2)">Eine Aufsichtsbehörde kann Verfahren nach nationalem Verfahrensrecht verbinden oder voneinander trennen, soweit eine Verbindung oder Trennung dieser Verfahren die Rechte der untersuchten Parteien oder des Beschwerdeführers nicht beeinträchtigt.</absatz>
+        <absatz zahl="(3)">Ein Beschwerdeführer hat die Möglichkeit, ausschließlich mit der Aufsichtsbehörde zu kommunizieren, bei der sie ihre Beschwerde gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 77">77</verweis> der Verordnung (EU) 2016/679 eingereicht haben.</absatz>
+        <absatz zahl="(4)">Die Behandlung einer Beschwerde muss stets in einen Beschluss münden, der Gegenstand eines wirksamen gerichtlichen Rechtsbehelfs gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 78">78</verweis> der Verordnung (EU) 2016/679 ist.</absatz>
+        <absatz zahl="(5)">Im Interesse der Effizienz der Verfahren können die Aufsichtsbehörden die Länge der Eingaben der untersuchten Partei und des Beschwerdeführers begrenzen, wobei sie die Komplexität des Falles und die bereits übermittelten Dokumente berücksichtigen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Einreichung von Beschwerden und Frühzeitige Beilegung</titel>
+    </gliederung>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Beschwerden, die eine grenzüberschreitende Verarbeitung betreffen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Eine Beschwerde auf der Grundlage der Verordnung (EU) 2016/679, die eine grenzüberschreitende Verarbeitung betrifft, ist zulässig, sofern sie die folgenden Angaben enthält:
+            <litera buchstabe="a)">den Namen und die Kontaktdaten der Person, die die Beschwerde einreicht;</litera>
+            <litera buchstabe="b)">wenn die Beschwerde von einer Einrichtung, Organisation oder Vereinigung ohne Gewinnerzielungsabsicht im Sinne von Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 80">80</verweis> der Verordnung (EU) 2016/679 eingereicht wird, den Nachweis, dass diese Einrichtung, Organisation oder Vereinigung ordnungsgemäß gemäß dem Recht eines Mitgliedstaats gegründet wurde;</litera>
+            <litera buchstabe="c)">wenn die Beschwerde auf der Grundlage des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 80">80</verweis> Absatz 1 der Verordnung (EU) 2016/679 eingereicht wird, den Namen und die Kontaktdaten der Einrichtung, Organisation oder Vereinigung ohne Gewinnerzielungsabsicht, die die Beschwerde einreicht, und den Nachweis, dass diese Einrichtung, Organisation oder Vereinigung auf der Grundlage eines Mandats einer betroffenen Person handelt;</litera>
+            <litera buchstabe="d)">Angaben, die die Identifizierung des Verantwortlichen oder des Auftragsverarbeiters, der Gegner der Beschwerde ist, ermöglichen;</litera>
+            <litera buchstabe="e)">eine Beschreibung des mutmaßlichen Verstoßes gegen die Verordnung (EU) 2016/679.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Für die Zulässigkeit einer Beschwerde, die eine grenzüberschreitende Verarbeitung betrifft, sind über die in Unterabsatz 1 genannten Angaben keine weiteren Angaben erforderlich.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Verwaltungsmodalitäten und -anforderungen des nationalen Verfahrensrechts der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, gelten weiterhin.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Stellt die Aufsichtsbehörde, bei der eine Beschwerde eingereicht wurde, fest, dass diese Beschwerde die in Absatz 1 Unterabsatz 1 genannten Angaben nicht enthält, so erklärt sie diese Beschwerde binnen zwei Wochen nach ihrem Eingang für unzulässig und setzt den Beschwerdeführer über die Gründe hierfür in Kenntnis.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Für die Zulässigkeit einer Beschwerde ist es nicht erforderlich, dass der Beschwerdeführer vor Einreichung der Beschwerde mit der untersuchten Partei Kontakt aufgenommen hat.</unterabsatz>
+          <unterabsatz zahl="[2]">Betrifft eine Beschwerde die Wahrnehmung eines Rechts der betroffenen Person, und ist dafür Voraussetzung, dass die betroffene Person ein Ersuchen an den Verantwortlichen richtet, so ist dieses Ersuchen unbeschadet des Unterabsatzes 1 an den Verantwortlichen zu richten, bevor die Beschwerde eingereicht wird.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, legt im Wege einer vorläufigen Schlussfolgerung Folgendes fest:
+          <litera buchstabe="a)">ob die Beschwerde eine grenzüberschreitende Verarbeitung betrifft;</litera>
+          <litera buchstabe="b)">welche Aufsichtsbehörde sie für die zuständige federführende Aufsichtsbehörde gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 56">56</verweis> Absatz 1 der Verordnung (EU) 2016/679 hält und</litera>
+          <litera buchstabe="c)">ob Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 56">56</verweis> Absatz 2 der Verordnung (EU) 2016/679 Anwendung findet.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Ist eine Beschwerde, die eine grenzüberschreitende Verarbeitung betrifft, zulässig und erfolgte keine frühzeitige Beilegung gemäß Artikel <verweis norm="Art. 5">5</verweis>, so leitet die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, die Beschwerde spätestens sechs Wochen nach deren Eingang an die Aufsichtsbehörde weiter, die sie für die zuständige federführende Aufsichtsbehörde hält, und setzt den Beschwerdeführer von dieser Weiterleitung in Kenntnis.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Feststellung der Zulässigkeit einer Beschwerde durch die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, ist für die federführende Aufsichtsbehörde verbindlich.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Die Aufsichtsbehörde, die mutmaßlich die zuständige federführende Aufsichtsbehörde ist, bestätigt entweder binnen sechs Wochen nach Eingang einer Beschwerde ihre Zuständigkeit oder legt — sofern es widersprüchliche Standpunkte dazu gibt, welche der anderen betroffenen Aufsichtsbehörden für die Hauptniederlassung zuständig ist — die Angelegenheit gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2016/679 binnen sechs Wochen nach Eingang der Beschwerde dem Europäischen Datenschutzausschuss (im Folgenden „Ausschuss“) zur Streitbeilegung vor.</unterabsatz>
+          <unterabsatz zahl="[2]">Wenn die Aufsichtsbehörde, die mutmaßlich die zuständige federführende Aufsichtsbehörde ist, nicht binnen der in Unterabsatz 1 genannten Frist ihre Zuständigkeit bestätigt oder die Angelegenheit dem Ausschuss vorlegt, so legt die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, die Angelegenheit gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2016/679 dem Ausschuss zur Streitbeilegung vor.</unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">Die Aufsichtsbehörde, bei der eine Beschwerde eingereicht wurde, oder die federführende Aufsichtsbehörde kann unbeschadet der Zulässigkeit der Beschwerde den Beschwerdeführer auffordern, zusätzliche Information vorzulegen, um die Behandlung der Beschwerde zu erleichtern und ihre umfassende Untersuchung zu ermöglichen.</absatz>
+        <absatz zahl="(8)">Die federführende Aufsichtsbehörde setzt die untersuchte Partei unverzüglich von der Einreichung einer Beschwerde und von deren wichtigsten Elementen in Kenntnis.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Frühzeitige Beilegung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Eine Beschwerde, die eine grenzüberschreitende Verarbeitung betrifft und die die Wahrnehmung der Rechte der betroffenen Person gemäß Kapitel III der Verordnung (EU) 2016/679 betrifft, kann, gegebenenfalls im Wege eines Verfahrens zur frühzeitigen Beilegung beigelegt werden, und zwar durch
+            <litera buchstabe="a)">die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, nachdem sie im Wege einer vorläufigen Schlussfolgerung festgestellt hat, dass die Beschwerde eine grenzüberschreitende Verarbeitung betrifft, und bevor die Beschwerde möglicherweise an die Aufsichtsbehörde weitergeleitet wird, die mutmaßlich die zuständige federführende Aufsichtsbehörde ist, oder</litera>
+            <litera buchstabe="b)">die federführende Aufsichtsbehörde, welcher die Beschwerde weitergeleitet wurde, zu jedem Zeitpunkt vor der Übermittlung der vorläufigen Feststellungen an die anderen betroffenen Aufsichtsbehörden gemäß Artikel <verweis norm="Art. 19">19</verweis> dieser Verordnung, oder — sofern das in Artikel <verweis norm="Art. 6">6</verweis> dieser Verordnung genannte vereinfachte Verfahren der Zusammenarbeit Anwendung findet — vor der Vorlage des Beschlussentwurfs.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Aufsichtsbehörden können die frühzeitige Beilegung von Beschwerden fördern und erleichtern und zu diesem Zweck gegebenenfalls mit der untersuchten Partei bzw. dem Beschwerdeführer kommunizieren.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Stellt die in Absatz 1 Unterabsatz 1 Buchstabe a oder b genannte Aufsichtsbehörde für die Zwecke der frühzeitigen Beilegung auf der Grundlage von Beweismitteln fest, dass der mutmaßliche Verstoß beendet wurde, so erachtet diese Aufsichtsbehörde die Beschwerde als gegenstandslos.</unterabsatz>
+          <unterabsatz zahl="[2]">Wurde die Beschwerde als gegenstandslos erachtet, so setzt die in Unterabsatz 1 Buchstabe a oder b genannte Aufsichtsbehörde den Beschwerdeführer in klarer und einfacher Sprache über das Folgende in Kenntnis:
+            <litera buchstabe="a)">dass der mutmaßliche Verstoß beendet wurde und dass sie die Beschwerde als gegenstandslos betrachtet,</litera>
+            <litera buchstabe="b)">über die Folgen der frühzeitigen Beilegung und</litera>
+            <litera buchstabe="c)">dass der Beschwerdeführer die Möglichkeit hat, binnen vier Wochen nach dem Erhalt dieser Information Einspruch gegen die frühzeitige Beilegung zu erheben.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">In einem Verfahren vor der Aufsichtsbehörde, bei der eine Beschwerde eingereicht wurde, stellt diese Aufsichtsbehörde — sofern der Beschwerdeführer vor Ablauf der in Absatz 2 Unterabsatz 2 Buchstabe c genannten Frist keinen Einspruch erhebt — binnen zwei Wochen nach Ablauf dieser Frist fest, dass die Beschwerde beigelegt wurde, und setzt den Beschwerdeführer, die untersuchte Partei und gegebenenfalls die federführende Aufsichtsbehörde von dieser Beilegung in Kenntnis.</absatz>
+        <absatz zahl="(4)">In einem Verfahren vor der federführenden Aufsichtsbehörde, der die Beschwerde weitergeleitet wurde, legt diese federführende Aufsichtsbehörde — sofern der Beschwerdeführer in der in Absatz 2 Unterabsatz 2 Buchstabe c des vorliegenden Artikels genannten Frist keinen Einspruch erhebt — binnen vier Wochen nach Ablauf dieser Frist einen Beschlussentwurf gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 vor, um einen endgültigen Beschluss gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 7 der Verordnung (EU) 2016/679 annehmen zu können, in dem festgestellt wird, dass die Beschwerde beigelegt wurde.</absatz>
+        <absatz zahl="(5)">Die frühzeitige Beilegung einer Beschwerde erfolgt unbeschadet der Wahrnehmung der in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 58">58</verweis> der Verordnung (EU) 2016/679 genannten Befugnisse zu demselben Gegenstand durch die federführende Aufsichtsbehörde.</absatz>
+        <absatz zahl="(6)">Die Artikel <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 20">20</verweis> gelten nicht für Beschwerden, die gemäß dem vorliegenden Artikel beigelegt wurden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Zusammenarbeit Gemäß Artikel 60 der Verordnung (EU) 2016/679</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="030010">
+      <bezeichnung>ABSCHNITT 1</bezeichnung>
+      <titel>Vereinfachte Zusammenarbeit</titel>
+    </gliederung>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Vereinfachtes Verfahren der Zusammenarbeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Sobald die federführende Aufsichtsbehörde einen vorläufigen Standpunkt zu den wichtigsten Fragen einer Untersuchung erarbeitet hat, kann sie im Wege eines Verfahrens der vereinfachten Zusammenarbeit nach Maßgabe dieses Artikels mit den anderen betroffenen Aufsichtsbehörden zusammenarbeiten, sofern
+            <litera buchstabe="a)">sie der Ansicht ist, dass es in Bezug auf den Umfang der Untersuchung, insbesondere hinsichtlich der Bestimmungen der Verordnung (EU) 2016/679, die von dem mutmaßlichen Verstoß, der untersucht werden soll, betroffen sind, keine begründeten Zweifel gibt, und</litera>
+            <litera buchstabe="b)">die von der federführenden Aufsichtsbehörde identifizierten rechtlichen und sachlichen Fragen keine zusätzliche Zusammenarbeit mit den anderen betroffenen Aufsichtsbehörden erfordern, die für die Zwecke einer komplexen Untersuchung erforderlich wäre, insbesondere, wenn diese Fragen auf der Grundlage früherer Beschlüsse in ähnlichen Fällen behandelt werden können.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Wendet die federführende Aufsichtsbehörde das in Unterabsatz 1 genannte vereinfachte Verfahren der Zusammenarbeit an, so gelten die Artikel <verweis norm="Art. 10">10</verweis>, <verweis norm="Art. 11">11</verweis>, <verweis norm="Art. 16">16</verweis>, <verweis norm="Art. 19">19</verweis> und <verweis norm="Art. 20">20</verweis>, Artikel <verweis norm="Art. 23">23</verweis> Absatz 1 Buchstaben a und b und Artikel <verweis norm="Art. 23">23</verweis> Absatz 2 der vorliegenden Verordnung nicht.</satz>
+            <satz zahl="2">Die federführende Aufsichtsbehörde legt innerhalb der in Artikel <verweis norm="Art. 12">12</verweis> Absatz 6 der vorliegenden Verordnung genannten Frist einen Beschlussentwurf gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 vor.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Binnen sechs Wochen, nachdem die federführende Aufsichtsbehörde ihre Zuständigkeit gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 6 der vorliegenden Verordnung bestätigt hat oder nachdem der Ausschuss gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2016/679 einen verbindlichen Beschluss erlassen hat, setzt die federführende Aufsichtsbehörde die anderen betroffenen Aufsichtsbehörden von ihrer Absicht in Kenntnis, das vereinfachte Verfahren der Zusammenarbeit anzuwenden, und stellt einschlägige Informationen zu den Merkmalen des Falles bereit, mit denen festgestellt werden kann, ob die in Absatz 1 des vorliegenden Artikels genannten Bedingungen erfüllt sind.</absatz>
+        <absatz zahl="(3)">Erhebt eine der anderen betroffenen Aufsichtsbehörden binnen zwei Wochen nach ihrer diesbezüglichen Benachrichtigung Einspruch gegen die Anwendung des vereinfachten Verfahrens der Zusammenarbeit, so kommt dieses Verfahren nicht zur Anwendung, und die federführende Aufsichtsbehörde erstellt eine Zusammenfassung der wichtigsten Aspekte gemäß Artikel <verweis norm="Art. 10">10</verweis> und arbeitet mit den anderen betroffenen Aufsichtsbehörden nach Maßgabe der in Kapitel III genannten Verfahren zusammen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Bei der Anwendung des vereinfachten Verfahrens der Zusammenarbeit trägt die federführende Aufsichtsbehörde vor der Vorlage eines Beschlussentwurfs dafür Sorge, dass die untersuchten Parteien, falls angezeigt, ihr Recht auf rechtliches Gehör wahrnehmen können und dass dem Beschwerdeführer die Möglichkeit geboten wird, seinen Standpunkt darzulegen.</satz>
+          <satz zahl="2">Für die Zwecke dieses Absatzes gelten Verwaltungsmodalitäten und -anforderungen nach dem nationalen Verfahrensrecht der federführenden Aufsichtsbehörde bzw. der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, weiterhin.</satz>
+        </absatz>
+        <absatz zahl="(5)">Kapitel III gilt nicht für Fälle, die von der betroffenen Aufsichtsbehörde gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 56">56</verweis> Absatz 2 der Verordnung (EU) 2016/679 behandelt werden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030020">
+      <bezeichnung>ABSCHNITT 2</bezeichnung>
+      <titel>Erzielung eines Konsenses im Sinne des Artikels 60 Absatz 1 der Verordnung (EU) 2016/679</titel>
+    </gliederung>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Verleihung oder Einschränkung von Rechten</titel>
+      <text>Die Bestimmungen dieses Abschnitts betreffen die Zusammenarbeit zwischen den Aufsichtsbehörden und verleihen Einzelpersonen oder den untersuchten Parteien weder Rechte noch schränken sie deren Rechte ein.</text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Zusammenarbeit der Aufsichtsbehörden</titel>
+      <text>Bei der Zusammenarbeit in dem Bemühen um einen Konsens gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 1 der Verordnung (EU) 2016/679 können die Aufsichtsbehörden alle in der genannten Verordnung vorgesehenen Mittel nutzen, einschließlich der Amtshilfe gemäß Artikel <verweis norm="Art. 61">61</verweis> der genannten Verordnung und gemeinsamer Maßnahmen gemäß Artikel <verweis norm="Art. 62">62</verweis> der genannten Verordnung.</text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Zwischen der federführenden Aufsichtsbehörde und den anderen betroffenen Aufsichtsbehörden auszutauschende zweckdienliche Informationen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die federführende Aufsichtsbehörde und die anderen betroffenen Aufsichtsbehörden tauschen die in Artikel <verweis norm="Art. 60">60</verweis> Absätze 1 und 3 der Verordnung (EU) 2016/679 genannten zweckdienlichen Informationen aus.</satz>
+          <satz zahl="2">Diese Informationen umfassen gegebenenfalls:
+            <litera buchstabe="a)">Informationen über die Einleitung einer Untersuchung aufgrund eines mutmaßlichen Verstoßes gegen die Verordnung (EU) 2016/679;</litera>
+            <litera buchstabe="b)">Auskunftsersuchen nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 58">58</verweis> Absatz 1 Buchstabe e der Verordnung (EU) 2016/679 und damit zusammenhängende Dokumente, die sich aus diesen Ersuchen ergeben;</litera>
+            <litera buchstabe="c)">Informationen über die Ausübung anderer Untersuchungsbefugnisse nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 58">58</verweis> Absatz 1 der Verordnung (EU) 2016/679 und damit zusammenhängende Dokumente, die sich aus der Ausübung dieser Untersuchungsbefugnisse ergeben;</litera>
+            <litera buchstabe="d)">falls die vollständige oder teilweise Abweisung oder Ablehnung einer Beschwerde beabsichtigt ist, die Gründe der federführenden Aufsichtsbehörde für die Abweisung oder Ablehnung der Beschwerde;</litera>
+            <litera buchstabe="e)">Angaben zu der frühzeitigen Beilegung der Beschwerde gemäß Artikel <verweis norm="Art. 5">5</verweis> dieser Verordnung;</litera>
+            <litera buchstabe="f)">die in Artikel <verweis norm="Art. 10">10</verweis> dieser Verordnung genannte Zusammenfassung der wichtigsten Aspekte und die Stellungnahmen zu dieser Zusammenfassung;</litera>
+            <litera buchstabe="g)">Informationen über den Umfang der Untersuchung;</litera>
+            <litera buchstabe="h)">Informationen über die Entwicklungen oder Erkenntnisse, die eine Änderung des Untersuchungsumfangs oder die Einleitung einer neuen Untersuchung bewirken könnten;</litera>
+            <litera buchstabe="i)">Informationen über unternommene Schritte und vorgenommene rechtliche Würdigungen zur Feststellung eines Verstoßes gegen die Verordnung (EU) 2016/679, bevor vorläufige Feststellungen und der Beschlussentwurf ausgearbeitet werden;</litera>
+            <litera buchstabe="j)">vorläufige Feststellungen;</litera>
+            <litera buchstabe="k)">die Antworten der untersuchten Parteien auf die vorläufigen Feststellungen;</litera>
+            <litera buchstabe="l)">den Standpunkt des Beschwerdeführers zu der nichtvertraulichen Fassung der vorläufigen Feststellungen und gegebenenfalls zu anderen Aspekten der Untersuchung, zu denen es förmliche schriftliche Eingaben des Beschwerdeführers gab;</litera>
+            <litera buchstabe="m)">im Falle der vollständigen oder teilweisen Abweisung oder Ablehnung einer Beschwerde die schriftlichen Eingaben des Beschwerdeführers;</litera>
+            <litera buchstabe="n)">Informationen über alle einschlägigen Schritte, die die federführende Aufsichtsbehörde nach Erhalt der Antworten der untersuchten Parteien auf die vorläufigen Feststellungen und vor Vorlage eines in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 genannten Beschlussentwurfs unternommen hat;</litera>
+            <litera buchstabe="o)">die Stellungnahmen der untersuchten Parteien zu einem überarbeiteten Beschlussentwurf;</litera>
+            <litera buchstabe="p)">alle sonstigen Informationen, die als für die Untersuchung nützlich und zweckdienlich erachtet werden.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Im Zuge der Untersuchung tauschen die federführende Aufsichtsbehörde und die anderen betroffenen Aufsichtsbehörden die in Absatz 1 genannten Informationen schnellstmöglich, spätestens jedoch eine Woche, nachdem diese Informationen verfügbar wurden, aus, sofern in der vorliegenden Verordnung oder in der Verordnung (EU) 2016/679 nichts anderes vorgesehen ist.</absatz>
+        <absatz zahl="(3)">Der Ausschuss kann die Modalitäten und Anforderungen für den Austausch zweckdienlicher Informationen zwischen Aufsichtsbehörden näher festlegen.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Zusammenfassung der wichtigsten Aspekte</titel>
+      <text>
+        <absatz zahl="(1)">Sobald die federführende Aufsichtsbehörde einen vorläufigen Standpunkt zu den wichtigsten Fragen einer Untersuchung erarbeitet hat, erstellt sie eine Zusammenfassung der wichtigsten Aspekte für die Zwecke der Zusammenarbeit nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 1 der Verordnung (EU) 2016/679.</absatz>
+        <absatz zahl="(2)">Die Zusammenfassung der wichtigsten Aspekte umfasst Folgendes:
+          <litera buchstabe="a)">die wichtigsten maßgeblichen Tatsachen;</litera>
+          <litera buchstabe="b)">eine vorläufige Identifikation des Umfangs der Untersuchung, insbesondere der Bestimmungen der Verordnung (EU) 2016/679, die von dem mutmaßlichen Verstoß, der untersucht werden soll, betroffen sind;</litera>
+          <litera buchstabe="c)">identifizierte rechtliche und sachliche Fragen;</litera>
+          <litera buchstabe="d)">eine Analyse der einschlägigen Standpunkte, die von der untersuchten Partei oder vom Beschwerdeführer abgegeben wurden, sofern diese Standpunkte zur Zeit der Erstellung der Zusammenfassung der wichtigsten Aspekte verfügbar sind;</litera>
+          <litera buchstabe="e)">gegebenenfalls eine erste Übersicht über mögliche Abhilfemaßnahmen.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die federführende Aufsichtsbehörde stellt den anderen betroffenen Aufsichtsbehörden unverzüglich und binnen drei Monaten, nachdem die federführende Aufsichtsbehörde ihre Zuständigkeit gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 6 der vorliegenden Verordnung bestätigt hat oder nachdem der Ausschuss gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2016/679 einen verbindlichen Beschluss erlassen hat, die Zusammenfassung der wichtigsten Aspekte zur Verfügung.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die betroffenen Aufsichtsbehörden können zu der Zusammenfassung der wichtigsten Aspekte binnen vier Wochen nach dem Erhalt dieser Zusammenfassung Stellung nehmen.</satz>
+          <satz zahl="2">Die federführende Aufsichtsbehörde kann diese Frist aufgrund der Komplexität des Falles oder auf Ersuchen der anderen betroffenen Aufsichtsbehörde um zwei Wochen verlängern.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Wenn die betroffenen Aufsichtsbehörden nach Absatz 4 Stellung nehmen, werden diese Stellungnahmen allen anderen betroffenen Aufsichtsbehörden übermittelt.</satz>
+          <satz zahl="2">Die federführende Aufsichtsbehörde antwortet auf diese Stellungnahmen innerhalb von vier Wochen nach dem Ablauf der in Absatz 4 genannten Frist mit der Mitteilung, ob und inwiefern sie beabsichtigt, ihnen Rechnung zu tragen.</satz>
+          <satz zahl="3">Die federführende Aufsichtsbehörde kann diese Frist aufgrund der Komplexität des Falles um zwei Wochen verlängern.</satz>
+        </absatz>
+        <absatz zahl="(6)">Im Zuge der Übermittlung eines Falls an die federführende Aufsichtsbehörde kann die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, der federführenden Aufsichtsbehörde Informationen zur Verfügung stellen, die für die Erstellung der Zusammenfassung der wichtigsten Aspekte zweckdienlich sind.</absatz>
+        <absatz zahl="(7)">Der Ausschuss kann die Modalitäten und Anforderungen festlegen, die für die Abgabe von Stellungnahmen zur Zusammenfassung der wichtigsten Aspekte durch die betroffenen Aufsichtsbehörden gelten.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Einsatz von Mitteln zur Erzielung eines Konsenses</titel>
+      <text>
+        <absatz zahl="(1)">Gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 1 der Verordnung (EU) 2016/679 bemühen sich die federführende Aufsichtsbehörde und die anderen betroffenen Aufsichtsbehörden im Einklang mit dem vorliegenden Artikel in Fällen, die eine grenzüberschreitende Verarbeitung betreffen, darum, einen Konsens zu erzielen, und sie können alle in der Verordnung (EU) 2016/679 vorgesehenen Mittel einsetzen, einschließlich Amtshilfe gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 61">61</verweis> der Verordnung (EU) 2016/679 und gemeinsamer Maßnahmen gemäß Artikel <verweis norm="Art. 62">62</verweis> der genannten Verordnung.</absatz>
+        <absatz zahl="(2)">Gibt es Meinungsverschiedenheiten zwischen einer betroffenen Aufsichtsbehörde und der federführenden Aufsichtsbehörde und wird kein Konsens erzielt, so kann diese Aufsichtsbehörde ein Ersuchen um Amtshilfe gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 61">61</verweis> der Verordnung (EU) 2016/679 an die federführende Aufsichtsbehörde richten oder die federführende Aufsichtsbehörde ersuchen, gemeinsame Maßnahmen gemäß Artikel <verweis norm="Art. 62">62</verweis> der genannten Verordnung durchzuführen, damit ein Konsens in Bezug auf Folgendes erzielt wird:
+          <litera buchstabe="a)">den Umfang der Untersuchung in Beschwerdefällen einschließlich der Bestimmungen der Verordnung (EU) 2016/679, die von dem mutmaßlichen Verstoß, der untersucht werden soll, betroffen sind;</litera>
+          <litera buchstabe="b)">gegebenenfalls die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 Buchstabe c der vorliegenden Verordnung genannten rechtlichen oder sachlichen Fragen;</litera>
+          <litera buchstabe="c)">die erste Übersicht über mögliche Abhilfemaßnahmen gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 Buchstabe e der vorliegenden Verordnung.</litera>
+        </absatz>
+        <absatz zahl="(3)">Ein Ersuchen nach Absatz 2 des vorliegenden Artikels ist innerhalb eines Monats nach Ablauf der in Artikel <verweis norm="Art. 10">10</verweis> Absatz 5 genannten Frist zu stellen.</absatz>
+        <absatz zahl="(4)">Wird im Einklang mit Absatz 2 des vorliegenden Artikels ein Ersuchen um die Durchführung gemeinsamer Maßnahmen gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 62">62</verweis> der Verordnung (EU) 2016/679 gestellt, so beantwortet die federführende Aufsichtsbehörde dieses Ersuchen binnen eines Monats nach Erhalt.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die federführende Aufsichtsbehörde arbeitet mit den anderen betroffenen Aufsichtsbehörden auf der Grundlage ihrer Stellungnahmen zur Zusammenfassung der wichtigsten Aspekte und gegebenenfalls als Reaktion auf Ersuchen nach den Artikeln <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 61">61</verweis> und <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 62">62</verweis> der Verordnung (EU) 2016/679 zusammen, um einen Konsens zu erzielen.</satz>
+          <satz zahl="2">Der Konsens bei in Absatz 2 des vorliegenden Artikels genannten Gegenständen dient der federführenden Aufsichtsbehörde als Grundlage für die Weiterführung der Untersuchung und den Entwurf der vorläufigen Feststellungen oder gegebenenfalls für die Bereitstellung ihrer Begründung für die Zwecke des Artikels <verweis norm="Art. 16">16</verweis> Absatz 1 für die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde.</satz>
+        </absatz>
+        <absatz zahl="(6)">Gibt es bei einer Untersuchung, die aufgrund einer Beschwerde eingeleitet wurde, im Anschluss an die Verfahren des Artikels <verweis norm="Art. 10">10</verweis> Absatz 5 der vorliegenden Verordnung und des Absatzes 5 des vorliegenden Artikels keinen Konsens zwischen der federführenden Aufsichtsbehörde und einer oder mehreren anderen betroffenen Aufsichtsbehörden bezüglich der in Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 Buchstabe b der vorliegenden Verordnung genannten vorläufigen Identifikation des Umfangs der Untersuchung, so wird davon ausgegangen, dass die Bedingungen für das Ersuchen um einen verbindlichen Beschluss im Dringlichkeitsverfahren nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 3 der Verordnung (EU) 2016/679 erfüllt sind, und die federführende Aufsichtsbehörde ersucht den Ausschuss um einen verbindlichen Beschluss im Dringlichkeitsverfahren nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 3 der Verordnung (EU) 2016/679.</absatz>
+        <absatz zahl="(7)">Wenn die federführende Aufsichtsbehörde den Ausschuss nach Absatz 6 dieses Artikels um einen verbindlichen Beschluss im Dringlichkeitsverfahren ersucht, stellt sie ihm Folgendes zur Verfügung:
+          <litera buchstabe="a)">die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 genannten Informationen;</litera>
+          <litera buchstabe="b)">die Stellungnahmen der anderen betroffenen Aufsichtsbehörden, die mit der vorläufigen Feststellung des Untersuchungsumfangs durch die federführende Aufsichtsbehörde nicht einverstanden sind;</litera>
+          <litera buchstabe="c)">die weiteren Austausche zwischen der federführenden Aufsichtsbehörde und den anderen betroffenen Aufsichtsbehörden nach Artikel <verweis norm="Art. 10">10</verweis> Absatz 5 und Artikel <verweis norm="Art. 11">11</verweis> Absatz 5;</litera>
+          <litera buchstabe="d)">alle sonstigen zweckdienlichen Dokumente oder Informationen, die vom Ausschuss angefordert werden.</litera>
+        </absatz>
+        <absatz zahl="(8)">Der Ausschuss erlässt auf der Grundlage aller erhaltenen Informationen einen verbindlichen Beschluss im Dringlichkeitsverfahren über den Umfang der Untersuchung.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Fristen für die Vorlage eines Beschlussentwurfs</titel>
+      <text>
+        <absatz zahl="(1)">Die federführende Aufsichtsbehörde legt binnen 15 Monaten, nachdem sie ihre Zuständigkeit gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 6 der vorliegenden Verordnung bestätigt hat oder nachdem der Ausschuss gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2016/679 einen verbindlichen Beschluss erlassen hat, einen Beschlussentwurf nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 vor.</absatz>
+        <absatz zahl="(2)">Unterbreitet die federführende Aufsichtsbehörde ein Ersuchen gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 6, so sind die in Absatz 1 des vorliegenden Artikels genannten Fristen so lange ausgesetzt, bis der Ausschuss seinen verbindlichen Beschluss angenommen hat.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die federführende Aufsichtsbehörde kann die in Absatz 1 genannte Frist ausnahmsweise aufgrund der Komplexität des Falles einmal um höchstens zwölf Monate verlängern.</satz>
+          <satz zahl="2">Die federführende Aufsichtsbehörde setzt die anderen betroffenen Aufsichtsbehörden mindestens vier Wochen vor Ablauf der in Absatz 1 genannten Frist von ihrer Absicht, die in Absatz 1 genannte Frist zu verlängern, in Kenntnis und gibt dabei die Dauer und die Gründe für die beabsichtigte Verlängerung an.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Eine betroffene Aufsichtsbehörde kann binnen zwei Wochen, nachdem sie gemäß Absatz 3 von der Verlängerung der Frist in Kenntnis gesetzt wurde, Einspruch gegen die Verlängerung erheben.</satz>
+          <satz zahl="2">Diese Behörde begründet ihren Einspruch.</satz>
+          <satz zahl="3">Bei der Entscheidung darüber, ob die in Absatz 1 genannte Frist verlängert werden soll, und gegebenenfalls über die Dauer der Verlängerung trägt die federführende Aufsichtsbehörde einem solchen Einspruch gebührend Rechnung.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Verlängert die federführende Aufsichtsbehörde die in Absatz 1 des vorliegenden Artikels genannte Frist gemäß den Absätzen 3 und 4 dieses Artikels, so kann jede andere betroffene Aufsichtsbehörde die federführende Aufsichtsbehörde von ihrer Auffassung in Kenntnis setzen, dass Handlungsbedarf besteht, um die Rechte und Freiheiten von betroffenen Personen zu schützen.</satz>
+          <satz zahl="2">Legt die federführende Aufsichtsbehörde bis zum Ablauf der verlängerten Frist keinen Beschlussentwurf vor, so kann eine Aufsichtsbehörde, die die federführende Aufsichtsbehörde davon in Kenntnis gesetzt hat, dass Handlungsbedarf besteht, um die Rechte und Freiheiten der betroffenen Personen zu schützen, im Hoheitsgebiet ihres Mitgliedstaats eine einstweilige Maßnahme gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 55">55</verweis> der Verordnung (EU) 2016/679 ergreifen.</satz>
+          <satz zahl="3">In diesem Fall wird von einem dringenden Handlungsbedarf gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 1 der Verordnung (EU) 2016/679 ausgegangen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Kommt das vereinfachte Verfahren der Zusammenarbeit nach Artikel <verweis norm="Art. 6">6</verweis> der vorliegenden Verordnung zur Anwendung, so legt die federführende Aufsichtsbehörde binnen zwölf Monaten, nachdem die federführende Aufsichtsbehörde ihre Zuständigkeit gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 6 der vorliegenden Verordnung bestätigt hat oder nachdem der Ausschuss gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2016/679 einen verbindlichen Beschluss erlassen hat, einen Beschlussentwurf nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 vor.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Erfordert das nationale Recht vorhergehende oder nachfolgende innerstaatliche Verfahren, denen zufolge nach Ablauf der in Unterabsatz 1 genannten Frist ein Beschlussentwurf gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 vorgelegt werden muss, so kann die federführende Aufsichtsbehörde diese Frist einmal um höchstens zwei Monate verlängern.</satz>
+            <satz zahl="2">In diesem Fall setzt die federführende Aufsichtsbehörde die anderen betroffenen Aufsichtsbehörden mindestens zwei Wochen vor dem Ablauf der in Unterabsatz 1 genannten Frist von der Fristverlängerung in Kenntnis und legt die Dauer dieser Verlängerung fest.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Nachfolgende innerstaatliche Verfahren</titel>
+      <text>
+        <absatz zahl="(1)">Erfordert das nationale Recht, dass nach dem Erlass eines Beschlusses gemäß den Artikeln <verweis norm="Art. 18">18</verweis> oder <verweis norm="Art. 21">21</verweis> nachfolgende innerstaatliche Verfahren zu demselben Fall eröffnet werden, so geht die federführende Aufsichtsbehörde wie folgt vor:
+          <litera buchstabe="a)">Sie erstellt keine neue Zusammenfassung der wichtigsten Aspekte;</litera>
+          <litera buchstabe="b)">sie wiederholt die Verfahrensschritte nach Artikel <verweis norm="Art. 16">16</verweis> oder den Artikeln <verweis norm="Art. 19">19</verweis> und <verweis norm="Art. 20">20</verweis> nur, wenn die sachliche oder rechtliche Bewertung durch die federführende Aufsichtsbehörde von einem gemäß den Artikeln <verweis norm="Art. 18">18</verweis> oder <verweis norm="Art. 21">21</verweis> zuvor erlassenen Beschluss abweicht, und</litera>
+          <litera buchstabe="c)">sie legt einen Beschlussentwurf vor, bevor sie einen nachfolgenden Beschluss erlässt, der sich von dem vorangegangenen Beschluss gemäß den Artikeln <verweis norm="Art. 18">18</verweis> oder <verweis norm="Art. 21">21</verweis> unterscheidet.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die in Artikel <verweis norm="Art. 12">12</verweis> genannten Fristen gelten für die Vorlage eines Beschlussentwurfs in allen in Absatz 1 des vorliegenden Artikels genannten nachfolgenden Verfahren.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030030">
+      <bezeichnung>ABSCHNITT 3</bezeichnung>
+      <titel>Anwendung der Fristen</titel>
+    </gliederung>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Rechtmäßigkeit und Gültigkeit von Verfahrensschritten und des endgültigen Beschlusses</titel>
+      <text>Erfordert die vorliegende Verordnung oder Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 6 der Verordnung (EU) 2016/679, dass eine Aufsichtsbehörde binnen einer bestimmten Frist einen Verfahrensschritt unternimmt, so ist dieser Verfahrensschritt oder der endgültige Beschluss auch dann rechtmäßig und gültig, wenn der Schritt erst nach Ablauf dieser Frist unternommen wurde.</text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Fristen und das Recht auf einen wirksamen gerichtlichen Rechtsbehelf</titel>
+      <text>Bei der Feststellung, ob eine Aufsichtsbehörde sich mit einer Beschwerde gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 78">78</verweis> Absatz 2 der Verordnung (EU) 2016/679 nicht befasst hat, ist zu berücksichtigen, ob diese Aufsichtsbehörde binnen der in der vorliegenden Verordnung oder der in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 6 der Verordnung (EU) 2016/679 genannten Frist einschließlich etwaiger Fristverlängerungen
+        <litera buchstabe="a)">keinen Beschlussentwurf oder überarbeiteten Beschlussentwurf vorgelegt hat oder</litera>
+        <litera buchstabe="b)">keinen endgültigen Beschluss erlassen hat.</litera>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030040">
+      <bezeichnung>ABSCHNITT 4</bezeichnung>
+      <titel>Vollständige oder Teilweise Abweisung oder Ablehnung von Beschwerden</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Verfahren für die vollständige oder teilweise Abweisung oder Ablehnung einer Beschwerde im Sinne des Artikels 60 Absätze 8 und 9 der Verordnung (EU) 2016/679</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Beabsichtigt die federführende Aufsichtsbehörde, eine Beschwerde vollständig oder teilweise abzuweisen oder abzulehnen, so teilt sie, bevor sie einen Beschlussentwurf gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 vorlegt, der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, die Gründe für ihren vorläufigen Standpunkt mit, dass die Beschwerde vollständig oder teilweise abgewiesen oder abgelehnt werden sollte.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, unterrichtet den Beschwerdeführer über die Gründe für den in Unterabsatz 1 genannten vorläufigen Standpunkt, gibt dem Beschwerdeführer die Möglichkeit, seinen Standpunkt schriftlich darzulegen, und informiert den Beschwerdeführer über die Konsequenzen, falls er seinen Standpunkt nicht darlegt.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Die federführende Aufsichtsbehörde legt eine angemessene Frist fest, binnen derer der Beschwerdeführer seinen Standpunkt darlegen kann.</satz>
+            <satz zahl="2">Diese Frist beträgt mindestens drei Wochen und höchstens sechs Wochen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, übermittelt den vom Beschwerdeführer dargelegten Standpunkt schnellstmöglich und spätestens eine Woche nach seiner Zurverfügungstellung der federführenden Aufsichtsbehörde.</absatz>
+        <absatz zahl="(3)">Bewirkt der vom Beschwerdeführer gemäß Absatz 1 des vorliegenden Artikels dargelegte Standpunkt keine Änderung des in Absatz 1 Unterabsatz 1 genannten vorläufigen Standpunkts, so erstellt die federführende Aufsichtsbehörde in Zusammenarbeit mit der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, einen Beschlussentwurf und legt ihn den anderen betroffenen Aufsichtsbehörden gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 vor.</absatz>
+        <absatz zahl="(4)">Wird in dem nach Absatz 3 vorgelegten Beschlussentwurf das Fazit gezogen, dass die Beschwerde teilweise abgewiesen oder abgelehnt werden soll, so setzt die federführende Aufsichtsbehörde ihre Untersuchung in Zusammenarbeit mit den anderen betroffenen Aufsichtsbehörden in Bezug auf den noch zu untersuchenden Teil der Beschwerde fort.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Überarbeiteter Entwurf eines Beschlusses über die vollständige oder teilweise Abweisung oder Ablehnung einer Beschwerde</titel>
+      <text>Stellt die federführende Aufsichtsbehörde fest, dass der überarbeitete Beschlussentwurf im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 5 der Verordnung (EU) 2016/679, mit dem eine Beschwerde vollständig oder teilweise abgewiesen oder abgelehnt wird, neue Elemente enthält, zu denen der Beschwerdeführer die Möglichkeit haben sollte, seinen Standpunkt darzulegen, so gibt die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, dem Beschwerdeführer vor der Vorlage des überarbeiteten Beschlussentwurfs gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 5 der Verordnung (EU) 2016/679 Gelegenheit, gemäß Artikel <verweis norm="Art. 16">16</verweis> der vorliegenden Verordnung seinen Standpunkt zu diesen neuen Elementen darzulegen.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Beschluss über die vollständige oder teilweise Abweisung oder Ablehnung einer Beschwerde</titel>
+      <text>Erlässt die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, einen Beschluss zur vollständigen oder teilweisen Abweisung oder Ablehnung einer Beschwerde nach Artikel <verweis norm="Art. 60">60</verweis> Absätze 8 oder 9 der Verordnung (EU) 2016/679, so unterrichtet sie den Beschwerdeführer über den ihm gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 78">78</verweis> der Verordnung (EU) 2016/679 zur Verfügung stehenden gerichtlichen Rechtsbehelf.</text>
+    </norm>
+    <gliederung gliederungskennzahl="030050">
+      <bezeichnung>ABSCHNITT 5</bezeichnung>
+      <titel>AN Untersuchte Parteien Gerichtete Beschlüsse</titel>
+    </gliederung>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Vorläufige Feststellungen und Recht auf rechtliches Gehör</titel>
+      <text>
+        <absatz zahl="(1)">Beabsichtigt die federführende Aufsichtsbehörde im Anschluss an die Konsultationen und Verfahren gemäß den Artikeln <verweis norm="Art. 10">10</verweis> und <verweis norm="Art. 11">11</verweis> dieser Verordnung, den anderen betroffenen Aufsichtsbehörden einen Beschlussentwurf im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 bezüglich eines Verstoßes gegen die Verordnung (EU) 2016/679 vorzulegen, so erstellt sie einen Entwurf vorläufiger Feststellungen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die vorläufigen Feststellungen enthalten die Ergebnisse der Untersuchung und umfassende und hinreichend klar dargelegte Vorwürfe, damit die untersuchten Parteien Kenntnis von dem von der federführenden Aufsichtsbehörde untersuchten Verhalten nehmen können.</satz>
+            <satz zahl="2">Insbesondere werden in den vorläufigen Feststellungen alle Tatsachen, einschließlich der Auflistung aller herangezogenen Beweise, und die gesamte rechtliche Würdigung, die den untersuchten Parteien zur Last gelegt wird, klar aufgeführt, damit die Parteien ihren Standpunkt zu den Tatsachen und rechtlichen Schlussfolgerungen darlegen können, die die federführende Aufsichtsbehörde im Beschlussentwurf im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 zu ziehen beabsichtigt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die vorläufigen Feststellungen enthalten auf der Grundlage der zu diesem Zeitpunkt verfügbaren Informationen und unbeschadet der Standpunkte der untersuchten Parteien Abhilfemaßnahmen, die die federführende Aufsichtsbehörde zu ergreifen in Erwägung zieht.</unterabsatz>
+          <unterabsatz zahl="[3]">Prüft die federführende Aufsichtsbehörde auf der Grundlage der zu diesem Zeitpunkt verfügbaren Informationen und unbeschadet der Standpunkte der untersuchten Parteien, ob eine Geldbuße gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 83">83</verweis> der Verordnung (EU) 2016/679 zu verhängen ist, so führt sie in den vorläufigen Feststellungen die wesentlichen rechtlichen und sachlichen Elemente auf, die ihr bekannt sind und auf die sie sich bei der Entscheidung über die Verhängung einer Geldbuße und über die Höhe der Geldbuße zu stützen beabsichtigt, wobei sie den in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 83">83</verweis> Absatz 2 der Verordnung (EU) 2016/679 aufgeführten Elementen, einschließlich etwaiger erschwerender oder mildernder Faktoren, die sie berücksichtigen wird, Rechnung trägt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die federführende Aufsichtsbehörde übermittelt den anderen betroffenen Aufsichtsbehörden die vorläufigen Feststellungen.</satz>
+          <satz zahl="2">Diese Behörden können der federführenden Aufsichtsbehörde innerhalb von vier Wochen nach der Übermittlung der vorläufigen Feststellungen an die anderen betroffenen Aufsichtsbehörden Stellungnahmen zu diesen Feststellungen übermitteln.</satz>
+          <satz zahl="3">Auf Antrag einer der anderen betroffenen Aufsichtsbehörden verlängert die federführende Aufsichtsbehörde diese Frist um zwei Wochen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die federführende Aufsichtsbehörde informiert jede der untersuchten Parteien über die vorläufigen Feststellungen, wie sie gegebenenfalls geändert wurden, um den von den anderen betroffenen Aufsichtsbehörden abgegebenen Stellungnahmen Rechnung zu tragen.</absatz>
+        <absatz zahl="(5)">Bei der Mitteilung der vorläufigen Feststellungen an die untersuchten Parteien setzt die federführende Aufsichtsbehörde eine angemessene Frist von mindestens drei bis höchstens sechs Wochen ab dem Tag der Mitteilung, innerhalb der diese Parteien schriftlich ihren Standpunkt darlegen können oder führt eine Anhörung durch, um die Standpunkte der untersuchten Parteien mündlich anzuhören.</absatz>
+        <absatz zahl="(6)">Die federführende Aufsichtsbehörde gewährt den untersuchten Parteien mit der Übermittlung der vorläufigen Feststellungen im Einklang mit den Artikeln <verweis norm="Art. 24">24</verweis> und <verweis norm="Art. 25">25</verweis> Zugang zu der Verwaltungsakte.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Die untersuchten Parteien können in ihrer Antwort auf vorläufige Feststellungen alle ihnen bekannten Tatsachen und rechtlichen Argumente darlegen, die für ihre Verteidigung gegen die Vorwürfe der federführenden Aufsichtsbehörde relevant sind.</satz>
+          <satz zahl="2">Als Nachweis für die vorgetragenen Tatsachen fügen sie alle zweckdienlichen Dokumente bei.</satz>
+          <satz zahl="3">Die federführende Aufsichtsbehörde zieht als Grundlage für ihren Beschlussentwurf nur die Vorwürfe und Tatsachen sowie die darauf gründende rechtliche Bewertung heran, zu denen die untersuchten Parteien ihren Standpunkt darlegen konnten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Übermittlung vorläufiger Feststellungen an die Beschwerdeführer</titel>
+      <text>
+        <absatz zahl="(1)">Trifft die federführende Aufsichtsbehörde vorläufige Feststellungen in Bezug auf eine Angelegenheit, zu der sie eine Beschwerde erhalten hat, so übermittelt die Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, dem Beschwerdeführer diese vorläufigen Feststellungen im Einklang mit den Vorschriften über den Zugang zur Verwaltungsakte und über vertrauliche Informationen gemäß den Artikeln <verweis norm="Art. 24">24</verweis> und <verweis norm="Art. 25">25</verweis>, und die federführende Aufsichtsbehörde setzt eine angemessene Frist von mindestens drei Wochen bis höchstens sechs Wochen, innerhalb deren der Beschwerdeführer seinen Standpunkt schriftlich darlegen kann.</absatz>
+        <absatz zahl="(2)">Für die Zwecke des Absatzes 1 gelten weiterhin Verwaltungsmodalitäten und -anforderungen nach dem nationalen Verfahrensrecht der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde.</absatz>
+        <absatz zahl="(3)">Absatz 1 des vorliegenden Artikels gilt auch, wenn die federführende Aufsichtsbehörde
+          <litera buchstabe="a)">eine Beschwerde gemeinsam mit anderen Beschwerden behandelt,</litera>
+          <litera buchstabe="b)">einen Teil einer Beschwerde gesondert behandelt oder</litera>
+          <litera buchstabe="c)">den Umfang der Untersuchung in den vorläufigen Feststellungen in irgendeiner Weise ändert, auch nach einem verbindlichen Beschluss des Ausschusses gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 8.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Erlass eines endgültigen Beschlusses</titel>
+      <text>
+        <absatz zahl="(1)">Nach der Übermittlung des Beschlussentwurfs an die anderen betroffenen Aufsichtsbehörden nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 3 der Verordnung (EU) 2016/679 und sofern keine dieser anderen Aufsichtsbehörden innerhalb der in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 4 bzw. 5 der Verordnung (EU) 2016/679 genannten Fristen Einspruch gegen den Beschlussentwurf erhebt, ergreift die federführende Aufsichtsbehörde innerhalb eines Monats nach Ablauf der in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 4 bzw. 5 der Verordnung (EU) 2016/679 genannten Frist die folgenden Schritte:
+          <litera buchstabe="a)">Sie erlässt ihren Beschluss gemäß Artikel <verweis norm="Art. 60">60</verweis> Absatz 7 oder gegebenenfalls Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 9 der Verordnung (EU) 2016/679 und</litera>
+          <litera buchstabe="b)">sie übermittelt den in Buchstabe a genannten Beschluss an die Hauptniederlassung bzw. an die einzige Niederlassung des Verantwortlichen bzw. des Auftragsverarbeiters.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die dem Beschwerdeführer gemäß Artikel <verweis norm="Art. 60">60</verweis> Absätze 7 und 9 der Verordnung (EU) 2016/679 zu übermittelnden Informationen umfassen:
+            <litera buchstabe="a)">eine Fassung des erlassenen Beschlusses, die seinen vollständigen Tenor sowie die Gründe dieses Beschlusses enthält, in denen keine Elemente enthalten sind, die gemäß Artikel <verweis norm="Art. 25">25</verweis> der vorliegenden Verordnung als vertraulich gelten, oder</litera>
+            <litera buchstabe="b)">eine Zusammenfassung des erlassenen Beschlusses, einschließlich der maßgeblichen Tatsachen und der Gründe dieses Beschlusses.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">In jedem Fall erhält der Beschwerdeführer auf Antrag eine Fassung des in Unterabsatz 1 genannten Beschlusses, die dessen vollständigen Tenor sowie die Gründe dieses Beschlusses enthält, in denen keine Elemente enthalten sind, die gemäß Artikel <verweis norm="Art. 25">25</verweis> der vorliegenden Verordnung als vertraulich gelten.</unterabsatz>
+          <unterabsatz zahl="[3]">Verwaltungsmodalitäten und -anforderungen des nationalen Verfahrensrechts, dem die federführende Aufsichtsbehörde unterliegt, gelten weiterhin.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Recht auf rechtliches Gehör im Zusammenhang mit dem überarbeiteten Beschlussentwurf mit dem ein Verstoß festgestellt wird</titel>
+      <text>
+        <absatz zahl="(1)">Stellt die federführende Aufsichtsbehörde fest, dass der überarbeitete Beschlussentwurf im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 5 der Verordnung (EU) 2016/679, mit dem ein Verstoß gegen die Verordnung (EU) 2016/679 festgestellt wird, neue Elemente enthält, zu denen die untersuchten Parteien Gelegenheit erhalten müssen, ihren Standpunkt darzulegen, so gibt die federführende Aufsichtsbehörde vor der Vorlage des überarbeiteten Beschlussentwurfs nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 5 der Verordnung (EU) 2016/679 den untersuchten Parteien die Möglichkeit, ihren Standpunkt zu diesen neuen Elementen darzulegen.</absatz>
+        <absatz zahl="(2)">Die federführende Aufsichtsbehörde setzt den untersuchten Parteien eine angemessene Frist von mindestens drei bis höchstens sechs Wochen zur Darlegung ihres Standpunkts.</absatz>
+        <absatz zahl="(3)">Die federführende Aufsichtsbehörde setzt die anderen betroffenen Aufsichtsbehörden über die von den untersuchten Parteien dargelegten Standpunkte schnellstmöglich und spätestens eine Woche nach ihrer Zurverfügungstellung in Kenntnis.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030060">
+      <bezeichnung>ABSCHNITT 6</bezeichnung>
+      <titel>Maßgeblicher und Begründeter Einspruch</titel>
+    </gliederung>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Maßgebliche und begründete Einsprüche</titel>
+      <text>
+        <absatz zahl="(1)">Ein maßgeblicher und begründeter Einspruch gemäß der Definition in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 4">4</verweis> Nummer 24 der Verordnung (EU) 2016/679
+          <litera buchstabe="a)">muss sich auf sachliche und rechtliche Elemente stützen, die im Beschlussentwurf oder der Kooperationsakte enthalten sind,</litera>
+          <litera buchstabe="b)">darf weder den Umfang einer Untersuchung betreffen, wenn keine der betroffenen Aufsichtsbehörden eine Stellungnahme gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 4 der vorliegenden Verordnung abgegeben hat oder aufgrund eingegangener Stellungnahmen ein Konsens erzielt wurde, noch den in einem gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 8 der vorliegenden Verordnung erlassenen verbindlichen Beschlusses des Ausschusses definierten Umfang einer Untersuchung und</litera>
+          <litera buchstabe="c)">darf keinen Beschlussentwurf betreffen, der gemäß Artikel <verweis norm="Art. 5">5</verweis> dieser Verordnung erlassen wurde.</litera>
+        </absatz>
+        <absatz zahl="(2)">Ungeachtet des Absatzes 1 Buchstabe b kann eine betroffene Aufsichtsbehörde in hinreichend begründeten Fällen einen maßgeblichen und begründeten Einspruch gegen den Umfang einer Untersuchung nach Absatz 1 Buchstabe b erheben, sofern
+          <litera buchstabe="a)">die federführende Aufsichtsbehörde nicht alle Elemente der Zusammenfassung der wichtigsten Aspekte, zu denen gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 5 oder Artikel <verweis norm="Art. 11">11</verweis> Absatz 5 ein Konsens erzielt wurde, untersucht hat oder dem verbindlichen Beschluss des Ausschusses gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 8 nicht nachgekommen ist oder</litera>
+          <litera buchstabe="b)">neue Elemente, die zum Zeitpunkt, zu dem ein Konsens über die Zusammenfassung der wichtigsten Aspekte gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 5 oder Artikel <verweis norm="Art. 11">11</verweis> Absatz 5 erzielt wurde, oder zum Zeitpunkt des verbindlichen Beschlusses des Ausschusses gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 8 nicht verfügbar waren, auf ein erhebliches Risiko hinweisen, das von dem Beschlussentwurf in Bezug auf die Grundrechte und Grundfreiheiten der betroffenen Person und gegebenenfalls den freien Verkehr personenbezogener Daten in der Union ausgeht, oder beides.</litera>
+        </absatz>
+        <absatz zahl="(3)">Ein maßgeblicher und begründeter Einspruch muss hinreichend klar, kohärent und präzise sein und enthält erforderlichenfalls Angaben zu den Elementen des Beschlussentwurfs, die zu ändern sind, damit die Aufsichtsbehörden ihre Standpunkte vorbereiten können und der Ausschuss die Streitigkeit gegebenenfalls effizient beilegen kann.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Verwaltungsakten, Kooperationsakte und Behandlung Vertraulicher Informationen</titel>
+    </gliederung>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Verwaltungsakte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Verwaltungsakte in einer Untersuchung zu einem mutmaßlichen Verstoß gegen die Verordnung (EU) 2016/679 umfasst alle Dokumente, die von der federführenden Aufsichtsbehörde und von den anderen betroffenen Aufsichtsbehörden erlangt oder erstellt wurden und die von der federführenden Aufsichtsbehörde zusammengestellt wurden, einschließlich aller belastenden und entlastenden Beweise.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Verwaltungsakte enthält keine interne Kommunikation innerhalb einer Aufsichtsbehörde.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Auf Antrag einer untersuchten Partei oder des Beschwerdeführers, wenn der Beschluss seine Interessen beeinträchtigen könnte, gewährt die federführende Aufsichtsbehörde den untersuchten Parteien oder dem Beschwerdeführer Zugang zur Verwaltungsakte, damit sie ihr Recht auf rechtliches Gehör wahrnehmen können.</unterabsatz>
+          <unterabsatz zahl="[2]">Unterabsatz 1 lässt günstigere Vorschriften für die Gewährung des Zugangs zur Verwaltungsakte nach dem nationalen Recht der federführenden Aufsichtsbehörde unberührt.</unterabsatz>
+          <unterabsatz zahl="[3]">Wird der Zugang gemäß Unterabsatz 1 gewährt, so erhält die untersuchte Partei diesen Zugang von der federführenden Aufsichtsbehörde, während der Beschwerdeführer von der Aufsichtsbehörde, bei der die Beschwerde eingereicht wurde, Zugang erhält.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Ungeachtet dessen, ob nach Unionsrecht oder nach nationalem Recht Zugang gewährt wurde, sind die folgenden Dokumente oder Teile der folgenden Dokumente vom Zugang ausgeschlossen:
+          <litera buchstabe="a)">Schriftverkehr oder Beratungen zwischen den Aufsichtsbehörden,</litera>
+          <litera buchstabe="b)">vertrauliche Informationen gemäß Artikel <verweis norm="Art. 25">25</verweis> Absatz 1.</litera>
+        </absatz>
+        <absatz zahl="(4)">Der Zugang zu maßgeblichen und begründeten Einsprüchen, die gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 4 der Verordnung (EU) 2016/679 eingereicht wurden und auf deren Grundlage die federführende Aufsichtsbehörde einen überarbeiteten Beschlussentwurf anzunehmen beabsichtigt, wird von der federführenden Aufsichtsbehörde nur gewährt, wenn dieser Zugang erforderlich ist, um es den untersuchten Parteien oder dem Beschwerdeführer zu ermöglichen, ihren Standpunkt darzulegen und ihre Rechte zu verteidigen.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Kenntlichmachung und Schutz vertraulicher Informationen</titel>
+      <text>
+        <absatz zahl="(1)">Informationen, Dokumente oder Teile von Dokumenten gelten als vertraulich, wenn sie Geschäftsgeheimnisse im Sinne der Richtlinie (EU) 2016/943 des Europäischen Parlaments und des Rates oder sonstige vertrauliche Informationen nach dem Unionsrecht oder dem nationalen Recht enthalten.</absatz>
+        <absatz zahl="(2)">Sofern im Unionsrecht oder im nationalen Recht nichts anderes bestimmt ist, dürfen Informationen, die von einer Aufsichtsbehörde in Fällen, die eine grenzüberschreitende Verarbeitung nach der Verordnung (EU) 2016/679 betreffen, erhoben, erstellt oder eingeholt werden und die gemäß Absatz 1 als vertraulich gelten, keiner untersuchten Partei, keinem Beschwerdeführer und keiner dritten Person übermittelt oder zugänglich gemacht werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Untersuchte Parteien, Beschwerdeführer oder dritte Personen, die Informationen vorlegen, die sie für vertraulich erachten, haben diese Informationen unter Angabe von Gründen für die geltend gemachte Vertraulichkeit eindeutig zu kennzeichnen.</satz>
+          <satz zahl="2">Die untersuchte Partei, der Beschwerdeführer oder die dritte Person legt stets die vollständige Fassung der Informationen vor.</satz>
+          <satz zahl="3">Soweit möglich, wird auch eine vorgeschlagene nichtvertrauliche Fassung vorgelegt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Unbeschadet des Absatzes 3 kann die Aufsichtsbehörde, der die Informationen vorgelegt werden, die untersuchten Parteien oder jede andere Person, die Dokumente vorlegt, auffordern, die Dokumente oder Teile davon kenntlich zu machen, die ihrer Ansicht nach Geschäftsgeheimnisse oder sonstige vertrauliche Informationen enthalten, die ihnen gehören, und die Personen zu benennen, die von der Vertraulichkeit dieser Geschäftsgeheimnisse oder sonstiger vertraulicher Informationen betroffen sind.</absatz>
+        <absatz zahl="(5)">Die Aufsichtsbehörde, der die Informationen übermittelt werden, setzt den untersuchten Parteien und allen anderen Personen, die eine vertrauliche Behandlung der eingereichten Informationen beantragen, eine angemessene Frist von höchstens sechs Wochen, um
+          <litera buchstabe="a)">ihre Anträge, denen zufolge die übermittelten Informationen Geschäftsgeheimnisse oder sonstige vertrauliche Informationen enthalten, für jedes einzelne Dokument oder Teile davon oder für jede Erklärung oder Teile davon zu begründen;</litera>
+          <litera buchstabe="b)">wenn möglich eine nichtvertrauliche Fassung der Dokumente und Erklärungen vorzuschlagen, in der Geschäftsgeheimnisse oder sonstige vertrauliche Informationen geschwärzt sind;</litera>
+          <litera buchstabe="c)">eine knappe, nichtvertrauliche Beschreibung jeder unkenntlich gemachten Information zu geben.</litera>
+        </absatz>
+        <absatz zahl="(6)">Halten die untersuchten Parteien oder hält jede andere Person die Absätze 4 und 5 nicht ein, so kann die Aufsichtsbehörde, der die Informationen übermittelt wurden, davon ausgehen, dass die betreffenden Dokumente oder Erklärungen keine Geschäftsgeheimnisse oder sonstigen vertraulichen Informationen enthalten.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Die Aufsichtsbehörde, der die Informationen übermittelt werden, stellt fest, ob die Informationen oder einschlägige bestimmte Teile von Dokumenten gemäß Absatz 1 vertraulich sind.</satz>
+          <satz zahl="2">Sie stellt sicher, dass die Schwärzung von Dokumenten auf das zum Schutz der vertraulichen Informationen erforderliche und verhältnismäßige Maß beschränkt wird.</satz>
+          <satz zahl="3">Die Aufsichtsbehörde, der die Informationen übermittelt werden, unterrichtet die anderen Aufsichtsbehörden bei der Weiterleitung über die Vertraulichkeit der Informationen.</satz>
+        </absatz>
+        <absatz zahl="(8)">Informationen, die nach dem für die Aufsichtsbehörde, der die Informationen übermittelt werden, geltenden nationalen Recht als vertraulich gelten und die in Anwendung der Verordnung (EU) 2016/679 ausgetauscht werden, werden von der Aufsichtsbehörde, die sie erhält, weiterhin vertraulich behandelt.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Kooperationsakte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für die Zwecke des Austauschs einschlägiger Informationen zwischen der federführenden Aufsichtsbehörde und den anderen betroffenen Aufsichtsbehörden gemäß Artikel <verweis norm="Art. 9">9</verweis> stellt die federführende Aufsichtsbehörde sicher, dass diese einschlägigen Informationen über eine für jede Beschwerde oder Untersuchung geführte Kooperationsakte zur Verfügung gestellt werden.</satz>
+          <satz zahl="2">Die Kooperationsakte enthält alle gemäß Artikel <verweis norm="Art. 9">9</verweis> ausgetauschten Informationen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kooperationsakte wird in elektronischer Form geführt und ist über ein gemeinsames elektronisches Instrument den Aufsichtsbehörden und — wenn eine Angelegenheit zur Streitbeilegung gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der Verordnung (EU) 2016/679 verwiesen wird bzw. wenn eine Stellungnahme im Dringlichkeitsverfahren oder ein verbindlicher Beschluss im Dringlichkeitsverfahren gemäß Artikel <verweis norm="Art. 66">66</verweis> der genannten Verordnung angefordert wird — dem Ausschuss aus der Ferne zugänglich.</satz>
+          <satz zahl="2">Die Kooperationsakte ist den untersuchten Parteien, Beschwerdeführern oder dritte Personen nicht unmittelbar zugänglich.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Streitbeilegung</titel>
+    </gliederung>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Verweisung zur Streitbeilegung nach Artikel 65 Absatz 1 Buchstabe a der Verordnung (EU) 2016/679</titel>
+      <text>
+        <absatz zahl="(1)">Innerhalb von drei Monaten nach Ablauf der in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 4 der Verordnung (EU) 2016/679 genannten Frist legt die federführende Aufsichtsbehörde entweder einen überarbeiteten Beschlussentwurf nach Artikel <verweis norm="Art. 60">60</verweis> Absatz 5 der genannten Verordnung vor oder sie verweist die Angelegenheit zur Streitbeilegung nach Artikel <verweis norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der genannten Verordnung an den Ausschuss.</absatz>
+        <absatz zahl="(2)">Innerhalb von drei Monaten nach Ablauf der in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> Absatz 5 der Verordnung (EU) 2016/679 genannten Frist legt die federführende Aufsichtsbehörde entweder einen weiteren überarbeiteten Beschlussentwurf nach Artikel <verweis norm="Art. 60">60</verweis> Absatz 5 der genannten Verordnung vor oder sie verweist die Angelegenheit zur Streitbeilegung nach Artikel <verweis norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der genannten Verordnung an den Ausschuss.</absatz>
+        <absatz zahl="(3)">Wenn die federführende Aufsichtsbehörde die Angelegenheit zur Streitbeilegung nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der Verordnung (EU) 2016/679 an den Ausschuss verweist, stellt sie diesem Folgendes zur Verfügung:
+          <litera buchstabe="a)">den Beschlussentwurf oder den überarbeiteten Beschlussentwurf, gegen den maßgebliche und begründete Einsprüche erhoben wurden;</litera>
+          <litera buchstabe="b)">eine Zusammenfassung der maßgeblichen Tatsachen;</litera>
+          <litera buchstabe="c)">die schriftlich dargelegten Standpunkte der untersuchten Parteien nach Artikel <verweis norm="Art. 19">19</verweis> und gegebenenfalls Artikel <verweis norm="Art. 22">22</verweis> der vorliegenden Verordnung, zumindest insoweit, als sich diese Standpunkte auf die dem Ausschuss vorgelegte Angelegenheit beziehen;</litera>
+          <litera buchstabe="d)">die schriftlich dargelegten Standpunkte der Beschwerdeführer nach den Artikeln <verweis norm="Art. 16">16</verweis>, <verweis norm="Art. 17">17</verweis> und <verweis norm="Art. 20">20</verweis> der vorliegenden Verordnung, zumindest insoweit, als sich diese Standpunkte auf die dem Ausschuss vorgelegte Angelegenheit beziehen;</litera>
+          <litera buchstabe="e)">die maßgeblichen und begründeten Einsprüche, denen die federführende Aufsichtsbehörde sich nicht angeschlossen hat, und die Einsprüche, die die federführende Aufsichtsbehörde als nicht maßgeblich oder nicht begründet abgelehnt hat;</litera>
+          <litera buchstabe="f)">die Gründe, aus denen sich die federführende Aufsichtsbehörde maßgeblichen und begründeten Einsprüchen nicht angeschlossen hat oder die Einsprüche als nicht maßgeblich oder nicht begründet abgelehnt hat.</litera>
+        </absatz>
+        <absatz zahl="(4)">Der Ausschuss kann von einer Aufsichtsbehörde weitere Unterlagen in Bezug auf die ihm vorgelegte Angelegenheit anfordern.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der Ausschuss ermittelt innerhalb von vier Wochen nach dem Zurverfügungstellen der in Absatz 3 des vorliegenden Artikels genannten Dokumente und Informationen vorläufig, ob die in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der Verordnung (EU) 2016/679 genannten Einsprüche maßgeblich und begründet sind und ob sie mit Artikel <verweis norm="Art. 23">23</verweis> der vorliegenden Verordnung im Einklang stehen.</satz>
+          <satz zahl="2">Innerhalb derselben Frist registriert der Vorsitzende des Ausschusses die Befassung mit der Angelegenheit, die ihm vorgelegt wurde.</satz>
+          <satz zahl="3">Sobald die Befassung registriert ist, wird die Akte den Mitgliedern des Ausschusses vorgelegt.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 2 der Verordnung (EU) 2016/679 festgelegte Frist für den Erlass des verbindlichen Beschlusses des Ausschusses läuft nicht während der in Absatz 5 dieses Artikels genannten Zeitspanne.</absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Anhörung der untersuchten Partei und des Beschwerdeführers vor Erlass eines Beschlusses nach Artikel 65 Absatz 1 Buchstabe a der Verordnung (EU) 2016/679</titel>
+      <text>
+        <absatz zahl="(1)">Vor Erlass des verbindlichen Beschlusses nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe a der Verordnung (EU) 2016/679 gibt der Ausschuss der untersuchten Partei oder, falls der Beschluss des Ausschusses zur vollständigen oder teilweisen Abweisung oder Ablehnung einer Beschwerde führen könnte, dem Beschwerdeführer Gelegenheit, den eigenen Standpunkt zu allen neuen sachlichen oder rechtlichen Elementen, auf die sich sein Beschluss stützen soll, schriftlich darzulegen, einschließlich der maßgeblichen und begründeten Einsprüche, denen er sich in seinem Beschluss anzuschließen beabsichtigt.</absatz>
+        <absatz zahl="(2)">Erhält die von Untersuchungen betroffene Partei oder gegebenenfalls der Beschwerdeführer gemäß Absatz 1 Gelegenheit, ihren Standpunkt darzulegen, so setzt der Ausschuss ihnen eine angemessene Frist von höchstens zwei Wochen, um ihren Standpunkt darzulegen.</absatz>
+        <absatz zahl="(3)">Die Frist für die Annahme des verbindlichen Beschlusses des Ausschusses gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 2 der Verordnung (EU) 2016/679 wird ausgesetzt, bis die untersuchten Partei bzw. der Beschwerdeführer ihren Standpunkt dargelegt haben oder bis die in Absatz 2 dieses Artikels genannte Frist abläuft, je nachdem, was zuerst eintritt.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Verfahren im Zusammenhang mit einem Beschluss nach Artikel 65 Absatz 1 Buchstabe b der Verordnung (EU) 2016/679</titel>
+      <text>
+        <absatz zahl="(1)">Bei der Befassung des Ausschusses mit einer Angelegenheit nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2016/679 stellt die Aufsichtsbehörde, die die Angelegenheit verweist, dem Ausschuss das Folgende zur Verfügung:
+          <litera buchstabe="a)">eine Zusammenfassung der maßgeblichen Tatsachen, auch in Bezug auf die betreffende Verarbeitung;</litera>
+          <litera buchstabe="b)">die Bewertung dieser maßgeblichen Tatsachen, um festzustellen, ob eine Aufsichtsbehörde die zuständige federführende Aufsichtsbehörde gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 56">56</verweis> Absatz 1 der Verordnung (EU) 2016/679 ist, und insbesondere die Bewertung der Fragen, ob die Verarbeitung als grenzüberschreitende Verarbeitung anzusehen ist und wo sich die Hauptniederlassung des Verantwortlichen oder des Auftragsverarbeiters befindet;</litera>
+          <litera buchstabe="c)">den Standpunkt des Verantwortlichen oder des Auftragsverarbeiters, dessen Hauptniederlassung Gegenstand der Befassung ist;</litera>
+          <litera buchstabe="d)">den jeweiligen Standpunkt anderer von der Befassung betroffener Aufsichtsbehörden;</litera>
+          <litera buchstabe="e)">alle sonstigen Dokumente oder Informationen, die die Aufsichtsbehörde, welche die Angelegenheit verweist, für maßgeblich und erforderlich hält, um eine Lösung in der Angelegenheit herbeizuführen.</litera>
+        </absatz>
+        <absatz zahl="(2)">Der Ausschuss kann von einer Aufsichtsbehörde weitere Unterlagen in Bezug auf die ihm vorgelegte Angelegenheit anfordern.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Innerhalb einer Woche nach Zurverfügungstellung der in Absatz 1 genannten Dokumente und Informationen registriert der Vorsitzende des Ausschusses die Befassung mit der Angelegenheit, die ihm vorgelegt wurde.</satz>
+          <satz zahl="2">Sobald die Befassung registriert ist, wird die Akte den Mitgliedern des Ausschusses vorgelegt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Verfahren im Zusammenhang mit einem Beschluss nach Artikel 65 Absatz 1 Buchstabe c der Verordnung (EU) 2016/679</titel>
+      <text>
+        <absatz zahl="(1)">Wird eine Angelegenheit nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 65">65</verweis> Absatz 1 Buchstabe c der Verordnung (EU) 2016/679 dem Ausschuss verweist, so stellt die Aufsichtsbehörde oder die Kommission dem Ausschuss Folgendes zur Verfügung:
+          <litera buchstabe="a)">eine Zusammenfassung der maßgeblichen Tatsachen;</litera>
+          <litera buchstabe="b)">je nach Fall die Stellungnahme des Ausschusses nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 64">64</verweis> der Verordnung (EU) 2016/679 oder den Beschluss, den die zuständige Aufsichtsbehörde nach der Stellungnahme des Ausschusses nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 64">64</verweis> der Verordnung (EU) 2016/679 erlassen hat;</litera>
+          <litera buchstabe="c)">den Standpunkt der Aufsichtsbehörde, die die Angelegenheit verweist, oder der Kommission zu der Frage, ob eine Aufsichtsbehörde gegebenenfalls verpflichtet war, dem Ausschuss den Beschlussentwurf nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 64">64</verweis> Absatz 1 der Verordnung (EU) 2016/679 zu übermitteln, oder ob eine Aufsichtsbehörde sich der nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 64">64</verweis> der Verordnung (EU) 2016/679 abgegebenen Stellungnahme des Ausschusses nicht angeschlossen hat, einschließlich einer Erklärung darüber, welchen Punkten der Stellungnahme sie sich nicht angeschlossen hat, sowie eines Verweises auf den entsprechenden Teil des erlassenen Beschlusses.</litera>
+        </absatz>
+        <absatz zahl="(2)">Der Ausschuss fordert folgende Dokumente an:
+          <litera buchstabe="a)">den Standpunkt der Aufsichtsbehörde, die mutmaßlich die Verpflichtung zur Verweisung eines Beschlussentwurfs an den Ausschuss nicht erfüllt hat oder sich einer Stellungnahme des Ausschusses mutmaßlich nicht angeschlossen hat;</litera>
+          <litera buchstabe="b)">alle sonstigen Dokumente oder Informationen, die diese Aufsichtsbehörde für maßgeblich und erforderlich hält, um eine Lösung in der Angelegenheit herbeizuführen.</litera>
+        </absatz>
+        <absatz zahl="(3)">Der Ausschuss kann von einer Aufsichtsbehörde weitere Unterlagen in Bezug auf die ihm vorgelegte Angelegenheit anfordern.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Innerhalb einer Woche nach Zurverfügungstellung der in Absatz 2 genannten Dokumente und Informationen registriert der Vorsitzende des Ausschusses die Befassung mit der Angelegenheit, die ihm vorgelegt wurde.</satz>
+          <satz zahl="2">Sobald die Befassung registriert ist, wird die Akte den Mitgliedern des Ausschusses vorgelegt.</satz>
+        </absatz>
+        <absatz zahl="(5)">Erklärt eine Aufsichtsbehörde, dass sie ihren Standpunkt zu der Angelegenheit, mit der sie befasst wurde, darzulegen beabsichtigt, so legt sie diesen innerhalb von zwei Wochen nach der in Absatz 1 genannten Befassung vor.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Dringlichkeitsverfahren</titel>
+    </gliederung>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Stellungnahme im Dringlichkeitsverfahren nach Artikel 66 Absatz 2 der Verordnung (EU) 2016/679</titel>
+      <text>
+        <absatz zahl="(1)">Ein Ersuchen um eine Stellungnahme des Ausschusses im Dringlichkeitsverfahren nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 2 der Verordnung (EU) 2016/679 muss spätestens vier Wochen vor Ablauf der nach Artikel <verweis norm="Art. 66">66</verweis> Absatz 1 der genannten Verordnung erlassenen einstweiligen Maßnahmen gestellt werden und das Folgende enthalten:
+          <litera buchstabe="a)">eine Zusammenfassung der maßgeblichen Tatsachen, einschließlich der Vorwürfe eines Verstoßes gegen die Verordnung (EU) 2016/679;</litera>
+          <litera buchstabe="b)">die einstweilige Maßnahme, die im Hoheitsgebiet des Mitgliedstaats der um Stellungnahme im Dringlichkeitsverfahren ersuchenden Aufsichtsbehörde erlassen wurde, ihre Dauer und die Gründe für ihren Erlass, einschließlich der Begründung des dringenden Handlungsbedarfs zum Schutz der Rechte und Freiheiten von betroffenen Personen;</litera>
+          <litera buchstabe="c)">eine Begründung für die dringende Notwendigkeit, endgültige Maßnahmen zu erlassen, einschließlich einer Erläuterung der außergewöhnlichen Umstände, die den Erlass dieser endgültigen Maßnahmen erforderlich machen.</litera>
+        </absatz>
+        <absatz zahl="(2)">Der Ausschuss kann von einer Aufsichtsbehörde weitere Unterlagen in Bezug auf die ihm für eine Stellungnahme im Dringlichkeitsverfahren vorgelegte Angelegenheit anfordern.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Innerhalb einer Woche nach Zurverfügungstellung der in Absatz 1 genannten Dokumente und Informationen registriert der Vorsitzende des Ausschusses die Befassung mit der Angelegenheit, die ihm vorgelegt wurde.</satz>
+          <satz zahl="2">Sobald die Befassung registriert ist, wird die Akte den Mitgliedern des Ausschusses vorgelegt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <titel>Verbindlicher Beschluss im Dringlichkeitsverfahren nach Artikel 66 Absatz 2 der Verordnung (EU) 2016/679</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Ersuchen um einen verbindlichen Beschluss des Ausschusses im Dringlichkeitsverfahren nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 2 der Verordnung (EU) 2016/679 muss spätestens vier Wochen vor Ablauf der nach Artikel <verweis norm="Art. 61">61</verweis> Absatz 8, Artikel <verweis norm="Art. 62">62</verweis> Absatz 7 oder Artikel <verweis norm="Art. 66">66</verweis> Absatz 1 der genannten Verordnung erlassenen einstweiligen Maßnahmen gestellt werden.</satz>
+          <satz zahl="2">Dieses Ersuchen enthält das Folgende:
+            <litera buchstabe="a)">eine Zusammenfassung der maßgeblichen Tatsachen, einschließlich der Vorwürfe eines Verstoßes gegen die Verordnung (EU) 2016/679;</litera>
+            <litera buchstabe="b)">die im Hoheitsgebiet des Mitgliedstaats der Aufsichtsbehörde, die den verbindlichen Beschluss im Dringlichkeitsverfahren beantragt, erlassene vorläufige Maßnahme, ihre Dauer und die Gründe für ihre Annahme, einschließlich einer Begründung des dringenden Handlungsbedarfs zum Schutz der Rechte und Freiheiten von betroffenen Personen;</litera>
+            <litera buchstabe="c)">Informationen über alle Untersuchungsmaßnahmen, die im Hoheitsgebiet des Mitgliedstaats der Aufsichtsbehörde, die den verbindlichen Beschluss im Dringlichkeitsverfahren beantragt, ergriffen wurden, und Antworten der untersuchten Parteien oder sonstige Informationen, die sich im Besitz dieser ersuchenden Aufsichtsbehörde befinden;</litera>
+            <litera buchstabe="d)">eine Begründung für die dringende Notwendigkeit, endgültige Maßnahmen zu erlassen, unter Berücksichtigung der außergewöhnlichen Umstände, die den Erlass der endgültigen Maßnahmen erforderlich machen, oder einen Nachweis darüber, dass eine Aufsichtsbehörde gegen Artikel <verweis norm="Art. 61">61</verweis> Absatz 5 oder Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 62">62</verweis> Absatz 2 der Verordnung (EU) 2016/679 verstoßen hat;</litera>
+            <litera buchstabe="e)">den Standpunkt der federführenden Aufsichtsbehörde, wenn es sich bei der ersuchenden Aufsichtsbehörde nicht um die federführende Aufsichtsbehörde handelt;</litera>
+            <litera buchstabe="f)">gegebenenfalls den jeweiligen Standpunkt der örtlichen Niederlassung der untersuchten Parteien, an die sich die einstweiligen Maßnahmen nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 1 der Verordnung (EU) 2016/679 gerichtet haben.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Der Ausschuss kann von einer Aufsichtsbehörde weitere Unterlagen in Bezug auf die ihm vorgelegte Angelegenheit anfordern.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Innerhalb einer Woche nach Erhalt der in Absatz 1 genannten Dokumente und Informationen registriert der Vorsitzende des Ausschusses die Befassung mit der Angelegenheit, die ihm vorgelegt wurde.</satz>
+          <satz zahl="2">Sobald die Befassung registriert ist, wird die Akte den Mitgliedern des Ausschusses vorgelegt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Erlässt der Ausschuss einen verbindlichen Beschluss im Dringlichkeitsverfahren, in dem festgelegt wird, dass endgültige Maßnahmen zu erlassen sind, so erlässt die Aufsichtsbehörde, an die der Beschluss gerichtet ist, diese Maßnahmen vor Ablauf der nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 1 der Verordnung (EU) 2016/679 erlassenen einstweiligen Maßnahmen.</absatz>
+        <absatz zahl="(5)">Geht aus dem in einem Dringlichkeitsverfahren gefassten verbindlichen Beschluss hervor, dass endgültige Maßnahmen nicht dringend erlassen werden müssen, so wenden die federführende Aufsichtsbehörde und die anderen betroffenen Aufsichtsbehörden das Verfahren nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 60">60</verweis> der Verordnung (EU) 2016/679 an.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <titel>Stellungnahme im Dringlichkeitsverfahren oder verbindlicher Beschluss im Dringlichkeitsverfahren nach Artikel 66 Absatz 3 der Verordnung (EU) 2016/679</titel>
+      <text>
+        <absatz zahl="(1)">Ein Ersuchen um eine Stellungnahme des Ausschusses im Dringlichkeitsverfahren oder um einen verbindlichen Beschluss des Ausschusses im Dringlichkeitsverfahren nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 3 der Verordnung (EU) 2016/679 enthält das Folgende:
+          <litera buchstabe="a)">eine Zusammenfassung der maßgeblichen Tatsachen;</litera>
+          <litera buchstabe="b)">eine Begründung der dringenden Notwendigkeit, geeignete Maßnahmen zum Schutz der Rechte und Freiheiten von betroffenen Personen zu ergreifen, unter Berücksichtigung der außergewöhnlichen Umstände, die den Erlass solcher Maßnahmen erforderlich machen, insbesondere etwaiger Elemente, die die zuständige Aufsichtsbehörde zum Schutz der Rechte und Freiheiten von betroffenen Personen hätte berücksichtigen müssen;</litera>
+          <litera buchstabe="c)">sofern relevant und verfügbar, Informationen über von der ersuchenden Aufsichtsbehörde im Hoheitsgebiet des Mitgliedstaats der Aufsichtsbehörde, die um eine Stellungnahme im Dringlichkeitsverfahren oder um einen verbindlichen Beschluss im Dringlichkeitsverfahren ersucht hat, ergriffene Untersuchungsmaßnahmen und Antworten der untersuchten Parteien oder sonstige Informationen, die sich im Besitz dieser ersuchenden Aufsichtsbehörde befinden;</litera>
+          <litera buchstabe="d)">den Standpunkt der zuständigen Aufsichtsbehörde nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 66">66</verweis> Absatz 3 der Verordnung (EU) 2016/679.</litera>
+        </absatz>
+        <absatz zahl="(2)">Der Ausschuss kann von einer Aufsichtsbehörde weitere Unterlagen in Bezug auf die ihm vorgelegte Angelegenheit anfordern.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Innerhalb einer Woche nach Zurverfügungstellung der in Absatz 1 genannten Dokumente und Informationen registriert der Vorsitzende des Ausschusses die Befassung mit der Angelegenheit, die ihm vorgelegt wurde.</satz>
+          <satz zahl="2">Sobald die Befassung registriert ist, wird die Akte den Mitgliedern des Ausschusses vorgelegt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>KAPITEL VII</bezeichnung>
+      <titel>Allgemeine Bestimmungen und Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="34">
+      <bezeichnung>Artikel 34</bezeichnung>
+      <titel>Durchsetzungsstatistiken über Fälle, die eine grenzüberschreitende Verarbeitung betreffen</titel>
+      <text>
+        <absatz zahl="(1)">Im Rahmen des nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 71">71</verweis> der Verordnung (EU) 2016/679 zu erstellenden Jahresberichts stellt der Ausschuss Statistiken über die Durchsetzung der Verordnung (EU) 2016/679 in Fällen, die in den Anwendungsbereich der vorliegenden Verordnung fallen, zur Verfügung, insbesondere über
+          <litera buchstabe="a)">die Anzahl der aufgrund einer Beschwerde oder von Amts wegen eingeleiteten Fälle;</litera>
+          <litera buchstabe="b)">die Anzahl der aufgrund einer Beschwerde oder von Amts wegen eingeleiteten Fälle, die abgeschlossen wurden;</litera>
+          <litera buchstabe="c)">die Anzahl der von betroffenen Aufsichtsbehörden nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 61">61</verweis> Absatz 1 der Verordnung (EU) 2016/679 beantragten Untersuchungen;</litera>
+          <litera buchstabe="d)">die Anzahl der eingereichten Beschwerden;</litera>
+          <litera buchstabe="e)">die Anzahl der Beschwerden, die vollständig oder teilweise abgewiesen oder abgelehnt wurden;</litera>
+          <litera buchstabe="f)">die durchschnittliche Dauer der abgeschlossenen Fälle, die aufgrund einer Beschwerde oder von Amts wegen eingeleitet wurden;</litera>
+          <litera buchstabe="g)">die Anzahl und Höhe der nach Artikel <verweis norm="Art. 83">83</verweis> und Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 84">84</verweis> der Verordnung (EU) 2016/679 verhängten Geldbußen.</litera>
+        </absatz>
+        <absatz zahl="(2)">Stehen die in Absatz 1 genannten Statistiken dem Ausschuss nicht unmittelbar zur Verfügung, so stellen die Aufsichtsbehörden sie dem Ausschuss auf Anfrage zeitnah bereit.</absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>Artikel 35</bezeichnung>
+      <titel>Bericht der Kommission</titel>
+      <text>Die Kommission erstattet im Rahmen ihres Berichts über die Bewertung und Überprüfung der Verordnung (EU) 2016/679 gemäß Artikel <verweis norm="Art. 97">97</verweis> der genannten Verordnung auch über die Anwendung und Wirkungsweise der vorliegenden Verordnung Bericht.</text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>Artikel 36</bezeichnung>
+      <titel>Übergangsbestimmungen</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Kapitel III und IV gelten für Untersuchungen, die von Amts wegen nach 2. April 2027 eingeleitet werden, sowie für Untersuchungen, die aufgrund einer Beschwerde eingeleitet werden, wenn die Beschwerde nach 2. April 2027 eingereicht wird.</unterabsatz>
+        <unterabsatz zahl="[2]">Die Kapitel V und VI der vorliegenden Verordnung gelten für alle Fälle, in denen an das Streitbeilegungsverfahren nach Artikel <verweis norm="Art. 65">65</verweis> und das Dringlichkeitsverfahren nach Artikel <verweis norm="Art. 66">66</verweis> Absätze 2 und 3 der Verordnung (EU) 2016/679 nach 2. April 2027 verwiesen wird.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>Artikel 37</bezeichnung>
+      <titel>Inkrafttreten und Anwendung</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</absatz>
+        <absatz zahl="(2)">Diese Verordnung gilt ab dem 2. April 2027.</absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

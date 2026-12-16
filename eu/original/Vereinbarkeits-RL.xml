@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie (EU) 2019/1158 des Europäischen Parlaments und des Rates vom 20. Juni 2019 zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU des Rates</langtitel>
+    <kurztitel>Vereinbarkeits-RL</kurztitel>
+    <fundstelle>ABl. L 188 vom 12.7.2019, S. 79</fundstelle>
+    <ausfertigung>2019-06-20</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L1158"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:51:05Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>Gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 153">153</verweis> Absatz 1 Buchstabe i des Vertrags über die Arbeitsweise der Europäischen Union (AEUV) unterstützt und ergänzt die Union die Tätigkeit der Mitgliedstaaten auf dem Gebiet der Chancengleichheit von Männern und Frauen auf dem Arbeitsmarkt und der Gleichbehandlung am Arbeitsplatz.</text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>
+        <satz zahl="1">Die Gleichstellung von Männern und Frauen ist ein Grundprinzip der Union.</satz>
+        <satz zahl="2">Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 3">3</verweis> Absatz 3 Unterabsatz 2 des Vertrags über die Europäische Union (EUV) legt fest, dass die Union die Gleichstellung von Frauen und Männern fördert.</satz>
+        <satz zahl="3">Artikel <verweis gesetz="GRCh" normgeber="eu" norm="Art. 23">23</verweis> der Charta der Grundrechte der Europäischen Union (im Folgenden „Charta“) legt fest, dass die Gleichheit von Männern und Frauen in allen Bereichen, einschließlich der Beschäftigung, der Arbeit und des Arbeitsentgelts, sicherzustellen ist.</satz>
+      </text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>Artikel <verweis norm="Art. 33">33</verweis> der Charta sieht das Recht auf Schutz vor Entlassung aus einem mit der Mutterschaft zusammenhängenden Grund sowie den Anspruch auf einen bezahlten Mutterschaftsurlaub und auf einen Elternurlaub nach der Geburt oder Adoption eines Kindes vor, um Familien- und Berufsleben miteinander in Einklang bringen zu können.</text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>
+        <satz zahl="1">Die Union hat das Übereinkommen der Vereinten Nationen von 2006 über die Rechte von Menschen mit Behinderungen ratifiziert.</satz>
+        <satz zahl="2">Das Übereinkommen ist somit integraler Bestandteil der Rechtsordnung der Union, und die Rechtsakte der Union sind möglichst so auszulegen, dass sie mit dem Übereinkommen in Einklang stehen.</satz>
+        <satz zahl="3">Insbesondere in Artikel <verweis norm="Art. 7">7</verweis> Absatz 1 des Übereinkommens ist festgelegt, dass die Vertragsparteien alle erforderlichen Maßnahmen treffen, um zu gewährleisten, dass Kinder mit Behinderungen gleichberechtigt mit anderen Kindern alle Menschenrechte und Grundfreiheiten genießen können.</satz>
+      </text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten haben das Übereinkommen der Vereinten Nationen von 1989 über die Rechte des Kindes ratifiziert.</satz>
+        <satz zahl="2">In Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 des Übereinkommens ist festgelegt, dass beide Elternteile gemeinsam für die Erziehung und Entwicklung des Kindes verantwortlich sind und das Wohl des Kindes ihr Grundanliegen sein sollte.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>
+        <satz zahl="1">Die Politik im Bereich der Vereinbarkeit von Beruf und Privatleben sollte zur Förderung der Geschlechtergleichstellung beitragen, indem sie die Erwerbstätigkeit von Frauen und die gerechte Aufteilung von Betreuungs- und Pflegeaufgaben zwischen Männern und Frauen unterstützt und indem sie die Einkommens- und Entgeltschere zwischen den Geschlechtern schließt.</satz>
+        <satz zahl="2">Eine solche Politik sollte auch demografische Veränderungen berücksichtigen, darunter die Auswirkungen der Bevölkerungsalterung.</satz>
+      </text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>In Anbetracht der mit dem demografischen Wandel verbundenen Herausforderungen und des damit einhergehenden Drucks auf die öffentlichen Ausgaben in manchen Mitgliedstaaten ist davon auszugehen, dass der Bedarf an informeller Betreuung zunehmen wird.</text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>Auf Unionsebene gibt es mehrere Richtlinien zu Geschlechtergleichstellung und Arbeitsbedingungen, in denen bestimmte für die Vereinbarkeit von Beruf und Privatleben maßgebliche Aspekte bereits behandelt werden, insbesondere die Richtlinien 2006/54/EG und 2010/41/EU des Europäischen Parlaments und des Rates und die Richtlinien 92/85/EWG, 97/81/EG und 2010/18/EU des Rates.</text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>Die Grundsätze der Gleichstellung der Geschlechter und der Vereinbarkeit von Berufs- und Privatleben werden in den Grundsätzen 2 und 9 der europäischen Säule sozialer Rechte bekräftigt, die am 17. November 2017 vom Europäischen Parlament, vom Rat und von der Kommission proklamiert wurde.</text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">Die Vereinbarkeit von Beruf und Privatleben stellt jedoch – insbesondere aufgrund der zunehmenden Verbreitung verlängerter Arbeitszeiten und wechselnder Arbeitspläne– für viele Arbeitnehmer und Eltern mit Betreuungs- bzw. Pflegeaufgaben eine große Herausforderung dar, was negative Auswirkungen auf die Beschäftigungsquote von Frauen hat.</satz>
+        <satz zahl="2">Frauen sind vor allem auch deshalb am Arbeitsmarkt unterrepräsentiert, weil sich berufliche und familiäre Pflichten nur schwer vereinbaren lassen.</satz>
+        <satz zahl="3">Frauen mit Kindern sind häufig in geringerem Stundenausmaß bezahlt beschäftigt und wenden mehr Zeit für unbezahlte Betreuungs- und Pflegeaufgaben auf.</satz>
+        <satz zahl="4">Auch die Erkrankung oder Pflegebedürftigkeit von Angehörigen wirkt sich nachweislich negativ auf die Erwerbstätigkeit von Frauen aus und führt sogar dazu, dass manche Frauen ganz aus dem Arbeitsmarkt ausscheiden.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>
+        <satz zahl="1">Der derzeitige Rechtsrahmen der Union bietet Männern nur wenige Anreize, um einen gleichwertigen Anteil an den Betreuungs- und Pflegeaufgaben zu übernehmen.</satz>
+        <satz zahl="2">In vielen Mitgliedstaaten gibt es keinen bezahlten Vaterschafts- und Elternurlaub, weshalb nur wenige Väter einen Urlaub in Anspruch nehmen.</satz>
+        <satz zahl="3">Die Politik zur Förderung der Vereinbarkeit von Beruf und Privatleben für Frauen bzw. Männer ist so unausgewogen gestaltet, dass sie die Geschlechterstereotype und -unterschiede sowohl im Beruf als auch im Bereich von Betreuung und Pflege noch verstärkt.</satz>
+        <satz zahl="4">Mit Gleichbehandlungsmaßnahmen sollte unter anderem das Problem der Stereotype bei der Beschäftigung und den Rollen sowohl von Männern als auch von Frauen angegangen werden, und die Sozialpartner sind dazu angehalten, ihrer Schlüsselrolle gerecht zu werden, indem sie sowohl Arbeitnehmer als auch Arbeitgeber informieren und sie für die Bekämpfung von Diskriminierung sensibilisieren.</satz>
+        <satz zahl="5">Wenn Väter Maßnahmen zur Vereinbarkeit von Beruf und Privatleben in Anspruch nehmen, wie z. B. Urlaub oder flexible Arbeitsregelungen, wirkt sich dies außerdem nachweislich positiv in der Form aus, dass Frauen relativ betrachtet weniger unbezahlte Familienarbeit leisten und ihnen mehr Zeit für eine bezahlte Beschäftigung bleibt.</satz>
+      </text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>
+        <satz zahl="1">Bei der Umsetzung dieser Richtlinie sollten die Mitgliedstaaten berücksichtigen, dass die ausgewogene Inanspruchnahme von Urlaub aus familiären Gründen durch Männer und Frauen auch von anderen geeigneten Maßnahmen abhängt, wie z. B. der Bereitstellung zugänglicher und erschwinglicher Kinderbetreuung und Langzeitpflege, die unabdingbar dafür ist, dass Eltern und pflegende Angehörige eine Beschäftigung aufnehmen oder sie weiterführen bzw. erneut eine Beschäftigung aufnehmen können.</satz>
+        <satz zahl="2">Die Beseitigung wirtschaftlicher Negativanreize kann zudem Zweitverdiener, bei denen es sich zumeist um Frauen handelt, ermutigen, sich uneingeschränkt in den Arbeitsmarkt einzubringen.</satz>
+      </text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>Um die Auswirkungen dieser Richtlinie bewerten zu können, sollten die Kommission und die Mitgliedstaaten bei der Erstellung vergleichbarer und nach Geschlecht aufgeschlüsselter Statistiken auch künftig zusammenarbeiten.</text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>
+        <satz zahl="1">Die Kommission hat die Sozialpartner in einer zweistufigen Konsultation gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 154">154</verweis> AEUV zu den Herausforderungen im Bereich der Vereinbarkeit von Beruf und Privatleben befragt.</satz>
+        <satz zahl="2">Die Sozialpartner konnten sich nicht darauf einigen, über diese Fragen – einschließlich Elternurlaub – in Verhandlungen einzutreten.</satz>
+        <satz zahl="3">Es ist jedoch wichtig, in diesem Bereich aktiv zu werden und den derzeitigen Rechtsrahmen unter Berücksichtigung der Ergebnisse dieser Konsultationen sowie der öffentlichen Konsultation, mit der die Meinung von Interessenträgern sowie Bürgerinnen und Bürgern eingeholt wurde, zu modernisieren und anzupassen.</satz>
+      </text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Die Richtlinie 2010/18/EU regelt den Elternurlaub, indem sie eine von den Sozialpartnern geschlossene Rahmenvereinbarung umsetzt.</satz>
+        <satz zahl="2">Die vorliegende Richtlinie baut auf den Bestimmungen der Richtlinie 2010/18/EU auf und ergänzt diese, indem bestehende Rechte gestärkt und neue eingeführt werden.</satz>
+        <satz zahl="3">Die Richtlinie 2010/18/EU sollte aufgehoben und durch die vorliegende Richtlinie ersetzt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>
+        <satz zahl="1">Mit dieser Richtlinie werden Mindestvorschriften für Vaterschafts- und Elternurlaub und Urlaub für pflegende Angehörige sowie für flexible Arbeitsregelungen für Arbeitnehmer, die Eltern oder pflegende Angehörige sind, festgelegt.</satz>
+        <satz zahl="2">Diese Richtlinie sollte zu den im Vertrag formulierten Zielen zur Geschlechtergleichstellung im Hinblick auf Arbeitsmarktchancen, zur Gleichbehandlung am Arbeitsplatz und zur Förderung eines hohen Beschäftigungsniveaus in der Union beitragen, indem es diesen Eltern und pflegenden Angehörigen leichter gemacht wird, Beruf und Familienleben zu vereinbaren.</satz>
+      </text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie gilt für alle Arbeitnehmer mit Arbeitsverträgen oder anderen Formen von Beschäftigungsverhältnissen, einschließlich – wie zuvor von der Richtlinie 2010/18/EU geregelt – Verträgen im Zusammenhang mit der Beschäftigung oder mit Beschäftigungsverhältnissen von Personen, die in Teilzeit oder befristet beschäftigt sind oder mit einem Leiharbeitsunternehmen einen Arbeitsvertrag geschlossen haben oder ein Beschäftigungsverhältnis eingegangen sind.</satz>
+        <satz zahl="2">Unter Berücksichtigung der Rechtsprechung des Gerichtshofs der Europäischen Union (Gerichtshof) zu den Kriterien für die Festlegung des Arbeitnehmerbegriffs, ist es Sache der Mitgliedstaaten, die Begriffe „Arbeitsvertrag“ und „Beschäftigungsverhältnis“ zu definieren.</satz>
+      </text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>Die Mitgliedstaaten sind dafür zuständig, Ehe- und Familienstand zu definieren und festzulegen, welche Personen als Elternteil, Mutter und Vater gelten sollen.</text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>
+        <satz zahl="1">Um eine gleichmäßigere Aufteilung von Betreuungs- und Pflegeaufgaben zwischen Frauen und Männern zu fördern und den frühzeitigen Aufbau einer engen Bindung zwischen Vätern und Kindern zu ermöglichen, sollte das Recht auf Vaterschaftsurlaub für Väter – oder, sofern nach nationalem Recht anerkannt, für gleichgestellte zweite Elternteile – eingeführt werden.</satz>
+        <satz zahl="2">Dieser Vaterschaftsurlaub sollte um den Zeitpunkt der Geburt des Kindes herum genommen werden und eindeutig mit der Geburt – zum Zweck der Erbringung von Betreuungs- und Pflegeleistungen – zusammenhängen.</satz>
+        <satz zahl="3">Die Mitgliedstaaten können auch bei einer Totgeburt Vaterschaftsurlaub gewähren.</satz>
+        <satz zahl="4">Es fällt in die Zuständigkeit der Mitgliedstaaten zu entscheiden, ob der Vaterschaftsurlaub teilweise auch vor der Geburt des Kindes oder ausschließlich danach genommen werden kann, innerhalb welchen Zeitrahmens er genommen werden kann und ob und unter welchen Bedingungen Vaterschaftsurlaub als Teilzeit, in abwechselnden Zeiträumen, beispielsweise für mehrere aufeinander folgende Tage oder als durch Arbeitsblöcke unterbrochenen Urlaub, oder auf andere flexible Art und Weise genommen werden kann.</satz>
+        <satz zahl="5">Die Mitgliedstaaten können festlegen, ob Vaterschaftsurlaub in Arbeitstagen, Arbeitswochen oder anderen Zeiteinheiten bemessen wird, wobei zehn Arbeitstage zwei Kalenderwochen entsprechen.</satz>
+        <satz zahl="6">Der Anspruch auf Vaterschaftsurlaub sollte unabhängig von dem gemäß dem nationalen Recht definierten Ehe- oder Familienstandgewährt werden, um Unterschiede zwischen den Mitgliedstaaten zu berücksichtigen.</satz>
+      </text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>
+        <satz zahl="1">Da die meisten Väter ihr Recht auf Elternurlaub nicht in Anspruch nehmen oder einen beträchtlichen Teil ihres Urlaubsanspruchs auf Mütterübertragen, dehnt diese Richtlinie den Mindestzeitraum des Elternurlaubs, der nicht von einem Elternteil auf den anderen übertragen werden kann, von einem auf zwei Monate aus, um Väter zur Inanspruchnahme von Elternurlaub zu ermutigen, behält jedoch den Anspruch jedes Elternteils auf mindestens vier Monate Elternurlaub bei, wie in der Richtlinie 2010/18/EU festgelegt.</satz>
+        <satz zahl="2">Mit dieser Regelung, wonach mindestens zwei Monate Elternurlaub ausschließlich jedem einzelnen Elternteil zustehen und nicht auf den anderen Elternteil übertragen werden können, sollen Väter dazu angeregt werden, ihr Recht auf einen solchen Urlaub in Anspruch zu nehmen.</satz>
+        <satz zahl="3">Sie fördert und erleichtert zudem die Wiedereingliederung von Müttern in den Arbeitsmarkt im Anschluss an den Mutterschafts- und Elternurlaub.</satz>
+      </text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>
+        <satz zahl="1">Durch diese Richtlinie wird Arbeitnehmern, die Eltern sind, ein Mindestelternurlaub von vier Monaten gewährt.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sind dazu angehalten, das Recht auf Elternurlaub allen Arbeitnehmern zu gewähren, die elterliche Verantwortung wahrnehmen.</satz>
+      </text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten die Frist, innerhalb der Arbeitnehmer dem Arbeitgeber melden müssen, dass sie Elternurlaub beantragen, selbst festlegen und entscheiden können, ob der Anspruch auf Elternurlaub an eine bestimmte Betriebszugehörigkeitsdauer gebunden sein soll.</satz>
+        <satz zahl="2">Angesichts der zunehmenden Vielfalt an Vertragsformen sollte bei aufeinanderfolgenden befristeten Verträgen, die mit demselben Arbeitgeber abgeschlossen wurden, bei der Berechnung dieser Betriebszugehörigkeitsdauer die Gesamtlaufzeit dieser Verträge berücksichtigt werden.</satz>
+        <satz zahl="3">Um die Bedürfnisse der Arbeitnehmer und jene der Arbeitgeber ausgewogen zu berücksichtigen, sollten die Mitgliedstaaten auch entscheiden können, ob es dem Arbeitgeber unter bestimmten Bedingungen erlaubt sein soll, die Gewährung eines Elternurlaubs aufzuschieben, sofern das Erfordernis besteht, dass der Arbeitgeber eine solche Verschiebung schriftlich begründen sollte.</satz>
+      </text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>
+        <satz zahl="1">Flexible Lösungen erhöhen die Wahrscheinlichkeit, dass beide Elternteile – insbesondere Väter – einen solchen Urlaubsanspruch wahrnehmen, weshalb Arbeitnehmer die Möglichkeit haben sollten, Elternurlaub auf Vollzeit- oder Teilzeitbasis, in zwischen Erwerbszeiten und Urlaub abwechselnden, beispielsweise wochenweisen Zeiträumen welchen Bedingungen Vaterschaftsurlaub als Teilzeit, in abwechselnden Zeiträumen, beispielsweise für mehrere aufeinander folgende Tage oder als durch Arbeitsblöcke unterbrochenen Urlaub, oder in anderer flexibler Art und Weise zu beantragen.</satz>
+        <satz zahl="2">Der Arbeitgeber sollte einen solchen Antrag auf Elternurlaub, der nicht in Vollzeit, sondern in einer anderen Art und Weise genommen wird, akzeptieren oder ablehnen können.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sollten prüfen, ob die für Elternurlaub geltenden Zugangsbedingungen und Modalitäten an die spezifischen Bedürfnisse von besonders benachteiligten Eltern angepasst werden sollten.</satz>
+      </text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Der Zeitraum, innerhalb dessen Arbeitnehmer Anspruch auf Elternurlaub haben, sollte an das Alter des Kindes geknüpft sein.</satz>
+        <satz zahl="2">Dieses Alter sollte so festgelegt werden, dass beide Elternteile ihren Anspruch auf Elternurlaub gemäß dieser Richtlinie tatsächlich in vollem Umfang geltend machen können.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>
+        <satz zahl="1">Um nach dem Elternurlaub den Wiedereinstieg ins Berufsleben zu erleichtern, wird Arbeitnehmern und Arbeitgebern empfohlen, während des Elternurlaubs freiwillig in Kontakt zu bleiben und sich über geeignete Maßnahmen abzustimmen, damit der Wiedereinstieg ins Berufsleben erleichtert wird.</satz>
+        <satz zahl="2">Dieser Kontakt und diese Maßnahmen werden von den Betroffenen unter Berücksichtigung des nationalen Rechts, von Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten beschlossen.</satz>
+        <satz zahl="3">Die Arbeitnehmer sollten über Beförderungsverfahren und freie Stellen im Unternehmen informiert werden und in der Lage sein, sich an solchen Verfahren zu beteiligen und sich auf solche freien Stellen zu bewerben.</satz>
+      </text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>
+        <satz zahl="1">Aus Studien geht hervor, dass in den Mitgliedstaaten, in denen ein großer Teil des Elternurlaubs Vätern gewährt wird und die Arbeitnehmer während des Urlaubs eine relativ hohe Bezahlung oder Vergütung als Lohnersatzleistung erhalten, mehr Väter Elternurlaub in Anspruch nehmen und positive Auswirkungen auf die Beschäftigungsquote von Müttern spürbar sind.</satz>
+        <satz zahl="2">Es ist daher angemessen, zu ermöglichen, diese Regelungen, sofern sie bestimmten Mindestvoraussetzungen entsprechen, weiterzuführen, anstatt die in dieser Richtlinie vorgesehene Bezahlung oder Vergütung für Vaterschaftsurlaub auszubezahlen.</satz>
+      </text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>
+        <satz zahl="1">Um Männern und Frauen, die Pflege- oder Betreuungsaufgaben wahrnehmen, mehr Möglichkeiten zu bieten, berufstätig zu bleiben, sollte jeder Arbeitnehmer Anspruch auf fünf Arbeitstage Urlaub für pflegende Angehörige pro Jahr haben.</satz>
+        <satz zahl="2">Die Mitgliedstaaten dürfen festlegen, dass dieser Urlaub pro Fall in Zeiträumen von einem oder mehreren Arbeitstagen genommen werden kann.</satz>
+        <satz zahl="3">Um den unterschiedlichen nationalen Regelungen gerecht zu werden, sollten die Mitgliedstaaten den Urlaub für pflegende Angehörige anhand eines Bezugszeitraums, der nicht ein Jahr beträgt, für die jeweilige pflege- oder unterstützungsbedürftige Person oder pro Fall berechnen können.</satz>
+        <satz zahl="4">Aufgrund der Bevölkerungsalterung und der damit einhergehenden Häufung von altersbedingten Beeinträchtigungen ist von einem steigenden Pflege- und Betreuungsbedarf auszugehen.</satz>
+        <satz zahl="5">Dieser steigende Pflege- und Betreuungsbedarf sollte von den Mitgliedstaaten bei der Konzipierung ihrer Politik im Bereich der Pflege und der Betreuung – auch im Hinblick auf Urlaub für pflegende Angehörige – berücksichtigt werden.</satz>
+        <satz zahl="6">Die Mitgliedstaaten sind dazu angehalten, den Anspruch auf Urlaub für pflegende Angehörige auch bei anderen Angehörigen wie etwa Großeltern und Geschwistern zu gewähren.</satz>
+        <satz zahl="7">Die Mitgliedstaaten können eine vorherige ärztliche Bescheinigung der erheblichen Pflegebedürftigkeit oder Unterstützung aus einem schwerwiegenden medizinischen Grund verlangen.</satz>
+      </text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>Neben dem in dieser Richtlinie vorgesehenen Anspruch auf Urlaub für pflegende Angehörige sollten alle Arbeitnehmer im Falle höherer Gewalt aus dringenden und unerwarteten familiären Gründen weiterhin – wie derzeit in der Richtlinie 2010/18/EU festgelegt – Anspruch auf Arbeitsfreistellung unter den von den Mitgliedstaaten festgelegten Bedingungen haben, ohne dass sie die Arbeitnehmerrechte verlieren, die sie bereits erworben haben oder im Begriff sind zu erwerben.</text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>Um die Inanspruchnahme der in dieser Richtlinie festgelegten Urlaubszeiten für Arbeitnehmer, die Eltern sind, insbesondere für Männer, noch attraktiver zu machen, sollten die Betroffenen während des Urlaubs Anspruch auf eine angemessene Vergütung haben.</text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten deshalb für den Mindestzeitraum des Vaterschaftsurlaubs eine Höhe für die Bezahlung oder Vergütung festsetzen, die mindestens der Höhe des Krankengelds in dem jeweiligen Mitgliedstaat entspricht.</satz>
+        <satz zahl="2">Da mit der Gewährung des Rechts auf Vaterschafts- und Mutterschaftsurlaub dieselben Ziele – der Aufbau einer engen Bindung zwischen Elternteil und Kind – verfolgt werden, sind die Mitgliedstaaten dazu angehalten, während des Vaterschaftsurlaubs eine Bezahlung oder Vergütung in derselben Höhe wie die auf nationaler Ebene gewährte Bezahlung oder Vergütung während des Mutterschaftsurlaubs zu gewähren.</satz>
+      </text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten die Bezahlung oder Vergütung während des nicht übertragbaren Mindestzeitraums des Elternurlaubs nach dieser Richtlinie in einer angemessenen Höhe festsetzen.</satz>
+        <satz zahl="2">Bei der Festsetzung der Höhe der Bezahlung oder Vergütung, die während des nicht übertragbaren Mindestzeitraums des Elternurlaubs gewährt wird, sollten die Mitgliedstaaten berücksichtigen, dass die Inanspruchnahme von Elternurlaub oft zu einem Einkommensverlust in der Familie führt und dass Erstverdiener in einer Familie ihren Anspruch auf Elternurlaub nur dann geltend machen können, wenn dieser ausreichend vergütet wird, sodass ein angemessener Lebensstandard gewährleistet ist.</satz>
+      </text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>Den Mitgliedstaaten steht es zwar frei zu entscheiden, ob sie bei einem Urlaub für pflegende Angehörige eine Bezahlung oder Vergütung gewähren, jedoch wird ihnen empfohlen, eine solche Bezahlung oder Vergütung einzuführen, damit sichergestellt ist, dass pflegende Angehörige – insbesondere Männer – ihr Recht tatsächlich in Anspruch nehmen.</text>
+    </norm>
+    <norm id="E33" typ="erwaegungsgrund">
+      <bezeichnung>E33</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie gilt unbeschadet der Koordinierung der Systeme der sozialen Sicherheit gemäß den Verordnungen (EG) Nr. 883/2004 und (EU) Nr. 1231/2010 des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 859/2003 des Rates.</satz>
+        <satz zahl="2">Der für die soziale Sicherheit eines Arbeitnehmers zuständige Mitgliedstaat wird durch diese Verordnungen bestimmt.</satz>
+      </text>
+    </norm>
+    <norm id="E34" typ="erwaegungsgrund">
+      <bezeichnung>E34</bezeichnung>
+      <text>
+        <satz zahl="1">Damit Arbeitnehmer, die Eltern oder pflegende Angehörige sind, angehalten werden, erwerbstätig zu bleiben, sollten sie ihre Arbeitspläne an ihre persönlichen Bedürfnisse und Präferenzen anpassen können.</satz>
+        <satz zahl="2">Sie sollten deshalb – zu diesem Zweck und mit besonderem Augenmerk auf dem Bedarf des Arbeitnehmers – das Recht haben, flexible Arbeitsregelungen zu beantragen, damit sie ihre Arbeitsmuster anpassen können, wo dies möglich ist auch durch Nutzung von Telearbeit oder flexiblen Arbeitsplänen oder der Reduzierung der Anzahl der Arbeitsstunden zu Pflege- oder Betreuungszwecken reduzieren.</satz>
+      </text>
+    </norm>
+    <norm id="E35" typ="erwaegungsgrund">
+      <bezeichnung>E35</bezeichnung>
+      <text>
+        <satz zahl="1">Um den Bedürfnissen sowohl von Arbeitnehmern als auch von Arbeitgebern gerecht zu werden, sollten die Mitgliedstaaten für flexible Arbeitsregelungen, darunter reduzierte Arbeitszeiten oder Telearbeit, eine zeitliche Befristung festlegen können.</satz>
+        <satz zahl="2">Für manche Frauen ist Teilzeitbeschäftigung zwar nachweislich eine gute Lösung, um nach der Geburt eines Kindes oder trotz der Betreuung von pflege- oder unterstützungsbedürftigen Angehörigen weiter berufstätig zu bleiben; lange Erwerbsphasen mit verkürzten Arbeitszeiten können jedoch niedrigere Sozialbeiträge und in der Folge geringere oder gar keine Pensions- bzw. Rentenansprüche nach sich ziehen.</satz>
+      </text>
+    </norm>
+    <norm id="E36" typ="erwaegungsgrund">
+      <bezeichnung>E36</bezeichnung>
+      <text>
+        <satz zahl="1">Bei der Prüfung der Anträge auf flexible Arbeitsregelungen sollte der Arbeitgeber u. a. die Dauer der beantragten flexiblen Arbeitsregelungen sowie seine Ressourcen und operativen Kapazitäten zur Bereitstellung solcher Regelungen berücksichtigen können.</satz>
+        <satz zahl="2">Der Arbeitgeber sollte entscheiden können, ob er den Antrag eines Arbeitnehmers auf flexible Arbeitsregelungen annimmt oder ablehnt.</satz>
+        <satz zahl="3">Die konkreten Umstände, die flexible Arbeitsregelungen notwendig machen, können sich ändern.</satz>
+        <satz zahl="4">Daher sollten Arbeitnehmer nicht nur das Recht haben, am Ende einer gemeinsam vereinbarten Zeitspanne zu ihrem ursprünglichen Arbeitsmuster zurückzukehren, sondern sie sollten dies auch zu einem früheren Zeitpunkt beantragen können, wenn eine Änderung der zugrunde liegenden Umstände dies erfordert.</satz>
+      </text>
+    </norm>
+    <norm id="E37" typ="erwaegungsgrund">
+      <bezeichnung>E37</bezeichnung>
+      <text>Ungeachtet der Anforderung zu beurteilen, ob die für Elternurlaub geltenden Zugangsbedingungen und Modalitäten an den besonderen Bedarf von besonders benachteiligten Eltern angepasst werden sollten, sind die Mitgliedstaaten dazu angehalten zu beurteilen, ob die Zugangsbedingungen und Modalitäten für die Wahrnehmung des Rechts auf Vaterschaftsurlaub, Urlaub für pflegende Angehörige und flexible Arbeitsregelungen an den besonderen Bedarf von etwa alleinerziehenden Elternteilen, Adoptiveltern, Eltern mit Behinderungen, Eltern von Kindern mit Behinderungen oder einer chronischen Erkrankung oder Eltern in einer besonderen Lage wie etwa nach einer Mehrlingsgeburt oder einer Frühgeburt angepasst werden sollten.</text>
+    </norm>
+    <norm id="E38" typ="erwaegungsgrund">
+      <bezeichnung>E38</bezeichnung>
+      <text>
+        <satz zahl="1">Urlaubsregelungen dienen der zeitlich befristeten Unterstützung von Arbeitnehmern, die Eltern oder pflegende Angehörige sind, um ihre Verbindung zum Arbeitsmarkt aufrechtzuerhalten und zu fördern.</satz>
+        <satz zahl="2">Daher ist es angebracht, eine ausdrückliche Schutzbestimmung für die Beschäftigungsansprüche von Arbeitnehmern, die gemäß dieser Richtlinie Urlaub nehmen, vorzusehen.</satz>
+        <satz zahl="3">Diese Richtlinie schützt insbesondere das Recht von Arbeitnehmern, nach einem solchen Urlaub an ihren früheren oder einen gleichwertigen Arbeitsplatz zurückzukehren, und das Recht, aufgrund ihres Urlaubs keine Verschlechterung der Arbeitsbedingungen ihres Arbeitsvertrags oder ihres Beschäftigungsverhältnisses hinnehmen zu müssen.</satz>
+        <satz zahl="4">Die Arbeitnehmer sollten das Recht auf die relevanten Ansprüche, die sie bereits erworben haben oder im Begriff sind zu erwerben, bis zum Ende eines solchen Urlaubs behalten.</satz>
+      </text>
+    </norm>
+    <norm id="E39" typ="erwaegungsgrund">
+      <bezeichnung>E39</bezeichnung>
+      <text>
+        <satz zahl="1">Wie bereits in der Richtlinie 2010/18/EU festgelegt, sind die Mitgliedstaaten verpflichtet, den Status des Arbeitsvertrags oder Beschäftigungsverhältnisses für den Zeitraum des Elternurlaubs zu bestimmen.</satz>
+        <satz zahl="2">Im Einklang mit der Rechtsprechung des Gerichtshofs bleibt das Beschäftigungsverhältnis zwischen dem Arbeitnehmer und dem Arbeitgeber während des Elternurlaubs aufrecht, weshalb die bzw. der Begünstigte eines solchen Urlaubs für die Zwecke des Unionsrechts während dieser Zeit Arbeitnehmer bleibt.</satz>
+        <satz zahl="3">Daher sollten die Mitgliedstaaten bei der Statusfeststellung des Arbeitsvertrages oder Beschäftigungsverhältnisses während des Urlaubs gemäß dieser Richtlinie, auch im Hinblick auf Sozialleistungsansprüche, gewährleisten, dass das Beschäftigungsverhältnis aufrecht bleibt.</satz>
+      </text>
+    </norm>
+    <norm id="E40" typ="erwaegungsgrund">
+      <bezeichnung>E40</bezeichnung>
+      <text>Arbeitnehmer, die ihr Recht auf Urlaub oder auf Beantragung flexibler Arbeitsregelungen nach dieser Richtlinie in Anspruch nehmen, sollten vor Diskriminierung oder Schlechterstellung aufgrund der Inanspruchnahme dieser Rechte geschützt sein.</text>
+    </norm>
+    <norm id="E41" typ="erwaegungsgrund">
+      <bezeichnung>E41</bezeichnung>
+      <text>
+        <satz zahl="1">Arbeitnehmer, die ihr Recht auf Urlaub oder auf Beantragung flexibler Arbeitsregelungen gemäß dieser Richtlinie in Anspruch nehmen, sollten im Einklang mit der Rechtsprechung des Gerichtshofs wie etwa seinem Urteil in der Rechtssache C-460/06 vor Kündigung und sämtlichen Vorbereitungen für eine mögliche Kündigung aufgrund der Beantragung oder Inanspruchnahme eines solchen Urlaubs oder aufgrund der Wahrnehmung ihres Rechts, eine flexible Arbeitsregelung zu beantragen, geschützt sein.</satz>
+        <satz zahl="2">Ist ein Arbeitnehmer der Ansicht, er sei aus dem Grund entlassen worden, dass er diese Rechte wahrgenommen hat, sollte er den Arbeitgeber auffordern können, hinreichend genau bezeichnete Gründe für die Kündigung anzuführen.</satz>
+        <satz zahl="3">Hat ein Arbeitnehmer Vaterschaftsurlaub, Elternurlaub oder Urlaub für pflegende Angehörige nach dieser Richtlinie beantragt, sollte der Arbeitgeber die Gründe für die Kündigung schriftlich darlegen.</satz>
+      </text>
+    </norm>
+    <norm id="E42" typ="erwaegungsgrund">
+      <bezeichnung>E42</bezeichnung>
+      <text>Die Beweislast, dass die Kündigung nicht aufgrund der Beantragung oder Inanspruchnahme von Vaterschaftsurlaub, Elternurlaub oder Urlaub für pflegende Angehörige nach dieser Richtlinie erfolgt ist, sollte beim Arbeitgeber liegen, wenn der Arbeitnehmer vor Gericht oder einer anderen zuständigen Stelle Tatsachen anführt, die darauf schließen lassen, dass die Entlassung aus den genannten Gründen erfolgt ist.</text>
+    </norm>
+    <norm id="E43" typ="erwaegungsgrund">
+      <bezeichnung>E43</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten wirksame, verhältnismäßige und abschreckende Sanktionen für Verstöße gegen die gemäß dieser Richtlinie verabschiedeten nationalen Rechtsvorschriften oder gegen die bei Inkrafttreten dieser Richtlinie bereits geltenden Vorschriften über die Rechte, die unter diese Richtlinie fallen, vorsehen.</satz>
+        <satz zahl="2">Diese Sanktionen können verwaltungsrechtliche und finanzielle Sanktionen wie Geldbußen oder Entschädigungszahlungen sowie andere Arten von Sanktionen umfassen.</satz>
+      </text>
+    </norm>
+    <norm id="E44" typ="erwaegungsgrund">
+      <bezeichnung>E44</bezeichnung>
+      <text>
+        <satz zahl="1">Die wirksame Umsetzung der Grundsätze der Gleichbehandlung und der Chancengleichheit erfordert angemessenen Rechtsschutz von Arbeitnehmern vor Benachteiligungen oder negativen Konsequenzen aufgrund einer Beschwerde oder eines Verfahrens im Zusammenhang mit den Rechten gemäß dieser Richtlinie.</satz>
+        <satz zahl="2">Wegen der Gefahr von Vergeltungsmaßnahmen könnten Opfer davor zurückschrecken, ihre Rechte in Anspruch zu nehmen, und sollten daher bei der Wahrnehmung ihrer Rechte gemäß der vorliegenden Richtlinie vor jeglicher Benachteiligung geschützt sein.</satz>
+        <satz zahl="3">Besonders wichtig ist dieser Schutz für Arbeitnehmervertreterinnen und -vertreter in Ausübung ihrer Funktion.</satz>
+      </text>
+    </norm>
+    <norm id="E45" typ="erwaegungsgrund">
+      <bezeichnung>E45</bezeichnung>
+      <text>Um das Schutzniveau der laut dieser Richtlinie gewährten Rechte weiter zu verbessern, sollten die nationalen Gleichbehandlungsstellen für Fragen im Zusammenhang mit Diskriminierung, die unter diese Richtlinie fallen, sowie für die Aufgabe zuständig sein, Opfern von Diskriminierung unabhängige Unterstützung hinsichtlich ihrer Beschwerden zu leisten.</text>
+    </norm>
+    <norm id="E46" typ="erwaegungsgrund">
+      <bezeichnung>E46</bezeichnung>
+      <text>
+        <satz zahl="1">Mit dieser Richtlinie werden Mindestvorschriften festgelegt, d. h. die Mitgliedstaaten können auch für Arbeitnehmer günstigere Bestimmungen einführen oder beibehalten.</satz>
+        <satz zahl="2">Die Möglichkeit, dass ein Elternteil dem anderen Elternteil mehr als zwei Monate der vier Monate Elternurlaub nach dieser Richtlinie überträgt, ist keine für die Arbeitnehmer günstigere Bestimmung als die in dieser Richtlinie festgelegten Mindestbestimmungen.</satz>
+        <satz zahl="3">Zum Zeitpunkt des Inkrafttretens dieser Richtlinie erworbene Ansprüche sollten weiterhin gelten, es sein denn, durch diese Richtlinie werden günstigere Bestimmungen eingeführt.</satz>
+        <satz zahl="4">Die Umsetzung dieser Richtlinie sollte weder dafür genutzt werden, in diesem Bereich geltende Rechtsvorschriften der Union abzubauen, noch kann sie eine Rechtfertigung für die Absenkung des allgemeinen Schutzniveaus der Arbeitnehmer in den von der Richtlinie erfassten Bereichen sein.</satz>
+      </text>
+    </norm>
+    <norm id="E47" typ="erwaegungsgrund">
+      <bezeichnung>E47</bezeichnung>
+      <text>Daher sollte diese Richtlinie insbesondere nicht dahingehend ausgelegt werden, dass sie die Rechte gemäß den Richtlinien 2010/18/EU, 92/85/EWG und 2006/54/EG, insbesondere Artikel <verweis norm="Art. 19">19</verweis> der Richtlinie 2006/54/EG, einschränkt.</text>
+    </norm>
+    <norm id="E48" typ="erwaegungsgrund">
+      <bezeichnung>E48</bezeichnung>
+      <text>
+        <satz zahl="1">Kleinstunternehmen sowie kleine und mittlere Unternehmen (KMU) im Sinne der Definition im Anhang zu der Empfehlung 2003/361/EG der Kommission, die den größten Teil der Unternehmen in der Union ausmachen, verfügen unter Umständen über begrenzte finanzielle, technische und personelle Ressourcen.</satz>
+        <satz zahl="2">Bei der Umsetzung dieser Richtlinie sollten die Mitgliedstaaten sich darum bemühen, keine administrativen, finanziellen oder rechtlichen Auflagen vorzuschreiben, die der Gründung und dem Ausbau von KMU entgegenstehen oder Arbeitgeber einer unverhältnismäßigen Belastung aussetzen.</satz>
+        <satz zahl="3">Deshalb werden die Mitgliedstaaten aufgefordert, die Auswirkungen ihres Umsetzungsrechtsakts auf KMU sorgfältig zu prüfen, um zu gewährleisten, dass alle Arbeitnehmer gleichbehandelt werden, dass KMU und insbesondere Kleinstunternehmen nicht unverhältnismäßig beeinträchtigt werden und dass unnötiger Verwaltungsaufwand vermieden wird.</satz>
+        <satz zahl="4">Die Mitgliedstaaten sind dazu angehalten, Anreize für KMU zu schaffen und ihnen Orientierung und Beratung bei der Einhaltung der in dieser Richtlinie verankerten Verpflichtungen anzubieten.</satz>
+      </text>
+    </norm>
+    <norm id="E49" typ="erwaegungsgrund">
+      <bezeichnung>E49</bezeichnung>
+      <text>
+        <satz zahl="1">Jede Art von Arbeitsfreistellung aus familiären Gründen, insbesondere Mutterschaftsurlaub, Vaterschaftsurlaub, Elternurlaub und Urlaub für pflegende Angehörige, die im nationalen Recht oder in Kollektiv- oder Tarifverträgen vorgesehen ist, sollte bei der Erfüllung der Anforderungen für eine oder mehrere der in dieser Richtlinie und in der Richtlinie 92/85/EWG vorgesehenen Arten von Urlaub berücksichtigt werden, sofern die in den Richtlinien festgelegten Mindestanforderungen erfüllt sind und das allgemeine Niveau des Arbeitnehmerschutzes in den von den Richtlinien erfassten Bereichen nicht abgesenkt wird.</satz>
+        <satz zahl="2">Bei der Umsetzung dieser Richtlinie sind die Mitgliedstaaten nicht verpflichtet, die verschiedenen Arten von Urlaub aus familiären Gründen, die im nationalen Recht oder in Kollektiv- bzw. Tarifverträgen vorgesehen sind und die im Hinblick auf die Einhaltung der Vorschriften dieser Richtlinie berücksichtigt werden, umzubenennen oder in anderer Weise abzuändern.</satz>
+      </text>
+    </norm>
+    <norm id="E50" typ="erwaegungsgrund">
+      <bezeichnung>E50</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sind dazu angehalten, im Einklang mit den nationalen Gepflogenheiten einen sozialen Dialog mit den Sozialpartnern zu fördern, damit die Vereinbarkeit von Beruf und Privatleben vorangebracht wird, indem sie Maßnahmen für die Vereinbarkeit von Beruf und Privatleben am Arbeitsplatz fördern, Systeme für die freiwillige Zertifizierung einrichten, Maßnahmen der beruflichen Bildung anbieten sowie Sensibilisierungs- und Informationskampagnen durchführen.</satz>
+        <satz zahl="2">Außerdem sind die Mitgliedstaaten dazu angehalten, in einen Dialog mit einschlägigen Interessenträgern wie etwa Nichtregierungsorganisationen, lokalen und regionalen Gebietskörperschaften und Dienstleistern einzutreten, damit die Maßnahmen für die Vereinbarkeit von Beruf und Privatleben im Einklang mit dem nationalen Recht und Gepflogenheiten gefördert werden.</satz>
+      </text>
+    </norm>
+    <norm id="E51" typ="erwaegungsgrund">
+      <bezeichnung>E51</bezeichnung>
+      <text>Die Sozialpartner sollten dazu angehalten werden, Systeme für die freiwillige Zertifizierung zu fördern, mit denen die Vereinbarkeit von Beruf und Privatleben am Arbeitsplatz bewertet werden kann.</text>
+    </norm>
+    <norm id="E52" typ="erwaegungsgrund">
+      <bezeichnung>E52</bezeichnung>
+      <text>
+        <satz zahl="1">Da das Ziel dieser Richtlinie – zu gewährleisten, dass der Gleichstellungsgrundsatz im Hinblick auf die Arbeitsmarktchancen von Männern und Frauen und ihre Behandlung am Arbeitsplatz unionsweit umgesetzt wird – auf Ebene der Mitgliedstaaten nicht ausreichend verwirklicht werden kann, sondern vielmehr wegen seines Umfangs und seiner Wirkungen auf Unionsebene besser zu verwirklichen ist, kann die Union im Einklang mit dem Subsidiaritätsprinzip gemäß Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 5">5</verweis> EUV tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Richtlinie nicht über das für die Verwirklichung dieser Ziele erforderliche Maß hinaus —</satz>
+      </text>
+    </norm>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <unterabsatz zahl="[1]">Mit dieser Richtlinie werden Mindestvorschriften festgelegt, um die Gleichstellung von Männern und Frauen im Hinblick auf Arbeitsmarktchancen und die Behandlung am Arbeitsplatz dadurch zu erreichen, dass Arbeitnehmern, die Eltern oder pflegende Angehörige sind, die Vereinbarkeit von Beruf und Familienleben erleichtert wird.</unterabsatz>
+        <unterabsatz zahl="[2]">Hierzu legt diese Richtlinie individuelle Rechte fest, und zwar in Bezug auf Folgendes:
+          <litera buchstabe="a)">Vaterschaftsurlaub, Elternurlaub und Urlaub für pflegende Angehörige;</litera>
+          <litera buchstabe="b)">flexible Arbeitsregelungen für Arbeitnehmer, die Eltern oder pflegende Angehörige sind.</litera>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>Diese Richtlinie gilt für alle Arbeitnehmer, Männer wie Frauen, die nach der die Rechtsprechung des Gerichtshofs berücksichtigenden Definition im Recht, in den Kollektiv- bzw. Tarifverträgen oder den Gepflogenheiten jedes einzelnen Mitgliedstaats einen Arbeitsvertrag haben oder in einem Beschäftigungsverhältnis stehen.</text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke dieser Richtlinie bezeichnet der Ausdruck
+          <litera buchstabe="a)">„Vaterschaftsurlaub“ die Arbeitsfreistellung für Väter oder – soweit nach nationalem Recht anerkannt – gleichgestellte zweite Elternteile anlässlich der Geburt eines Kindes zum Zweck der Betreuung und Pflege;</litera>
+          <litera buchstabe="b)">„Elternurlaub“ die Arbeitsfreistellung von Eltern anlässlich der Geburt oder Adoption eines Kindes zur Betreuung dieses Kindes;</litera>
+          <litera buchstabe="c)">„Urlaub für pflegende Angehörige“ die Arbeitsfreistellung von Arbeitnehmern, um einen Angehörigen oder eine im gleichen Haushalt wie der Arbeitnehmer lebende Person, der bzw. die aus schwerwiegenden medizinischen Gründen gemäß der Definition in jedem Mitgliedstaat auf erhebliche Pflege oder Unterstützung angewiesen ist, zu pflegen oder zu unterstützen;</litera>
+          <litera buchstabe="d)">„pflegende Angehörige“ Arbeitnehmer, die einen Angehörigen oder eine im gleichen Haushalt wie der Arbeitnehmer lebende Person, der bzw. die aus schwerwiegenden medizinischen Gründen gemäß der Definition in jedem Mitgliedstaat, auf erhebliche Pflege oder Unterstützung angewiesen ist, pflegen oder unterstützen;</litera>
+          <litera buchstabe="e)">„Angehöriger“ Sohn, Tochter, Mutter, Vater, Ehepartner oder, sofern das nationale Recht diese Partnerschaften vorsieht, Partner in einer eingetragenen Partnerschaft;</litera>
+          <litera buchstabe="f)">„flexible Arbeitsregelungen“ die Möglichkeit für Arbeitnehmer, ihre Arbeitsmuster anzupassen, einschließlich durch Nutzung von Telearbeit oder flexiblen Arbeitsplänen oder der Reduzierung der Arbeitszeiten.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Bezugnahme auf Arbeitstage in den Artikeln <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 6">6</verweis> ist als Bezugnahme auf eine Vollzeitarbeitsstelle gemäß der Definition in dem jeweiligen Mitgliedstaat zu verstehen.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Anspruch eines Arbeitnehmers auf Urlaub kann entsprechend dem im Arbeitsvertrag oder Beschäftigungsverhältnis des Arbeitnehmers festgelegten Arbeitsmuster proportional zu seiner Arbeitszeit berechnet werden.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Vaterschaftsurlaub</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen, um sicherzustellen, dass Väter oder – soweit nach nationalem Recht anerkannt –gleichgestellte zweite Elternteile, Anspruch auf zehn Arbeitstage Vaterschaftsurlaub haben, der anlässlich der Geburt des Kindes des Arbeitnehmers genommen werden muss.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können bestimmen, ob der Vaterschaftsurlaub auch teilweise vor der Geburt des Kindes oder ausschließlich danach genommen werden kann und ob er in flexibler Form genommen werden kann.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Anspruch auf Vaterschaftsurlaub ist nicht an eine vorherige Beschäftigungs- oder Betriebszugehörigkeitsdauer geknüpft.</absatz>
+        <absatz zahl="(3)">Der Anspruch auf Vaterschaftsurlaub wird unabhängig vom im nationalen Recht definierten Ehe- oder Familienstand des Arbeitnehmers gewährt.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Elternurlaub</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen, um zu gewährleisten, dass jeder Arbeitnehmer einen eigenen Anspruch auf vier Monate Elternurlaub hat, der zu nehmen ist, bevor das Kind ein bestimmtes Alter, das maximal acht Jahre beträgt, erreicht, das im Rahmen des nationalen Rechts oder von Kollektiv- bzw. Tarifverträgen zu bestimmen ist.</satz>
+          <satz zahl="2">Dieses Alter wird so festgelegt, dass gewährleistet ist, dass jeder Elternteil sein Recht auf Elternurlaub tatsächlich und gleichberechtigt wahrnehmen kann.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten stellen sicher, dass zwei Monate des Elternurlaubs nicht übertragbar sind.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten legen eine angemessene Meldefrist fest, innerhalb der die Arbeitnehmer den Arbeitgeber über die Inanspruchnahme ihres Rechts auf Elternurlaub informieren müssen.</satz>
+            <satz zahl="2">Dabei berücksichtigen die Mitgliedstaaten die Bedürfnisse sowohl der Arbeitgeber als auch der Arbeitnehmer.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten sorgen dafür, dass der Arbeitnehmer im Antrag auf Elternurlaub den geplanten Beginn sowie das geplante Ende des Urlaubs anführt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Mitgliedstaaten können den Anspruch auf Elternurlaub von einer Beschäftigungs- oder Betriebszugehörigkeitsdauer abhängig machen, die jedoch maximal ein Jahr betragen darf.</satz>
+          <satz zahl="2">Bei aufeinanderfolgenden befristeten Verträgen im Sinne der Richtlinie 1999/70/EG des Rates, die mit demselben Arbeitgeber abgeschlossen wurden, ist bei der Berechnung dieser Wartezeit die Gesamtlaufzeit dieser Verträge zu berücksichtigen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Mitgliedstaaten können selbst festlegen, unter welchen Umständen ein Arbeitgeber – nach Konsultation gemäß dem nationalen Recht, Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten – die Gewährung des Elternurlaubs in einem vernünftigen zeitlichen Rahmen aufschieben darf, weil die Inanspruchnahme des Elternurlaubs zu dem Zeitpunkt eine gravierende Störung der Abläufe beim Arbeitgeber bewirken würde.</satz>
+          <satz zahl="2">Der Arbeitgeber muss eine solche Aufschiebung des Elternurlaubs schriftlich begründen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen, um zu gewährleisten, dass die Arbeitnehmer auch Elternurlaub in flexibler Form beantragen können.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können die Einzelheiten für die Anwendung selbst festlegen.</satz>
+          <satz zahl="3">Der Arbeitgeber prüft und beantwortet solche Anträge unter Berücksichtigung der Bedürfnisse sowohl des Arbeitgebers als auch des Arbeitnehmers.</satz>
+          <satz zahl="4">Der Arbeitgeber muss jede Ablehnung eines solchen Antrags innerhalb eines angemessenen Zeitraums ab der Antragstellung schriftlich begründen.</satz>
+        </absatz>
+        <absatz zahl="(7)">Die Mitgliedstaaten ergreifen die erforderlichen Maßnahmen, um sicherzustellen, dass die Arbeitgeber bei der Prüfung von Anträgen auf Elternzeit auf Vollzeitbasis vor einer Aufschiebung gemäß Absatz 5 nach Möglichkeit eine flexible Form des Elternurlaubs gemäß Absatz 6 anbieten.</absatz>
+        <absatz zahl="(8)">Die Mitgliedstaaten prüfen, ob die Zugangsbedingungen und die Modalitäten für die Anwendung von Elternurlaub an die Bedürfnisse von Adoptiveltern, Eltern mit einer Behinderung und Eltern von Kindern mit einer Behinderung oder einer chronischen Erkrankung angepasst werden müssen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Urlaub für pflegende Angehörige</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen, um sicherzustellen, dass Arbeitnehmer das Recht haben, fünf Arbeitstage pro Jahr Urlaub für pflegende Angehörige zu nehmen.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können gemäß dem nationalen Recht oder nationalen Gepflogenheiten zusätzliche Einzelheiten mit Blick auf den Anwendungsbereich von Urlaub für pflegende Angehörige und die diesbezüglichen Voraussetzungen festlegen.</satz>
+          <satz zahl="3">Die Inanspruchnahme dieses Rechts kann im Einklang mit dem nationalen Recht oder nationalen Gepflogenheiten von einem geeigneten Nachweis abhängig gemacht werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können den Urlaub für pflegende Angehörige anhand eines Bezugszeitraums, der nicht ein Jahr beträgt, für die jeweilige pflege- oder unterstützungsbedürftige Person oder pro Fall gewähren.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Arbeitsfreistellung aufgrund höherer Gewalt</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen, um zu gewährleisten, dass Arbeitnehmer im Falle höherer Gewalt das Recht auf Arbeitsfreistellung aus dringenden familiären Gründen haben, wenn eine Erkrankung oder ein Unfall ihre unmittelbare Anwesenheit erfordern.</satz>
+        <satz zahl="2">Die Mitgliedstaaten können das Recht jedes Arbeitnehmers auf Arbeitsfreistellung wegen höherer Gewalt auf eine bestimmte Zeitspanne pro Jahr oder pro Fall oder beides beschränken.</satz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Bezahlung oder Vergütung</titel>
+      <text>
+        <absatz zahl="(1)">Im Einklang mit den nationalen Gegebenheiten, wie dem nationalen Recht, Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten und unter Berücksichtigung der den Sozialpartnern übertragenen Befugnisse stellen die Mitgliedstaaten sicher, dass Arbeitnehmer, die ihr Recht auf Urlaub gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 oder Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 in Anspruch nehmen, eine Bezahlung oder eine Vergütung gemäß den Absätzen 2 und 3 des vorliegenden Artikels erhalten.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei Vaterschaftsurlaub nach Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 ist eine Bezahlung oder Vergütung in einer Höhe zu entrichten, die mindestens der Höhe der Bezahlung oder Vergütung entspricht, die der betreffende Arbeitnehmer vorbehaltlich der im nationalen Recht festgelegten Obergrenzen im Fall einer Unterbrechung seiner Tätigkeit aus Gründen im Zusammenhang mit seinem Gesundheitszustand erhalten würde.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können den Anspruch auf eine Bezahlung oder Vergütung von einer vorherigen Beschäftigungsdauer abhängig machen, die jedoch maximal sechs Monate unmittelbar vor dem errechneten Geburtstermin des Kindes betragen darf.</satz>
+        </absatz>
+        <absatz zahl="(3)">Bei Elternurlaub nach Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 wird diese Bezahlung oder Vergütung von dem Mitgliedstaat oder den Sozialpartnern so festgelegt, dass die Inanspruchnahme von Elternurlaub durch beide Elternteile erleichtert wird.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Flexible Arbeitsregelungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen, um zu gewährleisten, dass Arbeitnehmer mit Kindern bis zu einem bestimmten Alter, mindestens jedoch bis zum Alter von acht Jahren, sowie pflegende Angehörige das Recht haben, flexible Arbeitsregelungen für Betreuungs- und Pflegezwecke zu beantragen.</satz>
+          <satz zahl="2">Für solche flexiblen Arbeitsregelungen kann eine angemessene zeitliche Begrenzung gelten.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Arbeitgeber prüfen und beantworten die Anträge auf flexible Arbeitsregelungen gemäß Absatz 1 innerhalb eines angemessenen Zeitraums, wobei sie sowohl die Bedürfnisse des Arbeitgebers als auch des Arbeitnehmers berücksichtigen.</satz>
+          <satz zahl="2">Die Arbeitgeber müssen jede Ablehnung eines solchen Antrags bzw. jede Aufschiebung der Inanspruchnahme einer solchen Regelung begründen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wenn flexible Arbeitsregelungen gemäß Absatz 1 zeitlich begrenzt sind, hat der Arbeitnehmer das Recht, am Ende der vereinbarten Zeitspanne zum ursprünglichen Arbeitsmuster zurückzukehren.</satz>
+          <satz zahl="2">Der Arbeitnehmer hat außerdem das Recht, die Rückkehr zum ursprünglichen Arbeitsmuster vor Ende der vereinbarten Zeitspanne zu beantragen, wenn eine Änderung der Umstände dies rechtfertigt.</satz>
+          <satz zahl="3">Der Arbeitgeber prüft und beantwortet die Anträge auf eine vorzeitige Rückkehr zum ursprünglichen Arbeitsmuster unter Berücksichtigung der Bedürfnisse sowohl des Arbeitgebers als auch des Arbeitnehmers.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Mitgliedstaaten können den Anspruch auf die Beantragung flexibler Arbeitsregelungen von einer bestimmten Beschäftigungs- oder Betriebszugehörigkeitsdauer abhängig machen, die jedoch maximal sechs Monate betragen darf.</satz>
+          <satz zahl="2">Bei aufeinanderfolgenden befristeten Verträge im Sinne der Richtlinie 1999/70/EG des Rates, die mit demselben Arbeitgeber abgeschlossen wurden, ist bei der Berechnung der Wartezeit die Gesamtlaufzeit dieser Verträge zu berücksichtigen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Beschäftigungsansprüche</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ansprüche, die die Arbeitnehmer zu Beginn eines Urlaubs gemäß den Artikeln <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> oder einer Arbeitsfreistellung nach Artikel <verweis norm="Art. 7">7</verweis> bereits erworben haben oder im Begriff sind zu erwerben, bleiben bis zum Ende eines solchen Urlaubs oder einer solchen Arbeitsfreistellung aufrecht.</satz>
+          <satz zahl="2">Im Anschluss an einen solchen Urlaub oder eine solche Arbeitsfreistellung gelten diese Ansprüche einschließlich aller Änderungen, die sich aus dem nationalen Recht, Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten ergeben.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten sorgen dafür, dass die Arbeitnehmer nach Ablauf eines Urlaubs gemäß Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> Anspruch darauf haben, an ihren früheren oder einen gleichwertigen Arbeitsplatz unter Bedingungen zurückzukehren, die für sie nicht weniger günstig sind, und in den Genuss aller Verbesserungen der Arbeitsbedingungen zu kommen, auf die sie Anspruch gehabt hätten, wenn sie den Urlaub nicht genommen hätten.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten bestimmen den Status des Arbeitsvertrags oder Beschäftigungsverhältnisses für den Zeitraum des Urlaubs gemäß Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> oder der Arbeitsfreistellung nach Artikel <verweis norm="Art. 7">7</verweis>, auch im Hinblick auf Sozialleistungsansprüche einschließlich der Rentenbeiträge, und stellen sicher, dass das Beschäftigungsverhältnis während dieses Zeitraums bestehen bleibt.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Diskriminierung</titel>
+      <text>Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen für ein Verbot der Schlechterstellung von Arbeitnehmern aufgrund der Beantragung oder Inanspruchnahme eines Urlaubs gemäß Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> oder einer Arbeitsfreistellung nach Artikel <verweis norm="Art. 7">7</verweis> oder aufgrund der Inanspruchnahme der Rechte gemäß Artikel <verweis norm="Art. 9">9</verweis>.</text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Kündigungsschutz und Beweislast</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen für ein Verbot der Kündigung und aller Vorbereitungen für eine Kündigung aufgrund der Beantragung oder der Inanspruchnahme eines Urlaubs gemäß Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> oder aufgrund der Inanspruchnahme der flexiblen Arbeitsregelungen gemäß Artikel <verweis norm="Art. 9">9</verweis>.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Arbeitnehmer, die der Ansicht sind, ihre Kündigung sei aufgrund der Beantragung oder der Inanspruchnahme eines Urlaubs gemäß den Artikeln <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> oder aufgrund der Inanspruchnahme des Rechts gemäß Artikel <verweis norm="Art. 9">9</verweis>, flexible Arbeitsregelungen zu beantragen, erfolgt, können vom Arbeitgeber verlangen, dass er hinreichend genau bezeichnete Kündigungsgründe anführt.</satz>
+          <satz zahl="2">Im Falle der Kündigung eines Arbeitnehmers, der Urlaub gemäß Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> oder <verweis norm="Art. 6">6</verweis> beantragt oder in Anspruch genommen hat, muss der Arbeitgeber diese Gründe schriftlich darlegen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten ergreifen die notwendigen Maßnahmen, um zu gewährleisten, dass in Fällen, in denen Arbeitnehmer, die der Ansicht sind, ihre Kündigung sei aufgrund der Beantragung oder der Inanspruchnahme eines Urlaubs gemäß den Artikeln <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> erfolgt, vor Gericht oder einer anderen zuständigen Stelle Tatsachen anführen, die darauf schließen lassen, dass die Kündigung aus diesen Gründen erfolgt ist, dem Arbeitgeber der Nachweis obliegt, dass die Kündigung aus anderen Gründen erfolgt ist.</absatz>
+        <absatz zahl="(4)">Absatz 3 lässt das Recht der Mitgliedstaaten, eine für die Arbeitnehmer günstigere Beweislastregelung vorzusehen, unberührt.</absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten sind nicht dazu verpflichtet, Absatz 3 auf Verfahren anzuwenden, in denen die Ermittlung des Sachverhalts dem Gericht oder einer anderen zuständigen Stelle obliegt.</absatz>
+        <absatz zahl="(6)">Sofern von den Mitgliedstaaten nicht anders geregelt, findet Artikel <verweis norm="Art. 3">3</verweis> in Strafverfahren keine Anwendung.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten erlassen Vorschriften über Sanktionen die bei Verstößen gegen die gemäß dieser Richtlinie erlassenen nationalen Vorschriften, oder gegen die bereits geltenden einschlägigen Vorschriften zu Rechten, die in den Anwendungsbereich dieser Richtlinie fallen, zu verhängen sind und treffen alle für die Anwendung der Sanktionen erforderlichen Maßnahmen.</satz>
+        <satz zahl="2">Die Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.</satz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Schutz vor Benachteiligung oder negativen Konsequenzen</titel>
+      <text>Die Mitgliedstaaten führen die notwendigen Maßnahmen ein, um Arbeitnehmer, einschließlich Arbeitnehmervertretern, vor jedweder Benachteiligung durch den Arbeitgeber oder vor negativen Konsequenzen zu schützen, denen sie ausgesetzt sind, weil sie mit dem Ziel, die Einhaltung der in dieser Richtlinie niedergelegten Anforderungen durchzusetzen, im Unternehmen Beschwerde eingereicht oder ein Gerichtsverfahren angestrengt haben.</text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Gleichbehandlungsstellen</titel>
+      <text>Unbeschadet der Zuständigkeiten der Arbeitsaufsichtsbehörden oder anderer Stellen, die mit der Durchsetzung der Arbeitnehmerrechte befasst sind, einschließlich der Sozialpartner, sorgen die Mitgliedstaaten dafür, dass die gemäß Artikel <verweis norm="Art. 20">20</verweis> der Richtlinie 2006/54/EG bezeichnete Stelle oder bezeichneten Stellen, deren Aufgabe es ist, die Gleichbehandlung aller Personen ohne Diskriminierung aufgrund des Geschlechts zu fördern, zu analysieren, zu beobachten und zu unterstützen, für Fragen im Zusammenhang mit Diskriminierung zuständig sind, die unter diese Richtlinie fallen.</text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Schutzniveau</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten können Vorschriften beibehalten oder einführen, die für die Arbeitnehmer günstiger sind als die Bestimmungen dieser Richtlinie.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Umsetzung dieser Richtlinie kann keinesfalls als Rechtfertigung für eine Absenkung des allgemeinen Schutzniveaus für Arbeitnehmer in den von dieser Richtlinie erfassten Bereichen herangezogen werden.</satz>
+          <satz zahl="2">Das Verbot einer solchen Absenkung des Schutzniveaus berührt nicht das Recht der Mitgliedstaaten und der Sozialpartner, angesichts sich wandelnder Umstände andere Rechts- und Verwaltungsvorschriften oder vertragliche Regelungen festzulegen als diejenigen, die am 1. August 2019 gelten, sofern die Mindestvorschriften dieser Richtlinie eingehalten werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Verbreitung von Informationen</titel>
+      <text>Die Mitgliedstaaten stellen sicher, dass in ihrem Hoheitsgebiet die nationalen Maßnahmen zur Umsetzung dieser Richtlinie sowie die bereits geltenden einschlägigen Vorschriften, die gemäß Artikel <verweis norm="Art. 1">1</verweis> Gegenstand dieser Richtlinie sind, Arbeitnehmern sowie Arbeitgebern – insbesondere KMU – mit allen geeigneten Mitteln zur Kenntnis gebracht werden.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Berichterstattung und Überprüfung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bis zum 2. August 2027 übermitteln die Mitgliedstaaten der Kommission alle Informationen zur Umsetzung dieser Richtlinie, die die Kommission für die Erstellung eines Berichts benötigt.</satz>
+          <satz zahl="2">Diese Informationen umfassen die verfügbaren aggregierten Daten zur Inanspruchnahme der verschiedenen Arten von Urlaub und flexibler Arbeitsregelungen nach dieser Richtlinie durch Arbeitnehmer, Männer und Frauen, damit die Umsetzung dieser Richtlinie insbesondere im Hinblick auf die Gleichstellung der Geschlechter ordnungsgemäß überwacht und bewertet werden kann.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Kommission übermittelt den Bericht nach Absatz 1 dem Europäischen Parlament und dem Rat.</satz>
+            <satz zahl="2">Sie fügt dem Bericht gegebenenfalls einen Legislativvorschlag bei.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Dem Bericht sind außerdem beizufügen:
+            <litera buchstabe="a)">eine Studie über das Zusammenwirken der verschiedenen in dieser Richtlinie vorgesehenen Arten von Urlaub und anderer Arten von Urlaub aus familiären Gründen wie etwa Urlaub aus Gründen einer Adoption, und</litera>
+            <litera buchstabe="b)">eine Studie über den Anspruch Selbständiger auf Urlaub aus familiären Gründen.</litera>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Aufhebung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Richtlinie 2010/18/EU wird mit Wirkung vom 2. August 2022 aufgehoben.</satz>
+          <satz zahl="2">Bezugnahmen auf die aufgehobene Richtlinie gelten als Bezugnahmen auf die vorliegende Richtlinie und sind nach Maßgabe der Entsprechungstabelle im Anhang zu lesen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ungeachtet der Aufhebung der Richtlinie 2010/18/EU gemäß Absatz 1 des vorliegenden Artikels können Elternurlaubszeiten oder separate kumulierte Elternurlaubszeiten, die von einem Arbeitnehmer gemäß der genannten Richtlinie vor dem 2. August 2022 genommen oder übertragen wurden, von dem Anspruch dieses Arbeitnehmers auf Elternurlaub gemäß Artikel <verweis norm="Art. 5">5</verweis> der vorliegenden Richtlinie abgezogen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten setzen die Rechts- und Verwaltungsvorschriften in Kraft, die erforderlich sind, um dieser Richtlinie bis zum 2. August 2022 nachzukommen.</satz>
+          <satz zahl="2">Sie setzen die Kommission unverzüglich davon in Kenntnis.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Hinsichtlich der Bezahlung oder Vergütung für die letzten beiden Wochen des Elternurlaubs nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 3 setzen die Mitgliedstaaten ungeachtet des Absatzes 1 des vorliegenden Artikels die Rechts- und Verwaltungsvorschriften in Kraft, die erforderlich sind, um dieser Richtlinie bis zum 2. August 2024 nachzukommen.</satz>
+          <satz zahl="2">Sie setzen die Kommission unverzüglich davon in Kenntnis.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bei Erlass der in den Absätzen 1 und 2 genannten Maßnahmen nehmen die Mitgliedstaaten in den Maßnahmen selbst oder durch einen beigefügten Hinweis bei der amtlichen Veröffentlichung auf die vorliegende Richtlinie Bezug.</satz>
+          <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten nationalen Maßnahmen mit, die sie auf den unter diese Richtlinie fallenden Gebieten erlassen.</absatz>
+        <absatz zahl="(5)">Die Einzelheiten und Modalitäten für die Anwendung dieser Richtlinie werden nach dem nationalen Recht, Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten im Einklang mit den Mindestanforderungen und Zielen dieser Richtlinie festgelegt.</absatz>
+        <absatz zahl="(6)">Im Hinblick auf die Erfüllung der Anforderungen der Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 8">8</verweis> dieser Richtlinie und der Richtlinie 92/85/EWG können die Mitgliedstaaten jeden Zeitraum und jede Bezahlung oder Vergütung für Arbeitsfreistellung aus familiären Gründen, insbesondere Mutterschaftsurlaub, Vaterschaftsurlaub, Elternurlaub und Urlaub für pflegende Angehörige, der bzw. die auf nationaler Ebene vorgesehen ist und über den Mindeststandards gemäß dieser Richtlinie oder der Richtlinie 92/85/EWG liegt, berücksichtigen, sofern die Mindestanforderungen für diesen Urlaub erfüllt sind und das allgemeine Niveau des Arbeitnehmerschutzes in den von den genannten Richtlinien erfassten Bereichen nicht abgesenkt wird.</absatz>
+        <absatz zahl="(7)">Wenn die Mitgliedstaaten während eines Elternurlaubs von mindestens sechs Monaten Dauer für jeden Elternteil eine Bezahlung oder Vergütung in Höhe von mindestens 65 % des Nettoeinkommens des Arbeitnehmers – möglicherweise vorbehaltlich einer Obergrenze – gewähren, können sie beschließen, nicht die in Artikel <verweis norm="Art. 8">8</verweis> Absatz 2 genannte Bezahlung oder Vergütung zu entrichten, sondern diese Regelung weiterzuführen.</absatz>
+        <absatz zahl="(8)">Die Mitgliedstaaten können den Sozialpartnern die Umsetzung dieser Richtlinie übertragen, sofern die Sozialpartner dies gemeinsam beantragen und sofern die Mitgliedstaaten alle erforderlichen Maßnahmen treffen, um zu gewährleisten, dass die mit dieser Richtlinie angestrebten Ergebnisse jederzeit erzielt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

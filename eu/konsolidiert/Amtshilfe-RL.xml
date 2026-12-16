@@ -1,0 +1,1240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie 2011/16/EU des Rates vom 15. Februar 2011 über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG</langtitel>
+    <kurztitel>Amtshilfe-RL</kurztitel>
+    <fundstelle>ABl. L 064 vom 11.3.2011, S. 1</fundstelle>
+    <ausfertigung>2011-02-15</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2026-01-01"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02011L0016-20260101"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:47:37Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <absatz zahl="(1)">Diese Richtlinie legt die Regeln und Verfahren fest, nach denen die Mitgliedstaaten untereinander im Hinblick auf den Austausch von Informationen zusammenarbeiten, die für die Anwendung und Durchsetzung des innerstaatlichen Rechts der Mitgliedstaaten über die in Artikel <verweis norm="Art. 2">2</verweis> genannten Steuern voraussichtlich erheblich sind.</absatz>
+        <absatz zahl="(2)">Diese Richtlinie legt ferner Bestimmungen für den Austausch der Informationen nach Absatz 1 auf elektronischem Wege sowie die Regeln und Verfahren fest, nach denen die Mitgliedstaaten und die Kommission in Fragen der Koordinierung und der Bewertung zusammenarbeiten sollen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Diese Richtlinie berührt nicht die Anwendung der Vorschriften über die Rechtshilfe in Strafsachen in den Mitgliedstaaten.</satz>
+          <satz zahl="2">Sie berührt auch nicht die Erfüllung der Verpflichtungen, die den Mitgliedstaaten in Bezug auf eine umfassendere Zusammenarbeit der Verwaltungen aus anderen Rechtsinstrumenten, einschließlich bi- oder multilateralen Abkommen, erwachsen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Richtlinie gilt für Steuern aller Art, die von einem oder für einen Mitgliedstaat bzw. von oder für gebiets- oder verwaltungsmäßige Gliederungseinheiten eines Mitgliedstaats, einschließlich der lokalen Behörden, erhoben werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ungeachtet des Absatzes 1 gilt diese Richtlinie nicht für die Mehrwertsteuer und Zölle oder für Verbrauchsteuern, die in anderen Rechtsvorschriften der Union über die Zusammenarbeit zwischen den Verwaltungsbehörden der Mitgliedstaaten erfasst sind.</satz>
+          <satz zahl="2">Diese Richtlinie gilt auch nicht für Pflichtbeiträge zu Sozialversicherungen, die an den Mitgliedstaat, eine Gliederungseinheit des Mitgliedstaats oder an öffentlich-rechtliche Sozialversicherungseinrichtungen zu leisten sind.</satz>
+        </absatz>
+        <absatz zahl="(3)">In keinem Fall sind die Steuern im Sinne von Absatz 1 dahingehend auszulegen, dass sie Folgendes einschließen:
+          <litera buchstabe="a)">Gebühren, wie sie für von Behörden ausgestellte Bescheinigungen und andere Dokumente erhoben werden oder</litera>
+          <litera buchstabe="b)">vertragliche Gebühren, wie etwa Zahlungen an öffentliche Versorgungsbetriebe.</litera>
+        </absatz>
+        <absatz zahl="(4)">Diese Richtlinie gilt für die in Absatz 1 genannten Steuern, die in dem Gebiet erhoben werden, auf das die Verträge gemäß Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 52">52</verweis> des Vertrags über die Europäische Union Anwendung finden.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Richtlinie bezeichnet der Ausdruck:
+        <nummer zahl="1.">
+          <satz zahl="1">„zuständige Behörde“ eines Mitgliedstaats die Behörde, die als solche von diesem Mitgliedstaat benannt worden ist.</satz>
+          <satz zahl="2">Ein zentrales Verbindungsbüro, eine Verbindungsstelle oder ein zuständiger Bediensteter, die gemäß dieser Richtlinie tätig werden, gelten bei Bevollmächtigung gemäß Artikel <verweis norm="Art. 4">4</verweis> ebenfalls als zuständige Behörde;</satz>
+        </nummer>
+        <nummer zahl="2.">„zentrales Verbindungsbüro“ die als solche benannte Stelle, die für die Verbindungen zu den anderen Mitgliedstaaten auf dem Gebiet der Zusammenarbeit der Verwaltungsbehörden hauptverantwortlich zuständig ist;</nummer>
+        <nummer zahl="3.">„Verbindungsstelle“ jede andere Stelle als das zentrale Verbindungsbüro, die als solche benannt worden ist, um nach Maßgabe dieser Richtlinie Informationen direkt auszutauschen;</nummer>
+        <nummer zahl="4.">„zuständiger Bedienstete“ jeden Bediensteten, der zum direkten Informationsaustausch nach Maßgabe dieser Richtlinie befugt ist;</nummer>
+        <nummer zahl="5.">„ersuchende Behörde“ das zentrale Verbindungsbüro, eine Verbindungsstelle oder jeden zuständigen Bediensteten eines Mitgliedstaats, der im Namen der zuständigen Behörde ein Amtshilfeersuchen stellt;</nummer>
+        <nummer zahl="6.">„ersuchte Behörde“ das zentrale Verbindungsbüro, eine Verbindungsstelle oder jeden zuständigen Bediensteten eines Mitgliedstaats, der im Namen der zuständigen Behörde ein Amtshilfeersuchen entgegennimmt;</nummer>
+        <nummer zahl="7.">„behördliche Ermittlungen“ alle von den Mitgliedstaaten in Ausübung ihrer Aufgaben vorgenommenen Kontrollen, Nachprüfungen und andere Handlungen mit dem Ziel, die ordnungsgemäße Anwendung der Steuervorschriften sicherzustellen;</nummer>
+        <nummer zahl="8.">„Austausch von Informationen auf Ersuchen“ den Austausch von Informationen auf der Grundlage eines Ersuchens, das der ersuchende Mitgliedstaat an den ersuchten Mitgliedstaat in einem bestimmten Fall stellt;</nummer>
+        <nummer zahl="9.">„automatischer Austausch“
+          <litera buchstabe="a)">
+            <satz zahl="1">für die Zwecke des Artikels <verweis norm="Art. 8">8</verweis> Absatz 1 und der Artikel <verweis norm="Art. 8a">8a</verweis> bis <verweis norm="Art. 8ae">8ae</verweis> die systematische Übermittlung zuvor festgelegter Informationen an einen anderen Mitgliedstaat ohne dessen vorheriges Ersuchen in regelmäßigen, im Voraus bestimmten Abständen.</satz>
+            <satz zahl="2">Für die Zwecke des Artikels <verweis norm="Art. 8">8</verweis> Absatz 1 sind verfügbare Informationen solche, die in den Steuerakten des die Informationen übermittelnden Mitgliedstaats enthalten sind und die im Einklang mit den Verfahren für die Erhebung und Verarbeitung von Informationen des betreffenden Mitgliedstaats abgerufen werden können;</satz>
+          </litera>
+          <litera buchstabe="b)">für die Zwecke des Artikels <verweis norm="Art. 8">8</verweis> Absatz 3a die systematische Übermittlung zuvor festgelegter Informationen über in anderen Mitgliedstaaten ansässige Personen an den jeweiligen Ansässigkeitsmitgliedstaat ohne dessen vorheriges Ersuchen in regelmäßigen, im Voraus bestimmten Abständen;</litera>
+          <litera buchstabe="c)">für die Zwecke anderer Bestimmungen dieser Richtlinie als Artikel <verweis norm="Art. 8">8</verweis> Absatz 1 und Artikel <verweis norm="Art. 8">8</verweis> Absatz 3a sowie Artikel <verweis norm="Art. 8a">8a</verweis> bis <verweis norm="Art. 8ae">8ae</verweis> die systematische Übermittlung zuvor festgelegter Informationen gemäß Unterabsatz 1 Buchstaben a und b dieser Nummer.</litera>
+          <zeilenumbruch/>Im Zusammenhang mit diesem Artikel, Artikel <verweis norm="Art. 8">8</verweis> Absätze 3a und 7a und Artikel <verweis norm="Art. 21">21</verweis> Absatz 2 dieser Richtlinie sowie Anhang IV dieser Richtlinie hat jeder großgeschriebene Ausdruck die Bedeutung, die er gemäß den entsprechenden Definitionen in Anhang I dieser Richtlinie hat.<zeilenumbruch/>Im Zusammenhang mit Artikel <verweis norm="Art. 21">21</verweis> Absatz 5 und Artikel <verweis norm="Art. 25">25</verweis> Absätze 3 und 4 dieser Richtlinie hat jeder großgeschriebene Ausdruck die Bedeutung, die er gemäß den entsprechenden Definitionen in Anhang I, V oder VI dieser Richtlinie hat.<zeilenumbruch/>Im Zusammenhang mit Artikel <verweis norm="Art. 8aa">8aa</verweis> dieser Richtlinie und Anhang III dieser Richtlinie hat jeder großgeschriebene Ausdruck die Bedeutung, die er gemäß den entsprechenden Definitionen in Anhang III dieser Richtlinie hat.<zeilenumbruch/>Im Zusammenhang mit Artikel <verweis norm="Art. 8ac">8ac</verweis> dieser Richtlinie und Anhang V dieser Richtlinie hat jeder großgeschriebene Ausdruck die Bedeutung, die er gemäß den entsprechenden Definitionen in Anhang V dieser Richtlinie hat.<zeilenumbruch/>Im Zusammenhang mit Artikel <verweis norm="Art. 8ad">8ad</verweis> dieser Richtlinie und Anhang VI dieser Richtlinie hat jeder großgeschriebene Ausdruck die Bedeutung, die er gemäß den entsprechenden Definitionen in Anhang VI dieser Richtlinie hat.<zeilenumbruch/>Im Zusammenhang mit den Artikeln <verweis norm="Art. 8ae">8ae</verweis> und <verweis norm="Art. 9a">9a</verweis> sowie Anhang VII der vorliegenden Richtlinie hat jeder Ausdruck die gleiche Bedeutung wie in den entsprechenden Definitionen in Artikel <verweis norm="Art. 3">3</verweis>, Artikel <verweis norm="Art. 9">9</verweis> Absatz 2 Buchstabe a, Artikel <verweis norm="Art. 16">16</verweis> Absätze 4, 6, 8 und 11, Artikel <verweis norm="Art. 17">17</verweis> Absatz 1, Artikel <verweis norm="Art. 21">21</verweis> Absatz 5, Artikel <verweis norm="Art. 22">22</verweis> Absatz 1, Artikel <verweis norm="Art. 24">24</verweis> Absätze 4 und 6, Artikel <verweis norm="Art. 26">26</verweis> Absatz 2, Artikel <verweis norm="Art. 27">27</verweis> Absätze 3, 4 und 5, Artikel <verweis norm="Art. 28">28</verweis> Absatz 1, Artikel <verweis norm="Art. 30">30</verweis> Absatz 2, Artikel <verweis norm="Art. 31">31</verweis> Absatz 1, Artikel <verweis norm="Art. 32">32</verweis>, Artikel <verweis norm="Art. 33">33</verweis> Absatz 1, Artikel <verweis norm="Art. 35">35</verweis> Absatz 1, Artikel <verweis norm="Art. 36">36</verweis> Absatz 1, Artikel <verweis norm="Art. 37">37</verweis> Absatz 1, Artikel <verweis norm="Art. 39">39</verweis> Absatz 1, Artikel <verweis norm="Art. 42">42</verweis> Absatz 1, Artikel <verweis norm="Art. 44">44</verweis> Absatz 1, Artikel <verweis norm="Art. 47">47</verweis> Absatz 1 und Artikel <verweis norm="Art. 49">49</verweis> Absatz 3 der Richtlinie (EU) 2022/2523 des Rates.<zeilenumbruch/>Darüber hinaus hat jeder großgeschriebene Ausdruck die gleiche Bedeutung wie in den entsprechenden Definitionen in Anhang VII Abschnitt I der vorliegenden Richtlinie.
+        </nummer>
+        <nummer zahl="10.">„spontaner Austausch“ die nicht systematische Übermittlung von Informationen zu jeder Zeit an einen anderen Mitgliedstaat ohne dessen vorheriges Ersuchen;</nummer>
+        <nummer zahl="11.">„Person“
+          <litera buchstabe="a)">eine natürliche Person;</litera>
+          <litera buchstabe="b)">eine juristische Person;</litera>
+          <litera buchstabe="c)">sofern diese Möglichkeit nach den geltenden Rechtsvorschriften besteht, eine Personenvereinigung, der die Rechtsfähigkeit zuerkannt wurde, die aber nicht über die Rechtsstellung einer juristischen Person verfügt, oder</litera>
+          <litera buchstabe="d)">alle anderen Rechtsvereinbarungen gleich welcher Art und Form — mit oder ohne Rechtspersönlichkeit — die Vermögensgegenstände besitzen oder verwalten, welche einschließlich der daraus erzielten Einkünfte einer der von dieser Richtlinie erfassten Steuern unterliegen;</litera>
+        </nummer>
+        <nummer zahl="12.">„auf elektronischem Wege“ die Verwendung elektronischer Anlagen zur Verarbeitung (einschließlich der Datenkomprimierung) und zum Speichern von Daten und unter Einsatz von Draht, Funk, optischer Technologien oder anderer elektromagnetischer Verfahren;</nummer>
+        <nummer zahl="13.">„CCN-Netz“ die gemeinsame Plattform auf der Grundlage des Gemeinsamen Kommunikationsnetzes (common communication network — CCN), die von der Union für jegliche elektronische Datenübertragung zwischen den zuständigen Behörden im Bereich Zoll und Steuern entwickelt wurde;</nummer>
+        <nummer zahl="14.">„grenzüberschreitender Vorbescheid“ eine Vereinbarung, eine Mitteilung oder ein anderes Instrument oder eine andere Maßnahme mit ähnlicher Wirkung, auch wenn sie bzw. es im Zuge einer Steuerprüfung erteilt bzw. getroffen, geändert oder erneuert wird, sofern sie bzw. es die folgenden Voraussetzungen erfüllt:
+          <litera buchstabe="a)">Sie bzw. es wird von bzw. im Namen der Regierung oder der Steuerbehörde eines Mitgliedstaats oder einer gebiets- oder verwaltungsmäßigen Gliederungseinheit eines Mitgliedstaats, einschließlich der lokalen Behörden, erteilt, geändert oder erneuert, unabhängig davon, ob sie bzw. es tatsächlich verwendet wird,</litera>
+          <litera buchstabe="b)">sie bzw. es wird für eine bestimmte Person oder eine Gruppe von Personen erteilt, geändert oder erneuert, und diese Person oder Gruppe von Personen kann sich darauf berufen,</litera>
+          <litera buchstabe="c)">sie bzw. es betrifft die Auslegung oder Anwendung einer Rechts- oder Verwaltungsvorschrift zur Handhabung oder Durchsetzung der Steuergesetze eines Mitgliedstaats oder seiner gebiets- oder verwaltungsmäßigen Gliederungseinheiten, einschließlich der lokalen Behörden,</litera>
+          <litera buchstabe="d)">sie bzw. es bezieht sich auf eine grenzüberschreitende Transaktion oder auf die Frage, ob durch die Tätigkeiten, denen eine Person in einem anderen Rechtsraum nachgeht, eine Betriebsstätte gegründet wird oder nicht, oder auf die Frage, ob eine natürliche Person in dem Mitgliedstaat, der den Vorbescheid erteilt, steuerlich ansässig ist oder nicht, und</litera>
+          <litera buchstabe="e)">
+            <satz zahl="1">sie bzw. es wird vor den Transaktionen oder den Tätigkeiten in dem anderen Rechtsraum, die möglicherweise als Gründung einer Betriebsstätte zu betrachten sind, oder vor Abgabe der Steuererklärung für den Zeitraum, in dem die Transaktion bzw. die Transaktionen oder Tätigkeiten erfolgten, erteilt.</satz>
+            <satz zahl="2">Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bereitstellung von Waren, Dienstleistungen oder Kapital oder den Einsatz materieller oder immaterieller Güter umfassen, wobei der Empfänger des grenzüberschreitenden Vorbescheids nicht unmittelbar beteiligt sein muss;</satz>
+          </litera>
+        </nummer>
+        <nummer zahl="15.">„Vorabverständigung über die Verrechnungspreisgestaltung“ eine Vereinbarung, eine Mitteilung oder ein anderes Instrument oder eine andere Maßnahme mit ähnlicher Wirkung — auch wenn sie bzw. es im Zuge einer Steuerprüfung getroffen, geändert oder erneuert wird —, sofern sie bzw. es die folgenden Voraussetzungen erfüllt:
+          <litera buchstabe="a)">Sie bzw. es wird von bzw. im Namen der Regierung oder der Steuerbehörde eines oder mehrerer Mitgliedstaaten oder seiner bzw. ihrer gebiets- oder verwaltungsmäßigen Gliederungseinheiten, einschließlich der lokalen Behörden, getroffen, geändert oder erneuert, unabhängig davon, ob sie tatsächlich verwendet wird oder nicht,</litera>
+          <litera buchstabe="b)">sie bzw. es wird für eine bestimmte Person oder eine Gruppe von Personen getroffen, geändert oder erneuert, und diese Person oder Gruppe von Personen kann sich darauf berufen, und</litera>
+          <litera buchstabe="c)">
+            <satz zahl="1">sie bzw. es legt im Vorfeld grenzüberschreitender Transaktionen zwischen verbundenen Unternehmen geeignete Kriterien zur Bestimmung der Verrechnungspreise für die betreffenden Transaktionen fest oder regelt die Zuweisung von Gewinnen an eine Betriebsstätte.</satz>
+            <satz zahl="2">Es handelt sich um verbundene Unternehmen, wenn ein Unternehmen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital eines anderen Unternehmens beteiligt ist oder wenn ein und dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder dem Kapital beider Unternehmen beteiligt sind.</satz>
+            <satz zahl="3">Verrechnungspreise sind Preise, zu denen ein Unternehmen materielle oder immaterielle Güter auf verbundene Unternehmen überträgt oder Dienstleistungen für ein verbundenes Unternehmen erbringt;</satz>
+          </litera>
+        </nummer>
+        <nummer zahl="16.">„grenzüberschreitende Transaktion“ für die Zwecke der Nummer 14 eine Transaktion oder Reihe von Transaktionen, bei der
+          <litera buchstabe="a)">nicht alle an der Transaktion oder Reihe von Transaktionen beteiligten Parteien in dem den grenzüberschreitenden Vorbescheid erteilenden, ändernden oder erneuernden Mitgliedstaat steuerlich ansässig sind,</litera>
+          <litera buchstabe="b)">eine der an der Transaktion oder Reihe von Transaktionen beteiligten Parteien gleichzeitig in mehreren Rechtsräumen steuerlich ansässig ist,</litera>
+          <litera buchstabe="c)">
+            <satz zahl="1">eine der an der Transaktion oder Reihe von Transaktionen beteiligten Parteien über eine Betriebsstätte Geschäftstätigkeiten in einem anderen Rechtsraum nachgeht und die Transaktion oder Reihe von Transaktionen Teil der Geschäftstätigkeiten der Betriebsstätte ist oder deren gesamte Geschäftstätigkeiten ausmachen.</satz>
+            <satz zahl="2">Bei einer grenzüberschreitenden Transaktion oder Reihe von grenzüberschreitenden Transaktionen kann es sich auch um Vorkehrungen handeln, die von einer Person in Bezug auf Geschäftstätigkeiten in einem anderen Rechtsraum getroffen werden, denen sie über eine Betriebsstätte nachgeht, oder</satz>
+          </litera>
+          <litera buchstabe="d)">es sich um eine Transaktion oder Reihe von Transaktionen handelt, die grenzübergreifende Auswirkungen haben.</litera>
+          <zeilenumbruch/>Für die Zwecke der Nummer 15 bezeichnet der Ausdruck „grenzüberschreitende Transaktion“ eine Transaktion oder Reihe von Transaktionen, an denen verbundene Unternehmen beteiligt sind, die nicht alle im Gebiet ein und desselben Rechtsraums steuerlich ansässig sind, oder bei denen eine Transaktion oder Reihe von Transaktionen grenzübergreifende Auswirkungen haben;
+        </nummer>
+        <nummer zahl="17.">Für die Zwecke der Nummern 15 und 16 bezeichnet „Unternehmen“ jede Form von Geschäftstätigkeit;</nummer>
+        <nummer zahl="18.">„grenzüberschreitende Gestaltungen“ eine Gestaltung, die entweder mehr als einen Mitgliedstaat oder einen Mitgliedstaat und ein Drittland betrifft, wobei mindestens eine der folgenden Bedingungen erfüllt ist:
+          <litera buchstabe="a)">Nicht alle an der Gestaltung Beteiligten sind im selben Hoheitsgebiet steuerlich ansässig;</litera>
+          <litera buchstabe="b)">einer oder mehrere der an der Gestaltung Beteiligten ist/sind gleichzeitig in mehreren Hoheitsgebieten steuerlich ansässig;</litera>
+          <litera buchstabe="c)">einer oder mehrere der an der Gestaltung Beteiligten übt/üben in einem anderen Hoheitsgebiet über eine dort gelegene Betriebsstätte eine Geschäftstätigkeit aus, und die Gestaltung stellt teilweise oder ganz die durch die Betriebsstätte ausgeübte Geschäftstätigkeit dar;</litera>
+          <litera buchstabe="d)">einer oder mehrere der an der Gestaltung Beteiligten übt/üben in einem anderen Hoheitsgebiet eine Tätigkeit aus, ohne dort steuerlich ansässig zu sein oder eine Betriebsstätte zu begründen;</litera>
+          <litera buchstabe="e)">eine solche Gestaltung hat möglicherweise Auswirkungen auf den automatischen Informationsaustausch oder die Identifizierung der wirtschaftlichen Eigentümer.</litera>
+          <zeilenumbruch/>Für die Zwecke der Nummern 18 bis 25 dieses Artikels, des Artikels <verweis norm="Art. 8ab">8ab</verweis> und des Anhangs IV kann es sich bei einer Gestaltung auch um eine Reihe von Gestaltungen handeln.<zeilenumbruch/>Eine Gestaltung kann mehr als einen Schritt oder Teil umfassen;
+        </nummer>
+        <nummer zahl="19.">„meldepflichtige grenzüberschreitende Gestaltung“ jede grenzüberschreitende Gestaltung, die mindestens eines der in Anhang IV aufgeführten Kennzeichen aufweist;</nummer>
+        <nummer zahl="20.">„Kennzeichen“ ein Merkmal oder eine Eigenschaft einer grenzüberschreitenden Gestaltung gemäß Anhang IV, das bzw. die auf ein potenzielles Risiko der Steuervermeidung hindeutet;</nummer>
+        <nummer zahl="21.">„Intermediär“ jede Person, die eine meldepflichtige grenzüberschreitende Gestaltung konzipiert, vermarktet, organisiert oder zur Umsetzung bereitstellt oder die die Umsetzung einer solchen Gestaltung verwaltet.<zeilenumbruch/>Dieser Ausdruck bezeichnet auch jede Person, die — unter Berücksichtigung der relevanten Fakten und Umstände und auf der Grundlage der verfügbaren Informationen sowie des einschlägigen Fachwissens und Verständnisses, die für die Erbringung solcher Dienstleistungen erforderlich sind, — weiß oder vernünftigerweise wissen müsste, dass sie unmittelbar oder über andere Personen Hilfe, Unterstützung oder Beratung im Hinblick auf Konzeption, Vermarktung, Organisation, Bereitstellung zur Umsetzung oder Verwaltung der Umsetzung einer meldepflichtigen grenzüberschreitenden Gestaltung geleistet hat.<zeilenumbruch/>Jede Person hat das Recht, Beweise zu erbringen, wonach sie nicht wusste oder vernünftigerweise nicht wissen konnte, dass sie an einer meldepflichtigen grenzüberschreitenden Gestaltung beteiligt war.<zeilenumbruch/>Die betreffende Person kann zu diesem Zweck alle relevanten Fakten und Umstände sowie verfügbaren Informationen und ihr einschlägiges Fachwissen und Verständnis geltend machen.<zeilenumbruch/>Damit eine Person als Intermediär fungieren kann, muss sie mindestens eine der folgenden zusätzlichen Bedingungen erfüllen:
+          <litera buchstabe="a)">Sie ist in einem Mitgliedstaat steuerlich ansässig;</litera>
+          <litera buchstabe="b)">sie hat eine Betriebsstätte in einem Mitgliedstaat, durch die die Dienstleistungen im Zusammenhang mit der Gestaltung erbracht werden;</litera>
+          <litera buchstabe="c)">sie ist nach dem Recht eines Mitgliedstaats eingetragen oder unterliegt dem Recht eines Mitgliedstaats;</litera>
+          <litera buchstabe="d)">sie ist in einem Mitgliedstaat Mitglied in einer Organisation für juristische, steuerliche oder beratende Dienstleistungen;</litera>
+        </nummer>
+        <nummer zahl="22.">„relevanter Steuerpflichtiger“ jede Person, der eine meldepflichtige grenzüberschreitende Gestaltung zur Umsetzung bereitgestellt wird oder die bereit ist, eine meldepflichtige grenzüberschreitende Gestaltung umzusetzen, oder die den ersten Schritt einer solchen Gestaltung umgesetzt hat;</nummer>
+        <nummer zahl="23.">„verbundenes Unternehmen“ für die Zwecke des Artikels <verweis norm="Art. 8ab">8ab</verweis> eine Person, die mit einer anderen Person auf mindestens eine der folgenden Arten verbunden ist:
+          <litera buchstabe="a)">Eine Person ist an der Geschäftsleitung einer anderen Person insofern beteiligt, als sie erheblichen Einfluss auf diese ausüben kann;</litera>
+          <litera buchstabe="b)">eine Person ist über eine Holdinggesellschaft, die über mehr als 25 % der Stimmrechte verfügt, an der Kontrolle einer anderen Person beteiligt;</litera>
+          <litera buchstabe="c)">eine Person ist über ein Eigentumsrecht, das unmittelbar oder mittelbar mehr als 25 % des Kapitals beträgt, am Kapital einer anderen Person beteiligt;</litera>
+          <litera buchstabe="d)">eine Person hat Anspruch auf mindestens 25 % der Gewinne einer anderen Person.</litera>
+          <zeilenumbruch/>Falls mehr als eine Person gemäß den Buchstaben a bis d an der Geschäftsleitung, der Kontrolle, dem Kapital oder den Gewinnen derselben Person beteiligt ist, gelten alle betroffenen Personen als verbundene Unternehmen.<zeilenumbruch/>Falls dieselben Personen gemäß den Buchstaben a bis d an der Geschäftsleitung, der Kontrolle, dem Kapital oder den Gewinnen von mehr als einer Person beteiligt sind, gelten alle betroffenen Personen als verbundene Unternehmen.<zeilenumbruch/>Für die Zwecke dieser Nummer wird eine Person, die in Bezug auf die Stimmrechte oder die Kapitalbeteiligung an einem Unternehmen gemeinsam mit einer anderen Person handelt, so behandelt, als würde sie eine Beteiligung an allen Stimmrechten oder dem gesamten Kapital dieses Unternehmens halten, die bzw. das von der anderen Person gehalten werden/wird.<zeilenumbruch/>Bei mittelbaren Beteiligungen wird die Erfüllung der Anforderungen gemäß Buchstabe c durch Multiplikation der Beteiligungsquoten an den nachgeordneten Unternehmen ermittelt.<zeilenumbruch/>Eine Person mit einer Stimmrechtsbeteiligung von mehr als 50 % gilt als Halter von 100 % der Stimmrechte.<zeilenumbruch/>Eine natürliche Person, ihr Ehepartner und ihre Verwandte in aufsteigender oder absteigender gerader Linie werden als eine einzige Person behandelt;
+        </nummer>
+        <nummer zahl="24.">„marktfähige Gestaltung“ eine grenzüberschreitende Gestaltung, die konzipiert wird, vermarktet wird, umsetzungsbereit ist oder zur Umsetzung bereitgestellt wird, ohne dass sie individuell angepasst werden muss;</nummer>
+        <nummer zahl="25.">„maßgeschneiderte Gestaltung“ jede grenzüberschreitende Gestaltung, bei der es sich nicht um eine marktfähige Gestaltung handelt;</nummer>
+        <nummer zahl="26.">Der Ausdruck „gemeinsame Prüfung“ bezeichnet behördliche Ermittlungen, die gemeinsam von den zuständigen Behörden von zwei oder mehr Mitgliedstaaten und in Bezug auf eine oder mehrere Personen von gemeinsamem oder ergänzendem Interesse für die zuständigen Behörden dieser Mitgliedstaaten durchgeführt werden;</nummer>
+        <nummer zahl="27.">
+          <satz zahl="1">Der Ausdruck „Verletzung des Datenschutzes“ bezeichnet eine Sicherheitsverletzung, die infolge vorsätzlicher rechtswidriger Handlungen, einer Fahrlässigkeit oder eines Unfalls zur Vernichtung, zum Verlust oder zur Veränderung von Informationen oder zu einem Vorfall des unangemessenen oder unbefugten Zugangs zu bzw. der unangemessenen oder unbefugten Offenlegung oder Nutzung von Informationen, unter anderem von übermittelten, gespeicherten oder auf sonstige Weise verarbeiteten personenbezogenen Daten, führt.</satz>
+          <satz zahl="2">Eine Verletzung des Datenschutzes kann die Vertraulichkeit, Verfügbarkeit und Integrität der Daten betreffen;</satz>
+        </nummer>
+        <nummer zahl="28.">„Dividenden von Unternehmen, deren Anteile nicht in einem Bankdepotkonto verwahrt werden“ Dividenden oder sonstige im Mitgliedstaat des Steuerpflichtigen als Dividenden behandelte Einkünfte, die auf ein anderes Konto als ein VERWAHRKONTO im Sinne von Anhang I Abschnitt VIII Unterabschnitt C Nummer 3 eingezahlt oder diesem gutgeschrieben werden;</nummer>
+        <nummer zahl="29.">„Lebensversicherungsprodukte, die nicht von anderen Rechtsakten der Union über den Austausch von Informationen oder vergleichbare Maßnahmen erfasst sind“ VERSICHERUNGSVERTRÄGE mit Ausnahme von RÜCKKAUFSFÄHIGEN VERSICHERUNGSVERTRÄGEN, die gemäß Anhang I Abschnitt I meldepflichtig sind und bei denen Leistungen aus den Verträgen im Todesfall eines Versicherungsnehmers zu zahlen sind;</nummer>
+        <nummer zahl="30.">„Distributed-Ledger-Adresse“ eine Distributed-Ledger-Adresse im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Nummer 18 der Verordnung (EU) 2023/1113 des Europäischen Parlaments und des Rates;</nummer>
+        <nummer zahl="31.">„Kunde“ für die Zwecke des Artikels <verweis norm="Art. 8ab">8ab</verweis> einen Intermediär oder relevanten Steuerpflichtigen, der im Zusammenhang mit einer meldepflichtigen grenzüberschreitenden Gestaltung Dienstleistungen, einschließlich Unterstützung, Beratung, Rechtsberatung oder Anleitung, von einem Intermediär erhält, der der gesetzlichen Verschwiegenheitspflicht unterliegt.</nummer>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Organisation</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Jeder Mitgliedstaat teilt der Kommission innerhalb eines Monats nach dem 11. März 2011 seine für die Zwecke dieser Richtlinie zuständige Behörde mit und informiert die Kommission unverzüglich über diesbezügliche Änderungen.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission stellt diese Information den anderen Mitgliedstaaten zur Verfügung und veröffentlicht die Liste der zuständigen Behörden der Mitgliedstaaten im Amtsblatt der Europäischen Union.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die zuständige Behörde benennt ein einziges zentrales Verbindungsbüro.</satz>
+            <satz zahl="2">Die zuständige Behörde ist dafür zuständig, die Kommission und die übrigen Mitgliedstaaten davon in Kenntnis zu setzen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Das zentrale Verbindungsbüro kann auch als die zuständige Stelle für die Verbindungen zur Kommission benannt werden.</satz>
+            <satz zahl="2">Die zuständige Behörde ist dafür zuständig, die Kommission davon in Kenntnis zu setzen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die zuständige Behörde jedes Mitgliedstaats kann Verbindungsstellen mit einer auf seinen nationalen Rechtsvorschriften oder innenpolitischen Grundsätzen beruhenden Zuständigkeit benennen.</satz>
+          <satz zahl="2">Das zentrale Verbindungsbüro ist dafür zuständig, das Verzeichnis der Verbindungsstellen auf dem neuesten Stand zu halten und es den zentralen Verbindungsbüros der anderen betroffenen Mitgliedstaaten und der Kommission zugänglich zu machen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die zuständige Behörde jedes Mitgliedstaats kann zuständige Bedienstete benennen.</satz>
+          <satz zahl="2">Das zentrale Verbindungsbüro ist dafür zuständig, das Verzeichnis der zuständigen Bediensteten auf dem neuesten Stand zu halten und es den zentralen Verbindungsbüros der anderen betroffenen Mitgliedstaaten und der Kommission zugänglich zu machen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die nach Maßgabe dieser Richtlinie an der Zusammenarbeit der Verwaltungsbehörden beteiligten Bediensteten gelten entsprechend den von den zuständigen Behörden festgelegten Regelungen in jedem Fall als für diesen Zweck zuständige Bedienstete.</absatz>
+        <absatz zahl="(6)">Wenn eine Verbindungsstelle oder ein zuständiger Bediensteter ein Ersuchen oder eine Antwort auf ein Ersuchen um Zusammenarbeit übermittelt bzw. entgegennimmt, unterrichtet sie/er das zentrale Verbindungsbüro ihres/seines Mitgliedstaats gemäß den von jenem Mitgliedstaat festgelegten Verfahren.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Erhält eine Verbindungsstelle oder ein zuständiger Bediensteter ein Ersuchen um Zusammenarbeit, das eine Tätigkeit außerhalb des ihr/ihm zugewiesenen Zuständigkeitsbereichs, der ihr/ihm nach den nationalen Rechtsvorschriften oder innenpolitischen Grundsätzen ihres/seines Mitgliedstaats zugewiesen ist, erfordert, so übermittelt sie/er dieses Ersuchen unverzüglich dem zentralen Verbindungsbüro ihres/seines Mitgliedstaats und teilt dies der ersuchenden Behörde mit.</satz>
+          <satz zahl="2">In einem solchen Fall beginnt die Frist nach Artikel <verweis norm="Art. 7">7</verweis> am Tag nach der Weiterleitung des Ersuchens um Zusammenarbeit an das zentrale Verbindungsbüro.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Informationsaustausch</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020010">
+      <bezeichnung>ABSCHNITT I</bezeichnung>
+      <titel>Informationsaustausch auf Ersuchen</titel>
+    </gliederung>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Verfahren für den Informationsaustausch auf Ersuchen</titel>
+      <text>Auf Ersuchen der ersuchenden Behörde übermittelt die ersuchte Behörde der ersuchenden Behörde alle in Artikel <verweis norm="Art. 1">1</verweis> Absatz 1 genannten Informationen, die sie besitzt oder die sie im Anschluss an behördliche Ermittlungen erhalten hat.</text>
+    </norm>
+    <norm id="5a">
+      <bezeichnung>Artikel 5a</bezeichnung>
+      <titel>Voraussichtliche Erheblichkeit</titel>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke eines Ersuchens gemäß Artikel <verweis norm="Art. 5">5</verweis> sind die erbetenen Informationen voraussichtlich erheblich, wenn die ersuchende Behörde zum Zeitpunkt des Ersuchens der Ansicht ist, dass ihrem nationalen Recht zufolge die realistische Möglichkeit besteht, dass die erbetenen Informationen für die Steuerangelegenheiten eines oder mehrerer anhand des Namens oder anderer Kriterien identifizierter Steuerpflichtiger erheblich und für die Zwecke der Ermittlung gerechtfertigt sein werden.</absatz>
+        <absatz zahl="(2)">Zum Nachweis der voraussichtlichen Erheblichkeit der erbetenen Informationen übermittelt die ersuchende Behörde der ersuchten Behörde mindestens die folgenden Informationen:
+          <litera buchstabe="a)">der steuerliche Zweck, zu dem die Informationen beantragt werden, und</litera>
+          <litera buchstabe="b)">eine Spezifizierung der für Verwaltungszwecke oder die Durchsetzung des nationalen Rechts erforderlichen Informationen.</litera>
+        </absatz>
+        <absatz zahl="(3)">Bezieht sich das Ersuchen gemäß Artikel <verweis norm="Art. 5">5</verweis> auf eine Gruppe von Steuerpflichtigen, die nicht einzeln identifiziert werden können, übermittelt die ersuchende Behörde der ersuchten Behörde mindestens die folgenden Informationen:
+          <litera buchstabe="a)">eine ausführliche Beschreibung der Gruppe,</litera>
+          <litera buchstabe="b)">eine Erläuterung des anwendbaren Rechts und des Sachverhalts, der Anlass zu der Vermutung gibt, dass die Steuerpflichtigen dieser Gruppe das anwendbare Recht nicht eingehalten haben,</litera>
+          <litera buchstabe="c)">eine Erläuterung, wie die erbetenen Informationen dazu beitragen würden, die Einhaltung des anwendbaren Rechts durch die Steuerpflichtigen der Gruppe festzustellen, und</litera>
+          <litera buchstabe="d)">sofern relevant, Sachverhalt und Umstände in Bezug auf die Beteiligung eines Dritten, der aktiv zur potenziellen Nichteinhaltung des anwendbaren Rechts durch die Steuerpflichtigen der Gruppe beigetragen hat.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Behördliche Ermittlungen</titel>
+      <text>
+        <absatz zahl="(1)">Die ersuchte Behörde trifft Vorkehrungen dafür, dass alle behördlichen Ermittlungen durchgeführt werden, die zur Beschaffung der in Artikel <verweis norm="Art. 5">5</verweis> genannten Informationen notwendig sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das in Artikel <verweis norm="Art. 5">5</verweis> genannte Ersuchen kann ein begründetes Ersuchen um eine behördliche Ermittlung enthalten.</satz>
+          <satz zahl="2">Ist die ersuchte Behörde der Auffassung, dass keine behördlichen Ermittlungen erforderlich sind, so teilt sie der ersuchenden Behörde unverzüglich die Gründe hierfür mit.</satz>
+        </absatz>
+        <absatz zahl="(3)">Zur Beschaffung der erbetenen Informationen oder zur Durchführung der erbetenen behördlichen Ermittlungen geht die ersuchte Behörde nach denselben Verfahren vor, die sie anwenden würde, wenn sie von sich aus oder auf Ersuchen einer anderen Behörde des eigenen Mitgliedstaats handeln würde.</absatz>
+        <absatz zahl="(4)">Die ersuchte Behörde übermittelt Urschriften, sofern die ersuchende Behörde eigens darum bittet und die geltenden Rechtsvorschriften des Mitgliedstaats der ersuchten Behörde dem nicht entgegenstehen.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Fristen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die ersuchte Behörde stellt die in Artikel <verweis norm="Art. 5">5</verweis> genannten Informationen möglichst rasch, spätestens jedoch drei Monate nach dem Tag des Eingangs des Ersuchens zur Verfügung.</satz>
+            <satz zahl="2">Ist die ersuchte Behörde jedoch nicht in der Lage, auf ein Ersuchen fristgerecht zu antworten, so unterrichtet sie die ersuchende Behörde unverzüglich, spätestens jedoch innerhalb von drei Monaten nach Erhalt des Ersuchens, über die Gründe, die einer fristgerechten Antwort entgegenstehen, sowie über den Zeitpunkt, an dem sie dem Ersuchen voraussichtlich nachkommen kann.</satz>
+            <satz zahl="3">Die diesbezügliche Frist beträgt höchstens sechs Monate ab dem Tag des Eingangs des Ersuchens.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ist die ersuchte Behörde jedoch bereits im Besitz dieser Informationen, so werden sie innerhalb von zwei Monaten ab jenem Tag zur Verfügung gestellt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">In bestimmten besonders gelagerten Fällen können zwischen der ersuchten und der ersuchenden Behörde andere als die in Absatz 1 vorgesehenen Fristen vereinbart werden.</absatz>
+        <absatz zahl="(3)">Die ersuchte Behörde bestätigt der ersuchenden Behörde unverzüglich, spätestens jedoch sieben Arbeitstage nach Erhalt des Ersuchens, möglichst auf elektronischem Wege den Erhalt dieses Ersuchens.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die ersuchte Behörde unterrichtet die ersuchende Behörde innerhalb eines Monats nach Erhalt des Ersuchens über eventuell bestehende Mängel in dem Ersuchen und gegebenenfalls erforderliche zusätzliche Hintergrundinformationen.</satz>
+          <satz zahl="2">In diesem Fall beginnt die Frist gemäß Absatz 1 am Tag nach dem Eingang der von der ersuchten Behörde angeforderten zusätzlichen Informationen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Ist die ersuchte Behörde nicht in der Lage, auf ein Ersuchen fristgerecht zu antworten, so unterrichtet sie die ersuchende Behörde unverzüglich, spätestens jedoch innerhalb von drei Monaten nach Erhalt des Ersuchens, über die Gründe, die einer fristgerechten Antwort entgegenstehen, sowie über den Zeitpunkt, an dem sie dem Ersuchen voraussichtlich nachkommen kann.</absatz>
+        <absatz zahl="(6)">Ist die ersuchte Behörde nicht im Besitz der erbetenen Informationen und nicht in der Lage, dem Informationsersuchen nachzukommen, oder lehnt sie es aus den in Artikel <verweis norm="Art. 17">17</verweis> genannten Gründen ab, ihm nachzukommen, so teilt sie der ersuchenden Behörde unverzüglich, spätestens jedoch innerhalb eines Monats nach Erhalt des Ersuchens, die Gründe mit.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020">
+      <bezeichnung>ABSCHNITT II</bezeichnung>
+      <titel>Verpflichtender automatischer Informationsaustausch</titel>
+    </gliederung>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Umfang und Voraussetzungen des verpflichtenden automatischen Informationsaustauschs</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die zuständige Behörde jedes Mitgliedstaats übermittelt im Wege des automatischen Austauschs der zuständigen Behörde jedes anderen Mitgliedstaats alle Informationen, die über ansässige Personen des anderen Mitgliedstaats in Bezug auf die folgenden bestimmten Arten von Einkünften und Vermögen, wie sie jeweils im Sinne des nationalen Rechts des die Informationen übermittelnden Mitgliedstaats zu verstehen sind, verfügbar sind:
+            <litera buchstabe="a)">Einkünfte aus unselbstständiger Arbeit,</litera>
+            <litera buchstabe="b)">Aufsichtsrats- oder Verwaltungsratsvergütungen,</litera>
+            <litera buchstabe="c)">Einkünfte aus Lebensversicherungsprodukten, die nicht von anderen Rechtsakten der Union über den Austausch von Informationen oder vergleichbare Maßnahmen erfasst sind,</litera>
+            <litera buchstabe="d)">Ruhegehälter,</litera>
+            <litera buchstabe="e)">Eigentum an unbeweglichem Vermögen und Einkünfte daraus,</litera>
+            <litera buchstabe="f)">Lizenzgebühren,</litera>
+            <litera buchstabe="g)">Dividenden von Unternehmen, deren Anteile nicht in einem Bankdepotkonto verwahrt werden, bei denen es sich nicht um Einkünfte aus Dividenden handelt, die gemäß Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> oder <verweis norm="Art. 6">6</verweis> der Richtlinie 2011/96/EU des Rates von der Körperschaftsteuer befreit sind.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Für am oder nach dem 1. Januar 2024 beginnende Besteuerungszeiträume bemühen sich die Mitgliedstaaten, die durch den Ansässigkeitsmitgliedstaat für ansässige Personen ausgestellte Steueridentifikationsnummer in die Übermittlung der in Unterabsatz 1 genannten Informationen aufzunehmen.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Mitgliedstaaten unterrichten die Kommission jährlich über mindestens zwei der in Unterabsatz 1 aufgeführten Arten von Einkünften und Vermögen, zu denen sie Informationen über in einem anderen Mitgliedstaat ansässige Personen übermitteln.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Bis zum 1. Januar 2024 unterrichten die Mitgliedstaaten die Kommission über mindestens vier der in Absatz 1 Unterabsatz 1 aufgeführten Arten von Einkünften und Vermögen, zu denen die zuständige Behörde jedes Mitgliedstaats im Wege des automatischen Austauschs der zuständigen Behörde jedes anderen Mitgliedstaats Informationen über die in diesem anderen Mitgliedstaat ansässigen Personen übermittelt.</satz>
+            <satz zahl="2">Diese Informationen beziehen sich auf Besteuerungszeiträume, die am oder nach dem 1. Januar 2025 beginnen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bis zum 1. Januar 2026 unterrichten die Mitgliedstaaten die Kommission über mindestens fünf der in Absatz 1 Unterabsatz 1 aufgeführten Arten von Einkünften und Vermögen, zu denen die zuständige Behörde jedes Mitgliedstaats im Wege des automatischen Austauschs der zuständigen Behörde jedes anderen Mitgliedstaats Informationen über die in diesem anderen Mitgliedstaat ansässigen Personen übermittelt.</satz>
+            <satz zahl="2">Diese Informationen beziehen sich auf Besteuerungszeiträume, die am oder nach dem 1. Januar 2026 beginnen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die zuständige Behörde eines Mitgliedstaats kann der zuständigen Behörde jedes anderen Mitgliedstaats mitteilen, dass sie keine Informationen über eine oder mehrere der in Absatz 1 genannten Arten von Einkünften und Vermögen zu erhalten wünscht.</satz>
+            <satz zahl="2">Sie setzt auch die Kommission hiervon in Kenntnis.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ein Mitgliedstaat kann als ein Mitgliedstaat betrachtet werden, der keine Informationen nach Absatz 1 zu erhalten wünscht, wenn er die Kommission über keine einzige Art von Einkünften und Vermögen unterrichtet, zu denen er Informationen zur Verfügung hat.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3a)">
+          <unterabsatz zahl="[1]">Jeder Mitgliedstaat ergreift die notwendigen Maßnahmen, um seine MELDENDEN FINANZINSTITUTE zur Befolgung der in den Anhängen I und II enthaltenen Melde- und Sorgfaltsvorschriften und zur Gewährleistung einer wirksamen Anwendung und Einhaltung jener Vorschriften im Einklang mit Anhang I Abschnitt IX zu verpflichten.</unterabsatz>
+          <unterabsatz zahl="[2]">Gemäß den geltenden Melde- und Sorgfaltsvorschriften in den Anhängen I und II tauscht die zuständige Behörde jedes Mitgliedstaats innerhalb der in Absatz 6 Buchstabe b festgelegten Frist nach einem automatisierten Verfahren die folgenden Informationen über ein MELDEPFLICHTIGES KONTO in Bezug auf Besteuerungszeiträume ab dem 1. Januar 2016 mit der zuständigen Behörde jedes anderen Mitgliedstaats aus:
+            <litera buchstabe="a)">Name, Anschrift, STEUERIDENTIFIKATIONSNUMMER(N) sowie Geburtsdatum und -ort (bei natürlichen Personen) jeder MELDEPFLICHTIGEN PERSON, die KONTOINHABER ist, sowie bei einem RECHTSTRÄGER, der KONTOINHABER ist und für den nach Anwendung von Verfahren zur Erfüllung der Sorgfaltspflichten nach den Anhängen I und II eine oder mehrere BEHERRSCHENDE PERSONEN ermittelt wurden, die MELDEPFLICHTIGEN PERSONEN sind, Name, Anschrift und STEUERIDENTIFIKATIONSNUMMER(N) des RECHTSTRÄGERS sowie Name, Anschrift, STEUERIDENTIFIKATIONSNUMMER(N), Geburtsdatum und -ort jeder MELDEPFLICHTIGEN PERSON,</litera>
+            <litera buchstabe="b)">Kontonummer (oder funktionale Entsprechung, wenn keine Kontonummer vorhanden),</litera>
+            <litera buchstabe="c)">Name und (gegebenenfalls) Identifikationsnummer des MELDENDEN FINANZINSTITUTS,</litera>
+            <litera buchstabe="d)">Kontosaldo oder -wert (einschließlich des BARWERTS oder Rückkaufwerts bei RÜCKKAUFFÄHIGEN VERSICHERUNGS- oder RENTENVERSICHERUNGSVERTRÄGEN) zum Ende des betreffenden Kalenderjahrs oder eines anderen geeigneten Meldezeitraums oder, wenn das Konto im Laufe des Jahres beziehungsweise Zeitraums aufgelöst wurde, die Auflösung des Kontos,</litera>
+            <litera buchstabe="e)">bei VERWAHRKONTEN:
+              <litera buchstabe="i)">Gesamtbruttobetrag der Zinsen, Gesamtbruttobetrag der Dividenden und Gesamtbruttobetrag anderer Einkünfte, die mittels der auf dem Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto (oder in Bezug auf das Konto) im Laufe des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums eingezahlt oder dem Konto gutgeschrieben wurden, sowie</litera>
+              <litera buchstabe="ii)">Gesamtbruttoerlöse aus der Veräußerung oder dem Rückkauf von FINANZVERMÖGEN, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden und für die das MELDENDE FINANZINSTITUT als Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter für den KONTOINHABER tätig war,</litera>
+            </litera>
+            <litera buchstabe="f)">bei EINLAGEKONTEN der Gesamtbruttobetrag der Zinsen, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden,</litera>
+            <litera buchstabe="g)">bei allen anderen Konten, die nicht unter Buchstabe e oder f aufgeführt sind, der Gesamtbruttobetrag, der in Bezug auf das Konto während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums an den KONTOINHABER gezahlt oder ihm gutgeschrieben wurde und für den das MELDENDE FINANZINSTITUT Schuldner ist, einschließlich der Gesamthöhe aller Einlösungsbeträge, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums an den KONTOINHABER geleistet wurden,</litera>
+            <litera buchstabe="h)">ob für jeden KONTOINHABER eine gültige Selbstauskunft vorgelegt wurde,</litera>
+            <litera buchstabe="i)">die Funktion(en), aufgrund derer jede MELDEPFLICHTIGE PERSON, die eine BEHERRSCHENDE PERSON eines RECHTSTRÄGER-KONTOINHABERS ist, eine BEHERRSCHENDE PERSON des RECHTSTRÄGERS ist, und ob für jede solche MELDEPFLICHTIGE PERSON eine gültige Selbstauskunft vorgelegt wurde,</litera>
+            <litera buchstabe="j)">die Art des Kontos, ob es sich bei dem Konto um ein BESTEHENDES KONTO oder ein NEUKONTO handelt und ob es sich um ein gemeinsames Konto handelt, einschließlich der Anzahl der KONTOINHABER des gemeinsamen Kontos, sowie</litera>
+            <litera buchstabe="k)">bei EIGENKAPITALBETEILIGUNG an einem INVESTMENTUNTERNEHMEN, bei denen es sich um eine Rechtsvereinbarung handelt, die Funktion(en), aufgrund derer die MELDEPFLICHTIGE PERSON Eigner einer EIGENKAPITALBETEILIGUNG ist.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Für die Zwecke des Informationsaustauschs nach diesem Absatz und sofern dieser Absatz oder die Anhänge I oder II nichts Gegenteiliges vorsehen, werden der Betrag und die Einordnung von Zahlungen zugunsten eines MELDEPFLICHTIGEN KONTOS nach den nationalen Rechtsvorschriften des die Informationen übermittelnden Mitgliedstaats bestimmt.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Unterabsätze 1 und 2 dieses Absatzes haben Vorrang vor Absatz 1 Buchstabe c oder jedem anderen Rechtsinstrument der Union, soweit der betreffende Informationsaustausch in den Geltungsbereich des Absatzes 1 Buchstabe c oder des anderen Rechtsinstruments der Union fallen würde.</unterabsatz>
+          <unterabsatz zahl="[5]">Die zuständige Behörde jedes Mitgliedstaats übermittelt die in Unterabsatz 2 Buchstaben h bis k genannten Informationen über Besteuerungszeiträume ab dem 1. Januar 2026.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Bis zum 1. Juli 2016 unterbreiten die Mitgliedstaaten der Kommission jährlich Statistiken zum Umfang des automatischen Informationsaustauschs und soweit möglich Angaben zu den administrativen und anderen einschlägigen Kosten und Nutzen des erfolgten Austauschs von Informationen und zu allen möglichen Änderungen, sowohl bezüglich der Steuerverwaltungen als auch für Dritte.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Vor dem 1. Juli 2017 legt die Kommission einen Bericht vor, der bezüglich der Statistiken und erhaltenen Informationen betreffend Fragen wie administrative und andere einschlägige Kosten und Nutzen des automatischen Austauschs von Informationen sowie die damit verbundenen praktischen Aspekte einen Überblick sowie eine Bewertung enthält.</satz>
+            <satz zahl="2">Die Kommission legt dem Rat gegebenenfalls einen Vorschlag zu den in Absatz 1 festgelegten Arten von Einkünften und Vermögen und Voraussetzungen, einschließlich der Voraussetzung, dass Informationen über in anderen Mitgliedstaaten ansässige Personen verfügbar sein müssen, oder zu den in Absatz 3a genannten Posten oder zu beidem vor.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Bei der Prüfung eines von der Kommission vorgelegten Vorschlags bewertet der Rat, ob die Effizienz und das Funktionieren des automatischen Austauschs von Informationen weiter zu verbessern und die entsprechenden Anforderungen zu erhöhen sind, um dafür zu sorgen, dass
+            <litera buchstabe="a)">die zuständige Behörde jedes Mitgliedstaats im Wege des automatischen Austauschs der zuständigen Behörde jedes anderen Mitgliedstaats Informationen in Bezug auf Besteuerungszeiträume ab 1. Januar 2017 übermittelt, die in jenem anderen Mitgliedstaat ansässige Personen in Bezug auf alle der in Absatz 1 aufgeführten Arten von Einkünften und Vermögen, wie sie jeweils im Sinne des nationalen Rechts des die Informationen übermittelnden Mitgliedstaats zu verstehen sind, betreffen; und</litera>
+            <litera buchstabe="b)">die Liste der Arten und Posten von Einkünften und Vermögen in den Absätzen 1 und 3a um andere Arten und Posten von Einkünften und Vermögen, einschließlich Lizenzgebühren, erweitert wird.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Die Übermittlung der Informationen erfolgt wie folgt:
+          <litera buchstabe="a)">für die in Absatz 1 festgelegten Arten von Einkünften und Vermögen mindestens einmal jährlich, innerhalb von sechs Monaten nach Ablauf des Steuerjahres des Mitgliedstaats, in dem die Information verfügbar wurde;</litera>
+          <litera buchstabe="b)">für die in Absatz 3a festgelegten Informationen jährlich innerhalb von neun Monaten nach Ablauf des Kalenderjahrs oder des entsprechenden Meldezeitraums, auf den sich die Information bezieht.</litera>
+        </absatz>
+        <absatz zahl="(7)">Die Kommission legt gemäß dem Verfahren nach Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 vor dem in Artikel <verweis norm="Art. 29">29</verweis> Absatz 1 genannten Zeitpunkt die praktischen Regelungen des automatischen Informationsaustauschs fest.</absatz>
+        <absatz zahl="(7a)">Die Mitgliedstaaten gewährleisten, dass Rechtsträger und Konten, die als NICHT MELDENDE FINANZINSTITUTE bzw. AUSGENOMMENE KONTEN zu behandeln sind, allen Anforderungen gemäß Anhang I Abschnitt VIII Unterabschnitt B Nummer 1 Buchstabe c und Unterabschnitt C Nummer 17 Buchstabe g genügen und insbesondere, dass der Status eines FINANZINSTITUTS als NICHT MELDENDES FINANZINSTITUT oder der Status eines Kontos als AUSGENOMMENES KONTO dem Zweck dieser Richtlinie nicht entgegensteht.</absatz>
+        <absatz zahl="(8)">Vereinbaren Mitgliedstaaten in bi- oder multilateralen Abkommen mit anderen Mitgliedstaaten den automatischen Austausch von Informationen für weitere Arten von Einkünften und Vermögen, so teilen sie der Kommission diese Abkommen mit und diese macht diese Abkommen allen anderen Mitgliedstaaten zugänglich.</absatz>
+      </text>
+    </norm>
+    <norm id="8a">
+      <bezeichnung>Artikel 8a</bezeichnung>
+      <titel>Umfang und Voraussetzungen des verpflichtenden automatischen Informationsaustauschs über grenzüberschreitende Vorbescheide und Vorabverständigungen über die Verrechnungspreisgestaltung</titel>
+      <text>
+        <absatz zahl="(1)">Die zuständige Behörde eines Mitgliedstaats, in dem nach dem 31. Dezember 2016 ein grenzüberschreitender Vorbescheid oder eine Vorabverständigung über die Verrechnungspreisgestaltung erteilt bzw. getroffen, geändert oder erneuert wurde, übermittelt im Wege des automatischen Austauschs den zuständigen Behörden aller anderen Mitgliedstaaten sowie der Europäischen Kommission die Informationen darüber, mit der Einschränkung, die für die Fälle nach Absatz 8 dieses Artikels gemäß den geltenden nach Artikel <verweis norm="Art. 21">21</verweis> angenommenen praktischen Regelungen gilt.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Ferner übermittelt die zuständige Behörde eines Mitgliedstaats den zuständigen Behörden aller anderen Mitgliedstaaten sowie der Europäischen Kommission, unter Berücksichtigung der Einschränkung nach Absatz 8 dieses Artikels, gemäß den geltenden nach Artikel <verweis norm="Art. 21">21</verweis> angenommenen praktischen Regelungen Informationen über grenzüberschreitende Vorbescheide und Vorabverständigungen über die Verrechnungspreisgestaltung, die innerhalb eines Zeitraums von fünf Jahren vor dem 1. Januar 2017 erteilt bzw. getroffen, geändert oder erneuert wurden.</unterabsatz>
+          <unterabsatz zahl="[2]">Falls diese grenzüberschreitenden Vorbescheide und Vorabverständigungen über die Verrechnungspreisgestaltung in der Zeit zwischen dem 1. Januar 2012 und dem 31. Dezember 2013 erteilt bzw. getroffen, geändert oder erneuert wurden, erfolgt diese Informationsübermittlung unter der Voraussetzung, dass sie am 1. Januar 2014 noch gültig waren.</unterabsatz>
+          <unterabsatz zahl="[3]">Falls diese grenzüberschreitenden Vorbescheide und Vorabverständigungen über die Verrechnungspreisgestaltung in der Zeit zwischen dem 1. Januar 2014 und dem 31. Dezember 2016 erteilt bzw. getroffen, geändert oder erneuert wurden, erfolgt diese Informationsübermittlung unabhängig davon, ob sie noch gültig sind oder nicht.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Mitgliedstaaten können Informationen über grenzüberschreitende Vorbescheide und Vorabverständigungen über die Verrechnungspreisgestaltung, die vor dem 1. April 2016 für eine bestimmte Person oder für eine Gruppe von Personen erteilt bzw. getroffen, geändert oder erneuert wurden, ausgenommen diejenigen, die hauptsächlich Finanz- und Investitionstätigkeiten ausüben, mit einem — im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Absatz 5 der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates — gruppenweiten Jahresnettoumsatzerlös von weniger als 40000000 EUR (oder dem entsprechenden Betrag in einer anderen Währung) in dem Geschäftsjahr, das vor dem Zeitpunkt liegt, zu dem der grenzüberschreitende Vorbescheid bzw. die Vorabverständigung über die Verrechnungspreisgestaltung erteilt bzw. getroffen, geändert oder erneuert wird, von der in diesem Absatz genannten Übermittlung ausnehmen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Bilaterale oder multilaterale Vorabverständigungen über die Verrechnungspreisgestaltung mit Drittländern werden vom Geltungsbereich des automatischen Informationsaustausch gemäß diesem Artikel ausgenommen, sofern das internationale Steuerabkommen, in dessen Rahmen die Vorabverständigung über die Verrechnungspreisgestaltung ausgehandelt wurde, eine Weitergabe an Dritte nicht erlaubt.</satz>
+            <satz zahl="2">Solche bilateralen oder multilateralen Vorabverständigungen über die Verrechnungspreisgestaltung werden gemäß Artikel <verweis norm="Art. 9">9</verweis> ausgetauscht, sofern das internationale Steuerabkommen, in dessen Rahmen die Vorabverständigung über die Verrechnungspreisgestaltung ausgehandelt wurde, eine Weitergabe erlaubt und die zuständige Behörde des Drittlandes die Weitergabe der Informationen genehmigt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Sollten die bilateralen oder multilateralen Vorabverständigungen über die Verrechnungspreisgestaltung jedoch vom automatischen Informationsaustausch gemäß Unterabsatz 1 Satz 1 dieses Absatzes ausgenommen sein, so werden stattdessen die Informationen nach Absatz 6 dieses Artikels, die in dem Ersuchen, das zum Treffen einer solchen bilateralen oder multilateralen Vorabverständigung über die Verrechnungspreisgestaltung geführt hat, aufgeführt sind, gemäß den Absätzen 1 und 2 dieses Artikels ausgetauscht.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die Absätze 1 und 2 gelten nicht in Fällen, in denen ein grenzüberschreitender Vorbescheid ausschließlich die Steuerangelegenheiten einer oder mehrerer natürlicher Personen betrifft, es sei denn, ein solcher grenzüberschreitender Vorbescheid wurde nach dem 1. Januar 2026 erteilt, geändert oder erneuert und:
+            <litera buchstabe="a)">der Betrag der Transaktion oder der Reihe von Transaktionen des grenzüberschreitenden Vorbescheids übersteigt 1500000 EUR (oder den entsprechenden Betrag in einer anderen Währung), sofern dieser Betrag im grenzüberschreitenden Vorbescheid angegeben ist, oder</litera>
+            <litera buchstabe="b)">in dem grenzüberschreitenden Vorbescheid wird festgestellt, ob eine Person in dem Mitgliedstaat, der den Vorbescheid erteilt, steuerlich ansässig ist oder nicht.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Für die Zwecke des Unterabsatzes 1 Buchstabe a und unbeschadet des im grenzüberschreitenden Vorbescheid genannten Betrags umfasst der Betrag des grenzüberschreitenden Vorbescheids im Falle einer Reihe von Transaktionen, die verschiedene Waren, Dienstleistungen oder Vermögenswerte betrifft, den zugrunde liegenden Gesamtwert.</satz>
+            <satz zahl="2">Die Beträge werden nicht aggregiert, wenn dieselben Waren, Dienstleistungen oder Vermögenswerte Gegenstand mehrerer Transaktionen sind.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Ungeachtet des Unterabsatzes 1 Buchstabe b schließt der Austausch von Informationen über grenzüberschreitende Vorbescheide, die natürliche Personen betreffen, keine Vorbescheide über die Quellenbesteuerung in Bezug auf Einkünfte Gebietsfremder aus unselbstständiger Arbeit, Aufsichtsrats- oder Verwaltungsratsvergütungen oder Ruhegehälter ein.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Der Informationsaustausch erfolgt
+          <litera buchstabe="a)">in Bezug auf die gemäß Absatz 1 ausgetauschten Informationen unverzüglich nach Erteilen bzw. Treffen, Änderung oder Erneuerung der grenzüberschreitenden Vorbescheide oder Vorabverständigungen über die Verrechnungspreisgestaltung und spätestens drei Monate nach Ablauf des Kalenderhalbjahrs, in dem die grenzüberschreitenden Vorbescheide oder Vorabverständigungen über die Verrechnungspreisgestaltung erteilt bzw. getroffen, geändert oder erneuert wurden;</litera>
+          <litera buchstabe="b)">in Bezug auf die gemäß Absatz 2 ausgetauschten Informationen vor dem 1. Januar 2018.</litera>
+        </absatz>
+        <absatz zahl="(6)">Die von einem Mitgliedstaat gemäß den Absätzen 1 und 2 dieses Artikels zu übermittelnden Informationen müssen Folgendes enthalten:
+          <litera buchstabe="a)">Angaben zu der Person — mit Ausnahme von natürlichen Personen, es sei denn, der grenzüberschreitende Vorbescheid betrifft eine natürliche Person und wird gemäß den Absätzen 1 und 4 übermittelt — und gegebenenfalls zu der Gruppe von Personen, der sie angehört;</litera>
+          <litera buchstabe="b)">eine Zusammenfassung des Inhalts des grenzüberschreitenden Vorbescheids oder der Vorabverständigung über die Verrechnungspreisgestaltung, einschließlich einer Beschreibung der relevanten Geschäftstätigkeiten oder Transaktionen oder Reihen von Transaktionen und aller anderen Informationen, die der zuständigen Behörde bei der Bewertung eines potenziellen Steuerrisikos behilflich sein könnten, ohne zur Preisgabe eines Handels-, Gewerbe- oder Berufsgeheimnisses oder eines Geschäftsverfahrens oder zur Preisgabe von Informationen zu führen, die die öffentliche Ordnung verletzen würde;</litera>
+          <litera buchstabe="c)">das jeweilige Datum der Erteilung bzw. des Treffens, der Änderung oder der Erneuerung des grenzüberschreitenden Vorbescheids bzw. der Vorabverständigung über die Verrechnungspreisgestaltung;</litera>
+          <litera buchstabe="d)">den Tag des Beginns der Geltungsdauer des grenzüberschreitenden Vorbescheids bzw. der Vorabverständigung über die Verrechnungspreisgestaltung, falls angegeben;</litera>
+          <litera buchstabe="e)">den Tag des Ablaufs der Geltungsdauer des grenzüberschreitenden Vorbescheids bzw. der Vorabverständigung über die Verrechnungspreisgestaltung, falls angegeben;</litera>
+          <litera buchstabe="f)">die Art des grenzüberschreitenden Vorbescheids bzw. der Vorabverständigung über die Verrechnungspreisgestaltung;</litera>
+          <litera buchstabe="g)">den Betrag der Transaktion oder Reihe von Transaktionen des grenzüberschreitenden Vorbescheids bzw. der Vorabverständigung über die Verrechnungspreisgestaltung, sofern dieser Betrag im grenzüberschreitenden Vorbescheid bzw. in der Vorabverständigung über die Verrechnungspreisgestaltung angegeben ist;</litera>
+          <litera buchstabe="h)">im Falle einer Vorabverständigung über die Verrechnungspreisgestaltung eine Beschreibung der bei der Festlegung der Verrechnungspreise zugrunde gelegten Kriterien oder den Verrechnungspreis;</litera>
+          <litera buchstabe="i)">im Falle einer Vorabverständigung über die Verrechnungspreisgestaltung Angaben zu dem der Festlegung der Verrechnungspreise zugrunde gelegten Verfahren oder den Verrechnungspreis;</litera>
+          <litera buchstabe="j)">gegebenenfalls Angaben zu den anderen Mitgliedstaaten, die wahrscheinlich von dem grenzüberschreitenden Vorbescheid oder der Vorabverständigung über die Verrechnungspreisgestaltung betroffen sind;</litera>
+          <litera buchstabe="k)">gegebenenfalls Identifizierungsangaben zu allen Personen — mit Ausnahme von natürlichen Personen, es sei denn, der grenzüberschreitende Vorbescheid betrifft eine natürliche Person und wird gemäß den Absätzen 1 und 4 übermittelt — in den anderen Mitgliedstaaten, die wahrscheinlich von dem grenzüberschreitenden Vorbescheid oder der Vorabverständigung über die Verrechnungspreisgestaltung betroffen sind (sowie Angaben dazu, zu welchen Mitgliedstaaten die betreffenden Personen in Beziehung stehen); und</litera>
+          <litera buchstabe="l)">Angaben dazu, ob die übermittelten Informationen auf dem grenzüberschreitenden Vorbescheid bzw. der Vorabverständigung über die Verrechnungspreisgestaltung selbst beruhen oder auf einem Ersuchen gemäß Absatz 3 Unterabsatz 2 dieses Artikels.</litera>
+        </absatz>
+        <absatz zahl="(7)">Zur Erleichterung des Austauschs der in Absatz 6 dieses Artikels genannten Informationen nimmt die Kommission die zur Umsetzung dieses Artikels erforderlichen praktischen Regelungen an; hierzu zählen auch Maßnahmen zur standardisierten Übermittlung der in Absatz 6 dieses Artikels genannten Informationen als Teil des Verfahrens zur Festlegung des gemäß Artikel <verweis norm="Art. 20">20</verweis> Absatz 5 vorgesehenen Standardformblatts.</absatz>
+        <absatz zahl="(8)">Die Informationen nach Absatz 6 Buchstaben a, b, h und k dieses Artikels werden der Europäischen Kommission nicht übermittelt.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die zuständigen Behörden der betroffenen Mitgliedstaaten nach Absatz 6 Buchstabe j bestätigen der zuständigen Behörde, die die Informationen übermittelt hat, unverzüglich — spätestens jedoch innerhalb von sieben Arbeitstagen — und möglichst auf elektronischem Wege den Erhalt der Informationen.</satz>
+          <satz zahl="2">Diese Maßnahme gilt, bis das in Artikel <verweis norm="Art. 21">21</verweis> Absatz 5 genannte Verzeichnis einsatzbereit ist.</satz>
+        </absatz>
+        <absatz zahl="(10)">Die Mitgliedstaaten können gemäß Artikel <verweis norm="Art. 5">5</verweis> und unter Berücksichtigung des Artikels <verweis norm="Art. 21">21</verweis> Absatz 4 um Übermittlung zusätzlicher Informationen, einschließlich des vollständigen Wortlauts des grenzüberschreitenden Vorbescheids oder der Vorabverständigung über die Verrechnungspreisgestaltung, ersuchen.</absatz>
+      </text>
+    </norm>
+    <norm id="8aa">
+      <bezeichnung>Artikel 8aa</bezeichnung>
+      <titel>Umfang und Voraussetzungen des verpflichtenden automatischen Informationsaustauschs über den länderbezogenen Bericht</titel>
+      <text>
+        <absatz zahl="(1)">Jeder Mitgliedstaat ergreift die erforderlichen Maßnahmen, um die in seinem Hoheitsgebiet steuerlich ansässige OBERSTE MUTTERGESELLSCHAFT einer MULTINATIONALEN UNTERNEHMENSGRUPPE oder einen anderen BERICHTENDEN RECHTSTRÄGER gemäß Anhang III Abschnitt II zu verpflichten, innerhalb von 12 Monaten nach dem letzten Tag des BERICHTSWIRTSCHAFTSJAHRS der MULTINATIONALEN UNTERNEHMENSGRUPPE gemäß Anhang III Abschnitt II einen länderbezogenen Bericht in Bezug auf sein BERICHTSWIRTSCHAFTSJAHR vorzulegen.</absatz>
+        <absatz zahl="(2)">Die zuständige Behörde des Mitgliedstaats, bei der der länderbezogene Bericht gemäß Absatz 1 eingegangen ist, übermittelt diesen länderbezogenen Bericht mittels automatischem Austausch und innerhalb der in Absatz 4 festgelegten Frist an jeden Mitgliedstaat, in dem gemäß den im Bericht enthaltenen Informationen eine oder mehrere GESCHÄFTSEINHEITEN der MULTINATIONALEN UNTERNEHMENSGRUPPE des BERICHTENDEN RECHTSTRÄGERS entweder steuerlich ansässig oder in Bezug auf die Geschäftstätigkeiten, denen sie über eine Betriebsstätte nachgehen, steuerpflichtig sind.</absatz>
+        <absatz zahl="(3)">Der länderbezogene Bericht enthält folgende Informationen über die MULTINATIONALE UNTERNEHMENSGRUPPE:
+          <litera buchstabe="a)">aggregierte Angaben zur Höhe der Erträge, der Vorsteuergewinne (-verluste), der bereits gezahlten Ertragsteuern, der noch zu zahlenden Ertragsteuern, des ausgewiesenen Kapitals, der einbehaltenen Gewinne sowie zur Beschäftigtenzahl und den materiellen Vermögenswerten ohne flüssige Mittel für alle Steuerhoheitsgebiete, in denen die MULTINATIONALE UNTERNEHMENSGRUPPE tätig ist;</litera>
+          <litera buchstabe="b)">Angaben zu allen GESCHÄFTSEINHEITEN der MULTINATIONALEN UNTERNEHMENSGRUPPE, wobei der Staat der steuerlichen Ansässigkeit dieser GESCHÄFTSEINHEIT aufzuführen ist und — sofern vom Staat der steuerlichen Ansässigkeit abweichend — der Staat, nach dessen Rechtsvorschriften diese GESCHÄFTSEINHEIT organisiert ist, sowie die Art der wichtigsten Geschäftstätigkeit oder Geschäftstätigkeiten dieser GESCHÄFTSEINHEIT.</litera>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Übermittlung erfolgt innerhalb von 15 Monaten nach dem letzten Tag des WIRTSCHAFTSJAHRS der MULTINATIONALEN UNTERNEHMENSGRUPPE, auf das sich der länderbezogene Bericht bezieht.</satz>
+          <satz zahl="2">Der erste länderbezogene Bericht wird für das WIRTSCHAFTSJAHR der MULTINATIONALEN UNTERNEHMENSGRUPPE übermittelt, das am oder nach dem 1. Januar 2016 beginnt; die Übermittlung erfolgt innerhalb von 18 Monaten nach dem letzten Tag des betreffenden WIRTSCHAFTSJAHRS.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8ab">
+      <bezeichnung>Artikel 8ab</bezeichnung>
+      <titel>Umfang und Voraussetzungen des verpflichtenden automatischen Informationsaustauschs über meldepflichtige grenzüberschreitende Gestaltungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Jeder Mitgliedstaat ergreift die erforderlichen Maßnahmen, um die Intermediäre zur Vorlage der ihnen bekannten, in ihrem Besitz oder unter ihrer Kontrolle befindlichen Informationen über meldepflichtige grenzüberschreitende Gestaltungen bei den zuständigen Steuerbehörden zu verpflichten, und zwar innerhalb von 30 Tagen beginnend
+            <litera buchstabe="a)">an dem Tag, nach dem die meldepflichtige grenzüberschreitende Gestaltung zur Umsetzung bereitgestellt wird, oder</litera>
+            <litera buchstabe="b)">an dem Tag, nach dem die meldepflichtige grenzüberschreitende Gestaltung umsetzungsbereit ist, oder</litera>
+            <litera buchstabe="c)">wenn der erste Schritt der Umsetzung der meldepflichtigen grenzüberschreitenden Gestaltung gemacht wurde,</litera>
+je nachdem, was früher eintritt.
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ungeachtet des Unterabsatzes 1 sind auch die in Artikel <verweis norm="Art. 3">3</verweis> Nummer 21 Absatz 2 genannten Intermediäre zur Vorlage der Informationen innerhalb von 30 Tagen, beginnend an dem Tag, nach dem sie unmittelbar oder über andere Personen Hilfe, Unterstützung oder Beratung geleistet haben, verpflichtet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Im Falle von marktfähigen Gestaltungen ergreifen die Mitgliedstaaten die erforderlichen Maßnahmen, um sicherzustellen, dass der Intermediär alle drei Monate einen regelmäßigen Bericht mit einer Aktualisierung vorlegt, der neue meldepflichtige Informationen gemäß Absatz 14 Buchstaben a, d, g und h enthält, die seit der Vorlage des letzten Berichts verfügbar geworden sind.</absatz>
+        <absatz zahl="(3)">Ist der Intermediär verpflichtet, den zuständigen Behörden von mehr als einem Mitgliedstaat Informationen über meldepflichtige grenzüberschreitende Gestaltungen vorzulegen, so sind die betreffenden Informationen nur in dem Mitgliedstaat vorzulegen, der in der nachstehenden Liste zuerst erscheint:
+          <litera buchstabe="a)">der Mitgliedstaat, in dem der Intermediär steuerlich ansässig ist;</litera>
+          <litera buchstabe="b)">der Mitgliedstaat, in dem der Intermediär eine Betriebsstätte hat, durch die die Dienstleistungen im Zusammenhang mit der Gestaltung erbracht werden;</litera>
+          <litera buchstabe="c)">der Mitgliedstaat, nach dessen Recht der Intermediär eingetragen ist oder dessen Recht er unterliegt;</litera>
+          <litera buchstabe="d)">der Mitgliedstaat, in dem der Intermediär Mitglied einer Organisation für juristische, steuerliche oder beratende Dienstleistungen ist.</litera>
+        </absatz>
+        <absatz zahl="(4)">Besteht gemäß Absatz 3 eine Verpflichtung zur Mehrfachmeldung, ist der Intermediär von der Vorlage der Informationen befreit, wenn er im Einklang mit den nationalen Rechtsvorschriften nachweisen kann, dass dieselben Informationen bereits in einem anderen Mitgliedstaat vorgelegt wurden.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Jeder Mitgliedstaat kann die erforderlichen Maßnahmen ergreifen, um den Intermediären das Recht auf Befreiung von der Pflicht zu gewähren, Informationen über eine meldepflichtige grenzüberschreitende Gestaltung vorzulegen, wenn mit der Meldepflicht nach dem nationalen Recht dieses Mitgliedstaats gegen eine gesetzliche Verschwiegenheitspflicht verstoßen würde.</satz>
+            <satz zahl="2">In solchen Fällen ergreift jeder Mitgliedstaat die erforderlichen Maßnahmen, um alle Intermediäre, denen eine Befreiung von dieser Pflicht gewährt wurde, zu verpflichten, ihren Kunden, sofern es sich bei diesen Kunden um einen Intermediär handelt, oder — falls es keinen solchen Intermediär gibt — sofern dieser Kunde der relevante Steuerpflichtige ist, unverzüglich über seine Meldepflichten gemäß Absatz 6 zu unterrichten.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Intermediäre können die in Unterabsatz 1 genannte Befreiung nur insoweit in Anspruch nehmen, als sie ihre Tätigkeit im Rahmen der für ihren Beruf relevanten nationalen Rechtsvorschriften ausüben.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Für den Fall, dass kein Intermediär existiert oder der Intermediär den relevanten Steuerpflichtigen oder einen anderen Intermediär über die Anwendung einer Befreiung gemäß Absatz 5 unterrichtet, ergreift jeder Mitgliedstaat die erforderlichen Maßnahmen, um sicherzustellen, dass die Pflicht zur Vorlage von Informationen über eine meldepflichtige grenzüberschreitende Gestaltung dem anderen unterrichteten Intermediär oder, falls kein solcher existiert, dem relevanten Steuerpflichtigen obliegt.</absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">Der relevante Steuerpflichtige, dem die Meldepflicht obliegt, legt die Informationen innerhalb von 30 Tagen vor, beginnend an dem Tag, nach dem ihm die meldepflichtige grenzüberschreitende Gestaltung zur Umsetzung bereitgestellt wird oder es zur Umsetzung durch den relevanten Steuerpflichtigen bereit ist oder wenn der erste Schritt dessen Umsetzung im Zusammenhang mit dem relevanten Steuerpflichtigen gemacht wurde, je nachdem, was früher eintritt.</unterabsatz>
+          <unterabsatz zahl="[2]">Ist der relevante Steuerpflichtige verpflichtet, den zuständigen Behörden von mehr als einem Mitgliedstaat Informationen über meldepflichtige grenzüberschreitende Gestaltungen vorzulegen, so sind die betreffenden Informationen nur den zuständigen Behörden in dem Mitgliedstaat vorzulegen, der in der nachstehenden Liste zuerst erscheint:
+            <litera buchstabe="a)">der Mitgliedstaat, in dem der relevante Steuerpflichtige steuerlich ansässig ist;</litera>
+            <litera buchstabe="b)">der Mitgliedstaat, in dem der relevante Steuerpflichtige eine Betriebsstätte hat, der durch die Gestaltung ein Vorteil entsteht;</litera>
+            <litera buchstabe="c)">der Mitgliedstaat, in dem der relevante Steuerpflichtige Einkünfte oder Gewinne erzielt, obwohl er in keinem Mitgliedstaat steuerlich ansässig ist oder eine Betriebsstätte hat;</litera>
+            <litera buchstabe="d)">der Mitgliedstaat, in dem der relevante Steuerpflichtige eine Tätigkeit ausübt, obwohl er in keinem Mitgliedstaat steuerlich ansässig ist oder eine Betriebsstätte hat.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">Besteht gemäß Absatz 7 eine Verpflichtung zur Mehrfachmeldung, ist der relevante Steuerpflichtige von der Vorlage der Informationen befreit, wenn er im Einklang mit den nationalen Rechtsvorschriften nachweisen kann, dass dieselben Informationen bereits in einem anderen Mitgliedstaat vorgelegt wurden.</absatz>
+        <absatz zahl="(9)">
+          <unterabsatz zahl="[1]">Für den Fall, dass mehr als ein Intermediär existiert, ergreift jeder Mitgliedstaat die erforderlichen Maßnahmen, um sicherzustellen, dass die Verpflichtung zur Vorlage von Informationen über die meldepflichtige grenzüberschreitende Gestaltung allen Intermediären, die an derselben meldepflichtigen grenzüberschreitenden Gestaltung beteiligt sind, obliegt.</unterabsatz>
+          <unterabsatz zahl="[2]">Ein Intermediär ist nur soweit von der Vorlage der Informationen befreit, als er im Einklang mit den nationalen Rechtsvorschriften nachweisen kann, dass dieselben Informationen gemäß Absatz 14 bereits durch einen anderen Intermediär vorgelegt wurden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(10)">
+          <unterabsatz zahl="[1]">Für den Fall, dass die Meldepflicht dem relevanten Steuerpflichtigen obliegt und es mehr als einen relevanten Steuerpflichtigen gibt, ergreift jeder Mitgliedstaat die erforderlichen Maßnahmen, um sicherzustellen, dass der relevante Steuerpflichtige, der die Informationen gemäß Absatz 6 vorzulegen hat, derjenige ist, der in der nachstehenden Liste zuerst erscheint:
+            <litera buchstabe="a)">der relevante Steuerpflichtige, der die meldepflichtige grenzüberschreitende Gestaltung mit dem Intermediär vereinbart hat;</litera>
+            <litera buchstabe="b)">der relevante Steuerpflichtige, der die Umsetzung der Gestaltung verwaltet.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ein relevanter Steuerpflichtiger ist nur soweit von der Vorlage der Informationen befreit, als er im Einklang mit den nationalen Rechtsvorschriften nachweisen kann, dass dieselben Informationen gemäß Absatz 14 bereits durch einen anderen relevanten Steuerpflichtigen vorgelegt wurden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(11)">Jeder Mitgliedstaat kann die erforderlichen Maßnahmen ergreifen, um alle relevanten Steuerpflichtigen zu verpflichten, der Steuerverwaltung die Informationen über ihre Nutzung der Gestaltung in jedem der Jahre, für die sie es nutzen, vorzulegen.</absatz>
+        <absatz zahl="(12)">
+          <satz zahl="1">Jeder Mitgliedstaat ergreift die erforderlichen Maßnahmen, um Intermediäre und relevante Steuerpflichtige zur Vorlage von Informationen über meldepflichtige grenzüberschreitende Gestaltungen zu verpflichten, deren erster Schritt zwischen dem 25. Juni 2018 und dem 30. Juni 2020 umgesetzt wurde.</satz>
+          <satz zahl="2">Die Intermediäre und die relevanten Steuerpflichtigen legen, sofern betroffen, bis zum 31. August 2020 Informationen über diese meldepflichtigen grenzüberschreitenden Gestaltungen vor.</satz>
+        </absatz>
+        <absatz zahl="(13)">Die zuständige Behörde eines Mitgliedstaats, in dem die Informationen gemäß den Absätzen 1 bis 12 vorgelegt wurden, übermittelt den zuständigen Behörden aller anderen Mitgliedstaaten die in Absatz 14 aufgeführten Informationen im Wege eines automatischen Austauschs gemäß den praktischen Regelungen nach Artikel <verweis norm="Art. 21">21</verweis>.</absatz>
+        <absatz zahl="(14)">Die von der zuständigen Behörde eines Mitgliedstaats gemäß Absatz 13 zu übermittelnden Informationen umfassen soweit anwendbar Folgendes:
+          <litera buchstabe="a)">die Angaben zu den Intermediären — mit Ausnahme von aufgrund der gesetzlichen Verschwiegenheitspflicht nach Absatz 5 von der Meldepflicht befreiten Intermediären — und relevanten Steuerpflichtigen, einschließlich des Namens, des Geburtsdatums und -orts (bei natürlichen Personen), der Steueransässigkeit und der STEUERIDENTIFIKATIONSNUMMER sowie gegebenenfalls der Personen, die als verbundene Unternehmen des relevanten Steuerpflichtigen gelten;</litera>
+          <litera buchstabe="b)">Einzelheiten zu den in Anhang IV aufgeführten Kennzeichen, die bewirken, dass die grenzüberschreitende Gestaltung meldepflichtig ist;</litera>
+          <litera buchstabe="c)">eine Zusammenfassung des Inhalts der meldepflichtigen grenzüberschreitenden Gestaltung, soweit vorhanden einschließlich eines Verweises auf die Bezeichnung, unter der sie allgemein bekannt ist, und eine Beschreibung der relevanten Gestaltungen sowie alle sonstigen Informationen, die den zuständigen Behörden bei der Beurteilung eines Steuerrisikos helfen könnten und die nicht zur Preisgabe eines Handels-, Gewerbe- oder Berufsgeheimnisses oder eines Geschäftsverfahrens oder von Informationen führen, deren Preisgabe die öffentliche Ordnung verletzen würde;</litera>
+          <litera buchstabe="d)">das Datum, an dem der erste Schritt der Umsetzung der meldepflichtigen grenzüberschreitenden Gestaltung gemacht wurde oder gemacht werden wird;</litera>
+          <litera buchstabe="e)">Einzelheiten zu den nationalen Vorschriften, die die Grundlage der meldepflichtigen grenzüberschreitenden Gestaltung bilden;</litera>
+          <litera buchstabe="f)">den Wert der meldepflichtigen grenzüberschreitenden Gestaltung;</litera>
+          <litera buchstabe="g)">die Angabe des Mitgliedstaats des/der relevanten Steuerpflichtigen und aller anderen Mitgliedstaaten, die wahrscheinlich von der meldepflichtigen grenzüberschreitenden Gestaltung betroffen sind;</litera>
+          <litera buchstabe="h)">Angaben zu allen anderen Personen in einem Mitgliedstaat, die wahrscheinlich von der meldepflichtigen grenzüberschreitenden Gestaltung betroffen sind, einschließlich Angaben darüber, zu welchen Mitgliedstaaten sie in Beziehung stehen.</litera>
+        </absatz>
+        <absatz zahl="(15)">Die Tatsache, dass eine Steuerverwaltung nicht auf eine meldepflichtige grenzüberschreitende Gestaltung reagiert, impliziert in keiner Weise die Anerkennung der Gültigkeit oder der steuerlichen Behandlung dieser Gestaltung.</absatz>
+        <absatz zahl="(16)">Zur Erleichterung des in Absatz 13 genannten Informationsaustauschs nimmt die Kommission die zur Umsetzung dieses Artikels erforderlichen praktischen Regelungen an; hierzu zählen auch Maßnahmen zur standardisierten Übermittlung der in Absatz 14 genannten Informationen als Teil des Verfahrens zur Festlegung des gemäß Artikel <verweis norm="Art. 20">20</verweis> Absatz 5 vorgesehenen Standardformblatts.</absatz>
+        <absatz zahl="(17)">Die Kommission hat keinen Zugang zu Informationen im Sinne des Absatzes 14 Buchstaben a, c und h.</absatz>
+        <absatz zahl="(18)">
+          <satz zahl="1">Der automatische Informationsaustausch erfolgt innerhalb eines Monats nach Ablauf des Quartals, in dem die Informationen vorgelegt wurden.</satz>
+          <satz zahl="2">Die ersten Informationen werden bis zum 31. Oktober 2020 übermittelt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8ac">
+      <bezeichnung>Artikel 8ac</bezeichnung>
+      <titel>Umfang und Voraussetzungen des verpflichtenden automatischen Austauschs der von PLATTFORMBETREIBERN gemeldeten Informationen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder Mitgliedstaat ergreift die erforderlichen Maßnahmen, um die MELDENDEN PLATTFORMBETREIBER zu verpflichten, die in Anhang V Abschnitte II und III festgelegten Verfahren zur Erfüllung der Sorgfaltspflichten durchzuführen und den dort festgelegten Meldepflichten nachzukommen.</satz>
+          <satz zahl="2">Jeder Mitgliedstaat gewährleistet ferner eine wirksame Umsetzung und Einhaltung dieser Maßnahmen im Einklang mit Anhang V Abschnitt IV.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Gemäß den geltenden Verfahren zur Erfüllung der Sorgfaltspflichten und der Meldepflichten nach Anhang V Abschnitte II und III tauscht die zuständige Behörde eines Mitgliedstaats, in dem die Meldung gemäß Absatz 1 erfolgt ist, im Wege des automatischen Austauschs und innerhalb der Frist gemäß Absatz 3 in Bezug auf jeden MELDEPFLICHTIGEN VERKÄUFER mit der zuständigen Behörde des Mitgliedstaats, in dem der MELDEPFLICHTIGE VERKÄUFER ansässig im Sinne des Anhangs V Abschnitt II Unterabschnitt D ist, und sofern der MELDEPFLICHTIGE VERKÄUFER Vermietungsdienstleistungen für unbewegliches Vermögen erbringt in jedem Fall mit der zuständigen Behörde des Mitgliedstaats, in dem das unbewegliche Vermögen belegen ist, die folgenden Informationen aus:
+            <litera buchstabe="a)">Name, Anschrift, STEUERIDENTIFIKATIONSNUMMER und gegebenenfalls die gemäß Absatz 4 Unterabsatz 1 erteilte individuelle Identifikationsnummer des MELDENDEN PLATTFORMBETREIBERS sowie die Geschäftsbezeichnung(en) der PLATTFORM(EN), über die der MELDENDE PLATTFORMBETREIBER Meldung erstattet;</litera>
+            <litera buchstabe="b)">Vor- und Nachname des MELDEPFLICHTIGEN VERKÄUFERS, wenn dieser eine natürliche Person ist, und eingetragener Name des MELDEPFLICHTIGEN VERKÄUFERS, wenn dieser ein RECHTSTRÄGER ist;</litera>
+            <litera buchstabe="c)">die HAUPTANSCHRIFT;</litera>
+            <litera buchstabe="d)">jede STEUERIDENTIFIKATIONSNUMMER des MELDEPFLICHTIGEN VERKÄUFERS unter Angabe des jeweiligen Mitgliedstaats, der diese ausgestellt hat, oder, falls keine STEUERIDENTIFIKATIONSNUMMER vorhanden ist, den Geburtsort des MELDEPFLICHTIGEN VERKÄUFERS, wenn dieser eine natürliche Person ist;</litera>
+            <litera buchstabe="e)">die Handelsregisternummer des MELDEPFLICHTIGEN VERKÄUFERS, wenn dieser ein RECHTSTRÄGER ist;</litera>
+            <litera buchstabe="f)">die Mehrwertsteuer-Identifikationsnummer des MELDEPFLICHTIGEN VERKÄUFERS, falls vorhanden;</litera>
+            <litera buchstabe="g)">das Geburtsdatum des VERKÄUFERS, wenn dieser eine natürliche Person ist;</litera>
+            <litera buchstabe="h)">die KENNUNG DES FINANZKONTOS, auf dem die Einzahlung oder Gutschrift der VERGÜTUNG erfolgt, sofern der MELDENDE PLATTFORMBETREIBER über diese Information verfügt und sofern die zuständige Behörde des Mitgliedstaats, in dem der MELDEPFLICHTIGE VERKÄUFER ansässig im Sinne des Anhangs V Abschnitt II Unterabschnitt D ist, den zuständigen Behörden aller anderen Mitgliedstaaten nicht mitgeteilt hat, dass sie die KENNUNG DES FINANZKONTOS nicht für diesen Zweck zu verwenden beabsichtigt;</litera>
+            <litera buchstabe="i)">falls von der Bezeichnung des MELDEPFLICHTIGEN VERKÄUFERS abweichend — zusätzlich zur KENNUNG DES FINANZKONTOS den Namen des Inhabers des Finanzkontos, auf das die VERGÜTUNG eingezahlt oder auf dem sie gutgeschrieben wird, sofern der MELDENDE PLATTFORMBETREIBER über diese Information verfügt, sowie alle sonstigen der Identifizierung dienenden finanziellen Informationen, über die der MELDENDE PLATTFORMBETREIBER in Bezug auf diesen Kontoinhaber verfügt;</litera>
+            <litera buchstabe="j)">jeden Mitgliedstaat, in dem der MELDEPFLICHTIGE VERKÄUFER im Sinne des Anhangs V Abschnitt II Unterabschnitt D ansässig ist;</litera>
+            <litera buchstabe="k)">die in jedem Quartal des MELDEZEITRAUMS insgesamt gezahlte oder gutgeschriebene VERGÜTUNG und die Zahl der RELEVANTEN TÄTIGKEITEN, für die sie gezahlt oder gutgeschrieben wurde;</litera>
+            <litera buchstabe="l)">jegliche Gebühren, Provisionen oder Steuern, die in jedem Quartal des MELDEZEITRAUMS vom MELDENDEN PLATTFORMBETREIBER einbehalten oder berechnet werden;</litera>
+            <litera buchstabe="m)">die Kennung des IDENTIFIZIERUNGSDIENSTES und den Mitgliedstaat der Ausstellung, sofern sich der MELDENDE PLATTFORMBETREIBER auf eine direkte Bestätigung der Identität und der steuerlichen Ansässigkeit des VERKÄUFERS durch einen von einem Mitgliedstaat oder der Union bereitgestellten IDENTIFIZIERUNGSDIENST stützt, um die Identität und die steuerliche Ansässigkeit des VERKÄUFERS zu ermitteln — in diesen Fällen ist es nicht erforderlich, dem Mitgliedstaat der Ausstellung der Kennung des IDENTIFIZIERUNGSDIENSTES die unter den Buchstaben c bis g genannten Informationen zu übermitteln.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Erbringt der MELDEPFLICHTIGE VERKÄUFER Vermietungsdienstleistungen für unbewegliches Vermögen, werden die folgenden zusätzlichen Informationen übermittelt:
+            <litera buchstabe="a)">Adresse für jede INSERIERTE IMMOBILIENEINHEIT, die gemäß den in Anhang V Abschnitt II Unterabschnitt E beschriebenen Verfahren bestimmt wird, und — sofern verfügbar — die entsprechende Nummer des Grundbucheintrags oder eine gleichwertige Angabe nach dem nationalen Recht des Mitgliedstaats, in dem sie belegen ist;</litera>
+            <litera buchstabe="b)">die in jedem Quartal des MELDEZEITRAUMS insgesamt gezahlte oder gutgeschriebene VERGÜTUNG und die Zahl der RELEVANTEN TÄTIGKEITEN, die in Bezug auf jede INSERIERTE IMMOBILIENEINHEIT erbracht wurden;</litera>
+            <litera buchstabe="c)">falls verfügbar, die Zahl der Tage, an denen jede INSERIERTE IMMOBILIENEINHEIT während des MELDEZEITRAUMS vermietet war, sowie die Art jeder INSERIERTEN IMMOBILIENEINHEIT.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Übermittlung der Informationen gemäß Absatz 2 dieses Artikels erfolgt unter Verwendung des elektronischen Standardformats nach Artikel <verweis norm="Art. 20">20</verweis> Absatz 4 binnen zwei Monaten nach dem Ende des MELDEZEITRAUMS, auf den sich die Meldepflichten des MELDENDEN PLATTFORMBETREIBERS beziehen.</satz>
+          <satz zahl="2">Die Informationen werden erstmals für MELDEZEITRÄUME ab dem 1. Januar 2023 übermittelt.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Damit die Einhaltung der Meldepflichten gemäß Absatz 1 dieses Artikels gewährleistet ist, erlässt jeder Mitgliedstaat die erforderlichen Vorschriften, um einen MELDENDEN PLATTFORMBETREIBER im Sinne des Anhangs V Abschnitt I Unterabschnitt A Nummer 4 Buchstabe b zu verpflichten, sich in der Union registrieren zu lassen.</satz>
+            <satz zahl="2">Die zuständige Behörde des Mitgliedstaats der Registrierung erteilt diesem MELDENDEN PLATTFORMBETREIBER eine individuelle Identifikationsnummer.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Mitgliedstaaten legen Vorschriften fest, gemäß denen ein MELDENDER PLATTFORMBETREIBER sich entscheiden kann, sich gemäß den Bestimmungen in Anhang V Abschnitt IV Unterabschnitt F bei der zuständigen Behörde eines einzigen Mitgliedstaats registrieren zu lassen.</satz>
+            <satz zahl="2">Die Mitgliedstaaten ergreifen die erforderlichen Maßnahmen, um sicherzustellen, dass einem MELDENDEN PLATTFORMBETREIBER im Sinne des Anhangs V Abschnitt I Unterabschnitt A Nummer 4 Buchstabe b, dessen Registrierung gemäß Anhang V Abschnitt IV Unterabschnitt F Nummer 7 widerrufen wurde, die erneute Registrierung nur unter der Bedingung gestattet werden kann, dass er den Behörden des betroffenen Mitgliedstaats in Bezug auf seine Verpflichtung, den Meldepflichten innerhalb der Union — einschließlich jeglicher noch ausstehender, nicht erfüllter Meldepflichten — nachzukommen, angemessene Garantien bietet.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Die Kommission legt im Wege von Durchführungsrechtsakten die praktischen Modalitäten für die Registrierung und die Identifizierung der MELDENDEN PLATTFORMBETREIBER fest.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Gilt ein PLATTFORMBETREIBER als FREIGESTELLTER PLATTFORMBETREIBER, so unterrichtet die zuständige Behörde des Mitgliedstaats, an den der Nachweis gemäß Anhang V Abschnitt I Unterabschnitt A Nummer 3 erbracht wurde, die zuständigen Behörden aller anderen Mitgliedstaaten entsprechend, auch über sämtliche späteren Änderungen.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Kommission richtet bis zum 31. Dezember 2022 ein zentrales Register ein, in dem die gemäß Nummer 5 dieses Artikels zu übermittelnden Informationen und gemäß Anhang V Abschnitt IV Unterabschnitt F Nummer 2 übermittelte Informationen erfasst werden.</satz>
+          <satz zahl="2">Dieses zentrale Register steht den zuständigen Behörden aller Mitgliedstaaten zur Verfügung.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Kommission stellt im Wege von Durchführungsrechtsakten auf begründeten Antrag eines Mitgliedstaats oder von sich aus fest, ob die Informationen, die gemäß einer Vereinbarung zwischen den zuständigen Behörden des betroffenen Mitgliedstaats und eines Drittlands automatisch ausgetauscht werden müssen, den in Anhang V Abschnitt III Unterabschnitt B genannten Informationen gleichwertig im Sinne des Anhangs V Abschnitt I Unterabschnitt A Nummer 7 sind.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ein Mitgliedstaat, der die Maßnahme nach Unterabsatz 1 beantragt, richtet einen begründeten Antrag an die Kommission.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Ist die Kommission der Auffassung, dass ihr nicht alle Angaben vorliegen, die für die Beurteilung des Antrags erforderlich sind, teilt sie dem betreffenden Mitgliedstaat innerhalb von zwei Monaten nach Eingang des Antrags mit, welche zusätzlichen Angaben sie benötigt.</satz>
+            <satz zahl="2">Sobald die Kommission über alle Angaben verfügt, die ihres Erachtens nach erforderlich sind, unterrichtet sie den antragstellenden Mitgliedstaat innerhalb eines Monats und übermittelt die einschlägigen Angaben dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Ausschuss.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Falls die Kommission von sich aus tätig wird, erlässt sie erst dann einen Durchführungsrechtsakt im Sinne des Unterabsatzes 1, nachdem ein Mitgliedstaat eine Vereinbarung zwischen zuständigen Behörden mit einem Drittland geschlossen hat, das den automatischen Austausch von Informationen über Verkäufer vorschreibt, die Einkünfte aus durch PLATTFORMEN ermöglichten Tätigkeiten erzielen.</unterabsatz>
+          <unterabsatz zahl="[5]">Bei der Feststellung, ob die Informationen in Bezug auf eine RELEVANTE TÄTIGKEIT gleichwertig im Sinne des Unterabsatzes 1 sind, berücksichtigt die Kommission gebührend, inwieweit die Regelung, auf der diese Informationen beruhen, mit der Regelung in Anhang V übereinstimmt, insbesondere in Bezug auf
+            <litera buchstabe="i)">die Definitionen für MELDENDER PLATTFORMBETREIBER, MELDEPFLICHTIGER VERKÄUFER und RELEVANTE TÄTIGKEIT,</litera>
+            <litera buchstabe="ii)">die für die Identifizierung MELDEPFLICHTIGER VERKÄUFER geltenden Verfahren,</litera>
+            <litera buchstabe="iii)">die Meldepflichten und</litera>
+            <litera buchstabe="iv)">die Vorschriften und Verwaltungsverfahren, über die Drittländer verfügen müssen, um die Verfahren zur Erfüllung der Verfahren zur Erfüllung der Sorgfaltspflichten und der Meldepflichten gemäß dieser Regelung wirksam umsetzen und einhalten zu können.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[6]">Das gleiche Verfahren gilt bezüglich der Feststellung, dass die Informationen nicht mehr gleichwertig sind.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8ad">
+      <bezeichnung>Artikel 8ad</bezeichnung>
+      <titel>Umfang des und Voraussetzungen für den obligatorischen automatischen Austausch der von MELDENDEN ANBIETERN VON KRYPTO-DIENSTLEISTUNGEN gemeldeten Informationen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder Mitgliedstaat ergreift die erforderlichen Maßnahmen, um die MELDENDEN ANBIETER VON KRYPTO-DIENSTLEISTUNGEN zu verpflichten, die Meldepflichten zu erfüllen und die in Anhang VI Abschnitte II und III festgelegten Verfahren zur Erfüllung der Sorgfaltspflichten durchzuführen.</satz>
+          <satz zahl="2">Jeder Mitgliedstaat gewährleistet ferner die wirksame Umsetzung und Einhaltung dieser Maßnahmen im Einklang mit Anhang VI Abschnitt V.</satz>
+        </absatz>
+        <absatz zahl="(2)">Gemäß den Meldepflichten und den geltenden Verfahren zur Erfüllung der Sorgfaltspflichten nach Anhang VI Abschnitte II und III tauscht die zuständige Behörde eines Mitgliedstaats, in dem die Meldung gemäß Absatz 1 des vorliegenden Artikels erfolgt, im Wege des automatischen Austauschs und innerhalb der Frist gemäß Absatz 6 des vorliegenden Artikels die in Absatz 3 des vorliegenden Artikels genannten Informationen mit den zuständigen Behörden des betreffenden Mitgliedstaats gemäß den nach Artikel <verweis norm="Art. 21">21</verweis> getroffenen praktischen Regelungen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die zuständige Behörde eines Mitgliedstaats übermittelt zu jeder MELDEPFLICHTIGEN PERSON folgende Informationen:
+            <litera buchstabe="a)">Name, Anschrift, Ansässigkeitsmitgliedstaat(en), STEUERIDENTIFIKATIONSNUMMER(N) und, bei natürlichen Personen, Geburtsdatum und -ort jedes MELDEPFLICHTIGEN NUTZERS und im Falle eines RECHTSTRÄGERS, von dem unter Anwendung der in Anhang VI Abschnitt III festgelegten Sorgfaltspflichtverfahren festgestellt wird, dass er eine oder mehrere BEHERRSCHENDE PERSONEN hat, bei denen es sich um eine MELDEPFLICHTIGE PERSON handelt, Name, Anschrift, Ansässigkeitsmitgliedstaat(en) und STEUERIDENTIFIKATIONSNUMMER(N) des RECHTSTRÄGERS und Name, Anschrift, Ansässigkeitsmitgliedstaat(en), STEUERIDENTIFIKATIONSNUMMER(N) sowie Geburtsdatum und -ort jeder BEHERRSCHENDEN PERSON des RECHTSTRÄGERS, die eine eine MELDEPFLICHTIGE PERSON ist, sowie die Funktion(en), aufgrund deren jede derartige MELDEPFLICHTIGE PERSON eine BEHERRSCHENDE PERSON des RECHTSTRÄGERS ist; ungeachtet des Unterabsatzes 1 umfassen die Informationen, die dem Mitgliedstaat der Ausstellung der Kennung des IDENTIFIZIERUNGSDIENSTES in Bezug auf die MELDEPFLICHTIGE PERSON zu übermitteln sind, den Namen, die Kennung des IDENTIFIZIERUNGSDIENSTES und den Ausstellungsmitgliedstaat sowie die Funktion(en), aufgrund deren jede MELDEPFLICHTIGE PERSON eine BEHERRSCHENDE PERSON des RECHTSTRÄGERS ist, sofern sich der MELDENDE ANBIETER VON KRYPTO-DIENSTLEISTUNGEN auf eine direkte Bestätigung der Identität und der Ansässigkeit der MELDEPFLICHTIGEN PERSON durch einen von einem Mitgliedstaat oder der Union bereitgestellten IDENTIFIZIERUNGSDIENST stützt, um die Identität und die steuerliche Ansässigkeit der MELDEPFLICHTIGEN PERSON zu ermitteln;</litera>
+            <litera buchstabe="b)">Name, Anschrift, STEUERIDENTIFIKATIONSNUMMER und, falls vorhanden, die in Absatz 7 genannte individuelle Identifikationsnummer und die globale Rechtsträgerkennung des MELDENDEN ANBIETERS VON KRYPTO-DIENSTLEISTUNGEN;</litera>
+            <litera buchstabe="c)">für jede Art von MELDEPFLICHTIGEM KRYPTOWERT, für den der MELDENDE ANBIETER VON KRYPTO-DIENSTLEISTUNGEN während des betreffenden Kalenderjahres oder eines anderen geeigneten Berichtszeitraums MELDEPFLICHTIGE TRANSAKTIONEN durchgeführt hat, gegebenenfalls:
+              <litera buchstabe="i)">den vollständigen Namen der Art des MELDEPFLICHTIGEN KRYPTOWERTS;</litera>
+              <litera buchstabe="ii)">den gezahlten Gesamtbruttobetrag, die Gesamtzahl der Einheiten und die Zahl der MELDEPFLICHTIGEN TRANSAKTIONEN bei Erwerb gegen die FIAT-WÄHRUNG;</litera>
+              <litera buchstabe="iii)">den erhaltenen Gesamtbruttobetrag, die aggregierte Zahl der Einheiten und die Zahl der MELDEPFLICHTIGEN TRANSAKTIONEN bei Verkäufen gegen die FIAT-WÄHRUNG;</litera>
+              <litera buchstabe="iv)">den aggregierten beizulegenden Marktwert, die Gesamtzahl der Einheiten und die Zahl der MELDEPFLICHTIGEN TRANSAKTIONEN bei Erwerb gegen andere MELDEPFLICHTIGE KRYPTOWERTE;</litera>
+              <litera buchstabe="v)">den aggregierten beizulegenden Marktwert, die Gesamtzahl der Einheiten und die Zahl der MELDEPFLICHTIGEN TRANSAKTIONEN bei Veräußerungen gegen andere MELDEPFLICHTIGE KRYPTOWERTE;</litera>
+              <litera buchstabe="vi)">den aggregierten beizulegenden Marktwert, die Gesamtzahl der Einheiten und die Zahl der MELDEPFLICHTIGEN MASSENZAHLUNGSTRANSAKTIONEN;</litera>
+              <litera buchstabe="vii)">den aggregierten beizulegenden Marktwert, die Gesamtzahl der Einheiten und die Zahl der MELDEPFLICHTIGEN TRANSAKTIONEN, aufgeschlüsselt nach Übertragungsart, sofern dem MELDENDEN ANBIETER VON KRYPTO-DIENSTLEISTUNGEN bekannt, bei ÜBERTRAGUNGEN an den MELDEPFLICHTIGEN NUTZER, die nicht unter die Buchstaben i und iv fallen;</litera>
+              <litera buchstabe="viii)">den aggregierten beizulegenden Marktwert, die Gesamtzahl der Einheiten und die Zahl der MELDEPFLICHTIGEN TRANSAKTIONEN, aufgeschlüsselt nach Übertragungsart, sofern dem MELDENDEN ANBIETER VON KRYPTO-DIENSTLEISTUNGEN bekannt, bei ÜBERTRAGUNGEN durch den MELDEPFLICHTIGEN NUTZER, die nicht unter die Buchstaben iii, v und vi fallen; und</litera>
+              <litera buchstabe="ix)">den aggregierten beizulegenden Marktwert sowie die Gesamtzahl der Einheiten von ÜBERTRAGUNGEN, die der MELDENDE ANBIETER VON KRYPTO-DIENSTLEISTUNGEN an Distributed-Ledger-Adressen im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Nummer 18 der Verordnung (EU) 2023/1113 vorgenommen hat, von denen nicht bekannt ist, dass sie mit einem Anbieter von Dienstleistungen für virtuelle Vermögenswerte oder einem Finanzinstitut verbunden sind.</litera>
+            </litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Für die Zwecke des Buchstaben c Ziffern ii und iii ist der gezahlte oder erhaltene Betrag in der FIAT-WÄHRUNG, in der er gezahlt oder erhalten wurde, mitzuteilen.</satz>
+            <satz zahl="2">Wurden die Beträge in mehreren FIAT-WÄHRUNGEN gezahlt oder erhalten, so sind die Beträge in einer einzigen FIAT-WÄHRUNG mitzuteilen, die zum Zeitpunkt einer jeden MELDEPFLICHTIGEN TRANSAKTION in einer vom MELDENDEN ANBIETER VON KRYPTO-DIENSTLEISTUNGEN durchgängig angewandten Weise umgerechnet wurde.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Für die Zwecke des Buchstaben c Ziffern iv und ix ist der beizulegende Marktwert in einer einzigen FIAT-WÄHRUNG festzulegen und mitzuteilen, die zum Zeitpunkt einer jeden MELDEPFLICHTIGEN TRANSAKTION in einer vom MELDENDEN ANBIETER VON KRYPTO-DIENSTLEISTUNGEN durchgängig angewandten Weise umgerechnet wurde.</unterabsatz>
+          <unterabsatz zahl="[4]">In den übermittelten Informationen ist die FIAT-WÄHRUNG anzugeben, auf die die Beträge lauten.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Zur Erleichterung des in Absatz 3 genannten Informationsaustauschs nimmt die Kommission im Wege von Durchführungsrechtsakten die zur Umsetzung des vorliegenden Artikels erforderlichen praktischen Regelungen an; hierzu zählen auch Maßnahmen zur standardisierten Übermittlung der in jenem Absatz genannten Informationen als Teil des Verfahrens zur Festlegung des nach Artikel <verweis norm="Art. 20">20</verweis> Absatz 5 vorgesehenen elektronischen Standardformblatts.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Kommission hat keinen Zugang zu Informationen im Sinne des Absatzes 3 Buchstaben a und b.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Übermittlung der Informationen gemäß Absatz 3 des vorliegenden Artikels erfolgt unter Verwendung des elektronischen Standardformats nach Artikel <verweis norm="Art. 20">20</verweis> Absatz 5 binnen 9 Monaten nach dem Ende des Kalenderjahres, auf den sich die Meldepflichten des MELDENDEN ANBIETERS VON KRYPTO-DIENSTLEISTUNGEN beziehen.</satz>
+          <satz zahl="2">Die Informationen werden erstmals ab dem 1. Januar 2026 für das betreffende Kalenderjahr oder einen anderen geeigneten Berichtszeitraum übermittelt.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Damit die Einhaltung der Meldepflichten gemäß Absatz 1 gewährleistet ist, erlässt jeder Mitgliedstaat die erforderlichen Vorschriften, um einen KRYPTOWERT-BETREIBER zu verpflichten, sich in der Union registrieren zu lassen.</satz>
+            <satz zahl="2">Die zuständige Behörde des Mitgliedstaats der Registrierung erteilt diesem KRYPTOWERT-BETREIBER eine individuelle Identifikationsnummer.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten legen Vorschriften fest, gemäß denen ein KRYPTOWERT-BETREIBER sich gemäß den Bestimmungen in Anhang VI Abschnitt V Unterabschnitt F bei der zuständigen Behörde eines einzigen Mitgliedstaats registrieren lässt.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Mitgliedstaaten ergreifen die erforderlichen Maßnahmen, um sicherzustellen, dass ein KRYPTOWERT-BETREIBER, dessen Registrierung gemäß Anhang VI Abschnitt V Unterabschnitt F Nummer 7 widerrufen wurde, die erneute Registrierung nur unter der Bedingung gestattet werden kann, dass er den Behörden des betroffenen Mitgliedstaats in Bezug auf seine Verpflichtung, den Meldepflichten innerhalb der Union — einschließlich jeglicher noch ausstehender, nicht erfüllter Meldepflichten — nachzukommen, angemessene Garantien bietet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">Absatz 7 gilt nicht für ANBIETER VON KRYPTO-DIENSTLEISTUNGEN im Sinne von Anhang VI Abschnitt IV Unterabschnitt B Nummer 1.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die Kommission legt im Wege von Durchführungsrechtsakten die praktischen und technischen Regelungen für die Registrierung und die Identifizierung der KRYPTOWERT-BETREIBER fest.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Die Kommission richtet bis zum 31. Dezember 2025 ein Register der KRYPTOWERT-BETREIBER ein, in dem die gemäß Anhang VI Abschnitt V Unterabschnitt F Nummer 2 zu übermittelnden Informationen erfasst werden.</satz>
+          <satz zahl="2">Dieses Register der KRYPTOWERT-BETREIBER steht den zuständigen Behörden aller Mitgliedstaaten zur Verfügung.</satz>
+        </absatz>
+        <absatz zahl="(11)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Kommission stellt im Wege von Durchführungsrechtsakten auf begründeten Antrag eines Mitgliedstaats oder von sich aus fest, ob die Informationen, die gemäß einer Vereinbarung zwischen den zuständigen Behörden des betreffenden Mitgliedstaats und einem Drittland automatisch ausgetauscht werden müssen, den in Anhang VI Abschnitt II Unterabschnitt B genannten Informationen im Sinne von Anhang VI Abschnitt IV Unterabschnitt F Nummer 5 entsprechen.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ein Mitgliedstaat, der die Maßnahme nach Unterabsatz 1 beantragt, richtet einen begründeten Antrag an die Kommission.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Ist die Kommission der Auffassung, dass ihr nicht alle Angaben vorliegen, die für die Beurteilung des Antrags erforderlich sind, teilt sie dem betreffenden Mitgliedstaat innerhalb von zwei Monaten nach Eingang des Antrags mit, welche zusätzlichen Angaben sie benötigt.</satz>
+            <satz zahl="2">Sobald die Kommission über alle Angaben verfügt, die ihres Erachtens nach erforderlich sind, unterrichtet sie den antragstellenden Mitgliedstaat innerhalb eines Monats und übermittelt die einschlägigen Angaben dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 1 genannten Ausschuss.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Falls die Kommission von sich aus tätig wird, erlässt sie erst dann einen Durchführungsrechtsakt im Sinne des Unterabsatzes 1, nach dem ein Mitgliedstaat eine Vereinbarung zwischen zuständigen Behörden mit einem Drittland geschlossen hat, die den automatischen Austausch von Informationen über eine natürliche Person oder einen RECHTSTRÄGER vorschreibt, die bzw. der Kunde eines MELDENDEN ANBIETERS VON KRYPTO-DIENSTLEISTUNGEN zum Zwecke der Durchführung MELDEPFLICHTIGER TRANSAKTIONEN ist.</unterabsatz>
+          <unterabsatz zahl="[5]">Bei der Feststellung, ob Informationen in Bezug auf meldepflichtige Transaktionen entsprechende Informationen im Sinne des Unterabsatzes 1 sind, berücksichtigt die Kommission gebührend, inwieweit die Regelung, auf der diese Informationen beruhen, mit der Regelung in Anhang VI übereinstimmt, insbesondere in Bezug auf:
+            <litera buchstabe="a)">die Definitionen für MELDENDER ANBIETER VON KRYPTO-DIENSTLEISTUNGEN, MELDEPFLICHTIGER NUTZER und MELDEPFLICHTIGE TRANSAKTION,</litera>
+            <litera buchstabe="b)">die für die Identifizierung MELDEPFLICHTIGER NUTZER geltenden Verfahren,</litera>
+            <litera buchstabe="c)">die Meldepflichten,</litera>
+            <litera buchstabe="d)">die Vorschriften und Verwaltungsverfahren, über die Drittländer verfügen müssen, um die Verfahren zur Erfüllung der Sorgfaltspflichten und die Meldepflichten gemäß dieser Regelung wirksam umsetzen und einhalten zu können.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[6]">Das in diesem Absatz beschriebene Verfahren gilt auch bezüglich der Feststellung, dass keine Entsprechung der Informationen im Sinne von Anhang VI Abschnitt IV Unterabschnitt F Nummer 5 mehr gegeben ist.</unterabsatz>
+        </absatz>
+        <absatz zahl="(12)">
+          <satz zahl="1">Wird ein internationaler Standard für die Meldung und den automatischen Austausch von Informationen über Kryptowerte als Mindeststandard oder gleichwertiger Standard festgelegt, so ist ungeachtet des Absatzes 11 jede im Wege von Durchführungsrechtsakten erfolgende Feststellung der Kommission darüber, ob die Entsprechung der Informationen, die gemäß der Umsetzung dieses Standards und einer zwischen dem/den betreffenden Mitgliedstaat(en) und einem Drittland geschlossenen Vereinbarung zwischen den zuständigen Behörden automatisch ausgetauscht werden müssen, gegeben ist, nicht mehr erforderlich.</satz>
+          <satz zahl="2">Diese Informationen gelten als den in dieser Richtlinie geforderten Informationen entsprechend, sofern eine Vereinbarung zwischen den zuständigen Behörden aller betroffenen Mitgliedstaaten und des Drittlands besteht, die den automatischen Austausch von Informationen über eine natürliche Person oder einen RECHTSTRÄGER vorschreibt, die bzw. der Kunde eines MELDENDEN ANBIETERS VON KRYPTO-DIENSTLEISTUNGEN zum Zwecke der Durchführung MELDEPFLICHTIGER TRANSAKTIONEN ist.</satz>
+          <satz zahl="3">Die entsprechenden Bestimmungen des vorliegenden Artikels und des Anhangs VI gelten nicht mehr für diese Zwecke.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8ae">
+      <bezeichnung>Artikel 8ae</bezeichnung>
+      <titel>Format der Erklärung und Informationsaustausch in Bezug auf ERGÄNZUNGSSTEUER-ERKLÄRUNGEN gemäß Artikel 44 der Richtlinie (EU) 2022/2523</titel>
+      <text>
+        <absatz zahl="(1)">Jeder Mitgliedstaat ergreift die erforderlichen Maßnahmen, um die erklärungspflichtige Geschäftseinheit einer multinationalen Unternehmensgruppe zu verpflichten, zur Erfüllung ihrer Erklärungspflichten gemäß Artikel <verweis norm="Art. 44">44</verweis> der Richtlinie (EU) 2022/2523 die in Anhang VII Abschnitt IV der vorliegenden Richtlinie vorgesehene Standardvorlage zu verwenden.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die zuständige Behörde eines Mitgliedstaats, die die von der obersten Muttergesellschaft oder der als erklärungspflichtig benannten Einheit gemäß Artikel <verweis norm="Art. 44">44</verweis> Absatz 3 Buchstaben a und b der Richtlinie (EU) 2022/2523 eingereichte ERGÄNZUNGSSTEUER-ERKLÄRUNG erhalten hat, übermittelt im Wege des automatischen Austauschs und im Einklang mit dem folgenden Verteilungsansatz Folgendes:
+            <litera buchstabe="a)">den ALLGEMEINEN ABSCHNITT der ERGÄNZUNGSSTEUER-ERKLÄRUNG an den UMSETZENDEN MITGLIEDSTAAT, in dem die oberste Muttergesellschaft oder die Geschäftseinheiten der multinationalen Unternehmensgruppe gelegen sind;</litera>
+            <litera buchstabe="b)">den ALLGEMEINEN ABSCHNITT der ERGÄNZUNGSSTEUER-ERKLÄRUNG, mit Ausnahme der in Abschnitt 1.4 der Erklärung enthaltenen zusammenfassenden Übersicht, an die MITGLIEDSTAATEN NUR MIT ANERKANNTER NATIONALER ERGÄNZUNGSSTEUER (ANES-MITGLIEDSTAATEN),
+              <litera buchstabe="i)">in denen Geschäftseinheiten der multinationalen Unternehmensgruppe gelegen sind,</litera>
+              <litera buchstabe="ii)">in denen ein Joint Venture oder ein Mitglied einer Joint-Venture-Gruppe der multinationalen Unternehmensgruppe gelegen ist, sofern Joint Ventures der anerkannten nationalen Ergänzungssteuer in dem Mitgliedstaat unterliegen,</litera>
+              <litera buchstabe="iii)">in denen eine staatenlose Geschäftseinheit oder ein staatenloses Joint Venture der multinationalen Unternehmensgruppe der anerkannten nationalen Ergänzungssteuer in dem Mitgliedstaat unterliegt;</litera>
+            </litera>
+            <litera buchstabe="c)">einen oder mehrere STEUERHOHEITSGEBIETSSPEZIFISCHE ABSCHNITTE der ERGÄNZUNGSSTEUER-ERKLÄRUNG an die Mitgliedstaaten, die gemäß der Richtlinie (EU) 2022/2523 einschließlich der anerkannten nationalen Ergänzungssteuer Besteuerungsrechte in Bezug auf die Mitgliedstaaten haben, auf die sich diese STEUERHOHEITSGEBIETSSPEZIFISCHEN ABSCNHITTE beziehen.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ungeachtet des Unterabsatzes 1 Buchstabe c wird den SES-Steuerhoheitsgebieten mit einem SES-Prozentsatz von null nur der Teil der ERGÄNZUNGSSTEUER-ERKLÄRUNG übermittelt, der Informationen über die Zurechnung der ERGÄNZUNGSSTEUER im Rahmen der SES in Bezug auf dieses Steuerhoheitsgebiet enthält, wobei diese Informationen einem Auszug aus Abschnitt 3.4.3 der ERGÄNZUNGSSTEUER-ERKLÄRUNG entsprechen; der UMSETZENDE MITGLIEDSTAAT, in dem die oberste Muttergesellschaft gelegen ist, erhält alle STEUERHOHEITSGEBIETSSPEZIFISCHEN ABSCHNITTE.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die zuständige Behörde eines Mitgliedstaats übermittelt die gemäß Absatz 2 erhaltene ERGÄNZUNGSSTEUER-ERKLÄRUNG, und diese Übermittlung erfolgt bis spätestens drei Monate nach Ablauf der Einreichungsfrist für das betreffende BERICHTSWIRTSCHAFTSJAHR.</absatz>
+        <absatz zahl="(4)">Die zuständige Behörde eines Mitgliedstaats übermittelt eine nach Ablauf der Einreichungsfrist erhaltene ERGÄNZUNGSSTEUER-ERKLÄRUNG, und diese Übermittlung erfolgt bis spätestens drei Monate nach deren Erhalt.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Kommission erlässt im Wege von Durchführungsrechtsakten die erforderlichen praktischen Regelungen zur Erleichterung der in Absatz 2 dieses Artikels genannten Übermittlung.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die Kommission hat keinen Zugang zu den in Absatz 2 Buchstaben a bis c genannten Informationen.</absatz>
+        <absatz zahl="(7)">Die Übermittlung von Informationen gemäß den Absätzen 2, 3 und 4 erfolgt unter Verwendung des in Artikel <verweis norm="Art. 20">20</verweis> Absatz 4 genannten elektronischen Standardformats.</absatz>
+      </text>
+    </norm>
+    <norm id="8b">
+      <bezeichnung>Artikel 8b</bezeichnung>
+      <titel>Statistiken zum automatischen Informationsaustausch</titel>
+      <text>Die Mitgliedstaaten unterbreiten der Kommission jährlich Statistiken zum Umfang des automatischen Informationsaustauschs gemäß Artikel <verweis norm="Art. 8">8</verweis> Absätze 1 und 3a, Artikel <verweis norm="Art. 8aa">8aa</verweis>, Artikel <verweis norm="Art. 8ac">8ac</verweis> und Artikel <verweis norm="Art. 8ae">8ae</verweis> und Angaben zu den administrativen und anderen einschlägigen Kosten und Nutzen des erfolgten Austauschs und zu allen etwaigen Änderungen, sowohl für die Steuerbehörden als auch für Dritte.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020030">
+      <bezeichnung>ABSCHNITT III</bezeichnung>
+      <titel>Spontaner Informationsaustausch</titel>
+    </gliederung>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Umfang und Voraussetzungen des spontanen Informationsaustauschs</titel>
+      <text>
+        <absatz zahl="(1)">Die zuständige Behörde jedes Mitgliedstaats übermittelt der zuständigen Behörde jedes anderen betroffenen Mitgliedstaats die in Artikel <verweis norm="Art. 1">1</verweis> Absatz 1 genannten Informationen in folgenden Fällen:
+          <litera buchstabe="a)">die zuständige Behörde eines Mitgliedstaats hat Gründe für die Vermutung einer Steuerverkürzung in dem anderen Mitgliedstaat;</litera>
+          <litera buchstabe="b)">ein Steuerpflichtiger erhält eine Steuerermäßigung oder Steuerbefreiung in einem Mitgliedstaat, die eine Steuererhöhung oder eine Besteuerung in dem anderen Mitgliedstaat zur Folge haben würde;</litera>
+          <litera buchstabe="c)">Geschäftsbeziehungen zwischen einem Steuerpflichtigen eines Mitgliedstaats und einem Steuerpflichtigen eines anderen Mitgliedstaats werden über ein oder mehrere weitere Länder in einer Weise geleitet, die in einem der beiden oder in beiden Mitgliedstaaten zur Steuerersparnis führen kann;</litera>
+          <litera buchstabe="d)">die zuständige Behörde eines Mitgliedstaats hat Gründe für die Vermutung einer Steuerersparnis durch künstliche Gewinnverlagerungen innerhalb eines Konzerns;</litera>
+          <litera buchstabe="e)">in einem Mitgliedstaat ist im Zusammenhang mit Informationen, die ihm von der zuständigen Behörde eines anderen Mitgliedstaats übermittelt worden sind, ein Sachverhalt ermittelt worden, der für die Steuerfestsetzung in dem anderen Mitgliedstaat erheblich sein könnte.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die zuständigen Behörden der Mitgliedstaaten können den zuständigen Behörden der anderen Mitgliedstaaten im Wege des spontanen Informationsaustauschs alle Informationen, von denen sie Kenntnis haben und die für die zuständigen Behörden der anderen Mitgliedstaaten von Nutzen sein können, übermitteln.</absatz>
+      </text>
+    </norm>
+    <norm id="9a">
+      <bezeichnung>Artikel 9a</bezeichnung>
+      <titel>Zusammenarbeit bei Berichtigungen, der Befolgung und der Durchsetzung hinsichtlich ERGÄNZUNGSSTEUER-ERKLÄRUNGEN</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Hat die zuständige Behörde eines Mitgliedstaats Grund zu der Annahme, dass eine von einer obersten Muttergesellschaft oder einer als erklärungspflichtig benannten Einheit, die im Steuerhoheitsgebiet des anderen Mitgliedstaats gelegen ist, nach Artikel <verweis norm="Art. 8ae">8ae</verweis> übermittelte ERGÄNZUNGSSTEUER-ERKLÄRUNG offensichtlich fehlerhafte Informationen enthält, die berichtigt werden müssen, so unterrichtet sie unverzüglich die zuständige Behörde des anderen Mitgliedstaats.</satz>
+          <satz zahl="2">Stimmt die unterrichtete zuständige Behörde zu, dass die Informationen in der ERGÄNZUNGSSTEUER-ERKLÄRUNG berichtigt werden müssen, so ergreift sie unverzüglich geeignete Maßnahmen, um eine entsprechend berichtigte ERGÄNZUNGSSTEUER-ERKLÄRUNG von der betreffenden obersten Muttergesellschaft oder der als erklärungspflichtig benannten Einheit zu erhalten.</satz>
+          <satz zahl="3">Sie übermittelt die berichtigte ERGÄNZUNGSSTEUER-ERKLÄRUNG unverzüglich allen zuständigen Behörden, mit denen solche Informationen gemäß dieser Richtlinie auszutauschen sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wurde die zuständige Behörde eines Mitgliedstaats von einer oder mehreren in ihrem Mitgliedstaat gelegenen Geschäftseinheiten darüber unterrichtet, dass die ERGÄNZUNGSSTEUER-ERKLÄRUNG für diese Geschäftseinheiten von der obersten Muttergesellschaft oder der als erklärungspflichtig benannten Einheit, die in einem anderen Mitgliedstaat gelegen ist, einzureichen war, und wurden die in der ERGÄNZUNGSSTEUER-ERKLÄRUNG enthaltenen Informationen jedoch nicht innerhalb der in Artikel <verweis norm="Art. 8ae">8ae</verweis> Absatz 3 und Artikel <verweis norm="Art. 27d">27d</verweis> Absätze 3 und 4 genannten Fristen übermittelt, so unterrichtet sie die andere zuständige Behörde unverzüglich darüber, dass die Informationen nicht bei ihr eingegangen sind.</satz>
+          <satz zahl="2">Die unterrichtete zuständige Behörde ermittelt unverzüglich den Grund für die ausgebliebene Übermittlung der betreffenden ERGÄNZUNGSSTEUER-ERKLÄRUNG und teilt der zuständigen Behörde diesen innerhalb eines Monats nach Eingang der Mitteilung mit, gegebenenfalls unter Angabe des voraussichtlichen Datums des Austauschs der ERGÄNZUNGSSTEUER-ERKLÄRUNG.</satz>
+          <satz zahl="3">Als voraussichtliches Datum des Austauschs wird ein Tag festgelegt, der höchstens drei Monate nach Eingang der Mitteilung über den ausgebliebenen Austausch liegt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Fristen</titel>
+      <text>
+        <absatz zahl="(1)">Die zuständige Behörde, für die die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 genannten Informationen verfügbar werden, übermittelt diese Informationen so schnell wie möglich an die zuständige Behörde jedes anderen betroffenen Mitgliedstaats, spätestens jedoch einen Monat, nachdem sie verfügbar geworden sind.</absatz>
+        <absatz zahl="(2)">Die zuständige Behörde, der Informationen nach Maßgabe des Artikels <verweis norm="Art. 9">9</verweis> übermittelt werden, bestätigt der zuständigen Behörde, die die Informationen übermittelt hat, unverzüglich, spätestens jedoch sieben Arbeitstage nach Eingang der Informationen, möglichst auf elektronischem Wege den Erhalt der Informationen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Sonstige Formen der Verwaltungszusammenarbeit</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="030010">
+      <bezeichnung>ABSCHNITT I</bezeichnung>
+      <titel>Anwesenheit in den Amtsräumen von Behörden und Teilnahme an behördlichen Ermittlungen</titel>
+    </gliederung>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Umfang und Bedingungen</titel>
+      <text>
+        <absatz zahl="(1)">Zum Zweck des Informationsaustauschs gemäß Artikel <verweis norm="Art. 1">1</verweis> Absatz 1 kann die zuständige Behörde eines Mitgliedstaats die zuständige Behörde eines anderen Mitgliedstaats darum ersuchen, dass von ersterer befugte Bedienstete unter den von letzterer festgelegten Verfahrensregelungen
+          <litera buchstabe="a)">in den Amtsräumen zugegen sein dürfen, in denen die Verwaltungsbehörden des ersuchten Mitgliedstaats ihre Tätigkeit ausüben;</litera>
+          <litera buchstabe="b)">bei den behördlichen Ermittlungen zugegen sein dürfen, die im Hoheitsgebiet des ersuchten Mitgliedstaats durchgeführt werden;</litera>
+          <litera buchstabe="c)">
+            <satz zahl="1">sofern angezeigt mittels elektronischer Kommunikationsmittel an den vom ersuchten Mitgliedstaat durchgeführten behördlichen Ermittlungen teilnehmen dürfen.</satz>
+            <satz zahl="2">Die ersuchte Behörde beantwortet ein Ersuchen gemäß Unterabsatz 1 binnen 60 Tagen nach Erhalt des Ersuchens, um entweder ihr Einverständnis zu bestätigen oder der ersuchenden Behörde ihre begründete Ablehnung mitzuteilen.</satz>
+            <satz zahl="3">Sind die erbetenen Informationen in Unterlagen enthalten, zu denen die Bediensteten der ersuchten Behörde Zugang haben, so werden den Bediensteten der ersuchenden Behörde Kopien dieser Unterlagen ausgehändigt.</satz>
+          </litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Sind Bedienstete der ersuchenden Behörde bei behördlichen Ermittlungen zugegen oder nehmen sie über elektronische Kommunikationsmittel an den behördlichen Ermittlungen teil, so dürfen sie unter Einhaltung der vom ersuchten Mitgliedstaat festgelegten Verfahrensregelungen Einzelpersonen befragen und Aufzeichnungen prüfen.</unterabsatz>
+          <unterabsatz zahl="[2]">Jede Weigerung der Person, gegen die ermittelt wird, den Überprüfungsmaßnahmen der Bediensteten der ersuchenden Behörde zu entsprechen, wird von der ersuchten Behörde wie eine Weigerung gegenüber Bediensteten der eigenen Behörde behandelt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Befugte Bedienstete der ersuchenden Behörde, die sich gemäß Absatz 1 in einem anderen Mitgliedstaat aufhalten, müssen jederzeit eine schriftliche Vollmacht vorlegen können, aus der ihre Identität und dienstliche Stellung hervorgehen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030020">
+      <bezeichnung>ABSCHNITT II</bezeichnung>
+      <titel>Gleichzeitige Prüfungen</titel>
+    </gliederung>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Gleichzeitige Prüfungen</titel>
+      <text>
+        <absatz zahl="(1)">Vereinbaren zwei oder mehr Mitgliedstaaten, jeweils in ihrem Hoheitsgebiet gleichzeitige Prüfungen einer oder mehrerer Personen von gemeinsamem oder ergänzendem Interesse durchzuführen, um die dabei erlangten Informationen auszutauschen, so finden die Absätze 2, 3 und 4 Anwendung.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die zuständige Behörde eines jeden Mitgliedstaats bestimmt selbst, welche Personen sie für eine gleichzeitige Prüfung vorschlagen will.</satz>
+            <satz zahl="2">Sie unterrichtet die zuständige Behörde der anderen betroffenen Mitgliedstaaten über die Fälle, für die sie eine gleichzeitige Prüfung vorschlägt, und begründet ihre Wahl.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Sie gibt an, in welchem Zeitraum derartige Prüfungen durchgeführt werden sollen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die zuständige Behörde eines jeden betroffenen Mitgliedstaats entscheidet, ob sie an der gleichzeitigen Prüfung teilnehmen will.</satz>
+          <satz zahl="2">Binnen 60 Tagen nach Erhalt des Vorschlags bestätigt sie der Behörde, die eine gleichzeitige Prüfung vorgeschlagen hat, ihr Einverständnis oder teilt ihre begründete Ablehnung mit.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die zuständige Behörde jedes betroffenen Mitgliedstaats benennt einen für die Beaufsichtigung und die Koordinierung der Prüfung verantwortlichen Vertreter.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030030">
+      <bezeichnung>ABSCHNITT IIa</bezeichnung>
+      <titel>Gemeinsame Prüfungen</titel>
+    </gliederung>
+    <norm id="12a">
+      <bezeichnung>Artikel 12a</bezeichnung>
+      <titel>Gemeinsame Prüfungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die zuständige Behörde eines oder mehrerer Mitgliedstaaten kann die zuständige Behörde eines oder mehrerer anderer Mitgliedstaaten ersuchen, eine gemeinsame Prüfung durchzuführen.</satz>
+          <satz zahl="2">Die ersuchten zuständigen Behörden beantworten das Ersuchen um eine gemeinsame Prüfung innerhalb von 60 Tagen nach dessen Erhalt.</satz>
+          <satz zahl="3">Die ersuchten zuständigen Behörden können das Ersuchen der zuständigen Behörde eines Mitgliedstaats um eine gemeinsame Prüfung in begründeten Fällen ablehnen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Gemeinsame Prüfungen werden von den zuständigen Behörden der ersuchenden und der ersuchten Mitgliedstaaten in zuvor vereinbarter und koordinierter Weise, einschließlich der Sprachenregelung, und im Einklang mit den Rechts- und Verfahrensvorschriften des Mitgliedstaats, in dem die gemeinsamen Prüfungstätigkeiten stattfinden, durchgeführt.</satz>
+            <satz zahl="2">In jedem Mitgliedstaat, in dem die gemeinsamen Prüfungstätigkeiten stattfinden, benennt die zuständige Behörde dieses Mitgliedstaats einen Vertreter, der für die Beaufsichtigung und Koordinierung der gemeinsamen Prüfung in diesem Mitgliedstaat zuständig ist.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Rechte und Pflichten der an der gemeinsamen Prüfung teilnehmenden Bediensteten der Mitgliedstaaten werden — sofern diese bei Tätigkeiten in einem anderen Mitgliedstaat zugegen sind — nach dem Recht des Mitgliedstaats festgelegt, in dem diese gemeinsamen Prüfungstätigkeiten stattfinden.</satz>
+            <satz zahl="2">Die Bediensteten eines anderen Mitgliedstaats befolgen die Rechtsvorschriften des Mitgliedstaats, in dem die gemeinsamen Prüfungstätigkeiten stattfinden, sie üben dabei jedoch keine Befugnisse aus, die über die Befugnisse hinausgehen würden, die ihnen nach dem Recht ihres Mitgliedstaats zustehen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Unbeschadet des Absatzes 2 ergreift ein Mitgliedstaat, in dem gemeinsame Prüfungstätigkeiten stattfinden, die erforderlichen Maßnahmen, um
+          <litera buchstabe="a)">zu ermöglichen, dass Bedienstete aus anderen Mitgliedstaaten, die an den gemeinsamen Prüfungstätigkeiten teilnehmen, zusammen mit den Bediensteten des Mitgliedstaats, in dem die gemeinsamen Prüfungstätigkeiten stattfinden, und unter Einhaltung der vom letztgenannten Mitgliedstaat festgelegten Verfahrensregelungen Einzelpersonen befragen und Aufzeichnungen prüfen können;</litera>
+          <litera buchstabe="b)">sicherzustellen, dass die bei diesen gemeinsamen Prüfungstätigkeiten gesammelten Beweise, auch hinsichtlich ihrer Zulässigkeit, unter den gleichen rechtlichen Bedingungen bewertet werden können wie im Fall einer in jenem Mitgliedstaat durchgeführten Prüfung, an der nur die Bediensteten jenes Mitgliedstaats teilnehmen; dies gilt auch während jeglichen Beschwerde-, Revisions- oder Einspruchsverfahren; und</litera>
+          <litera buchstabe="c)">sicherzustellen, dass die Person(en), die einer gemeinsamen Prüfung unterzogen wird/werden oder davon betroffen ist/sind, über dieselben Rechte verfügt/verfügen und dieselben Pflichten hat/haben wie im Fall einer Prüfung, an der nur die Bediensteten jenes Mitgliedstaats teilnehmen; dies gilt auch während jeglichen Beschwerde-, Revisions- oder Einspruchsverfahren.</litera>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Führen die zuständigen Behörden von zwei oder mehr Mitgliedstaaten eine gemeinsame Prüfung durch, so bemühen sie sich, sich auf den Sachverhalt und die Umstände, die für die gemeinsame Prüfung relevant sind, zu einigen und auf der Grundlage der Ergebnisse der gemeinsamen Prüfung zu einer Einigung über den steuerlichen Status der geprüften Person(en) zu gelangen.</satz>
+            <satz zahl="2">Die Feststellungen der gemeinsamen Prüfung sind in einem Prüfungsbericht darzulegen.</satz>
+            <satz zahl="3">Fragen, in denen sich die zuständigen Behörden einig sind, sind im Prüfungsbericht wiedergegeben und werden in den einschlägigen Instrumenten berücksichtigt, die von den zuständigen Behörden der teilnehmenden Mitgliedstaaten im Anschluss an diese gemeinsame Prüfung ausgestellt werden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Vorbehaltlich des Unterabsatzes 1 unterliegen Maßnahmen der zuständigen Behörde eines Mitgliedstaats oder seiner Bediensteten im Anschluss an eine gemeinsame Prüfung sowie alle weiteren Verfahren, die in jenem Mitgliedstaat stattfinden, wie etwa eine Entscheidung der Steuerbehörden sowie ein damit zusammenhängendes Einspruchs- oder Vergleichsverfahren, dem nationalen Recht jenes Mitgliedstaats.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die geprüfte Person oder geprüften Personen werden über das Ergebnis der gemeinsamen Prüfung unterrichtet, wozu auch eine Kopie des Prüfungsberichts gehört, die innerhalb von 60 Tagen nach seiner Erstellung übermittelt wird.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030040">
+      <bezeichnung>ABSCHNITT III</bezeichnung>
+      <titel>Zustellung durch die Verwaltung</titel>
+    </gliederung>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Zustellungsersuchen</titel>
+      <text>
+        <absatz zahl="(1)">Auf Antrag der zuständigen Behörde eines Mitgliedstaats stellt die zuständige Behörde eines anderen Mitgliedstaats nach Maßgabe der Rechtsvorschriften für die Zustellung entsprechender Akte im ersuchten Mitgliedstaat dem Adressaten alle Akte und Entscheidungen von Verwaltungsbehörden des ersuchenden Mitgliedstaats zu, die mit der Anwendung der Rechtsvorschriften über die unter diese Richtlinie fallenden Steuern in dessen Gebiet zusammenhängen.</absatz>
+        <absatz zahl="(2)">Das Zustellungsersuchen enthält Angaben über den Gegenstand des zuzustellenden Akts oder der zuzustellenden Entscheidung sowie Namen und Anschrift des Adressaten und alle weiteren Informationen, die die Identifizierung des Adressaten erleichtern können.</absatz>
+        <absatz zahl="(3)">Die ersuchte Behörde teilt der ersuchenden Behörde unverzüglich mit, was aufgrund des Zustellungsersuchens veranlasst wurde, und insbesondere, an welchem Tag der Akt oder die Entscheidung dem Adressaten zugestellt wurde.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die ersuchende Behörde stellt nur dann ein Zustellungsersuchen nach diesem Artikel, wenn sie nicht in der Lage ist, die Zustellung nach Maßgabe der Rechtsvorschriften für die Zustellung der betreffenden Akte im ersuchenden Mitgliedstaat vorzunehmen, oder wenn die Zustellung unverhältnismäßige Schwierigkeiten aufwerfen würde.</satz>
+          <satz zahl="2">Die zuständige Behörde eines Mitgliedstaats kann einer Person im Hoheitsgebiet eines anderen Mitgliedstaats jedes Dokument per Einschreiben oder auf elektronischem Wege direkt zustellen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030050">
+      <bezeichnung>ABSCHNITT IV</bezeichnung>
+      <titel>Rückmeldungen</titel>
+    </gliederung>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Bedingungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Übermittelt eine zuständige Behörde Informationen gemäß den Artikeln <verweis norm="Art. 5">5</verweis> oder <verweis norm="Art. 9">9</verweis>, so kann sie die zuständige Behörde, die die Informationen erhält, um eine Rückmeldung dazu bitten.</satz>
+          <satz zahl="2">Wird um eine Rückmeldung gebeten, so übermittelt die zuständige Behörde, die die Informationen erhalten hat, unbeschadet der geltenden Vorschriften ihres Mitgliedstaats zum Schutz des Steuergeheimnisses und zum Datenschutz der zuständigen Behörde, die die Informationen übermittelt hat, die Rückmeldung sobald wie möglich und spätestens drei Monate nach Bekanntwerden des Ergebnisses der Verwendung der erbetenen Informationen.</satz>
+          <satz zahl="3">Die Kommission legt die praktischen Regelungen gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren fest.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die zuständigen Behörden der Mitgliedstaaten übermitteln den anderen betroffenen Mitgliedstaaten einmal jährlich nach bilateral vereinbarten praktischen Regelungen eine Rückmeldung zum automatischen Informationsaustausch.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030060">
+      <bezeichnung>ABSCHNITT V</bezeichnung>
+      <titel>Austausch bewährter Praktiken und Erfahrungsaustausch</titel>
+    </gliederung>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Umfang und Bedingungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten und die Kommission prüfen und bewerten gemeinsam die Zusammenarbeit der Verwaltungsbehörden nach dieser Richtlinie und tauschen ihre Erfahrungen aus, um die Zusammenarbeit zu verbessern und gegebenenfalls in den betroffenen Bereichen Regeln aufzustellen.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können gemeinsam mit der Kommission Leitlinien zu allen Aspekten, die für den Austausch von bewährten Praktiken und von Erfahrungen für notwendig erachtet werden, erstellen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Bedingungen für die Zusammenarbeit der Verwaltungsbehörden</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Weitergabe von Informationen und Schriftstücken</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Informationen, die nach Maßgabe dieser Richtlinie in irgendeiner Form zwischen Mitgliedstaaten übermittelt werden, unterliegen der Geheimhaltungspflicht und genießen den Schutz, den das nationale Recht des Mitgliedstaats, der sie erhalten hat, für vergleichbare Informationen gewährt.</satz>
+            <satz zahl="2">Diese Informationen können zur Bewertung, Anwendung und Durchsetzung des nationalen Rechts der Mitgliedstaaten über die in Artikel <verweis norm="Art. 2">2</verweis> genannten Steuern sowie die Mehrwertsteuer und andere indirekte Steuern, Zölle und die Bekämpfung der Geldwäsche und der Terrorismusfinanzierung verwendet werden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Diese Informationen können auch zur Festsetzung und Beitreibung anderer Steuern und Abgaben gemäß Artikel <verweis norm="Art. 2">2</verweis> der Richtlinie 2010/24/EU des Rates vom 16. März 2010 über die Amtshilfe bei der Beitreibung von Forderungen in Bezug auf bestimmte Steuern, Abgaben und sonstige Maßnahmen oder zur Festsetzung und Einziehung von Pflichtbeiträgen zu Sozialversicherungen verwendet werden.</unterabsatz>
+          <unterabsatz zahl="[3]">Ferner können sie im Zusammenhang mit Gerichts- und Verwaltungsverfahren verwendet werden, die Sanktionen wegen Nichtbeachtung des Steuerrechts zur Folge haben können, und zwar unbeschadet der allgemeinen Regelungen und Vorschriften über die Rechte der Beklagten und Zeugen in solchen Verfahren.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Mit Zustimmung der zuständigen Behörde des Mitgliedstaats, die im Rahmen dieser Richtlinie Informationen übermittelt, und nur insoweit, als dies nach dem nationalen Recht des Mitgliedstaats der zuständigen Behörde, die die Informationen erhält, zulässig ist, können die im Rahmen dieser Richtlinie erhaltenen Informationen und Schriftstücke für andere als in Absatz 1 genannte Zwecke verwendet werden.</satz>
+            <satz zahl="2">Diese Zustimmung wird erteilt, wenn die Informationen in dem Mitgliedstaat der zuständigen Behörde, die die Informationen übermittelt, für ähnliche Zwecke verwendet werden können.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die zuständige Behörde jedes Mitgliedstaats kann den zuständigen Behörden aller anderen Mitgliedstaaten eine Liste der anderen als in Absatz 1 genannten Zwecke, für die Informationen und Schriftstücke gemäß ihrem nationalen Recht verwendet werden dürfen, übermitteln.</satz>
+            <satz zahl="2">Die zuständige Behörde, die Informationen und Schriftstücke erhält, darf die erhaltenen Informationen und Schriftstücke für die vom übermittelnden Mitgliedstaat aufgelisteten Zwecke ohne die in Unterabsatz 1 dieses Absatzes genannte Zustimmung verwenden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die zuständige Behörde, die Informationen und Unterlagen erhält, darf die erhaltenen Informationen und Unterlagen auch ohne die in Unterabsatz 1 genannte Erlaubnis für alle Zwecke verwenden, die unter einen auf Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 215">215</verweis> des Vertrags über die Arbeitsweise der Europäischen Union gestützten Rechtsakt fallen, und sie kann sie zu diesem Zweck an die für restriktive Maßnahmen zuständige Behörde des betreffenden Mitgliedstaats weitergeben.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist die zuständige Behörde eines Mitgliedstaats der Ansicht, dass Informationen, die sie von der zuständigen Behörde eines anderen Mitgliedstaats erhalten hat, für die zuständige Behörde eines dritten Mitgliedstaats für die in Absatz 1 genannten Zwecke von Nutzen sein könnten, so kann sie diese Informationen der letztgenannten zuständigen Behörde unter der Voraussetzung weitergeben, dass die Weitergabe im Einklang mit den in dieser Richtlinie festgelegten Regeln und Verfahren erfolgt.</satz>
+          <satz zahl="2">Sie teilt der zuständigen Behörde des Mitgliedstaats, von dem die Informationen stammen, ihre Absicht mit, die Informationen einem dritten Mitgliedstaat weiterzugeben.</satz>
+          <satz zahl="3">Der Mitgliedstaat, von dem die Informationen stammen, kann innerhalb von 15 Kalendertagen nach Eingang der Mitteilung über die beabsichtigte Weitergabe mitteilen, dass er dieser Weitergabe der Informationen nicht zustimmt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Zustimmung zu der Verwendung von Informationen gemäß Absatz 2, deren Weitergabe gemäß Absatz 3 erfolgt ist, darf nur durch die zuständige Behörde des Mitgliedstaats erteilt werden, von dem die Informationen stammen.</absatz>
+        <absatz zahl="(5)">Informationen, Berichte, Bescheinigungen und andere Schriftstücke oder beglaubigte Kopien von Schriftstücken oder Auszüge daraus, die die ersuchte Behörde erhalten und der ersuchenden Behörde im Einklang mit dieser Richtlinie übermittelt hat, können von den zuständigen Behörden des ersuchenden Mitgliedstaats in gleicher Weise als Beweismittel verwendet werden wie entsprechende Informationen, Berichte, Bescheinigungen und andere Schriftstücke einer Behörde dieses Mitgliedstaats.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Ungeachtet der Absätze 1 bis 4 werden Informationen, die gemäß Artikel <verweis norm="Art. 8aa">8aa</verweis> zwischen den Mitgliedstaaten übermittelt werden, für die Zwecke der allgemeinen Beurteilung der Risiken der Verrechnungspreisgestaltung und anderer Risiken im Zusammenhang mit Gewinnverkürzung und Gewinnverlagerung, einschließlich der Beurteilung des Risikos der Nichteinhaltung geltender Verrechnungspreisregelungen durch Mitglieder der MULTINATIONALEN UNTERNEHMENSGRUPPE, sowie gegebenenfalls für wirtschaftliche und statistische Analysen verwendet.</satz>
+          <satz zahl="2">Verrechnungspreisanpassungen durch die Steuerbehörden des Mitgliedstaats, der die Informationen erhält, dürfen nicht auf die gemäß Artikel <verweis norm="Art. 8aa">8aa</verweis> ausgetauschten Informationen gestützt sein.</satz>
+          <satz zahl="3">Ungeachtet dessen ist es nicht untersagt, die gemäß Artikel <verweis norm="Art. 8aa">8aa</verweis> zwischen den Mitgliedstaaten übermittelten Informationen als Grundlage für weitere Untersuchungen bezüglich der Verrechnungspreisvereinbarungen der MULTINATIONALEN UNTERNEHMENSGRUPPE oder bezüglich anderer Steuersachen im Zuge einer Steuerprüfung zu nutzen, und entsprechende Anpassungen des steuerpflichtigen Einkommens einer GESCHÄFTSEINHEIT können auf dieser Grundlage vorgenommen werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Beschränkungen</titel>
+      <text>
+        <absatz zahl="(1)">Eine ersuchte Behörde eines Mitgliedstaats erteilt einer ersuchenden Behörde eines anderen Mitgliedstaats die Informationen gemäß Artikel <verweis norm="Art. 5">5</verweis> unter der Voraussetzung, dass die ersuchende Behörde die üblichen Informationsquellen ausgeschöpft hat, die sie unter den gegebenen Umständen zur Erlangung der erbetenen Informationen genutzt haben könnte, ohne die Erreichung ihres Ziels zu gefährden.</absatz>
+        <absatz zahl="(2)">Die vorliegende Richtlinie verpflichtet einen ersuchten Mitgliedstaat nicht zu Ermittlungen oder zur Übermittlung von Informationen, wenn die Durchführung solcher Ermittlungen bzw. die Beschaffung der betreffenden Informationen durch diesen Mitgliedstaat für seine eigenen Zwecke mit seinen Rechtsvorschriften unvereinbar wäre.</absatz>
+        <absatz zahl="(3)">Die zuständige Behörde eines ersuchten Mitgliedstaats kann die Übermittlung von Informationen ablehnen, wenn der ersuchende Mitgliedstaat seinerseits aus rechtlichen Gründen nicht zur Übermittlung entsprechender Informationen in der Lage ist.</absatz>
+        <absatz zahl="(4)">Die Übermittlung von Informationen kann abgelehnt werden, wenn sie zur Preisgabe eines Handels-, Gewerbe- oder Berufsgeheimnisses oder eines Geschäftsverfahrens führen würde oder wenn die Preisgabe der betreffenden Information die öffentliche Ordnung verletzen würde.</absatz>
+        <absatz zahl="(5)">Die ersuchte Behörde teilt der ersuchenden Behörde die Gründe mit, aus denen ein Auskunftsersuchen abgelehnt wurde.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Pflichten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ersucht ein Mitgliedstaat im Einklang mit dieser Richtlinie um Informationen, so trifft der ersuchte Mitgliedstaat die ihm zur Beschaffung von Informationen zur Verfügung stehenden Maßnahmen, um sich die erbetenen Informationen zu verschaffen, auch wenn dieser Mitgliedstaat solche Informationen möglicherweise nicht für eigene Steuerzwecke benötigt.</satz>
+          <satz zahl="2">Diese Verpflichtung gilt unbeschadet des Artikels <verweis norm="Art. 17">17</verweis> Absätze 2, 3 und 4, der jedoch nicht so ausgelegt werden kann, dass sich ein ersuchter Mitgliedstaat darauf berufen kann, um die Bereitstellung der Informationen allein deshalb abzulehnen, weil er kein eigenes Interesse daran hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">Artikel <verweis norm="Art. 17">17</verweis> Absätze 2 und 4 ist in keinem Fall so auszulegen, dass die ersuchte Behörde eines Mitgliedstaats die Erteilung von Informationen nur deshalb ablehnen kann, weil die Informationen sich bei einer Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Vertreter oder Treuhänder befinden oder sich auf Eigentumsanteile an einer Person beziehen.</absatz>
+        <absatz zahl="(3)">Ungeachtet des Absatzes 2 kann ein Mitgliedstaat die Übermittlung der erbetenen Informationen verweigern, wenn diese Informationen vor dem 1. Januar 2011 liegende Besteuerungszeiträume betreffen und wenn die Übermittlung dieser Informationen auf der Grundlage des Artikels <verweis norm="Art. 8">8</verweis> Absatz 1 der Richtlinie 77/799/EWG hätte verweigert werden können, falls vor dem 11. März 2011 um sie ersucht worden wäre.</absatz>
+        <absatz zahl="(4)">Die zuständige Behörde jedes Mitgliedstaats richtet einen wirksamen Mechanismus ein, um die Verwendung der im Rahmen der Meldung oder des Informationsaustauschs gemäß den Artikeln <verweis norm="Art. 8">8</verweis> bis <verweis norm="Art. 8ae">8ae</verweis> gewonnenen Informationen sicherzustellen.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Ausdehnung einer umfassenderen Zusammenarbeit, die mit einem Drittland eingegangen wird</titel>
+      <text>Geht ein Mitgliedstaat mit einem Drittland eine umfassendere Zusammenarbeit als in dieser Richtlinie vorgesehen ein, so kann dieser Mitgliedstaat es nicht ablehnen, mit anderen Mitgliedstaaten, die dies wünschen, eine solche umfassendere gegenseitige Zusammenarbeit einzugehen.</text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Standardformblätter und elektronische Formate</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Ersuchen um Informationen und behördliche Ermittlungen gemäß Artikel <verweis norm="Art. 5">5</verweis> sowie die entsprechenden Antworten, Empfangsbestätigungen, Ersuchen um zusätzliche Hintergrundinformationen und Mitteilungen über das Unvermögen zur oder die Ablehnung der Erfüllung des Ersuchens gemäß Artikel <verweis norm="Art. 7">7</verweis> werden soweit möglich mit Hilfe eines Standardformblatts übermittelt, das die Kommission nach dem Verfahren gemäß Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 annimmt.</unterabsatz>
+          <unterabsatz zahl="[2]">Dem Standardformblatt können Berichte, Bescheinigungen und andere Schriftstücke oder beglaubigte Kopien von Schriftstücken oder Auszüge daraus beigefügt werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Das Standardformblatt nach Absatz 1 beinhaltet zumindest die folgenden Informationen, die von der ersuchenden Behörde zu übermitteln sind:
+            <litera buchstabe="a)">die Bezeichnung der Person, der die Untersuchung oder Ermittlung gilt, und im Falle von Gruppenersuchen gemäß Artikel <verweis norm="Art. 5a">5a</verweis> Absatz 3 eine ausführliche Beschreibung der Gruppe;</litera>
+            <litera buchstabe="b)">der steuerliche Zweck, zu dem die Informationen beantragt werden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die ersuchende Behörde kann — soweit bekannt und im Einklang mit den Entwicklungen auf internationaler Ebene — Name und Anschrift jeder Person, von der angenommen wird, dass sie über die gewünschten Informationen verfügt, wie auch jede Angabe übermitteln, welche die Beschaffung von Informationen durch die ersuchte Behörde erleichtern könnte.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Der spontane Informationsaustausch und seine Bestätigung gemäß den Artikeln <verweis norm="Art. 9">9</verweis> und <verweis norm="Art. 10">10</verweis>, Zustellungsersuchen gemäß Artikel <verweis norm="Art. 13">13</verweis>, Rückmeldungen gemäß Artikel <verweis norm="Art. 14">14</verweis> und Übermittlungen gemäß Artikel <verweis norm="Art. 16">16</verweis> Absätze 2 und 3 und Artikel <verweis norm="Art. 24">24</verweis> Absatz 2 erfolgen mit Hilfe des von der Kommission nach dem Verfahren des Artikels <verweis norm="Art. 26">26</verweis> Absatz 2 angenommenen Standardformblatts.</absatz>
+        <absatz zahl="(4)">Der automatische Informationsaustausch gemäß den Artikeln <verweis norm="Art. 8">8</verweis>, <verweis norm="Art. 8ac">8ac</verweis> und <verweis norm="Art. 8ae">8ae</verweis> erfolgt über ein von der Kommission nach dem Verfahren des Artikels <verweis norm="Art. 26">26</verweis> Absatz 2 angenommenes elektronisches Standardformat, mit dem ein solcher automatischer Austausch erleichtert werden soll.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die Kommission nimmt Durchführungsrechtsakte zur Festlegung elektronischer Standardformblätter, einschließlich der Sprachenregelung, für die folgenden Fälle an:
+            <litera buchstabe="a)">für den automatischen Austausch von Informationen über grenzüberschreitende Vorbescheide und Vorabverständigungen über die Verrechnungspreisgestaltung gemäß Artikel <verweis norm="Art. 8a">8a</verweis> vor dem 1. Januar 2017;</litera>
+            <litera buchstabe="b)">für den automatischen Austausch von Informationen über meldepflichtige grenzüberschreitende Gestaltungen gemäß Artikel <verweis norm="Art. 8ab">8ab</verweis> vor dem 30. Juni 2019;</litera>
+            <litera buchstabe="c)">für den automatischen Austausch von Informationen über MELDEPFLICHTIGE KRYPTOWERTE gemäß Artikel <verweis norm="Art. 8ad">8ad</verweis> vor dem 30. Juni 2025.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Diese elektronischen Standardformblätter dürfen nicht über die in Artikel <verweis norm="Art. 8a">8a</verweis> Absatz 6, Artikel <verweis norm="Art. 8ab">8ab</verweis> Absatz 14 und Artikel <verweis norm="Art. 8ad">8ad</verweis> Absatz 3 aufgelisteten Elemente des Informationsaustauschs und andere mit diesen Elementen zusammenhängende Felder hinausgehen, die zur Erreichung der in den Artikeln <verweis norm="Art. 8a">8a</verweis>, <verweis norm="Art. 8ab">8ab</verweis> und <verweis norm="Art. 8ad">8ad</verweis> genannten Ziele erforderlich sind.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Die in Unterabsatz 1 des vorliegenden Absatzes genannte Sprachenregelung hindert die Mitgliedstaaten nicht daran, die Informationen nach den Artikeln <verweis norm="Art. 8a">8a</verweis> und <verweis norm="Art. 8ab">8ab</verweis> in einer beliebigen Amtssprache der Union zu übermitteln.</satz>
+            <satz zahl="2">In dieser Sprachenregelung kann jedoch vorgesehen werden, dass die Schlüsselelemente dieser Informationen auch in einer anderen Amtssprache der Union zu übermitteln sind.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Die im vorliegenden Absatz genannten Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren angenommen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Der automatische Informationsaustausch über den länderbezogenen Bericht gemäß Artikel <verweis norm="Art. 8aa">8aa</verweis> erfolgt in standardisierter Form unter Verwendung der Tabellen 1, 2 und 3 in Anhang III Abschnitt III.</satz>
+          <satz zahl="2">Die Kommission erlässt bis zum 31. Dezember 2016 im Wege von Durchführungsrechtsakten die Sprachenregelung für diesen Austausch.</satz>
+          <satz zahl="3">Diese hindert die Mitgliedstaaten nicht daran, die Informationen nach Artikel <verweis norm="Art. 8aa">8aa</verweis> in einer beliebigen Amts- und Arbeitssprache der Union zu übermitteln.</satz>
+          <satz zahl="4">In dieser Sprachenregelung kann jedoch vorgesehen werden, dass die Schlüsselelemente dieser Informationen auch in einer anderen Amtssprache der Union übermittelt werden.</satz>
+          <satz zahl="5">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Praktische Regelungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Informationsübermittlung im Rahmen dieser Richtlinie erfolgt soweit möglich auf elektronischem Wege mit Hilfe des CCN-Netzes.</unterabsatz>
+          <unterabsatz zahl="[2]">Nötigenfalls wird die Kommission die für die Umsetzung von Unterabsatz 1 erforderlichen praktischen Regelungen im Einklang mit dem Verfahren nach Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 treffen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Kommission ist dafür verantwortlich, das CCN-Netz gegebenenfalls weiterzuentwickeln, wenn dies für den Informationsaustausch zwischen den Mitgliedstaaten notwendig ist, und die Sicherheit des CCN-Netzes zu gewährleisten.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten sind dafür verantwortlich, ihre Systeme gegebenenfalls weiterzuentwickeln, wenn dies für den Informationsaustausch mit Hilfe des CCN-Netzes notwendig ist, und die Sicherheit ihrer Systeme zu gewährleisten.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Mitgliedstaaten sorgen dafür, dass jede natürliche MELDEPFLICHTIGE PERSON über eine Sicherheitsverletzung in Bezug auf ihre Daten unterrichtet wird, wenn durch diese Verletzung eine Beeinträchtigung des Schutzes ihrer personenbezogenen Daten oder ihrer Privatsphäre zu erwarten ist.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Mitgliedstaaten verzichten auf alle Ansprüche auf Erstattung der sich aus der Anwendung dieser Richtlinie ergebenden Kosten, mit Ausnahme der gegebenenfalls an Experten gezahlten Vergütungen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Personen, die von der Akkreditierungsstelle der Kommission für IT-Sicherheit ordnungsgemäß akkreditiert wurden, haben nur in dem Umfang Zugang zu diesen Informationen, wie es für die Pflege, Wartung und Entwicklung des in Absatz 5 genannten Verzeichnisses und des CCN-Netzes erforderlich ist.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Ersuchen um Zusammenarbeit, einschließlich Zustellungsersuchen, und beigefügte Schriftstücke können in den Sprachen abgefasst werden, die zwischen der ersuchten und der ersuchenden Behörde vereinbart wurden.</unterabsatz>
+          <unterabsatz zahl="[2]">Solchen Ersuchen wird eine Übersetzung in die Amtssprache oder in eine der Amtssprachen des Mitgliedstaats der ersuchten Behörde nur in besonderen Fällen beigefügt, wenn die ersuchte Behörde die Anforderung einer solchen Übersetzung begründet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die Kommission richtet bis zum 31. Dezember 2017 ein sicheres Zentralverzeichnis der Mitgliedstaaten über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung ein, in dem die gemäß Artikel <verweis norm="Art. 8a">8a</verweis> Absätze 1 und 2 zu übermittelnden Informationen erfasst werden, um das Erfordernis des automatischen Austauschs gemäß diesen Absätzen zu erfüllen, und stellt die entsprechende technische und logistische Unterstützung bereit.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission richtet bis zum 31. Dezember 2019 ein sicheres Zentralverzeichnis der Mitgliedstaaten über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung ein, in dem die gemäß Artikel <verweis norm="Art. 8ab">8ab</verweis> Absätze 13, 14 und 16 zu übermittelnden Informationen erfasst werden, um das Erfordernis des automatischen Austauschs gemäß diesen Absätzen zu erfüllen, und stellt die entsprechende technische und logistische Unterstützung bereit.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission richtet bis zum 31. Dezember 2026 ein sicheres Zentralverzeichnis der Mitgliedstaaten über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung ein, in dem die gemäß Artikel <verweis norm="Art. 8ad">8ad</verweis> Absätze 2 und 3 zu übermittelnden Informationen erfasst werden, um das Erfordernis des automatischen Austauschs gemäß diesen Absätzen zu erfüllen, und stellt die entsprechende technische und logistische Unterstützung bereit.</unterabsatz>
+          <unterabsatz zahl="[4]">
+            <satz zahl="1">Die zuständigen Behörden aller Mitgliedstaaten haben Zugang zu den in diesem Verzeichnis erfassten Informationen.</satz>
+            <satz zahl="2">In Bezug auf die im Rahmen von Artikel <verweis norm="Art. 8ad">8ad</verweis> Absätze 2 und 3 zu übermittelnden Informationen hat die zuständige Behörde eines Mitgliedstaats jedoch nur Zugang zu Informationen über in jenem Mitgliedstaat ansässige MELDEPFLICHTIGE NUTZER und MELDEPFLICHTIGE PERSONEN.</satz>
+            <satz zahl="3">Auch die Kommission hat Zugang zu den in diesem Verzeichnis erfassten Informationen, allerdings innerhalb der in Artikel <verweis norm="Art. 8a">8a</verweis> Absatz 8, Artikel <verweis norm="Art. 8ab">8ab</verweis> Absatz 17 und Artikel <verweis norm="Art. 8ad">8ad</verweis> Absatz 5 festgelegten Grenzen und nur für die Zwecke der Erhebung von Statistiken gemäß Absatz 7 des vorliegenden Artikels.</satz>
+            <satz zahl="4">Die Kommission erlässt im Wege von Durchführungsrechtsakten die nötigen praktischen Regelungen.</satz>
+            <satz zahl="5">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[5]">Bis dieses sichere Zentralverzeichnis funktionsfähig ist, erfolgt der in Artikel <verweis norm="Art. 8a">8a</verweis> Absätze 1 und 2, Artikel <verweis norm="Art. 8ab">8ab</verweis> Absätze 13, 14 und 16 sowie Artikel <verweis norm="Art. 8ad">8ad</verweis> Absätze 2 und 3 genannte automatische Informationsaustausch gemäß Absatz 1 des vorliegenden Artikels und gemäß den einschlägigen praktischen Regelungen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Übermittlung der nach Artikel <verweis norm="Art. 8aa">8aa</verweis> Absatz 2 vorgelegten Informationen erfolgt auf elektronischem Wege mithilfe des CCN-Netzes.</satz>
+          <satz zahl="2">Die Kommission erlässt im Wege von Durchführungsrechtsakten die erforderlichen praktischen Regelungen für die Modernisierung des CCN-Netzes.</satz>
+          <satz zahl="3">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Kommission entwickelt eine sichere zentrale Schnittstelle für die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung, über die die Mitgliedstaaten unter Verwendung der Standardformblätter gemäß Artikel <verweis norm="Art. 20">20</verweis> Absätze 1 und 3 kommunizieren, und stellt die entsprechende technische und logistische Unterstützung dafür bereit.</satz>
+            <satz zahl="2">Die zuständigen Behörden aller Mitgliedstaaten haben Zugang zu dieser Schnittstelle.</satz>
+            <satz zahl="3">Für die Erhebung von Statistiken hat die Kommission Zugang zu Informationen über die Austauschvorgänge, die in der Schnittstelle aufgezeichnet werden und automatisch extrahiert werden können.</satz>
+            <satz zahl="4">Die Kommission hat nur Zugang zu anonymen und aggregierten Daten.</satz>
+            <satz zahl="5">Der Zugang der Kommission erfolgt unbeschadet der Verpflichtung der Mitgliedstaaten, statistische Angaben über den Informationsaustausch gemäß Artikel <verweis norm="Art. 23">23</verweis> Absatz 4 vorzulegen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission legt die nötigen praktischen Regelungen im Wege von Durchführungsrechtsakten fest.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Die Kommission stellt den Mitgliedstaaten ein Instrument zur Verfügung, das eine elektronische und automatisierte Überprüfung der Richtigkeit der von einem meldenden Rechtsträger oder einem Steuerpflichtigen für die Zwecke des automatischen Informationsaustauschs bereitgestellten STEUERIDENTIFIKATIONSNUMMER ermöglicht.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission entwickelt im Wege von Durchführungsrechtsakten die technischen Parameter des in Unterabsatz 1 genannten Instruments.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Besondere Pflichten</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten treffen alle notwendigen Maßnahmen, um
+          <litera buchstabe="a)">eine wirksame interne Zusammenarbeit im Rahmen der in Artikel <verweis norm="Art. 4">4</verweis> genannten Organisation sicherzustellen;</litera>
+          <litera buchstabe="b)">eine direkte Zusammenarbeit mit den in Artikel <verweis norm="Art. 4">4</verweis> genannten Behörden der anderen Mitgliedstaaten einzurichten;</litera>
+          <litera buchstabe="c)">das reibungslose Funktionieren der in dieser Richtlinie festgelegten Regelungen über die Zusammenarbeit der Verwaltungsbehörden sicherzustellen.</litera>
+        </absatz>
+        <absatz zahl="(1a)">Für die Zwecke der Anwendung und Durchsetzung von Rechtsvorschriften der Mitgliedstaaten zur Umsetzung dieser Richtlinie und zur Gewährleistung des Funktionierens der mit ihr eingerichteten Zusammenarbeit der Verwaltungsbehörden gewähren die Mitgliedstaaten den Steuerbehörden durch Rechtsvorschriften Zugang zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß den Artikeln <verweis norm="Art. 13">13</verweis>, <verweis norm="Art. 30">30</verweis>, <verweis norm="Art. 31">31</verweis>, <verweis norm="Art. 32a">32a</verweis> und <verweis norm="Art. 40">40</verweis> der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates.</absatz>
+        <absatz zahl="(2)">Die Kommission unterrichtet jeden Mitgliedstaat über alle allgemeinen Informationen über die Umsetzung und die Anwendung dieser Richtlinie, die sie erhält und die sie bereitstellen kann.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten speichern die Aufzeichnungen über die im Rahmen des automatischen Informationsaustauschs gemäß den Artikeln <verweis norm="Art. 8">8</verweis> bis <verweis norm="Art. 8ad">8ad</verweis> erhaltenen Informationen nicht länger als erforderlich, um den Zwecken dieser Richtlinie zu genügen, in jedem Fall aber mindestens fünf Jahre ab ihrem Eingang.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Beziehungen zur Kommission</titel>
+    </gliederung>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Bewertung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten und die Kommission prüfen und bewerten das Funktionieren der in dieser Richtlinie geregelten Zusammenarbeit der Verwaltungsbehörden.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten übermitteln der Kommission alle sachdienlichen Informationen, die für die Bewertung der Wirksamkeit der Zusammenarbeit der Verwaltungsbehörden im Einklang mit dieser Richtlinie bei der Bekämpfung von Steuerhinterziehung und -umgehung notwendig sind.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Jeder Mitgliedstaat überwacht und bewertet die Wirksamkeit der Zusammenarbeit der Verwaltungsbehörden im Hinblick auf ihn selbst im Einklang mit dieser Richtlinie, einschließlich in Bezug auf die Bekämpfung von Steuerhinterziehung und -vermeidung, und teilt der Kommission die Ergebnisse seiner Bewertung einmal pro Jahr mit.</satz>
+          <satz zahl="2">Die Kommission legt im Wege von Durchführungsrechtsakten die Form und die Bedingungen für die Übermittlung dieser jährlichen Bewertung fest.</satz>
+          <satz zahl="3">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Kommission legt nach dem in Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 genannten Verfahren eine Liste statistischer Angaben fest, die die Mitgliedstaaten zur Bewertung dieser Richtlinie vorlegen müssen.</absatz>
+        <absatz zahl="(5)">Die der Kommission gemäß den Absätzen 2, 3 und 4 übermittelten Informationen sind von dieser im Einklang mit den für Einrichtungen der Union geltenden Bestimmungen vertraulich zu behandeln.</absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die der Kommission gemäß den Absätzen 2, 3 und 4 von einem Mitgliedstaat übermittelten Informationen sowie etwaige Berichte oder Dokumente, die die Kommission unter Verwendung solcher Informationen erstellt hat, können an andere Mitgliedstaaten weitergegeben werden.</satz>
+            <satz zahl="2">Derartige weitergegebene Informationen unterliegen der Geheimhaltungspflicht und genießen den Schutz, den das nationale Recht des Mitgliedstaats, der sie erhalten hat, ähnlichen Informationen gewährt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die von der Kommission gemäß diesem Absatz erstellten Berichte und Schriftstücke dürfen von den Mitgliedstaaten nur zu analytischen Zwecken genutzt werden, jedoch ohne ausdrückliche Zustimmung der Kommission weder veröffentlicht noch Dritten oder anderen Stellen zugänglich gemacht werden.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23a">
+      <bezeichnung>Artikel 23a</bezeichnung>
+      <titel>Vertraulichkeit der Informationen</titel>
+      <text>
+        <absatz zahl="(1)">Die der Kommission gemäß dieser Richtlinie übermittelten Informationen sind von der Kommission im Einklang mit den für die Behörden der Union geltenden Bestimmungen vertraulich zu behandeln und dürfen nicht für andere Zwecke verwendet werden als für die Prüfung, ob und inwieweit die Mitgliedstaaten dieser Richtlinie nachkommen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die der Kommission gemäß Artikel <verweis norm="Art. 23">23</verweis> von einem Mitgliedstaat übermittelten Informationen sowie etwaige Berichte oder Dokumente, die die Kommission unter Verwendung solcher Informationen erstellt hat, können an andere Mitgliedstaaten weitergegeben werden.</satz>
+            <satz zahl="2">Die weitergegebenen Informationen unterliegen der Geheimhaltungspflicht und genießen den Schutz, den das nationale Recht des Mitgliedstaats, der sie erhalten hat, für vergleichbare Informationen gewährt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die von der Kommission erstellten, in Unterabsatz 1 genannten Berichte und Dokumente dürfen von den Mitgliedstaaten nur zu analytischen Zwecken genutzt und ohne ausdrückliche Zustimmung der Kommission weder veröffentlicht noch Dritten oder anderen Stellen zugänglich gemacht werden.</unterabsatz>
+          <unterabsatz zahl="[3]">Abweichend von den Unterabsätzen 1 und 2 kann die Kommission jährlich anonymisierte Zusammenfassungen der von den Mitgliedstaaten gemäß Artikel <verweis norm="Art. 23">23</verweis> Absatz 4 übermittelten statistischen Daten veröffentlichen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Beziehungen zu Drittländern</titel>
+    </gliederung>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Informationsaustausch mit Drittländern</titel>
+      <text>
+        <absatz zahl="(1)">Erhält die zuständige Behörde eines Mitgliedstaats von einem Drittland Informationen, die für die Anwendung und Durchsetzung des innerstaatlichen Rechts dieses Mitgliedstaats über die in Artikel <verweis norm="Art. 2">2</verweis> genannten Steuern voraussichtlich erheblich sind, so kann diese Behörde diese Informationen — sofern dies aufgrund einer Vereinbarung mit dem betreffenden Drittland zulässig ist — den zuständigen Behörden der Mitgliedstaaten, für die diese Informationen von Nutzen sein könnten, und allen ersuchenden Behörden zur Verfügung stellen.</absatz>
+        <absatz zahl="(2)">Die zuständigen Behörden können, im Einklang mit ihren innerstaatlichen Bestimmungen über die Weitergabe personenbezogener Daten an Drittländer, die im Einklang mit dieser Richtlinie erhaltenen Informationen an ein Drittland weitergeben, sofern alle folgenden Bedingungen erfüllt sind:
+          <litera buchstabe="a)">Die zuständige Behörde des Mitgliedstaats, von dem die Informationen stammen, ist mit der Übermittlung einverstanden.</litera>
+          <litera buchstabe="b)">Das betroffene Drittland hat sich zu der Zusammenarbeit verpflichtet, die für den Nachweis der Unregelmäßigkeit oder der Rechtswidrigkeit von mutmaßlich gegen die Steuervorschriften verstoßenden oder ihnen zuwiderlaufenden Transaktionen erforderlich ist.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>KAPITEL VII</bezeichnung>
+      <titel>Allgemeine und Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Datenschutz</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder Informationsaustausch gemäß dieser Richtlinie unterliegt der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates.</satz>
+          <satz zahl="2">Für die Zwecke der korrekten Anwendung der vorliegenden Richtlinie begrenzen die Mitgliedstaaten jedoch den Anwendungsbereich der in Artikel <verweis norm="Art. 13">13</verweis>, Artikel <verweis norm="Art. 14">14</verweis> Absatz 1 und Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> der Verordnung (EU) 2016/679 genannten Pflichten und Rechte, soweit dies notwendig ist, um die in Artikel <verweis norm="Art. 23">23</verweis> Absatz 1 Buchstabe e jener Verordnung genannten Interessen zu schützen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Jede Verarbeitung personenbezogener Daten durch die Organe, Einrichtungen und sonstigen Stellen der Union gemäß der vorliegenden Richtlinie unterliegt der Verordnung (EU) 2018/1725 des Europäischen Parlaments und des Rates.</satz>
+          <satz zahl="2">Für die Zwecke der korrekten Anwendung der vorliegenden Richtlinie wird der Anwendungsbereich der in Artikel <verweis norm="Art. 15">15</verweis>, Artikel <verweis norm="Art. 16">16</verweis> Absatz 1 und den Artikeln <verweis norm="Art. 17">17</verweis> bis <verweis norm="Art. 21">21</verweis> der Verordnung (EU) 2018/1725 genannten Rechte und Pflichten jedoch begrenzt, soweit dies notwendig ist, um die in Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 Buchstabe c jener Verordnung genannten Interessen zu schützen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">MELDENDE FINANZINSTITUTE, Intermediäre, MELDENDE PLATTFORMBETREIBER, MELDENDE ANBIETER VON KRYPTO-DIENSTLEISTUNGEN und die zuständigen Behörden der Mitgliedstaaten gelten als allein oder gemeinsam handelnde Verantwortliche.</satz>
+          <satz zahl="2">Bei der Verarbeitung personenbezogener Daten für die Zwecke dieser Richtlinie wird davon ausgegangen, dass die Kommission die personenbezogenen Daten im Auftrag der Verantwortlichen verarbeitet, und sie erfüllt die Anforderungen der Verordnung (EU) 2018/1725 an Auftragsverarbeiter.</satz>
+          <satz zahl="3">Die Verarbeitung erfolgt auf der Grundlage eines Vertrags im Sinne von Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 28">28</verweis> Absatz 3 der Verordnung (EU) 2016/679 und Artikel <verweis norm="Art. 29">29</verweis> Absatz 3 der Verordnung (EU) 2018/1725.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Ungeachtet des Absatzes 1 gewährleistet jeder Mitgliedstaat, dass jedes MELDENDE FINANZINSTITUT, jeder Intermediär, MELDENDE PLATTFORMBETREIBER oder MELDENDE ANBIETER VON KRYPTO-DIENSTLEISTUNGEN in seinem Hoheitsgebiet
+            <litera buchstabe="a)">jede betroffene natürliche Person davon in Kenntnis setzt, dass Informationen in Bezug auf diese Person im Einklang mit dieser Richtlinie erhoben und weitergeleitet werden, und</litera>
+            <litera buchstabe="b)">jeder betroffenen natürlichen Person alle Informationen, auf die sie seitens des für die Datenverarbeitung Verantwortlichen Anspruch hat, so rechtzeitig zur Verfügung stellt, dass sie ihre Datenschutzrechte wahrnehmen kann, und in jedem Fall, bevor die Information gemeldet wird.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ungeachtet des Unterabsatzes 1 Buchstabe b legt jeder Mitgliedstaat die Vorschriften fest, gemäß denen die MELDENDEN PLATTFORMBETREIBER verpflichtet werden, MELDEPFLICHTIGE VERKÄUFER über die gemeldete VERGÜTUNG in Kenntnis zu setzen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die im Einklang mit dieser Richtlinie verarbeiteten Informationen dürfen nur so lange aufbewahrt werden, wie dies für die Zwecke dieser Richtlinie erforderlich ist, und in jedem Fall im Einklang mit den innerstaatlichen Vorschriften der einzelnen für die Verarbeitung Verantwortlichen über die Verjährung.</absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Ein Mitgliedstaat, in dem eine Verletzung des Datenschutzes stattgefunden hat, meldet die Verletzung und alle nachfolgenden Abhilfemaßnahmen unverzüglich der Kommission.</satz>
+            <satz zahl="2">Die Kommission unterrichtet alle Mitgliedstaaten unverzüglich über die ihr gemeldete oder ihr bekannte Verletzung des Datenschutzes und über alle diesbezüglichen Abhilfemaßnahmen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Jeder Mitgliedstaat kann den Informationsaustausch mit dem Mitgliedstaat bzw. den Mitgliedstaaten, in dem bzw. denen die Verletzung des Datenschutzes stattgefunden hat, aussetzen, indem er dies der Kommission und jedem betroffenen Mitgliedstaat schriftlich mitteilt.</satz>
+            <satz zahl="2">Diese Aussetzung ist unmittelbar wirksam.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Jeder Mitgliedstaat, in dem die Verletzung des Datenschutzes stattgefunden hat, untersucht diese Verletzung, dämmt sie ein und schafft Abhilfe und beantragt durch schriftliche Nachricht an die Kommission die Aussetzung des Zugangs zum CCN für die Zwecke dieser Richtlinie, sofern die Datenschutzverletzung nicht umgehend und angemessen eingedämmt werden kann.</satz>
+            <satz zahl="2">Auf diesen Antrag setzt die Kommission den Zugang dieser Mitgliedstaaten bzw. dieses Mitgliedstaats zum CCN für die Zwecke dieser Richtlinie aus.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">
+            <satz zahl="1">Sobald der Mitgliedstaat, in dem die Verletzung des Datenschutzes stattgefunden hat, die Behebung der Verletzung des Datenschutzes gemeldet hat, gewährt die Kommission dem betroffenen Mitgliedstaat bzw. den betroffenen Mitgliedstaaten erneut Zugang zum CCN für die Zwecke dieser Richtlinie.</satz>
+            <satz zahl="2">Wenn ein oder mehrere Mitgliedstaaten die Kommission ersuchen, gemeinsam zu überprüfen, ob die Behebung der Verletzung des Datenschutzes erfolgreich war, gewährt die Kommission dem betroffenen Mitgliedstaat bzw. den betroffenen Mitgliedstaaten nach Abschluss der Überprüfung erneut Zugang zum CCN für die Zwecke dieser Richtlinie.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[5]">
+            <satz zahl="1">Betrifft eine Verletzung des Datenschutzes das Zentralverzeichnis oder das CCN für die Zwecke dieser Richtlinie und könnte dies zu einer potenziellen Beeinträchtigung der Austauschvorgänge zwischen den Mitgliedstaaten über das CCN führen, so unterrichtet die Kommission die Mitgliedstaaten unverzüglich über die Verletzung des Datenschutzes sowie über alle ergriffenen Abhilfemaßnahmen.</satz>
+            <satz zahl="2">Diese Abhilfemaßnahmen können unter anderem die Aussetzung des Zugangs zum Zentralverzeichnis oder zum CCN für die Zwecke dieser Richtlinie umfassen, bis die Verletzung des Datenschutzes behoben ist.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">Die Mitgliedstaaten vereinbaren mit Unterstützung der Kommission die Einzelheiten für die Durchführung dieses Artikels, einschließlich der Verfahren zur Behandlung von Verletzungen des Datenschutzes nach Maßgabe international anerkannter bewährter Verfahren und gegebenenfalls einer Vereinbarung zwischen gemeinsam für die Verarbeitung Verantwortlichen, einer Vereinbarung zwischen Auftragsverarbeitern und Verantwortlichen, oder entsprechender Musterabkommen.</absatz>
+      </text>
+    </norm>
+    <norm id="25a">
+      <bezeichnung>Artikel 25a</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten erlassen Vorschriften über Sanktionen, die bei Verstößen gegen die gemäß dieser Richtlinie im Hinblick auf die Artikel <verweis norm="Art. 8aa">8aa</verweis> bis <verweis norm="Art. 8ae">8ae</verweis> erlassenen nationalen Vorschriften zu verhängen sind, und treffen alle für die Anwendung der Sanktionen erforderlichen Maßnahmen.</satz>
+        <satz zahl="2">Die vorgesehenen Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.</satz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Ausschussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird von dem Ausschuss für die Zusammenarbeit der Verwaltungsbehörden im Steuerbereich unterstützt.</satz>
+          <satz zahl="2">Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011 des Europäischen Parlaments und des Rates.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Berichterstattung</titel>
+      <text>
+        <absatz zahl="(1)">Alle fünf Jahre nach dem 1. Januar 2013 legt die Kommission dem Europäischen Parlament und dem Rat einen Bericht über die Anwendung dieser Richtlinie vor.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Alle zwei Jahre nach dem 1. Juli 2020 bewerten die Mitgliedstaaten und die Kommission die Relevanz des Anhangs IV und legt die Kommission dem Rat einen Bericht vor.</satz>
+          <satz zahl="2">Diesem Bericht wird gegebenenfalls ein Gesetzgebungsvorschlag beigefügt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="27a">
+      <bezeichnung>Artikel 27a</bezeichnung>
+      <titel>Fakultative Verlängerung der Fristen infolge der COVID-19-Pandemie</titel>
+      <text>
+        <absatz zahl="(1)">Ungeachtet der Fristen für die Vorlage von Informationen über meldepflichtige grenzüberschreitende Gestaltungen gemäß Artikel <verweis norm="Art. 8ab">8ab</verweis> Absatz 12 können die Mitgliedstaaten die Maßnahmen ergreifen, die erforderlich sind, damit Intermediäre und einschlägige Steuerpflichtige bis zum 28. Februar 2021 Informationen über meldepflichtige grenzüberschreitende Gestaltungen vorlegen können, deren erster Schritt zwischen dem 25. Juni 2018 und dem 30. Juni 2020 umgesetzt wurde.</absatz>
+        <absatz zahl="(2)">Ergreifen die Mitgliedstaaten Maßnahmen nach Absatz 1, so ergreifen sie auch die Maßnahmen, die erforderlich sind, damit
+          <litera buchstabe="a)">die ersten Informationen ungeachtet des Artikels <verweis norm="Art. 8ab">8ab</verweis> Absatz 18 bis zum 30. April 2021 übermittelt werden;</litera>
+          <litera buchstabe="b)">der Zeitraum von 30 Tagen für die Vorlage von Informationen gemäß Artikel <verweis norm="Art. 8ab">8ab</verweis> Absätze 1 und 7 bis zum 1. Januar 2021 beginnt, wenn
+            <litera buchstabe="i)">zwischen dem 1. Juli 2020 und dem 31. Dezember 2020 eine meldepflichtige grenzüberschreitende Gestaltung zur Umsetzung bereitgestellt wird, umsetzungsbereit ist oder der erste Schritt ihrer Umsetzung gemacht wurde, oder</litera>
+            <litera buchstabe="ii)">die Intermediäre im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Nummer 21 Absatz 2 zwischen dem 1. Juli 2020 und dem 31. Dezember 2020 unmittelbar oder über andere Personen Hilfe, Unterstützung oder Beratung leisten;</litera>
+          </litera>
+          <litera buchstabe="c)">der Intermediär im Falle von marktfähigen Gestaltungen bis zum 30. April 2021 den ersten regelmäßigen Bericht gemäß Artikel <verweis norm="Art. 8ab">8ab</verweis> Absatz 2 vorlegt.</litera>
+        </absatz>
+        <absatz zahl="(3)">Ungeachtet der in Artikel <verweis norm="Art. 8">8</verweis> Absatz 6 Buchstabe b genannten Frist können die Mitgliedstaaten die Maßnahmen ergreifen, die erforderlich sind, damit die Übermittlung von Informationen gemäß Artikel <verweis norm="Art. 8">8</verweis> Absatz 3a, die sich auf das Kalenderjahr 2019 oder einen anderen geeigneten Meldezeitraum beziehen, binnen 12 Monaten nach Ende des Kalenderjahres 2019 oder des anderen geeigneten Meldezeitraums erfolgt.</absatz>
+      </text>
+    </norm>
+    <norm id="27b">
+      <bezeichnung>Artikel 27b</bezeichnung>
+      <titel>Weitere Verlängerung der Fristen</titel>
+      <text>
+        <absatz zahl="(1)">Der Rat kann auf Vorschlag der Kommission einstimmig einen Durchführungsbeschluss erlassen, um die in Artikel <verweis norm="Art. 27a">27a</verweis> festgelegte Fristverlängerung um drei Monate zu verlängern, sofern weiterhin schwerwiegende Risiken für die öffentliche Gesundheit, Hemmnisse und wirtschaftliche Störungen infolge der COVID-19-Pandemie bestehen und die Mitgliedstaaten Ausgangsbeschränkungen anwenden.</absatz>
+        <absatz zahl="(2)">Der Vorschlag für einen Durchführungsbeschluss des Rates wird dem Rat mindestens einen Monat vor Ablauf der entsprechenden Frist übermittelt.</absatz>
+      </text>
+    </norm>
+    <norm id="27c">
+      <bezeichnung>Artikel 27c</bezeichnung>
+      <titel>Meldung und Übermittlung der STEUERIDENTIFIKATIONSNUMMER</titel>
+      <text>
+        <absatz zahl="(1)">Jeder Mitgliedstaat ergreift die erforderlichen Maßnahmen, um vorzuschreiben, dass die vom Ansässigkeitsmitgliedstaat erteilte STEUERIDENTIFIKATIONSNUMMER der gemeldeten natürlichen Personen oder der gemeldeten Rechtsträger von der meldenden natürlichen Person oder dem meldenden Rechtsträger gemeldet wird und — sofern dies in den Artikeln oder Anhängen der vorliegenden Richtlinie ausdrücklich vorgeschrieben ist und im Einklang mit diesen — von jedem Mitgliedstaat übermittelt wird.</absatz>
+        <absatz zahl="(4)">In Bezug auf Besteuerungszeiträume, die am oder nach dem 1. Januar 2028 beginnen, gibt jeder Mitgliedstaat — sofern die zuständige Behörde des Mitgliedstaats diese erhalten hat — die vom Ansässigkeitsmitgliedstaat erteilte STEUERIDENTIFIKATIONSNUMMER der natürlichen Personen und der Rechtsträger bei der Übermittlung der in Artikel <verweis norm="Art. 8a">8a</verweis> Absatz 6 Buchstaben a und k genannten Informationen bzw. der gemeldeten natürlichen Personen und der gemeldeten Rechtsträger bei der Übermittlung der in Artikel <verweis norm="Art. 8aa">8aa</verweis> Absatz 3 Buchstabe b und Artikel <verweis norm="Art. 8ab">8ab</verweis> Absatz 14 Buchstabe h genannten Informationen an.</absatz>
+      </text>
+    </norm>
+    <norm id="27d">
+      <bezeichnung>Artikel 27d</bezeichnung>
+      <titel>Erstes BERICHTSWIRTSCHAFTSJAHR und erstmalige Übermittlung der der Informationen nach Artikel 8ae</titel>
+      <text>
+        <absatz zahl="(1)">Das erste BERICHTSWIRTSCHAFTSJAHR, für das die Informationen gemäß Artikel <verweis norm="Art. 8ae">8ae</verweis> zu übermitteln sind, ist das erste Geschäftsjahr, das ab dem 31. Dezember 2023 beginnt.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Für Mitgliedstaaten, die sich gemäß Artikel <verweis norm="Art. 50">50</verweis> Absatz 1 der Richtlinie (EU) 2022/2523 für die Option entschieden haben, die PES und die SES nicht anzuwenden, ist das erste BERICHTSWIRTSCHAFTSJAHR, für das die Informationen gemäß Artikel <verweis norm="Art. 8ae">8ae</verweis> zu übermitteln sind, das erste Geschäftsjahr, das auf das Ende der Inanspruchnahme dieser Option folgt.</unterabsatz>
+          <unterabsatz zahl="[2]">Ungeachtet des Unterabsatzes 1 gilt für Mitgliedstaaten, die sich gemäß Artikel <verweis norm="Art. 50">50</verweis> Absatz 1 der Richtlinie (EU) 2022/2523 für die Option entschieden haben, die PES und die SES nicht anzuwenden, und die sich gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 1 jener Richtlinie für die Option entschieden haben, eine anerkannte nationale Ergänzungssteuer anzuwenden, dass das erste BERICHTSWIRTSCHAFTSJAHR, für das die Informationen gemäß Artikel <verweis norm="Art. 8ae">8ae</verweis> zu übermitteln sind, das erste Geschäftsjahr ist, in dem die anerkannte nationale Ergänzungssteuer Anwendung findet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die zuständige Behörde des Mitgliedstaats übermittelt die Informationen nach Artikel <verweis norm="Art. 8ae">8ae</verweis> in Bezug auf das erste BERICHTSWIRTSCHAFTSJAHR spätestens sechs Monate nach Ablauf der Einreichungsfrist.</absatz>
+        <absatz zahl="(4)">In jedem Fall erfolgt die erstmalige Übermittlung der Informationen nach Artikel <verweis norm="Art. 8ae">8ae</verweis> genannten Informationen durch die Mitgliedstaaten frühestens am 1. Dezember 2026.</absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Aufhebung der Richtlinie 77/799/EWG</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Richtlinie 77/799/EWG wird mit Wirkung vom 1. Januar 2013 aufgehoben.</unterabsatz>
+        <unterabsatz zahl="[2]">Verweisungen auf die aufgehobene Richtlinie gelten als Verweisungen auf die vorliegende Richtlinie.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten setzen die Rechts- und Verwaltungsvorschriften in Kraft, die erforderlich sind, um dieser Richtlinie spätestens mit Wirkung vom 1. Januar 2013 nachzukommen.</unterabsatz>
+          <unterabsatz zahl="[2]">Sie setzen jedoch die Rechts- und Verwaltungsvorschriften, die erforderlich sind, um Artikel <verweis norm="Art. 8">8</verweis> dieser Richtlinie nachzukommen, spätestens mit Wirkung vom 1. Januar 2015 in Kraft.</unterabsatz>
+          <unterabsatz zahl="[3]">Sie teilen der Kommission unverzüglich den Wortlaut dieser Vorschriften mit.</unterabsatz>
+          <unterabsatz zahl="[4]">
+            <satz zahl="1">Wenn die Mitgliedstaaten diese Vorschriften erlassen, nehmen sie in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+            <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten der Bezugnahme.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten nationalen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am Tag ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

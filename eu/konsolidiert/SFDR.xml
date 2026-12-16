@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EU) 2019/2088 des Europäischen Parlaments und des Rates vom 27. November 2019 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor</langtitel>
+    <kurztitel>SFDR</kurztitel>
+    <fundstelle>ABl. L 317 vom 9.12.2019, S. 1</fundstelle>
+    <ausfertigung>2019-11-27</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2026-07-02"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02019R2088-20260702"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:50:42Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>Mit dieser Verordnung werden harmonisierte Vorschriften für Finanzmarktteilnehmer und Finanzberater über Transparenz bei der Einbeziehung von Nachhaltigkeitsrisiken und der Berücksichtigung nachteiliger Nachhaltigkeitsauswirkungen in ihren Prozessen und bei der Bereitstellung von Informationen über die Nachhaltigkeit von Finanzprodukten festgelegt.</text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Verordnung bezeichnet der Ausdruck
+        <nummer zahl="1.">&quot;Finanzmarktteilnehmer&quot;
+          <litera buchstabe="a)">ein Versicherungsunternehmen, das ein Versicherungsanlageprodukt (insurance-based investment product, IBIP) anbietet;</litera>
+          <litera buchstabe="b)">eine Wertpapierfirma, die Portfolioverwaltung erbringt;</litera>
+          <litera buchstabe="c)">eine Einrichtung der betrieblichen Altersversorgung (EbAV);</litera>
+          <litera buchstabe="d)">einen Hersteller eines Altersvorsorgeprodukts;</litera>
+          <litera buchstabe="e)">einen Verwalter alternativer Investmentfonds (alternative investment fund manager, AIFM);</litera>
+          <litera buchstabe="f)">einen Anbieter eines Paneuropäischen Privaten Pensionsprodukts (pan-European Personal Pension Product, PEPP-Anbieter);</litera>
+          <litera buchstabe="g)">einen Verwalter eines qualifizierten Risikokapitalfonds, der gemäß Artikel <verweis norm="Art. 14">14</verweis> der Verordnung (EU) Nr. 345/2013 registriert ist;</litera>
+          <litera buchstabe="h)">einen Verwalter eines qualifizierten Fonds für soziales Unternehmertum, der gemäß Artikel <verweis norm="Art. 15">15</verweis> der Verordnung (EU) Nr. 346/2013 registriert ist;</litera>
+          <litera buchstabe="i)">eine Verwaltungsgesellschaft für Organismen für gemeinsame Anlagen in Wertpapieren (OGAW-Verwaltungsgesellschaft); oder</litera>
+          <litera buchstabe="j)">ein Kreditinstitut, das Portfolioverwaltung erbringt;</litera>
+        </nummer>
+        <nummer zahl="2.">&quot;Versicherungsunternehmen&quot; ein Versicherungsunternehmen, das gemäß Artikel <verweis norm="Art. 18">18</verweis> der Richtlinie 2009/138/EG zugelassen ist;</nummer>
+        <nummer zahl="3.">&quot;IBIP&quot; (&quot;insurance-based investment product&quot;, Versicherungsanlageprodukt)
+          <litera buchstabe="a)">ein Versicherungsanlageprodukt im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Nummer 2 der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates; oder</litera>
+          <litera buchstabe="b)">ein für einen professionellen Anleger bereitgestelltes Versicherungsprodukt, das einen Fälligkeitswert oder einen Rückkaufwert bietet, der vollständig oder teilweise direkt oder indirekt Marktschwankungen ausgesetzt ist;</litera>
+        </nummer>
+        <nummer zahl="4.">&quot;Verwalter alternativer Investmentfonds&quot; oder &quot;AIFM&quot; einen AIFM im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Absatz 1 Buchstabe b der Richtlinie 2011/61/EU;</nummer>
+        <nummer zahl="5.">&quot;Wertpapierfirma&quot; eine Wertpapierfirma im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Absatz 1 Nummer 1 der Richtlinie 2014/65/EU;</nummer>
+        <nummer zahl="6.">&quot;Portfolioverwaltung&quot; eine Portfolioverwaltung im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Absatz 1 Nummer 8 der Richtlinie 2014/65/EU;</nummer>
+        <nummer zahl="7.">&quot;Einrichtung der betrieblichen Altersversorgung&quot; oder &quot;EbAV&quot; eine Einrichtung der betrieblichen Altersversorgung, die gemäß Artikel <verweis norm="Art. 9">9</verweis> der Richtlinie (EU) 2016/2341 eingetragen oder zugelassen ist, mit Ausnahme einer Einrichtung, für die ein Mitgliedstaat sich für die Anwendung von Artikel <verweis norm="Art. 5">5</verweis> der genannten Richtlinie entschieden hat, oder eine Einrichtung, die Altersversorgungssysteme betreibt, denen insgesamt weniger als 15 Versorgungsanwärter angeschlossen sind;</nummer>
+        <nummer zahl="8.">&quot;Altersvorsorgeprodukt&quot;
+          <litera buchstabe="a)">ein Altersvorsorgeprodukt im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Absatz 2 Buchstabe e der Verordnung (EU) Nr. 1286/2014; oder</litera>
+          <litera buchstabe="b)">ein individuelles Altersvorsorgeprodukt im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Absatz 2 Buchstabe g der Verordnung (EU) Nr. 1286/2014;</litera>
+        </nummer>
+        <nummer zahl="9.">&quot;Paneuropäisches Privates Pensionsprodukt&quot; oder &quot;PEPP&quot; ein Produkt im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 2 der Verordnung (EU) 2019/1238;</nummer>
+        <nummer zahl="10.">&quot;OGAW-Verwaltungsgesellschaft&quot;
+          <litera buchstabe="a)">eine Verwaltungsgesellschaft im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe b der Richtlinie 2009/65/EG; oder</litera>
+          <litera buchstabe="b)">eine gemäß der Richtlinie 2009/65/EG zugelassene Investmentgesellschaft, die keine nach der genannten Richtlinie zugelassene Verwaltungsgesellschaft für ihre Verwaltung benannt hat;</litera>
+        </nummer>
+        <nummer zahl="11.">&quot;Finanzberater&quot;
+          <litera buchstabe="a)">einen Versicherungsvermittler, der Versicherungsberatung für IBIP erbringt;</litera>
+          <litera buchstabe="b)">ein Versicherungsunternehmen, das Versicherungsberatung für IBIP erbringt;</litera>
+          <litera buchstabe="c)">ein Kreditinstitut, das Anlageberatung anbietet;</litera>
+          <litera buchstabe="d)">eine Wertpapierfirma, die Anlageberatung anbietet;</litera>
+          <litera buchstabe="e)">einen AIFM, der Anlageberatung gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 4 Buchstabe b Ziffer i der Richtlinie 2011/61/EU anbietet; oder</litera>
+          <litera buchstabe="f)">eine OGAW-Verwaltungsgesellschaft, die Anlageberatung gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 Buchstabe b Ziffer i der Richtlinie 2009/65/EG anbietet;</litera>
+        </nummer>
+        <nummer zahl="12.">&quot;Finanzprodukt&quot;
+          <litera buchstabe="a)">ein Portfolio, das gemäß Nummer 6 des vorliegenden Artikels verwaltet wird;</litera>
+          <litera buchstabe="b)">einen alternativen Investmentfonds (AIF);</litera>
+          <litera buchstabe="c)">ein IBIP;</litera>
+          <litera buchstabe="d)">ein Altersvorsorgeprodukt;</litera>
+          <litera buchstabe="e)">ein Altersversorgungssystem;</litera>
+          <litera buchstabe="f)">einen Organismus für gemeinsame Anlagen in Wertpapieren (OGAW); oder</litera>
+          <litera buchstabe="g)">ein PEPP;</litera>
+        </nummer>
+        <nummer zahl="13.">&quot;alternativer Investmentfonds&quot; oder &quot;AIF&quot; einen AIF im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Absatz 1 Buchstabe a der Richtlinie 2011/61/EU;</nummer>
+        <nummer zahl="14.">&quot;Altersversorgungssystem&quot; ein Altersversorgungssystem im Sinne des Artikels <verweis norm="Art. 6">6</verweis> Nummer 2 der Richtlinie (EU) 2016/2341;</nummer>
+        <nummer zahl="15.">&quot;Organismus für gemeinsame Anlagen in Wertpapiere&quot; oder &quot;OGAW&quot; einen Organismus, der gemäß Artikel <verweis norm="Art. 5">5</verweis> der Richtlinie 2009/65/EG zugelassen ist;</nummer>
+        <nummer zahl="16.">&quot;Anlageberatung&quot; eine Anlageberatung im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Absatz 1 Nummer 4 der Richtlinie 2014/65/EU;</nummer>
+        <nummer zahl="17.">&quot;nachhaltige Investition&quot; eine Investition in eine wirtschaftliche Tätigkeit, die zur Erreichung eines Umweltziels beiträgt, gemessen beispielsweise an Schlüsselindikatoren für Ressourceneffizienz bei der Nutzung von Energie, erneuerbarer Energie, Rohstoffen, Wasser und Boden, für die Abfallerzeugung, und Treibhausgasemissionen oder für die Auswirkungen auf die biologische Vielfalt und die Kreislaufwirtschaft, oder eine Investition in eine wirtschaftliche Tätigkeit, die zur Erreichung eines sozialen Ziels beiträgt, insbesondere eine Investition, die zur Bekämpfung von Ungleichheiten beiträgt oder den sozialen Zusammenhalt, die soziale Integration und die Arbeitsbeziehungen fördert oder eine Investition in Humankapital oder zugunsten wirtschaftlich oder sozial benachteiligter Bevölkerungsgruppen, vorausgesetzt, dass diese Investitionen keines dieser Ziele erheblich beeinträchtigen und die Unternehmen, in die investiert wird, Verfahrensweisen einer guten Unternehmensführung anwenden, insbesondere bei soliden Managementstrukturen, den Beziehungen zu den Arbeitnehmern, der Vergütung von Mitarbeitern sowie der Einhaltung der Steuervorschriften;</nummer>
+        <nummer zahl="18.">&quot;professioneller Anleger&quot; einen Kunden, der die Kriterien des Anhangs II der Richtlinie 2014/65/EU erfüllt;</nummer>
+        <nummer zahl="19.">&quot;Kleinanleger&quot; einen Anleger, der kein professioneller Anleger ist;</nummer>
+        <nummer zahl="20.">&quot;Versicherungsvermittler&quot; einen Versicherungsvermittler im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Absatz 1 Nummer 3 der Richtlinie (EU) 2016/97;</nummer>
+        <nummer zahl="21.">&quot;Versicherungsberatung&quot; eine Beratung im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Absatz 1 Nummer 15 der Verordnung (EU) 2016/97;</nummer>
+        <nummer zahl="22.">&quot;Nachhaltigkeitsrisiko&quot; ein Ereignis oder eine Bedingung in den Bereichen Umwelt, Soziales oder Unternehmensführung, dessen beziehungsweise deren Eintreten tatsächlich oder potenziell wesentliche negative Auswirkungen auf den Wert der Investition haben könnte;</nummer>
+        <nummer zahl="23.">&quot;europäischer langfristiger Investmentfonds&quot; oder &quot;ELTIF&quot; Fonds, der gemäß Artikel <verweis norm="Art. 6">6</verweis> der Verordnung (EU) 2015/760 zugelassen ist;</nummer>
+        <nummer zahl="24.">&quot;Nachhaltigkeitsfaktoren&quot; Umwelt-, Sozial- und Arbeitnehmerbelange, die Achtung der Menschenrechte und die Bekämpfung von Korruption und Bestechung.</nummer>
+      </text>
+    </norm>
+    <norm id="2a">
+      <bezeichnung>Artikel 2a</bezeichnung>
+      <titel>Grundsatz der Vermeidung erheblicher Beeinträchtigungen</titel>
+      <text>
+        <absatz zahl="(1)">Die durch die Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 des Europäischen Parlaments und des Rates eingerichteten Europäischen Aufsichtsbehörden arbeiten mithilfe des Gemeinsamen Ausschusses Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der Informationen in Zusammenhang mit dem Grundsatz der Vermeidung erheblicher Beeinträchtigungen gemäß Artikel <verweis norm="Art. 2">2</verweis> Nummer 17 der vorliegenden Verordnung näher festzulegen, die Inhalt, Methoden und Darstellung von Nachhaltigkeits-Indikatoren für nachteilige Auswirkungen nach Artikel <verweis norm="Art. 4">4</verweis> Absätze 6 und 7 der vorliegenden Verordnung entsprechen.</absatz>
+        <absatz zahl="(2)">Die Europäischen Aufsichtsbehörden übermitteln der Kommission die in Absatz 1 genannten Entwürfe technischer Regulierungsstandards bis zum 30. Dezember 2020.</absatz>
+        <absatz zahl="(3)">Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Absatz 1 des vorliegenden Artikels genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Transparenz bei den Strategien für den Umgang mit Nachhaltigkeitsrisiken</titel>
+      <text>
+        <absatz zahl="(1)">Finanzmarktteilnehmer veröffentlichen auf ihren Internetseiten Informationen zu ihren Strategien zur Einbeziehung von Nachhaltigkeitsrisiken bei ihren Investitionsentscheidungsprozessen.</absatz>
+        <absatz zahl="(2)">Finanzberater veröffentlichen auf ihren Internetseiten Informationen zu ihren Strategien zur Einbeziehung von Nachhaltigkeitsrisiken bei ihren Anlageberatungs- oder Versicherungsberatungstätigkeiten.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Transparenz nachteiliger Nachhaltigkeitsauswirkungen auf Ebene des Unternehmens</titel>
+      <text>
+        <absatz zahl="(1)">Finanzmarktteilnehmer veröffentlichen auf ihrer Internetseite folgende Informationen und halten sie auf dem aktuellen Stand:
+          <litera buchstabe="a)">wenn sie die wichtigsten nachteiligen Auswirkungen von Investitionsentscheidungen auf Nachhaltigkeitsfaktoren berücksichtigen, eine Erklärung über Strategien zur Wahrung der Sorgfaltspflicht im Zusammenhang mit diesen Auswirkungen in Anbetracht ihrer Größe, der Art und des Umfangs ihrer Tätigkeiten und der Arten der Finanzprodukte, die sie zur Verfügung stellen; oder</litera>
+          <litera buchstabe="b)">wenn sie nachteilige Auswirkungen von Investitionsentscheidungen auf Nachhaltigkeitsfaktoren nicht berücksichtigen, klare Gründe, warum sie das nicht tun, einschließlich gegebenenfalls Informationen darüber, ob und wann sie beabsichtigen, solche nachteiligen Auswirkungen zu berücksichtigen.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Finanzmarktteilnehmer nehmen in die gemäß Absatz 1 Buchstabe a vorgelegten Informationen mindestens Folgendes auf:
+          <litera buchstabe="a)">Informationen über ihre Strategien zur Feststellung und Gewichtung der wichtigsten nachteiligen Nachhaltigkeitsauswirkungen und Nachhaltigkeitsindikatoren;</litera>
+          <litera buchstabe="b)">eine Beschreibung der wichtigsten nachteiligen Nachhaltigkeitsauswirkungen und aller in diesem Zusammenhang ergriffenen oder gegebenenfalls geplanten Maßnahmen;</litera>
+          <litera buchstabe="c)">gegebenenfalls kurze Zusammenfassungen ihrer Mitwirkungspolitik gemäß Artikel <verweis norm="Art. 3g">3g</verweis> der Richtlinie 2007/36/EG;</litera>
+          <litera buchstabe="d)">eine Bezugnahme auf ihre Beachtung eines Kodex für verantwortungsvolle Unternehmensführung und international anerkannter Standards für die Sorgfaltspflicht und die Berichterstattung sowie gegebenenfalls den Grad ihrer Ausrichtung auf die Ziele des Übereinkommens von Paris.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Abweichend von Absatz 1 veröffentlichen Finanzmarktteilnehmer, die am Bilanzstichtag das Kriterium erfüllen, im Laufe des Geschäftsjahres durchschnittlich mehr als 500 Mitarbeiter zu beschäftigen, ab dem 30. Juni 2021 auf ihren Internetseiten eine Erklärung über Strategien zur Wahrung der Sorgfaltspflicht im Zusammenhang mit den wichtigsten nachteiligen Auswirkungen von Investitionsentscheidungen auf Nachhaltigkeitsfaktoren und halten diese Erklärung auf dem aktuellen Stand.</satz>
+          <satz zahl="2">Diese Erklärung umfasst zumindest die in Absatz 2 aufgeführten Informationen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Abweichend von Absatz 1 des vorliegenden Artikels veröffentlichen Finanzmarktteilnehmer, die Mutterunternehmen einer großen Gruppe im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Absatz 7 der Richtlinie 2013/34/EU sind, die am Bilanzstichtag der Gruppe das Kriterium erfüllt, im Laufe des Geschäftsjahres konsolidiert durchschnittlich mehr als 500 Mitarbeiter zu beschäftigen, ab dem 30. Juni 2021 auf ihren Internetseiten eine Erklärung über Strategien zur Wahrung ihrer Sorgfaltspflicht im Zusammenhang mit den wichtigsten nachteiligen Auswirkungen von Investitionsentscheidungen auf Nachhaltigkeitsfaktoren und halten diese Erklärung auf dem aktuellen Stand halten.</satz>
+          <satz zahl="2">Diese Erklärung umfasst zumindest die in Absatz 2 aufgeführten Informationen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Finanzberater veröffentlichen auf ihrer Internetseite folgende Informationen und halten sie auf dem aktuellen Stand:
+          <litera buchstabe="a)">Informationen darüber, ob sie in Anbetracht ihrer Größe, der Art und des Umfangs ihrer Tätigkeiten und der Arten der Finanzprodukte, die Gegenstand ihrer Beratung sind, bei ihrer Anlage- oder Versicherungsberatung die wichtigsten nachteiligen Auswirkungen auf Nachhaltigkeitsfaktoren berücksichtigen; oder</litera>
+          <litera buchstabe="b)">Informationen darüber, warum sie nachteilige Auswirkungen von Investitionsentscheidungen auf Nachhaltigkeitsfaktoren bei ihrer Anlage- oder Versicherungsberatung nicht berücksichtigen, gegebenenfalls einschließlich Informationen darüber, ob und wann sie beabsichtigen, solche nachteiligen Auswirkungen zu berücksichtigen.</litera>
+        </absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss bis zum 30. Dezember 2020 Entwürfe für technische Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 für Inhalt, Methoden und Darstellung der in den Absätzen 1 bis 5 des vorliegenden Artikels genannten Informationen über Nachhaltigkeitsindikatoren für nachteilige Auswirkungen auf das Klima und andere umweltbezogene nachteilige Aspekte aus.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Europäischen Aufsichtsbehörden bemühen sich gegebenenfalls um Beiträge der Europäischen Umweltagentur und der Gemeinsamen Forschungsstelle der Europäischen Kommission.</unterabsatz>
+          <unterabsatz zahl="[3]">Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Unterabsatz 1 genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss bis zum 30. Dezember 2021 Entwürfe für technische Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 für Inhalt, Methoden und Darstellung der den Absätzen 1 bis 5 des vorliegenden Artikels genannten Informationen über Nachhaltigkeitsindikatoren für nachteilige Auswirkungen in den Bereichen Soziales und Beschäftigung, Achtung der Menschenrechte und Bekämpfung von Korruption und Bestechung aus.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Unterabsatz 1 genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Transparenz der Vergütungspolitik im Zusammenhang mit der Berücksichtigung von Nachhaltigkeitsrisiken</titel>
+      <text>
+        <absatz zahl="(1)">Finanzmarktteilnehmer und Finanzberater geben im Rahmen ihrer Vergütungspolitik an, inwiefern diese mit der Einbeziehung von Nachhaltigkeitsrisiken im Einklang steht, und veröffentlichen diese Informationen auf ihren Internetseiten.</absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannten Informationen sind in die Vergütungspolitik aufzunehmen, die Finanzmarktteilnehmer und Finanzberater gemäß den sektoralen Rechtsvorschriften, insbesondere den Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU, 2013/36/EU, 2014/65/EU, (EU) 2016/97 und (EU) 2016/2341, festlegen und fortführen müssen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Transparenz bei der Berücksichtigung von Nachhaltigkeitsrisiken</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Finanzmarktteilnehmer geben in vorvertraglichen Informationen Erläuterungen zu folgenden Aspekten:
+            <litera buchstabe="a)">der Art und Weise, wie Nachhaltigkeitsrisiken bei ihren Investitionsentscheidungen einbezogen werden; und</litera>
+            <litera buchstabe="b)">den Ergebnissen der Bewertung der zu erwartenden Auswirkungen von Nachhaltigkeitsrisiken auf die Rendite der Finanzprodukte, die sie zur Verfügung stellen.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Wenn die Finanzmarktteilnehmer Nachhaltigkeitsrisiken als nicht relevant erachten, so enthalten die Erläuterungen zu den in Unterabsatz 1 genannten Aspekten eine klare und knappe Begründung dafür.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Finanzberater geben in vorvertraglichen Informationen Erläuterungen zu Folgendem:
+            <litera buchstabe="a)">der Art und Weise, wie Nachhaltigkeitsrisiken bei ihrer Anlage- oder Versicherungsberatung einbezogen werden; und</litera>
+            <litera buchstabe="b)">dem Ergebnis der Bewertung der zu erwartenden Auswirkungen von Nachhaltigkeitsrisiken auf die Rendite der Finanzprodukte, die Gegenstand ihrer Beratung sind.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Wenn die Finanzberater Nachhaltigkeitsrisiken als nicht relevant erachten, so enthalten die Erläuterungen zu den in Unterabsatz 1 genannten Aspekten eine klare und knappe Begründung dafür.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die in den Absätzen 1 und 2 des vorliegenden Artikels genannten Informationen werden wie folgt offengelegt:
+          <litera buchstabe="a)">bei AIFM im Rahmen ihrer Informationspflichten gegenüber Anlegern nach Artikel <verweis norm="Art. 23">23</verweis> Absatz 1 der Richtlinie 2011/61/EU;</litera>
+          <litera buchstabe="b)">bei Versicherungsunternehmen im Rahmen der nach Artikel <verweis norm="Art. 185">185</verweis> Absatz 2 der Richtlinie 2009/138/EG bereitzustellenden Informationen oder gegebenenfalls gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 1 der Richtlinie (EU) 2016/97;</litera>
+          <litera buchstabe="c)">bei EbAV im Rahmen der nach Artikel <verweis norm="Art. 41">41</verweis> der Richtlinie (EU) 2016/2341 bereitzustellenden Informationen;</litera>
+          <litera buchstabe="d)">bei Verwaltern eines qualifizierten Risikokapitalfonds im Rahmen der nach Artikel <verweis norm="Art. 13">13</verweis> Absatz 1 der Verordnung (EU) Nr. 345/2013 bereitzustellenden Informationen;</litera>
+          <litera buchstabe="e)">bei Verwaltern eines qualifizierten Fonds für soziales Unternehmertum im Rahmen der nach Artikel <verweis norm="Art. 14">14</verweis> Absatz 1 der Verordnung (EU) Nr. 346/2013 bereitzustellenden Informationen;</litera>
+          <litera buchstabe="f)">bei Herstellern von Altersvorsorgeprodukten in Schriftform und rechtzeitig, bevor ein Kleinanleger einen Vertrag über ein entsprechendes Altersvorsorgeprodukt abschließt;</litera>
+          <litera buchstabe="g)">bei OGAW-Verwaltungsgesellschaften in dem nach Artikel <verweis norm="Art. 69">69</verweis> der Richtlinie 2009/65/EG zu veröffentlichenden Prospekt;</litera>
+          <litera buchstabe="h)">bei Wertpapierfirmen, die Portfolioverwaltung oder Anlageberatung anbieten, gemäß Artikel <verweis norm="Art. 24">24</verweis> Absatz 4 der Richtlinie 2014/65/EU;</litera>
+          <litera buchstabe="i)">bei Kreditinstituten, die Portfolioverwaltung oder Anlageberatung anbieten, gemäß Artikel <verweis norm="Art. 24">24</verweis> Absatz 4 der Richtlinie 2014/65/EU;</litera>
+          <litera buchstabe="j)">bei Versicherungsvermittlern und Versicherungsunternehmen, die Versicherungsberatung für IBIP anbieten, und bei Versicherungsvermittlern, die Versicherungsberatung für Altersvorsorgeprodukte, die Marktschwankungen ausgesetzt sind, anbieten, gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 1 der Richtlinie (EU) 2016/97;</litera>
+          <litera buchstabe="k)">bei AIFM, die ELTIF verwalten, in dem nach Artikel <verweis norm="Art. 23">23</verweis> der Verordnung (EU) 2015/760 zu veröffentlichenden Prospekt;</litera>
+          <litera buchstabe="l)">bei PEPP-Anbietern in dem in Artikel <verweis norm="Art. 26">26</verweis> der Verordnung (EU) 2019/1238 genannten PEPP-Basisinformationsblatt.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Transparenz bei nachteiligen Nachhaltigkeitsauswirkungen auf Ebene des Finanzprodukts</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Spätestens ab dem 30. Dezember 2022 umfassen die in Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 genannten Offenlegungen für jedes Finanzprodukt, sofern ein Finanzmarktteilnehmer Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 Buchstabe a oder Artikel <verweis norm="Art. 4">4</verweis> Absatz 3 oder Absatz 4 anwendet, Folgendes:
+            <litera buchstabe="a)">klare und begründete Erläuterungen dazu, ob und – wenn ja – wie in einem Finanzprodukt die wichtigsten nachteiligen Auswirkungen auf Nachhaltigkeitsfaktoren berücksichtigt werden;</litera>
+            <litera buchstabe="b)">eine Erklärung, dass Informationen über die wichtigsten nachteiligen Auswirkungen auf Nachhaltigkeitsfaktoren im Rahmen der gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 offenzulegenden Informationen verfügbar sind.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Sofern die Informationen gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 eine Quantifizierung der wichtigsten nachteiligen Auswirkungen auf Nachhaltigkeitsfaktoren umfassen, können sich diese Informationen auf die Bestimmungen der gemäß Artikel <verweis norm="Art. 4">4</verweis> Absätze 6 und 7 angenommenen technischen Regulierungsstandards stützen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die in Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 genannten Offenlegungen beinhalten für jedes Finanzprodukt, sofern ein Finanzmarktteilnehmer Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 Buchstabe b anwendet, eine Erklärung, dass der Finanzmarktteilnehmer die nachteiligen Auswirkungen von Investitionsentscheidungen auf Nachhaltigkeitsfaktoren nicht berücksichtigt, sowie eine Begründung dafür.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Transparenz bei der Bewerbung ökologischer oder sozialer Merkmale in vorvertraglichen Informationen</titel>
+      <text>
+        <absatz zahl="(1)">Werden mit einem Finanzprodukt unter anderem ökologische oder soziale Merkmale oder eine Kombination aus diesen Merkmalen beworben – sofern die Unternehmen, in die investiert wird, Verfahrensweisen einer guten Unternehmensführung anwenden –, so umfassen die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 offenzulegenden Informationen Folgendes:
+          <litera buchstabe="a)">Angaben dazu, wie diese Merkmale erfüllt werden;</litera>
+          <litera buchstabe="b)">wenn ein Index als Referenzwert bestimmt wurde, Angaben dazu, ob und wie dieser Index mit diesen Merkmalen vereinbar ist.</litera>
+        </absatz>
+        <absatz zahl="(2)">Finanzmarktteilnehmer machen im Rahmen der nach Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 offenzulegenden Informationen Angaben dazu, wo eine Beschreibung der Methode zur Berechnung des in Absatz 1 des vorliegenden Artikels genannten Indexes zu finden ist.</absatz>
+        <absatz zahl="(2a)">Stellen Finanzmarktteilnehmer ein Finanzprodukt nach Artikel <verweis norm="Art. 6">6</verweis> der Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates bereit, so nehmen sie die nach Artikel <verweis norm="Art. 6">6</verweis> der Verordnung (EU) 2020/852 vorgeschriebenen Informationen in die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 der vorliegenden Verordnung offenzulegenden Informationen auf.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der nach den Absätzen 1 und 2 des vorliegenden Artikels offenzulegenden Informationen näher festzulegen.</unterabsatz>
+          <unterabsatz zahl="[2]">Bei der Ausarbeitung der in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre Merkmale und die Unterschiede zwischen ihnen sowie das Ziel, dass Offenlegungen zutreffend, redlich, klar, nicht irreführend, einfach und knapp sein müssen.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Europäischen Aufsichtsbehörden übermitteln der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards bis zum 30. Dezember 2020.</unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, die vorliegende Verordnung durch Annahme der technischen Regulierungsstandards nach Unterabsatz 1 gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 und der Verordnung (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der in Absatz 2a des vorliegenden Artikels genannten Informationen näher festzulegen.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bei der Ausarbeitung der in Unterabsatz 1 des vorliegenden Absatzes genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre Merkmale und die Unterschiede zwischen ihnen sowie das Ziel, dass Offenlegungen zutreffend, redlich, klar, nicht irreführend, einfach und knapp sein müssen, und erstellen, soweit zur Erreichung dieses Ziels erforderlich, Änderungsentwürfe der in Absatz 3 des vorliegenden Artikels genannten technischen Regulierungsstandards.</satz>
+            <satz zahl="2">Die Entwürfe technischer Regulierungsstandards tragen den in Artikel <verweis norm="Art. 27">27</verweis> Absatz 2 Buchstaben a und b der Verordnung (EU) 2020/852 genannten Zeitpunkten des Geltungsbeginns für die Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> der genannten Verordnung Rechnung.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Europäischen Aufsichtsbehörden legen der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards:
+            <litera buchstabe="a)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben a und b der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2021, und</litera>
+            <litera buchstabe="b)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2022 vor.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Unterabsatz 1 des vorliegenden Absatzes genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Transparenz in vorvertraglichen Informationen bei nachhaltigen Investitionen</titel>
+      <text>
+        <absatz zahl="(1)">Wird mit einem Finanzprodukt eine nachhaltige Investition angestrebt und wurde ein Index als Referenzwert bestimmt, so wird den nach Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 offenzulegenden Informationen Folgendes beigefügt:
+          <litera buchstabe="a)">Angaben dazu, wie der bestimmte Index auf das angestrebte Ziel ausgerichtet ist;</litera>
+          <litera buchstabe="b)">Erläuterungen dazu, warum und wie sich der bestimmte, auf das betreffende Ziel ausgerichtete Index von einem breiten Marktindex unterscheidet.</litera>
+        </absatz>
+        <absatz zahl="(2)">Wird mit einem Finanzprodukt eine nachhaltige Investition angestrebt und wurde kein Index als Referenzwert bestimmt, so müssen die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 offenzulegenden Informationen Erläuterungen dazu enthalten, wie das angestrebte Ziel zu erreichen ist.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Wird mit einem Finanzprodukt eine Reduzierung der CO2-Emissionen angestrebt, so enthalten die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 offenzulegenden Informationen eine ausführliche Erklärung dazu, wie die Ziele geringer CO2-Emissionen zur Verwirklichung der langfristigen Erderwärmungsziele des Übereinkommens von Paris gewährleistet werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Gibt es keinen EU-Referenzwert für Investitionen in eine klimafreundlichere Wirtschaft oder keinen EU-Referenzwert für auf das Übereinkommen von Paris abgestimmte Investitionen im Sinne der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates, so enthalten die nach Artikel <verweis norm="Art. 6">6</verweis> vorzulegenden Informationen – abweichend von Absatz 2 dieses Artikels – detaillierte Erläuterungen dazu, wie zur Verwirklichung der langfristigen Erderwärmungsziele des Übereinkommens von Paris sichergestellt wird, dass kontinuierliche Anstrengungen zur Verwirklichung des Ziels einer Reduzierung der CO2-Emissionen unternommen werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Finanzmarktteilnehmer machen im Rahmen der nach Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 offenzulegenden Informationen Angaben dazu, wo die Methode für die Berechnung der in Absatz 1 des vorliegenden Artikels genannten Indizes und der in Absatz 3 Unterabsatz 2 des vorliegenden Artikels genannten Referenzwerte zu finden ist.</absatz>
+        <absatz zahl="(4a)">Finanzmarktteilnehmer nehmen die nach Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) 2020/852 erforderlichen Informationen in die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 der vorliegenden Verordnung offenzulegenden Informationen auf.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der nach den Absätzen 1 bis 4 des vorliegenden Artikels offenzulegenden Informationen näher festzulegen.</unterabsatz>
+          <unterabsatz zahl="[2]">Bei der Ausarbeitung der in Unterabsatz 1 des vorliegenden Absatzes genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre Ziele gemäß den Absätzen 1, 2 und 3 und die Unterschiede zwischen ihnen, sowie das Ziel, dass Offenlegungen zutreffend, redlich, klar, nicht irreführend, einfach und knapp sein müssen.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Europäischen Aufsichtsbehörden übermitteln der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards bis zum 30. Dezember 2020.</unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, die vorliegende Verordnung durch Annahme technischer Regulierungsstandards nach Unterabsatz 1 gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der Informationen nach Absatz 4a des vorliegenden Artikels näher festzulegen.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bei der Ausarbeitung der in Unterabsatz 1 des vorliegenden Absatzes genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre/deren?</satz>
+            <satz zahl="2">Ziele gemäß Absatz 4a und die Unterschiede zwischen ihnen, sowie das Ziel, dass Offenlegungen zutreffend, redlich, klar, nicht irreführend, einfach und knapp sein müssen, und erstellen, soweit zur Erreichung dieses Ziels erforderlich, die in Absatz 5 genannten Änderungsentwürfe der technischen Regulierungsstandards.</satz>
+            <satz zahl="3">Die Entwürfe technischer Regulierungsstandards tragen den in Artikel <verweis norm="Art. 27">27</verweis> Absatz 2 Buchstaben a und b der Verordnung (EU) 2020/852 genannten Zeitpunkten des Geltungsbeginns für die Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> der genannten Verordnung Rechnung.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Europäischen Aufsichtsbehörden legen der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards
+            <litera buchstabe="a)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben a und b der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2021 und</litera>
+            <litera buchstabe="b)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2022 vor.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Unterabsatz 1 des vorliegenden Absatzes genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Transparenz bei der Bewerbung ökologischer oder sozialer Merkmale und bei nachhaltigen Investitionen auf Internetseiten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Finanzmarktteilnehmer veröffentlichen für jedes in Artikel <verweis norm="Art. 8">8</verweis> Absatz 1 und Artikel <verweis norm="Art. 9">9</verweis> Absätze 1, 2 oder 3 genannte Finanzprodukt folgende Informationen auf ihrer Internetseite und halten diese Informationen auf dem aktuellen Stand:
+            <litera buchstabe="a)">eine Beschreibung der ökologischen oder sozialen Merkmale oder des nachhaltigen Investitionsziels;</litera>
+            <litera buchstabe="b)">Angaben zu den Methoden, die angewandt werden, um die ökologischen oder sozialen Merkmale oder die Auswirkungen der für das Finanzprodukt ausgewählten nachhaltigen Investitionen zu bewerten, zu messen und zu überwachen, unter anderem Angaben zu den Datenquellen, zu den Kriterien für die Bewertung der zugrunde liegenden Vermögenswerte sowie zu den relevanten Nachhaltigkeitsindikatoren, die zur Messung der ökologischen oder sozialen Merkmale oder der Gesamtnachhaltigkeitsauswirkungen des Finanzprodukts herangezogen werden;</litera>
+            <litera buchstabe="c)">die in den Artikeln <verweis norm="Art. 8a">8a</verweis> und <verweis norm="Art. 9">9</verweis> genannten Informationen;</litera>
+            <litera buchstabe="d)">die in Artikel <verweis norm="Art. 11">11</verweis> genannten Informationen.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die gemäß Unterabsatz 1 offenzulegenden Informationen müssen klar, prägnant und für Anleger verständlich sein.</satz>
+            <satz zahl="2">Sie sind in einer präzisen, redlichen, klaren, nicht irreführenden, einfachen und knappen Form und an deutlich sichtbarer und leicht zugänglicher Stelle der Internetseite zu veröffentlichen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, in denen die Einzelheiten zum Inhalt der nach Absatz 1 Unterabsatz 1 Buchstaben a und b offenzulegenden Informationen und zu den Anforderungen an die Darstellung nach Absatz 1 Unterabsatz 2 näher festgelegt werden.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bei der Ausarbeitung der in Unterabsatz 1 des vorliegenden Absatzes genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre Merkmale und Ziele gemäß Absatz 1 und die Unterschiede zwischen ihnen.</satz>
+            <satz zahl="2">Die Europäischen Aufsichtsbehörden aktualisieren die technischen Regulierungsstandards unter Berücksichtigung rechtlicher und technischer Entwicklungen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Europäischen Aufsichtsbehörden übermitteln der Kommission die im Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards bis zum 30. Dezember 2020.</unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, die vorliegende Verordnung durch Annahme technischer Regulierungsstandards nach Unterabsatz 1 gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 und der Verordnung (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Transparenz bei der Bewerbung ökologischer oder sozialer Merkmale und bei nachhaltigen Investitionen in regelmäßigen Berichten</titel>
+      <text>
+        <absatz zahl="(1)">Stellen Finanzmarktteilnehmer ein in Artikel <verweis norm="Art. 8">8</verweis> Absatz 1 oder in Artikel <verweis norm="Art. 9">9</verweis> Absätze 1, 2 oder 3 genanntes Finanzprodukt bereit, so geben sie in ihren regelmäßigen Berichten Erläuterungen zu folgenden Aspekten:
+          <litera buchstabe="a)">für ein Finanzprodukt nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 1, inwieweit die ökologischen oder sozialen Merkmale erfüllt wurden;</litera>
+          <litera buchstabe="b)">für ein Finanzprodukt nach Artikel <verweis norm="Art. 9">9</verweis> Absätze 1, 2 oder 3:
+            <litera buchstabe="i)">Gesamtnachhaltigkeitswirkung des Finanzprodukts, belegt durch relevante Nachhaltigkeitsindikatoren; oder</litera>
+            <litera buchstabe="ii)">wenn ein Index als Referenzwert bestimmt wurde, Vergleich der Gesamtnachhaltigkeitswirkung des Finanzprodukts mit den Wirkungen des bestimmten Indexes und bei Zugrundelegung eines breiten Marktindex anhand von Nachhaltigkeitsindikatoren;</litera>
+          </litera>
+          <litera buchstabe="c)">für ein Finanzprodukt, für das Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) 2020/852 gilt, die Informationen gemäß jenem Artikel;</litera>
+          <litera buchstabe="d)">für ein Finanzprodukt, für das Artikel <verweis norm="Art. 6">6</verweis> der Verordnung (EU) 2020/852 gilt, die Informationen gemäß jenem Artikel.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die in Absatz 1 des vorliegenden Artikels genannten Informationen werden wie folgt offengelegt:
+          <litera buchstabe="a)">bei AIFM in dem in Artikel <verweis norm="Art. 22">22</verweis> der Richtlinie 2011/61/EU genannten Jahresbericht;</litera>
+          <litera buchstabe="b)">bei Versicherungsunternehmen jährlich in schriftlicher Form gemäß Artikel <verweis norm="Art. 185">185</verweis> Absatz 6 der Richtlinie 2009/138/EG;</litera>
+          <litera buchstabe="c)">bei EbAV in dem in Artikel <verweis norm="Art. 29">29</verweis> der Richtlinie (EU) 2016/2341 genannten Jahresbericht;</litera>
+          <litera buchstabe="d)">bei Verwaltern eines qualifizierten Risikokapitalfonds in dem in Artikel <verweis norm="Art. 12">12</verweis> der Verordnung (EU) Nr. 345/2013 genannten Jahresbericht;</litera>
+          <litera buchstabe="e)">bei Verwaltern eines qualifizierten Fonds für soziales Unternehmertum in dem in Artikel <verweis norm="Art. 13">13</verweis> der Verordnung (EU) Nr. 346/2013 genannten Jahresbericht;</litera>
+          <litera buchstabe="f)">bei Herstellern von Altersvorsorgeprodukten in schriftlicher Form im Jahresbericht oder in dem Bericht nach nationalem Recht;</litera>
+          <litera buchstabe="g)">bei OGAW-Verwaltungsgesellschaften in dem in Artikel <verweis norm="Art. 69">69</verweis> der Richtlinie 2009/65/EG genannten Jahresbericht;</litera>
+          <litera buchstabe="h)">bei Wertpapierfirmen, die Portfolioverwaltung anbieten, in einem in Artikel <verweis norm="Art. 25">25</verweis> Absatz 6 der Richtlinie 2014/65/EU genannten regelmäßigen Bericht;</litera>
+          <litera buchstabe="i)">bei Kreditinstituten, die Portfolioverwaltung anbieten, in einem in Artikel <verweis norm="Art. 25">25</verweis> Absatz 6 der Richtlinie 2014/65/EU genannten regelmäßigen Bericht;</litera>
+          <litera buchstabe="j)">bei PEPP-Anbietern in dem in Artikel <verweis norm="Art. 36">36</verweis> der Verordnung (EU) 2019/1238 genannten PEPP-Leistungsinformation.</litera>
+        </absatz>
+        <absatz zahl="(3)">Für die Zwecke des Absatzes 1 des vorliegenden Artikels können Finanzmarktteilnehmer gegebenenfalls die Informationen aus den Lageberichten nach Artikel <verweis norm="Art. 19">19</verweis> der Richtlinie 2013/34/EU oder die Informationen aus den nichtfinanziellen Erklärungen nach Artikel <verweis norm="Art. 19a">19a</verweis> der genannten Richtlinie verwenden.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, in denen die Einzelheiten zu Inhalt und Darstellung der Informationen nach Absatz 1 Buchstaben a und b näher festgelegt werden.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bei der Ausarbeitung der in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre Merkmale und Ziele und die Unterschiede zwischen ihnen.</satz>
+            <satz zahl="2">Die Europäischen Aufsichtsbehörden aktualisieren die technischen Regulierungsstandards unter Berücksichtigung rechtlicher und technischer Entwicklungen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Europäischen Aufsichtsbehörden übermitteln der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards bis zum 30. Dezember 2020.</unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, die vorliegende Verordnung durch Annahme technischer Regulierungsstandards nach Unterabsatz 1 gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 und der Verordnung (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der Informationen nach Absatz 1 Buchstaben c und d näher festzulegen.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bei der Ausarbeitung der in Unterabsatz 1 des vorliegenden Absatzes genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre Merkmale und Ziele und die Unterschiede zwischen ihnen und erstellen erforderlichenfalls Änderungsentwürfe der in Absatz 4 des vorliegenden Artikels genannten technischen Regulierungsstandards.</satz>
+            <satz zahl="2">Die Entwürfe technischer Regulierungsstandards tragen den in Artikel <verweis norm="Art. 27">27</verweis> Absatz 2 Buchstaben a und b der Verordnung (EU) 2020/852 festgelegten Zeitpunkten des Geltungsbeginns für die Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> der genannten Verordnung Rechnung.</satz>
+            <satz zahl="3">Die Europäischen Aufsichtsbehörden aktualisieren die technischen Regulierungsstandards unter Berücksichtigung rechtlicher und technischer Entwicklungen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Europäischen Aufsichtsbehörden legen der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards
+            <litera buchstabe="a)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben a und b der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2021 und</litera>
+            <litera buchstabe="b)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2022 vor.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Unterabsatz 1 des vorliegenden Absatzes genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Überprüfung der Informationen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Finanzmarktteilnehmer stellen sicher, dass die gemäß Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 5">5</verweis> oder <verweis norm="Art. 10">10</verweis> veröffentlichten Informationen stets auf dem aktuellen Stand sind.</satz>
+          <satz zahl="2">Nimmt ein Finanzmarktteilnehmer Änderungen an solchen Informationen vor, so veröffentlicht er auf derselben Internetseite eine klare Erläuterung der betreffenden Änderungen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt sinngemäß auch für Finanzberater im Hinblick auf die von ihnen gemäß Artikel <verweis norm="Art. 3">3</verweis> und Artikel <verweis norm="Art. 5">5</verweis> veröffentlichten Informationen.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Marketingmitteilungen</titel>
+      <text>
+        <absatz zahl="(1)">Unbeschadet strengerer sektoraler Rechtsvorschriften, insbesondere der Richtlinien 2009/65/EG, 2014/65/EU und (EU) 2016/97 sowie der Verordnung (EU) Nr. 1286/2014, tragen Finanzmarktteilnehmer und Finanzberater dafür Sorge, dass ihre Marketingmitteilungen nicht im Widerspruch zu den gemäß der vorliegenden Verordnung veröffentlichten Informationen stehen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Europäischen Aufsichtsbehörden können über den Gemeinsamen Ausschuss Entwürfe technischer Durchführungsstandards ausarbeiten, um eine einheitliche Darstellung der Informationen über die Bewerbung ökologischer oder sozialer Merkmale und nachhaltiger Investitionen festzulegen.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Kommission wird die Befugnis übertragen, die in Unterabsatz 1 genannten technischen Durchführungsstandards gemäß Artikel <verweis norm="Art. 15">15</verweis> der Verordnung (EU) Nr. 1093/2010, der Verordnung (EU) Nr. 1094/2010 und der Verordnung (EU) Nr. 1095/2010 zu erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Gibt ein Finanzmarktteilnehmer oder ein Finanzberater gegenüber Dritten im Rahmen seiner Marketingmitteilungen ein ESG-Rating im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Nummer 1 der Verordnung (EU) 2024/3005 des Europäischen Parlaments und des Rates ab und legt es ihnen offen, so stellt er auf seiner Website dieselben Informationen ein, wie diejenigen Informationen, die nach Maßgabe von Anhang III Nummer 1 der genannten Verordnung erforderlich sind, und er stellt in diesen Marketingmitteilungen einen Link zu diesen Offenlegungen auf der Website bereit.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die in Unterabsatz 1 dieses Absatzes genannten Informationen näher festzulegen, und berücksichtigen dabei die gemäß Artikel <verweis norm="Art. 10">10</verweis> der vorliegenden Verordnung bereits offengelegten Informationen.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Europäischen Aufsichtsbehörden legen die Entwürfe technischer Regulierungsstandards der Kommission vor.</unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, die vorliegende Verordnung durch Annahme der in Unterabsatz 2 des vorliegenden Absatzes genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Zuständige Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten tragen dafür Sorge, dass die gemäß den sektoralen Rechtsvorschriften – insbesondere den in Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 der vorliegenden Verordnung genannten sektoralen Rechtsvorschriften – und gemäß der Richtlinie 2013/36/EG benannten zuständigen Behörden die Einhaltung der in der vorliegenden Verordnung genannten Anforderungen durch Finanzmarktteilnehmer und Finanzberater überwachen.</satz>
+          <satz zahl="2">Die zuständigen Behörden erhalten alle Aufsichts- und Ermittlungsbefugnisse, die notwendig sind, um ihre Aufgaben gemäß dieser Verordnung zu erfüllen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für die Zwecke dieser Verordnung arbeiten die zuständigen Behörden zusammen und übermitteln einander unverzüglich die Informationen, die für die Wahrnehmung ihrer Aufgaben gemäß dieser Verordnung von Bedeutung sind.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Transparenz von EbAV und Versicherungsvermittlern</titel>
+      <text>
+        <absatz zahl="(1)">EbAV veröffentlichen die in den Artikeln <verweis norm="Art. 3">3</verweis> bis <verweis norm="Art. 7">7</verweis> sowie in Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 Unterabsatz 1 der vorliegenden Verordnung genannten Informationen gemäß Artikel <verweis norm="Art. 36">36</verweis> Absatz 2 Buchstabe f der Richtlinie (EU) 2016/2341 und halten diese auf dem aktuellen Stand.</absatz>
+        <absatz zahl="(2)">Versicherungsvermittler übermitteln die in Artikel <verweis norm="Art. 3">3</verweis>, Artikel <verweis norm="Art. 4">4</verweis> Absatz 5, Artikel <verweis norm="Art. 5">5</verweis>, Artikel <verweis norm="Art. 6">6</verweis> und Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 Unterabsatz 1 der vorliegenden Verordnung genannten Informationen gemäß Artikel <verweis norm="Art. 23">23</verweis> der Richtlinie (EU) 2016/97.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Altersvorsorgeprodukte im Sinne der Verordnungen (EG) Nr. 883/2004 und (EG) Nr. 987/2009</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten können beschließen, diese Verordnung auf Hersteller von Altersvorsorgeprodukten anzuwenden, die unter die Verordnungen (EG) Nr. 883/2004 und (EG) Nr. 987/2009 fallende nationale Systeme der sozialen Sicherheit betreiben.</satz>
+          <satz zahl="2">In diesem Fall gehören zu den Herstellern von - in Artikel <verweis norm="Art. 2">2</verweis> Nummer 1 Buchstabe d der vorliegenden Verordnung genannten - Altersvorsorgeprodukten auch Hersteller von Altersvorsorgeprodukten, die nationale Systeme der sozialen Sicherheit und in Artikel <verweis norm="Art. 2">2</verweis> Nummer 8 der vorliegenden Verordnung genannte Altersvorsorgeprodukte betreiben.</satz>
+          <satz zahl="3">In diesem Fall umfasst die Definition von Altersvorsorgeprodukten gemäß Artikel <verweis norm="Art. 2">2</verweis> Nummer 8 auch die in Satz 1 des vorliegenden Absatzes genannten Altersvorsorgeprodukte.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten melden der Kommission und den Europäischen Aufsichtsbehörden alle gemäß Absatz 1 angenommenen Beschlüsse.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Ausnahmen</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung gilt weder für Versicherungsvermittler, die Versicherungsberatung für IBIP anbieten, noch für Wertpapierfirmen, die Anlageberatung anbieten, bei denen es sich – unabhängig von ihrer Rechtsform – um Unternehmen handelt, einschließlich natürlicher Personen und Selbstständiger, sofern sie weniger als drei Personen beschäftigen.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können beschließen, diese Verordnung auf die in Absatz 1 genannten Versicherungsvermittler, die Versicherungsberatung für IBIP anbieten, oder auf Wertpapierfirmen, die Anlageberatung anbieten, anzuwenden.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten melden der Kommission und den Europäischen Aufsichtsbehörden alle gemäß Absatz 2 angenommenen Beschlüsse.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Berichterstattung</titel>
+      <text>
+        <satz zahl="1">Die Europäischen Aufsichtsbehörden ziehen eine Bilanz über den Umfang der freiwilligen Offenlegungen gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 Buchstabe a und gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 1 Buchstabe a.</satz>
+        <satz zahl="2">Bis zum 10. September 2022 und danach jährlich legen die Europäischen Aufsichtsbehörden der Kommission einen Bericht über bewährte Verfahren vor und geben Empfehlungen für freiwillige Berichtsstandards ab.</satz>
+        <satz zahl="3">In diesem Jahresbericht werden die Auswirkungen der Verfahren zur Wahrung der Sorgfaltspflicht bei Offenlegungen gemäß dieser Verordnung berücksichtigt; zudem enthält er Leitlinien zu diesem Thema.</satz>
+        <satz zahl="4">Dieser Bericht wird veröffentlicht und dem Europäischen Parlament und dem Rat übermittelt.</satz>
+      </text>
+    </norm>
+    <norm id="18a">
+      <bezeichnung>Artikel 18a</bezeichnung>
+      <titel>Zugänglichkeit von Informationen im zentralen europäischen Zugangsportal</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Ab dem 10. Januar 2028 übermitteln Finanzmarktteilnehmer und Finanzberater die in Artikel <verweis norm="Art. 3">3</verweis> Absätze 1 und 2, Artikel <verweis norm="Art. 4">4</verweis> Absätze 1, 3 und 4, Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 und Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 der vorliegenden Verordnung genannten Informationen gleichzeitig mit der Veröffentlichung an die in Absatz 3 des vorliegenden Artikels genannte zuständige Sammelstelle, um sie im zentralen europäischen Zugangsportal (European Single Access Point, ESAP), das gemäß der Verordnung (EU) 2023/2859 des Europäischen Parlaments und des Rates eingerichtet wird, zugänglich zu machen.</unterabsatz>
+          <unterabsatz zahl="[2]">Diese Informationen müssen die nachstehenden Anforderungen erfüllen:
+            <litera buchstabe="a)">Sie werden in einem datenextrahierbaren Format im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 3 der Verordnung (EU) 2023/2859 oder, sofern nach Unionsrecht vorgeschrieben, in einem maschinenlesbaren Format gemäß Artikel <verweis norm="Art. 2">2</verweis> Nummer 4 der genannten Verordnung übermittelt;</litera>
+            <litera buchstabe="b)">sie enthalten die folgenden Metadaten:
+              <litera buchstabe="i)">alle Namen des Finanzmarktteilnehmers oder Finanzberaters, auf den sich die Informationen beziehen;</litera>
+              <litera buchstabe="ii)">im Falle juristischer Personen die Rechtsträgerkennung des Finanzmarktteilnehmers bzw. Finanzberaters gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 4 Buchstabe b der Verordnung (EU) 2023/2859;</litera>
+              <litera buchstabe="iii)">im Falle juristischer Personen die Größenklasse des Finanzmarktteilnehmers bzw. Finanzberaters gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 4 Buchstabe d der genannten Verordnung;</litera>
+              <litera buchstabe="iv)">die Art der Informationen gemäß der Einstufung in Artikel <verweis norm="Art. 7">7</verweis> Absatz 4 Buchstabe c der genannten Verordnung;</litera>
+              <litera buchstabe="v)">eine Angabe, ob die Informationen personenbezogene Daten enthalten.</litera>
+            </litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Für die Zwecke von Absatz 1 Buchstabe b Ziffer ii lassen sich die Finanzmarktteilnehmer und Finanzberater, die juristische Personen sind, eine Rechtsträgerkennung ausstellen.</absatz>
+        <absatz zahl="(3)">Damit die in Absatz 1 des vorliegenden Artikels genannten Informationen im ESAP zugänglich gemacht werden, benennen die Mitgliedstaaten bis zum 9. Januar 2028 mindestens eine Sammelstelle im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 der Verordnung (EU) 2023/2859 und teilen dies der ESMA mit.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Um die effiziente Sammlung und Verwaltung der gemäß Absatz 1 übermittelten Informationen zu gewährleisten, arbeiten die ESA im Wege des Gemeinsamen Ausschusses Entwürfe technischer Durchführungsstandards aus, in denen Folgendes festgelegt wird:
+            <litera buchstabe="a)">etwaige sonstige Metadaten, die den Informationen beigefügt werden;</litera>
+            <litera buchstabe="b)">die Strukturierung der Daten in den Informationen;</litera>
+            <litera buchstabe="c)">für welche Informationen ein maschinenlesbares Format erforderlich und welches maschinenlesbare Format in diesen Fällen zu verwenden ist.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Für die Zwecke von Buchstabe c bewerten die ESA die Vor- und Nachteile verschiedener maschinenlesbarer Formate und führen zu diesem Zweck geeignete Feldversuche durch.</unterabsatz>
+          <unterabsatz zahl="[3]">Diese Entwürfe technischer Durchführungsstandards legen die ESA der Kommission vor.</unterabsatz>
+          <unterabsatz zahl="[4]">Der Kommission wird die Befugnis übertragen, die in Unterabsatz 1 dieses Absatzes genannten technischen Durchführungsstandards nach Artikel <verweis norm="Art. 15">15</verweis> der Verordnung (EU) Nr. 1093/2010, Artikel <verweis norm="Art. 15">15</verweis> der Verordnung (EU) Nr. 1094/2010 und Artikel <verweis norm="Art. 15">15</verweis> der Verordnung (EU) Nr. 1095/2010 zu erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Erforderlichenfalls erlassen die ESA im Wege des Gemeinsamen Ausschusses Leitlinien, um sicherzustellen, dass die gemäß Absatz 4 Unterabsatz 1 Buchstabe a übermittelten Metadaten korrekt sind.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Bewertung</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission bewertet bis zum 30. Dezember 2022 die Anwendung dieser Verordnung vor; dabei bewertet sie insbesondere:
+          <litera buchstabe="a)">ob die Bezugnahme auf die durchschnittliche Zahl der Beschäftigten in Artikel <verweis norm="Art. 4">4</verweis> Absätze 3 und 4 beibehalten, ersetzt oder durch andere Kriterien ergänzt werden sollte; ferner prüft sie den Nutzen und die Verhältnismäßigkeit des damit verbundenen Verwaltungsaufwands;</litera>
+          <litera buchstabe="b)">ob das Funktionieren dieser Verordnung durch das Fehlen von Daten oder deren suboptimale Qualität behindert wird, einschließlich der Indikatoren zu nachteiligen Auswirkungen auf Nachhaltigkeitsfaktoren durch Unternehmen, in die investiert wird.</litera>
+        </absatz>
+        <absatz zahl="(2)">Der in Absatz 1 genannten Bewertung werden gegebenenfalls Legislativvorschläge beigefügt.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Inkrafttreten und Anwendung</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</absatz>
+        <absatz zahl="(2)">Sie gilt ab dem 10. März 2021.</absatz>
+        <absatz zahl="(3)">Abweichend von Absatz 2 des vorliegenden Artikels gelten:
+          <litera buchstabe="a)">Artikel <verweis norm="Art. 4">4</verweis> Absätze 6 und 7, Artikel <verweis norm="Art. 8">8</verweis> Absatz 3, Artikel <verweis norm="Art. 9">9</verweis> Absatz 5, Artikel <verweis norm="Art. 10">10</verweis> Absatz 2, Artikel <verweis norm="Art. 11">11</verweis> Absatz 4, Artikel <verweis norm="Art. 13">13</verweis> Absatz 2 ab dem 29. Dezember 2019;</litera>
+          <litera buchstabe="b)">Artikel <verweis norm="Art. 2a">2a</verweis> Artikel <verweis norm="Art. 8">8</verweis> Absatz 4, Artikel <verweis norm="Art. 9">9</verweis> Absatz 6, Artikel <verweis norm="Art. 11">11</verweis> Absatz 5 ab dem 12. Juli 2020;</litera>
+          <litera buchstabe="c)">Artikel <verweis norm="Art. 8">8</verweis> Absatz 2a und Artikel <verweis norm="Art. 9">9</verweis> Absatz 4a
+            <litera buchstabe="i)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstabe a und b der Verordnung (EU) 2020/852 genannten Umweltziele ab dem 1. Januar 2022;</litera>
+            <litera buchstabe="ii)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f der Verordnung (EU) 2020/852 genannten Umweltziele ab dem 1. Januar 2023.</litera>
+          </litera>
+          <litera buchstabe="d)">Artikel <verweis norm="Art. 11">11</verweis> Absätze 1, 2 und 3 gelten ab dem 1. Januar 2022.</litera>
+        </absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

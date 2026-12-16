@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EG) Nr. 861/2007 des Europäischen Parlaments und des Rates vom 11. Juli 2007 zur Einführung eines europäischen Verfahrens für geringfügige Forderungen</langtitel>
+    <kurztitel>EuBagatellVO</kurztitel>
+    <fundstelle>ABl. L 199 vom 31.7.2007, S. 1</fundstelle>
+    <ausfertigung>2007-07-11</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2025-05-01"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02007R0861-20250501"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:49:11Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Gegenstand und Anwendungsbereich</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <satz zahl="1">Mit dieser Verordnung wird ein europäisches Verfahren für geringfügige Forderungen eingeführt, damit Streitigkeiten in grenzüberschreitenden Rechtssachen mit geringem Streitwert einfacher und schneller beigelegt und die Kosten hierfür reduziert werden können.</satz>
+        <satz zahl="2">Das europäische Verfahren für geringfügige Forderungen steht den Rechtssuchenden als eine Alternative zu den in den Mitgliedstaaten bestehenden innerstaatlichen Verfahren zur Verfügung.</satz>
+        <satz zahl="3">Mit dieser Verordnung wird außerdem die Notwendigkeit von Zwischenverfahren zur Anerkennung und Vollstreckung der in anderen Mitgliedstaaten im Verfahren für geringfügige Forderungen ergangenen Urteile beseitigt.</satz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Diese Verordnung gilt in Zivil- und Handelssachen für grenzüberschreitende Rechtssachen im Sinne des Artikels <verweis norm="Art. 3">3</verweis>, ohne dass es auf die Art der Gerichtsbarkeit ankommt, wenn der Streitwert der Klage ohne Zinsen, Kosten und Auslagen zum Zeitpunkt des Eingangs beim zuständigen Gericht 5000 EUR nicht überschreitet.</satz>
+          <satz zahl="2">Sie erfasst insbesondere nicht Steuer- und Zollsachen, verwaltungsrechtliche Angelegenheiten sowie die Haftung des Staates für Handlungen oder Unterlassungen im Rahmen der Ausübung hoheitlicher Rechte (acta iure imperii).</satz>
+        </absatz>
+        <absatz zahl="(2)">Diese Verordnung ist nicht anzuwenden auf:
+          <litera buchstabe="a)">den Personenstand, die Rechts- und Handlungsfähigkeit sowie die gesetzliche Vertretung von natürlichen Personen,</litera>
+          <litera buchstabe="b)">die ehelichen Güterstände oder Güterstände aufgrund von Verhältnissen, die nach dem auf diese Verhältnisse anzuwendenden Recht mit der Ehe vergleichbare Wirkungen entfalten,</litera>
+          <litera buchstabe="c)">Unterhaltspflichten, die auf einem Familien-, Verwandtschafts- oder eherechtlichen Verhältnis oder auf Schwägerschaft beruhen,</litera>
+          <litera buchstabe="d)">das Testaments- und Erbrecht, einschließlich Unterhaltspflichten, die mit dem Tod entstehen,</litera>
+          <litera buchstabe="e)">Konkurse, Vergleiche und ähnliche Verfahren,</litera>
+          <litera buchstabe="f)">die soziale Sicherheit,</litera>
+          <litera buchstabe="g)">die Schiedsgerichtsbarkeit,</litera>
+          <litera buchstabe="h)">das Arbeitsrecht,</litera>
+          <litera buchstabe="i)">die Miete oder Pacht unbeweglicher Sachen, mit Ausnahme von Klagen wegen Geldforderungen, oder</litera>
+          <litera buchstabe="j)">die Verletzung der Privatsphäre oder der Persönlichkeitsrechte, einschließlich der Verletzung der Ehre.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Grenzüberschreitende Rechtssachen</titel>
+      <text>
+        <absatz zahl="(1)">Eine grenzüberschreitende Rechtssache im Sinne dieser Verordnung liegt vor, wenn mindestens eine der Parteien ihren Wohnsitz oder gewöhnlichen Aufenthalt in einem anderen Mitgliedstaat als dem des angerufenen Gerichts hat.</absatz>
+        <absatz zahl="(2)">Der Wohnsitz bestimmt sich nach den Artikeln <verweis norm="Art. 62">62</verweis> und <verweis norm="Art. 63">63</verweis> der Verordnung (EU) Nr. 1215/2012 des Europäischen Parlaments und des Rates.</absatz>
+        <absatz zahl="(3)">Maßgeblicher Zeitpunkt zur Feststellung, ob eine grenzüberschreitende Rechtssache vorliegt, ist der Tag, an dem das Klageformblatt bei dem zuständigen Gericht eingeht.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>DAS Europäische Verfahren für Geringfügige Forderungen</titel>
+    </gliederung>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Einleitung des Verfahrens</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Kläger leitet das europäische Verfahren für geringfügige Forderungen ein, indem er das in Anhang I dieser Verordnung vorgegebene Klageformblatt A ausgefüllt direkt beim zuständigen Gericht einreicht oder diesem auf dem Postweg übersendet oder durch die elektronischen Kommunikationsmittel nach Artikel <verweis norm="Art. 4">4</verweis> der Verordnung (EU) 2023/2844 des Europäischen Parlaments und des Rates oder auf anderem Wege übermittelt, der in dem Mitgliedstaat, in dem das Verfahren eingeleitet wird, zulässig ist, beispielsweise per Fax oder E-Mail.</satz>
+          <satz zahl="2">Das Klageformblatt muss eine Beschreibung der Beweise zur Begründung der Forderung enthalten; gegebenenfalls können ihm als Beweismittel geeignete Unterlagen beigefügt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten teilen der Kommission mit, welche Übermittlungsarten sie zulassen.</satz>
+          <satz zahl="2">Diese Mitteilung wird von der Kommission bekannt gemacht.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Fällt die erhobene Klage nicht in den Anwendungsbereich dieser Verordnung, so unterrichtet das Gericht den Kläger darüber.</satz>
+          <satz zahl="2">Nimmt der Kläger die Klage daraufhin nicht zurück, so verfährt das Gericht mit ihr nach Maßgabe des Verfahrensrechts des Mitgliedstaats, in dem das Verfahren durchgeführt wird.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Sind die Angaben des Klägers nach Ansicht des Gerichts unzureichend oder nicht klar genug, oder ist das Klageformblatt nicht ordnungsgemäß ausgefüllt und ist die Klage nicht offensichtlich unbegründet oder nicht offensichtlich unzulässig, so gibt das Gericht dem Kläger Gelegenheit, das Klageformblatt zu vervollständigen oder zu berichtigen oder ergänzende Angaben zu machen oder Unterlagen vorzulegen oder die Klage zurückzunehmen, und setzt hierfür eine Frist fest.</satz>
+          <satz zahl="2">Das Gericht verwendet dafür das in Anhang II vorgegebene Formblatt B. Ist die Klage offensichtlich unbegründet oder offensichtlich unzulässig oder versäumt es der Kläger, das Klageformblatt fristgerecht zu vervollständigen oder zu berichtigen, so wird die Klagezurück- bzw. abgewiesen.</satz>
+          <satz zahl="3">Das Gericht setzt den Kläger von der Zurück- bzw. Abweisung in Kenntnis und teilt ihm mit, ob ein Rechtsmittel gegen die Zurück- bzw. Abweisung zur Verfügung steht.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten sorgen dafür, dass das Klageformblatt A bei allen Gerichten, bei denen das europäische Verfahren für geringfügige Forderungen eingeleitet werden kann, erhältlich und über die einschlägigen nationalen Internetseiten zugänglich ist.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Durchführung des Verfahrens</titel>
+      <text>
+        <absatz zahl="(1)">Das europäische Verfahren für geringfügige Forderungen wird schriftlich durchgeführt.</absatz>
+        <absatz zahl="(1a)">
+          <satz zahl="1">Das Gericht hält eine mündliche Verhandlung nur dann ab, wenn es der Auffassung ist, dass es auf der Grundlage der schriftlichen Beweismittel kein Urteil fällen kann, oder wenn eine der Parteien einen entsprechenden Antrag stellt.</satz>
+          <satz zahl="2">Das Gericht kann einen solchen Antrag ablehnen, wenn es der Auffassung ist, dass in Anbetracht der Umstände des Falles ein faires Verfahren auch ohne mündliche Verhandlung sichergestellt werden kann.</satz>
+          <satz zahl="3">Die Ablehnung ist schriftlich zu begründen.</satz>
+          <satz zahl="4">Gegen die Abweisung des Antrags ist ohne Anfechtung des Urteils selbst kein gesondertes Rechtsmittel zulässig.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Nach Eingang des ordnungsgemäß ausgefüllten Klageformblatts füllt das Gericht Teil I des in Anhang III vorgegebenen Standardantwortformblatts C aus.</satz>
+          <satz zahl="2">Es stellt dem Beklagten gemäß Artikel <verweis norm="Art. 13">13</verweis> eine Kopie des Klageformblatts und gegebenenfalls der Beweisunterlagen zusammen mit dem entsprechend ausgefüllte n Antwortformblatt zu.</satz>
+          <satz zahl="3">Diese Unterlagen sind innerhalb von 14 Tagen nach Eingang des ordnungsgemäß ausgefüllten Klageformblatts abzusenden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Beklagte hat innerhalb von 30 Tagen nach Zustellung des Klageformblattsund des Antwortformblatts zu antworten, indem er Teil II des Formblatts C ausfüllt und es gegebenenfalls mit als Beweismittel geeigneten Unterlagen an das Gericht zurücksendet oder indem er auf andere geeignete Weise ohne Verwendung des Antwortformblatts antwortet.</absatz>
+        <absatz zahl="(4)">Innerhalb von 14 Tagen nach Eingang der Antwort des Beklagten ist eine Kopie der Antwort gegebenenfalls zusammen mit etwaigen als Beweismittel geeigneten Unterlagen an den Kläger abzusenden.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Macht der Beklagte in seiner Antwort geltend, dass der Wert einer nicht lediglich auf eine Geldzahlung gerichteten Klage die in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 festgesetzten Wertgrenze übersteigt, so entscheidet das Gericht innerhalb von 30 Tagen nach Absendung der Antwort an den Kläger, ob die Forderung in den Anwendungsbereich dieser Verordnung fällt.</satz>
+          <satz zahl="2">Gegen diese Entscheidung ist ein gesondertes Rechtsmittel nicht zulässig.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Etwaige Widerklagen, die mittels Formblatt A zu erheben sind, sowie etwaige Beweisunterlagen werden dem Kläger gemäß Artikel <verweis norm="Art. 13">13</verweis> zugestellt.</satz>
+          <satz zahl="2">Die Unterlagen sind innerhalb von 14 Tagen nach deren Eingang bei Gericht abzusenden.</satz>
+          <satz zahl="3">Der Kläger hat auf eine etwaige Widerklage innerhalb von 30 Tagen nach Zustellung zu antworten.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Überschreitet die Widerklage die in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 festgesetzte Wertgrenze, so werden die Klage und die Widerklage nicht nach dem europäischen Verfahren für geringfügige Forderungen, sondern nach Maßgabe des Verfahrensrechts des Mitgliedstaats, in dem das Verfahren durchgeführt wird, behandelt.</satz>
+          <satz zahl="2">Artikel <verweis norm="Art. 2">2</verweis> und Artikel <verweis norm="Art. 4">4</verweis> sowie die Absätze 3, 4 und 5 des vorliegenden Artikels gelten entsprechend für Widerklagen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Sprachen</titel>
+      <text>
+        <absatz zahl="(1)">Das Klageformblatt, die Antwort, etwaige Widerklagen, die etwaige Antwort auf eine Widerklage und eine etwaige Beschreibung etwaiger Beweisunterlagen sind in der Sprache oder einer der Sprachen des Gerichts vorzulegen.</absatz>
+        <absatz zahl="(2)">Werden dem Gericht weitere Unterlagen nicht in der Verfahrenssprache vorgelegt, so kann das Gericht eine Übersetzung der betreffenden Unterlagen nur dann anfordern, wenn die Übersetzung für den Erlass des Urteils erforderlich erscheint.</absatz>
+        <absatz zahl="(3)">Hat eine Partei die Annahme eines Schriftstücks abgelehnt, weil es nicht in
+          <litera buchstabe="a)">der Amtssprache des Empfangsmitgliedstaats oder — wenn es in diesem Mitgliedstaat mehrere Amtssprachen gibt — der Amtssprache oder einer der Amtssprachen des Ortes, an dem die Zustellung erfolgen soll oder an den das Schriftstück gesandt werden soll, oder</litera>
+          <litera buchstabe="b)">einer Sprache, die der Empfänger versteht,</litera>
+abgefasst ist, so setzt das Gericht die andere Partei davon in Kenntnis, damit diese eine Übersetzung des Schriftstücks vorlegt.
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Abschluss des Verfahrens</titel>
+      <text>
+        <absatz zahl="(1)">Innerhalb von 30 Tagen, nachdem die Antworten des Beklagten oder des Klägers unter Einhaltung der Frist des Artikels <verweis norm="Art. 5">5</verweis> Absatz 3 oder Absatz 6 eingegangen sind, erlässt das Gericht ein Urteil oder verfährt wie folgt:
+          <litera buchstabe="a)">Es fordert die Parteien innerhalb einer bestimmten Frist, die 30 Tage nicht überschreiten darf, zu weiteren die Klage betreffenden Angaben auf,</litera>
+          <litera buchstabe="b)">es führt eine Beweisaufnahme nach Artikel <verweis norm="Art. 9">9</verweis> durch,</litera>
+          <litera buchstabe="c)">es lädt die Parteien zu einer mündlichen Verhandlung vor, die innerhalb von 30 Tagen nach der Vorladung stattzufinden hat.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Gericht erlässt sein Urteil entweder innerhalb von 30 Tagen nach einer etwaigen mündlichen Verhandlung oder nach Vorliegen sämtlicher Entscheidungsgrundlagen.</satz>
+          <satz zahl="2">Das Urteil wird den Parteien gemäß Artikel <verweis norm="Art. 13">13</verweis> zugestellt.</satz>
+        </absatz>
+        <absatz zahl="(3)">Ist bei dem Gericht innerhalb der in Artikel <verweis norm="Art. 5">5</verweis> Absatz 3 oder Absatz 6 gesetzten Frist keine Antwort der betreffenden Partei eingegangen, so erlässt das Gericht zu der Klage oder der Widerklage ein Urteil.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Mündliche Verhandlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Wird gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1a eine mündliche Verhandlung für erforderlich gehalten, so werden hierfür dem Gericht zur Verfügung stehende geeignete Mittel der Fernkommunikationstechnologie wie etwa die Video- oder Telekonferenz genutzt, es sei denn, deren Verwendung ist in Anbetracht der besonderen Umstände des Falles für den fairen Ablauf des Verfahrens nicht angemessen.</unterabsatz>
+          <unterabsatz zahl="[2]">Hat die anzuhörende Person ihren Wohnsitz oder ihren gewöhnlichen Aufenthalt in einem anderen Mitgliedstaat als dem Mitgliedstaat des angerufenen Gerichts, so wird die Teilnahme dieser Person an einer mündlichen Verhandlung per Videokonferenz, per Telekonferenz oder mithilfe anderer geeigneter Mittel der Fernkommunikationstechnologie in Anwendung der in der Verordnung (EG) Nr. 1206/2001 des Rates vorgesehenen Verfahren veranlasst.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Eine Partei, die geladen wurde, bei einer mündlichen Verhandlung persönlich anwesend zu sein, kann, sofern derartige Mittel dem Gericht zur Verfügung stehen, die Nutzung von Mitteln der Fernkommunikationstechnologie mit der Begründung beantragen, dass die für ihre persönliche Anwesenheit erforderlichen Vorkehrungen, insbesondere in Anbetracht der ihr dadurch möglicherweise entstehenden Kosten, in keinem angemessenen Verhältnis zu der Klage stehen würden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eine Partei, die geladen wurde, unter Verwendung eines Mittels der Fernkommunikationstechnologie an einer mündlichen Verhandlung teilzunehmen, kann ihre persönliche Anwesenheit bei der Verhandlung beantragen.</satz>
+          <satz zahl="2">Mit Klageformblatt A und Antwortformblatt C, die nach dem Verfahren gemäß Artikel <verweis norm="Art. 27">27</verweis> Absatz 2 erstellt werden, werden die Parteien darüber unterrichtet, dass die Rückerstattung der Kosten, die einer Partei aufgrund der von ihr selbst beantragten persönlichen Anwesenheit bei der mündlichen Verhandlung entstehen, den Bedingungen des Artikels <verweis norm="Art. 16">16</verweis> unterliegt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Gegen die Entscheidung des Gerichts über einen Antrag gemäß den Absätzen 2 und 3 ist ohne Anfechtung des Urteils selbst kein gesondertes Rechtsmittel zulässig.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Beweisaufnahme</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Gericht bestimmt die Beweismittel und den Umfang der Beweisaufnahme, die im Rahmen der für die Zulässigkeit von Beweisen geltenden Bestimmungen für sein Urteil erforderlich sind.</satz>
+          <satz zahl="2">Es wählt die einfachste und am wenigsten aufwendige Art der Beweisaufnahme.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Gericht kann die Beweisaufnahme mittels schriftlicher Aussagen von Zeugen oder Sachverständigen oder schriftlicher Parteivernehmung zulassen.</absatz>
+        <absatz zahl="(3)">Ist eine Person im Rahmen der Beweisaufnahme anzuhören, so findet die Anhörung nach Maßgabe des Artikels <verweis norm="Art. 8">8</verweis> statt.</absatz>
+        <absatz zahl="(4)">Das Gericht darf Sachverständigenbeweise oder mündliche Aussagen nur dann zulassen, wenn es nicht möglich ist, aufgrund anderer Beweismittel ein Urteil zu fällen.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Vertretung der Parteien</titel>
+      <text>Die Vertretung durch einen Rechtsanwalt oder einen sonstigen Rechtsbeistand ist nicht verpflichtend.</text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Hilfestellung für die Parteien</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten gewährleisten, dass es den Parteien möglich ist, sowohl praktische Hilfestellung beim Ausfüllen der Formblätter als auch allgemeine Informationen über den Anwendungsbereich des europäischen Verfahrens für geringfügige Forderungen sowie allgemeine Informationen darüber zu erhalten, welche Gerichte in dem betreffenden Mitgliedstaat dafür zuständig sind, ein Urteil in dem europäischen Verfahren für geringfügige Forderungen zu erlassen.</satz>
+          <satz zahl="2">Diese Hilfestellung wird unentgeltlich gewährt.</satz>
+          <satz zahl="3">Dieser Absatz verpflichtet die Mitgliedstaaten nicht zur Gewährung von Prozesskostenhilfe oder rechtlicher Beratung in Form einer rechtlichen Prüfung im Einzelfall.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten gewährleisten, dass Angaben zu den Behörden oder Organisationen, die im Sinne des Absatzes 1 Hilfestellung geben können, bei allen Gerichten, bei denen das europäische Verfahren für geringfügige Forderungen eingeleitet werden kann, zur Verfügung stehen und über die einschlägigen nationalen Internetseiten zugänglich sind.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Aufgaben des Gerichts</titel>
+      <text>
+        <absatz zahl="(1)">Das Gericht verpflichtet die Parteien nicht zu einer rechtlichen Würdigung der Klage.</absatz>
+        <absatz zahl="(2)">Das Gericht unterrichtet die Parteien erforderlichenfalls über Verfahrensfragen.</absatz>
+        <absatz zahl="(3)">Soweit angemessen, bemüht sich das Gericht um eine gütliche Einigung der Parteien.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Zustellung von Schriftstücken und sonstiger Schriftverkehr</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die in Artikel <verweis norm="Art. 5">5</verweis> Absätze 2 und 6 genannten Schriftstücke und gemäß Artikel <verweis norm="Art. 7">7</verweis> ergangene Urteile werden wie folgt zugestellt:
+            <litera buchstabe="a)">durch Postdienste,</litera>
+            <litera buchstabe="b)">durch elektronische Zustellung nach den Artikeln <verweis norm="Art. 19">19</verweis> und <verweis norm="Art. 19a">19a</verweis> der Verordnung (EU) 2020/1784 des Europäischen Parlaments und des Rates oder</litera>
+            <litera buchstabe="c)">über den gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 der Verordnung (EU) 2023/2844 eingerichteten europäischen elektronischen Zugangspunkt, sofern der Empfänger in die Verwendung dieser Mittel für die Zustellung von Schriftstücken im Rahmen des jeweiligen europäischen Verfahrens für geringfügige Forderungen vorher ausdrücklich eingewilligt hat.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Zustellung wird durch eine Empfangsbestätigung, aus der das Datum des Empfangs hervorgeht, nachgewiesen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die gesamte nicht in Absatz 1 genannte Kommunikation zwischen dem Gericht und den Parteien oder anderen an dem Verfahren beteiligten Personen erfolgt entweder
+          <litera buchstabe="a)">durch elektronische Übermittlung mit Empfangsbestätigung, wenn die Mittel hierfür technisch verfügbar und nach den Verfahrensvorschriften des Mitgliedstaats, in dem das jeweilige europäische Verfahren für geringfügige Forderungen durchgeführt wird, zulässig sind, sofern die betreffende Partei oder Person in eine solche Form der Übermittlung zuvor eingewilligt hat oder sie nach den Verfahrensvorschriften des Mitgliedstaats, in dem betreffende Partei oder Person ihren Wohnsitz oder gewöhnlichen Aufenthalt hat, rechtlich dazu verpflichtet ist, eine solche Form der Übermittlung zu akzeptieren, oder</litera>
+          <litera buchstabe="b)">durch die elektronischen Kommunikationsmittel nach Artikel <verweis norm="Art. 4">4</verweis> der Verordnung (EU) 2023/2844.</litera>
+        </absatz>
+        <absatz zahl="(3)">Neben anderen Mitteln, die nach den Verfahrensvorschriften der Mitgliedstaaten zur Verfügung stehen und mit denen die nach den Absätzen 1 und 2 erforderliche vorherige Zustimmung zur Verwendung der elektronischen Übermittlung zum Ausdruck gebracht wird, kann diese Zustimmung auch mittels Klageformblatt A und Antwortformblatt C bekundet werden.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Ist eine Zustellung gemäß Absatz 1 nicht möglich, so kann die Zustellung auf eine der Arten bewirkt werden, die in den Artikeln <verweis norm="Art. 13">13</verweis> und <verweis norm="Art. 14">14</verweis> der Verordnung (EG) Nr. 1896/2006 festgelegt sind.</unterabsatz>
+          <unterabsatz zahl="[2]">Ist eine Übermittlung des Schriftverkehrs nach Maßgabe des Absatzes 2 nicht möglich oder in Anbetracht der besonderen Umstände des Falles nicht angezeigt, so kann jede sonstige Art der Übermittlung genutzt werden, die nach dem Recht des Mitgliedstaats, in dem das europäische Verfahren für geringfügige Forderungen durchgeführt wird, zulässig ist.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Fristen</titel>
+      <text>
+        <absatz zahl="(1)">Setzt das Gericht eine Frist fest, so ist die betroffene Partei über die Folgen der Nichteinhaltung dieser Frist zu informieren.</absatz>
+        <absatz zahl="(2)">Das Gericht kann die Fristen nach Artikel <verweis norm="Art. 4">4</verweis> Absatz 4, Artikel <verweis norm="Art. 5">5</verweis> Absätze 3 und 6 und Artikel <verweis norm="Art. 7">7</verweis> Absatz 1 ausnahmsweise verlängern, wenn dies notwendig ist, um die Rechte der Parteien zu wahren.</absatz>
+        <absatz zahl="(3)">Kann das Gericht die Fristen nach Artikel <verweis norm="Art. 5">5</verweis> Absätze 2 bis 6 sowie Artikel <verweis norm="Art. 7">7</verweis> ausnahmsweise nicht einhalten, veranlasst es so bald wie möglich die nach diesen Vorschriften erforderlichen Verfahrensschritte.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Vollstreckbarkeit des Urteils</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Urteil ist ungeachtet eines möglichen Rechtsmittelsvollstreckbar.</satz>
+          <satz zahl="2">Es darf keine Sicherheitsleistung verlangt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Artikel <verweis norm="Art. 23">23</verweis> ist auch anzuwenden, wenn das Urteil in dem Mitgliedstaat zu vollstrecken ist, in dem es ergangen ist.</absatz>
+      </text>
+    </norm>
+    <norm id="15a">
+      <bezeichnung>Artikel 15a</bezeichnung>
+      <titel>Gerichtsgebühren und Zahlungsmethoden</titel>
+      <text>
+        <absatz zahl="(1)">Die in einem Mitgliedstaat für das europäische Verfahren für geringfügige Forderungen erhobenen Gerichtsgebühren dürfen nicht unverhältnismäßig hoch sein und die Gerichtsgebühren, die in dem betreffenden Mitgliedstaat für nationale vereinfachte Verfahren erhoben werden, nicht überschreiten.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten stellen sicher, dass die Parteien die Gerichtsgebühren nach Artikel <verweis norm="Art. 9">9</verweis> der Verordnung (EU) 2023/2844 mittels Fernzahlungsmöglichkeiten elektronisch begleichen können, mit deren Hilfe sie die Zahlung auch aus einem anderen als dem Mitgliedstaat vornehmen können, in dem das Gericht seinen Sitz hat.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Kosten</titel>
+      <text>
+        <satz zahl="1">Die unterlegene Partei trägt die Kosten des Verfahrens.</satz>
+        <satz zahl="2">Das Gericht spricht der obsiegenden Partei jedoch keine Erstattung für Kosten zu, soweit sie nicht notwendig waren oder in keinem Verhältnis zu der Klage stehen.</satz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Rechtsmittel</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten teilen der Kommission mit, ob ihr Verfahrensrecht ein Rechtsmittel gegen ein im europäischen Verfahren für geringfügige Forderungen ergangenes Urteil zulässt und innerhalb welcher Frist das Rechtsmittel einzulegen ist.</satz>
+          <satz zahl="2">Diese Mitteilung wird von der Kommission bekannt gemacht.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Artikel <verweis norm="Art. 15a">15a</verweis> und <verweis norm="Art. 16">16</verweis> gelten auch für das Rechtsmittelverfahren.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Überprüfung des Urteils in Ausnahmefällen</titel>
+      <text>
+        <absatz zahl="(1)">Der Beklagte, der sich auf das Verfahren nicht eingelassen hat, ist berechtigt, beim zuständigen Gericht des Mitgliedstaats, in dem das Urteil im europäischen Verfahren für geringfügige Forderungen ergangen ist, eine Überprüfung des Urteils zu beantragen, wenn
+          <litera buchstabe="a)">ihm das Klageformblatt oder im Falle einer mündlichen Verhandlung die Ladung zu dieser Verhandlung nicht so rechtzeitig und in einer Weise zugestellt worden ist, dass er Vorkehrungen für seine Verteidigung hätte treffen können, oder</litera>
+          <litera buchstabe="b)">er aufgrund höherer Gewalt oder aufgrund außergewöhnlicher Umstände ohne eigenes Verschulden daran gehindert war, das Bestehen der Forderung zu bestreiten,</litera>
+es sei denn, der Beklagte hat gegen das Urteil kein Rechtsmittel eingelegt, obwohl er die Möglichkeit dazu hatte.
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Frist für den Antrag auf Überprüfung des Urteils beträgt 30 Tage.</satz>
+          <satz zahl="2">Sie beginnt mit dem Tag, an dem der Beklagte vom Inhalt des Urteils tatsächlich Kenntnis genommen hat und in der Lage war, entsprechend tätig zu werden, spätestens aber mit dem Tag der ersten Vollstreckungsmaßnahme, die zur Folge hatte, dass die Vermögensgegenstände des Beklagten ganz oder teilweise seiner Verfügung entzogen wurden.</satz>
+          <satz zahl="3">Eine Verlängerung dieser Frist ist ausgeschlossen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Weist das Gericht den Antrag auf Überprüfung nach Absatz 1 mit der Begründung zurück, dass keine der Voraussetzungen für eine Überprüfung nach jenem Absatz erfüllt ist, bleibt das Urteil in Kraft.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Entscheidet das Gericht, dass eine Überprüfung aus einem der in Absatz 1 genannten Gründe gerechtfertigt ist, so ist das im europäischen Verfahren für geringfügige Forderungen ergangene Urteil nichtig.</satz>
+            <satz zahl="2">Der Kläger verliert jedoch nicht die Vorteile, die sich aus einer Unterbrechung der Verjährungs- oder Ausschlussfristen ergeben, sofern eine derartige Unterbrechung nach nationalem Recht gilt.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Anwendbares Verfahrensrecht</titel>
+      <text>Sofern diese Verordnung nichts anderes bestimmt, gilt für das europäische Verfahren für geringfügige Forderungen das Verfahrensrecht des Mitgliedstaats, in dem das Verfahren durchgeführt wird.</text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Anerkennung und Vollstreckung in einem Anderen Mitgliedstaat</titel>
+    </gliederung>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Anerkennung und Vollstreckung</titel>
+      <text>
+        <absatz zahl="(1)">Ein im europäischen Verfahren für geringfügige Forderungen ergangenes Urteil wird in einem anderen Mitgliedstaat anerkannt und vollstreckt, ohne dass es einer Vollstreckbarerklärung bedarf und ohne dass die Anerkennung angefochten werden kann.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Auf Antrag einer Partei fertigt das Gericht ohne zusätzliche Kosten unter Verwendung des in Anhang IV vorgegebenen Formblatts D eine Bestätigung zu einem im europäischen Verfahren für geringfügige Forderungen ergangenen Urteil aus.</satz>
+          <satz zahl="2">Auf Antrag stellt das Gericht dieser Partei die Bestätigung in jeder anderen Amtssprache der Organe der Union zur Verfügung, unter Verwendung des über das Europäische Justizportal in allen Amtssprachen der Organe der Union zur Verfügung stehenden dynamischen Standardformblatts.</satz>
+          <satz zahl="3">Diese Verordnung verpflichtet das Gericht nicht dazu, eine Übersetzung und/oder Transliteration des in die Freitextfelder der Bestätigung eingetragenen Texts zur Verfügung zu stellen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Vollstreckungsverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Unbeschadet der Bestimmungen dieses Kapitels gilt für das Vollstreckungsverfahren das Recht des Vollstreckungsmitgliedstaats.</satz>
+          <satz zahl="2">Jedes im europäischen Verfahren für geringfügige Forderungen ergangene Urteil wird unter den gleichen Bedingungen vollstreckt wie ein im Vollstreckungsmitgliedstaat ergangenes Urteil.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Partei, die die Vollstreckung beantragt, muss Folgendes vorlegen:
+          <litera buchstabe="a)">eine Ausfertigung des Urteils, die die Voraussetzungen für den Nachweis seiner Echtheit erfüllt; und</litera>
+          <litera buchstabe="b)">die Bestätigung im Sinne des Artikels <verweis norm="Art. 20">20</verweis> Absatz 2 sowie, falls erforderlich, ihre Übersetzung in die Amtssprache des Vollstreckungsmitgliedstaats oder — falls es in diesem Mitgliedstaat mehrere Amtssprachen gibt — nach Maßgabe der Rechtsvorschriften dieses Mitgliedstaats in die Verfahrenssprache oder eine der Verfahrenssprachen des Ortes, an dem die Vollstreckung betrieben wird, oder in eine sonstige Sprache, die der Vollstreckungsmitgliedstaat zulässt.</litera>
+        </absatz>
+        <absatz zahl="(3)">Für die Vollstreckung eines Urteils, das in dem europäischen Verfahren für geringfügige Forderungen in einem anderen Mitgliedstaat erlassen worden ist, darf von der Partei, die die Vollstreckung beantragt, nicht verlangt werden, dass sie im Vollstreckungsstaat über
+          <litera buchstabe="a)">einen bevollmächtigten Vertreter oder</litera>
+          <litera buchstabe="b)">eine Postanschrift</litera>
+außer bei den Vollstreckungsagenten verfügt.
+        </absatz>
+        <absatz zahl="(4)">Von einer Partei, die in einem Mitgliedstaat die Vollstreckung eines im europäischen Verfahren für geringfügige Forderungen in einem anderen Mitgliedstaat ergangenen Urteils beantragt, darf weder wegen ihrer Eigenschaft als Ausländer noch wegen Fehlens eines inländischen Wohnsitzes oder Aufenthaltsorts im Vollstreckungsmitgliedstaat eine Sicherheitsleistung oder Hinterlegung, unter welcher Bezeichnung auch immer, verlangt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="21a">
+      <bezeichnung>Artikel 21a</bezeichnung>
+      <titel>Sprache der Bestätigung</titel>
+      <text>
+        <absatz zahl="(1)">Jeder Mitgliedstaat kann angeben, welche Amtssprache oder Amtssprachen der Organe der Union er neben seiner oder seinen eigenen für die Bestätigung nach Artikel <verweis norm="Art. 20">20</verweis> Absatz 2 zulässt.</absatz>
+        <absatz zahl="(2)">Jede Übersetzung von Informationen über den Inhalt eines Urteils, die in einer Bestätigung nach Artikel <verweis norm="Art. 20">20</verweis> Absatz 2 erteilt werden, ist von einer Person vorzunehmen, die zur Anfertigung von Übersetzungen in einem der Mitgliedstaaten befugt ist.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Ablehnung der Vollstreckung</titel>
+      <text>
+        <absatz zahl="(1)">Auf Antrag der Person, gegen die die Vollstreckung gerichtet ist, wird die Vollstreckung vom zuständigen Gericht im Vollstreckungsmitgliedstaat abgelehnt, wenn das im europäischen Verfahren für geringfügige Forderungen ergangene Urteil mit einem früheren in einem Mitgliedstaat oder einem Drittland ergangenen Urteil unvereinbar ist, sofern
+          <litera buchstabe="a)">das frühere Urteil zwischen denselben Parteien wegen desselben Streitgegenstandes ergangen ist,</litera>
+          <litera buchstabe="b)">das frühere Urteil im Vollstreckungsmitgliedstaat ergangen ist oder die Voraussetzungen für die Anerkennung im Vollstreckungsmitgliedstaat erfüllt und</litera>
+          <litera buchstabe="c)">die Unvereinbarkeit im gerichtlichen Verfahren des Mitgliedstaats, in dem das Urteil im europäischen Verfahren für geringfügige Forderungen ergangen ist, nicht geltend gemacht wurde und nicht geltend gemacht werden konnte.</litera>
+        </absatz>
+        <absatz zahl="(2)">Keinesfalls darf ein im europäischen Verfahren für geringfügige Forderungen ergangenes Urteil im Vollstreckungsmitgliedstaat in der Sache selbst nachgeprüft werden.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Aussetzung oder Beschränkung der Vollstreckung</titel>
+      <text>Hat eine Partei ein im europäischen Verfahren für geringfügige Forderungen ergangenes Urteil angefochten oder ist eine solche Anfechtung noch möglich oder hat eine Partei eine Überprüfung nach Artikel <verweis norm="Art. 18">18</verweis> beantragt, so kann das zuständige Gericht oder die zuständige Behörde im Vollstreckungsmitgliedstaat auf Antrag der Partei, gegen die sich die Vollstreckung richtet,
+        <litera buchstabe="a)">das Vollstreckungsverfahren auf Sicherungsmaßnahmen beschränken</litera>
+        <litera buchstabe="b)">die Vollstreckung von der Leistung einer von dem Gericht zu bestimmenden Sicherheit abhängig machen oder</litera>
+        <litera buchstabe="c)">unter außergewöhnlichen Umständen das Vollstreckungsverfahren aussetzen.</litera>
+      </text>
+    </norm>
+    <norm id="23a">
+      <bezeichnung>Artikel 23a</bezeichnung>
+      <titel>Gerichtliche Vergleiche</titel>
+      <text>
+        <unterabsatz zahl="[1]">Ein im Laufe des europäischen Verfahrens für geringfügige Forderungen von einem Gericht gebilligter oder vor einem Gericht geschlossener gerichtlicher Vergleich, der in dem Mitgliedstaat, in dem das Verfahren durchgeführt wurde, vollstreckbar ist, wird in einem anderen Mitgliedstaat unter denselben Bedingungen anerkannt und vollstreckt wie ein im europäischen Verfahren für geringfügige Forderungen ergangenes Urteil.</unterabsatz>
+        <unterabsatz zahl="[2]">Die Bestimmungen des Kapitels III gelten entsprechend für gerichtliche Vergleiche.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Information</titel>
+      <text>Die Mitgliedstaaten arbeiten insbesondere im Rahmen des gemäß der Entscheidung 2001/470/EG eingerichteten Europäischen Justiziellen Netzes für Zivil- und Handelssachen zusammen, um die Öffentlichkeit und die Fachwelt über das europäische Verfahren für geringfügige Forderungen, einschließlich der Kosten, zu informieren.</text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Von den Mitgliedstaaten bereitzustellende Informationen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten teilen der Kommission bis zum 13. Januar 2017 Folgendes mit:
+            <litera buchstabe="a)">die Gerichte, die für den Erlass von Urteilen im europäischen Verfahren für geringfügige Forderungen zuständig sind;</litera>
+            <litera buchstabe="b)">die Kommunikationsmittel, die für die Zwecke des europäischen Verfahrens für geringfügige Forderungen zulässig sind und den Gerichten nach Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 zur Verfügung stehen;</litera>
+            <litera buchstabe="c)">die Behörden oder Organisationen, die für die Erteilung praktischer Hilfe nach Artikel <verweis norm="Art. 11">11</verweis> zuständig sind;</litera>
+            <litera buchstabe="d)">die elektronischen Zustellungs- und Kommunikationsmittel, die technisch verfügbar und nach ihren Verfahrensvorschriften gemäß Artikel <verweis norm="Art. 13">13</verweis> Absätze 1, 2 und 3 zulässig sind und die nach Artikel <verweis norm="Art. 13">13</verweis> Absätze 1 und 2 erforderlichen Mittel, die für die vorherige Zustimmung zur Verwendung der elektronischen Übermittlung im Rahmen ihres nationalen Rechts zur Verfügung stehen;</litera>
+            <litera buchstabe="e)">die Personen oder Berufsgruppen, die gegebenenfalls rechtlich verpflichtet sind, die Zustellung von Schriftstücken durch elektronische Übermittlung oder andere Arten des elektronischen Schriftverkehrs gemäß Artikel <verweis norm="Art. 13">13</verweis> Absätze 1 und 2 zu akzeptieren;</litera>
+            <litera buchstabe="f)">die Gerichtsgebühren, die für das europäische Verfahren für geringfügige Forderungen erhoben werden oder wie sie berechnet werden und welche Zahlungsweise gemäß Artikel <verweis norm="Art. 15a">15a</verweis> anerkannt wird;</litera>
+            <litera buchstabe="g)">jegliche Rechtsmittel, die im Sinne des Artikels <verweis norm="Art. 17">17</verweis> nach ihrem Verfahrensrecht eingelegt werden können, innerhalb welchen Zeitraums diese Rechtsmittel einzulegen sind und die für diese Rechtsmittel zuständigen Gerichte;</litera>
+            <litera buchstabe="h)">die Verfahren für die Beantragung einer Überprüfung gemäß Artikel <verweis norm="Art. 18">18</verweis> und die Gerichte, die für eine derartige Überprüfung zuständig sind;</litera>
+            <litera buchstabe="i)">die Sprachen, die sie nach Artikel <verweis norm="Art. 21a">21a</verweis> Absatz 1 zulassen und</litera>
+            <litera buchstabe="j)">die Behörden, die für die Vollstreckung und die Behörden, die für die Zwecke der Anwendung des Artikels <verweis norm="Art. 23">23</verweis> zuständig sind.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten unterrichten die Kommission über alle späteren Änderungen dieser Angaben.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission macht die nach Absatz 1 mitgeteilten Angaben auf geeignete Weise, beispielsweise über das Europäische Justizportal, öffentlich zugänglich.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Änderung der Anhänge</titel>
+      <text>Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 27">27</verweis> in Bezug auf die Änderung der Anhänge I bis IV delegierte Rechtsakte zu erlassen.</text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel festgelegten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 26">26</verweis> wird der Kommission auf unbestimmte Zeit ab dem 13. Januar 2016 übertragen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 26">26</verweis> kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="3">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem im Beschluss über den Widerruf angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="4">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 26">26</verweis> erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von zwei Monaten nach Übermittlung dieses Rechtsakts an das Europäische Parlament und den Rat Einwände erhoben haben oder wenn vor Ablauf dieser Frist das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Überprüfung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Kommission legt dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss bis zum 15. Juli 2022 einen Bericht über die Anwendung dieser Verordnung vor, der auch eine Bewertung dahingehend enthält, ob
+            <litera buchstabe="a)">eine weitere Anhebung der in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 genannten Wertgrenze angemessen ist, um das Ziel dieser Verordnung zu erreichen, nämlich Bürgern und kleinen und mittleren Unternehmen den Zugang zur Justiz bei grenzüberschreitenden Rechtssachen zu erleichtern, und</litera>
+            <litera buchstabe="b)">eine Ausweitung des Anwendungsbereichs des europäischen Verfahrens für geringfügige Forderungen, insbesondere über Gehaltsansprüche, angemessen ist, um Arbeitnehmern den Zugang zur Justiz bei grenzüberschreitenden arbeitsrechtlichen Streitigkeiten mit ihrem Arbeitgeber zu erleichtern, wobei die gesamten Auswirkungen einer solchen Ausweitung zu berücksichtigten sind.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Dem Bericht werden gegebenenfalls Gesetzgebungsvorschläge beigefügt.</unterabsatz>
+          <unterabsatz zahl="[3]">Zu diesem Zweck übermitteln die Mitgliedstaaten der Kommission bis zum 15. Juli 2021 Angaben über die Anzahl der nach dem europäischen Verfahren für geringfügige Forderungen gestellten Anträge sowie über die Anzahl der Anträge auf Vollstreckung von in diesen Verfahren ergangenen Urteilen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Bis zum 15. Juli 2019 legt die Kommission dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht über die Verbreitung der Information über das europäische Verfahren für geringfügige Forderungen in den Mitgliedstaaten vor und kann Empfehlungen in Bezug auf die Verbesserung der Bekanntheit des Verfahrens erarbeiten.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>
+        <satz zahl="1">Diese Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</satz>
+        <satz zahl="2">Sie gilt ab dem 1. Januar 2009, mit Ausnahme des Artikels <verweis norm="Art. 25">25</verweis>, der ab dem 1. Januar 2008 gilt.</satz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

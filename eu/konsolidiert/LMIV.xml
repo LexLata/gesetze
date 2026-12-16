@@ -1,0 +1,925 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission</langtitel>
+    <kurztitel>LMIV</kurztitel>
+    <fundstelle>ABl. L 304 vom 22.11.2011, S. 18</fundstelle>
+    <ausfertigung>2011-10-25</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2025-04-01"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02011R1169-20250401"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:49:53Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Allgemeine Vorschriften</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand und Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung bildet die Grundlage für die Gewährleistung eines hohen Verbraucherschutzniveaus in Bezug auf Informationen über Lebensmittel unter Berücksichtigung der unterschiedlichen Erwartungen der Verbraucher und ihrer unterschiedlichen Informationsbedürfnisse bei gleichzeitiger Gewährleistung des reibungslosen Funktionierens des Binnenmarkts.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Diese Verordnung legt allgemeine Grundsätze, Anforderungen und Zuständigkeiten für die Information über Lebensmittel und insbesondere für die Kennzeichnung von Lebensmitteln fest.</satz>
+          <satz zahl="2">Unter Berücksichtigung der Notwendigkeit einer hinreichenden Flexibilität, damit künftigen Entwicklungen und neuen Informationserfordernissen Rechnung getragen werden kann, legt sie die Mittel zur Wahrung des Rechts der Verbraucher auf Information und die Verfahren für die Bereitstellung von Informationen über Lebensmittel fest.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Diese Verordnung gilt für Lebensmittelunternehmer auf allen Stufen der Lebensmittelkette, sofern deren Tätigkeiten die Bereitstellung von Information über Lebensmittel an die Verbraucher betreffen.</satz>
+            <satz zahl="2">Sie gilt für alle Lebensmittel, die für den Endverbraucher bestimmt sind, einschließlich Lebensmitteln, die von Anbietern von Gemeinschaftsverpflegung abgegeben werden, sowie für Lebensmittel, die für die Lieferung an Anbieter von Gemeinschaftsverpflegung bestimmt sind.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Diese Verordnung gilt für durch Verkehrsunternehmen erbrachte Verpflegungsdienstleistungen, wenn der Abfahrtsort innerhalb der Hoheitsgebiete der Mitgliedstaaten liegt, für die die Verträge gelten.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Diese Verordnung gilt unbeschadet der in speziellen Rechtsvorschriften der Union für bestimmte Lebensmittel enthaltenen Kennzeichnungsvorschriften.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke dieser Verordnung gelten folgende Begriffsbestimmungen:
+          <litera buchstabe="a)">die Begriffsbestimmungen für „Lebensmittel“, „Lebensmittelrecht“, „Lebensmittelunternehmen“, „Lebensmittelunternehmer“, „Einzelhandel“, „Inverkehrbringen“ und „Endverbraucher“ in Artikel <verweis norm="Art. 2">2</verweis> und Artikel <verweis norm="Art. 3">3</verweis> Absätze 1, 2, 3, 7, 8 und 18 der Verordnung (EG) Nr. 178/2002;</litera>
+          <litera buchstabe="b)">die Begriffsbestimmungen für „Verarbeitung“, „unverarbeitete Erzeugnisse“ und „Verarbeitungserzeugnisse“ in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstaben m, n und o der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über Lebensmittelhygiene;</litera>
+          <litera buchstabe="c)">die Begriffsbestimmung für „Lebensmittelenzym“ in Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstabe a der Verordnung (EG) Nr. 1332/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelenzyme;</litera>
+          <litera buchstabe="d)">die Begriffsbestimmungen für „Lebensmittelzusatzstoff“ und „Verarbeitungshilfsstoff“ und „Trägerstoff“ in Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstaben a und b und Anhang I Ziffer 5 der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe;</litera>
+          <litera buchstabe="e)">die Begriffsbestimmung für „Aroma“ in Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstabe a der Verordnung (EG) Nr. 1334/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Aromen und bestimmte Lebensmittelzutaten mit Aromaeigenschaften zur Verwendung in und auf Lebensmitteln;</litera>
+          <litera buchstabe="f)">die Begriffsbestimmungen für „Fleisch“, „Separatorenfleisch“, „Fleischzubereitungen“, „Fischereierzeugnisse“ und „Fleischerzeugnisse“ in Anhang I Nummern 1.1, 1.14, 1.15, 3.1 und 7.1 der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs;</litera>
+          <litera buchstabe="g)">die Begriffsbestimmung für „Werbung“ in Artikel <verweis norm="Art. 2">2</verweis> Buchstabe a der Richtlinie 2006/114/EG des Europäischen Parlaments und des Rates vom 12. Dezember 2006 über irreführende und vergleichende Werbung;</litera>
+          <litera buchstabe="h)">die Begriffsbestimmung für „technisch hergestellte Nanomaterialien“ in Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstabe f der Verordnung (EU) 2015/2283 des Europäischen Parlaments und des Rates.</litera>
+        </absatz>
+        <absatz zahl="(2)">Ferner bezeichnet der Ausdruck
+          <litera buchstabe="a)">„Information über Lebensmittel“ jede Information, die ein Lebensmittel betrifft und dem Endverbraucher durch ein Etikett, sonstiges Begleitmaterial oder in anderer Form, einschließlich über moderne technologische Mittel oder mündlich, zur Verfügung gestellt wird;</litera>
+          <litera buchstabe="b)">„Lebensmittelinformationsrecht“ die Unionsvorschriften auf dem Gebiet der Information über Lebensmittel, insbesondere Kennzeichnungsvorschriften, einschließlich Vorschriften allgemeiner Art, die unter bestimmten Umständen für alle Lebensmittel oder für bestimmte Klassen von Lebensmittel gelten, sowie Vorschriften, die nur für bestimmte Lebensmittel gelten;</litera>
+          <litera buchstabe="c)">„verpflichtende Informationen über Lebensmittel“ diejenigen Angaben, die dem Endverbraucher aufgrund von Unionsvorschriften bereitgestellt werden müssen;</litera>
+          <litera buchstabe="d)">„Anbieter von Gemeinschaftsverpflegung“ Einrichtungen jeder Art (darunter auch Fahrzeuge oder fest installierte oder mobile Stände) wie Restaurants, Kantinen, Schulen, Krankenhäuser oder Catering-Unternehmen, in denen im Rahmen einer gewerblichen Tätigkeit Lebensmittel für den unmittelbaren Verzehr durch den Endverbraucher zubereitet werden;</litera>
+          <litera buchstabe="e)">„vorverpacktes Lebensmittel“ jede Verkaufseinheit, die als solche an den Endverbraucher und an Anbieter von Gemeinschaftsverpflegung abgegeben werden soll und die aus einem Lebensmittel und der Verpackung besteht, in die das Lebensmittel vor dem Feilbieten verpackt worden ist, gleichviel, ob die Verpackung es ganz oder teilweise umschließt, jedoch auf solche Weise, dass der Inhalt nicht verändert werden kann, ohne dass die Verpackung geöffnet werden muss oder eine Veränderung erfährt; Lebensmittel, die auf Wunsch des Verbrauchers am Verkaufsort verpackt oder im Hinblick auf ihren unmittelbaren Verkauf vorverpackt werden, werden von dem Begriff „vorverpacktes Lebensmittel“ nicht erfasst;</litera>
+          <litera buchstabe="f)">„Zutat“ jeden Stoff und jedes Erzeugnis, einschließlich Aromen, Lebensmittelzusatzstoffen und Lebensmittelenzymen, sowie jeden Bestandteil einer zusammengesetzten Zutat, der bei der Herstellung oder Zubereitung eines Lebensmittels verwendet wird und der — gegebenenfalls in veränderter Form — im Enderzeugnis vorhanden bleibt; Rückstände gelten nicht als „Zutaten“;</litera>
+          <litera buchstabe="g)">„Herkunftsort“ den Ort, aus dem ein Lebensmittel laut Angabe kommt und der nicht sein „Ursprungsland“ im Sinne der Artikel <verweis norm="Art. 23">23</verweis> bis <verweis norm="Art. 26">26</verweis> der Verordnung (EWG) Nr. 2913/92 ist; der Name, die Firma oder die Anschrift des Lebensmittelunternehmens auf dem Etikett gilt nicht als Angabe des Ursprungslands oder Herkunftsorts von Lebensmitteln im Sinne dieser Verordnung;</litera>
+          <litera buchstabe="h)">„zusammengesetzte Zutat“ eine Zutat, die selbst aus mehr als einer Zutat besteht;</litera>
+          <litera buchstabe="i)">„Etikett“ alle Aufschriften, Marken- oder Kennzeichen, bildlichen oder anderen Beschreibungen, die auf die Verpackung oder das Behältnis des Lebensmittels geschrieben, gedruckt, geprägt, markiert, graviert oder gestempelt werden bzw. daran angebracht sind;</litera>
+          <litera buchstabe="j)">„Kennzeichnung“ alle Wörter, Angaben, Hersteller- oder Handelsmarken, Abbildungen oder Zeichen, die sich auf ein Lebensmittel beziehen und auf Verpackungen, Schriftstücken, Tafeln, Etiketten, Ringen oder Verschlüssen jeglicher Art angebracht sind und dieses Lebensmittel begleiten oder sich auf dieses Lebensmittel beziehen;</litera>
+          <litera buchstabe="k)">„Sichtfeld“ alle Oberflächen einer Verpackung, die von einem einzigen Blickpunkt aus gelesen werden können;</litera>
+          <litera buchstabe="l)">
+            <satz zahl="1">„Hauptsichtfeld“ das Sichtfeld einer Verpackung, das vom Verbraucher beim Kauf höchstwahrscheinlich auf den ersten Blick wahrgenommen wird und ihm ermöglicht, die Beschaffenheit oder die Art und gegebenenfalls die Handelsmarke eines Produkts sofort zu erkennen.</satz>
+            <satz zahl="2">Hat eine Verpackung mehrere identische Hauptsichtfelder, gilt das vom Lebensmittelunternehmen ausgewählte Sichtfeld als Hauptsichtfeld;</satz>
+          </litera>
+          <litera buchstabe="m)">„Lesbarkeit“ das äußere Erscheinungsbild von Informationen, durch das die Informationen für die Allgemeinheit visuell zugänglich sind und das von verschiedenen Faktoren bestimmt wird, so u. a. der Schriftgröße, dem Buchstabenabstand, dem Zeilenabstand, der Strichstärke der Schrift, der Schriftfarbe, der Schriftart, dem Verhältnis zwischen Buchstabenbreite und -höhe, der Materialoberfläche und dem Kontrast zwischen Schrift und Hintergrund;</litera>
+          <litera buchstabe="n)">„rechtlich vorgeschriebene Bezeichnung“ die Bezeichnung eines Lebensmittels, die durch die für dieses Lebensmittel geltenden Rechtsvorschriften der Union vorgeschrieben ist, oder, wenn es keine derartigen Unionsvorschriften gibt, die Bezeichnung, welche in den Rechts- und Verwaltungsvorschriften des Mitgliedstaats vorgesehen ist, in dem das Lebensmittel an die Endverbraucher oder Anbieter von Gemeinschaftsverpflegung verkauft wird;</litera>
+          <litera buchstabe="o)">„verkehrsübliche Bezeichnung“ eine Bezeichnung, die von den Verbrauchern in dem Mitgliedstaat, in dem das Lebensmittel verkauft wird, als Bezeichnung dieses Lebensmittels akzeptiert wird, ohne dass eine weitere Erläuterung notwendig wäre;</litera>
+          <litera buchstabe="p)">„beschreibende Bezeichnung“ eine Bezeichnung, die das Lebensmittel und erforderlichenfalls seine Verwendung beschreibt und die hinreichend genau ist, um es den Verbrauchern zu ermöglichen, die tatsächliche Art des Lebensmittels zu erkennen und es von Erzeugnissen zu unterscheiden, mit denen es verwechselt werden könnte;</litera>
+          <litera buchstabe="q)">„primäre Zutat“ diejenige Zutat oder diejenigen Zutaten eines Lebensmittels, die über 50 % dieses Lebensmittels ausmachen oder die die Verbraucher üblicherweise mit der Bezeichnung des Lebensmittels assoziieren und für die in den meisten Fällen eine mengenmäßige Angabe vorgeschrieben ist;</litera>
+          <litera buchstabe="r)">„Mindesthaltbarkeitsdatum eines Lebensmittels“ das Datum, bis zu dem dieses Lebensmittel bei richtiger Aufbewahrung seine spezifischen Eigenschaften behält;</litera>
+          <litera buchstabe="s)">„Nährstoff“ Eiweiße, Kohlenhydrate, Fett, Ballaststoffe, Natrium, Vitamine und Mineralstoffe, die in Anhang XIII Teil A Nummer 1 dieser Verordnung aufgeführt sind, sowie Stoffe, die zu einer dieser Klassen gehören oder Bestandteil einer dieser Klassen sind.</litera>
+          <litera buchstabe="t)">„technisch hergestelltes Nanomaterial“ jedes absichtlich hergestellte Material, das in einer oder mehreren Dimensionen eine Abmessung in der Größenordnung von 100 nm oder weniger aufweist oder deren innere Struktur oder Oberfläche aus funktionellen Kompartimenten besteht, von denen viele in einer oder mehreren Dimensionen eine Abmessung in der Größenordnung von 100 nm oder weniger haben, einschließlich Strukturen, Agglomerate und Aggregate, die zwar größer als 100 nm sein können, deren durch die Nanoskaligkeit bedingte Eigenschaften jedoch erhalten bleiben.<zeilenumbruch/>Zu den durch die Nanoskaligkeit bedingten Eigenschaften gehören
+            <litera buchstabe="i)">diejenigen Eigenschaften, die im Zusammenhang mit der großen spezifischen Oberfläche des betreffenden Materials stehen, und/oder</litera>
+            <litera buchstabe="ii)">besondere physikalisch-chemische Eigenschaften, die sich von den Eigenschaften desselben Materials in nicht nanoskaliger Form unterscheiden.</litera>
+          </litera>
+          <litera buchstabe="u)">„Fernkommunikationstechnik“ jedes Kommunikationsmittel, das zum Abschluss eines Vertrags zwischen einem Verbraucher und einem Lieferer ohne gleichzeitige körperliche Anwesenheit der Vertragsparteien eingesetzt werden kann.</litera>
+        </absatz>
+        <absatz zahl="(3)">Für die Zwecke dieser Verordnung bezieht sich der Begriff „Ursprungsland eines Lebensmittels“ auf den Ursprung eines Lebensmittels im Sinne der Artikel <verweis norm="Art. 23">23</verweis> bis <verweis norm="Art. 26">26</verweis> der Verordnung (EWG) Nr. 2913/92.</absatz>
+        <absatz zahl="(4)">Die speziellen Begriffsbestimmungen in Anhang I gelten ebenfalls.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Allgemeine Grundsätze der Information über Lebensmittel</titel>
+    </gliederung>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Allgemeine Ziele</titel>
+      <text>
+        <absatz zahl="(1)">Die Bereitstellung von Informationen über Lebensmittel dient einem umfassenden Schutz der Gesundheit und Interessen der Verbraucher, indem Endverbrauchern eine Grundlage für eine fundierte Wahl und die sichere Verwendung von Lebensmitteln unter besonderer Berücksichtigung von gesundheitlichen, wirtschaftlichen, umweltbezogenen, sozialen und ethischen Gesichtspunkten geboten wird.</absatz>
+        <absatz zahl="(2)">Ziel des Lebensmittelinformationsrechts ist es, in der Union den freien Verkehr von rechtmäßig erzeugten und in Verkehr gebrachten Lebensmitteln zu gewährleisten, wobei gegebenenfalls die Notwendigkeit des Schutzes der berechtigten Interessen der Erzeuger und der Förderung der Erzeugung qualitativ guter Erzeugnisse zu berücksichtigen ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Werden im Lebensmittelinformationsrecht neue Anforderungen eingeführt, so wird für die Zeit nach dem Inkrafttreten der neuen Anforderungen — außer in hinreichend begründeten Fällen — eine Übergangsfrist gewährt.</satz>
+          <satz zahl="2">Während dieser Übergangsfrist dürfen Lebensmittel, deren Etikett nicht den neuen Anforderungen entspricht, in Verkehr gebracht werden, und dürfen die Bestände solcher Lebensmittel, die vor dem Ablauf der Übergangsfrist in Verkehr gebracht wurden, bis zur Erschöpfung der Bestände verkauft werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">Bei der Erarbeitung, Bewertung und Überprüfung des Lebensmittelinformationsrechts ist unmittelbar oder über Vertretungsgremien in offener und transparenter Weise eine Konsultation der Öffentlichkeit, einschließlich der betroffenen Akteure, durchzuführen, es sei denn, dies ist aus Dringlichkeitsgründen nicht möglich.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Grundsätze für verpflichtende Informationen über Lebensmittel</titel>
+      <text>
+        <absatz zahl="(1)">Schreibt das Lebensmittelinformationsrecht verpflichtende Informationen über Lebensmittel vor, so gilt dies insbesondere für Informationen, die unter eine der folgenden Kategorien fallen:
+          <litera buchstabe="a)">Informationen zu Identität und Zusammensetzung, Eigenschaften oder sonstigen Merkmalen des Lebensmittels;</litera>
+          <litera buchstabe="b)">Informationen zum Schutz der Gesundheit der Verbraucher und zur sicheren Verwendung eines Lebensmittels.<zeilenumbruch/>Hierunter fallen insbesondere Informationen zu
+            <litera buchstabe="i)">einer Zusammensetzung, die für die Gesundheit bestimmter Gruppen von Verbrauchern schädlich sein könnte;</litera>
+            <litera buchstabe="ii)">Haltbarkeit, Lagerung und sicherer Verwendung;</litera>
+            <litera buchstabe="iii)">den Auswirkungen auf die Gesundheit, insbesondere zu den Risiken und Folgen eines schädlichen und gefährlichen Konsums von Lebensmitteln;</litera>
+          </litera>
+          <litera buchstabe="c)">Informationen zu ernährungsphysiologischen Eigenschaften, damit die Verbraucher — auch diejenigen mit besonderen Ernährungsbedürfnissen — eine fundierte Wahl treffen können.</litera>
+        </absatz>
+        <absatz zahl="(2)">Bei der Prüfung, ob verpflichtende Informationen über Lebensmittel erforderlich sind, und um Verbraucher zu einer fundierten Wahl zu befähigen, ist zu berücksichtigen, ob ein weit verbreiteter, eine Mehrheit der Verbraucher betreffender Bedarf an bestimmten Informationen besteht, denen sie erhebliche Bedeutung beimessen, oder ob Verbrauchern durch verpflichtende Informationen nach allgemeiner Auffassung ein Nutzen entsteht.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Anhörung der Europäischen Behörde für Lebensmittelsicherheit</titel>
+      <text>Alle Maßnahmen der Union auf dem Gebiet des Lebensmittelinformationsrechts, die sich auf die öffentliche Gesundheit auswirken können, werden nach Anhörung der Europäischen Behörde für Lebensmittelsicherheit („European Food Safety Agency — EFSA“) erlassen.</text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Allgemeine Anforderungen an die Information über Lebensmittel und Pflichten der Lebensmittelunternehmer</titel>
+    </gliederung>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Grundlegende Anforderung</titel>
+      <text>Jedem Lebensmittel, das für die Lieferung an Endverbraucher oder Anbieter von Gemeinschaftsverpflegung bestimmt ist, sind Informationen nach Maßgabe dieser Verordnung beizufügen.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Lauterkeit der Informationspraxis</titel>
+      <text>
+        <absatz zahl="(1)">Informationen über Lebensmittel dürfen nicht irreführend sein, insbesondere
+          <litera buchstabe="a)">in Bezug auf die Eigenschaften des Lebensmittels, insbesondere in Bezug auf Art, Identität, Eigenschaften, Zusammensetzung, Menge, Haltbarkeit, Ursprungsland oder Herkunftsort und Methode der Herstellung oder Erzeugung;</litera>
+          <litera buchstabe="b)">indem dem Lebensmittel Wirkungen oder Eigenschaften zugeschrieben werden, die es nicht besitzt;</litera>
+          <litera buchstabe="c)">indem zu verstehen gegeben wird, dass sich das Lebensmittel durch besondere Merkmale auszeichnet, obwohl alle vergleichbaren Lebensmittel dieselben Merkmale aufweisen, insbesondere durch besondere Hervorhebung des Vorhandenseins oder Nicht-Vorhandenseins bestimmter Zutaten und/oder Nährstoffe;</litera>
+          <litera buchstabe="d)">indem durch das Aussehen, die Bezeichnung oder bildliche Darstellungen das Vorhandensein eines bestimmten Lebensmittels oder einer Zutat suggeriert wird, obwohl tatsächlich in dem Lebensmittel ein von Natur aus vorhandener Bestandteil oder eine normalerweise in diesem Lebensmittel verwendete Zutat durch einen anderen Bestandteil oder eine andere Zutat ersetzt wurde;</litera>
+        </absatz>
+        <absatz zahl="(2)">Informationen über Lebensmittel müssen zutreffend, klar und für die Verbraucher leicht verständlich sein.</absatz>
+        <absatz zahl="(3)">Vorbehaltlich der in den Unionsvorschriften über natürliche Mineralwässer und über Lebensmittel, die für eine besondere Ernährung bestimmt sind, vorgesehenen Ausnahmen dürfen Informationen über ein Lebensmittel diesem keine Eigenschaften der Vorbeugung, Behandlung oder Heilung einer menschlichen Krankheit zuschreiben oder den Eindruck dieser Eigenschaften entstehen lassen.</absatz>
+        <absatz zahl="(4)">Die Absätze 1, 2 und 3 gelten auch für
+          <litera buchstabe="a)">die Werbung;</litera>
+          <litera buchstabe="b)">die Aufmachung von Lebensmitteln, insbesondere für ihre Form, ihr Aussehen oder ihre Verpackung, die verwendeten Verpackungsmaterialien, die Art ihrer Anordnung und den Rahmen ihrer Darbietung.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Verantwortlichkeiten</titel>
+      <text>
+        <absatz zahl="(1)">Verantwortlich für die Information über ein Lebensmittel ist der Lebensmittelunternehmer, unter dessen Namen oder Firma das Lebensmittel vermarktet wird, oder, wenn dieser Unternehmer nicht in der Union niedergelassen ist, der Importeur, der das Lebensmittel in die Union einführt.</absatz>
+        <absatz zahl="(2)">Der für die Information über das Lebensmittel verantwortliche Lebensmittelunternehmer gewährleistet gemäß dem anwendbaren Lebensmittelinformationsrecht und den Anforderungen der einschlägigen einzelstaatlichen Rechtsvorschriften das Vorhandensein und die Richtigkeit der Informationen über das Lebensmittel.</absatz>
+        <absatz zahl="(3)">Lebensmittelunternehmer, deren Tätigkeiten die Informationen über Lebensmittel nicht beeinflussen, dürfen keine Lebensmittel abgeben, von denen sie aufgrund der ihnen im Rahmen ihrer Berufstätigkeit vorliegenden Informationen wissen oder annehmen müssen, dass sie dem anwendbaren Lebensmittelinformationsrecht und den Anforderungen der einschlägigen einzelstaatlichen Rechtsvorschriften nicht entsprechen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Lebensmittelunternehmer dürfen in den ihrer Kontrolle unterstehenden Unternehmen keine Änderung der Informationen zu einem Lebensmittel vornehmen, wenn diese Änderung den Endverbraucher irreführen oder in anderer Weise den Verbraucherschutz und die Möglichkeit des Endverbrauchers, eine fundierte Wahl zu treffen, verringern würde.</satz>
+          <satz zahl="2">Die Lebensmittelunternehmer sind für jede Änderung, die sie an den Informationen zu einem Lebensmittel vornehmen, verantwortlich.</satz>
+        </absatz>
+        <absatz zahl="(5)">Unbeschadet der Absätze 2 bis 4 stellen die Lebensmittelunternehmer in den ihrer Kontrolle unterstehenden Unternehmen die Einhaltung der für ihre Tätigkeiten relevanten Anforderungen des Lebensmittelinformationsrechts und der einschlägigen einzelstaatlichen Rechtsvorschriften sicher und prüfen die Einhaltung dieser Vorschriften nach.</absatz>
+        <absatz zahl="(6)">Die Lebensmittelunternehmer stellen in den ihrer Kontrolle unterstehenden Unternehmen sicher, dass Informationen über nicht vorverpackte Lebensmittel, die für die Abgabe an Endverbraucher oder Anbieter von Gemeinschaftsverpflegung bestimmt sind, an den Lebensmittelunternehmer übermittelt werden, der die Lebensmittel erhält, damit erforderlichenfalls verpflichtende Informationen über das Lebensmittel an den Endverbraucher weitergegeben werden können.</absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">In folgenden Fällen stellen die Lebensmittelunternehmer in den ihrer Kontrolle unterstehenden Unternehmen sicher, dass die nach den Artikeln <verweis norm="Art. 9">9</verweis> und <verweis norm="Art. 10">10</verweis> verlangten verpflichtenden Angaben auf der Vorverpackung oder auf einem mit ihr verbundenen Etikett oder aber auf den Handelspapieren, die sich auf das Lebensmittel beziehen, erscheinen, sofern gewährleistet werden kann, dass diese Papiere entweder dem Lebensmittel, auf das sie sich beziehen, beiliegen oder aber vor oder gleichzeitig mit der Lieferung versendet wurden:
+            <litera buchstabe="a)">wenn vorverpackte Lebensmittel für den Endverbraucher bestimmt sind, aber auf einer dem Verkauf an den Endverbraucher vorangehenden Stufe vermarktet werden, sofern auf dieser Stufe nicht der Verkauf an einen Anbieter von Gemeinschaftsverpflegung erfolgt;</litera>
+            <litera buchstabe="b)">wenn vorverpackte Lebensmittel für die Abgabe an Anbieter von Gemeinschaftsverpflegung bestimmt sind, um dort zubereitet, verarbeitet, aufgeteilt oder geschnitten zu werden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ungeachtet des Unterabsatzes 1 stellen Lebensmittelunternehmer sicher, dass die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstaben a, f, g und h genannten Angaben auch auf der Außenverpackung erscheinen, in der die vorverpackten Lebensmittel vermarktet werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">Lebensmittelunternehmer, die anderen Lebensmittelunternehmern Lebensmittel liefern, die nicht für die Abgabe an Endverbraucher oder Anbieter von Gemeinschaftsverpflegung bestimmt sind, stellen sicher, dass diese anderen Lebensmittelunternehmer ausreichende Informationen erhalten, um ihre Verpflichtungen nach Absatz 2 erfüllen zu können.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Verpflichtende Informationen über Lebensmittel</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="040010">
+      <bezeichnung>ABSCHNITT 1</bezeichnung>
+      <titel>Inhalt und Darstellungsform</titel>
+    </gliederung>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Verzeichnis der verpflichtenden Angaben</titel>
+      <text>
+        <absatz zahl="(1)">Nach Maßgabe der Artikel <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 35">35</verweis> und vorbehaltlich der in diesem Kapitel vorgesehenen Ausnahmen sind folgende Angaben verpflichtend:
+          <litera buchstabe="a)">die Bezeichnung des Lebensmittels;</litera>
+          <litera buchstabe="b)">das Verzeichnis der Zutaten;</litera>
+          <litera buchstabe="c)">alle in Anhang II aufgeführten Zutaten und Verarbeitungshilfsstoffe sowie Zutaten und Verarbeitungshilfsstoffe, die Derivate eines in Anhang II aufgeführten Stoffes oder Erzeugnisses sind, die bei der Herstellung oder Zubereitung eines Lebensmittels verwendet werden und — gegebenenfalls in veränderter Form — im Enderzeugnis vorhanden sind und die Allergien und Unverträglichkeiten auslösen;</litera>
+          <litera buchstabe="d)">die Menge bestimmter Zutaten oder Klassen von Zutaten;</litera>
+          <litera buchstabe="e)">die Nettofüllmenge des Lebensmittels;</litera>
+          <litera buchstabe="f)">das Mindesthaltbarkeitsdatum oder das Verbrauchsdatum;</litera>
+          <litera buchstabe="g)">gegebenenfalls besondere Anweisungen für Aufbewahrung und/oder Anweisungen für die Verwendung;</litera>
+          <litera buchstabe="h)">der Name oder die Firma und die Anschrift des Lebensmittelunternehmers nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 1;</litera>
+          <litera buchstabe="i)">das Ursprungsland oder der Herkunftsort, wo dies nach Artikel <verweis norm="Art. 26">26</verweis> vorgesehen ist;</litera>
+          <litera buchstabe="j)">eine Gebrauchsanleitung, falls es schwierig wäre, das Lebensmittel ohne eine solche angemessen zu verwenden;</litera>
+          <litera buchstabe="k)">für Getränke mit einem Alkoholgehalt von mehr als 1,2 Volumenprozent die Angabe des vorhandenen Alkoholgehalts in Volumenprozent;</litera>
+          <litera buchstabe="l)">eine Nährwertdeklaration.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die in Absatz 1 genannten Angaben sind in Worten und Zahlen zu machen.</satz>
+          <satz zahl="2">Unbeschadet des Artikels <verweis norm="Art. 35">35</verweis> können sie zusätzlich durch Piktogramme oder Symbole ausgedrückt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Erlässt die Kommission die in diesem Artikel genannten delegierten Rechtsakte und Durchführungsrechtsakte, können die in Absatz 1 genannten Angaben alternativ durch Piktogramme oder Symbole anstatt durch Worte oder Zahlen ausgedrückt werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Um sicherzustellen, dass die Verbraucher verpflichtende Informationen über Lebensmittel auch auf andere Weise als durch Worte oder Zahlen erhalten, und sofern derselbe Umfang an Informationen wie mit Worten oder Zahlen gewährleistet ist, kann die Kommission gemäß Artikel <verweis norm="Art. 51">51</verweis> durch delegierte Rechtsakte die Kriterien festlegen, anhand deren eine oder mehrere der in Absatz 1 genannten Angaben durch Piktogramme oder Symbole anstatt durch Worte oder Zahlen ausgedrückt werden können, wobei sie Nachweisen eines einheitlichen Verständnisses der Verbraucher Rechnung trägt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Um die einheitliche Durchführung von Absatz 3 dieses Artikels zu gewährleisten, kann die Kommission Durchführungsrechtsakte zu den Modalitäten der Anwendung der gemäß Absatz 3 festgelegten Kriterien erlassen, nach denen eine oder mehrere Angaben durch Piktogramme oder Symbole anstatt durch Worte oder Zahlen ausgedrückt werden können.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Weitere verpflichtende Angaben für bestimmte Arten oder Klassen von Lebensmitteln</titel>
+      <text>
+        <absatz zahl="(1)">Zusätzlich zu den in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 aufgeführten Angaben sind in Anhang III für bestimmte Arten oder Klassen von Lebensmitteln weitere Angaben verpflichtend.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Um die Information des Verbrauchers über bestimmte Arten oder Klassen von Lebensmitteln sicherzustellen und dem technischen Fortschritt, dem Stand der Wissenschaft, dem Schutz der Gesundheit der Verbraucher oder der sicheren Verwendung eines Lebensmittels Rechnung zu tragen, kann die Kommission Anhang III gemäß Artikel <verweis norm="Art. 51">51</verweis> durch delegierte Rechtsakte ändern.</unterabsatz>
+          <unterabsatz zahl="[2]">Ist dies im Falle einer Gefährdung der Gesundheit der Verbraucher aus Gründen äußerster Dringlichkeit erforderlich, so findet das Verfahren gemäß Artikel <verweis norm="Art. 52">52</verweis> auf delegierte Rechtsakte, die gemäß dem vorliegenden Artikel erlassen werden, Anwendung.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Maße und Gewichte</titel>
+      <text>Artikel <verweis norm="Art. 9">9</verweis> lässt speziellere Bestimmungen der Union über Maße und Gewichte unberührt.</text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Bereitstellung und Platzierung verpflichtender Informationen über Lebensmittel</titel>
+      <text>
+        <absatz zahl="(1)">Die verpflichtenden Informationen über Lebensmittel müssen gemäß dieser Verordnung bei allen Lebensmitteln verfügbar und leicht zugänglich sein.</absatz>
+        <absatz zahl="(2)">Bei vorverpackten Lebensmitteln sind die verpflichtenden Informationen über Lebensmittel direkt auf der Verpackung oder auf einem an dieser befestigten Etikett anzubringen.</absatz>
+        <absatz zahl="(3)">Um sicherzustellen, dass die Verbraucher verpflichtende Informationen über Lebensmittel auch auf eine andere, für bestimmte verpflichtende Angaben besser geeignete Weise erhalten, und sofern derselbe Umfang an Informationen wie auf der Verpackung oder auf dem Etikett gewährleistet ist, kann die Kommission gemäß Artikel <verweis norm="Art. 51">51</verweis> durch delegierte Rechtsakte Kriterien festlegen, anhand deren bestimmte verpflichtende Angaben auf andere Weise als auf der Verpackung oder auf dem Etikett ausgedrückt werden können, wobei sie Nachweisen eines einheitlichen Verständnisses der Verbraucher und der verbreiteten Nutzung der entsprechenden Ausdrucksmittel durch die Verbraucher Rechnung trägt.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Um die einheitliche Durchführung von Absatz 3 dieses Artikels zu gewährleisten, kann die Kommission Durchführungsrechtsakte zu den Modalitäten der Anwendung der gemäß Absatz 3 festgelegten Kriterien erlassen, nach denen bestimmte verpflichtende Angaben auf andere Weise als auf der Verpackung oder auf dem Etikett ausgedrückt werden können.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Im Fall von nicht vorverpackten Lebensmitteln gelten die Bestimmungen des Artikels <verweis norm="Art. 44">44</verweis>.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Darstellungsform der verpflichtenden Angaben</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Unbeschadet der gemäß Artikel <verweis norm="Art. 44">44</verweis> Absatz 2 erlassenen einzelstaatlichen Vorschriften sind verpflichtende Informationen über Lebensmittel an einer gut sichtbaren Stelle deutlich, gut lesbar und gegebenenfalls dauerhaft anzubringen.</satz>
+          <satz zahl="2">Sie dürfen in keiner Weise durch andere Angaben oder Bildzeichen oder sonstiges eingefügtes Material verdeckt, undeutlich gemacht oder getrennt werden, und der Blick darf nicht davon abgelenkt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Unbeschadet spezieller Unionsvorschriften, die auf bestimmte Lebensmittel anwendbar sind, sind die verpflichtenden Angaben gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 1, wenn sie auf der Packung oder dem daran befestigten Etikett gemacht werden, auf die Verpackung oder das Etikett in einer Schriftgröße mit einer x-Höhe gemäß Anhang IV von mindestens 1,2 mm so aufzudrucken, dass eine gute Lesbarkeit sichergestellt ist.</absatz>
+        <absatz zahl="(3)">Bei Verpackungen oder Behältnissen, deren größte Oberfläche weniger als 80 cm2 beträgt, beträgt die x-Höhe der Schriftgröße gemäß Absatz 2 mindestens 0,9 mm.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Damit die Ziele dieser Verordnung erreicht werden, legt die Kommission durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> Vorschriften zur Lesbarkeit fest.</unterabsatz>
+          <unterabsatz zahl="[2]">Zu dem in Unterabsatz 1 genannten Zweck kann die Kommission außerdem durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> die Anforderungen des Absatzes 5 dieses Artikels auf weitere verpflichtende Angaben für bestimmte Arten oder Klassen von Lebensmitteln ausdehnen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstaben a, e und k aufgeführten Angaben müssen im selben Sichtfeld erscheinen.</absatz>
+        <absatz zahl="(6)">Absatz 5 dieses Artikels gilt nicht in den in Artikel <verweis norm="Art. 16">16</verweis> Absätze 1 und 2 aufgeführten Fällen.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Fernabsatz</titel>
+      <text>
+        <absatz zahl="(1)">Unbeschadet der Informationspflichten, die sich aus Artikel <verweis norm="Art. 9">9</verweis> ergeben, gilt im Falle von vorverpackten Lebensmitteln, die durch Einsatz von Fernkommunikationstechniken zum Verkauf angeboten werden, Folgendes:
+          <litera buchstabe="a)">
+            <satz zahl="1">Verpflichtende Informationen über Lebensmittel mit Ausnahme der Angaben gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe f müssen vor dem Abschluss des Kaufvertrags verfügbar sein und auf dem Trägermaterial des Fernabsatzgeschäfts erscheinen oder durch andere geeignete Mittel, die vom Lebensmittelunternehmer eindeutig anzugeben sind, bereitgestellt werden.</satz>
+            <satz zahl="2">Wird auf andere geeignete Mittel zurückgegriffen, so sind die verpflichtenden Informationen über Lebensmittel bereitzustellen, ohne dass der Lebensmittelunternehmer den Verbrauchern zusätzliche Kosten in Rechnung stellt;</satz>
+          </litera>
+          <litera buchstabe="b)">alle verpflichtenden Angaben müssen zum Zeitpunkt der Lieferung verfügbar sein.</litera>
+        </absatz>
+        <absatz zahl="(2)">Im Falle von nicht vorverpackten Lebensmitteln, die durch Einsatz von Fernkommunikationstechniken zum Verkauf angeboten werden, sind die nach Artikel <verweis norm="Art. 44">44</verweis> vorgeschriebenen Angaben gemäß Absatz 1 des vorliegenden Artikels verfügbar zu machen.</absatz>
+        <absatz zahl="(3)">Absatz 1 Buchstabe a gilt nicht für Lebensmittel, die in Automaten oder automatisierten Anlagen zum Verkauf angeboten werden.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Sprachliche Anforderungen</titel>
+      <text>
+        <absatz zahl="(1)">Unbeschadet des Artikels <verweis norm="Art. 9">9</verweis> Absatz 3 sind verpflichtende Informationen über Lebensmittel in einer für die Verbraucher der Mitgliedstaaten, in denen ein Lebensmittel vermarktet wird, leicht verständlichen Sprache abzufassen.</absatz>
+        <absatz zahl="(2)">Innerhalb ihres Hoheitsgebiets können die Mitgliedstaaten, in denen ein Lebensmittel vermarktet wird, bestimmen, dass diese Angaben in einer Amtssprache oder mehreren Amtssprachen der Union zu machen sind.</absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 stehen der Abfassung der Angaben in mehreren Sprachen nicht entgegen.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Ausnahmen von dem Erfordernis bestimmter verpflichtender Angaben</titel>
+      <text>
+        <absatz zahl="(1)">Bei zur Wiederverwendung bestimmten Glasflaschen, die eine nicht entfernbare Aufschrift tragen und dementsprechend weder ein Etikett noch eine Halsschleife noch ein Brustschild haben, sind nur die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstaben a, c, e, f und l aufgeführten Angaben verpflichtend.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei Verpackungen oder Behältnissen, deren größte Oberfläche weniger als 10 cm2 beträgt, sind nur die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstaben a, c, e und f aufgeführten Angaben auf der Packung oder dem Etikett verpflichtend.</satz>
+          <satz zahl="2">Die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe b genannten Angaben sind auf andere Weise zu machen oder dem Verbraucher auf Wunsch zur Verfügung zu stellen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Unbeschadet anderer Unionsvorschriften, die eine Nährwertdeklaration vorschreiben, ist die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe l genannte Deklaration bei in Anhang V aufgeführten Lebensmitteln nicht verpflichtend.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Unbeschadet anderer Unionsvorschriften, die ein Zutatenverzeichnis oder eine Nährwertdeklaration vorschreiben, sind die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstaben b und l aufgeführten Angaben nicht verpflichtend für Getränke mit einem Alkoholgehalt von mehr als 1,2 Volumenprozent.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission legt bis zum 13. Dezember 2014 einen Bericht über die Anwendung von Artikel <verweis norm="Art. 18">18</verweis> und Artikel <verweis norm="Art. 30">30</verweis> Absatz 1 auf die in diesem Absatz genannten Erzeugnisse vor, der auch darauf eingeht, ob alkoholische Getränke in Zukunft insbesondere der Pflicht zur Angabe des Brennwertes unterliegen sollten, und die Gründe für mögliche Ausnahmen angibt, wobei der Notwendigkeit der Kohärenz mit den übrigen einschlägigen Politiken der Union Rechnung zu tragen ist.</satz>
+            <satz zahl="2">In diesem Zusammenhang prüft die Kommission, ob es erforderlich ist, eine Begriffsbestimmung für „Alkopops“ vorzuschlagen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission fügt diesem Bericht gegebenenfalls einen Gesetzgebungsvorschlag bei, in dem die Regeln für ein Zutatenverzeichnis oder eine verpflichtende Nährwertdeklaration für diese Erzeugnisse festgelegt werden.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040020">
+      <bezeichnung>ABSCHNITT 2</bezeichnung>
+      <titel>Detaillierte Bestimmungen für verpflichtende Angaben</titel>
+    </gliederung>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Bezeichnung des Lebensmittels</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Lebensmittel wird mit seiner rechtlich vorgeschriebenen Bezeichnung bezeichnet.</satz>
+          <satz zahl="2">Fehlt eine solche, so wird das Lebensmittel mit seiner verkehrsüblichen Bezeichnung oder, falls es keine verkehrsübliche Bezeichnung gibt oder diese nicht verwendet wird, mit einer beschreibenden Bezeichnung bezeichnet.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Verwendung der Bezeichnung des Lebensmittels, unter der das Erzeugnis im Herstellungsmitgliedstaat rechtmäßig hergestellt und vermarktet wird, ist im Vermarktungsmitgliedstaat zulässig.</satz>
+          <satz zahl="2">Wenn jedoch die Anwendung der anderen Bestimmungen dieser Verordnung, insbesondere denjenigen des Artikels <verweis norm="Art. 9">9</verweis>, es den Verbrauchern im Vermarktungsmitgliedstaat nicht ermöglicht, die tatsächliche Art des Lebensmittels zu erkennen und es von Lebensmitteln zu unterscheiden, mit denen es verwechselt werden könnte, ist die Bezeichnung des Lebensmittels durch weitere beschreibende Informationen zu ergänzen, die in der Nähe der Bezeichnung des Lebensmittels anzubringen sind.</satz>
+        </absatz>
+        <absatz zahl="(3)">In Ausnahmefällen darf die Bezeichnung des Lebensmittels im Herstellungsmitgliedstaat im Vermarktungsmitgliedstaat nicht verwendet werden, wenn das mit ihr im Herstellungsmitgliedstaat bezeichnete Lebensmittel im Hinblick auf seine Zusammensetzung oder Herstellung von dem unter dieser Bezeichnung im Vermarktungsmitgliedstaat bekannten Lebensmittel derart abweicht, dass Absatz 2 nicht ausreicht, um im Vermarktungsmitgliedstaat eine korrekte Unterrichtung des Käufers zu gewährleisten.</absatz>
+        <absatz zahl="(4)">Die Bezeichnung des Lebensmittels darf durch keine als geistiges Eigentum geschützte Bezeichnung, Handelsmarke oder Fantasiebezeichnung ersetzt werden.</absatz>
+        <absatz zahl="(5)">Anhang VI enthält spezielle Vorschriften für die Bezeichnung eines Lebensmittels und die Angaben, die dazu zu machen sind.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Zutatenverzeichnis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Dem Zutatenverzeichnis ist eine Überschrift oder eine geeignete Bezeichnung voranzustellen, in der das Wort „Zutaten“ erscheint.</satz>
+          <satz zahl="2">Das Zutatenverzeichnis besteht aus einer Aufzählung sämtlicher Zutaten des Lebensmittels in absteigender Reihenfolge ihres Gewichtsanteils zum Zeitpunkt ihrer Verwendung bei der Herstellung des Lebensmittels.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Zutaten werden mit ihrer speziellen Bezeichnung, gegebenenfalls nach Maßgabe der Bestimmungen in Artikel <verweis norm="Art. 17">17</verweis> und Anhang VI, bezeichnet.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Alle Zutaten, die in Form technisch hergestellter Nanomaterialien vorhanden sind, müssen im Zutatenverzeichnis eindeutig aufgeführt werden.</satz>
+          <satz zahl="2">Auf die Bezeichnung solcher Zutaten muss das in Klammern gesetzte Wort „Nano“ folgen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Anhang VII enthält technische Vorschriften für die Anwendung der Absätze 1 und 2 dieses Artikels.</absatz>
+        <absatz zahl="(5)">Damit die Ziele dieser Verordnung erreicht werden, passt die Kommission durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> die in Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 Buchstabe t aufgeführte Begriffsbestimmung für technisch hergestellte Nanomaterialien an den wissenschaftlichen und technischen Fortschritt oder die auf internationaler Ebene vereinbarten Begriffsbestimmungen an.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Ausnahme vom Erfordernis eines Zutatenverzeichnisses</titel>
+      <text>
+        <absatz zahl="(1)">Ein Zutatenverzeichnis ist bei folgenden Lebensmitteln nicht erforderlich:
+          <litera buchstabe="a)">frischem Obst und Gemüse — einschließlich Kartoffeln —, das nicht geschält, geschnitten oder auf ähnliche Weise behandelt worden ist;</litera>
+          <litera buchstabe="b)">Tafelwasser, das mit Kohlensäure versetzt ist und in dessen Beschreibung dieses Merkmal aufgeführt ist,</litera>
+          <litera buchstabe="c)">Gärungsessig, der nur aus einem Grundstoff hergestellt ist und dem keine weitere Zutat zugesetzt worden ist;</litera>
+          <litera buchstabe="d)">Käse, Butter, fermentierter Milch und Sahne, denen keine Zutat zugesetzt wurde außer für die Herstellung notwendige Milchinhaltsstoffe, Lebensmittelenzyme und Mikroorganismen-Kulturen oder für die Herstellung von Käse — ausgenommen Frisch- oder Schmelzkäse — notwendiges Salz;</litera>
+          <litera buchstabe="e)">Lebensmitteln, die aus einer einzigen Zutat bestehen, sofern
+            <litera buchstabe="i)">die Bezeichnung des Lebensmittels mit der Zutatenbezeichnung identisch ist oder</litera>
+            <litera buchstabe="ii)">die Bezeichnung des Lebensmittels eindeutig auf die Art der Zutat schließen lässt.</litera>
+          </litera>
+        </absatz>
+        <absatz zahl="(2)">Um der Bedeutung eines Zutatenverzeichnisses für die Verbraucher bei bestimmten Arten oder Klassen von Lebensmitteln Rechnung zu tragen, kann die Kommission in Ausnahmefällen die in Absatz 1 dieses Artikels enthaltene Liste durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> ergänzen, sofern das Fehlen des Zutatenverzeichnisses nicht dazu führt, dass Endverbraucher oder Anbieter von Gemeinschaftsverpflegung unzureichend informiert werden.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Ausnahme vom Erfordernis der Angabe von Bestandteilen von Lebensmitteln im Zutatenverzeichnis</titel>
+      <text>Unbeschadet des Artikels <verweis norm="Art. 21">21</verweis> brauchen die folgenden Bestandteile eines Lebensmittels nicht im Zutatenverzeichnis aufgeführt zu werden:
+        <litera buchstabe="a)">Bestandteile einer Zutat, die während der Herstellung vorübergehend entfernt und dann dem Lebensmittel wieder hinzugefügt werden, ohne dass sie mengenmäßig ihren ursprünglichen Anteil überschreiten;</litera>
+        <litera buchstabe="b)">Lebensmittelzusatzstoffe und Lebensmittelenzyme,
+          <litera buchstabe="i)">deren Vorhandensein in einem Lebensmittel lediglich darauf beruht, dass sie — in Übereinstimmung mit dem Übertragungsgrundsatz gemäß Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 Buchstaben a und b der Verordnung (EG) Nr. 1333/2008 — in einer Zutat oder in mehreren Zutaten dieses Lebensmittels enthalten waren, sofern sie im Enderzeugnis keine technologische Wirkung mehr ausüben, oder</litera>
+          <litera buchstabe="ii)">die als Verarbeitungshilfsstoffe verwendet werden;</litera>
+        </litera>
+        <litera buchstabe="c)">Trägerstoffe und andere Stoffe, die keine Lebensmittelzusatzstoffe sind, aber in derselben Weise und zu demselben Zweck verwendet werden wie Trägerstoffe, und die nur in den unbedingt erforderlichen Mengen verwendet werden;</litera>
+        <litera buchstabe="d)">Stoffe, die keine Lebensmittelzusatzstoffe sind, aber auf dieselbe Weise und zu demselben Zweck wie Verarbeitungshilfsstoffe verwendet werden und — selbst wenn in veränderter Form — im Enderzeugnis vorhanden sind;</litera>
+        <litera buchstabe="e)">Wasser:
+          <litera buchstabe="i)">wenn das Wasser bei der Herstellung lediglich dazu dient, eine Zutat in konzentrierter oder getrockneter Form in ihren ursprünglichen Zustand zurückzuführen; oder</litera>
+          <litera buchstabe="ii)">bei Aufgussflüssigkeit, die üblicherweise nicht mitverzehrt wird.</litera>
+        </litera>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Kennzeichnung bestimmter Stoffe oder Erzeugnisse, die Allergien oder Unverträglichkeiten auslösen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Unbeschadet der gemäß Artikel <verweis norm="Art. 44">44</verweis> Absatz 2 erlassenen Vorschriften müssen die in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe c genannten Angaben den folgenden Anforderungen entsprechen:
+            <litera buchstabe="a)">sie sind in dem Zutatenverzeichnis nach den Vorschriften, die in Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 niedergelegt sind, aufzuführen, und zwar unter genauer Bezugnahme auf die in Anhang II aufgeführte Bezeichnung des Stoffs oder Erzeugnisses; und</litera>
+            <litera buchstabe="b)">die in Anhang II aufgeführte Bezeichnung des Stoffs oder Erzeugnisses wird durch einen Schriftsatz hervorgehoben, durch den sie sich von dem Rest des Zutatenverzeichnisses eindeutig abhebt, z. B. durch die Schriftart, den Schriftstil oder die Hintergrundfarbe.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ist kein Zutatenverzeichnis vorgesehen, so umfasst die Angabe gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe c das Wort „Enthält“, gefolgt von der in Anhang II aufgeführten Bezeichnung des Stoffs oder Erzeugnisses.</unterabsatz>
+          <unterabsatz zahl="[3]">Wurden mehrere Zutaten oder Verarbeitungshilfsstoffe eines Lebensmittels aus einem einzigen in Anhang II aufgeführten Stoff oder Erzeugnis gewonnen, so muss die Kennzeichnung dies für jede dieser Zutaten oder Verarbeitungshilfsstoffe deutlich machen.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Angaben gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe c sind nicht erforderlich, wenn sich die Bezeichnung des Lebensmittels eindeutig auf den betreffenden Stoff oder das betreffende Erzeugnis bezieht.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Um eine bessere Information der Verbraucher sicherzustellen und den neuesten wissenschaftlichen und technischen Erkenntnissen Rechnung zu tragen, überprüft die Kommission das Verzeichnis in Anhang II systematisch und aktualisiert es erforderlichenfalls durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis>.</unterabsatz>
+          <unterabsatz zahl="[2]">Ist dies im Falle einer Gefährdung der Gesundheit der Verbraucher aus Gründen äußerster Dringlichkeit erforderlich, so findet das Verfahren gemäß Artikel <verweis norm="Art. 52">52</verweis> auf delegierte Rechtsakte, die gemäß dem vorliegenden Artikel erlassen werden, Anwendung.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Quantitative Angabe der Zutaten</titel>
+      <text>
+        <absatz zahl="(1)">Die Angabe der Menge einer bei der Herstellung oder Zubereitung eines Lebensmittels verwendeten Zutat oder Zutatenklasse ist erforderlich, wenn die betreffende Zutat oder Zutatenklasse:
+          <litera buchstabe="a)">in der Bezeichnung des Lebensmittels genannt ist oder normalerweise von Verbrauchern mit dieser Bezeichnung in Verbindung gebracht wird;</litera>
+          <litera buchstabe="b)">auf der Kennzeichnung durch Worte, Bilder oder eine graphische Darstellung hervorgehoben ist; oder</litera>
+          <litera buchstabe="c)">von wesentlicher Bedeutung für die Charakterisierung eines Lebensmittels und seine Unterscheidung von anderen Erzeugnissen ist, mit denen es aufgrund seiner Bezeichnung oder seines Aussehens verwechselt werden könnte.</litera>
+        </absatz>
+        <absatz zahl="(2)">Anhang VIII enthält technische Vorschriften für die Anwendung von Absatz 1, die sich auch auf spezielle Fälle beziehen können, in denen eine Mengenangabe für bestimmte Zutaten nicht erforderlich ist.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Nettofüllmenge</titel>
+      <text>
+        <absatz zahl="(1)">Die Nettofüllmenge eines Lebensmittels ist in Litern, Zentilitern, Millilitern, Kilogramm oder Gramm auszudrücken, und zwar, je nachdem, was angemessen ist:
+          <litera buchstabe="a)">bei flüssigen Erzeugnissen in Volumeneinheiten,</litera>
+          <litera buchstabe="b)">bei sonstigen Erzeugnissen in Masseeinheiten.</litera>
+        </absatz>
+        <absatz zahl="(2)">Um ein besseres Verständnis der Verbraucher für die Information über Lebensmittel auf der Kennzeichnung sicherzustellen, kann die Kommission für bestimmte Lebensmittel durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> eine andere Art der Angabe der Nettofüllmenge als die in Absatz 1 dieses Artikels beschriebene Art festlegen.</absatz>
+        <absatz zahl="(3)">Anhang IX enthält technische Vorschriften für die Anwendung von Absatz 1, auch für spezielle Fälle, in denen die Angabe der Nettofüllmenge nicht erforderlich ist.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Mindesthaltbarkeits- und Verbrauchsdatum und Datum des Einfrierens</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei in mikrobiologischer Hinsicht sehr leicht verderblichen Lebensmitteln, die folglich nach kurzer Zeit eine unmittelbare Gefahr für die menschliche Gesundheit darstellen können, wird das Mindesthaltbarkeitsdatum durch das Verbrauchsdatum ersetzt.</satz>
+          <satz zahl="2">Nach Ablauf des Verbrauchsdatums gilt ein Lebensmittel als nicht sicher im Sinne von Artikel <verweis norm="Art. 14">14</verweis> Absätze 2 bis 5 der Verordnung (EG) Nr. 178/2002.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das jeweilige Datum ist gemäß Anhang X auszudrücken.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Um eine einheitliche Anwendung der Art der Angabe des in Anhang X Nummer 1 Buchstabe c genannten Mindesthaltbarkeitsdatums sicherzustellen, kann die Kommission Durchführungsrechtsakte erlassen, in denen Vorschriften hierzu festgelegt werden.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Aufbewahrungs- oder Verwendungsbedingungen</titel>
+      <text>
+        <absatz zahl="(1)">Erfordern Lebensmitteln besondere Aufbewahrungs- und/oder Verwendungsbedingungen, müssen diese angegeben werden.</absatz>
+        <absatz zahl="(2)">Um eine angemessene Aufbewahrung oder Verwendung der Lebensmittel nach dem Öffnen der Verpackung zu ermöglichen, müssen gegebenenfalls die Aufbewahrungsbedingungen und/oder der Verzehrzeitraum angegeben werden.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Ursprungsland oder Herkunftsort</titel>
+      <text>
+        <absatz zahl="(1)">Die Anwendung dieses Artikels lässt die Kennzeichnungsvorschriften bestimmter Rechtsvorschriften der Union, insbesondere der Verordnung (EG) Nr. 509/2006 des Rates vom 20. März 2006 über die garantiert traditionellen Spezialitäten bei Agrarerzeugnissen und Lebensmitteln und der Verordnung (EG) Nr. 510/2006 des Rates vom 20. März 2006 zum Schutz von geografischen Angaben und Ursprungsbezeichnungen für Agrarerzeugnisse und Lebensmittel unberührt.</absatz>
+        <absatz zahl="(2)">Die Angabe des Ursprungslands oder des Herkunftsorts ist in folgenden Fällen verpflichtend:
+          <litera buchstabe="a)">falls ohne diese Angabe eine Irreführung der Verbraucher über das tatsächliche Ursprungsland oder den tatsächlichen Herkunftsort des Lebensmittels möglich wäre, insbesondere wenn die dem Lebensmittel beigefügten Informationen oder das Etikett insgesamt sonst den Eindruck erwecken würden, das Lebensmittel komme aus einem anderen Ursprungsland oder Herkunftsort;</litera>
+          <litera buchstabe="b)">
+            <satz zahl="1">bei Fleisch, das in die Codes der Kombinierten Nomenklatur (KN) fällt, die in Anhang XI aufgeführt sind.</satz>
+            <satz zahl="2">Für die Anwendung dieses Buchstabens müssen zuvor die Durchführungsbestimmungen gemäß Absatz 8 erlassen worden sein.</satz>
+          </litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Ist das Ursprungsland oder der Herkunftsort eines Lebensmittels angegeben und dieses/dieser nicht mit dem Ursprungsland oder dem Herkunftsort seiner primären Zutat identisch, so
+            <litera buchstabe="a)">ist auch das Ursprungsland oder der Herkunftsort der primären Zutat anzugeben; oder</litera>
+            <litera buchstabe="b)">ist anzugeben, dass die primäre Zutat aus einem anderen Ursprungsland oder Herkunftsort kommt als das Lebensmittel.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Für die Anwendung dieses Absatzes müssen zuvor die Durchführungsrechtsakte gemäß Absatz 8 erlassen worden sein.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Kommission übermittelt binnen fünf Jahren ab Anwendung des Absatzes 2 Buchstabe b einen Bericht an das Europäische Parlament und den Rat, in dem die verpflichtende Angabe des Ursprungslands oder Herkunftsorts bei der Kennzeichnung der in dem genannten Buchstaben genannten Erzeugnisse bewertet wird.</absatz>
+        <absatz zahl="(5)">Die Kommission übermittelt bis zum 13. Dezember 2014 einen Bericht an das Europäische Parlament und den Rat über die verpflichtende Angabe des Ursprungslands oder Herkunftsorts bei folgenden Lebensmitteln:
+          <litera buchstabe="a)">anderen Arten von Fleisch als Rindfleisch und den in Absatz 2 Buchstabe b genannten;</litera>
+          <litera buchstabe="b)">Milch;</litera>
+          <litera buchstabe="c)">Milch, die als Zutat in Milchprodukten verwendet wird;</litera>
+          <litera buchstabe="d)">unverarbeiteten Lebensmitteln;</litera>
+          <litera buchstabe="e)">Erzeugnissen aus einer Zutat;</litera>
+          <litera buchstabe="f)">Zutaten, die über 50 % eines Lebensmittels ausmachen.</litera>
+        </absatz>
+        <absatz zahl="(6)">Die Kommission übermittelt bis zum 13. Dezember 2013 einen Bericht an das Europäische Parlament und den Rat über die verpflichtende Angabe des Ursprungslands oder Herkunftsorts bei Fleisch, das als Zutat verwendet wird.</absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">Die in den Absätzen 5 und 6 genannten Berichte berücksichtigen die Notwendigkeit der Information der Verbraucher, die Frage, ob die Beibringung der verpflichtenden Angabe des Ursprungslands oder des Herkunftsorts praktikabel ist, und eine Analyse der Kosten und des Nutzens der Einführung solcher Maßnahmen einschließlich der rechtlichen Auswirkungen auf den Binnenmarkt und der Auswirkungen auf den internationalen Handel.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission kann diesen Berichten Vorschläge zur Änderung der entsprechenden Unionsvorschriften beifügen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Kommission erlässt nach der Durchführung von Folgenabschätzungen bis zum 13. Dezember 2013 Durchführungsrechtsakte zur Anwendung von Absatz 2 Buchstabe b und Absatz 3 dieses Artikels.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(9)">Bei den in Absatz 2 Buchstabe b, Absatz 5 Buchstabe a und Absatz 6 genannten Lebensmitteln ist in den Berichten und Folgenabschätzungen nach diesem Artikel unter anderem zu prüfen, welche Optionen es für die Modalitäten der Angabe des Ursprungslands oder Herkunftsorts dieser Lebensmittel gibt, insbesondere in Bezug auf sämtliche folgenden im Leben eines Tieres entscheidenden Punkte:
+          <litera buchstabe="a)">Geburtsort;</litera>
+          <litera buchstabe="b)">Aufzuchtsort;</litera>
+          <litera buchstabe="c)">Schlachtort.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Gebrauchsanweisung</titel>
+      <text>
+        <absatz zahl="(1)">Die Gebrauchsanweisung für ein Lebensmittel muss so abgefasst sein, dass die Verwendung des Lebensmittels in geeigneter Weise ermöglicht wird.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kommission kann Durchführungsrechtsakte erlassen, in denen Durchführungsbestimmungen zu Absatz 1 für bestimmte Lebensmittel festgelegt werden.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Alkoholgehalt</titel>
+      <text>
+        <absatz zahl="(1)">In Bezug auf die Angabe des Alkoholgehalts in Volumenprozent gelten für Erzeugnisse, die in KN-Code 2204 eingereiht sind, die in den auf solche Erzeugnisse anwendbaren speziellen Unionsvorschriften festgelegten Bestimmungen.</absatz>
+        <absatz zahl="(2)">Der vorhandene Alkoholgehalt in Volumenprozent anderer als der in Absatz 1 genannten Getränke, die mehr als 1,2 Volumenprozent Alkohol enthalten, ist gemäß Anhang XII anzugeben.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040030">
+      <bezeichnung>ABSCHNITT 3</bezeichnung>
+      <titel>Nährwertdeklaration</titel>
+    </gliederung>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Verhältnis zu anderen Rechtsvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Dieser Abschnitt gilt nicht für Lebensmittel, die in den Geltungsbereich der folgenden Rechtsvorschriften fallen:
+          <litera buchstabe="a)">Richtlinie 2002/46/EG des Europäischen Parlaments und des Rates vom 10. Juni 2002 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Nahrungsergänzungsmittel;</litera>
+          <litera buchstabe="b)">Richtlinie 2009/54/EG des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Gewinnung von und den Handel mit natürlichen Mineralwässern.</litera>
+        </absatz>
+        <absatz zahl="(2)">Dieser Abschnitt gilt unbeschadet der Richtlinie 2009/39/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Lebensmittel, die für eine besondere Ernährung bestimmt sind, und der in Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 dieser Richtlinie genannten speziellen Richtlinien.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Inhalt</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die verpflichtende Nährwertdeklaration enthält folgende Angaben:
+            <litera buchstabe="a)">Brennwert und</litera>
+            <litera buchstabe="b)">die Mengen an Fett, gesättigten Fettsäuren, Kohlenhydraten, Zucker, Eiweiß und Salz.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Gegebenenfalls kann in unmittelbarer Nähe zur Nährwertdeklaration eine Angabe erscheinen, wonach der Salzgehalt ausschließlich auf die Anwesenheit natürlich vorkommenden Natriums zurückzuführen ist.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Der Inhalt der verpflichtenden Nährwertdeklaration gemäß Absatz 1 kann durch die Angabe der Mengen eines oder mehrerer der nachfolgenden Stoffe ergänzt werden:
+          <litera buchstabe="a)">einfach ungesättigte Fettsäuren,</litera>
+          <litera buchstabe="b)">mehrfach ungesättigte Fettsäuren,</litera>
+          <litera buchstabe="c)">mehrwertige Alkohole,</litera>
+          <litera buchstabe="d)">Stärke,</litera>
+          <litera buchstabe="e)">Ballaststoffe;</litera>
+          <litera buchstabe="f)">jegliche in Anhang XIII Teil A Nummer 1 aufgeführten und gemäß den in Anhang XIII Teil A Nummer 2 angegebenen Werten in signifikanten Mengen vorhandenen Vitamine oder Mineralstoffe.</litera>
+        </absatz>
+        <absatz zahl="(3)">Enthält die Kennzeichnung eines vorverpackten Lebensmittels die verpflichtende Nährwertdeklaration gemäß Absatz 1, so können die folgenden Angaben darauf wiederholt werden:
+          <litera buchstabe="a)">der Brennwert oder</litera>
+          <litera buchstabe="b)">der Brennwert zusammen mit den Mengen an Fett, gesättigten Fettsäuren, Zucker und Salz.</litera>
+        </absatz>
+        <absatz zahl="(4)">Abweichend von Artikel <verweis norm="Art. 36">36</verweis> Absatz 1 darf sich für den Fall, dass die Kennzeichnung der Erzeugnisse gemäß Artikel <verweis norm="Art. 16">16</verweis> Absatz 4 eine Nährwertdeklaration enthält, der Inhalt der Deklaration lediglich auf den Brennwert beschränken.</absatz>
+        <absatz zahl="(5)">Unbeschadet des Artikels <verweis norm="Art. 44">44</verweis> und abweichend von Artikel <verweis norm="Art. 36">36</verweis> Absatz 1 darf sich für den Fall, dass die Kennzeichnung der in Artikel <verweis norm="Art. 44">44</verweis> Absatz 1 genannten Erzeugnisse eine Nährwertdeklaration enthält, der Inhalt der Deklaration lediglich auf
+          <litera buchstabe="a)">den Brennwert oder</litera>
+          <litera buchstabe="b)">den Brennwert zusammen mit den Mengen an Fett, gesättigten Fettsäuren, Zucker und Salz beschränken.</litera>
+        </absatz>
+        <absatz zahl="(6)">Um der Bedeutung der in den Absätzen 2 bis 5 dieses Artikels genannten Angaben für die Information der Verbraucher Rechnung zu tragen, kann die Kommission durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> die in den Absätzen 2 bis 5 dieses Artikels enthaltenen Listen durch Hinzufügung oder Streichung bestimmter Angaben ändern.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Unter Berücksichtigung der in den Mitgliedstaaten gewonnenen wissenschaftlichen Erkenntnisse und Erfahrungen legt die Kommission bis zum 13. Dezember 2014 einen Bericht über Trans-Fettsäuren in Lebensmitteln und in der generellen Ernährung der Bevölkerung der Union vor.</satz>
+          <satz zahl="2">Mit diesem Bericht sollen die Auswirkungen geeigneter Mittel bewertet werden, die den Verbrauchern die Möglichkeit an die Hand geben könnten, sich für gesündere Lebensmittel und für eine gesündere generelle Ernährung zu entscheiden, oder mit denen ein größeres Angebot an gesünderen Lebensmitteln für die Verbraucher gefördert werden kann; dazu gehört auch die Bereitstellung von Verbraucherinformationen über Trans-Fettsäuren oder die Beschränkung ihrer Verwendung.</satz>
+          <satz zahl="3">Die Kommission fügt dem Bericht gegebenenfalls einen entsprechenden Gesetzgebungsvorschlag bei.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Berechnung</titel>
+      <text>
+        <absatz zahl="(1)">Der Brennwert ist unter Verwendung der in Anhang XIV aufgeführten Umrechnungsfaktoren zu berechnen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kommission kann durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> Umrechnungsfaktoren für die in Anhang XIII Teil A Nummer 1 genannten Vitamine und Mineralstoffe festlegen, um den Gehalt solcher Vitamine und Mineralstoffe in Lebensmitteln genauer zu berechnen.</satz>
+          <satz zahl="2">Diese Umrechnungsfaktoren werden in Anhang XIV hinzugefügt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Der Brennwert und die Nährstoffmengen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1 bis 5 sind diejenigen des Lebensmittels zum Zeitpunkt des Verkaufs.</unterabsatz>
+          <unterabsatz zahl="[2]">Gegebenenfalls können sich diese Informationen auf das zubereitete Lebensmittel beziehen, sofern ausreichend genaue Angaben über die Zubereitungsweise gemacht werden und sich die Informationen auf das verbrauchsfertige Lebensmittel beziehen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die angegebenen Zahlen sind Durchschnittswerte, die je nach Fall beruhen auf
+            <litera buchstabe="a)">der Lebensmittelanalyse des Herstellers,</litera>
+            <litera buchstabe="b)">einer Berechnung auf der Grundlage der bekannten oder tatsächlichen durchschnittlichen Werte der verwendeten Zutaten oder</litera>
+            <litera buchstabe="c)">einer Berechnung auf der Grundlage von allgemein nachgewiesenen und akzeptierten Daten.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission kann Durchführungsrechtsakte erlassen, in denen Durchführungsbestimmungen für die einheitliche Durchführung dieses Absatzes hinsichtlich der Genauigkeit der angegebenen Werte, etwa im Hinblick auf Abweichungen zwischen den angegebenen und den bei amtlichen Überprüfungen festgestellten Werten, festgelegt sind.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <titel>Angabe je 100 g oder je 100 ml</titel>
+      <text>
+        <absatz zahl="(1)">Der Brennwert und die Nährstoffmengen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1 bis 5 sind unter Verwendung der in Anhang XV aufgeführten Maßeinheiten auszudrücken.</absatz>
+        <absatz zahl="(2)">Der Brennwert und die Nährstoffmengen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1 bis 5 sind je 100 g oder je 100 ml anzugeben.</absatz>
+        <absatz zahl="(3)">Eine etwaige Deklaration der Vitamine und Mineralstoffe ist zusätzlich zu der in Absatz 2 genannten Form der Angabe als Prozentsatz der in Anhang XIII Teil A Nummer 1 festgelegten Referenzmengen im Verhältnis zu 100 g oder zu 100 ml auszudrücken.</absatz>
+        <absatz zahl="(4)">Der Brennwert und die Nährstoffmengen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1, 3, 4 und 5 können zusätzlich zu der in Absatz 2 dieses Artikels genannten Form der Angabe gegebenenfalls als Prozentsatz der in Anhang XIII Teil B festgelegten Referenzmengen im Verhältnis zu 100 g oder zu 100 ml ausgedrückt werden.</absatz>
+        <absatz zahl="(5)">Werden Angaben nach Absatz 4 gemacht, muss in unmittelbarer Nähe folgende zusätzliche Erklärung angegeben werden: „Referenzmenge für einen durchschnittlichen Erwachsenen (8400 kJ/2000 kcal)“.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <titel>Angabe je Portion oder je Verzehreinheit</titel>
+      <text>
+        <absatz zahl="(1)">In den folgenden Fällen können der Brennwert und die Mengen an Nährstoffen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1 bis 5 je Portion und/oder je Verzehreinheit in für Verbraucher leicht erkennbarer Weise ausgedrückt werden, sofern die zugrunde gelegte Portion bzw. Verzehreinheit auf dem Etikett quantifiziert wird und die Anzahl der in der Packung enthaltenen Portionen bzw. Verzehreinheiten angegeben ist:
+          <litera buchstabe="a)">zusätzlich zu der Form der Angabe je 100 g oder je 100 ml gemäß Artikel <verweis norm="Art. 32">32</verweis> Absatz 2;</litera>
+          <litera buchstabe="b)">zusätzlich zu der Form der Angabe je 100 g oder je 100 ml gemäß Artikel <verweis norm="Art. 32">32</verweis> Absatz 3 betreffend den Gehalt an Vitaminen und Mineralstoffen;</litera>
+          <litera buchstabe="c)">zusätzlich zu oder anstelle der Form der Angabe je 100 g oder je 100 ml gemäß Artikel <verweis norm="Art. 32">32</verweis> Absatz 4.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Abweichend von Artikel <verweis norm="Art. 32">32</verweis> Absatz 2 dürfen in den Fällen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absatz 3 Buchstabe b die Nährstoffmengen und/oder der Prozentsatz der in Anhang XIII Teil B festgelegten Referenzmengen auch nur je Portion oder je Verzehreinheit ausgedrückt werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Sind die Nährstoffmengen gemäß Unterabsatz 1 lediglich je Portion oder je Verzehreinheit ausgedrückt, wird der Brennwert je 100 g oder je 100 ml und je Portion oder je Verzehreinheit ausgedrückt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Abweichend von Artikel <verweis norm="Art. 32">32</verweis> Absatz 2 dürfen in den Fällen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absatz 5 der Brennwert und die Nährstoffmengen und/oder der Prozentsatz der in Anhang XIII Teil B festgelegten Referenzmengen auch nur je Portion oder je Verzehreinheit ausgedrückt werden.</absatz>
+        <absatz zahl="(4)">Die zugrunde gelegte Portion oder Verzehreinheit ist in unmittelbarer Nähe zu der Nährwertdeklaration anzugeben.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Um die einheitliche Durchführung der Angabe der Nährwertdeklaration je Portion oder je Verzehreinheit sicherzustellen und eine einheitliche Vergleichsbasis für Verbraucher bereitzustellen, erlässt die Kommission unter Berücksichtigung tatsächlicher Verbrauchsmuster der Verbraucher und Ernährungsempfehlungen durch Durchführungsrechtsakte Vorschriften für die Angabe je Portion oder je Verzehreinheit für bestimmte Klassen von Lebensmitteln.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>Artikel 34</bezeichnung>
+      <titel>Darstellungsform</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Angaben gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1 und 2 müssen im selben Sichtfeld erscheinen.</satz>
+          <satz zahl="2">Sie müssen als Ganzes in einem übersichtlichen Format und gegebenenfalls in der in Anhang XV vorgegebenen Reihenfolge erscheinen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Angaben gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1 und 2 sind, sofern genügend Platz vorhanden ist, in Tabellenform darzustellen, wobei die Zahlen untereinander stehen.</satz>
+          <satz zahl="2">Bei Platzmangel können sie hintereinander aufgeführt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Angaben gemäß Artikel <verweis norm="Art. 30">30</verweis> Absatz 3 müssen wie folgt dargestellt werden:
+            <litera buchstabe="a)">im Hauptsichtfeld und</litera>
+            <litera buchstabe="b)">unter Verwendung einer Schriftgröße im Einklang mit Artikel <verweis norm="Art. 13">13</verweis> Absatz 2.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Angaben gemäß Artikel <verweis norm="Art. 30">30</verweis> Absatz 3 können in anderer Form als der Form gemäß Absatz 2 dieses Artikels erscheinen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Angaben gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 4 und 5 können in anderer Form als der Form gemäß Absatz 2 dieses Artikels erscheinen.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Sind der Brennwert oder die Nährstoffmenge(n) in einem Erzeugnis vernachlässigbar, so können die Angaben dazu durch eine Angabe wie „Enthält geringfügige Mengen von …“ ersetzt werden, die in unmittelbarer Nähe zu einer etwaigen Nährwertdeklaration stehen muss.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Um die einheitliche Durchführung dieses Absatzes sicherzustellen, kann die Kommission Durchführungsrechtsakte zum Brennwert und zu den Mengen an Nährstoffen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1 bis 5, die als vernachlässigbar gelten können, erlassen.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Um eine einheitliche Anwendung der Darstellungsweise der Nährwertdeklaration in den in den Absätzen 1 bis 4 dieses Artikels genannten Formen sicherzustellen, kann die Kommission hierzu Durchführungsrechtsakte erlassen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>Artikel 35</bezeichnung>
+      <titel>Weitere Formen der Angabe und der Darstellung</titel>
+      <text>
+        <absatz zahl="(1)">Zusätzlich zu den Formen der Angabe gemäß Artikel <verweis norm="Art. 32">32</verweis> Absätze 2 und 4 und Artikel <verweis norm="Art. 33">33</verweis> und der Darstellungsform gemäß Artikel <verweis norm="Art. 34">34</verweis> Absatz 2 können der Brennwert und die Nährstoffmengen gemäß Artikel <verweis norm="Art. 30">30</verweis> Absätze 1 bis 5 in anderer Form angegeben und/oder mittels grafischer Formen oder Symbole zusätzlich zu Worten oder Zahlen dargestellt werden, sofern diese Angabe- bzw. Darstellungsformen folgende Anforderungen erfüllen:
+          <litera buchstabe="a)">sie beruhen auf fundierten und wissenschaftlich haltbaren Erkenntnissen der Verbraucherforschung und sind für Verbraucher nicht irreführend im Sinne des Artikels <verweis norm="Art. 7">7</verweis>;</litera>
+          <litera buchstabe="b)">ihre Entwicklung ist das Ergebnis der Konsultation einer Vielzahl von Gruppen betroffener Akteure;</litera>
+          <litera buchstabe="c)">sie sollen Verbrauchern das Verständnis dafür erleichtern, welchen Beitrag das Lebensmittel für den Energie- und Nährstoffgehalt einer Ernährungsweise leistet oder welche Bedeutung es für sie hat;</litera>
+          <litera buchstabe="d)">es gibt wissenschaftlich haltbare Nachweise dafür, dass diese Formen der Angabe oder Darstellung vom Durchschnittsverbraucher verstanden werden;</litera>
+          <litera buchstabe="e)">sie basieren, im Falle anderer Formen der Angabe, entweder auf den in Anhang XIII genannten harmonisierten Referenzmengen oder, falls es solche nicht gibt, auf allgemein akzeptierten wissenschaftlichen Empfehlungen in Bezug auf die Zufuhr von Energie und Nährstoffen;</litera>
+          <litera buchstabe="f)">sie sind objektiv und nicht diskriminierend; und</litera>
+          <litera buchstabe="g)">ihre Anwendung beeinträchtigt nicht den freien Warenverkehr.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten können den Lebensmittelunternehmern empfehlen, eine oder mehrere zusätzliche Formen der Angabe oder Darstellung der Nährwertdeklaration zu verwenden, die ihrer Ansicht nach die in Absatz 1 Buchstaben a bis g dargelegten Anforderungen am besten erfüllen.</satz>
+          <satz zahl="2">Die Mitgliedstaaten teilen der Kommission die Einzelheiten dieser zusätzlichen Formen der Angabe oder Darstellung mit.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten gewährleisten eine angemessene Beobachtung der zusätzlichen Formen der Angabe oder Darstellung der Nährwertdeklaration, die auf dem Markt in ihrem Hoheitsgebiet vorhanden sind.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Um die Beobachtung der Verwendung dieser zusätzlichen Formen der Angabe oder Darstellung zu erleichtern, können die Mitgliedstaaten verlangen, dass die Lebensmittelunternehmer, die auf dem Markt in ihrem Hoheitsgebiet Lebensmittel in Verkehr bringen, die solche Informationen tragen, die zuständige Behörde über die Verwendung einer zusätzlichen Form der Angabe oder Darstellung unterrichten und ihnen die einschlägigen Belege für die Erfüllung der in Absatz 1 Buchstaben a bis g niedergelegten Anforderungen vorlegen.</satz>
+            <satz zahl="2">In diesem Fall kann auch eine Unterrichtung über die Einstellung der Verwendung solcher zusätzlicher Formen der Angabe oder Darstellung verlangt werden.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Kommission erleichtert und organisiert den Austausch von Informationen zwischen den Mitgliedstaaten und ihr selbst sowie den einschlägigen Akteuren über Angelegenheiten im Zusammenhang mit der Verwendung zusätzlicher Formen der Angabe oder Darstellung der Nährwertdeklaration.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Anhand der gewonnenen Erfahrungen übermittelt die Kommission dem Europäischen Parlament und dem Rat bis zum 13. Dezember 2017 einen Bericht über die Verwendung zusätzlicher Formen der Angabe oder Darstellung, über deren Wirkung auf dem Binnenmarkt und darüber, ob eine weitere Harmonisierung dieser Formen der Angabe und Darstellung empfehlenswert ist.</satz>
+          <satz zahl="2">Zu diesem Zweck stellen die Mitgliedstaaten der Kommission die einschlägigen Informationen über die Verwendung solcher zusätzlicher Formen der Angabe oder Darstellung auf dem Markt in ihrem Hoheitsgebiet zur Verfügung.</satz>
+          <satz zahl="3">Die Kommission kann diesem Bericht Vorschläge zur Änderung der entsprechenden Unionsvorschriften beifügen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Um die einheitliche Anwendung dieses Artikels sicherzustellen, erlässt die Kommission Durchführungsrechtsakte, in denen die Durchführungsbestimmungen zu den Absätzen 1, 3 und 4 dieses Artikels festgelegt werden.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Freiwillige Informationen über Lebensmittel</titel>
+    </gliederung>
+    <norm id="36">
+      <bezeichnung>Artikel 36</bezeichnung>
+      <titel>Geltende Anforderungen</titel>
+      <text>
+        <absatz zahl="(1)">Werden Informationen über Lebensmittel gemäß den Artikeln <verweis norm="Art. 9">9</verweis> und <verweis norm="Art. 10">10</verweis> freiwillig bereitgestellt, so müssen sie den Anforderungen des Kapitels IV Abschnitte 2 und 3 entsprechen.</absatz>
+        <absatz zahl="(2)">Freiwillig bereitgestellte Informationen über Lebensmittel müssen den folgenden Anforderungen entsprechen:
+          <litera buchstabe="a)">sie dürfen für die Verbraucher nicht irreführend im Sinne des Artikels <verweis norm="Art. 7">7</verweis> sein;</litera>
+          <litera buchstabe="b)">sie dürfen für Verbraucher nicht zweideutig oder missverständlich sein; und</litera>
+          <litera buchstabe="c)">sie müssen gegebenenfalls auf einschlägigen wissenschaftlichen Daten beruhen.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Kommission erlässt Durchführungsrechtsakte zur Anwendung der in Absatz 2 dieses Artikels genannten Anforderungen für die folgenden freiwillig bereitgestellten Informationen über Lebensmittel:
+            <litera buchstabe="a)">Informationen über das mögliche und unbeabsichtigte Vorhandensein von Stoffen oder Erzeugnissen im Lebensmittel, die Allergien oder Unverträglichkeiten auslösen;</litera>
+            <litera buchstabe="b)">Informationen über die Eignung eines Lebensmittels für Vegetarier oder Veganer;</litera>
+            <litera buchstabe="c)">die Angabe von Referenzmengen für spezifische Bevölkerungsgruppen zusätzlich zu den in Anhang XIII festgelegten Referenzmengen; und</litera>
+            <litera buchstabe="d)">Informationen über das Nichtvorhandensein oder das reduzierte Vorhandensein von Gluten in Lebensmitteln.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Um eine angemessene Information der Verbraucher sicherzustellen, wenn Lebensmittelunternehmer auf abweichender Basis freiwillige Informationen über Lebensmittel bereitstellen, die Verbraucher irreführen oder zu Verwechslungen führen könnten, kann die Kommission durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> zusätzliche Fälle der Bereitstellung freiwilliger Informationen über Lebensmittel über die in Absatz 3 dieses Artikels genannten Fälle hinaus vorsehen.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>Artikel 37</bezeichnung>
+      <titel>Darstellungsform</titel>
+      <text>Freiwillig bereitgestellte Informationen über Lebensmittel dürfen nicht auf Kosten des für verpflichtende Informationen über Lebensmittel verfügbaren Raums gehen.</text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Einzelstaatliche Vorschriften</titel>
+    </gliederung>
+    <norm id="38">
+      <bezeichnung>Artikel 38</bezeichnung>
+      <titel>Einzelstaatliche Vorschriften</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten dürfen in Bezug auf die speziell durch diese Verordnung harmonisierten Aspekte einzelstaatliche Vorschriften weder erlassen noch aufrechterhalten, es sei denn, dies ist nach dem Unionsrecht zulässig.</satz>
+          <satz zahl="2">Diese einzelstaatlichen Vorschriften dürfen nicht den freien Warenverkehr behindern, beispielsweise durch die Diskriminierung von Lebensmitteln aus anderen Mitgliedstaaten.</satz>
+        </absatz>
+        <absatz zahl="(2)">Unbeschadet des Artikels <verweis norm="Art. 39">39</verweis> dürfen die Mitgliedstaaten einzelstaatliche Vorschriften zu Aspekten erlassen, die nicht speziell durch diese Verordnung harmonisiert sind, sofern diese Vorschriften den freien Verkehr der Waren, die dieser Verordnung entsprechen, nicht unterbinden, behindern oder einschränken.</absatz>
+      </text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>Artikel 39</bezeichnung>
+      <titel>Einzelstaatliche Vorschriften über zusätzliche verpflichtende Angaben</titel>
+      <text>
+        <absatz zahl="(1)">Zusätzlich zu den in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 und Artikel <verweis norm="Art. 10">10</verweis> genannten verpflichtenden Angaben können die Mitgliedstaaten nach dem Verfahren des Artikels <verweis norm="Art. 45">45</verweis> Vorschriften erlassen, die zusätzliche Angaben für bestimmte Arten oder Klassen von Lebensmitteln vorschreiben, die aus mindestens einem der folgenden Gründe gerechtfertigt sind:
+          <litera buchstabe="a)">Schutz der öffentlichen Gesundheit;</litera>
+          <litera buchstabe="b)">Verbraucherschutz;</litera>
+          <litera buchstabe="c)">Betrugsvorbeugung;</litera>
+          <litera buchstabe="d)">Schutz von gewerblichen und kommerziellen Eigentumsrechten, Herkunftsbezeichnungen, eingetragenen Ursprungsbezeichnungen sowie vor unlauterem Wettbewerb.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten können auf der Grundlage von Absatz 1 nur dann Maßnahmen hinsichtlich der verpflichtenden Angabe des Ursprungslands oder des Herkunftsorts von Lebensmitteln treffen, wenn nachweislich eine Verbindung zwischen bestimmten Qualitäten des Lebensmittels und seinem Ursprung oder seiner Herkunft besteht.</satz>
+          <satz zahl="2">Bei der Mitteilung solcher Maßnahmen an die Kommission weisen die Mitgliedstaaten nach, dass die Mehrheit der Verbraucher diesen Informationen wesentliche Bedeutung beimisst.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>Artikel 40</bezeichnung>
+      <titel>Milch und Milcherzeugnisse</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Mitgliedstaaten können für Milch und Milcherzeugnisse in Glasflaschen, die zur Wiederverwendung bestimmt sind, Maßnahmen erlassen, die von Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 und Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 abweichen.</unterabsatz>
+        <unterabsatz zahl="[2]">Sie übermitteln der Kommission unverzüglich den Wortlaut dieser Maßnahmen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>Artikel 41</bezeichnung>
+      <titel>Alkoholische Getränke</titel>
+      <text>Die Mitgliedstaaten können bis zum Erlass der in Artikel <verweis norm="Art. 16">16</verweis> Absatz 4 genannten Unionsvorschriften einzelstaatliche Vorschriften über das Zutatenverzeichnis von Getränken mit einem Alkoholgehalt von mehr als 1,2 Volumenprozent beibehalten.</text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>Artikel 42</bezeichnung>
+      <titel>Angabe der Nettofüllmenge</titel>
+      <text>
+        <unterabsatz zahl="[1]">Bestehen keine Unionsvorschriften im Sinne des Artikels <verweis norm="Art. 23">23</verweis> Absatz 2 hinsichtlich der Angabe der Nettofüllmenge für bestimmte Lebensmittel in einer anderen als der in Artikel <verweis norm="Art. 23">23</verweis> Absatz 1 vorgesehenen Art, so können die Mitgliedstaaten einzelstaatliche Vorschriften, die vor dem 12. Dezember 2011 erlassen wurden, aufrechterhalten.</unterabsatz>
+        <unterabsatz zahl="[2]">
+          <satz zahl="1">Die Mitgliedstaaten teilen der Kommission die entsprechenden Vorschriften bis zum 13. Dezember 2014 mit.</satz>
+          <satz zahl="2">Die Kommission unterrichtet die anderen Mitgliedstaaten hiervon.</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>Artikel 43</bezeichnung>
+      <titel>Freiwillige Angabe von Referenzmengen für spezifische Bevölkerungsgruppen</titel>
+      <text>
+        <unterabsatz zahl="[1]">Bis zum Erlass der in Artikel <verweis norm="Art. 36">36</verweis> Absatz 3 Buchstabe c genannten Unionsvorschriften können die Mitgliedstaaten einzelstaatliche Maßnahmen zur freiwilligen Angabe von Referenzmengen für spezifische Bevölkerungsgruppen erlassen.</unterabsatz>
+        <unterabsatz zahl="[2]">Die Mitgliedstaaten übermitteln der Kommission unverzüglich den Wortlaut dieser Maßnahmen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>Artikel 44</bezeichnung>
+      <titel>Einzelstaatliche Vorschriften für nicht vorverpackte Lebensmittel</titel>
+      <text>
+        <absatz zahl="(1)">Werden Lebensmittel Endverbrauchern oder Anbietern von Gemeinschaftsverpflegung ohne Vorverpackung zum Verkauf angeboten oder auf Wunsch des Verbrauchers am Verkaufsort verpackt oder im Hinblick auf ihren unmittelbaren Verkauf vorverpackt, so
+          <litera buchstabe="a)">sind die Angaben gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe c verpflichtend;</litera>
+          <litera buchstabe="b)">sind die anderen Angaben gemäß den Artikeln <verweis norm="Art. 9">9</verweis> und <verweis norm="Art. 10">10</verweis> nicht verpflichtend, es sei denn, die Mitgliedstaaten erlassen nationale Vorschriften, nach denen einige oder alle dieser Angaben oder Teile dieser Angaben verpflichtend sind.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können nationale Vorschriften darüber erlassen, auf welche Weise und gegebenenfalls in welcher Form der Angabe und Darstellung die Angaben oder die Teile der Angaben gemäß Absatz 1 bereitzustellen sind.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der Vorschriften gemäß Absatz 1 Buchstabe b und Absatz 2 unverzüglich mit.</absatz>
+      </text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>Artikel 45</bezeichnung>
+      <titel>Mitteilungsverfahren</titel>
+      <text>
+        <absatz zahl="(1)">Bei Bezugnahme auf diesen Artikel teilt der Mitgliedstaat, der den Erlass neuer Rechtsvorschriften auf dem Gebiet der Information über Lebensmittel für erforderlich hält, der Kommission und den anderen Mitgliedstaaten die geplanten Vorschriften zuvor unter Angabe der Gründe mit.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kommission konsultiert den durch Artikel <verweis norm="Art. 58">58</verweis> Absatz 1 der Verordnung (EG) Nr. 178/2002 eingesetzten Ständigen Ausschuss für die Lebensmittelkette und Tiergesundheit, wenn sie dies für zweckdienlich hält oder wenn ein Mitgliedstaat dies beantragt.</satz>
+          <satz zahl="2">In diesem Fall sorgt die Kommission dafür, dass dieser Prozess für alle betroffenen Akteure transparent ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Mitgliedstaat, der den Erlass neuer Rechtsvorschriften auf dem Gebiet der Information über Lebensmittel für erforderlich hält, darf die in Aussicht genommenen Vorschriften erst drei Monate nach der Mitteilung nach Absatz 1 und unter der Bedingung treffen, dass er keine ablehnende Stellungnahme der Kommission erhalten hat.</absatz>
+        <absatz zahl="(4)">Ist die Stellungnahme der Kommission ablehnend, so leitet die Kommission vor Ablauf der in Absatz 3 dieses Artikels genannten Frist das in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannte Prüfverfahren ein, um zu bestimmen, ob die in Aussicht genommenen Vorschriften — gegebenenfalls mit geeigneten Änderungen — zur Anwendung gebracht werden können.</absatz>
+        <absatz zahl="(5)">Die Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft gilt nicht für die unter das Mitteilungsverfahren nach diesem Artikel fallenden Vorschriften.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>KAPITEL VII</bezeichnung>
+      <titel>Durchführungs-, Änderungs- und Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="46">
+      <bezeichnung>Artikel 46</bezeichnung>
+      <titel>Änderungen der Anhänge</titel>
+      <text>Um dem technischen Fortschritt, dem Stand der Wissenschaft, der Gesundheit der Verbraucher oder dem Informationsbedarf der Verbraucher Rechnung zu tragen, kann die Kommission vorbehaltlich der Bestimmungen des Artikels <verweis norm="Art. 10">10</verweis> Absatz 2 und des Artikels <verweis norm="Art. 21">21</verweis> Absatz 2 über Änderungen an den Anhängen II und III die Anhänge dieser Verordnung durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis> ändern.</text>
+    </norm>
+    <norm id="47">
+      <bezeichnung>Artikel 47</bezeichnung>
+      <titel>Übergangszeitraum für und Beginn der Anwendung von Durchführungsmaßnahmen oder delegierten Rechtsakten</titel>
+      <text>
+        <absatz zahl="(1)">Unbeschadet des Absatzes 2 dieses Artikels wird die Kommission bei der Ausübung der ihr durch diese Verordnung übertragenen Befugnisse zum Erlass von Maßnahmen durch Durchführungsrechtsakte gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Prüfverfahren oder durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 51">51</verweis>
+          <litera buchstabe="a)">eine geeignete Übergangsfrist für die Anwendung der neuen Maßnahmen festlegen, in der Lebensmittel, deren Etiketten nicht den neuen Maßnahmen entsprechen, in Verkehr gebracht werden dürfen und in der die Bestände solcher Lebensmittel, die vor dem Ablauf der Übergangsfrist in Verkehr gebracht wurden, bis zur Erschöpfung der Bestände verkauft werden dürfen, und</litera>
+          <litera buchstabe="b)">sicherstellen, dass diese Maßnahmen ab dem 1. April eines Kalenderjahres anwendbar sind.</litera>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt nicht in dringenden Fällen, in denen die in Absatz 1 genannten Maßnahmen dem Schutz der menschlichen Gesundheit dienen.</absatz>
+      </text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>Artikel 48</bezeichnung>
+      <titel>Ausschuss</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird durch den Ständigen Ausschuss für die Lebensmittelkette und Tiergesundheit, der durch Artikel <verweis norm="Art. 58">58</verweis> Absatz 1 der Verordnung (EG) Nr. 178/2002 eingesetzt wurde, unterstützt.</satz>
+          <satz zahl="2">Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</unterabsatz>
+          <unterabsatz zahl="[2]">Gibt der Ausschuss keine Stellungnahme ab, so erlässt die Kommission den Durchführungsrechtsakt nicht und Artikel <verweis norm="Art. 5">5</verweis> Absatz 4 Unterabsatz 3 der Verordnung (EU) Nr. 182/2011 findet Anwendung.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>Artikel 49</bezeichnung>
+      <titel>Änderungen der Verordnung (EG) Nr. 1924/2006</titel>
+      <text>
+        <satz zahl="1">Artikel <verweis norm="Art. 7">7</verweis> Absätze 1 und 2 der Verordnung (EG) Nr. 1924/2006 erhalten folgende Fassung: „Die Nährwertkennzeichnung von Erzeugnissen, bei denen nährwert- und/oder gesundheitsbezogene Angaben gemacht werden, ist obligatorisch, es sei denn, es handelt sich um produktübergreifende Werbeaussagen.</satz>
+        <satz zahl="2">Es sind die in Artikel <verweis norm="Art. 30">30</verweis> Absatz 1 der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel aufgeführten Angaben zu machen.</satz>
+        <satz zahl="3">Bei nährwert- und/oder gesundheitsbezogenen Angaben für einen in Artikel <verweis norm="Art. 30">30</verweis> Absatz 2 der Verordnung (EU) Nr. 1169/2011 genannten Nährstoff wird die Menge dieses Nährstoffs nach Maßgabe der Artikel <verweis norm="Art. 31">31</verweis> bis <verweis norm="Art. 34">34</verweis> der genannten Verordnung angegeben.</satz>
+        <satz zahl="4">Für Stoffe, die Gegenstand einer nährwert- oder gesundheitsbezogenen Angabe sind und nicht in der Nährwertkennzeichnung erscheinen, sind die jeweiligen Mengen nach Maßgabe der Artikel <verweis norm="Art. 31">31</verweis>, <verweis norm="Art. 32">32</verweis> und <verweis norm="Art. 33">33</verweis> der Verordnung (EU) Nr. 1169/2011 in demselben Blickfeld anzugeben wie die Nährwertkennzeichnung.</satz>
+        <satz zahl="5">Zur Angabe der Mengen werden den jeweiligen einzelnen Stoffen angemessene Maßeinheiten verwendet.</satz>
+      </text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>Artikel 50</bezeichnung>
+      <titel>Änderungen der Verordnung (EG) Nr. 1925/2006</titel>
+      <text>
+        <satz zahl="1">Artikel <verweis norm="Art. 7">7</verweis> Absatz 3 der Verordnung (EG) Nr. 1925/2006 erhält folgende Fassung: „(3) Die Nährwertkennzeichnung von Erzeugnissen, denen Vitamine und Mineralstoffe zugesetzt wurden und die in den Anwendungsbereich dieser Verordnung fallen, ist obligatorisch.</satz>
+        <satz zahl="2">Es sind die in Artikel <verweis norm="Art. 30">30</verweis> Absatz 1 der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel aufgeführten Angaben zu machen und es ist der Gesamtgehalt an Vitaminen und Mineralstoffen anzugeben, den das Lebensmittel nach dem Zusatz aufweist.</satz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>Artikel 51</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel festgelegten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 3, Artikel <verweis norm="Art. 10">10</verweis> Absatz 2, Artikel <verweis norm="Art. 12">12</verweis> Absatz 3, Artikel <verweis norm="Art. 13">13</verweis> Absatz 4, Artikel <verweis norm="Art. 18">18</verweis> Absatz 5, Artikel <verweis norm="Art. 19">19</verweis> Absatz 2, Artikel <verweis norm="Art. 21">21</verweis> Absatz 2, Artikel <verweis norm="Art. 23">23</verweis> Absatz 2, Artikel <verweis norm="Art. 30">30</verweis> Absatz 6, Artikel <verweis norm="Art. 31">31</verweis> Absatz 2, Artikel <verweis norm="Art. 36">36</verweis> Absatz 4 und Artikel <verweis norm="Art. 46">46</verweis> wird der Kommission für einen Zeitraum von fünf Jahren ab dem 12. Dezember 2011 übertragen.</satz>
+          <satz zahl="2">Die Kommission erstellt spätestens neun Monate vor Ablauf des Zeitraums von fünf Jahren einen Bericht über die Befugnisübertragung.</satz>
+          <satz zahl="3">Die Befugnisübertragung verlängert sich stillschweigend um Zeiträume gleicher Länge, es sei denn, das Europäische Parlament oder der Rat widersprechen einer solchen Verlängerung spätestens drei Monate vor Ablauf des jeweiligen Zeitraums.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 3, Artikel <verweis norm="Art. 10">10</verweis> Absatz 2, Artikel <verweis norm="Art. 12">12</verweis> Absatz 3, Artikel <verweis norm="Art. 13">13</verweis> Absatz 4, Artikel <verweis norm="Art. 18">18</verweis> Absatz 5, Artikel <verweis norm="Art. 19">19</verweis> Absatz 2, Artikel <verweis norm="Art. 21">21</verweis> Absatz 2, Artikel <verweis norm="Art. 23">23</verweis> Absatz 2, Artikel <verweis norm="Art. 30">30</verweis> Absatz 6, Artikel <verweis norm="Art. 31">31</verweis> Absatz 2, Artikel <verweis norm="Art. 36">36</verweis> Absatz 4 und Artikel <verweis norm="Art. 46">46</verweis> kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="3">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem im Beschluss über den Widerruf angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="4">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 9">9</verweis> Absatz 3, Artikel <verweis norm="Art. 10">10</verweis> Absatz 2, Artikel <verweis norm="Art. 12">12</verweis> Absatz 3, Artikel <verweis norm="Art. 13">13</verweis> Absatz 4, Artikel <verweis norm="Art. 18">18</verweis> Absatz 5, Artikel <verweis norm="Art. 19">19</verweis> Absatz 2, Artikel <verweis norm="Art. 21">21</verweis> Absatz 2, Artikel <verweis norm="Art. 23">23</verweis> Absatz 2, Artikel <verweis norm="Art. 30">30</verweis> Absatz 6, Artikel <verweis norm="Art. 31">31</verweis> Absatz 2, Artikel <verweis norm="Art. 36">36</verweis> Absatz 4 und Artikel <verweis norm="Art. 46">46</verweis> erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von zwei Monaten nach Übermittlung dieses Rechtsakts an das Europäische Parlament und den Rat Einwände erhoben haben oder wenn vor Ablauf dieser Frist das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>Artikel 52</bezeichnung>
+      <titel>Dringlichkeitsverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Delegierte Rechtsakte, die gemäß diesem Artikel erlassen werden, treten umgehend in Kraft und sind anwendbar, solange keine Einwände gemäß Absatz 2 erhoben werden.</satz>
+          <satz zahl="2">Bei der Übermittlung eines delegierten Rechtsakts an das Europäische Parlament und den Rat werden die Gründe für die Anwendung des Dringlichkeitsverfahrens angegeben.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Europäische Parlament oder der Rat können gemäß dem Verfahren des Artikels <verweis norm="Art. 51">51</verweis> Absatz 5 Einwände gegen einen delegierten Rechtsakt erheben.</satz>
+          <satz zahl="2">In diesem Fall hebt die Kommission den Rechtsakt umgehend nach der Übermittlung des Beschlusses des Europäischen Parlaments oder des Rates, Einwände zu erheben, auf.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>Artikel 53</bezeichnung>
+      <titel>Aufhebung</titel>
+      <text>
+        <absatz zahl="(1)">Die Richtlinien 87/250/EWG, 90/496/EWG, 1999/10/EG, 2000/13/EG, 2002/67/EG und 2008/5/EG und die Verordnung (EG) Nr. 608/2004 werden mit Wirkung vom 13. Dezember 2014 aufgehoben.</absatz>
+        <absatz zahl="(2)">Bezugnahmen auf die aufgehobenen Rechtsakte gelten als Bezugnahmen auf die vorliegende Verordnung.</absatz>
+      </text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>Artikel 54</bezeichnung>
+      <titel>Übergangsmaßnahmen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Lebensmittel, die vor dem 13. Dezember 2014 in Verkehr gebracht oder gekennzeichnet wurden, die den Anforderungen dieser Verordnung jedoch nicht entsprechen, dürfen weiterhin vermarktet werden, bis die jeweiligen Bestände erschöpft sind.</unterabsatz>
+          <unterabsatz zahl="[2]">Lebensmittel, die vor dem 13. Dezember 2016 in Verkehr gebracht oder gekennzeichnet wurden, die den in Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe l niedergelegten Anforderungen jedoch nicht entsprechen, dürfen weiterhin vermarktet werden, bis die jeweiligen Bestände erschöpft sind.</unterabsatz>
+          <unterabsatz zahl="[3]">Lebensmittel, die vor dem 1. Januar 2014 in Verkehr gebracht oder gekennzeichnet wurden, die den in Anhang VI Teil B niedergelegten Anforderungen nicht entsprechen, dürfen weiterhin vermarktet werden, bis die jeweiligen Bestände erschöpft sind.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Zwischen dem 13. Dezember 2014 und dem 13. Dezember 2016 muss eine Nährwertdeklaration, die freiwillig bereitgestellt wird, den Artikeln <verweis norm="Art. 30">30</verweis> bis <verweis norm="Art. 35">35</verweis> entsprechen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Ungeachtet der Richtlinie 90/496/EWG, des Artikels <verweis norm="Art. 7">7</verweis> der Verordnung (EG) Nr. 1924/2006 und des Artikels <verweis norm="Art. 7">7</verweis> Absatz 3 der Verordnung (EG) Nr. 1925/2006 dürfen gemäß den Artikeln <verweis norm="Art. 30">30</verweis> bis <verweis norm="Art. 35">35</verweis> dieser Verordnung gekennzeichnete Lebensmittel vor dem 13. Dezember 2014 in Verkehr gebracht werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Ungeachtet der Verordnung (EG) Nr. 1162/2009 der Kommission vom 30. November 2009 zur Festlegung von Übergangsregelungen für die Durchführung der Verordnungen (EG) Nr. 853/2004, (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlament und des Rates dürfen gemäß Anhang VI Teil B dieser Verordnung gekennzeichnete Lebensmittel vor dem 1. Januar 2014 in Verkehr gebracht werden.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="55">
+      <bezeichnung>Artikel 55</bezeichnung>
+      <titel>Inkrafttreten und Anwendung</titel>
+      <text>
+        <unterabsatz zahl="[1]">Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</unterabsatz>
+        <unterabsatz zahl="[2]">Sie gilt ab dem 13. Dezember 2014, mit Ausnahme des Artikels <verweis norm="Art. 9">9</verweis> Absatz 1 Buchstabe l, der ab dem 13. Dezember 2016 gilt, und Anhang VI Teil B, der ab dem 1. Januar 2014 gilt.</unterabsatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten (Neufassung)</langtitel>
+    <kurztitel>RoHS-RL</kurztitel>
+    <fundstelle>ABl. L 174 vom 1.7.2011, S. 88</fundstelle>
+    <ausfertigung>2011-06-08</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2026-07-01"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02011L0065-20260701"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:50:38Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>Diese Richtlinie legt Bestimmungen für die Beschränkung der Verwendung von gefährlichen Stoffen in Elektro- und Elektronikgeräten fest, um einen Beitrag zum Schutz der menschlichen Gesundheit und der Umwelt einschließlich der umweltgerechten Verwertung und Beseitigung von Elektro- und Elektronik-Altgeräten zu leisten.</text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Richtlinie gilt vorbehaltlich des Absatzes 2 für Elektro- und Elektronikgeräte, die in die in Anhang I aufgeführten Kategorien fallen.</absatz>
+        <absatz zahl="(2)">Unbeschadet des Artikels <verweis norm="Art. 4">4</verweis> Absatz 3 und des Artikels <verweis norm="Art. 4">4</verweis> Absatz 4 sehen die Mitgliedstaaten vor, dass Elektro- und Elektronikgeräte, die zuvor nicht in den Geltungsbereich der Richtlinie 2002/95/EG fielen, den Anforderungen dieser Richtlinie jedoch nicht entsprechen würden, dennoch bis zum 22. Juli 2019 auf dem Markt bereitgestellt werden dürfen.</absatz>
+        <absatz zahl="(3)">Diese Richtlinie gilt unbeschadet der Anforderungen der Rechtsvorschriften der Union über Sicherheit und Gesundheit sowie über Chemikalien, insbesondere der Verordnung (EG) Nr. 1907/2006, sowie der Anforderungen der spezifischen Rechtsvorschriften der Union für die Abfallbewirtschaftung.</absatz>
+        <absatz zahl="(4)">Diese Richtlinie gilt nicht für:
+          <litera buchstabe="a)">Geräte, die für den Schutz der wesentlichen Sicherheitsinteressen der Mitgliedstaaten erforderlich sind, einschließlich Waffen, Munition und Kriegsmaterial für militärische Zwecke;</litera>
+          <litera buchstabe="b)">Ausrüstungsgegenstände für einen Einsatz im Weltraum;</litera>
+          <litera buchstabe="c)">Geräte, die speziell als Teil eines anderen, von dieser Richtlinie ausgenommenen oder nicht in den Geltungsbereich dieser Richtlinie fallenden Gerätetyps konzipiert sind und als ein solches Teil installiert werden sollen, die ihre Funktion nur als Teil dieses Geräts erfüllen können und die nur durch gleiche, speziell konzipierte Geräte ersetzt werden können;</litera>
+          <litera buchstabe="d)">ortsfeste industrielle Großwerkzeuge;</litera>
+          <litera buchstabe="e)">ortsfeste Großanlagen;</litera>
+          <litera buchstabe="f)">Verkehrsmittel zur Personen- oder Güterbeförderung mit Ausnahme von elektrischen Zweirad-Fahrzeugen, die nicht typgenehmigt sind;</litera>
+          <litera buchstabe="g)">bewegliche Maschinen, die nicht für den Straßenverkehr bestimmt sind und ausschließlich zur professionellen Nutzung zur Verfügung gestellt werden;</litera>
+          <litera buchstabe="h)">aktive implantierbare medizinische Geräte;</litera>
+          <litera buchstabe="i)">Photovoltaikmodule, die in einem System verwendet werden sollen, das zum ständigen Betrieb an einem bestimmten Ort zur Energieerzeugung aus Sonnenlicht für öffentliche, kommerzielle, industrielle und private Anwendungen von Fachpersonal entworfen, zusammengesetzt und installiert wurde;</litera>
+          <litera buchstabe="j)">Geräte, die ausschließlich zu Zwecken der Forschung und Entwicklung entworfen wurden und nur auf zwischenbetrieblicher Ebene bereitgestellt werden;</litera>
+          <litera buchstabe="k)">Pfeifenorgeln.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Im Sinne dieser Richtlinie bezeichnet der Ausdruck:
+        <nummer zahl="1.">„Elektro- und Elektronikgeräte“ Geräte, die zu ihrem ordnungsgemäßen Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängig sind, und Geräte zur Erzeugung, Übertragung und Messung solcher Ströme und Felder, die für den Betrieb mit Wechselstrom von höchstens 1000 Volt bzw. Gleichstrom von höchstens 1500 Volt ausgelegt sind;</nummer>
+        <nummer zahl="2.">„abhängig“ im Sinne von Nummer 1, im Hinblick auf Elektro- und Elektronikgeräte den Umstand, dass zur Erfüllung mindestens einer der beabsichtigten Funktionen elektrische Ströme oder elektromagnetische Felder benötigt werden;</nummer>
+        <nummer zahl="3.">„ortsfeste industrielle Großwerkzeuge“ eine groß angelegte Anordnung mehrerer Maschinen, Geräte und/oder Bauteile, die für eine bestimmte Anwendung gemeinsam eine Funktion erfüllen, die von Fachpersonal dauerhaft an einem bestimmten Ort installiert und abgebaut werden und die von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten werden;</nummer>
+        <nummer zahl="4.">„ortsfeste Großanlage“ eine groß angelegte Kombination von Geräten unterschiedlicher Art und gegebenenfalls weiteren Einrichtungen, die von Fachpersonal montiert und installiert werden und dazu bestimmt sind, auf Dauer an einem vorbestimmten Ort betrieben und von Fachpersonal abgebaut zu werden;</nummer>
+        <nummer zahl="5.">„Kabel“ alle Kabel mit einer Nennspannung von weniger als 250 Volt, die als Verbindungs- oder Verlängerungskabel zum Anschluss von Elektro- oder Elektronikgeräten an eine Steckdose oder zur Verbindung von zwei oder mehr Elektro- oder Elektronikgeräten dienen;</nummer>
+        <nummer zahl="6.">„Hersteller“ jede natürliche oder juristische Person, die ein Elektro- oder Elektronikgerät herstellt bzw. entwickeln oder herstellen lässt und unter ihrem eigenen Namen oder ihrer eigenen Marke vermarktet;</nummer>
+        <nummer zahl="7.">„Bevollmächtigter“ jede in der Union ansässige natürliche oder juristische Person, die von einem Hersteller schriftlich beauftragt wurde, in seinem Namen bestimmte Aufgaben wahrzunehmen;</nummer>
+        <nummer zahl="8.">„Vertreiber“ jede natürliche oder juristische Person in der Lieferkette außer dem Hersteller oder Importeur, die ein Elektro- oder Elektronikgerät auf dem Markt bereitstellt;</nummer>
+        <nummer zahl="9.">„Importeur“ jede in der Union ansässige natürliche oder juristische Person, die ein Elektro- oder Elektronikgerät aus einem Drittstaat auf dem Unionsmarkt in Verkehr bringt;</nummer>
+        <nummer zahl="10.">„Wirtschaftsakteure“ den Hersteller, den Bevollmächtigten, den Importeur und den Vertreiber;</nummer>
+        <nummer zahl="11.">„Bereitstellung auf dem Markt“ jede entgeltliche oder unentgeltliche Abgabe eines Elektro- oder Elektronikgeräts zum Vertrieb, Verbrauch oder zur Verwendung auf dem Unionsmarkt im Rahmen einer gewerblichen Tätigkeit;</nummer>
+        <nummer zahl="12.">„Inverkehrbringen“ die erstmalige Bereitstellung eines Elektro- oder Elektronikgeräts auf dem Unionsmarkt;</nummer>
+        <nummer zahl="13.">„harmonisierte Norm“ eine Norm, die von einem der in Anhang I der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft aufgeführten europäischen Normungsgremien auf der Grundlage eines Ersuchens der Kommission nach Artikel <verweis norm="Art. 6">6</verweis> der Richtlinie 98/34/EG erstellt wurde;</nummer>
+        <nummer zahl="14.">„technische Spezifikation“ ein Dokument, in dem die technischen Anforderungen vorgeschrieben sind, denen ein Produkt, ein Verfahren oder eine Dienstleistung genügen müssen;</nummer>
+        <nummer zahl="15.">„CE-Kennzeichnung“ eine Kennzeichnung, durch die der Hersteller erklärt, dass das Produkt den geltenden Anforderungen genügt, die in den Harmonisierungsrechtsvorschriften der Union über ihre Anbringung festgelegt sind;</nummer>
+        <nummer zahl="16.">„Konformitätsbewertung“ das Verfahren zur Bewertung, ob die Anforderungen dieser Richtlinie in Bezug auf Elektro- oder Elektronikgeräte erfüllt sind;</nummer>
+        <nummer zahl="17.">„Marktüberwachung“ die von den Behörden durchgeführten Tätigkeiten und von ihnen getroffenen Maßnahmen, durch die sichergestellt werden soll, dass Elektro- und Elektronikgeräte mit den Anforderungen dieser Richtlinie übereinstimmen und keine Gefährdung für die Gesundheit und Sicherheit oder andere im öffentlichen Interesse schützenswerte Bereiche darstellen;</nummer>
+        <nummer zahl="18.">„Rückruf“ jede Maßnahme, die auf Erwirkung der Rückgabe eines dem Endverbraucher bereits bereitgestellten Produkts abzielt;</nummer>
+        <nummer zahl="19.">„Rücknahme“ jede Maßnahme, mit der verhindert werden soll, dass ein in der Lieferkette befindliches Produkt auf dem Markt bereitgestellt wird;</nummer>
+        <nummer zahl="20.">„homogener Werkstoff“ einen Werkstoff von durchgehend gleichförmiger Zusammensetzung oder einen aus verschiedenen Werkstoffen bestehenden Werkstoff, der nicht durch mechanische Vorgänge wie Abschrauben, Schneiden, Zerkleinern, Mahlen und Schleifen in einzelne Werkstoffe zerlegt oder getrennt werden kann;</nummer>
+        <nummer zahl="21.">„medizinisches Gerät“ ein Medizinprodukt im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe a der Richtlinie 93/42/EWG, das ein Elektro- oder Elektronikgerät ist;</nummer>
+        <nummer zahl="22.">„In-vitro-Diagnostikum“ ein In-vitro-Diagnostikum im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe b der Richtlinie 98/79/EG;</nummer>
+        <nummer zahl="23.">„aktives implantierbares medizinisches Gerät“ jedes aktive implantierbare medizinische Gerät im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe c der Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte,</nummer>
+        <nummer zahl="24.">„industrielle Überwachungs- und Kontrollinstrumente“ Überwachungs- und Kontrollinstrumente, die ausschließlich für industrielle und gewerbliche Zwecke bestimmt sind;</nummer>
+        <nummer zahl="25.">„Verfügbarkeit eines Substitutionsprodukts“ den Umstand, dass ein Substitutionsprodukt innerhalb eines angemessenen Zeitrahmens im Vergleich zu der Zeit, die für die Herstellung und Lieferung der in Anhang II aufgeführten Stoffe erforderlich ist, hergestellt und geliefert werden kann;</nummer>
+        <nummer zahl="26.">„Zuverlässigkeit eines Substitutionsprodukts“ die Wahrscheinlichkeit, dass ein Elektro- oder Elektronikgerät mit einem Substitutionsprodukt eine erforderliche Funktion unter angegebenen Bedingungen während eines angegebenen Zeitraums fehlerfrei ausführt;</nummer>
+        <nummer zahl="27.">
+          <satz zahl="1">„Ersatzteil“ ein Einzelteil eines Elektro- oder Elektronikgeräts, das einen Bestandteil eines Elektro- und Elektronikgeräts ersetzen kann.</satz>
+          <satz zahl="2">Das Elektro- oder Elektronikgerät kann ohne diesen Bestandteil nicht ordnungsgemäß funktionieren.</satz>
+          <satz zahl="3">Die Funktionstüchtigkeit des Elektro- oder Elektronikgeräts wird wiederhergestellt oder verbessert, wenn der Bestandteil durch ein Ersatzteil ersetzt wird;</satz>
+        </nummer>
+        <nummer zahl="28.">„bewegliche Maschinen, die nicht für den Straßenverkehr bestimmt sind und ausschließlich zur professionellen Nutzung zur Verfügung gestellt werden“ Maschinen mit eigener Energieversorgung oder mit externem Antrieb über Netzkabel, die beim Betrieb entweder beweglich sein müssen oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden müssen und ausschließlich zur professionellen Nutzung zur Verfügung gestellt werden.</nummer>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Vermeidung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass in Verkehr gebrachte Elektro- und Elektronikgeräte einschließlich Kabeln und Ersatzteilen für die Reparatur, die Wiederverwendung, die Aktualisierung von Funktionen oder die Erweiterung des Leistungsvermögens keine der in Anhang II aufgeführten Stoffe enthalten.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Zwecke dieser Richtlinie wird in homogenen Werkstoffen nicht mehr als der in Anhang II aufgeführte Konzentrationshöchstwert in Gewichtsprozent toleriert.</satz>
+          <satz zahl="2">Die Kommission erlässt durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 20">20</verweis> und unter den in den Artikeln <verweis norm="Art. 21">21</verweis> und <verweis norm="Art. 22">22</verweis> festgelegten Bedingungen nähere Vorschriften über die Einhaltung dieser Konzentrationshöchstwerte, unter anderem unter Berücksichtigung der Oberflächenbeschichtungen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Absatz 1 gilt für ab dem 22. Juli 2014 in Verkehr gebrachte medizinische Geräte und Überwachungs- und Kontrollinstrumente, für ab dem 22. Juli 2016 in Verkehr gebrachte In-vitro-Diagnostika, für ab dem 22. Juli 2017 in Verkehr gebrachte industrielle Überwachungs- und Kontrollinstrumente und für alle ab dem 22. Juli 2019 in Verkehr gebrachte sonstigen Elektro- und Elektronikgeräte, die nicht in den Geltungsbereich der Richtlinie 2002/95/EG fielen.</absatz>
+        <absatz zahl="(4)">Absatz 1 gilt nicht für Kabel oder Ersatzteile für die Reparatur, die Wiederverwendung, die Aktualisierung von Funktionen oder die Erweiterung des Leistungsvermögens von
+          <litera buchstabe="a)">vor dem 1. Juli 2006 in Verkehr gebrachten Elektro- und Elektronikgeräten,</litera>
+          <litera buchstabe="b)">vor dem 22. Juli 2014 in Verkehr gebrachten medizinischen Geräten,</litera>
+          <litera buchstabe="c)">vor dem 22. Juli 2016 in Verkehr gebrachten In-vitro-Diagnostika,</litera>
+          <litera buchstabe="d)">vor dem 22. Juli 2014 in Verkehr gebrachten Überwachungs- und Kontrollinstrumenten;</litera>
+          <litera buchstabe="e)">vor dem 22. Juli 2017 in Verkehr gebrachten industriellen Überwachungs- und Kontrollinstrumenten;</litera>
+          <litera buchstabe="ea)">allen sonstigen vor dem 22. Juli 2019 in Verkehr gebrachten Elektro- und Elektronikgeräten, die nicht in den Geltungsbereich der Richtlinie 2002/95/EG fielen;</litera>
+          <litera buchstabe="f)">Elektro- und Elektronikgeräten, für die eine Ausnahme galt und die vor Auslaufen dieser Ausnahme in Verkehr gebracht wurden, soweit diese Ausnahme betroffen ist.</litera>
+        </absatz>
+        <absatz zahl="(5)">Sofern die Wiederverwendung in einem überprüfbaren geschlossenen zwischenbetrieblichen System erfolgt und den Verbrauchern mitgeteilt wird, dass Ersatzteile wiederverwendet wurden, gilt Absatz 1 nicht für die Wiederverwendung von Ersatzteilen,
+          <litera buchstabe="a)">die aus Elektro- und Elektronikgeräten ausgebaut werden, die vor dem 1. Juli 2006 in Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 1. Juli 2016 in Verkehr gebracht wurden;</litera>
+          <litera buchstabe="b)">die aus Medizinprodukten oder Überwachungs- und Kontrollinstrumenten ausgebaut werden, die vor dem 22. Juli 2014 in Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2024 in Verkehr gebracht werden;</litera>
+          <litera buchstabe="c)">die aus In-vitro-Diagnostika ausgebaut werden, die vor dem 22. Juli 2016 in Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2026 in Verkehr gebracht werden;</litera>
+          <litera buchstabe="d)">die aus industriellen Überwachungs- und Kontrollinstrumenten ausgebaut werden, die vor dem 22. Juli 2017 in Verkehr gebracht wurden, und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2027 in Verkehr gebracht werden;</litera>
+          <litera buchstabe="e)">die aus jedweden anderen Elektro- und Elektronikgeräten ausgebaut werden, die nicht in den Anwendungsbereich der Richtlinie 2002/95/EG fielen, und die vor dem 22. Juli 2019 in Verkehr gebracht und in Elektro- und Elektronikgeräten verwendet werden, die vor dem 22. Juli 2029 in Verkehr gebracht werden.</litera>
+        </absatz>
+        <absatz zahl="(6)">Absatz 1 gilt nicht für die in den Anhängen III und IV aufgeführten Verwendungszwecke.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Anpassung der Anhänge an den wissenschaftlichen und technischen Fortschritt</titel>
+      <text>
+        <absatz zahl="(1)">Zur Anpassung der Anhänge III und IV an den wissenschaftlichen und technischen Fortschritt und zur Erreichung der in Artikel <verweis norm="Art. 1">1</verweis> genannten Ziele erlässt die Kommission durch einzelne delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 20">20</verweis> und unter den in den Artikeln <verweis norm="Art. 21">21</verweis> und <verweis norm="Art. 22">22</verweis> genannten Bedingungen folgende Maßnahmen:
+          <litera buchstabe="a)">Einbeziehung von Werkstoffen und Bauteilen von Elektro- und Elektronikgeräten für bestimmte Verwendungen in die Listen in den Anhängen III und IV, sofern durch diese Einbeziehung der durch die Verordnung (EG) Nr. 1907/2006 gewährte Schutz von Umwelt und Gesundheit nicht abgeschwächt wird und wenn eine der folgenden Bedingungen erfüllt ist:
+            <litera buchstabe="-">ihre Beseitigung oder Substitution durch eine Änderung der Gerätegestaltung oder durch Werkstoffe und Bauteile, die keine der in Anhang II aufgeführten Werkstoffe oder Stoffe erfordern, ist wissenschaftlich oder technisch nicht praktikabel;</litera>
+            <litera buchstabe="-">die Zuverlässigkeit von Substitutionsprodukten ist nicht gewährleistet;</litera>
+            <litera buchstabe="-">die umweltschädigenden, gesundheitsschädigenden und die Sicherheit der Verbraucher gefährdenden Gesamtauswirkungen der Substitution überwiegen voraussichtlich die Gesamtvorteile für die Umwelt, die Gesundheit und die Sicherheit der Verbraucher.</litera>
+            <zeilenumbruch/>Bei Entscheidungen über die Einbeziehung von Werkstoffen und Bauteilen von Elektro- und Elektronikgeräten in die Listen in den Anhängen III und IV und über die Dauer jeglicher Ausnahmen sollten die Verfügbarkeit von Substitutionsprodukten und die sozioökonomischen Auswirkungen der Substitution berücksichtigt werden.<zeilenumbruch/>Bei der Entscheidung über die Dauer jeglicher Ausnahmen sollten alle möglichen nachteiligen Auswirkungen auf die Innovation berücksichtigt werden.<zeilenumbruch/>Gegebenenfalls sind die Gesamtauswirkungen der Ausnahme basierend auf dem Lebenszykluskonzept heranzuziehen.
+          </litera>
+          <litera buchstabe="b)">Streichung von Werkstoffen und Bauteilen von Elektro- und Elektronikgeräten aus den Listen in den Anhängen III und IV, wenn die unter Buchstabe a genannten Bedingungen nicht mehr erfüllt sind.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die gemäß Absatz 1 Buchstabe a erlassenen Maßnahmen haben eine Geltungsdauer von bis zu fünf Jahren für die Kategorien 1 bis 7, 10 und 11 des Anhangs I und von bis zu sieben Jahren für die Kategorien 8 und 9 des Anhangs I. Die Geltungsdauer ist im Einzelfall festzulegen und kann erneuert werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Was die am 21. Juli 2011 in Anhang III aufgeführten Ausnahmen angeht, so beträgt die erneuerbare Geltungsdauer (es sei denn, ein kürzerer Zeitraum wird festgelegt):
+            <litera buchstabe="a)">höchstens fünf Jahre ab dem 21. Juli 2011 für die Kategorien 1 bis 7 und 10 des Anhangs I;</litera>
+            <litera buchstabe="b)">höchstens sieben Jahre ab dem in Artikel <verweis norm="Art. 4">4</verweis> Absatz 3 aufgeführten einschlägigen Datum für die Kategorien 8 und 9 des Anhangs I und</litera>
+            <litera buchstabe="c)">höchstens fünf Jahre ab dem 22. Juli 2019 für die Kategorie 11 des Anhangs I.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Was die am 21. Juli 2011 in Anhang IV aufgeführten Ausnahmen angeht, so beträgt die erneuerbare Geltungsdauer höchstens sieben Jahre ab den in Artikel <verweis norm="Art. 4">4</verweis> Absatz 3 aufgeführten einschlägigen Daten, es sei denn, ein kürzerer Zeitraum wird festgelegt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Anträge auf Gewährung, Erneuerung oder Widerruf einer Ausnahme werden bei der Kommission gemäß Anhang V eingereicht.</absatz>
+        <absatz zahl="(4)">Die Kommission
+          <litera buchstabe="a)">
+            <satz zahl="1">bestätigt schriftlich den Eingang eines Antrags innerhalb von 15 Tagen nach dessen Eingang.</satz>
+            <satz zahl="2">In der Eingangsbestätigung ist das Eingangsdatum zu vermerken;</satz>
+          </litera>
+          <litera buchstabe="b)">informiert die Mitgliedstaaten unverzüglich über die Antragstellung und stellt ihnen den Antrag und alle vom Antragsteller vorgelegten zusätzlichen Informationen zur Verfügung;</litera>
+          <litera buchstabe="ba)">legt dem Antragsteller, den Mitgliedstaaten und dem Europäischen Parlament binnen eines Monats nach Eingang des Antrags einen Zeitplan für die Annahme ihrer Entscheidung über den Antrag vor;</litera>
+          <litera buchstabe="c)">veröffentlicht eine Zusammenfassung des Antrags;</litera>
+          <litera buchstabe="d)">beurteilt den Antrag und seine Begründung.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Ein Antrag auf Erneuerung einer Ausnahme muss spätestens 18 Monate vor Auslaufen der Ausnahme gestellt werden.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission entscheidet spätestens sechs Monate vor Auslaufen einer bestehenden Ausnahme über einen Antrag auf Erneuerung der Ausnahme, es sei denn, eine andere Frist ist aufgrund besonderer Umstände gerechtfertigt.</satz>
+            <satz zahl="2">Die bestehende Ausnahme bleibt so lange gültig, bis die Kommission über den Antrag auf Erneuerung entschieden hat.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Wird der Antrag auf Erneuerung einer Ausnahme abgelehnt oder wird eine Ausnahme widerrufen, so läuft die Ausnahme frühestens zwölf Monate und spätestens 18 Monate nach dem Datum der Entscheidung aus.</absatz>
+        <absatz zahl="(7)">Vor der Änderung der Anhänge konsultiert die Kommission unter anderem Wirtschaftsakteure, Betreiber von Recycling-Betrieben, Betreiber von Behandlungsanlagen, Umweltorganisationen sowie Arbeitnehmer- und Verbraucherverbände und veröffentlicht die eingegangenen Stellungnahmen.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Kommission nimmt ein einheitliches Format für die in Absatz 3 dieses Artikels genannten Anträge sowie umfassende Leitlinien für solche Anträge unter Berücksichtigung der Lage von KMU an.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 19">19</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Überprüfung und Änderung der Stoffe, die Beschränkungen unterliegen, in Anhang II</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Um die in Artikel <verweis norm="Art. 1">1</verweis> festgelegten Ziele zu erreichen und unter Berücksichtigung des Vorsorgeprinzips prüft die Kommission bis zum 22. Juli 2014, ob die Liste der Stoffe, die Beschränkungen unterliegen, in Anhang II auf der Grundlage einer eingehenden Bewertung überprüft und geändert werden muss; in der Folge prüft sie dies regelmäßig von sich aus oder nach Vorlage eines Vorschlags durch einen Mitgliedstaat, der die in Absatz 2 genannten Angaben enthält.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Überprüfung und Änderung der Liste der Stoffe, die Beschränkungen unterliegen, in Anhang II steht im Einklang mit anderen Rechtsvorschriften über chemische Stoffe, insbesondere mit der Verordnung (EG) Nr. 1907/2006, und trägt unter anderem den Anhängen XIV und XVII der genannten Verordnung Rechnung.</satz>
+            <satz zahl="2">Die Überprüfung stützt sich auf öffentlich zugängliche Informationen, die infolge der Anwendung solcher Rechtsvorschriften verfügbar sind.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Zur Überprüfung und Änderung von Anhang II berücksichtigt die Kommission insbesondere, ob ein Stoff, einschließlich Stoffen von besonders geringer Größe oder besonders geringer innerer Struktur oder Oberflächenstruktur, oder eine Gruppe ähnlicher Stoffe
+            <litera buchstabe="a)">sich negativ auf die Abfallbewirtschaftung in Bezug auf Elektro- und Elektronikgeräte auswirken könnte, etwa auf die Möglichkeiten, Elektro- und Elektronikgeräte für eine Wiederverwendung vorzubereiten oder darauf, Werkstoffe aus Elektro- und Elektronik-Altgeräten zu recyceln;</litera>
+            <litera buchstabe="b)">aufgrund seiner Verwendung bei der Vorbereitung für die Wiederverwendung, das Recycling oder eine andere Behandlung von Werkstoffen aus Elektro- und Elektronik-Altgeräten unter den derzeitigen Betriebsbedingungen mit einer unkontrollierten oder diffusen Freisetzung des Stoffs in die Umwelt verbunden sein oder zu schädlichen Rückständen oder zu Transformations- oder Zerfallsprodukten führen könnte;</litera>
+            <litera buchstabe="c)">zu einer unannehmbaren Exposition von Arbeitnehmern, die im Bereich der Sammlung oder Behandlung von Elektro- und Elektronik-Altgeräten tätig sind, führen könnte;</litera>
+            <litera buchstabe="d)">durch Substitutionsprodukt oder alternative Technologien ersetzt werden könnte, die weniger negative Auswirkungen haben.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Im Zuge dieser Überprüfung konsultiert die Kommission interessierte Kreise wie Wirtschaftsakteure, Betreiber von Recycling-Betrieben, Betreiber von Behandlungsanlagen, Umweltorganisationen sowie Arbeitnehmer- und Verbraucherverbände.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Vorschläge zur Überprüfung und Änderung der Liste der Stoffe, die Beschränkungen unterliegen, oder einer Gruppe ähnlicher Stoffe in Anhang II enthalten mindestens die folgenden Angaben:
+          <litera buchstabe="a)">präzise und klare Formulierung der vorgeschlagenen Beschränkung;</litera>
+          <litera buchstabe="b)">wissenschaftliche Erkenntnisse mit umfassenden Verweisen, die für eine Beschränkung sprechen;</litera>
+          <litera buchstabe="c)">Angaben zur Verwendung des Stoffes oder der Gruppe ähnlicher Stoffe in Elektro- und Elektronikgeräten;</litera>
+          <litera buchstabe="d)">Angaben zu schädlichen Wirkungen und zur Exposition, insbesondere bei der Abfallbewirtschaftung in Bezug auf Elektro- und Elektronikgeräte;</litera>
+          <litera buchstabe="e)">Angaben zu möglichen Substitutionsprodukten und anderen Alternativen, ihrer Verfügbarkeit und ihrer Zuverlässigkeit;</litera>
+          <litera buchstabe="f)">Begründung, warum eine unionsweite Beschränkung als am besten geeignete Maßnahme angesehen wird;</litera>
+          <litera buchstabe="g)">sozioökonomische Beurteilung.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission erlässt die in diesem Artikel aufgeführten Maßnahmen durch delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 20">20</verweis> und unter den in den Artikeln <verweis norm="Art. 21">21</verweis> und <verweis norm="Art. 22">22</verweis> genannten Bedingungen.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Verpflichtungen der Hersteller</titel>
+      <text>Die Mitgliedstaaten stellen Folgendes sicher:
+        <litera buchstabe="a)">Die Hersteller gewährleisten, wenn sie ein Elektro- und Elektronikgerät in Verkehr bringen, dass dieses gemäß den Anforderungen von Artikel <verweis norm="Art. 4">4</verweis> entworfen und hergestellt wurde.</litera>
+        <litera buchstabe="b)">Die Hersteller erstellen die erforderlichen technischen Unterlagen und führen eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG durch oder lassen sie durchführen.</litera>
+        <litera buchstabe="c)">
+          <satz zahl="1">Wurde mit dem in Buchstabe b genannten Verfahren nachgewiesen, dass das Elektro- oder Elektronikgerät den geltenden Anforderungen entspricht, stellen die Hersteller eine EU-Konformitätserklärung aus und bringen am fertigen Produkt die CE-Kennzeichnung an.</satz>
+          <satz zahl="2">Ist nach den geltenden Rechtsvorschriften der Union die Durchführung eines Konformitätsbewertungsverfahrens erforderlich, bei dem mindestens ebenso strenge Kriterien angewandt werden, so kann die Einhaltung der Anforderungen gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 dieser Richtlinie im Rahmen dieses Verfahrens nachgewiesen werden.</satz>
+          <satz zahl="3">Es können einheitliche technische Unterlagen erstellt werden.</satz>
+        </litera>
+        <litera buchstabe="d)">Die Hersteller bewahren die technischen Unterlagen und die EU-Konformitätserklärung über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder Elektronikgeräts auf.</litera>
+        <litera buchstabe="e)">
+          <satz zahl="1">Die Hersteller gewährleisten, dass Verfahren existieren, um Konformität bei Serienfertigung sicherzustellen.</satz>
+          <satz zahl="2">Änderungen an der Gestaltung des Produkts oder an seinen Merkmalen sowie Änderungen der harmonisierten Normen oder der technischen Spezifikationen, auf die bei Erklärung der Konformität von Elektro- oder Elektronikgeräten verwiesen wird, werden angemessen berücksichtigt.</satz>
+        </litera>
+        <litera buchstabe="f)">Die Hersteller führen ein Verzeichnis der nichtkonformen Elektro- und Elektronikgeräte und der Produktrückrufe und halten die Vertreiber darüber auf dem Laufenden.</litera>
+        <litera buchstabe="g)">Die Hersteller gewährleisten, dass ihre Elektro- und Elektronikgeräte eine Typen-, Chargen- oder Seriennummer oder ein anderes Kennzeichen zu ihrer Identifikation tragen, oder, falls dies aufgrund der Größe oder Art des Geräts nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in den dem Gerät beigefügten Unterlagen angegeben werden.</litera>
+        <litera buchstabe="h)">
+          <satz zahl="1">Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke und ihre Kontaktanschrift entweder auf dem Elektro- oder Elektronikgerät selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in den dem Gerät beigefügten Unterlagen an.</satz>
+          <satz zahl="2">In der Anschrift muss eine zentrale Stelle angegeben sein, unter der der Hersteller kontaktiert werden kann.</satz>
+          <satz zahl="3">Enthalten andere maßgebliche Rechtsvorschriften der Union Bestimmungen über die Anbringung des Namens und der Anschrift des Herstellers, die zumindest gleich streng sind, so finden diese Bestimmungen Anwendung.</satz>
+        </litera>
+        <litera buchstabe="i)">Hersteller, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht dieser Richtlinie entspricht, ergreifen unverzüglich die erforderlichen Korrekturmaßnahmen, um die Konformität dieses Geräts herzustellen, es gegebenenfalls vom Markt zu nehmen oder zurückzurufen, und unterrichten unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Geräte bereitgestellt haben, darüber, wobei sie ausführliche Angaben machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen.</litera>
+        <litera buchstabe="j)">Die Hersteller stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen in einer Sprache, die von dieser zuständigen nationalen Behörde leicht verstanden werden kann, zur Verfügung, die für den Nachweis der Konformität des Elektro- oder Elektronikgeräts mit der vorliegenden Richtlinie erforderlich sind, und kooperieren mit dieser Behörde auf deren Verlangen bei allen Maßnahmen, die sicherstellen sollen, dass das von ihnen in Verkehr gebrachte Elektro- oder Elektronikgerät die vorliegende Richtlinie einhält.</litera>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Verpflichtungen der Bevollmächtigten</titel>
+      <text>Die Mitgliedstaaten stellen Folgendes sicher:
+        <litera buchstabe="a)">
+          <satz zahl="1">Die Hersteller haben die Möglichkeit, schriftlich einen Bevollmächtigten zu benennen.</satz>
+          <satz zahl="2">Die Verpflichtungen gemäß Artikel <verweis norm="Art. 7">7</verweis> Buchstabe a und die Erstellung der technischen Unterlagen sind nicht Teil des Auftrags eines Bevollmächtigten.</satz>
+        </litera>
+        <litera buchstabe="b)">Ein Bevollmächtigter nimmt die Aufgaben wahr, die im Auftrag des Herstellers festgelegt sind.<zeilenumbruch/>Der Auftrag muss dem Bevollmächtigten gestatten, mindestens folgende Aufgaben wahrzunehmen:
+          <litera buchstabe="-">Bereithaltung der EU-Konformitätserklärung und der technischen Unterlagen für die nationalen Überwachungsbehörden über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder Elektronikgeräts;</litera>
+          <litera buchstabe="-">auf begründetes Verlangen einer zuständigen nationalen Behörde Bereitstellung aller erforderlichen Informationen und Unterlagen zum Nachweis der Konformität von Elektro- oder Elektronikgeräten mit dieser Richtlinie an diese Behörde;</litera>
+          <litera buchstabe="-">auf Verlangen der zuständigen nationalen Behörden Kooperation bei allen Maßnahmen, die sicherstellen sollen, dass von ihrem Auftrag umfasste Elektro- oder Elektronikgeräte die Bestimmungen dieser Richtlinie einhalten.</litera>
+        </litera>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Verpflichtungen der Importeure</titel>
+      <text>Die Mitgliedstaaten stellen Folgendes sicher:
+        <litera buchstabe="a)">Die Importeure bringen nur mit dieser Richtlinie konforme Elektro- oder Elektronikgeräte in der Union in Verkehr.</litera>
+        <litera buchstabe="b)">Bevor sie ein Elektro- oder Elektronikgerät in Verkehr bringen, gewährleisten die Importeure, dass das entsprechende Konformitätsbewertungsverfahren vom Hersteller durchgeführt wurde, und ferner, dass der Hersteller die technischen Unterlagen erstellt hat, dass das Gerät mit der CE-Kennzeichnung versehen ist und ihm die erforderlichen Unterlagen beigefügt sind und dass der Hersteller die Anforderungen von Artikel <verweis norm="Art. 7">7</verweis> Buchstaben g und h erfüllt hat.</litera>
+        <litera buchstabe="c)">Ist ein Importeur der Auffassung oder hat er Grund zu der Annahme, dass ein Elektro- oder Elektronikgerät Artikel <verweis norm="Art. 4">4</verweis> nicht entspricht, so bringt dieser Importeur dieses Gerät nicht in Verkehr, bevor die Konformität des Geräts hergestellt ist, und unterrichtet den Hersteller und die Marktüberwachungsbehörden hiervon.</litera>
+        <litera buchstabe="d)">
+          <satz zahl="1">Die Importeure geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke und ihre Kontaktanschrift auf dem Elektro- oder Elektronikgerät selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in den dem Gerät beigefügten Unterlagen an.</satz>
+          <satz zahl="2">Enthalten andere maßgebliche Rechtsvorschriften der Union Bestimmungen über die Anbringung des Namens und der Anschrift des Importeurs, die zumindest gleich streng sind, so gelten diese Bestimmungen.</satz>
+        </litera>
+        <litera buchstabe="e)">Um die Einhaltung dieser Richtlinie sicherzustellen, führen die Importeure ein Register der nicht-konformen Elektro- oder Elektronikgeräte und der Rückrufe von Elektro- oder Elektronikgeräten und halten die Vertreiber darüber auf dem Laufenden.</litera>
+        <litera buchstabe="f)">Importeure, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht dieser Richtlinie entspricht, ergreifen unverzüglich die erforderlichen Korrekturmaßnahmen, um die Konformität dieser Geräte herzustellen, sie gegebenenfalls zurückzunehmen oder zurückzurufen, und unterrichten unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Geräte bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen.</litera>
+        <litera buchstabe="g)">Die Importeure halten über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder Elektronikgeräts eine Abschrift der EU-Konformitätserklärung für die Marktüberwachungsbehörden bereit und sorgen dafür, dass diesen Behörden auf Verlangen die technischen Unterlagen vorgelegt werden können.</litera>
+        <litera buchstabe="h)">Die Importeure stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der Elektro- oder Elektronikgeräte mit der vorliegenden Richtlinie erforderlich sind, in einer Sprache zur Verfügung, die von dieser zuständigen nationalen Behörde leicht verstanden werden kann, und kooperieren mit dieser Behörde auf deren Verlangen bei allen Maßnahmen, die sicherstellen sollen, dass die Elektro- oder Elektronikgeräte, die sie in Verkehr gebracht haben, diese Richtlinie einhalten.</litera>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Verpflichtungen der Vertreiber</titel>
+      <text>Die Mitgliedstaaten stellen Folgendes sicher:
+        <litera buchstabe="a)">Vertreiber berücksichtigen die geltenden Anforderungen mit der gebührenden Sorgfalt, wenn sie Elektro- oder Elektronikgeräte auf dem Markt bereitstellen, insbesondere indem sie überprüfen, ob das Gerät mit der CE-Kennzeichnung versehen ist, ob ihm die erforderlichen Unterlagen in einer Sprache beigefügt sind, die von den Verbrauchern und sonstigen Endnutzern in dem Mitgliedstaat, in dem das Gerät auf dem Markt bereitgestellt werden soll, leicht verstanden werden kann, und ob der Hersteller und der Importeur die Anforderungen von Artikel <verweis norm="Art. 7">7</verweis> Buchstaben g und h sowie von Artikel <verweis norm="Art. 9">9</verweis> Buchstabe d erfüllt haben.</litera>
+        <litera buchstabe="b)">Ist ein Vertreiber der Auffassung oder hat er Grund zu der Annahme, dass ein Elektro- oder Elektronikgerät nicht im Einklang mit Artikel <verweis norm="Art. 4">4</verweis> steht, stellt dieser Vertreiber dieses Gerät erst auf dem Markt bereit, nachdem die Konformität des Geräts hergestellt worden ist, und unterrichtet den Hersteller oder den Importeur sowie die Marktüberwachungsbehörden darüber.</litera>
+        <litera buchstabe="c)">Vertreiber, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht dieser Richtlinie entspricht, stellen sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Konformität dieses Geräts herzustellen, sie gegebenenfalls zurückzunehmen oder zurückzurufen, und unterrichten unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie das Gerät in Verkehr gebracht haben, darüber und machen dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen.</litera>
+        <litera buchstabe="d)">Die Vertreiber stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen zur Verfügung, die für den Nachweis der Konformität von Elektro- oder Elektronikgeräten mit der vorliegenden Richtlinie erforderlich sind, und kooperieren mit dieser Behörde auf deren Verlangen bei allen Maßnahmen, die sicherstellen sollen, dass von ihnen auf dem Markt bereitgestellte Elektro- oder Elektronikgeräte diese Richtlinie einhalten.</litera>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Umstände, unter denen die Verpflichtungen der Hersteller auch für Importeure und Vertreiber gelten</titel>
+      <text>Die Mitgliedstaaten stellen sicher, dass ein Importeur oder Vertreiber für die Zwecke dieser Richtlinie als Hersteller gilt und den Verpflichtungen eines Herstellers nach Artikel <verweis norm="Art. 7">7</verweis> unterliegt, wenn er Elektro- oder Elektronikgeräte unter seinem eigenen Namen oder seiner eigenen Marke in Verkehr bringt oder bereits auf dem Markt befindliche Geräte so verändert, dass die Einhaltung der geltenden Anforderungen beeinträchtigt werden kann.</text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Identifizierung der Wirtschaftsakteure</titel>
+      <text>Die Mitgliedstaaten stellen sicher, dass die Wirtschaftsakteure den Marktüberwachungsbehörden auf Verlangen über einen Zeitraum von zehn Jahren ab dem Inverkehrbringen des Elektro- oder Elektronikgeräts die Wirtschaftsakteure benennen,
+        <litera buchstabe="a)">von denen sie ein Elektro- oder Elektronikgerät bezogen haben;</litera>
+        <litera buchstabe="b)">an die sie ein Elektro- oder Elektronikgerät abgegeben haben.</litera>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>EU-Konformitätserklärung</titel>
+      <text>
+        <absatz zahl="(1)">Die EU-Konformitätserklärung besagt, dass die Erfüllung der in Artikel <verweis norm="Art. 4">4</verweis> genannten Anforderungen nachgewiesen wurde.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die EU-Konformitätserklärung entspricht in ihrem Aufbau dem Muster in Anhang VI, enthält die in Anhang VI angegebenen Elemente und wird ständig aktualisiert.</satz>
+            <satz zahl="2">Sie wird in die Sprache oder Sprachen übersetzt, die von dem Mitgliedstaat, in dem das Produkt in Verkehr gebracht oder bereitgestellt wird, verlangt wird bzw. werden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Ist nach anderen anwendbaren Rechtsvorschriften der Union die Durchführung eines Konformitätsbewertungsverfahrens erforderlich, bei dem mindestens ebenso strenge Kriterien angewandt werden, so kann die Einhaltung der Anforderungen gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 dieser Richtlinie im Rahmen jenes Verfahrens nachgewiesen werden.</satz>
+            <satz zahl="2">Es können einheitliche technische Unterlagen ausgearbeitet werden.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Mit der Ausstellung der EU-Konformitätserklärung übernimmt der Hersteller die Verantwortung für die Konformität des Elektro- oder Elektronikgeräts mit dieser Richtlinie.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Allgemeine Grundsätze der CE-Kennzeichnung</titel>
+      <text>Für die CE-Kennzeichnung gelten die allgemeinen Grundsätze gemäß Artikel <verweis norm="Art. 30">30</verweis> der Verordnung (EG) Nr. 765/2008.</text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Vorschriften und Voraussetzungen für die Anbringung der CE-Kennzeichnung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die CE-Kennzeichnung wird gut sichtbar, leserlich und dauerhaft auf dem fertigen Elektro- oder Elektronikgerät oder seiner Datenplakette angebracht.</satz>
+          <satz zahl="2">Falls die Art des Geräts dies nicht zulässt oder nicht rechtfertigt, wird sie auf der Verpackung und den Begleitunterlagen angebracht.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die CE-Kennzeichnung wird vor dem Inverkehrbringen des Elektro- oder Elektronikgeräts angebracht.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Mitgliedstaaten bauen auf bestehenden Mechanismen auf, um eine ordnungsgemäße Anwendung des Systems der CE-Kennzeichnung zu gewährleisten, und leiten im Falle einer missbräuchlichen Verwendung der Kennzeichnung angemessene Schritte ein.</satz>
+          <satz zahl="2">Die Mitgliedstaaten führen auch Sanktionen für Verstöße ein, die bei schweren Verstößen strafrechtlicher Natur sein können.</satz>
+          <satz zahl="3">Diese Sanktionen stehen im Verhältnis zum Schweregrad des Verstoßes und stellen eine wirksame Abschreckung gegen missbräuchliche Verwendung dar.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Konformitätsvermutung</titel>
+      <text>
+        <absatz zahl="(1)">Bis zum Beweis des Gegenteils gehen die Mitgliedstaaten davon aus, dass Elektro- und Elektronikgeräte, die mit der CE-Kennzeichnung versehen sind, dieser Richtlinie entsprechen.</absatz>
+        <absatz zahl="(2)">Bei Werkstoffen, Bauteilen und Elektro- und Elektronikgeräten, an denen Prüfungen oder Messungen vorgenommen wurden, die die Einhaltung der Anforderungen gemäß Artikel <verweis norm="Art. 4">4</verweis> nachweisen, oder die nach harmonisierten Normen bewertet wurden, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, wird davon ausgegangen, dass sie den Anforderungen dieser Richtlinie entsprechen.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Förmlicher Widerspruch gegen harmonisierte Normen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist ein Mitgliedstaat oder die Kommission der Auffassung, dass eine harmonisierte Norm den von ihr abgedeckten Anforderungen nach Artikel <verweis norm="Art. 4">4</verweis> nicht vollständig entspricht, so befasst die Kommission oder der betreffende Mitgliedstaat den gemäß Artikel <verweis norm="Art. 5">5</verweis> der Richtlinie 98/34/EG eingesetzten Ausschuss mit dieser Angelegenheit unter Angabe von Gründen.</satz>
+          <satz zahl="2">Der Ausschuss nimmt nach Anhörung der einschlägigen europäischen Normungsgremien hierzu unverzüglich Stellung.</satz>
+        </absatz>
+        <absatz zahl="(2)">Unter Berücksichtigung der Stellungnahme des Ausschusses entscheidet die Kommission, ob die Verweise auf die betreffenden harmonisierten Normen im Amtsblatt der Europäischen Union zu veröffentlichen, nicht zu veröffentlichen, unter Einschränkungen zu veröffentlichen, zu belassen, unter Einschränkungen zu belassen oder zu streichen sind.</absatz>
+        <absatz zahl="(3)">Die Kommission unterrichtet das betroffene europäische Normungsgremium und beantragt erforderlichenfalls die Überprüfung der betreffenden harmonisierten Normen.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Marktüberwachung und Kontrolle von in den Unionsmarkt eingeführten Elektro- und Elektronikgeräten</titel>
+      <text>Die Mitgliedstaaten nehmen eine Marktüberwachung gemäß den Artikeln <verweis norm="Art. 15">15</verweis> bis <verweis norm="Art. 29">29</verweis> der Verordnung (EG) Nr. 765/2008 vor.</text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Ausschussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird von dem durch Artikel <verweis norm="Art. 39">39</verweis> der Richtlinie 2008/98/EG eingesetzten Ausschuss unterstützt.</satz>
+          <satz zahl="2">Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Befugnis zum Erlass der in Artikel <verweis norm="Art. 4">4</verweis> Absatz 2, Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 und Artikel <verweis norm="Art. 6">6</verweis> genannten delegierten Rechtsakte wird der Kommission für einen Zeitraum von fünf Jahren ab dem 21. Juli 2011 übertragen.</satz>
+          <satz zahl="2">Die Kommission legt spätestens sechs Monate vor Ablauf des Zeitraums von fünf Jahren einen Bericht über die übertragenen Befugnisse vor.</satz>
+          <satz zahl="3">Die Befugnisübertragung verlängert sich automatisch um Zeiträume gleicher Länge, es sei denn, das Europäische Parlament oder der Rat widerrufen sie gemäß Artikel <verweis norm="Art. 21">21</verweis>.</satz>
+        </absatz>
+        <absatz zahl="(2)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(3)">Die der Kommission übertragene Befugnis zum Erlass delegierter Rechtsakte unterliegt den in den Artikeln <verweis norm="Art. 21">21</verweis> und <verweis norm="Art. 22">22</verweis> genannten Bedingungen.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Widerruf der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die in Artikel <verweis norm="Art. 4">4</verweis> Absatz 2, Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 und Artikel <verweis norm="Art. 6">6</verweis> genannte Befugnisübertragung kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</absatz>
+        <absatz zahl="(2)">Das Organ, das ein internes Verfahren eingeleitet hat, um zu entscheiden, ob die Befugnisübertragung widerrufen werden soll, bemüht sich, das andere Organ und die Kommission innerhalb einer angemessenen Frist vor der endgültigen Beschlussfassung zu unterrichten, und nennt dabei die übertragenen Befugnisse, die widerrufen werden könnten, sowie die etwaigen Gründe für einen Widerruf.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Beschluss über den Widerruf beendet die Übertragung der in dem betreffenden Beschluss angegebenen Befugnisse.</satz>
+          <satz zahl="2">Er wird sofort oder zu einem darin angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="3">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird davon nicht berührt.</satz>
+          <satz zahl="4">Der Beschluss wird im Amtsblatt der Europäischen Union veröffentlicht.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Einwände gegen delegierte Rechtsakte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Das Europäische Parlament oder der Rat können gegen einen delegierten Rechtsakt innerhalb einer Frist von zwei Monaten ab dem Datum der Übermittlung Einwände erheben.</unterabsatz>
+          <unterabsatz zahl="[2]">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Haben bei Ablauf der in Absatz 1 genannten Frist weder das Europäische Parlament noch der Rat Einwände gegen den delegierten Rechtsakt erhoben, so wird der delegierte Rechtsakt im Amtsblatt der Europäischen Union veröffentlicht und tritt zu dem darin genannten Zeitpunkt in Kraft.</unterabsatz>
+          <unterabsatz zahl="[2]">Der delegierte Rechtsakt kann vor Ablauf dieser Frist im Amtsblatt der Europäischen Union veröffentlicht werden und in Kraft treten, wenn das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie nicht die Absicht haben, Einwände zu erheben.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Erheben das Europäische Parlament oder der Rat innerhalb der in Absatz 1 genannten Frist Einwände gegen den delegierten Rechtsakt, so tritt dieser nicht in Kraft.</satz>
+          <satz zahl="2">Das Organ, das Einwände gegen den delegierten Rechtsakt erhebt, nennt die Gründe für seine Einwände.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten legen für den Fall des Verstoßes gegen die nach Maßgabe dieser Richtlinie erlassenen innerstaatlichen Vorschriften Sanktionen fest und treffen alle erforderlichen Maßnahmen, um sicherzustellen, dass die Sanktionen umgesetzt werden.</satz>
+        <satz zahl="2">Die Sanktionen müssen wirksam und abschreckend sein und zu dem Verstoß in einem angemessenen Verhältnis stehen.</satz>
+        <satz zahl="3">Die Mitgliedstaaten teilen der Kommission diese Vorschriften bis zum 2. Januar 2013 sowie etwaige spätere Änderungen dieser Vorschriften unverzüglich mit.</satz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Überprüfung</titel>
+      <text>
+        <absatz zahl="(1)">Spätestens bis zum 22. Juli 2014 überprüft die Kommission, ob der Geltungsbereich dieser Richtlinie im Hinblick auf die in Artikel <verweis norm="Art. 2">2</verweis> genannten Elektro- und Elektronikgeräte abgeändert werden muss, und legt dem Europäischen Parlament und dem Rat einen entsprechenden Bericht und gegebenenfalls einen Gesetzgebungsvorschlag über zusätzliche Ausschlüsse für Elektro- und Elektronikgeräte vor.</absatz>
+        <absatz zahl="(2)">Spätestens bis zum 22. Juli 2021 führt die Kommission eine allgemeine Überprüfung dieser Richtlinie durch und legt dem Europäischen Parlament und dem Rat einen Bericht sowie gegebenenfalls einen Gesetzgebungsvorschlag vor.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten erlassen und veröffentlichen bis zum 2. Januar 2013 die Rechts- und Verwaltungsvorschriften, die erforderlich sind, um dieser Richtlinie nachzukommen.</satz>
+            <satz zahl="2">Sie übermitteln der Kommission unverzüglich den Wortlaut dieser Vorschriften.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Wenn die Mitgliedstaaten diese Vorschriften erlassen, nehmen sie in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+            <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten der Bezugnahme.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten einzelstaatlichen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Aufhebung</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Richtlinie 2002/95/EG, geändert durch die in Anhang VII Teil A aufgeführten Rechtsakte, wird mit Wirkung vom 3. Januar 2013 aufgehoben, unbeschadet der Verpflichtungen der Mitgliedstaaten bezüglich der Fristen für die Umsetzung der in Anhang VII Teil B aufgeführten Richtlinien in nationales Recht und deren Anwendung.</unterabsatz>
+        <unterabsatz zahl="[2]">Verweise auf die aufgehobenen Rechtsakte gelten als Verweise auf die vorliegende Richtlinie und sind nach Maßgabe der Entsprechungstabelle in Anhang VIII zu lesen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

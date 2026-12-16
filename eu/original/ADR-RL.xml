@@ -1,0 +1,983 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie 2013/11/EU des Europäischen Parlaments und des Rates vom 21. Mai 2013 über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Richtlinie über alternative Streitbeilegung in Verbraucherangelegenheiten)</langtitel>
+    <kurztitel>ADR-RL</kurztitel>
+    <fundstelle>ABl. L 165 vom 18.6.2013, S. 63</fundstelle>
+    <ausfertigung>2013-05-21</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32013L0011"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:47:21Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>
+        <satz zahl="1">Gemäß Artikel <verweis norm="Art. 169">169</verweis> Absatz 1 und Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 169">169</verweis> Absatz 2 Buchstabe a des Vertrags über die Arbeitsweise der Europäischen Union (AEUV) leistet die Union durch Maßnahmen, die sie nach Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 114">114</verweis> AEUV erlässt, einen Beitrag zur Erreichung eines hohen Verbraucherschutzniveaus.</satz>
+        <satz zahl="2">Gemäß Artikel <verweis gesetz="GRCh" normgeber="eu" norm="Art. 38">38</verweis> der Charta der Grundrechte der Europäischen Union stellt die Politik der Union ein hohes Verbraucherschutzniveau sicher.</satz>
+      </text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>
+        <satz zahl="1">Gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 26">26</verweis> Absatz 2 AEUV soll der Binnenmarkt einen Raum ohne Binnengrenzen umfassen, in dem der freie Verkehr von Waren und Dienstleistungen gewährleistet ist.</satz>
+        <satz zahl="2">Der Binnenmarkt sollte den Verbrauchern zusätzlichen Nutzen in Form besserer Qualität, größerer Vielfalt, angemessener Preise und hoher Sicherheitsstandards für Waren und Dienstleistungen bringen, was für ein hohes Verbraucherschutzniveau sorgen sollte.</satz>
+      </text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>
+        <satz zahl="1">Die Zersplitterung des Binnenmarkts ist nachteilig für die Wettbewerbsfähigkeit, das Wachstum und die Schaffung von Arbeitsplätzen in der Union.</satz>
+        <satz zahl="2">Für die Vollendung des Binnenmarkts ist es unerlässlich, direkte und indirekte Hemmnisse für das reibungslose Funktionieren des Binnenmarkts zu beseitigen und das Vertrauen der Bürger zu stärken.</satz>
+      </text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>
+        <satz zahl="1">Die Gewährleistung des Zugangs zu einfachen, effizienten, schnellen und kostengünstigen Möglichkeiten der Beilegung inländischer und grenzübergreifender Streitigkeiten, die sich aus Kauf- oder Dienstleistungsverträgen ergeben, sollte Verbrauchern zugute kommen und somit ihr Vertrauen in den Markt stärken.</satz>
+        <satz zahl="2">Dieser Zugang sollte sich sowohl auf online als auch offline getätigte Rechtsgeschäfte beziehen und ist besonders wichtig, wenn Verbraucher über die Grenzen hinweg einkaufen.</satz>
+      </text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Alternative Streitbeilegung (im Folgenden „AS“) ist eine einfache, schnelle und kostengünstige Möglichkeit der außergerichtlichen Beilegung von Streitigkeiten zwischen Verbrauchern und Unternehmern.</satz>
+        <satz zahl="2">Allerdings ist AS noch nicht in der gesamten Union hinreichend und durchgängig entwickelt.</satz>
+        <satz zahl="3">Es ist bedauerlich, dass trotz der Empfehlung der Kommission 98/257/EG vom 30. März 1998 betreffend die Grundsätze für Einrichtungen, die für die außergerichtliche Beilegung von Verbraucherrechtsstreitigkeiten zuständig sind, und der Empfehlung der Kommission 2001/310/EG vom 4. April 2001 über die Grundsätze für an der einvernehmlichen Beilegung von Verbraucherrechtsstreitigkeiten beteiligte außergerichtliche Einrichtungen, AS nicht in ordnungsgemäßer Weise aufgebaut worden ist und nicht in allen geografischen Gebieten oder Wirtschaftssektoren in der Union zufriedenstellend funktionieren.</satz>
+        <satz zahl="4">Verbraucher und Unternehmer haben noch keine Kenntnis über bestehende alternative Rechtsbehelfsverfahren, und nur ein geringer Anteil der Bürger weiß, wie eine Beschwerde bei einer AS-Stelle einzureichen ist.</satz>
+        <satz zahl="5">Sofern AS-Verfahren zur Verfügung stehen, haben sie in den verschiedenen Mitgliedstaaten ein sehr unterschiedliches Qualitätsniveau, und grenzübergreifende Streitigkeiten werden von den AS-Stellen oft nicht effektiv bearbeitet.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>
+        <satz zahl="1">Die Unterschiede der AS in Bezug auf Flächendeckung, Qualität und Bekanntheit in den Mitgliedstaaten stellen ein Hindernis für den Binnenmarkt dar und sind einer der Gründe dafür, weshalb viele Verbraucher nicht über die Grenzen hinweg einkaufen und nicht darauf vertrauen, dass mögliche Streitigkeiten mit Unternehmern auf einfache, schnelle und kostengünstige Weise beigelegt werden können.</satz>
+        <satz zahl="2">Aus den gleichen Gründen verkaufen Unternehmer möglicherweise nicht an Verbraucher in anderen Mitgliedstaaten, in denen kein ausreichender Zugang zu hochwertigen AS-Verfahren besteht.</satz>
+        <satz zahl="3">Ferner haben Unternehmer, die in einem Mitgliedstaat niedergelassen sind, in dem hochwertige AS-Verfahren nicht in ausreichendem Maß zur Verfügung stehen, einen Wettbewerbsnachteil gegenüber Unternehmern, die Zugang zu solchen Verfahren haben und somit verbraucherrechtliche Streitigkeiten schneller und kostengünstiger beilegen können.</satz>
+      </text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>
+        <satz zahl="1">Damit Verbraucher die Möglichkeiten des Binnenmarkts voll nutzen können, sollte AS für alle Arten der von dieser Richtlinie erfassten inländischen und grenzübergreifenden Streitigkeiten zur Verfügung stehen, sollten AS-Verfahren in der gesamten Union geltenden einheitlichen Qualitätsanforderungen entsprechen und sollten Verbraucher und Unternehmer von diesen Verfahren Kenntnis haben.</satz>
+        <satz zahl="2">Wegen des gestiegenen grenzübergreifenden Handels und Personenverkehrs ist es auch wichtig, dass AS-Stellen grenzübergreifende Streitigkeiten effektiv bearbeiten.</satz>
+      </text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>Wie vom Europäischen Parlament in seiner Entschließung vom 25. Oktober 2011 zu der alternativen Streitbeilegung in Zivil-, Handels- und Familiensachen und seiner Entschließung vom 20. Mai 2010 zur Schaffung eines Binnenmarkts für Verbraucher und Bürger befürwortet, sollte jeder ganzheitliche Ansatz in Bezug auf den Binnenmarkt, der Ergebnisse für seine Bürger abwirft, vorrangig ein einfaches, kostengünstiges, zweckmäßiges und zugängliches System des Rechtsschutzes schaffen.</text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>In ihrer Mitteilung vom 13. April 2011 mit dem Titel „Binnenmarktakte — Zwölf Hebel zur Förderung von Wachstum und Vertrauen — ‚Gemeinsam für neues Wachstum‘ “ bezeichnete die Kommission Rechtsvorschriften über AS auch für den elektronischen Geschäftsverkehr als einen der zwölf Hebel zur Förderung des Wachstums und des Vertrauens in den Binnenmarkt sowie der Fortschritte zu seiner Vollendung.</text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">In seinen Schlussfolgerungen vom 24.-25.</satz>
+        <satz zahl="2">März und vom 23. Oktober 2011 hat der Europäische Rat das Europäische Parlament und den Rat aufgefordert, bis Ende 2012 ein erstes Bündel vorrangiger Maßnahmen zu verabschieden, um dem Binnenmarkt neue Impulse zu geben.</satz>
+        <satz zahl="3">In seinen Schlussfolgerungen vom 30. Mai 2011 zu den Prioritäten für die Neubelebung des Binnenmarktes hat der Rat der Europäischen Union darüber hinaus die Bedeutung des elektronischen Geschäftsverkehrs hervorgehoben und zugestimmt, dass die verbraucherrechtlichen AS-Systeme kostengünstigen, einfachen und schnellen Rechtsschutz für Verbraucher und Unternehmer ermöglichen können.</satz>
+        <satz zahl="4">Die erfolgreiche Einführung dieser Systeme erfordert nachhaltiges politisches Engagement und Förderung seitens aller Akteure, ohne die Erschwinglichkeit, Transparenz, Flexibilität, Geschwindigkeit und Qualität der Entscheidungsfindung der AS-Stellen, die in den Anwendungsbereich dieser Richtlinie fallen, zu gefährden.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>Angesichts der zunehmenden Bedeutung des elektronischen Geschäftsverkehrs und insbesondere des grenzübergreifenden Handels als eine Säule der Wirtschaftstätigkeit der Union sind eine gut funktionierende AS-Infrastruktur für verbraucherrechtliche Streitigkeiten und ein angemessen berücksichtigter Rahmen zur Online-Streitbeilegung (im Folgenden „OS“) für verbraucherrechtliche Streitigkeiten, die sich aus Online-Rechtsgeschäften ergeben, notwendig, um das Ziel der Binnenmarktakte, die Stärkung des Vertrauens der Bürger in den Binnenmarkt, zu erreichen.</text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie und die Verordnung (EU) Nr. 524/2013 des Europäischen Parlaments und des Rates vom 21. Mai 2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten sind zwei Gesetzgebungsinstrumente, die in einem engen Zusammenhang stehen und einander ergänzen.</satz>
+        <satz zahl="2">In der Verordnung (EU) Nr. 524/2013 ist die Einrichtung einer Plattform für die Online-Streitbeilegung (im Folgenden „OS-Plattform“) vorgesehen, die Verbrauchern und Unternehmern eine zentrale Anlaufstelle für die außergerichtliche Beilegung von Online-Streitigkeiten — durch AS-Stellen, die mit der Plattform verknüpft sind und AS mittels hochwertiger AS-Verfahren bereitstellen — bietet.</satz>
+        <satz zahl="3">Die Verfügbarkeit hochwertiger AS-Stellen in der gesamten Union ist somit eine Vorbedingung für das ordnungsgemäße Funktionieren der OS-Plattform.</satz>
+      </text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte nicht für nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse gelten.</satz>
+        <satz zahl="2">Nichtwirtschaftliche Dienstleistungen sind Dienstleistungen, die nicht für eine wirtschaftliche Gegenleistung erbracht werden.</satz>
+        <satz zahl="3">Daher sollten nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse, die vom Staat oder im Namen des Staates ohne Entgelt erbracht werden, unabhängig von der Rechtsform, durch die diese Dienstleistungen erbracht werden, nicht unter diese Richtlinie fallen.</satz>
+      </text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>Diese Richtlinie sollte darüber hinaus nicht für Gesundheitsdienstleistungen im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Buchstabe a der Richtlinie 2011/24/EU des Europäischen Parlaments und des Rates vom 9. März 2011 über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung gelten.</text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Die Entwicklung einer gut funktionierenden AS innerhalb der Union ist notwendig, um das Vertrauen der Verbraucher in den Binnenmarkt — unter Einschluss des elektronischen Geschäftsverkehrs — zu stärken und das Potenzial und die Möglichkeiten des grenzübergreifenden und elektronischen Handels in der Praxis auszuschöpfen.</satz>
+        <satz zahl="2">Diese Entwicklung sollte unter Wahrung der jeweiligen innerstaatlichen Rechtstraditionen auf den vorhandenen AS-Verfahren in den Mitgliedstaaten aufbauen.</satz>
+        <satz zahl="3">Sowohl bestehende als auch neu eingerichtete gut funktionierende Streitbeilegungsstellen, die den Qualitätsanforderungen dieser Richtlinie entsprechen, sollten als „AS-Stellen“ im Sinne dieser Richtlinie angesehen werden.</satz>
+        <satz zahl="4">Die Verbreitung der AS kann außerdem für jene Mitgliedstaaten von Bedeutung sein, in denen es einen beträchtlichen Rückstand an anhängigen Gerichtsverfahren gibt, wodurch Unionsbürgern das Recht auf einen fairen Prozess innerhalb einer angemessenen Frist vorenthalten wird.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte für Streitigkeiten zwischen Verbrauchern und Unternehmern über vertragliche Verpflichtungen gelten, die sich aus sowohl online als auch offline geschlossenen Kaufverträgen oder Dienstleitungsverträgen in allen Wirtschaftssektoren außer den ausgenommenen Sektoren ergeben.</satz>
+        <satz zahl="2">Dazu sollten Streitigkeiten gehören, die sich aus dem Verkauf oder der Bereitstellung digitaler Inhalte gegen Entgelt ergeben.</satz>
+        <satz zahl="3">Diese Richtlinie sollte für Beschwerden von Verbrauchern gegen Unternehmer gelten.</satz>
+        <satz zahl="4">Sie sollte nicht für Beschwerden von Unternehmern gegen Verbraucher oder für Streitigkeiten zwischen Unternehmern gelten.</satz>
+        <satz zahl="5">Allerdings sollte sie die Mitgliedstaaten nicht daran hindern, Bestimmungen über Verfahren zur außergerichtlichen Beilegung solcher Streitigkeiten einzuführen oder beizubehalten.</satz>
+      </text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten nationale Bestimmungen für nicht unter diese Richtlinie fallende Verfahren beibehalten oder einführen können, wie interne Beschwerdeverfahren, die vom Unternehmer betrieben werden.</satz>
+        <satz zahl="2">Solche internen Beschwerdeverfahren können ein effektives Mittel zur frühzeitigen Beilegung verbraucherrechtlicher Streitigkeiten darstellen.</satz>
+      </text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>
+        <satz zahl="1">Die Definition des Begriffs „Verbraucher“ sollte natürliche Personen, die außerhalb ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit handeln, umfassen.</satz>
+        <satz zahl="2">Wird ein Vertrag jedoch teils im Rahmen, teils außerhalb des Rahmens des Gewerbes einer Person abgeschlossen (Verträge mit doppeltem Zweck) und ist der gewerbliche Zweck so gering, dass er im Gesamtkontext des Geschäfts als nicht überwiegend erscheint, sollte die betreffende Person ebenfalls als Verbraucher gelten.</satz>
+      </text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>
+        <satz zahl="1">Einige bestehende Rechtsakte der Union enthalten bereits Bestimmungen über AS.</satz>
+        <satz zahl="2">Damit für Rechtssicherheit gesorgt ist, sollte vorgesehen werden, dass diese Richtlinie bei Kollisionen Vorrang hat, außer es ist in ihr ausdrücklich etwas anderes vorgesehen.</satz>
+        <satz zahl="3">Insbesondere sollte diese Richtlinie die Richtlinie 2008/52/EG des Europäischen Parlaments und des Rates vom 21. Mai 2008 über bestimmte Aspekte der Mediation in Zivil- und Handelssachen nicht berühren, die bereits einen Rahmen für Mediationssysteme auf Unionsebene für grenzübergreifende Streitfälle schafft, ohne dass die Anwendung jener Richtlinie auf interne Mediationssysteme ausgeschlossen wird.</satz>
+        <satz zahl="4">Die vorliegende Richtlinie soll horizontal für alle Arten von AS-Verfahren gelten, einschließlich der von der Richtlinie 2008/52/EG erfassten AS-Verfahren.</satz>
+      </text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>
+        <satz zahl="1">Nicht nur innerhalb der Union, sondern auch innerhalb der Mitgliedstaaten gibt es sehr unterschiedliche AS-Stellen.</satz>
+        <satz zahl="2">Diese Richtlinie sollte für alle gemäß dieser Richtlinie in einer Liste geführten Stellen gelten, die auf Dauer eingerichtet sind und die Beilegung von Streitigkeiten zwischen einem Verbraucher und einem Unternehmer in einem AS-Verfahren anbieten.</satz>
+        <satz zahl="3">Diese Richtlinie kann auch, wenn die Mitgliedstaaten dies beschließen, Streitbeilegungsstellen erfassen, die den Parteien verbindliche Lösungen auferlegen.</satz>
+        <satz zahl="4">Ein außergerichtliches Verfahren, das ad hoc für eine einzelne Streitigkeit zwischen einem Verbraucher und einem Unternehmer eingerichtet wird, sollte jedoch nicht als AS-Verfahren gelten.</satz>
+      </text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>
+        <satz zahl="1">Innerhalb der Union und auch innerhalb der Mitgliedstaaten gibt es ebenso sehr unterschiedliche AS-Verfahren.</satz>
+        <satz zahl="2">Dies können Verfahren sein, mit denen eine AS-Stelle die Parteien mit dem Ziel zusammenbringt, sie zu einer gütlichen Einigung zu veranlassen, oder Verfahren, mit denen eine AS-Stelle eine Lösung vorschlägt, oder Verfahren, mit denen eine AS-Stelle eine Lösung auferlegt.</satz>
+        <satz zahl="3">Es kann sich auch um eine Kombination von zwei oder mehr derartigen Verfahren handeln.</satz>
+        <satz zahl="4">Diese Richtlinie sollte die Gestalt der AS-Verfahren in den Mitgliedstaaten unberührt lassen.</satz>
+      </text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>
+        <satz zahl="1">Verfahren vor Streitbeilegungsstellen, bei denen die mit der Streitbeilegung betrauten natürlichen Personen ausschließlich vom Unternehmer beschäftigt werden oder ausschließlich von diesem irgendeine Art von Vergütung erhalten, sind häufig einem Interessenkonflikt ausgesetzt.</satz>
+        <satz zahl="2">Daher sollten diese Verfahren grundsätzlich aus dem Anwendungsbereich dieser Richtlinie ausgenommen werden, es sei denn, ein Mitgliedstaat beschließt, dass diese Verfahren als AS-Verfahren gemäß dieser Richtlinie anerkannt werden können, und sofern diese Stellen den in dieser Richtlinie dargelegten spezifischen Anforderungen in Bezug auf Unabhängigkeit und Unparteilichkeit vollständig genügen.</satz>
+        <satz zahl="3">AS-Stellen, die eine Streitbeilegung im Wege derartiger Verfahren anbieten, sollten einer regelmäßigen Bewertung hinsichtlich ihrer Erfüllung der Qualitätsanforderungen dieser Richtlinie, einschließlich der besonderen zusätzlichen Anforderungen, mit denen ihre Unabhängigkeit sichergestellt wird, unterworfen werden.</satz>
+      </text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte weder für Verfahren vor vom Unternehmer betriebenen Verbraucherbeschwerdestellen noch für unmittelbare Verhandlungen zwischen den Parteien gelten.</satz>
+        <satz zahl="2">Außerdem sollte sie nicht in Fällen gelten, in denen ein Richter im Rahmen eines Gerichtsverfahrens versucht, eine gütliche Einigung herbeizuführen.</satz>
+      </text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten dafür sorgen, dass unter diese Richtlinie fallende Streitigkeiten einer AS-Stelle vorgelegt werden können, die die Anforderungen dieser Richtlinie erfüllt und gemäß der Richtlinie in einer Liste geführt wird.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten die Möglichkeit haben, dieser Pflicht dadurch nachzukommen, dass sie entweder auf bereits bestehende gut funktionierende AS-Stellen zurückgreifen und gegebenenfalls deren Zuständigkeitsbereich anpassen, oder dadurch, dass sie die Einrichtung neuer AS-Stellen vorsehen.</satz>
+        <satz zahl="3">Diese Richtlinie sollte die Arbeit bestehender Streitbeilegungsstellen, die im Rahmen nationaler Verbraucherschutzbehörden der Mitgliedstaaten tätig sind, nicht einschränken, sofern dort staatliche Bedienstete mit der Streitbeilegung betraut sind.</satz>
+        <satz zahl="4">Staatliche Bedienstete sollten als Vertreter sowohl der Verbraucher- als auch der Unternehmerinteressen gelten.</satz>
+        <satz zahl="5">Diese Richtlinie sollte die Mitgliedstaaten nicht zur Schaffung einer speziellen AS-Stelle für jeden Einzelhandelssektor verpflichten.</satz>
+        <satz zahl="6">Falls dies erforderlich ist, um die vollständige sektorspezifische und geografische Abdeckung durch AS und den Zugang zu AS zu gewährleisten, sollten die Mitgliedstaaten die Möglichkeit haben, die Einrichtung einer ergänzenden AS-Stelle vorzusehen, die für diejenigen Streitigkeiten zuständig ist, die nicht in die Zuständigkeit anderer spezieller AS-Stellen fallen.</satz>
+        <satz zahl="7">Ergänzende AS-Stellen sollen Verbrauchern und Unternehmern Sicherheit bieten, indem gewährleistet wird, dass keine Lücken hinsichtlich des Zugangs zu AS-Stellen bestehen.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte die Mitgliedstaaten nicht daran hindern, Rechtsvorschriften über Verfahren zur außergerichtlichen Beilegung von verbrauchervertraglichen Streitigkeiten beizubehalten oder einzuführen, die den in dieser Richtlinie festgelegten Anforderungen genügen.</satz>
+        <satz zahl="2">Darüber hinaus sollten AS-Stellen im Hinblick auf ihren effektiven Betrieb die Möglichkeit haben, im Einklang mit den Rechtsvorschriften des Mitgliedstaats, in dem sie eingerichtet sind, Verfahrensregeln beizubehalten oder einzuführen, nach denen sie unter bestimmten Umständen ablehnen können, sich mit Streitigkeiten zu befassen, beispielsweise wenn eine Streitigkeit zu komplex ist und deshalb besser vor Gericht gelöst werden sollte.</satz>
+        <satz zahl="3">Verfahrensregeln, die es den AS-Stellen ermöglichen, die Behandlung einer Streitigkeit abzulehnen, sollten jedoch den Zugang der Verbraucher zu AS-Verfahren nicht erheblich beeinträchtigen, einschließlich im Fall von grenzübergreifenden Streitigkeiten.</satz>
+        <satz zahl="4">Die Mitgliedstaaten sollten daher bei der Festlegung von Schwellenbeträgen stets berücksichtigen, dass der tatsächliche Wert des Streitgegenstandes in den einzelnen Mitgliedstaaten unterschiedlich sein kann und die Festlegung eines unverhältnismäßig hohen Schwellenwertes in einem Mitgliedstaat den Zugang zu AS-Verfahren für Verbraucher aus anderen Mitgliedstaaten beeinträchtigen könnte.</satz>
+        <satz zahl="5">Die Mitgliedstaaten sollten nicht verpflichtet sein, dafür zu sorgen, dass der Verbraucher seine Beschwerde bei einer anderen AS-Stelle einreichen kann, wenn eine AS-Stelle, bei der die Beschwerde zuerst eingereicht wurde, es aufgrund ihrer Verfahrensregeln abgelehnt hat, sich damit zu befassen.</satz>
+        <satz zahl="6">In solchen Fällen sollte gelten, dass die Mitgliedstaaten ihrer Pflicht zur Gewährleistung der vollständigen Abdeckung der AS-Stellen nachgekommen sind.</satz>
+      </text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte es ermöglichen, dass in einem Mitgliedstaat niedergelassene Unternehmer in den Zuständigkeitsbereich einer AS-Stelle fallen, die in einem anderen Mitgliedstaat niedergelassen ist.</satz>
+        <satz zahl="2">Um die Abdeckung und den Zugang der Verbraucher zu AS in der Union zu verbessern, sollten die Mitgliedstaaten die Möglichkeit haben, zu beschließen, sich auf AS-Stellen mit Sitz in einem anderen Mitgliedstaat oder regionale, länderübergreifende oder europaweite AS-Stellen zu stützen, wenn Unternehmer aus unterschiedlichen Mitgliedstaaten in den Zuständigkeitsbereich derselben AS-Stelle fallen.</satz>
+        <satz zahl="3">Die Inanspruchnahme von AS-Stellen mit Sitz in einem anderen Mitgliedstaat oder länderübergreifender oder europaweiter AS-Stellen sollte jedoch unbeschadet der Verantwortung der Mitgliedstaaten erfolgen, die vollständige Abdeckung durch und den Zugang zu AS-Stellen zu gewährleisten.</satz>
+      </text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte das Recht der Mitgliedstaaten zur Beibehaltung oder Einführung von AS-Verfahren zur Beilegung mehrerer gleicher oder ähnlicher Streitigkeiten zwischen einem Unternehmer und mehreren Verbrauchern unberührt lassen.</satz>
+        <satz zahl="2">Umfassende Folgenabschätzungen zu kollektiven außergerichtlichen Vergleichen sollten durchgeführt werden, bevor diese Vergleiche auf Unionsebene vorgeschlagen werden.</satz>
+        <satz zahl="3">Ein effektives System des kollektiven Rechtsschutzes und der leichte Zugang zu AS sollten einander ergänzende und nicht sich gegenseitig ausschließende Verfahren sein.</satz>
+      </text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>Die Verarbeitung von Informationen über unter diese Richtlinie fallende Streitigkeiten sollte mit den Regelungen zum Schutz persönlicher Daten vereinbar sein, die von den Mitgliedstaaten durch Rechts- oder Verwaltungsvorschriften zur Umsetzung der Richtlinie 95/46/EG des Europäischen Parlaments und des Rates vom 24. Oktober 1995 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr erlassen wurden.</text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>
+        <satz zahl="1">Vertraulichkeit und Privatsphäre sollten während des AS-Verfahrens jederzeit gewährleistet sein.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten zum Schutz der Vertraulichkeit der AS-Verfahren in nachfolgenden zivil- und handelsrechtlichen Gerichts- oder Schiedsverfahren angeregt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten gleichwohl gewährleisten, dass AS-Stellen alle systematischen oder signifikanten Problemstellungen, die häufig auftreten und zu Streitigkeiten zwischen Verbrauchern und Unternehmern führen, öffentlich zugänglich machen.</satz>
+        <satz zahl="2">Die diesbezüglichen Informationen könnten von Empfehlungen begleitet sein, wie derartige Probleme in Zukunft vermieden oder gelöst werden können, um die Standards der Unternehmer zu erhöhen und den Austausch von Informationen und bewährten Verfahren zu fördern.</satz>
+      </text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>Die Mitgliedstaaten sollten gewährleisten, dass AS-Stellen in Bezug auf Verbraucher und Unternehmer Streitigkeiten in fairer, praktischer und verhältnismäßiger Art und Weise auf der Grundlage einer objektiven Bewertung der Umstände der Beschwerde und unter gebührender Berücksichtigung der Rechte der Parteien beilegen.</text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>
+        <satz zahl="1">Die Unabhängigkeit und Integrität der AS-Stellen ist wesentlich für das Vertrauen der Bürger darin, dass AS-Verfahren ihnen ein faires und unabhängiges Ergebnis ermöglichen.</satz>
+        <satz zahl="2">Die natürlichen Personen oder kollegialen Gremien, die für AS verantwortlich sind, sollten unabhängig von all denen sein, die ein Interesse am Ergebnis haben könnten; sie sollten darüber hinaus keinem Interessenkonflikt unterworfen sein, der sie davon abhalten könnte, eine Entscheidung in fairer, unparteiischer und unabhängiger Art und Weise zu treffen.</satz>
+      </text>
+    </norm>
+    <norm id="E33" typ="erwaegungsgrund">
+      <bezeichnung>E33</bezeichnung>
+      <text>
+        <satz zahl="1">Die mit AS betrauten natürlichen Personen sollten nur dann als unparteiisch gelten, wenn auf sie kein Druck ausgeübt werden kann, der ihre Haltung gegenüber der Streitigkeit beeinflussen könnte.</satz>
+        <satz zahl="2">Um die Unabhängigkeit ihres Handelns zu gewährleisten, sollten diese Personen auch für einen ausreichend langen Zeitraum berufen werden, und sie sollten an keine Weisungen einer Partei oder ihrer Vertreter gebunden sein.</satz>
+      </text>
+    </norm>
+    <norm id="E34" typ="erwaegungsgrund">
+      <bezeichnung>E34</bezeichnung>
+      <text>
+        <satz zahl="1">Damit keine Interessenkonflikte auftreten, sollten die mit AS betrauten natürlichen Personen alle Umstände offenlegen, die geeignet sind, ihre Unabhängigkeit und Unparteilichkeit zu beeinträchtigen oder Interessenkonflikte mit einer der Parteien der Streitigkeit, die sie beilegen sollen, entstehen zu lassen.</satz>
+        <satz zahl="2">Hierbei könnte es sich um ein direktes oder indirektes finanzielles Interesse am Ausgang des AS-Verfahrens oder um eine persönliche oder geschäftliche Beziehung mit einer oder mehreren der Parteien innerhalb der drei Jahre vor Beginn der Amtszeit der betreffenden natürlichen Personen, einschließlich ihrer Tätigkeit — außer zum Zweck der AS — für einen Berufs- oder Wirtschaftsverband, dessen Mitglied eine der Parteien ist, oder für ein anderes Mitglied des Berufs- oder Wirtschaftsverbands handeln.</satz>
+      </text>
+    </norm>
+    <norm id="E35" typ="erwaegungsgrund">
+      <bezeichnung>E35</bezeichnung>
+      <text>
+        <satz zahl="1">Es muss insbesondere dafür gesorgt werden, dass kein derartiger Druck vorhanden ist, wenn die mit AS betrauten natürlichen Personen vom Unternehmer beschäftigt werden oder von diesem irgendeine Art von Vergütung erhalten.</satz>
+        <satz zahl="2">Daher sollten spezifische Anforderungen für den Fall vorgesehen werden, dass die Mitgliedstaaten beschließen, dass Streitbeilegungsverfahren als AS-Verfahren gemäß dieser Richtlinie gelten können.</satz>
+        <satz zahl="3">Wenn mit der AS betraute natürliche Personen ausschließlich von einem Berufs- oder Wirtschaftsverband, dessen Mitglied der Unternehmer ist, beschäftigt werden oder irgendeine Art von Vergütung erhalten, sollten ihnen ein getrennter zweckgebundener Haushalt in ausreichender Höhe für die Ausübung ihrer Aufgaben zur Verfügung stehen.</satz>
+      </text>
+    </norm>
+    <norm id="E36" typ="erwaegungsgrund">
+      <bezeichnung>E36</bezeichnung>
+      <text>
+        <satz zahl="1">Für den Erfolg der AS und besonders für das nötige Vertrauen in die sie betreffenden AS-Verfahren ist es entscheidend, dass die mit der AS betrauten natürlichen Personen über das erforderliche Fachwissen, einschließlich eines allgemeinen Rechtsverständnisses, verfügen.</satz>
+        <satz zahl="2">Insbesondere sollten diese Personen über ausreichende allgemeine Rechtskenntnisse verfügen, um die rechtlichen Folgen der Streitigkeit zu verstehen, wobei es nicht erforderlich sein sollte, dass sie für den Berufsstand der Juristen qualifiziert sind.</satz>
+      </text>
+    </norm>
+    <norm id="E37" typ="erwaegungsgrund">
+      <bezeichnung>E37</bezeichnung>
+      <text>
+        <satz zahl="1">Die Anwendung bestimmter Qualitätsgrundsätze auf AS-Verfahren stärkt das Vertrauen sowohl der Verbraucher als auch der Unternehmer in diese Verfahren.</satz>
+        <satz zahl="2">Solche Qualitätsgrundsätze wurden auf Unionsebene erstmals in den Empfehlungen 98/257/EG und 2001/310/EG entwickelt.</satz>
+        <satz zahl="3">Diese Richtlinie verleiht einigen der in den genannten Empfehlungen der Kommission verankerten Grundsätzen Verbindlichkeit und legt damit ein Bündel von Qualitätsanforderungen fest, die für alle AS-Verfahren gelten, die von einer der Kommission gemeldeten AS-Stelle durchgeführt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E38" typ="erwaegungsgrund">
+      <bezeichnung>E38</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte Qualitätsanforderungen für AS-Stellen schaffen, die das gleiche Schutzniveau und die gleichen Rechte für die Verbraucher sowohl bei inländischen als auch bei grenzübergreifenden Streitigkeiten gewährleisten sollten.</satz>
+        <satz zahl="2">Die Richtlinie sollte die Mitgliedstaaten nicht daran hindern, Vorschriften zu erlassen oder beizubehalten, die über die Regelungen in dieser Richtlinie hinausgehen.</satz>
+      </text>
+    </norm>
+    <norm id="E39" typ="erwaegungsgrund">
+      <bezeichnung>E39</bezeichnung>
+      <text>
+        <satz zahl="1">AS-Stellen sollten zugänglich und transparent sein.</satz>
+        <satz zahl="2">Zur Gewährleistung der Transparenz von AS-Stellen und AS-Verfahren ist es erforderlich, dass die Parteien vor einer etwaigen Einleitung eines AS-Verfahrens klare und zugängliche Informationen erhalten, die sie benötigen, um eine fundierte Entscheidung treffen zu können.</satz>
+        <satz zahl="3">Die Bereitstellung dieser Informationen für Unternehmer sollte nicht verpflichtend sein, wenn ihre Teilnahme an AS-Verfahren durch nationales Recht vorgeschrieben ist.</satz>
+      </text>
+    </norm>
+    <norm id="E40" typ="erwaegungsgrund">
+      <bezeichnung>E40</bezeichnung>
+      <text>
+        <satz zahl="1">Gut funktionierende AS-Stellen sollten online und offline Streitbeilegungsverfahren zügig innerhalb von 90 Kalendertagen abschließen, gerechnet vom Zeitpunkt des Eingangs der vollständigen Beschwerdeakte mit allen einschlägigen Unterlagen zu der betreffenden Beschwerde bei der AS-Stelle bis zu dem Zeitpunkt, zu dem das Ergebnis des AS-Verfahrens bekannt gegeben wird.</satz>
+        <satz zahl="2">Die AS-Stelle, bei der eine Beschwerde eingereicht wurde, sollte die Parteien benachrichtigen, nachdem sie alle zur Durchführung des AS-Verfahrens nötigen Unterlagen erhalten hat.</satz>
+        <satz zahl="3">In hoch komplexen Ausnahmefällen, einschließlich in Fällen, in denen eine der Parteien aus berechtigten Gründen nicht an dem AS-Verfahren teilnehmen kann, sollten die AS-Stellen die Möglichkeit haben, die Frist zwecks Prüfung des jeweiligen Falls zu verlängern.</satz>
+        <satz zahl="4">Die Parteien sind von jeder derartigen Fristverlängerung und von der zu erwartenden Zeitspanne bis zur Beilegung der Streitigkeit zu unterrichten.</satz>
+      </text>
+    </norm>
+    <norm id="E41" typ="erwaegungsgrund">
+      <bezeichnung>E41</bezeichnung>
+      <text>
+        <satz zahl="1">AS-Verfahren sollten für Verbraucher vorzugsweise kostenlos sein.</satz>
+        <satz zahl="2">Werden Kosten geltend gemacht, sollten die AS-Verfahren für die Verbraucher zugänglich, attraktiv und mit niedrigen Kosten verbunden sein.</satz>
+        <satz zahl="3">Daher sollten die Kosten eine Schutzgebühr nicht übersteigen.</satz>
+      </text>
+    </norm>
+    <norm id="E42" typ="erwaegungsgrund">
+      <bezeichnung>E42</bezeichnung>
+      <text>
+        <satz zahl="1">AS-Verfahren sollten fair sein, sodass die Parteien einer Streitigkeit in vollem Umfang über ihre Rechte und die Folgen von Entscheidungen, die sie im Rahmen eines AS-Verfahrens treffen, informiert sind.</satz>
+        <satz zahl="2">AS-Stellen sollten die Verbraucher über ihre Rechte informieren, bevor sie einer vorgeschlagenen Lösung zustimmen oder diese befolgen.</satz>
+        <satz zahl="3">Beide Parteien sollten ihre Angaben und Nachweise auch einreichen können, ohne persönlich anwesend zu sein.</satz>
+      </text>
+    </norm>
+    <norm id="E43" typ="erwaegungsgrund">
+      <bezeichnung>E43</bezeichnung>
+      <text>
+        <satz zahl="1">Eine Vereinbarung zwischen einem Verbraucher und einem Unternehmer darüber, Beschwerden bei einer AS-Stelle einzureichen, sollte für den Verbraucher nicht bindend sein, wenn sie vor dem Entstehen der Streitigkeit getroffen wurde und wenn sie dazu führt, dass dem Verbraucher das Recht entzogen wird, die Gerichte für die Beilegung des Streitfalls anzurufen.</satz>
+        <satz zahl="2">Ferner sollte bei AS-Verfahren, bei denen die Streitigkeit durch das Auferlegen einer verbindlichen Lösung beigelegt werden soll, die auferlegte Lösung nur dann verbindlich für die Parteien sein, wenn die Parteien vorher über den verbindlichen Charakter der Lösung informiert wurden und sie dies ausdrücklich akzeptiert haben.</satz>
+        <satz zahl="3">Die ausdrückliche Zustimmung des Unternehmers sollte nicht erforderlich sein, wenn in den nationalen Rechtsvorschriften bestimmt ist, dass diese Lösungen für die Unternehmer verbindlich sind.</satz>
+      </text>
+    </norm>
+    <norm id="E44" typ="erwaegungsgrund">
+      <bezeichnung>E44</bezeichnung>
+      <text>
+        <satz zahl="1">In AS-Verfahren, bei denen die Streitigkeit beigelegt werden soll, indem dem Verbraucher eine Lösung auferlegt wird, sollte die auferlegte Lösung — sofern keine Rechtskollision vorliegt — nicht dazu führen, dass der Verbraucher den Schutz verliert, der ihm durch die Bestimmungen gewährt wird, von denen gemäß dem Recht des Mitgliedstaats, in dem der Verbraucher und der Unternehmer ihren gewöhnlichen Aufenthalt haben, nicht durch Vereinbarung abgewichen werden darf.</satz>
+        <satz zahl="2">Liegt eine Rechtskollision vor, bei der das für den Kauf- oder Dienstleistungsvertrag geltende Recht gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 2 der Verordnung (EG) Nr. 593/2008 des Europäischen Parlaments und des Rates vom 17. Juni 2008 über das auf vertragliche Schuldverhältnisse anzuwendende Recht (Rom I) bestimmt wird, so sollte die von der AS-Stelle auferlegte Lösung nicht dazu führen, dass der Verbraucher den Schutz verliert, der ihm durch die Bestimmungen gewährt wird, von denen nicht durch Vereinbarung gemäß dem Recht des Mitgliedstaats, in dem der Verbraucher seinen gewöhnlichen Aufenthalt hat, abgewichen werden darf.</satz>
+        <satz zahl="3">Liegt eine Rechtskollision vor, bei der das für den Kauf- oder Dienstleistungsvertrag geltende Recht gemäß Artikel <verweis norm="Art. 5">5</verweis> Absätze 1 bis 3 des Übereinkommens von Rom vom 19. Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht bestimmt wird, so sollte die von der AS-Stelle auferlegte Lösung nicht dazu führen, dass der Verbraucher den Schutz verliert, der dem Verbraucher durch die zwingenden Vorschriften des Rechts des Mitgliedstaats, in dem der Verbraucher seinen gewöhnlichen Aufenthalt hat, gewährt wird.</satz>
+      </text>
+    </norm>
+    <norm id="E45" typ="erwaegungsgrund">
+      <bezeichnung>E45</bezeichnung>
+      <text>
+        <satz zahl="1">Das Recht auf einen wirksamen Rechtsbehelf und das Recht auf ein unparteiisches Gericht gehören zu den durch Artikel <verweis gesetz="GRCh" normgeber="eu" norm="Art. 47">47</verweis> der Charta der Grundrechte der Europäischen Union niedergelegten Grundrechten.</satz>
+        <satz zahl="2">Daher dürfen AS-Verfahren nicht so gestaltet sein, dass sie gerichtliche Verfahren ersetzen oder Verbrauchern oder Unternehmern das Recht nehmen, den Schutz ihrer Rechte vor Gericht einzufordern.</satz>
+        <satz zahl="3">Diese Richtlinie sollte die Parteien nicht daran hindern, ihr Recht auf Zugang zu den Gerichten wahrzunehmen.</satz>
+        <satz zahl="4">Konnte eine Streitigkeit nicht mit Hilfe eines bestimmten AS-Verfahrens, dessen Ergebnis nicht verbindlich ist, beigelegt werden, so sollten die Parteien in der Folge nicht daran gehindert werden, ein Gerichtsverfahren hinsichtlich dieser Streitigkeit einzuleiten.</satz>
+        <satz zahl="5">Es sollte den Mitgliedstaaten freistehen, die geeigneten Mittel zur Erreichung dieses Ziels zu wählen.</satz>
+        <satz zahl="6">Sie sollten die Möglichkeit haben, unter anderem vorzusehen, dass Verjährungsfristen nicht während eines AS-Verfahrens ablaufen.</satz>
+      </text>
+    </norm>
+    <norm id="E46" typ="erwaegungsgrund">
+      <bezeichnung>E46</bezeichnung>
+      <text>
+        <satz zahl="1">Um effizient tätig zu werden, sollten AS-Stellen über hinreichende personelle, materielle und finanzielle Ressourcen verfügen.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten in ihren Hoheitsgebieten über die angemessene Form der Finanzierung von AS-Stellen entscheiden, ohne dabei die Finanzierung von bereits vorhandenen Stellen einzuschränken.</satz>
+        <satz zahl="3">Diese Richtlinie sollte die Frage unberührt lassen, ob AS-Stellen durch die öffentliche Hand oder privat oder durch eine Kombination aus beidem finanziert werden.</satz>
+        <satz zahl="4">AS-Stellen sollten jedoch dabei unterstützt werden, insbesondere Formen der privaten Finanzierung in Erwägung zu ziehen und eine Finanzierung durch die öffentliche Hand nur nach Ermessen der Mitgliedstaaten zu nutzen.</satz>
+        <satz zahl="5">Diese Richtlinie sollte nicht die Möglichkeit von Unternehmen und Berufs- und Wirtschaftsverbänden berühren, Finanzmittel für AS-Stellen bereitzustellen.</satz>
+      </text>
+    </norm>
+    <norm id="E47" typ="erwaegungsgrund">
+      <bezeichnung>E47</bezeichnung>
+      <text>
+        <satz zahl="1">Im Fall einer Streitigkeit müssen Verbraucher rasch herausfinden können, welche AS-Stellen für ihre Beschwerde zuständig sind und ob der betreffende Unternehmer sich an einem bei einer AS-Stelle eingeleiteten Verfahren beteiligen wird.</satz>
+        <satz zahl="2">Unternehmer, die sich verpflichten, AS-Stellen zur Beilegung von Streitigkeiten mit Verbrauchern einzuschalten, sollten die Verbraucher über die Adresse und die Website der AS-Stelle oder AS-Stellen informieren, die für sie zuständig ist bzw. sind.</satz>
+        <satz zahl="3">Die Informationen sollten klar, verständlich und leicht zugänglich sein, und zwar, sofern der Unternehmer eine Website besitzt, auf dieser Website und gegebenenfalls in den allgemeinen Geschäftsbedingungen für Kauf- oder Dienstleistungsverträge zwischen dem Unternehmer und dem Verbraucher.</satz>
+        <satz zahl="4">Die Unternehmer sollten die Möglichkeit haben, auf ihren Websites und in den allgemeinen Geschäftsbedingungen für die betreffenden Verträge zusätzliche Informationen zu ihren internen Streitbeilegungsverfahren oder zu anderen Möglichkeiten, wie sie zur Beilegung verbraucherrechtlicher Streitigkeiten ohne Einschaltung einer AS-Stelle direkt kontaktiert werden können, aufzuführen.</satz>
+        <satz zahl="5">Kann eine Streitigkeit nicht direkt beigelegt werden, sollte der Unternehmer dem Verbraucher auf Papier oder einem anderen dauerhaften Datenträger die Informationen zu den einschlägigen AS-Stellen bereitstellen und dabei angeben, ob er sie in Anspruch nehmen wird.</satz>
+      </text>
+    </norm>
+    <norm id="E48" typ="erwaegungsgrund">
+      <bezeichnung>E48</bezeichnung>
+      <text>Die Verpflichtung der Unternehmer, die Verbraucher über die AS-Stellen zu informieren, die für diese Unternehmer zuständig sind, sollte unbeschadet der Bestimmungen über die Information der Verbraucher über außergerichtliche Rechtsbehelfsverfahren in anderen Unionsrechtsakten, die zusätzlich zu den einschlägigen Informationspflichten gemäß dieser Richtlinie gelten sollten, gelten.</text>
+    </norm>
+    <norm id="E49" typ="erwaegungsgrund">
+      <bezeichnung>E49</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte nicht vorschreiben, dass Unternehmer sich an AS-Verfahren beteiligen müssen oder dass das Ergebnis solcher Verfahren für sie verbindlich ist, wenn ein Verbraucher eine Beschwerde gegen sie eingereicht hat.</satz>
+        <satz zahl="2">Um jedoch sicherzustellen, dass Verbraucher Zugang zu Rechtsbehelfen haben und nicht verpflichtet sind, auf ihre Ansprüche zu verzichten, sollten Unternehmer so weit wie möglich ermutigt werden, an AS-Verfahren teilzunehmen.</satz>
+        <satz zahl="3">Diese Richtlinie sollte daher nationale Rechtsvorschriften unberührt lassen, nach denen die Teilnahme von Unternehmern an solchen Verfahren verpflichtend ist oder durch Anreize oder Sanktionen gefördert wird oder die Ergebnisse der Verfahren für die Unternehmer bindend sind, sofern diese Rechtsvorschriften die Parteien nicht daran hindern, ihr Recht gemäß Artikel <verweis gesetz="GRCh" normgeber="eu" norm="Art. 47">47</verweis> der Charta der Grundrechte der Europäischen Union auf Zugang zum Gerichtssystem wahrzunehmen.</satz>
+      </text>
+    </norm>
+    <norm id="E50" typ="erwaegungsgrund">
+      <bezeichnung>E50</bezeichnung>
+      <text>
+        <satz zahl="1">Um einen unnötigen Aufwand für AS-Stellen zu vermeiden, sollten die Mitgliedstaaten die Verbraucher ermutigen, vor Einreichen einer Beschwerde bei einer AS-Stelle Kontakt mit dem Unternehmer aufzunehmen, um das Problem bilateral zu lösen.</satz>
+        <satz zahl="2">In vielen Fällen würde dies den Verbrauchern ermöglichen, ihre Streitigkeiten rasch und frühzeitig beizulegen.</satz>
+      </text>
+    </norm>
+    <norm id="E51" typ="erwaegungsgrund">
+      <bezeichnung>E51</bezeichnung>
+      <text>Mitgliedstaaten sollten bei der Entwicklung von AS-Systemen Vertreter von Berufsverbänden, Wirtschaftsverbänden und Verbraucherverbänden einbeziehen, insbesondere im Hinblick auf die Grundsätze der Unparteilichkeit und Unabhängigkeit.</text>
+    </norm>
+    <norm id="E52" typ="erwaegungsgrund">
+      <bezeichnung>E52</bezeichnung>
+      <text>Die Mitgliedstaaten sollten dafür sorgen, dass AS-Stellen bei der Beilegung grenzübergreifender Streitigkeiten kooperieren.</text>
+    </norm>
+    <norm id="E53" typ="erwaegungsgrund">
+      <bezeichnung>E53</bezeichnung>
+      <text>
+        <satz zahl="1">Netze von AS-Stellen, wie beispielsweise das Streitbeilegungs-Netzwerk für den Finanzdienstleistungssektor „FIN-NET“ im Bereich der Finanzdienstleistungen, sollten innerhalb der Union gestärkt werden.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten den Beitritt von AS-Stellen zu solchen Netzen fördern.</satz>
+      </text>
+    </norm>
+    <norm id="E54" typ="erwaegungsgrund">
+      <bezeichnung>E54</bezeichnung>
+      <text>
+        <satz zahl="1">Eine enge Zusammenarbeit zwischen AS-Stellen und nationalen Behörden sollte die wirksame Anwendung von Rechtsakten der Union im Bereich des Verbraucherschutzes stärken.</satz>
+        <satz zahl="2">Die Kommission und die Mitgliedstaaten sollten die Zusammenarbeit zwischen den AS-Stellen unterstützen, um den Austausch von bewährten Verfahren und Fachwissen zwischen AS-Stellen zu fördern und Probleme im Zusammenhang mit der Durchführung der AS-Verfahren zu diskutieren.</satz>
+        <satz zahl="3">Diese Zusammenarbeit sollte unter anderem durch das bevorstehende Verbraucherprogramm der Union unterstützt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E55" typ="erwaegungsgrund">
+      <bezeichnung>E55</bezeichnung>
+      <text>
+        <satz zahl="1">Damit gewährleistet ist, dass AS-Stellen ordnungsgemäß und effektiv funktionieren, sollten sie genau überwacht werden.</satz>
+        <satz zahl="2">Zu diesem Zwecke sollte jeder Mitgliedstaat eine oder mehrere zuständige Behörden benennen, die diese Aufgabe ausführen.</satz>
+        <satz zahl="3">Die Kommission und die nach dieser Richtlinie zuständigen Behörden sollten eine Liste der dieser Richtlinie entsprechenden AS-Stellen veröffentlichen und aktualisieren.</satz>
+        <satz zahl="4">Die Mitgliedstaaten sollten gewährleisten, dass die AS-Stellen, das Europäische Netz der Verbraucherzentren und gegebenenfalls die gemäß dieser Richtlinie bezeichneten Einrichtungen diese Liste auf ihren Websites durch einen Link zur Website der Kommission und wann immer möglich auf einem dauerhaften Datenträger in ihren Räumlichkeiten veröffentlichen.</satz>
+        <satz zahl="5">Außerdem sollten die Mitgliedstaaten ebenfalls einschlägige Verbraucher- und Wirtschaftsverbände dazu ermutigen, die Liste zu veröffentlichen.</satz>
+        <satz zahl="6">Die Mitgliedstaaten sollten ferner für die angemessene Verbreitung von Informationen darüber sorgen, was Verbraucher im Fall einer Streitigkeit mit einem Unternehmer machen sollten.</satz>
+        <satz zahl="7">Außerdem sollten die zuständigen Behörden regelmäßige Berichte über die Entwicklung und das Funktionieren der AS-Stellen in ihren Mitgliedstaaten veröffentlichen.</satz>
+        <satz zahl="8">Die AS-Stellen sollten den zuständigen Behörden die spezifischen Informationen liefern, auf denen diese Berichte beruhen sollten.</satz>
+        <satz zahl="9">Die Mitgliedstaaten sollten den AS-Stellen empfehlen, sich bei der Bereitstellung dieser Informationen an die Empfehlung 2010/304/EU der Kommission vom 12. Mai 2010 zur Verwendung einer harmonisierten Methodik zur Klassifizierung und Meldung von Verbraucherbeschwerden und Verbraucheranfragen zu halten.</satz>
+      </text>
+    </norm>
+    <norm id="E56" typ="erwaegungsgrund">
+      <bezeichnung>E56</bezeichnung>
+      <text>
+        <satz zahl="1">Es ist notwendig, dass die Mitgliedstaaten Vorschriften über Sanktionen für Verstöße gegen die zur Einhaltung dieser Richtlinie angenommenen nationalen Bestimmungen festlegen und dafür sorgen, dass diese Vorschriften durchgesetzt werden.</satz>
+        <satz zahl="2">Die Sanktionen sollten wirksam, verhältnismäßig und abschreckend sein.</satz>
+      </text>
+    </norm>
+    <norm id="E57" typ="erwaegungsgrund">
+      <bezeichnung>E57</bezeichnung>
+      <text>Im Interesse einer verstärkten grenzübergreifenden Zusammenarbeit bei der Durchsetzung dieser Richtlinie sollte die Verordnung (EG) Nr. 2006/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über die Zusammenarbeit zwischen den für die Durchsetzung der Verbraucherschutzgesetze zuständigen nationalen Behörden („Verordnung über die Zusammenarbeit im Verbraucherschutz“) durch Aufnahme eines Verweises auf diese Richtlinie in ihren Anhang geändert werden.</text>
+    </norm>
+    <norm id="E58" typ="erwaegungsgrund">
+      <bezeichnung>E58</bezeichnung>
+      <text>Die Richtlinie 2009/22/EG des Europäischen Parlaments und des Rates vom 23. April 2009 über Unterlassungsklagen zum Schutz der Verbraucherinteressen (Richtlinie über Unterlassungsklagen) sollte durch Aufnahme eines Verweises auf die vorliegende Richtlinie in ihren Anhang geändert werden, damit die durch die vorliegende Richtlinie geschützten kollektiven Interessen der Verbraucher gewahrt bleiben.</text>
+    </norm>
+    <norm id="E59" typ="erwaegungsgrund">
+      <bezeichnung>E59</bezeichnung>
+      <text>
+        <satz zahl="1">Gemäß der Gemeinsamen Politischen Erklärung vom 28. September 2011 der Mitgliedstaaten und der Kommission zu Erläuternden Dokumenten haben sich die Mitgliedstaaten verpflichtet, in begründeten Fällen zusätzlich zur Mitteilung ihrer Umsetzungsmaßnahmen ein oder mehrere Dokumente zu übermitteln, in denen der Zusammenhang zwischen den Bestandteilen einer Richtlinie und den entsprechenden Teilen nationaler Umsetzungsinstrumente erläutert wird.</satz>
+        <satz zahl="2">In Bezug auf diese Richtlinie hält der Gesetzgeber die Übermittlung derartiger Dokumente für gerechtfertigt.</satz>
+      </text>
+    </norm>
+    <norm id="E60" typ="erwaegungsgrund">
+      <bezeichnung>E60</bezeichnung>
+      <text>
+        <satz zahl="1">Da das Ziel dieser Richtlinie, nämlich durch Erreichen eines hohen Verbraucherschutzniveaus ohne Einschränkung des Zugangs der Verbraucher zu den Gerichten einen Beitrag zum reibungslosen Funktionieren des Binnenmarkts zu leisten, auf Ebene der Mitgliedstaaten nicht ausreichend verwirklicht werden kann und daher besser auf Unionsebene zu verwirklichen ist, kann die Union im Einklang mit dem in Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 5">5</verweis> des Vertrags über die Europäische Union niedergelegten Subsidiaritätsprinzip tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Verordnung nicht über das zur Erreichung dieses Ziels erforderliche Maß hinaus.</satz>
+      </text>
+    </norm>
+    <norm id="E61" typ="erwaegungsgrund">
+      <bezeichnung>E61</bezeichnung>
+      <text>Diese Richtlinie steht im Einklang mit den Grundrechten und Grundsätzen, die insbesondere in der Charta der Grundrechte der Europäischen Union, namentlich in den Artikeln <verweis norm="Art. 7">7</verweis>, <verweis norm="Art. 8">8</verweis>, <verweis norm="Art. 38">38</verweis> und <verweis norm="Art. 47">47</verweis>, anerkannt sind.</text>
+    </norm>
+    <norm id="E62" typ="erwaegungsgrund">
+      <bezeichnung>E62</bezeichnung>
+      <text>Der Europäische Datenschutzbeauftragte wurde gemäß Artikel <verweis norm="Art. 28">28</verweis> Absatz 2 der Verordnung (EG) Nr. 45/2001 des Europäischen Parlaments und des Rates vom 18. Dezember 2000 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft zum freien Datenverkehr konsultiert und hat am 12. Januar 2012 eine Stellungnahme abgegeben —</text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <satz zahl="1">Der Zweck dieser Richtlinie ist es, durch das Erreichen eines hohen Verbraucherschutzniveaus zum reibungslosen Funktionieren des Binnenmarkts beizutragen, indem dafür gesorgt wird, dass Verbraucher auf freiwilliger Basis Beschwerden gegen Unternehmer bei Stellen einreichen können, die unabhängige, unparteiische, transparente, effektive, schnelle und faire AS-Verfahren anbieten.</satz>
+        <satz zahl="2">Diese Richtlinie berührt nicht die nationalen Rechtsvorschriften, die die Teilnahme an solchen Verfahren verbindlich vorschreiben, sofern diese Rechtsvorschriften die Parteien nicht an der Ausübung ihres Rechts auf Zugang zum Gerichtssystem hindern.</satz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Richtlinie gilt für Verfahren zur außergerichtlichen Beilegung von inländischen und grenzübergreifenden Streitigkeiten über vertragliche Verpflichtungen aus Kaufverträgen oder Dienstleistungsverträgen zwischen einem in der Union niedergelassenen Unternehmer und einem in der Union wohnhaften Verbraucher durch Einschalten einer AS-Stelle, die eine Lösung vorschlägt oder auferlegt oder die Parteien mit dem Ziel zusammenbringt, sie zu einer gütlichen Einigung zu veranlassen.</absatz>
+        <absatz zahl="(2)">Diese Richtlinie gilt nicht für
+          <litera buchstabe="a)">Verfahren vor Streitbeilegungsstellen, bei denen die mit der Streitbeilegung betrauten natürlichen Personen ausschließlich von einem einzelnen Unternehmer beschäftigt oder bezahlt werden, es sei denn, dass die Mitgliedstaaten beschließen, solche Verfahren als AS-Verfahren gemäß dieser Richtlinie zu gestatten, und dass die in Kapitel II vorgesehenen Anforderungen, einschließlich der spezifischen Anforderungen an die Unabhängigkeit und Transparenz gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 3, erfüllt sind;</litera>
+          <litera buchstabe="b)">Verfahren vor Verbraucherbeschwerdestellen, die vom Unternehmer betrieben werden;</litera>
+          <litera buchstabe="c)">nichtwirtschaftliche Dienstleistungen von allgemeinem Interesse;</litera>
+          <litera buchstabe="d)">Streitigkeiten zwischen Unternehmern;</litera>
+          <litera buchstabe="e)">direkte Verhandlungen zwischen dem Verbraucher und dem Unternehmer;</litera>
+          <litera buchstabe="f)">Bemühungen von Richtern um die gütliche Beilegung eines Rechtsstreits im Rahmen eines Gerichtsverfahrens, das diesen Rechtsstreit betrifft;</litera>
+          <litera buchstabe="g)">von Unternehmern gegen Verbraucher eingeleitete Verfahren;</litera>
+          <litera buchstabe="h)">Gesundheitsdienstleistungen, die von Angehörigen der Gesundheitsberufe gegenüber Patienten erbracht werden, um deren Gesundheitszustand zu beurteilen, zu erhalten oder wiederherzustellen, einschließlich der Verschreibung, Abgabe und Bereitstellung von Arzneimitteln und Medizinprodukten;</litera>
+          <litera buchstabe="i)">öffentliche Anbieter von Weiter- oder Hochschulbildung.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Mit dieser Richtlinie werden harmonisierte Qualitätsanforderungen für AS-Stellen und AS-Verfahren festgelegt, um dafür Sorge zu tragen, dass nach ihrer Umsetzung Verbraucher unabhängig davon, wo sie sich in der Union aufhalten, Zugang zu hochwertigen, transparenten, effektiven und fairen außergerichtlichen Rechtsbehelfsverfahren haben.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können über die Vorschriften dieser Richtlinie hinausgehende Regelungen beibehalten oder einführen, um ein höheres Maß an Verbraucherschutz zu gewährleisten.</satz>
+        </absatz>
+        <absatz zahl="(4)">Mit dieser Richtlinie wird anerkannt, dass es in der Zuständigkeit der Mitgliedstaaten liegt, festzulegen, ob AS-Stellen in ihrem Hoheitsgebiet Lösungen auferlegen dürfen.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Verhältnis zu anderen Unionsrechtsakten</titel>
+      <text>
+        <absatz zahl="(1)">Sofern in dieser Richtlinie nichts anderes vorgesehen ist, hat in dem Fall, dass eine Bestimmung dieser Richtlinie mit einer Bestimmung eines anderen Unionsrechtsakts über von einem Verbraucher gegen einen Unternehmer eingeleitete außergerichtliche Rechtsbehelfsverfahren kollidiert, die Bestimmung dieser Richtlinie Vorrang.</absatz>
+        <absatz zahl="(2)">Die Richtlinie 2008/52/EG wird durch die vorliegende Richtlinie nicht berührt.</absatz>
+        <absatz zahl="(3)">Artikel <verweis norm="Art. 13">13</verweis> der vorliegenden Richtlinie berührt nicht die Bestimmungen über Information der Verbraucher über außergerichtliche Rechtsbehelfsverfahren in anderen Unionsrechtsakten, die zusätzlich zu jenem Artikel gelten.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Im Sinne dieser Richtlinie bezeichnet der Ausdruck
+          <litera buchstabe="a)">„Verbraucher“ jede natürliche Person, die zu Zwecken handelt, die nicht ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit zugerechnet werden können;</litera>
+          <litera buchstabe="b)">„Unternehmer“ jede natürliche oder juristische Person — unabhängig davon, ob sie in privatem oder öffentlichem Eigentum steht —, die zu Zwecken handelt, die ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit zugerechnet werden können, wobei sie dies auch durch eine in ihrem Namen oder Auftrag handelnde Person tun kann;</litera>
+          <litera buchstabe="c)">„Kaufvertrag“ jeden Vertrag, durch den der Unternehmer das Eigentum an Waren an den Verbraucher überträgt oder deren Übertragung zusagt und der Verbraucher hierfür den Preis zahlt oder dessen Zahlung zusagt, einschließlich Verträgen, die sowohl Waren als auch Dienstleistungen zum Gegenstand haben;</litera>
+          <litera buchstabe="d)">„Dienstleistungsvertrag“ jeden Vertrag, der kein Kaufvertrag ist und nach dem der Unternehmer eine Dienstleistung für den Verbraucher erbringt oder deren Erbringung zusagt und der Verbraucher hierfür den Preis zahlt oder dessen Zahlung zusagt;</litera>
+          <litera buchstabe="e)">„inländische Streitigkeit“ eine vertragliche Streitigkeit aus einem Kauf- oder Dienstleistungsvertrag, sofern der Verbraucher zum Zeitpunkt der Bestellung der Waren oder Dienstleistungen in demselben Mitgliedstaat wohnt, in dem der Unternehmer niedergelassen ist;</litera>
+          <litera buchstabe="f)">„grenzübergreifende Streitigkeit“ eine vertragliche Streitigkeit aus einem Kauf- oder Dienstleistungsvertrag, sofern der Verbraucher zum Zeitpunkt der Bestellung der Waren oder Dienstleistungen in einem anderen als dem Mitgliedstaat wohnt, in dem der Unternehmer niedergelassen ist;</litera>
+          <litera buchstabe="g)">„AS-Verfahren“ ein Verfahren im Sinne des Artikels <verweis norm="Art. 2">2</verweis>, das den Anforderungen dieser Richtlinie genügt und von einer AS-Stelle durchgeführt wird;</litera>
+          <litera buchstabe="h)">„AS-Stelle“ jede Stelle, die unabhängig von ihrer Bezeichnung auf Dauer eingerichtet ist und die Beilegung einer Streitigkeit in einem AS-Verfahren anbietet und in einer Liste gemäß Artikel <verweis norm="Art. 20">20</verweis> Absatz 2 geführt wird;</litera>
+          <litera buchstabe="i)">„zuständige Behörde“ jede von einem Mitgliedstaat für die Zwecke dieser Richtlinie benannte öffentliche Stelle auf nationaler, regionaler oder lokaler Ebene.</litera>
+        </absatz>
+        <absatz zahl="(2)">Ein Unternehmer ist dort niedergelassen, wo
+          <litera buchstabe="-">er seinen Geschäftssitz hat, falls der Unternehmer eine natürliche Person ist;</litera>
+          <litera buchstabe="-">sich sein satzungsmäßiger Sitz, seine Hauptverwaltung oder sein Geschäftssitz einschließlich einer Zweigniederlassung, Agentur oder sonstigen Niederlassung befindet, falls der Unternehmer eine Gesellschaft oder sonstige juristische Person oder eine aus natürlichen oder juristischen Personen bestehende Vereinigung ist.</litera>
+        </absatz>
+        <absatz zahl="(3)">Eine AS-Stelle ist eingerichtet:
+          <litera buchstabe="-">wenn die Stelle von einer natürlichen Person betrieben wird, dort, wo die Stelle ihre AS-Tätigkeit ausübt;</litera>
+          <litera buchstabe="-">wenn die Stelle von einer juristischen Person oder einer aus natürlichen oder juristischen Personen bestehenden Vereinigung betrieben wird, dort, wo diese juristische Person oder die aus natürlichen oder juristischen Personen bestehende Vereinigung ihre AS-Tätigkeit ausübt;</litera>
+          <litera buchstabe="-">wenn die Stelle von einer Behörde oder sonstigen öffentlichen Einrichtung betrieben wird, dort, wo die Behörde oder sonstige öffentliche Einrichtung ihren Sitz hat;</litera>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Zugang zu und Anforderungen an As-Stellen und As-Verfahren</titel>
+    </gliederung>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Zugang zur AS-Stellen und AS-Verfahren</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten erleichtern den Zugang der Verbraucher zu AS-Verfahren und sorgen dafür, dass unter diese Richtlinie fallende Streitigkeiten, an denen ein in ihrem jeweiligen Hoheitsgebiet niedergelassener Unternehmer beteiligt ist, einer AS-Stelle vorgelegt werden können, die den Anforderungen dieser Richtlinie genügt.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen
+          <litera buchstabe="a)">eine laufend aktualisierte Website unterhalten, die den Parteien einen einfachen Zugang zu den Informationen über das AS-Verfahren bietet und es Verbrauchern ermöglicht, Beschwerden und die erforderlichen einschlägigen Dokumente online einzureichen;</litera>
+          <litera buchstabe="b)">den Parteien auf Antrag die Informationen gemäß Buchstabe a auf einem dauerhaften Datenträger zur Verfügung stellen;</litera>
+          <litera buchstabe="c)">es den Verbrauchern gegebenenfalls ermöglichen, Beschwerden offline einzureichen;</litera>
+          <litera buchstabe="d)">den Austausch von Informationen zwischen den Parteien auf elektronischem Wege oder gegebenenfalls auf dem Postweg ermöglichen;</litera>
+          <litera buchstabe="e)">sowohl inländische als auch grenzübergreifende Streitigkeiten akzeptieren, und zwar auch Streitigkeiten, die unter die Verordnung (EU) Nr. 524/2013 fallen, und</litera>
+          <litera buchstabe="f)">in Verfahren zur Beilegung von unter diese Richtlinie fallenden Streitigkeiten die notwendigen Maßnahmen treffen, um dafür zu sorgen, dass die Verarbeitung personenbezogener Daten im Einklang mit den nationalen Rechtsvorschriften zur Umsetzung der Richtlinie 95/46/EG des Mitgliedstaats erfolgt, in dem die AS-Stelle eingerichtet ist.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Mitgliedstaaten können ihrer Verpflichtung nach Absatz 1 dadurch nachkommen, dass sie für die Einrichtung einer ergänzenden AS-Stelle sorgen, die für diejenigen in jenem Absatz genannten Streitigkeiten zuständig ist, für deren Beilegung keine bereits existierende AS-Stelle zuständig ist.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können dieser Verpflichtung auch nachkommen, indem sie sich auf AS-Stellen mit Sitz in einem anderen Mitgliedstaat oder regionale, länderübergreifende oder europaweite AS-Stellen stützen, wenn Unternehmer aus unterschiedlichen Mitgliedstaaten in den Zuständigkeitsbereich derselben AS-Stelle fallen, unbeschadet ihrer Verantwortung zur Gewährleistung der vollständigen Abdeckung und des Zugangs zu AS-Stellen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten können nach ihrem Ermessen den AS-Stellen gestatten, Verfahrensregeln beizubehalten und einzuführen, die es ihnen erlauben, die Bearbeitung einer Beschwerde abzulehnen, wenn
+            <litera buchstabe="a)">der Verbraucher nicht zuerst versucht hat, Kontakt mit dem betreffenden Unternehmer aufzunehmen, um seine Beschwerde zu erörtern und die Angelegenheit unmittelbar mit dem Unternehmer zu lösen;</litera>
+            <litera buchstabe="b)">die Streitigkeit mutwillig oder schikanös ist;</litera>
+            <litera buchstabe="c)">die Streitigkeit von einer anderen AS-Stelle oder einem Gericht behandelt wird oder bereits behandelt worden ist;</litera>
+            <litera buchstabe="d)">der Streitwert unter oder über einem im Voraus festgelegten Schwellenbetrag liegt;</litera>
+            <litera buchstabe="e)">der Verbraucher die Beschwerde nicht innerhalb einer im Voraus festgelegten Frist, die mindestens ein Jahr nach dem Zeitpunkt, zu dem der Verbraucher die Beschwerde beim Unternehmer eingereicht hat, beträgt, bei der AS-Stelle eingereicht hat;</litera>
+            <litera buchstabe="f)">die Behandlung dieser Art von Streitigkeit den effektiven Betrieb der AS-Stelle ansonsten ernsthaft beeinträchtigen würde.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ist eine AS-Stelle gemäß den Verfahrensregeln nicht in der Lage, eine bei ihr eingereichte Beschwerde zu behandeln, so übermittelt die betreffende AS-Stelle beiden Parteien innerhalb von drei Wochen nach Eingang der Beschwerdeakte eine Erklärung, in der die Gründe angegeben sind, aus denen sie die Streitigkeit nicht behandeln kann.</unterabsatz>
+          <unterabsatz zahl="[3]">Solche Verfahrensregeln dürfen den Zugang der Verbraucher zu AS-Verfahren, einschließlich im Fall von grenzübergreifenden Streitigkeiten, nicht erheblich beeinträchtigen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen — wenn es ihnen gestattet ist, im Voraus festgelegte Schwellenbeträge zu verwenden, um den Zugang zu AS-Verfahren zu beschränken — die Schwellenbeträge nicht in einer Höhe festsetzen, in der sie den Zugang der Verbraucher zur Bearbeitung von Beschwerden durch AS-Stellen erheblich beeinträchtigen.</absatz>
+        <absatz zahl="(6)">Ist eine AS-Stelle nach den Verfahrensregeln gemäß Absatz 4 nicht in der Lage, eine ihr vorgelegte Beschwerde zu behandeln, so ist ein Mitgliedstaat nicht verpflichtet, dafür zu sorgen, dass der Verbraucher seine Beschwerde bei einer anderen AS-Stelle einreichen kann.</absatz>
+        <absatz zahl="(7)">Ist eine AS-Stelle, die Streitigkeiten in einem speziellen Wirtschaftssektor bearbeitet, die zuständige Stelle für die Behandlung von Streitigkeiten, die einen Unternehmer betreffen, der in diesem Sektor tätig, aber nicht Mitglied der Organisation oder des Verbands ist, die/der die AS-Stelle eingerichtet hat oder Finanzmittel für sie bereitstellt, so gilt, dass der Mitgliedstaat seine Pflicht nach Absatz 1 — auch in Bezug auf Streitigkeiten, die diesen Unternehmer betreffen — erfüllt hat.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Fachwissen, Unabhängigkeit und Unparteilichkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten sorgen dafür, dass die mit AS betrauten natürlichen Personen über das erforderliche Fachwissen verfügen und unabhängig und unparteiisch sind.</satz>
+          <satz zahl="2">Dies ist dadurch zu gewährleisten, dass sichergestellt wird, dass diese Personen
+            <litera buchstabe="a)">über das Wissen und die Fähigkeiten verfügen, die für die Arbeit im Bereich der AS oder der gerichtlichen Beilegung verbraucherrechtlicher Streitigkeiten erforderlich sind, sowie ein allgemeines Rechtsverständnis besitzen;</litera>
+            <litera buchstabe="b)">für einen Zeitraum berufen werden, der ausreichend lang ist, um die Unabhängigkeit ihres Handelns zu gewährleisten, und nicht ohne triftigen Grund ihres Amtes enthoben werden können;</litera>
+            <litera buchstabe="c)">an keine Weisungen einer Partei oder ihrer Vertreter gebunden sind;</litera>
+            <litera buchstabe="d)">in einer Weise vergütet werden, die nicht mit dem Ergebnis des Verfahrens im Zusammenhang steht;</litera>
+            <litera buchstabe="e)">
+              <satz zahl="1">der AS-Stelle unverzüglich alle Umstände offenlegen, die ihre Unabhängigkeit und Unparteilichkeit beeinträchtigen oder Interessenkonflikte mit einer der Parteien der Streitigkeit, die sie beilegen sollen, entstehen lassen könnten oder diesen Eindruck erwecken könnten.</satz>
+              <satz zahl="2">Die Verpflichtung zur Offenlegung solcher Umstände gilt ununterbrochen während des gesamten AS-Verfahrens.</satz>
+              <satz zahl="3">Sie gilt nicht, wenn die AS-Stelle nur aus einer natürlichen Person besteht.</satz>
+            </litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen über Verfahren verfügen, mit denen sichergestellt wird, dass — falls Umstände nach Absatz 1 Buchstabe e vorliegen —
+            <litera buchstabe="a)">die betreffende natürliche Person durch eine andere natürliche Person ersetzt wird, die mit der Durchführung des AS-Verfahrens betraut wird, oder anderenfalls</litera>
+            <litera buchstabe="b)">die betreffende natürliche Person auf die Durchführung des AS-Verfahrens verzichtet und, soweit möglich, die AS-Stelle den Parteien vorschlägt, eine andere entsprechend befugte AS-Stelle mit der Streitigkeit zu befassen; oder anderenfalls</litera>
+            <litera buchstabe="c)">die Umstände den Parteien offengelegt werden und die betreffende natürliche Person nur dann ermächtigt wird, das AS-Verfahren fortzusetzen, wenn die Parteien keine Einwände erhoben haben, nachdem sie über die Umstände und über ihr Recht, Einwände zu erheben, unterrichtet wurden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Dieser Absatz lässt Artikel <verweis norm="Art. 9">9</verweis> Absatz 2 Buchstabe a unberührt.</unterabsatz>
+          <unterabsatz zahl="[3]">Besteht die AS-Stelle nur aus einer natürlichen Person, gilt allein Unterabsatz 1 Buchstaben b und c dieses Absatzes.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Wenn Mitgliedstaaten beschließen, Verfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 Buchstabe a als AS-Verfahren gemäß dieser Richtlinie zu gestatten, so sorgen sie dafür, dass diese Verfahren zusätzlich zu den allgemeinen Anforderungen gemäß den Absätzen 1 und 5 den folgenden spezifischen Anforderungen genügen:
+          <litera buchstabe="a)">Die mit der Streitbeilegung betrauten natürlichen Personen werden von einem kollegialen Gremium ernannt oder gehören einem solchen an, das sich aus jeweils der gleichen Anzahl von Vertretern von Verbraucherverbänden und von Vertretern des Unternehmers zusammensetzt, und werden nach einem transparenten Verfahren ernannt;</litera>
+          <litera buchstabe="b)">die Amtszeit der mit der Streitbeilegung betrauten natürlichen Personen beträgt mindestens drei Jahre, damit die Unabhängigkeit ihres Handelns gewährleistet ist;</litera>
+          <litera buchstabe="c)">die mit der Streitbeilegung betrauten natürlichen Personen verpflichten sich, für einen Zeitraum von drei Jahren nach Ablauf ihrer in der Streitbeilegungsstelle zurückgelegten Amtszeit weder für den Unternehmer noch für einen Berufs- oder Wirtschaftsverband, dessen Mitglied der Unternehmer ist, tätig zu sein;</litera>
+          <litera buchstabe="d)">die Streitbeilegungsstelle hat keine hierarchische oder funktionale Beziehung zu dem Unternehmer und ist von den betrieblichen Einheiten des Unternehmers eindeutig getrennt und ihr steht für die Wahrnehmung ihrer Aufgaben ein ausreichender Haushalt, der vom allgemeinen Haushalt des Unternehmers getrennt ist, zur Verfügung.</litera>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Wenn die mit der AS betrauten natürlichen Personen ausschließlich von einem Berufs- oder Wirtschaftsverband, dessen Mitglied der Unternehmer ist, beschäftigt oder vergütet werden, sorgen die Mitgliedstaaten dafür, dass ihnen zusätzlich zu den allgemeinen Anforderungen gemäß den Absätzen 1 und 5 ein getrennter zweckgebundener Haushalt in ausreichender Höhe für die Erfüllung ihrer Aufgaben zur Verfügung steht.</unterabsatz>
+          <unterabsatz zahl="[2]">Dieser Absatz gilt nicht, wenn die betreffenden natürlichen Personen einem kollegialen Gremium angehören, das mit einer jeweils gleichen Anzahl von Vertretern des Berufs- oder Wirtschaftsverbands, von dem sie beschäftigt oder vergütet werden, und von Verbraucherverbänden besetzt ist.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen, bei denen die mit der Streitbeilegung betrauten natürlichen Personen einem kollegialen Gremium angehören, mit einer jeweils gleichen Anzahl von Vertretern der Verbraucherinteressen und von Vertretern der Unternehmerinteressen besetzt sind.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Für die Zwecke von Absatz 1 Buchstabe a ermutigen die Mitgliedstaaten die AS-Stellen dazu, Schulungen für die mit AS betrauten natürlichen Personen zur Verfügung zu stellen.</satz>
+          <satz zahl="2">Werden solche Schulungen zur Verfügung gestellt, so überwachen die zuständigen Behörden die von den AS-Stellen erstellten Schulungsprogramme auf der Grundlage der Informationen, die ihnen gemäß Artikel <verweis norm="Art. 19">19</verweis> Absatz 3 Buchstabe g übermittelt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Transparenz</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen auf ihren Websites, auf Anfrage auf einem dauerhaften Datenträger sowie auf jede andere Weise, die sie für geeignet halten, in eindeutiger und leicht verständlicher Weise folgende Informationen öffentlich zugänglich machen:
+          <litera buchstabe="a)">ihre Kontaktangaben, einschließlich Postanschrift und E-Mail-Adresse;</litera>
+          <litera buchstabe="b)">die Tatsache, dass die AS-Stellen in einer Liste gemäß Artikel <verweis norm="Art. 20">20</verweis> Absatz 2 geführt sind;</litera>
+          <litera buchstabe="c)">welche natürlichen Personen mit der AS betraut sind, wie sie ernannt werden und wie lange ihre Amtszeit dauert;</litera>
+          <litera buchstabe="d)">das Fachwissen, die Unparteilichkeit und die Unabhängigkeit der mit der AS betrauten Personen, wenn sie ausschließlich von dem Unternehmer beschäftigt oder vergütet werden;</litera>
+          <litera buchstabe="e)">gegebenenfalls ob sie Netzwerken von AS-Stellen zur Erleichterung grenzübergreifender Streitbeilegung angehören;</litera>
+          <litera buchstabe="f)">für welche Arten von Streitigkeiten sie zuständig sind, einschließlich etwaiger Schwellenwerte;</litera>
+          <litera buchstabe="g)">welche Verfahrensregeln für die Beilegung einer Streitigkeit gelten sowie die Gründe, aus denen eine AS-Stelle im Einklang mit Artikel <verweis norm="Art. 5">5</verweis> Absatz 4 es ablehnen kann, eine bestimmte Streitigkeit zu bearbeiten;</litera>
+          <litera buchstabe="h)">in welchen Sprachen Beschwerden bei der AS-Stelle eingereicht werden können und in welchen Sprachen das AS-Verfahren geführt wird;</litera>
+          <litera buchstabe="i)">auf welche Regelungen sich die AS-Stelle bei der Streitbeilegung stützen kann (zum Beispiel Rechtsvorschriften, Billigkeitserwägungen, Verhaltenskodizes);</litera>
+          <litera buchstabe="j)">welche Vorbedingungen die Parteien gegebenenfalls erfüllen müssen, damit ein AS-Verfahren eingeleitet werden kann, einschließlich der Bedingung, dass der Verbraucher versucht haben muss, die Angelegenheit unmittelbar mit dem Unternehmer zu lösen;</litera>
+          <litera buchstabe="k)">ob die Parteien das Verfahren abbrechen können;</litera>
+          <litera buchstabe="l)">die Kosten, die gegebenenfalls von den Parteien zu tragen sind, einschließlich der Regelungen zur Kostentragung am Ende des Verfahrens;</litera>
+          <litera buchstabe="m)">die durchschnittliche Dauer des AS-Verfahrens;</litera>
+          <litera buchstabe="n)">die Rechtswirkung des Ergebnisses des AS-Verfahrens, einschließlich gegebenenfalls der Sanktionen bei Nichtbefolgung im Fall einer die Parteien bindenden Entscheidung;</litera>
+          <litera buchstabe="o)">gegebenenfalls die Vollstreckbarkeit der AS-Entscheidung.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen auf ihren Websites, auf Anfrage auf einem dauerhaften Datenträger sowie auf jede andere Weise, die sie für geeignet halten, jährliche Tätigkeitsberichte öffentlich zugänglich machen.</satz>
+          <satz zahl="2">Diese Berichte enthalten folgende Informationen sowohl zu inländischen als auch zu grenzübergreifenden Streitigkeiten:
+            <litera buchstabe="a)">Anzahl der eingegangenen Streitigkeiten und Art der Beschwerden, auf die sie sich beziehen;</litera>
+            <litera buchstabe="b)">systematische oder signifikante Problemstellungen, die häufig auftreten und zu Streitigkeiten zwischen Verbrauchern und Unternehmern führen; diese Informationen können von Empfehlungen begleitet sein, wie derartige Probleme in Zukunft vermieden oder gelöst werden können, um die Standards der Unternehmer zu erhöhen und den Austausch von Informationen und bewährten Praktiken zu fördern;</litera>
+            <litera buchstabe="c)">Prozentsatz der Streitigkeiten, deren Bearbeitung eine AS-Stelle abgelehnt hat und prozentualer Anteil der verschiedenen Gründe für eine solche Ablehnung gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 4;</litera>
+            <litera buchstabe="d)">bei den in Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 Buchstabe a genannten Verfahren den jeweiligen Prozentsatz der zugunsten des Verbrauchers und zugunsten des Unternehmers vorgeschlagenen oder auferlegten Lösungen und der durch gütliche Einigung gelösten Streitigkeiten;</litera>
+            <litera buchstabe="e)">Prozentsatz der AS-Verfahren, die ergebnislos abgebrochen wurden und, sofern bekannt, die Gründe für den Abbruch;</litera>
+            <litera buchstabe="f)">durchschnittlicher Zeitaufwand für die Lösung von Streitigkeiten;</litera>
+            <litera buchstabe="g)">sofern bekannt, Prozentsatz der Fälle, in denen sich die Parteien an die Ergebnisse der AS-Verfahren gehalten haben;</litera>
+            <litera buchstabe="h)">gegebenenfalls Zusammenarbeit der AS-Stellen mit Netzwerken von AS-Stellen, die die Beilegung grenzübergreifender Streitigkeiten erleichtern.</litera>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Effektivität</titel>
+      <text>Die Mitgliedstaaten sorgen dafür, dass AS-Verfahren effektiv sind und die folgenden Anforderungen erfüllen:
+        <litera buchstabe="a)">Das AS-Verfahren ist für beide Parteien online und offline verfügbar und leicht zugänglich, und zwar unabhängig davon, wo sie sind;</litera>
+        <litera buchstabe="b)">die Parteien haben Zugang zu dem Verfahren, ohne einen Rechtsanwalt oder einen Rechtsberater beauftragen zu müssen, aber das Verfahren nimmt den Parteien nicht das Recht auf unabhängige Beratung oder darauf, sich in jedem Verfahrensstadium von einem Dritten vertreten oder unterstützen zu lassen;</litera>
+        <litera buchstabe="c)">das AS-Verfahren ist für Verbraucher entweder kostenlos oder gegen eine Schutzgebühr zugänglich;</litera>
+        <litera buchstabe="d)">die AS-Stelle, bei der eine Beschwerde eingereicht wurde, benachrichtigt die Parteien der Streitigkeit, sobald sie alle Unterlagen mit den erforderlichen Informationen zur Beschwerde erhalten hat;</litera>
+        <litera buchstabe="e)">
+          <satz zahl="1">das Ergebnis des AS-Verfahrens ist binnen 90 Kalendertagen nach Eingang der vollständigen Beschwerdeakte bei der AS-Stelle verfügbar.</satz>
+          <satz zahl="2">Bei hoch komplexen Streitigkeiten kann die mit der Beilegung betraute AS-Stelle die Frist von 90 Kalendertagen nach eigenem Ermessen verlängern.</satz>
+          <satz zahl="3">Die Parteien sind von jeder Verlängerung dieser Frist und von der zu erwartenden Zeitspanne bis zur Beilegung der Streitigkeit zu unterrichten.</satz>
+        </litera>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Fairness</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass in AS-Verfahren
+          <litera buchstabe="a)">die Parteien die Möglichkeit haben, innerhalb einer angemessenen Frist ihre Meinung zu äußern, von der AS-Stelle die von der Gegenpartei vorgebrachten Argumente, Beweise, Unterlagen und Fakten sowie etwaige Feststellungen und Gutachten von Experten zu erhalten und hierzu Stellung nehmen zu können;</litera>
+          <litera buchstabe="b)">die Parteien darüber unterrichtet werden, dass sie keinen Rechtsanwalt oder Rechtsberater beauftragen müssen, sich jedoch in jedem Verfahrensstadium von unabhängiger Seite beraten oder von einer dritten Partei vertreten oder unterstützen lassen können;</litera>
+          <litera buchstabe="c)">den Parteien das Ergebnis des AS-Verfahrens schriftlich oder auf einem dauerhaften Datenträger mitgeteilt wird und sie eine Darlegung der Gründe, auf denen es basiert, erhalten.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten sorgen dafür, dass in AS-Verfahren, die auf eine Beilegung der Streitigkeit durch Vorschlag einer Lösung abzielen,
+          <litera buchstabe="a)">
+            <satz zahl="1">die Parteien in jedem Stadium die Möglichkeit haben, das Verfahren abzubrechen, wenn sie die Durchführung oder den Ablauf des Verfahrens für unbefriedigend erachten.</satz>
+            <satz zahl="2">Sie müssen vor Einleitung des Verfahrens von diesem Recht unterrichtet werden.</satz>
+            <satz zahl="3">Wenn nationale Rechtsvorschriften eine verpflichtende Teilnahme des Unternehmers an AS-Verfahren vorsehen, gilt dieser Buchstabe ausschließlich für den Verbraucher;</satz>
+          </litera>
+          <litera buchstabe="b)">die Parteien über Folgendes informiert werden, bevor sie einer vorgeschlagenen Lösung zustimmen oder diese befolgen:
+            <litera buchstabe="i)">dass sie die Wahl haben, der vorgeschlagenen Lösung zuzustimmen oder diese zu befolgen oder nicht;</litera>
+            <litera buchstabe="ii)">dass die Beteiligung an dem Verfahren die Möglichkeit nicht ausschließt, die Durchsetzung ihrer Rechte vor Gericht zu suchen;</litera>
+            <litera buchstabe="iii)">dass die vorgeschlagene Lösung anders sein kann als das Ergebnis eines Gerichtsverfahrens, in dem Rechtsvorschriften angewandt werden;</litera>
+          </litera>
+          <litera buchstabe="c)">die Parteien über die Rechtswirkungen informiert werden, die die Zustimmung zu einer vorgeschlagenen Lösung oder die Befolgung einer vorgeschlagenen Lösung hat, bevor sie einer vorgeschlagenen Lösung zustimmen oder diese befolgen;</litera>
+          <litera buchstabe="d)">den Parteien eine angemessene Überlegungsfrist eingeräumt wird, bevor sie einer vorgeschlagenen Lösung oder einer gütlichen Einigung zustimmen.</litera>
+        </absatz>
+        <absatz zahl="(3)">Sehen AS-Verfahren im Einklang mit nationalem Recht vor, dass ihre Ergebnisse für den Unternehmer verbindlich werden, sobald der Verbraucher die vorgeschlagene Lösung akzeptiert hat, so gilt Artikel <verweis norm="Art. 9">9</verweis> Absatz 2 nur für den Verbraucher.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Handlungsfreiheit</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass eine Vereinbarung zwischen einem Verbraucher und einem Unternehmer darüber, Beschwerden bei einer AS-Stelle einzureichen, für den Verbraucher nicht verbindlich ist, wenn sie vor dem Entstehen der Streitigkeit getroffen wurde und wenn sie dazu führt, dass dem Verbraucher das Recht entzogen wird, die Gerichte zur Beilegung des Streitfalls anzurufen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten stellen sicher, dass bei AS-Verfahren, bei denen die Streitigkeit durch das Auferlegen einer verbindlichen Lösung beigelegt werden soll, die auferlegte Lösung nur dann verbindlich für die Parteien sein kann, wenn die Parteien vorher über den verbindlichen Charakter der Lösung informiert wurden und sie dies ausdrücklich akzeptiert haben.</satz>
+          <satz zahl="2">Die ausdrückliche Zustimmung des Unternehmers ist nicht erforderlich, wenn in den nationalen Rechtsvorschriften bestimmt ist, dass die Lösungen für die Unternehmer verbindlich sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Rechtmäßigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass in AS-Verfahren, bei denen die Streitigkeit mittels einer dem Verbraucher auferlegten Lösung beigelegt werden soll,
+          <litera buchstabe="a)">die auferlegte Lösung — sofern keine Rechtskollision vorliegt — nicht dazu führen darf, dass der Verbraucher den Schutz verliert, der ihm durch die Bestimmungen gewährt wird, von denen nicht durch Vereinbarung gemäß dem Recht des Mitgliedstaats, in dem der Verbraucher und der Unternehmer ihren gewöhnlichen Aufenthalt haben, abgewichen werden darf;</litera>
+          <litera buchstabe="b)">die von der AS-Stelle auferlegte Lösung — sofern eine Rechtskollision vorliegt, bei der das für den Kauf- oder Dienstleistungsvertrag geltende Recht gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 2 der Verordnung (EG) Nr. 593/2008 bestimmt wird — nicht dazu führen darf, dass der Verbraucher den Schutz verliert, der ihm durch die Bestimmungen gewährt wird, von denen nicht durch Vereinbarung gemäß dem Recht des Mitgliedstaats, in dem er seinen gewöhnlichen Aufenthalt hat, abgewichen werden darf;</litera>
+          <litera buchstabe="c)">die von der AS-Stelle auferlegte Lösung — sofern eine Rechtskollision vorliegt, bei der das für den Kauf- oder Dienstleistungsvertrag geltende Recht gemäß Artikel <verweis norm="Art. 5">5</verweis> Absätze 1 bis 3 des Übereinkommens von Rom vom 19. Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht bestimmt wird — nicht dazu führen darf, dass der Verbraucher den Schutz verliert, der ihm durch die zwingenden Vorschriften des Rechts des Mitgliedstaats, in dem er seinen gewöhnlichen Aufenthalt hat, gewährt wird.</litera>
+        </absatz>
+        <absatz zahl="(2)">Für die Zwecke dieses Artikels wird der „gewöhnliche Aufenthalt“ nach Maßgabe der Verordnung (EG) Nr. 593/2008 bestimmt.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Auswirkung von AS-Verfahren auf Verjährungsfristen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass die Parteien, die zur Beilegung einer Streitigkeit AS-Verfahren in Anspruch nehmen, deren Ergebnis nicht verbindlich ist, im Anschluss daran nicht durch den Ablauf der Verjährungsfristen während des AS-Verfahrens daran gehindert werden, in Bezug auf dieselbe Streitigkeit ein Gerichtsverfahren einzuleiten.</absatz>
+        <absatz zahl="(2)">Absatz 1 gilt unbeschadet der Bestimmungen über die Verjährung in internationalen Übereinkommen, denen die Mitgliedstaaten angehören.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Information und Kooperation</titel>
+    </gliederung>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Information der Verbraucher durch Unternehmer</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten sorgen dafür, dass in ihrem Hoheitsgebiet niedergelassene Unternehmer die Verbraucher über die AS-Stelle oder AS-Stellen in Kenntnis setzen, von der/denen diese Unternehmer erfasst werden, sofern diese Unternehmer sich verpflichten oder verpflichtet sind, diese Stellen zur Beilegung von Streitigkeiten mit Verbrauchern einzuschalten.</satz>
+          <satz zahl="2">Zu dieser Information gehört die Website-Adresse der betreffenden AS-Stelle oder AS-Stellen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannten Informationen werden auf der Website des Unternehmers — soweit vorhanden — und gegebenenfalls in den allgemeinen Geschäftsbedingungen für Kauf- oder Dienstleistungsverträge zwischen dem Unternehmer und einem Verbraucher in klarer, verständlicher und leicht zugänglicher Weise aufgeführt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Mitgliedstaaten sorgen dafür, dass in den Fällen, in denen eine Streitigkeit zwischen einem Verbraucher und einem in ihrem Hoheitsgebiet niedergelassenen Unternehmer im Anschluss an das direkte Einreichen einer Beschwerde durch den Verbraucher beim Unternehmer nicht beigelegt werden konnte, der Unternehmer dem Verbraucher die Informationen gemäß Absatz 1 bereitstellt und dabei angibt, ob er die einschlägigen AS-Stellen zur Beilegung der Streitigkeit nutzen wird.</satz>
+          <satz zahl="2">Diese Informationen werden auf Papier oder einem anderen dauerhaften Datenträger bereitgestellt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Unterstützung für Verbraucher</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass die Verbraucher bei Streitigkeiten, die sich aus grenzübergreifenden Kauf- und Dienstleistungsverträgen ergeben, Unterstützung erhalten können, um in einem anderen Mitgliedstaat die AS-Stelle zu finden, die für ihre grenzübergreifende Streitigkeit zuständig ist.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten übertragen die Zuständigkeit für die in Absatz 1 genannte Aufgabe ihren Zentren des Europäischen Netzes der Verbraucherzentren, Verbraucherverbänden oder jeder anderen Einrichtung.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Allgemeine Informationen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass die AS-Stellen, die Zentren des Europäischen Netzes der Verbraucherzentren und gegebenenfalls die gemäß Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 benannten Einrichtungen auf ihren Websites durch einen Link zur Website der Kommission und, wann immer möglich, auf einem dauerhaften Datenträger in ihren Räumlichkeiten die in Artikel <verweis norm="Art. 20">20</verweis> Absatz 4 genannte Liste der AS-Stellen öffentlich zugänglich machen.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten regen an, dass einschlägige Verbraucher- und Wirtschaftsverbände auf ihren Websites und in jeder anderen Weise, die sie für geeignet halten, die in Artikel <verweis norm="Art. 20">20</verweis> Absatz 4 genannte Liste der AS-Stellen öffentlich zugänglich machen.</absatz>
+        <absatz zahl="(3)">Die Kommission und die Mitgliedstaaten sorgen für eine angemessene Verbreitung der Informationen darüber, wie die Verbraucher Zugang zu AS-Verfahren zur Beilegung von Streitigkeiten im Rahmen dieser Richtlinie erhalten können.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission und die Mitgliedstaaten ergreifen flankierende Maßnahmen, um die Verbraucher- und Berufsverbände zu ermutigen, auf Unions- und auf nationaler Ebene die Kenntnis von AS-Stellen und ihren Verfahren zu verbessern und die Inanspruchnahme von AS durch Unternehmer und Verbraucher zu fördern.</satz>
+          <satz zahl="2">Diese Vereinigungen werden ferner ermutigt, den Verbrauchern Informationen über die zuständigen AS-Stellen bereitzustellen, wenn Verbraucher sich mit Beschwerden an sie wenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Kooperation und Erfahrungsaustausch zwischen AS-Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen bei der Beilegung grenzübergreifender Streitigkeiten kooperieren und sich regelmäßig über bewährte Verfahren zur Beilegung von grenzübergreifenden und inländischen Streitigkeiten austauschen.</absatz>
+        <absatz zahl="(2)">Die Kommission unterstützt und erleichtert die Vernetzung nationaler AS-Stellen sowie den Austausch und die Verbreitung ihrer bewährten Verfahren und Erfahrungen.</absatz>
+        <absatz zahl="(3)">Gibt es für einen bestimmten Sektor auf Ebene der Union ein Netzwerk von AS-Stellen zur Erleichterung der Beilegung grenzübergreifender Streitigkeiten, so fördern die Mitgliedstaaten den Beitritt von AS-Stellen, die sich mit Streitigkeiten aus diesem Sektor befassen, zu diesem Netzwerk.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission veröffentlicht eine Liste mit den Namen und Kontaktangaben der in Absatz 3 genannten Netzwerke.</satz>
+          <satz zahl="2">Die Kommission aktualisiert diese Liste, sobald dies erforderlich ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Kooperation zwischen AS-Stellen und den für die Durchsetzung der Unionsrechtsakte über Verbraucherschutz zuständigen nationalen Behörden</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen und nationale Behörden, die für die Durchsetzung der Unionsrechtsakte über Verbraucherschutz der Union zuständig sind, miteinander kooperieren.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Diese Kooperation umfasst insbesondere den Austausch von Informationen über Geschäftspraktiken in spezifischen Wirtschaftssektoren, über die wiederholt Beschwerden von Verbrauchern eingegangen sind.</satz>
+          <satz zahl="2">Dazu gehört auch, dass die betreffenden nationalen Behörden technische Bewertungen und Informationen zur Verfügung stellen, wenn diese für die Bearbeitung individueller Streitigkeiten erforderlich und bereits verfügbar sind.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten sorgen dafür, dass die Kooperation und der Informationsaustausch gemäß den Absätzen 1 und 2 den Bestimmungen der Richtlinie 95/46/EG über den Schutz personenbezogener Daten entsprechen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Dieser Artikel gilt unbeschadet der Bestimmungen über das Berufs- und Geschäftsgeheimnis, die für nationale Behörden gelten, die Unionsrechtsakte über Verbraucherschutz durchsetzen.</satz>
+          <satz zahl="2">Die AS-Stellen unterliegen der beruflichen Geheimhaltungspflicht oder gleichwertigen Verpflichtungen zur Vertraulichkeit gemäß den Rechtsvorschriften der Mitgliedstaaten, in denen sie eingerichtet sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Rolle der Zuständigen Behörden und der Kommission</titel>
+    </gliederung>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Benennung der zuständigen Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder Mitgliedstaat benennt eine zuständige Behörde, die die in den Artikeln <verweis norm="Art. 19">19</verweis> und <verweis norm="Art. 20">20</verweis> genannten Aufgaben ausübt.</satz>
+          <satz zahl="2">Jeder Mitgliedstaat kann mehr als eine zuständige Behörde benennen.</satz>
+          <satz zahl="3">In diesem Fall legt er fest, welche der zuständigen Behörden die zentrale Anlaufstelle für die Kommission ist.</satz>
+          <satz zahl="4">Jeder Mitgliedstaat teilt der Kommission die zuständige Behörde oder gegebenenfalls die zuständigen Behörden mit, einschließlich der zentralen Anlaufstelle, die er benannt hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission erstellt eine Liste der ihr gemäß Absatz 1 gemeldeten zuständigen Behörden, in der gegebenenfalls auch die zentralen Anlaufstellen aufgeführt sind, und veröffentlicht diese Liste im Amtsblatt der Europäischen Union.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Informationen, die den zuständigen Behörden von den Streitbeilegungsstellen mitzuteilen sind</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten sorgen dafür, dass in ihrem Hoheitsgebiet eingerichtete Streitbeilegungsstellen, die als AS-Stellen gemäß dieser Richtlinie angesehen und in eine Liste gemäß Artikel <verweis norm="Art. 20">20</verweis> Absatz 2 aufgenommen werden möchten, der zuständigen Behörde Folgendes mitteilen:
+            <litera buchstabe="a)">ihren Namen, Kontaktangaben und Website-Adresse;</litera>
+            <litera buchstabe="b)">Informationen zu ihrer Struktur und Finanzierung, darunter Informationen zu den mit Streitbeilegung betrauten natürlichen Personen sowie dazu, wie sie vergütet werden, wie lange ihre Amtszeit ist und von wem sie beschäftigt werden;</litera>
+            <litera buchstabe="c)">ihre Verfahrensregeln;</litera>
+            <litera buchstabe="d)">gegebenenfalls ihre Gebühren;</litera>
+            <litera buchstabe="e)">die durchschnittliche Dauer des Streitbeilegungsverfahrens;</litera>
+            <litera buchstabe="f)">in welchen Sprachen Beschwerden eingereicht werden können und in welchen Sprachen das Streitbeilegungsverfahren geführt werden kann;</litera>
+            <litera buchstabe="g)">eine Erklärung zu den Arten von Streitigkeiten, die unter das Streitbeilegungsverfahren fallen;</litera>
+            <litera buchstabe="h)">die Gründe, aus denen die Streitbeilegungsstelle die Bearbeitung einer bestimmten Streitigkeit gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 4 ablehnen kann;</litera>
+            <litera buchstabe="i)">eine mit Gründen versehene Erklärung dazu, ob die Stelle als in den Geltungsbereich dieser Richtlinie fallende AS-Stelle zu qualifizieren ist und ob sie die Qualitätsanforderungen nach Kapitel II erfüllt.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ergeben sich Änderungen hinsichtlich der in den Buchstaben a bis h genannten Informationen, so teilen die AS-Stellen der zuständigen Behörde diese Änderungen ohne unnötige Verzögerung mit.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Wenn die Mitgliedstaaten beschließen, Verfahren gemäß Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 Buchstabe a zuzulassen, sorgen sie dafür, dass AS-Stellen, die solche Verfahren durchführen, der zuständigen Behörde neben den Angaben und Erklärungen gemäß Absatz 1 auch die Informationen übermitteln, die erforderlich sind, um die Einhaltung der besonderen zusätzlichen Anforderungen an die Unabhängigkeit und Transparenz nach Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 zu beurteilen.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten sorgen dafür, dass AS-Stellen den zuständigen Behörden alle zwei Jahre Informationen über Folgendes mitteilen:
+          <litera buchstabe="a)">Anzahl der eingegangenen Streitigkeiten und Art der Beschwerden, auf die sie sich beziehen;</litera>
+          <litera buchstabe="b)">Prozentsatz der AS-Verfahren, die ergebnislos abgebrochen wurden;</litera>
+          <litera buchstabe="c)">durchschnittlicher Zeitaufwand bei der Lösung der eingegangenen Streitfälle;</litera>
+          <litera buchstabe="d)">sofern bekannt, Prozentsatz der Fälle, in denen sich die Parteien an die Ergebnisse der AS-Verfahren gehalten haben;</litera>
+          <litera buchstabe="e)">
+            <satz zahl="1">systematische oder signifikante Problemstellungen, die häufig auftreten und zu Streitigkeiten zwischen Verbrauchern und Unternehmern führen.</satz>
+            <satz zahl="2">Die diesbezüglichen Informationen können von Empfehlungen begleitet sein, wie derartige Probleme in Zukunft vermieden oder gelöst werden können;</satz>
+          </litera>
+          <litera buchstabe="f)">gegebenenfalls eine Einschätzung der Effektivität ihrer Kooperation mit Netzwerken von AS-Stellen zur Erleichterung grenzübergreifender Streitbeilegung;</litera>
+          <litera buchstabe="g)">gegebenenfalls Schulungen für die natürlichen Personen, die mit AS betraut sind, gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 6;</litera>
+          <litera buchstabe="h)">eine Einschätzung der Effektivität des von der betreffenden Stelle angebotenen AS-Verfahrens und der Möglichkeiten zur Verbesserung ihrer Leistungsfähigkeit.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Rolle der zuständigen Behörden und der Kommission</titel>
+      <text>
+        <absatz zahl="(1)">Jede zuständige Behörde beurteilt insbesondere aufgrund der Informationen, die sie gemäß Artikel <verweis norm="Art. 19">19</verweis> Absatz 1 erhalten hat, ob die ihr gemeldeten Streitbeilegungsstellen als AS-Stellen im Sinne dieser Richtlinie anzusehen sind und die Qualitätsanforderungen von Kapitel II und von nationalen Durchführungsbestimmungen, einschließlich nationaler Bestimmungen, die — im Einklang mit dem Unionsrecht — über die Anforderungen dieser Richtlinie hinausgehen, erfüllen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Jede zuständige Behörde erstellt auf der Grundlage der Beurteilung gemäß Absatz 1 eine Liste sämtlicher AS-Stellen, die ihr gemeldet wurden und bei denen die in Absatz 1 genannten Bedingungen erfüllt sind.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Liste enthält folgende Angaben:
+            <litera buchstabe="a)">Name, Kontaktangaben und Website-Adressen der im ersten Unterabsatz genannten AS-Stellen;</litera>
+            <litera buchstabe="b)">gegebenenfalls ihre Gebühren;</litera>
+            <litera buchstabe="c)">in welchen Sprachen Beschwerden bei der AS-Stelle eingereicht werden können und in welchen Sprachen das AS-Verfahren geführt werden kann;</litera>
+            <litera buchstabe="d)">die Arten von Streitigkeiten, die unter das AS-Verfahren fallen;</litera>
+            <litera buchstabe="e)">die Sektoren und Kategorien der Streitigkeiten, die von jeder AS-Stelle abgedeckt werden;</litera>
+            <litera buchstabe="f)">gegebenenfalls Notwendigkeit der Anwesenheit der Parteien oder ihrer Vertreter, einschließlich der Erklärung der AS-Stelle, ob das AS-Verfahren als mündliches oder schriftliches Verfahren durchgeführt wird oder durchgeführt werden kann;</litera>
+            <litera buchstabe="g)">Verbindlichkeit oder Unverbindlichkeit des Verfahrensergebnisses und</litera>
+            <litera buchstabe="h)">die Gründe, aus denen die AS-Stelle die Bearbeitung einer bestimmten Streitigkeit gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 4 ablehnen kann.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Jede zuständige Behörde übermittelt der Kommission die im ersten Unterabsatz dieses Absatzes genannte Liste.</satz>
+            <satz zahl="2">Werden der zuständigen Behörde Änderungen gemäß Artikel <verweis norm="Art. 19">19</verweis> Absatz 1 Unterabsatz 2 mitgeteilt, so wird diese Liste ohne unnötige Verzögerung aktualisiert und die Kommission entsprechend informiert.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">
+            <satz zahl="1">Erfüllt eine gemäß dieser Richtlinie als AS-Stelle in einer Liste geführte Streitbeilegungsstelle die Anforderungen gemäß Absatz 1 nicht mehr, so nimmt die zuständige Behörde Kontakt mit dieser Streitbeilegungsstelle auf, teilt ihr mit, welche Anforderungen sie nicht erfüllt, und fordert sie auf, für deren unverzügliche Erfüllung zu sorgen.</satz>
+            <satz zahl="2">Erfüllt die Streitbeilegungsstelle nach Ablauf einer Frist von drei Monaten immer noch nicht die Anforderungen gemäß Absatz 1 dieses Artikels, so streicht die zuständige Behörde die Streitbeilegungsstelle von der in Unterabsatz 1 dieses Absatzes genannten Liste.</satz>
+            <satz zahl="3">Diese Liste wird ohne unnötige Verzögerung aktualisiert und die Kommission wird entsprechend informiert.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Hat ein Mitgliedstaat mehr als eine zuständige Behörde benannt, so werden die Liste und ihre Aktualisierungen gemäß Absatz 2 der Kommission über die in Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 genannte zentrale Anlaufstelle übermittelt.</satz>
+          <satz zahl="2">Diese Liste und diese Aktualisierungen beziehen sich auf alle AS-Stellen, die in dem betreffenden Mitgliedstaat eingerichtet sind.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission erstellt eine Liste der ihr gemäß Absatz 2 gemeldeten AS-Stellen und aktualisiert diese Liste bei jeder Mitteilung von Änderungen.</satz>
+          <satz zahl="2">Die Kommission macht diese Liste und ihre Aktualisierungen auf ihrer Website und auf einem dauerhaften Datenträger öffentlich zugänglich.</satz>
+          <satz zahl="3">Die Kommission übermittelt diese Liste und ihre Aktualisierungen den zuständigen Behörden.</satz>
+          <satz zahl="4">Hat ein Mitgliedstaat eine einzige Anlaufstelle gemäß Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 benannt, übermittelt die Kommission die Liste und ihre Aktualisierungen der einzigen Anlaufstelle.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Jede zuständige Behörde macht die konsolidierte Liste der in Absatz 4 genannten AS-Stellen auf ihrer Website öffentlich zugänglich, indem sie einen Link zu der entsprechenden Website der Kommission einstellt.</satz>
+          <satz zahl="2">Zusätzlich macht jede zuständige Behörde diese konsolidierte Liste auf einem dauerhaften Datenträger öffentlich zugänglich.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Spätestens 9. Juli 2018 und danach alle vier Jahre veröffentlicht jede zuständige Behörde einen Bericht über die Entwicklung und die Arbeitsweise von AS-Stellen und übermittelt ihn der Kommission.</satz>
+          <satz zahl="2">Dieser Bericht umfasst insbesondere
+            <litera buchstabe="a)">eine Beschreibung der bewährten Verfahren von AS-Stellen;</litera>
+            <litera buchstabe="b)">gegebenenfalls eine statistisch belegte Darlegung der Unzulänglichkeiten, die das Funktionieren von AS-Stellen zur Beilegung sowohl inländischer als auch grenzübergreifender Streitigkeiten behindern;</litera>
+            <litera buchstabe="c)">gegebenenfalls Empfehlungen dazu, wie das effektive und effiziente Funktionieren von AS-Stellen verbessert werden könnte.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Hat ein Mitgliedstaat gemäß Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 mehr als eine zuständige Behörde benannt, so wird der Bericht gemäß Absatz 6 dieses Artikels von der zentralen Anlaufstelle gemäß Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 veröffentlicht.</satz>
+          <satz zahl="2">Dieser Bericht bezieht sich auf alle AS-Stellen, die in dem betreffenden Mitgliedstaat eingerichtet sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten legen fest, welche Sanktionen bei einem Verstoß gegen die insbesondere gemäß Artikel <verweis norm="Art. 13">13</verweis> erlassenen nationalen Vorschriften zu verhängen sind, und treffen die zu deren Durchsetzung erforderlichen Maßnahmen.</satz>
+        <satz zahl="2">Die vorgesehenen Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.</satz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Änderung der Verordnung (EG) Nr. 2006/2004</titel>
+      <text>Im Anhang der Verordnung (EG) Nr. 2006/2004 wird folgende Nummer angefügt:
+        <litera buchstabe="„20.">Richtlinie 2013/11/EU des Europäischen Parlaments und des Rates vom 21. Mai 2013 über die alternative Beilegung verbraucherrechtlicher Streitigkeiten (ABl. L 165 vom 18.6.2013, S. 63): Artikel <verweis norm="Art. 13">13</verweis>.“</litera>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Änderung der Richtlinie 2009/22/EG</titel>
+      <text>In Anhang I der Richtlinie 2009/22/EG wird folgende Nummer angefügt:
+        <litera buchstabe="„14.">Richtlinie 2013/11/EU des Europäischen Parlaments und des Rates vom 21. Mai 2013 über die alternative Beilegung verbraucherrechtlicher Streitigkeiten (ABl. L 165 vom 18.6.2013, S. 63): Artikel <verweis norm="Art. 13">13</verweis>.“</litera>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Mitteilungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Bis zum 9. Juli 2015 teilen die Mitgliedstaaten der Kommission Folgendes mit:
+            <litera buchstabe="a)">gegebenenfalls Namen und Kontaktangaben der gemäß Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 benannten Einrichtungen und</litera>
+            <litera buchstabe="b)">die gemäß Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 benannten zuständigen Behörden, einschließlich gegebenenfalls der zentralen Anlaufstelle.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten teilen der Kommission etwaige spätere Änderungen dieser Angaben mit.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Bis zum 9. Januar 2016 übermitteln die Mitgliedstaaten der Kommission die erste Liste gemäß Artikel <verweis norm="Art. 20">20</verweis> Absatz 2.</absatz>
+        <absatz zahl="(3)">Die Kommission übermittelt den Mitgliedstaaten die in Absatz 1 Buchstabe a genannten Informationen.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten setzen die erforderlichen Rechts- oder Verwaltungsvorschriften in Kraft, um dieser Richtlinie spätestens am 9. Juli 2015 nachzukommen.</satz>
+            <satz zahl="2">Sie teilen der Kommission unverzüglich den Wortlaut dieser Rechtsvorschriften mit.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bei Erlass dieser Vorschriften nehmen die Mitgliedstaaten in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+            <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten nationalen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Bericht</titel>
+      <text>
+        <satz zahl="1">Bis zum 9. Juli 2019 und danach alle vier Jahre übermittelt die Kommission dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht über die Anwendung dieser Richtlinie.</satz>
+        <satz zahl="2">In diesem Bericht wird auf die Entwicklung und Nutzung von AS-Stellen sowie auf die Auswirkungen dieser Richtlinie auf Verbraucher und Unternehmer, insbesondere auf die Kenntnis der Verbraucher und die Akzeptanz durch die Unternehmer, eingegangen.</satz>
+        <satz zahl="3">Diesem Bericht sind gegebenenfalls Vorschläge zur Änderung dieser Richtlinie beizufügen.</satz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie (EU) 2017/1371 des Europäischen Parlaments und des Rates vom 5. Juli 2017 über die strafrechtliche Bekämpfung von gegen die finanziellen Interessen der Union gerichtetem Betrug</langtitel>
+    <kurztitel>PIF-RL</kurztitel>
+    <fundstelle>ABl. L 198 vom 28.7.2017, S. 29</fundstelle>
+    <ausfertigung>2017-07-05</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32017L1371"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:50:23Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>Der Schutz der finanziellen Interessen der Union erstreckt sich nicht nur auf die Verwaltung von Haushaltsmitteln, sondern auch auf sämtliche Maßnahmen, die die Vermögenswerte der Union beeinträchtigen oder zu beeinträchtigen drohen oder die Vermögenswerte der Mitgliedstaaten, soweit diese Maßnahmen für die Unionspolitiken von Belang sind.</text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>
+        <satz zahl="1">Mit dem Übereinkommen aufgrund von Artikel K.3 des Vertrags über die Europäische Union über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften vom 26. Juli 1995 einschließlich der dazugehörigen Protokolle vom 27. September 1996, 29. November 1996 und 19. Juni 1997 (im Folgenden „Übereinkommen“) werden Mindestvorschriften zur Definition von Straftatbeständen und Sanktionen in Bezug auf Betrug zum Nachteil der finanziellen Interessen der Union festgelegt.</satz>
+        <satz zahl="2">Das Übereinkommen wurde von den Mitgliedstaaten erarbeitet, die darin feststellten, dass Betrug zum Nachteil der Einnahmen und Ausgaben der Union in vielen Fällen nicht auf ein einzelnes Land beschränkt ist und oft von Netzwerken der organisierten Kriminalität begangen wird.</satz>
+        <satz zahl="3">Auf Grund dessen wurde in dem Übereinkommen bereits anerkannt, dass der Schutz der finanziellen Interessen der Union eine strafrechtliche Verfolgung von gegen diese Interessen gerichteten betrügerischen Handlungen erfordert.</satz>
+        <satz zahl="4">Parallel dazu wurde die Verordnung (EG, Euratom) Nr. 2988/95 des Rates angenommen.</satz>
+        <satz zahl="5">In der genannten Verordnung wird eine Rahmenregelung für einheitliche Kontrollen sowie für verwaltungsrechtliche Maßnahmen und Sanktionen bei Unregelmäßigkeiten in Bezug auf das Unionsrecht getroffen, während gleichzeitig auf sektorbezogene Regelungen in diesem Bereich, betrügerische Praktiken im Sinne des Übereinkommens und die Anwendung des Strafrechts und der Strafverfahren der Mitgliedstaaten hingewiesen wird.</satz>
+      </text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>
+        <satz zahl="1">Die Unionspolitik im Bereich des Schutzes der finanziellen Interessen der Union war bereits Gegenstand von Harmonisierungsmaßnahmen wie der Verordnung (EG, Euratom) Nr. 2988/95.</satz>
+        <satz zahl="2">Um die Umsetzung der Unionspolitik in diesem Bereich sicherzustellen, ist es von größter Wichtigkeit, die Angleichung des Strafrechts in den Mitgliedstaaten fortzusetzen, indem der verwaltungs- und zivilrechtliche Schutz der finanziellen Interessen der Union gegen schwerste Formen betrugsähnlichen Verhaltens in diesem Bereich ergänzt wird; dabei sollten Widersprüche sowohl innerhalb dieser Rechtsbereiche als auch zwischen ihnen vermieden werden.</satz>
+      </text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>
+        <satz zahl="1">Zum Schutz der finanziellen Interessen der Union bedarf es einer gemeinsamen Definition des Betrugs im Sinne des Geltungsbereichs dieser Richtlinie, die sämtliche betrügerischen Handlungen zu Lasten der Einnahmen- oder der Ausgabenseite und der Vermögenswerte des Gesamthaushalts der Europäischen Union (im Folgenden „Unionshaushalt“) umfassen sollte, einschließlich Finanzoperationen wie Anleihe- und Darlehenstätigkeiten.</satz>
+        <satz zahl="2">Der Begriff der gegen das mit der Richtlinie 2006/112/EG des Rates eingeführte gemeinsame Mehrwertsteuersystem (im Folgenden „gemeinsames Mehrwertsteuersystem“) gerichteten schweren Straftat bezieht sich auf die schwersten Formen des Mehrwertsteuerbetrugs, insbesondere Karussellbetrug, „Missing-Trader-Mehrwertsteuerbetrug“ und im Rahmen einer kriminellen Vereinigung begangener Mehrwertsteuerbetrug, aus denen eine ernsthafte Bedrohung für das gemeinsame Mehrwertsteuersystem und somit den Unionshaushalt erwächst.</satz>
+        <satz zahl="3">Gegen das gemeinsame Mehrwertsteuersystem gerichtete Straftaten sollten als schwerwiegende Straftaten gelten, wenn sie mit dem Hoheitsgebiet von zwei oder mehr Mitgliedstaaten verbunden sind, auf ein Betrugssystem zurückzuführen sind, bei dem die Straftaten in strukturierter Form mit dem Ziel begangen werden, einen ungerechtfertigten Vorteil aus dem gemeinsamen Mehrwertsteuersystem zu ziehen, und wenn der durch die Straftaten verursachte Gesamtschaden sich auf mindestens 10000000 EUR beläuft.</satz>
+        <satz zahl="4">Mit dem Begriff des Gesamtschadens wird der aus dem gesamten Betrugssystem resultierende geschätzte Schaden für die finanziellen Interessen sowohl der betroffenen Mitgliedstaaten als auch der Union mit Ausnahme von Zinsen und Geldstrafen bezeichnet.</satz>
+        <satz zahl="5">Mit dieser Richtlinie soll ein Beitrag zur Bekämpfung dieser Formen der Kriminalität geleistet werden.</satz>
+      </text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Führt die Kommission den Unionshaushalt im Wege der geteilten oder der indirekten Mittelverwaltung aus, so kann sie den Mitgliedstaaten Haushaltsvollzugsaufgaben übertragen oder Organen, Einrichtungen und sonstigen Stellen der Union, die gemäß den Verträgen errichtet wurden, oder bestimmte andere Einrichtungen und Personen damit betrauen.</satz>
+        <satz zahl="2">Bei einer geteilten oder bei einer indirekten Mittelverwaltung sollten die finanziellen Interessen der Union in gleichem Umfang geschützt sein wie dies im Rahmen der direkten Mittelverwaltung durch die Kommission der Fall ist.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>Für die Zwecke dieser Richtlinie sind Ausgaben im Zusammenhang mit der Vergabe öffentlicher Aufträge alle Ausgaben in Verbindung mit öffentlichen Aufträgen im Sinne des Artikels <verweis norm="Art. 101">101</verweis> Absatz 1 der Verordnung (EU, Euratom) Nr. 966/2012 des Europäischen Parlaments und des Rates.</text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>
+        <satz zahl="1">Die Rechtsvorschriften der Union zur Geldwäschebekämpfung sind in vollem Umfang auf Geldwäsche anwendbar, die sich auf Gegenstände aus Straftaten bezieht, die von der vorliegenden Richtlinie erfasst werden.</satz>
+        <satz zahl="2">Durch Bezugnahme auf diese Rechtsvorschriften sollte sichergestellt werden, dass die durch diese Richtlinie eingeführte Sanktionsregelung für sämtliche gegen die finanziellen Interessen der Union gerichteten schweren Straftaten gilt.</satz>
+      </text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>
+        <satz zahl="1">Die Korruption, die in vielen Fällen auch mit betrügerischen Handlungen verbunden sein kann, stellt eine besonders ernste Bedrohung für die finanziellen Interessen der Union dar.</satz>
+        <satz zahl="2">Da jeder öffentliche Bedienstete verpflichtet ist, seinen Beurteilungs- oder Ermessensspielraum unparteiisch zu nutzen, sollte die Bestechung zum Zwecke der Beeinflussung des Urteils oder des Ermessens eines öffentlichen Bediensteten und die Bestechlichkeit von der Definition der Korruption umfasst werden, ungeachtet der im Land des Bediensteten oder auf die betreffende internationale Organisation anwendbaren Rechtsvorschriften.</satz>
+      </text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>
+        <satz zahl="1">Die finanziellen Interessen der Union können durch bestimmte Verhaltensweisen eines mit der Verwaltung von Mitteln oder Vermögenswerten betrauten öffentlichen Bediensteten beeinträchtigt werden, unabhängig davon, ob dieser in einer ausführenden oder in einer überwachenden Funktion tätig ist, die darauf abzielen, Mittel oder Vermögenswerte für andere Zwecke als vorgesehen missbräuchlich zu verwenden, wodurch die finanziellen Interessen der Union geschädigt werden.</satz>
+        <satz zahl="2">Daher besteht die Notwendigkeit, derartige Verhaltensweisen abdeckende Straftatbestände genau zu definieren.</satz>
+      </text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">Für die Straftatbestände der Bestechlichkeit und der missbräuchlichen Verwendung ist es erforderlich, den Begriff des öffentlichen Bediensteten so weit zu definieren, dass sämtliche öffentlichen Bediensteten, gleichviel ob sie ein öffentliches Amt in der Union, in den Mitgliedstaaten oder in Drittstaaten innehaben, erfasst werden.</satz>
+        <satz zahl="2">Privatpersonen sind zunehmend in die Verwaltung der Mittel der Union eingebunden.</satz>
+        <satz zahl="3">Um die Mittel der Union angemessen vor Korruption und missbräuchlicher Verwendung zu schützen, muss der Begriff „öffentlicher Bediensteter“ daher Personen erfassen, die kein öffentliches Amt bekleiden, denen aber gleichwohl in ähnlicher Weise öffentliche Aufgaben im Zusammenhang mit den Mitteln der Union übertragen wurden und die diese wahrnehmen, wie z. B. Auftragnehmer, die in die Verwaltung dieser Mittel eingebunden sind.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>
+        <satz zahl="1">Bei den von dieser Richtlinie vorgesehenen Straftaten muss für sämtliche Tatbestandsmerkmale das Vorsatzerfordernis gelten.</satz>
+        <satz zahl="2">Der vorsätzliche Charakter einer Handlung oder Unterlassung kann aus den objektiven Tatumständen geschlossen werden.</satz>
+        <satz zahl="3">Straftaten, die keinen Vorsatz voraussetzen, werden von dieser Richtlinie nicht erfasst.</satz>
+      </text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>Diese Richtlinie verpflichtet die Mitgliedstaaten nicht, für die Begehung minder schwerer Straftaten in Fällen, in denen nach dem nationalen Recht der Vorsatz vermutet wird, Sanktionen in Form von Freiheitsstrafen vorzusehen.</text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>
+        <satz zahl="1">Einige gegen die finanziellen Interessen der Union gerichtete Straftaten stehen in der Praxis häufig in engem Zusammenhang mit den Straftaten, die von Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 83">83</verweis> Absatz 1 des Vertrags über die Arbeitsweise der Europäischen Union und denjenigen Gesetzgebungsakten der Union, welche in dieser Vorschrift ihre Rechtsgrundlage haben, erfasst werden.</satz>
+        <satz zahl="2">Daher sollte im Wortlaut dieser Richtlinie die Kohärenz zwischen diesen Gesetzgebungsakten und der vorliegenden Richtlinie sichergestellt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>Soweit die finanziellen Interessen der Union durch ein juristischen Personen zurechenbares Verhalten geschädigt oder bedroht werden können, sollten juristische Personen für die in dieser Richtlinie definierten und in ihrem Namen begangenen Straftaten haftbar sein.</text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Um in der gesamten Union einen gleichwertigen Schutz der finanziellen Interessen der Union durch abschreckende Maßnahmen sicherzustellen, sollten die Mitgliedstaaten bestimmte Sanktionen und Strafmaße für die in dieser Richtlinie definierten Straftaten vorsehen.</satz>
+        <satz zahl="2">Die Strafmaße sollten nicht über das hinausgehen, was für die Straftaten angemessen ist.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>Da diese Richtlinie Mindestvorschriften enthält, steht es den Mitgliedstaaten frei, strengere Vorschriften für Straftaten zum Nachteil der finanziellen Interessen der Union zu erlassen oder aufrechtzuerhalten.</text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie berührt nicht die ordnungsgemäße und wirksame Anwendung disziplinarrechtlicher Maßnahmen oder von Sanktionen, die nicht strafrechtlicher Art sind.</satz>
+        <satz zahl="2">Sanktionen, die nicht mit strafrechtlichen Sanktionen gleichgesetzt werden können und die gegen dieselbe Person wegen desselben Verhaltens verhängt worden sind, können bei der Verurteilung einer Person für eine Straftat im Sinne dieser Richtlinie berücksichtigt werden.</satz>
+        <satz zahl="3">Bei sonstigen Sanktionen sollte der Grundsatz des Verbots, wegen derselben Straftat nicht zweimal strafrechtlich verfolgt oder bestraft zu werden (ne bis in idem) in vollem Umfang eingehalten werden.</satz>
+        <satz zahl="4">Durch diese Richtlinie werden keine Handlungen zu Straftaten erhoben, die nicht auch disziplinarrechtlichen Strafen oder sonstigen Maßnahmen zur Ahndung von Verstößen gegen die Dienstpflichten unterliegen, sofern die betreffenden disziplinarrechtlichen Strafen oder sonstigen Maßnahmen auf die betroffenen Personen anwendbar sind.</satz>
+      </text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>
+        <satz zahl="1">Die Sanktionen für natürliche Personen sollten in bestimmten Fällen eine Strafe im Höchstmaß von mindestens vier Jahren Freiheitsentzug vorsehen.</satz>
+        <satz zahl="2">Dies sollte zumindest Fälle umfassen, in denen erhebliche Schäden verursacht oder erhebliche Vorteile erlangt wurden, wobei Schäden oder Vorteile von mehr als 100000 EUR als erheblich gelten sollten.</satz>
+        <satz zahl="3">Ist im Recht eines Mitgliedstaats kein ausdrücklicher Schwellenbetrag für erhebliche Schäden oder Vorteile als Grundlage für eine Höchststrafe vorgesehen, so sollte der Mitgliedstaat sicherstellen, dass der Umfang des Schadens oder Vorteils bei der Festlegung von Strafen für Betrug oder andere Straftaten zum Nachteil der finanziellen Interessen der Union durch seine Gerichte gebührend berücksichtigt wird.</satz>
+        <satz zahl="4">Diese Richtlinie hindert die Mitgliedstaaten nicht daran, andere Elemente zur Einordnung der Schwere einer Straftat vorzusehen, beispielsweise wenn es sich um einen lediglich potenziellen Schaden oder Vorteil handelt, der jedoch von erheblichem Ausmaß ist.</satz>
+        <satz zahl="5">Bei gegen das gemeinsame Mehrwertsteuersystem gerichteten Straftaten jedoch liegt der Schwellenbetrag, ab dem der Schaden oder Vorteil als erheblich gelten sollte, im Einklang mit dieser Richtlinie bei 10000000 EUR.</satz>
+        <satz zahl="6">Die Einführung von Mindeststrafmaßen beim Höchstmaß von Freiheitsstrafen ist notwendig, um in der gesamten Union einen gleichwertigen Schutz der finanziellen Interessen der Union zu gewährleisten.</satz>
+        <satz zahl="7">Von den Sanktionen soll unionsweit eine stark abschreckende Wirkung auf mögliche Straftäter ausgehen.</satz>
+      </text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten sicherstellen, dass es im Einklang mit den in ihrer Rechtsordnung festgelegten einschlägigen Bestimmungen als erschwerender Umstand gilt, wenn eine Straftat im Rahmen einer kriminellen Vereinigung gemäß der Definition des Rahmenbeschlusses 2008/841/JI des Rates begangen wurde.</satz>
+        <satz zahl="2">Sie sollten sicherstellen, dass die Gerichte den erschwerenden Umstand bei der Verurteilung von Straftätern berücksichtigen können, wenngleich die Gerichte nicht verpflichtet sind, den erschwerenden Umständen in ihrem Urteil Rechnung zu tragen.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sind nicht verpflichtet, den erschwerenden Umstand vorzusehen, wenn das nationale Recht vorsieht, dass Straftaten im Sinne des Rahmenbeschlusses 2008/841/JI als eigenständige Straftat strafbar sind und dadurch strenger bestraft werden können.</satz>
+      </text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>
+        <satz zahl="1">Vor allem in Anbetracht der Mobilität der Täter und der Erträge aus rechtswidrigen Handlungen zu Lasten der finanziellen Interessen der Union sowie der Komplexität der sich daraus ergebenden grenzüberschreitenden Untersuchungen sollte jeder Mitgliedstaat seine Gerichtsbarkeit begründen, um gegen diese Handlungen vorgehen zu können.</satz>
+        <satz zahl="2">Jeder Mitgliedstaat sollte dadurch sicherstellen, dass seine Gerichtsbarkeit Straftaten erfasst, die mittels einer Informations- und Kommunikationstechnologie begangen wurden, auf die der Zugriff aus seinem Hoheitsgebiet erfolgte.</satz>
+      </text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>Angesichts der Möglichkeit der Gerichtsbarkeit mehrerer Mitgliedstaaten bei grenzüberschreitenden Straftaten, die in den Anwendungsbereich dieser Richtlinie fallen, sollten die Mitgliedstaaten sicherstellen, dass der Grundsatz „ne bis in idem“ bei der Anwendung der nationalen Rechtsvorschriften zur Umsetzung dieser Richtlinie in vollem Umfang eingehalten wird.</text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten Vorschriften über Verjährungsfristen festlegen, die es ihnen ermöglichen, gegen rechtswidrige Handlungen zu Lasten der finanziellen Interessen der Union vorzugehen.</satz>
+        <satz zahl="2">Bei Straftaten, die mit Freiheitsentzug im Höchstmaß von mindestens vier Jahren bedroht sind, sollte die Verjährungsfrist mindestens fünf Jahre ab dem Zeitpunkt der Begehung der Straftat betragen.</satz>
+        <satz zahl="3">Dies sollte die Mitgliedstaaten nicht berühren, die keine Verjährungsfristen für Ermittlung, Verfolgung und Vollstreckung festsetzen.</satz>
+      </text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>
+        <satz zahl="1">Unbeschadet der Vorschriften über die grenzüberschreitende Zusammenarbeit und die Rechtshilfe in Strafsachen und sonstiger Rechtsvorschriften der Union, insbesondere der Verordnung (EU, Euratom) Nr. 883/2013 des Europäischen Parlaments und des Rates müssen hinreichende Vorkehrungen für die Zusammenarbeit getroffen werden, damit gegen Straftaten zum Nachteil der finanziellen Interessen der Union im Sinne dieser Richtlinie wirksam vorgegangen werden kann; hierzu zählt, dass die Mitgliedstaaten und die Kommission Informationen austauschen und dass die Kommission den zuständigen nationalen Behörden technische und operative Unterstützung leistet, damit sie gegebenenfalls ihre Untersuchungen besser koordinieren können.</satz>
+        <satz zahl="2">Diese Unterstützung sollte nicht dazu führen, dass die Kommission sich an den Verfahren der nationalen Behörden zur Ermittlung oder Verfolgung einzelner Straftaten beteiligt.</satz>
+        <satz zahl="3">Der Rechnungshof und die Rechnungsprüfer, die für die Prüfung der Haushaltspläne der Organe, Einrichtungen und sonstigen Stellen der Union zuständig sind, sollten das Europäische Amt für Betrugsbekämpfung (OLAF) und andere zuständige Behörden über jede Tatsache unterrichten, die als Straftat im Sinne dieser Richtlinie eingestuft werden könnte, und die Mitgliedstaaten sollten im Einklang mit Artikel <verweis norm="Art. 8">8</verweis> der Verordnung (EU, Euratom) Nr. 883/2013 dafür sorgen, dass die nationalen Prüfstellen im Sinne von Artikel <verweis norm="Art. 59">59</verweis> der Verordnung (EU, Euratom) Nr. 966/2012 dies ebenfalls tun.</satz>
+      </text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Die Kommission sollte dem Europäischen Parlament und dem Rat berichten, welche Maßnahmen die Mitgliedstaaten ergriffen haben, um dieser Richtlinie nachzukommen.</satz>
+        <satz zahl="2">Sie kann ihrem Bericht erforderlichenfalls Vorschläge beifügen, um etwaigen Entwicklungen, insbesondere was die Finanzierung des Unionshaushalts anbelangt, Rechnung zu tragen.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>Das Übereinkommen sollte in Bezug auf die Mitgliedstaaten, die durch diese Richtlinie gebunden sind, durch diese Richtlinie ersetzt werden.</text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>Zur Anwendung von Artikel <verweis norm="Art. 3">3</verweis> Absatz 4 Buchstabe d der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates sollte die Bezugnahme auf schweren Betrug zum Nachteil der finanziellen Interessen der Union nach der Definition in Artikel <verweis norm="Art. 1">1</verweis> Absatz 1 und in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 des Übereinkommens als Betrug zum Nachteil der finanziellen Interessen der Union nach der Definition in Artikel <verweis norm="Art. 3">3</verweis> und in Artikel <verweis norm="Art. 7">7</verweis> Absatz 3 der vorliegenden Richtlinie oder — in Bezug auf Verstöße gegen das gemeinsame Mehrwertsteuersystem — nach der Definition in Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 der vorliegenden Richtlinie ausgelegt werden.</text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>
+        <satz zahl="1">Die ordnungsgemäße Umsetzung dieser Richtlinie durch die Mitgliedstaaten umfasst die Verarbeitung personenbezogener Daten durch die zuständigen nationalen Behörden und den Austausch dieser Daten zwischen den Mitgliedstaaten einerseits sowie zwischen den zuständigen Stellen der Union andererseits.</satz>
+        <satz zahl="2">Die Verarbeitung personenbezogener Daten auf nationaler Ebene zwischen den zuständigen nationalen Behörden sollte durch den Besitzstand der Union geregelt werden.</satz>
+        <satz zahl="3">Der Austausch personenbezogener Daten zwischen Mitgliedstaaten sollte gemäß der Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates erfolgen.</satz>
+        <satz zahl="4">Soweit personenbezogene Daten durch Organe, Einrichtungen und sonstige Stellen der Union verarbeitet werden, sollten die Verordnung (EG) Nr. 45/2001 des Europäischen Parlaments und des Rates oder gegebenenfalls andere Rechtsakte der Union, durch die die Verarbeitung personenbezogener Daten durch die Organe, Einrichtungen und sonstigen Stellen der Union geregelt wird, einschließlich der geltenden Bestimmungen über die Vertraulichkeit gerichtlicher Untersuchungen, Anwendung finden.</satz>
+      </text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>
+        <satz zahl="1">Die mit der Verhängung strafrechtlicher Sanktionen angestrebte Abschreckungswirkung erfordert besondere Umsicht hinsichtlich der Grundrechte.</satz>
+        <satz zahl="2">Diese Richtlinie wahrt die in der Charta der Grundrechte der Europäischen Union (im Folgenden „Charta“) verankerten Grundrechte und anerkannten Grundsätze, insbesondere das Recht auf Freiheit und Sicherheit, das Recht auf den Schutz personenbezogener Daten, die Berufsfreiheit und das Recht zu arbeiten, die unternehmerische Freiheit, das Eigentumsrecht, das Recht auf einen wirksamen Rechtsbehelf und ein unparteiisches Gericht, die Unschuldsvermutung und die Verteidigungsrechte, die Grundsätze der Gesetzmäßigkeit und der Verhältnismäßigkeit im Zusammenhang mit Straftaten und Strafen sowie den Grundsatz des ne bis in idem.</satz>
+        <satz zahl="3">Diese Richtlinie soll die uneingeschränkte Wahrung dieser Rechte und Grundsätze gewährleisten und ist entsprechend umzusetzen.</satz>
+      </text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>Unbeschadet der einschlägigen sektorspezifischen Unionsregeln für Finanzkorrekturen und die Wiedereinziehung von zu Unrecht gezahlten Beträgen sollten die Mitgliedstaaten die notwendigen Maßnahmen ergreifen, um die sofortige Wiedererlangung solcher Beträge und ihre Überweisung zugunsten des Unionshaushalts sicherzustellen.</text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>
+        <satz zahl="1">Beim Schutz der finanziellen Interessen der Union spielen verwaltungsrechtliche Maßnahmen und Sanktionen eine bedeutende Rolle.</satz>
+        <satz zahl="2">Diese Richtlinie entbindet die Mitgliedstaaten nicht von der Verpflichtung, verwaltungsrechtliche Maßnahmen und Sanktionen der Union im Sinne der Artikel <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> der Verordnung (EG, Euratom) Nr. 2988/95 anzuwenden und durchzuführen.</satz>
+      </text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte die Mitgliedstaaten verpflichten, in ihrem nationalen Recht strafrechtliche Sanktionen für gegen die finanziellen Interessen der Union gerichtete betrügerische Handlungen und betrugsähnliche Straftaten, auf die diese Richtlinie Anwendung findet, vorzusehen.</satz>
+        <satz zahl="2">Durch diese Richtlinie sollte keine Verpflichtung geschaffen werden, diese Sanktionen oder andere Formen der Strafverfolgung im Einzelfall anzuwenden.</satz>
+        <satz zahl="3">Grundsätzlich können die Mitgliedstaaten in dem von der Richtlinie erfassten Bereich verwaltungsrechtliche Maßnahmen und Sanktionen weiterhin parallel anwenden.</satz>
+        <satz zahl="4">Bei der Anwendung der nationalen Rechtsvorschriften zur Umsetzung dieser Richtlinie sollten die Mitgliedstaaten allerdings gewährleisten, dass bei der Verhängung strafrechtlicher Sanktionen für Straftaten gemäß dieser Richtlinie und von verwaltungsrechtlichen Maßnahmen und Sanktionen nicht gegen die Charta verstoßen wird.</satz>
+      </text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>Diese Richtlinie sollte nicht die Zuständigkeiten der Mitgliedstaaten berühren, im Hinblick auf die ordnungsgemäße Ermittlung, Veranlagung und Erhebung der Mehrwertsteuer sowie die wirksame Anwendung des Mehrwertsteuerrechts die Struktur und Organisation ihrer Steuerverwaltung nach eigenem Ermessen festzulegen.</text>
+    </norm>
+    <norm id="E33" typ="erwaegungsgrund">
+      <bezeichnung>E33</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie gilt unbeschadet der die Aufhebung der Befreiungen betreffenden Bestimmungen des AEUV, des Protokolls Nr. 3 über die Satzung des Gerichtshofs der Europäischen Union und des Protokolls Nr. 7 über die Vorrechte und Befreiungen der Europäischen Union, die dem AEUV und dem Vertrag über die Europäische Union (EUV) beigefügt sind, sowie der dazu jeweils erlassenen Durchführungsvorschriften und ähnlicher in das nationale Recht aufgenommener Bestimmungen.</satz>
+        <satz zahl="2">Bei der Umsetzung dieser Richtlinie in nationales Recht sowie bei der Anwendung der nationalen Rechtsvorschriften zur Umsetzung dieser Richtlinie wird diesen Vorrechten und Befreiungen einschließlich der Wahrung der Freiheit des Mandats der Mitglieder in vollem Umfang Rechnung getragen.</satz>
+      </text>
+    </norm>
+    <norm id="E34" typ="erwaegungsgrund">
+      <bezeichnung>E34</bezeichnung>
+      <text>Diese Richtlinie lässt die allgemeinen Bestimmungen und Grundsätze der nationalen Strafrechtsvorschriften über die Verhängung und den Vollzug von Strafen nach Maßgabe der im konkreten Einzelfall vorliegenden Umstände unberührt.</text>
+    </norm>
+    <norm id="E35" typ="erwaegungsgrund">
+      <bezeichnung>E35</bezeichnung>
+      <text>
+        <satz zahl="1">Da das Ziel dieser Richtlinie auf Ebene der Mitgliedstaaten nicht ausreichend verwirklicht werden kann, sondern vielmehr wegen seines Umfangs und seiner Wirkungen auf Unionsebene besser zu verwirklichen ist, kann die Union im Einklang mit dem in Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 5">5</verweis> EUV verankerten Subsidiaritätsprinzip tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Richtlinie nicht über das zur Erreichung dieses Ziels erforderliche Maß hinaus.</satz>
+      </text>
+    </norm>
+    <norm id="E36" typ="erwaegungsgrund">
+      <bezeichnung>E36</bezeichnung>
+      <text>Nach Artikel <verweis norm="Art. 3">3</verweis> und Artikel <verweis norm="Art. 4a">4a</verweis> Absatz 1 des dem EUV und dem AEUV beigefügten Protokolls Nr. 21 über die Position des Vereinigten Königreichs und Irlands hinsichtlich des Raums der Freiheit, der Sicherheit und des Rechts hat Irland mitgeteilt, dass es sich an der Annahme und Anwendung dieser Richtlinie beteiligen möchte.</text>
+    </norm>
+    <norm id="E37" typ="erwaegungsgrund">
+      <bezeichnung>E37</bezeichnung>
+      <text>Gemäß den Artikeln <verweis norm="Art. 1">1</verweis> und <verweis norm="Art. 2">2</verweis> des dem EUV und dem AEUV beigefügten Protokolls Nr. 21 über die Position des Vereinigten Königreichs und Irlands hinsichtlich des Raums der Freiheit, der Sicherheit und des Rechts beteiligt sich das Vereinigte Königreich unbeschadet des Artikels <verweis norm="Art. 4">4</verweis> dieses Protokolls nicht an der Annahme dieser Richtlinie und ist weder durch diese Richtlinie gebunden noch zu ihrer Anwendung verpflichtet.</text>
+    </norm>
+    <norm id="E38" typ="erwaegungsgrund">
+      <bezeichnung>E38</bezeichnung>
+      <text>Nach den Artikeln <verweis norm="Art. 1">1</verweis> und <verweis norm="Art. 2">2</verweis> des dem EUV und dem AEUV beigefügten Protokolls Nr. 22 über die Position Dänemarks beteiligt sich Dänemark nicht an der Annahme dieser Richtlinie und ist weder durch diese Richtlinie gebunden noch zu ihrer Anwendung verpflichtet.</text>
+    </norm>
+    <norm id="E39" typ="erwaegungsgrund">
+      <bezeichnung>E39</bezeichnung>
+      <text>Der Europäische Rechnungshof wurde angehört und hat eine Stellungnahme abgegeben —</text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>TITEL I</bezeichnung>
+      <titel>Gegenstand, Begriffsbestimmungen und Anwendungsbereich</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>In dieser Richtlinie werden Mindestvorschriften für die Definition von Straftatbeständen und Strafen zur Bekämpfung von Betrug und sonstigen gegen die finanziellen Interessen der Union gerichteten rechtswidrigen Handlungen festgelegt, um im Einklang mit dem Besitzstand der Union in diesem Bereich den Schutz vor Straftaten zu Lasten dieser finanziellen Interessen zu verbessern.</text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen und Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke dieser Richtlinie gelten folgende Begriffsbestimmungen:
+          <litera buchstabe="a)">„finanzielle Interessen der Union“ sind sämtliche Einnahmen, Ausgaben und Vermögenswerte, die durch Folgendes erfasst, erworben oder geschuldet werden:
+            <litera buchstabe="i)">den Haushaltsplan der Union,</litera>
+            <litera buchstabe="ii)">den Haushaltsplänen der nach den Verträgen geschaffenen Organe, Einrichtungen und sonstigen Stellen der Union oder in den von diesen direkt oder indirekt verwalteten und überwachten Haushaltsplänen;</litera>
+          </litera>
+          <litera buchstabe="b)">„juristische Person“ ist ein Rechtssubjekt, das nach dem geltenden Recht Rechtspersönlichkeit besitzt, mit Ausnahme von Staaten oder sonstigen Körperschaften des öffentlichen Rechts in der Ausübung ihrer hoheitlichen Rechte und von öffentlich-rechtlichen internationalen Organisationen.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In Bezug auf Einnahmen aus den Mehrwertsteuer-Eigenmitteln findet diese Richtlinie nur bei schwerwiegenden Verstößen gegen das gemeinsame Mehrwertsteuersystem Anwendung.</satz>
+          <satz zahl="2">Für die Zwecke dieser Richtlinie gilt ein gegen das gemeinsame Mehrwertsteuersystem gerichteter Verstoß als schwerwiegend, wenn vorsätzliche Handlungen oder Unterlassungen nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstabe d mit dem Hoheitsgebiet von zwei oder mehr Mitgliedstaaten der Union verbunden sind und einen Gesamtschaden von mindestens 10000000 EUR umfassen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Struktur und die Funktionsweise der Steuerverwaltung der Mitgliedstaaten werden von dieser Richtlinie nicht berührt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>TITEL II</bezeichnung>
+      <titel>Straftaten im Bereich von Betrug zum Nachteil der Finanziellen Interessen der Union</titel>
+    </gliederung>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Betrug zum Nachteil der finanziellen Interessen der Union</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass vorsätzlich begangener Betrug zum Nachteil der finanziellen Interessen der Union eine strafbare Handlung darstellt.</absatz>
+        <absatz zahl="(2)">Für die Zwecke dieser Richtlinie sollte Folgendes als „Betrug zum Nachteil der finanziellen Interessen der Union“ angesehen werden:
+          <litera buchstabe="a)">in Bezug auf Ausgaben, die nicht im Zusammenhang mit der Auftragsvergabe stehen, jede Handlung oder Unterlassung betreffend
+            <litera buchstabe="i)">die Verwendung oder Vorlage falscher, unrichtiger oder unvollständiger Erklärungen oder Unterlagen mit der Folge, dass Mittel oder Vermögenswerte aus dem Gesamthaushalt der Union oder aus den Haushalten, die von der Union oder in deren Auftrag verwaltet werden, unrechtmäßig erlangt oder zurückbehalten werden,</litera>
+            <litera buchstabe="ii)">das Verschweigen einer Information unter Verletzung einer spezifischen Pflicht mit derselben Folge oder</litera>
+            <litera buchstabe="iii)">die missbräuchliche Verwendung dieser Mittel oder Vermögenswerte zu anderen Zwecken als denen, für die sie ursprünglich gewährt wurden;</litera>
+          </litera>
+          <litera buchstabe="b)">in Bezug auf Ausgaben im Zusammenhang mit der Auftragsvergabe, zumindest wenn sie in der Absicht begangen wird, dem Täter oder einer anderen Person durch Schädigung der finanziellen Interessen der Union einen rechtswidrigen Vorteil zu verschaffen, jede Handlung oder Unterlassung betreffend
+            <litera buchstabe="i)">die Verwendung oder Vorlage falscher, unrichtiger oder unvollständiger Erklärungen oder Unterlagen mit der Folge, dass Mittel oder Vermögenswerte aus dem Gesamthaushalt der Union oder aus den Haushalten, die von der Union oder in deren Auftrag verwaltet werden, unrechtmäßig erlangt oder zurückbehalten werden,</litera>
+            <litera buchstabe="ii)">das Verschweigen einer Information unter Verletzung einer spezifischen Pflicht mit derselben Folge oder</litera>
+            <litera buchstabe="iii)">die missbräuchliche Verwendung dieser Mittel oder Vermögenswerte zu anderen Zwecken als denen, für die sie ursprünglich gewährt wurden, wodurch die finanziellen Interessen der Union geschädigt werden.</litera>
+          </litera>
+          <litera buchstabe="c)">in Bezug auf Einnahmen, bei denen es sich nicht um die unter Buchstabe d genannten Einnahmen aus Mehrwertsteuer-Eigenmitteln handelt, jede Handlung oder Unterlassung betreffend
+            <litera buchstabe="i)">die Verwendung oder Vorlage falscher, unrichtiger oder unvollständiger Erklärungen oder Unterlagen mit der Folge, dass Mittel aus dem Haushalt der Union oder aus den Haushalten, die von der Union oder in deren Auftrag verwaltet werden, rechtswidrig vermindert werden,</litera>
+            <litera buchstabe="ii)">das Verschweigen einer Information unter Verletzung einer spezifischen Pflicht mit derselben Folge oder</litera>
+            <litera buchstabe="iii)">die missbräuchliche Verwendung eines rechtmäßig erlangten Vorteils mit derselben Folge;</litera>
+          </litera>
+          <litera buchstabe="d)">in Bezug auf Einnahmen aus Mehrwertsteuer-Eigenmitteln jede im Rahmen eines grenzüberschreitenden Betrugssystems begangene Handlung oder Unterlassung betreffend
+            <litera buchstabe="i)">die Verwendung oder Vorlage falscher, unrichtiger oder unvollständiger Mehrwertsteuer-Erklärungen oder -Unterlagen mit der Folge, dass die Mittel des Unionshaushalts vermindert werden;</litera>
+            <litera buchstabe="ii)">das Verschweigen einer mehrwertsteuerrelevanten Information unter Verletzung einer spezifischen Pflicht mit derselben Folge oder</litera>
+            <litera buchstabe="iii)">die Vorlage richtiger Mehrwertsteuer-Erklärungen zur betrügerischen Verschleierung einer nicht geleisteten Zahlung oder zur unrechtmäßigen Begründung von Ansprüchen auf Erstattung der Mehrwertsteuer.</litera>
+          </litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Andere gegen die finanziellen Interessen der Union gerichtete Straftaten</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass Geldwäsche gemäß der Beschreibung in Artikel <verweis norm="Art. 1">1</verweis> Absatz 3 der Richtlinie (EU) 2015/849, die sich auf von der vorliegenden Richtlinie erfasste Gegenstände aus Straftaten bezieht, eine Straftat darstellt.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass vorsätzliche Bestechlichkeit und vorsätzliche Bestechung Straftaten darstellen.
+          <litera buchstabe="a)">Im Sinne dieser Richtlinie bezeichnet der Ausdruck „Bestechlichkeit“ die Handlung eines öffentlichen Bediensteten, der unmittelbar oder über eine Mittelsperson für sich oder einen Dritten Vorteile jedweder Art als Gegenleistung dafür fordert, annimmt oder sich versprechen lässt, dass er eine Diensthandlung oder eine Handlung bei der Ausübung seines Dienstes auf eine Weise vornimmt oder unterlässt, dass dadurch die finanziellen Interessen der Union geschädigt werden oder wahrscheinlich geschädigt werden;</litera>
+          <litera buchstabe="b)">Im Sinne dieser Richtlinie bezeichnet der Ausdruck „Bestechung“ die Handlung einer Person, die einem öffentlichen Bediensteten unmittelbar oder über eine Mittelsperson einen Vorteil jedweder Art für diesen selbst oder für einen Dritten als Gegenleistung dafür verspricht, anbietet oder gewährt, dass der Bedienstete eine Diensthandlung oder eine Handlung bei der Ausübung seines Dienstes auf eine Weise vornimmt oder unterlässt, dass dadurch die finanziellen Interessen der Union geschädigt werden oder wahrscheinlich geschädigt werden.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass die vorsätzliche missbräuchliche Verwendung eine Straftat darstellt.</unterabsatz>
+          <unterabsatz zahl="[2]">Im Sinne dieser Richtlinie bezeichnet der Ausdruck „missbräuchliche Verwendung“ die Handlung eines unmittelbar oder mittelbar mit der Verwaltung von Mitteln oder Vermögenswerten betrauten öffentlichen Bediensteten, auf jedwede Weise Mittel entgegen ihrer Zweckbestimmung zu binden oder auszuzahlen oder sonstige Vermögenswerte entgegen ihrer Zweckbestimmung zuzuweisen oder zu verwenden, wodurch die finanziellen Interessen der Union geschädigt werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Im Sinne dieser Richtlinie bezeichnet der Ausdruck „öffentlicher Bediensteter“
+          <litera buchstabe="a)">einen Unionsbeamten oder nationalen Beamten, einschließlich eines nationalen Beamten eines anderen Mitgliedstaats und eines nationalen Beamten eines Drittlands:
+            <litera buchstabe="i)">der Ausdruck „Unionsbeamter“ bezeichnet eine Person, die
+              <litera buchstabe="-">Beamter oder sonstiger Bediensteter, der von der Union durch Vertrag eingestellt wird, im Sinne des in der Verordnung (EWG, Euratom, EGKS) Nr. 259/68 des Rates festgelegten Statuts der Beamten und der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Union (im Folgenden „Statut“) ist oder</litera>
+              <litera buchstabe="-">die der Union von einem Mitgliedstaat oder von einer öffentlichen oder privaten Einrichtung zur Verfügung gestellt wird und dort Aufgaben wahrnimmt, die den Aufgaben der Beamten oder sonstigen Bediensteten der Union entsprechen.</litera>
+              <zeilenumbruch/>Unbeschadet der Bestimmungen über Vorrechte und Befreiungen in den Protokollen Nr. 3 und Nr. 7 werden Mitglieder der Organe, Einrichtungen und sonstigen Stellen der Union, die gemäß den Verträgen errichtet wurden, und die Bediensteten dieser Einrichtungen Unionsbeamten gleichgestellt, soweit das Statut nicht für sie gilt;
+            </litera>
+            <litera buchstabe="ii)">der Ausdruck „nationaler Beamter“ ist im Sinne der Definition des Begriffs „Beamter“ oder „öffentlicher Bediensteter“ im nationalen Recht des Mitgliedstaats oder Drittlands zu verstehen, in dem die betreffende Person ihr Amt ausübt.</litera>
+            <zeilenumbruch/>Handelt es sich jedoch um ein Verfahren, das ein Mitgliedstaat wegen einer Straftat einleitet, an der ein nationaler Beamter eines anderen Mitgliedstaats oder ein nationaler Beamter eines Drittlands beteiligt ist, so braucht ersterer die Definition für den Begriff „nationaler Beamter“ nur insoweit anzuwenden, als diese Definition mit seinem nationalen Recht im Einklang steht.<zeilenumbruch/>Unter den Begriff „nationaler Beamter“ fällt jede Person, die auf nationaler, regionaler oder lokaler Ebene ein Amt im Bereich der Exekutive, Verwaltung oder Justiz innehat.<zeilenumbruch/>Personen, die auf nationaler, regionaler oder lokaler Ebene ein Amt im Bereich der Gesetzgebung innehaben, werden einem nationalen Beamten gleichgestellt;
+          </litera>
+          <litera buchstabe="b)">eine andere Person, der öffentliche Aufgaben im Zusammenhang mit der Verwaltung der oder Entscheidungen über die finanziellen Interessen der Union in Mitgliedstaaten oder Drittländern übertragen wurden und die diese Aufgaben wahrnimmt.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>TITEL III</bezeichnung>
+      <titel>Allgemeine Bestimmungen zu Betrug und Anderen Straftaten zum Nachteil der Finanziellen Interessen der Union</titel>
+    </gliederung>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Anstiftung, Beihilfe und Versuch</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass Anstiftung und Beihilfe zur Begehung einer Straftat im Sinne der Artikel <verweis norm="Art. 3">3</verweis> und <verweis norm="Art. 4">4</verweis> als Straftaten geahndet werden können.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass der Versuch der Begehung einer Straftat im Sinne des Artikels <verweis norm="Art. 3">3</verweis> und des Artikels <verweis norm="Art. 4">4</verweis> Absatz 3 als Straftat geahndet werden kann.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Verantwortlichkeit juristischer Personen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass eine juristische Person für eine Straftat im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> verantwortlich gemacht werden kann, die zu ihren Gunsten von einer Person begangen wurde, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt hat und die eine Führungsposition innerhalb der juristischen Person innehat aufgrund
+          <litera buchstabe="a)">einer Befugnis zur Vertretung der juristischen Person,</litera>
+          <litera buchstabe="b)">einer Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder</litera>
+          <litera buchstabe="c)">einer Kontrollbefugnis innerhalb der juristischen Person.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten treffen zudem die erforderlichen Maßnahmen, um sicherzustellen, dass eine juristische Person verantwortlich gemacht werden kann, wenn mangelnde Überwachung oder Kontrolle durch eine der in Absatz 1 des vorliegenden Artikels genannten Personen die Begehung einer Straftat im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> oder <verweis norm="Art. 5">5</verweis> zugunsten der juristischen Person durch eine ihr unterstellte Person ermöglicht hat.</absatz>
+        <absatz zahl="(3)">Die Verantwortlichkeit einer juristischen Person nach den Absätzen 1 und 2 des vorliegenden Artikels schließt die Möglichkeit eines strafrechtlichen Verfahrens gegen natürliche Personen als Täter einer Straftat im Sinne der Artikel <verweis norm="Art. 3">3</verweis> und <verweis norm="Art. 4">4</verweis> oder als gemäß Artikel <verweis norm="Art. 5">5</verweis> strafrechtlich verantwortliche Person nicht aus.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Strafen für natürliche Personen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen in Bezug auf natürliche Personen sicher, dass Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> mit wirksamen, verhältnismäßigen und abschreckenden strafrechtlichen Sanktionen geahndet werden können.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis> und <verweis norm="Art. 4">4</verweis> mit einer Höchststrafe geahndet werden können, die Freiheitsentzug vorsieht.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis> und <verweis norm="Art. 4">4</verweis> mit einer Freiheitsstrafe im Höchstmaß von mindestens vier Jahren geahndet werden können, wenn sie einen erheblichen Schaden oder Vorteil beinhalten.</unterabsatz>
+          <unterabsatz zahl="[2]">Als erheblich gilt der Schaden oder Vorteil aus einer Straftat im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstaben a, b oder c und im Sinne von Artikel <verweis norm="Art. 4">4</verweis>, wenn der Schaden oder Vorteil mehr als 100000 EUR beträgt.</unterabsatz>
+          <unterabsatz zahl="[3]">Der Schaden oder Vorteil aus einer Straftat im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstabe d gilt vorbehaltlich des Artikels <verweis norm="Art. 2">2</verweis> Absatz 2 stets als erheblich.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Mitgliedstaaten können auch aufgrund anderer in ihrem nationalen Recht festgelegter schwerwiegender Umstände eine Freiheitsstrafe im Höchstmaß von mindestens vier Jahren Freiheitsentzug vorsehen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Beinhaltet eine Straftat im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstaben a, b oder c oder im Sinne von Artikel <verweis norm="Art. 4">4</verweis> einen Schaden von weniger als 10000 EUR oder einen Vorteil von weniger als 10000 EUR, so können die Mitgliedstaaten andere als strafrechtliche Sanktionen vorsehen.</absatz>
+        <absatz zahl="(5)">Absatz 1 lässt die Ausübung der Disziplinargewalt der zuständigen Behörden gegenüber öffentlichen Bediensteten unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Erschwerender Umstand</titel>
+      <text>Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass es als erschwerender Umstand gilt, wenn eine Straftat im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> oder <verweis norm="Art. 5">5</verweis> innerhalb einer kriminellen Vereinigung im Sinne des Rahmenbeschlusses 2008/841/JI begangen wird.</text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Sanktionen gegen juristische Personen</titel>
+      <text>Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um sicherzustellen, dass gegen eine im Sinne des Artikels <verweis norm="Art. 6">6</verweis> verantwortliche juristische Person wirksame, verhältnismäßige und abschreckende Sanktionen verhängt werden können, zu denen Geldstrafen oder Geldbußen gehören und die andere Sanktionen einschließen können, darunter:
+        <litera buchstabe="a)">Ausschluss von öffentlichen Zuwendungen oder Hilfen,</litera>
+        <litera buchstabe="b)">vorübergehender oder dauerhafter Ausschluss von öffentlichen Ausschreibungsverfahren,</litera>
+        <litera buchstabe="c)">vorübergehendes oder dauerhaftes Verbot der Ausübung einer Handelstätigkeit,</litera>
+        <litera buchstabe="d)">Unterstellung unter gerichtliche Aufsicht,</litera>
+        <litera buchstabe="e)">gerichtlich angeordnete Auflösung,</litera>
+        <litera buchstabe="f)">vorübergehende oder endgültige Schließung von Einrichtungen, die zur Begehung der Straftat genutzt wurden.</litera>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Sicherstellung und Einziehung</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten treffen die Maßnahmen, die erforderlich sind, damit Tatwerkzeuge und Erträge aus Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> sichergestellt und eingezogen werden können.</satz>
+        <satz zahl="2">Die Mitgliedstaaten, die durch die Richtlinie 2014/42/EU des Europäischen Parlaments und des Rates gebunden sind, gehen dabei im Einklang mit der genannten Richtlinie vor.</satz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Gerichtsbarkeit</titel>
+      <text>
+        <absatz zahl="(1)">Jeder Mitgliedstaat trifft die erforderlichen Maßnahmen, um seine Gerichtsbarkeit für Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> in den Fällen zu begründen, in denen
+          <litera buchstabe="a)">die Straftat ganz oder teilweise in seinem Hoheitsgebiet begangen worden ist oder</litera>
+          <litera buchstabe="b)">es sich bei dem Straftäter um einen seiner Staatsangehörigen handelt.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Jeder Mitgliedstaat trifft die erforderlichen Maßnahmen, um seine Gerichtsbarkeit für Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> in den Fällen zu begründen, in denen der Täter zum Zeitpunkt der Straftat dem Statut unterliegt.</satz>
+          <satz zahl="2">Jeder Mitgliedstaat kann von der Anwendung der in diesem Absatz festgelegten Vorschriften zur Gerichtsbarkeit absehen oder diese nur in bestimmten Fällen oder unter bestimmten Umständen anwenden, und setzt die Kommission davon in Kenntnis.</satz>
+        </absatz>
+        <absatz zahl="(3)">Ein Mitgliedstaat unterrichtet die Kommission, wenn er sich dafür entscheidet, seine Gerichtsbarkeit für Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> oder <verweis norm="Art. 5">5</verweis>, die außerhalb seines Hoheitsgebiets begangen wurden, zu begründen, in den folgenden Fällen:
+          <litera buchstabe="a)">der gewöhnliche Aufenthalt des Straftäters liegt in seinem Hoheitsgebiet,</litera>
+          <litera buchstabe="b)">die Straftat wird zugunsten einer in seinem Hoheitsgebiet ansässigen juristischen Person begangen, oder</litera>
+          <litera buchstabe="c)">es handelt sich bei dem Täter um einen seiner Beamten bei der Ausübung seiner Dienstpflichten.</litera>
+        </absatz>
+        <absatz zahl="(4)">In den in Absatz 1 Buchstabe b genannten Fällen treffen die Mitgliedstaaten die erforderlichen Maßnahmen, um sicherzustellen, dass die Ausübung ihrer Gerichtsbarkeit nicht an die Bedingung geknüpft wird, dass die Strafverfolgung nur nach einer Anzeige des Opfers an dem Ort, an dem die Straftat begangen wurde, oder nach einer Benachrichtigung durch den Staat, in dem sich der Tatort befindet, eingeleitet werden kann.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Verjährungsfristen für gegen die finanziellen Interessen der Union gerichtete Straftaten</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen zur Festlegung einer Verjährungsfrist, durch die Ermittlungen, Strafverfolgungsmaßnahmen, Gerichtsverfahren und gerichtliche Entscheidungen zu Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> für einen ausreichend langen Zeitraum nach der Begehung dieser Straftaten ermöglicht werden, damit diese Straftaten wirksam bekämpft werden können.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, um bei Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis>, die mit einer Freiheitsstrafe im Höchstmaß von mindestens vier Jahren geahndet werden können, Ermittlungen, Strafverfolgungsmaßnahmen, Gerichtsverfahren und gerichtliche Entscheidungen für einen Zeitraum von mindestens fünf Jahren ab dem Zeitpunkt der Begehung der Straftat zu ermöglichen.</absatz>
+        <absatz zahl="(3)">Abweichend von Absatz 2 können die Mitgliedstaaten eine Verjährungsfrist von weniger als fünf Jahren, aber nicht weniger als drei Jahren festlegen, sofern die Frist bei bestimmten Handlungen unterbrochen oder ausgesetzt werden kann.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Mitgliedstaaten treffen die erforderlichen Maßnahmen, damit Folgendes vollstreckt werden kann:
+            <litera buchstabe="a)">eine Freiheitsstrafe von mehr als einem Jahr, oder alternativ dazu</litera>
+            <litera buchstabe="b)">eine Freiheitsstrafe im Fall einer Straftat, die mit einer Freiheitsstrafe im Höchstmaß von mindestens vier Jahren geahndet werden kann,</litera>
+welche nach einer rechtskräftigen Verurteilung wegen einer Straftat im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> oder <verweis norm="Art. 5">5</verweis> verhängt wurde, für mindestens fünf Jahre ab dem Zeitpunkt der rechtskräftigen Verurteilung.
+          </satz>
+          <satz zahl="2">Diese Frist kann Verlängerungen der Verjährungsfrist aufgrund einer Unterbrechung oder Aussetzung beinhalten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Wiedereinziehung und Erhebung</titel>
+      <text>Von dieser Richtlinie unberührt bleibt die Wiedereinziehung des Folgenden:
+        <nummer zahl="1.">auf Unionsebene der im Zusammenhang mit der Begehung der Straftaten im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstaben a, b und c oder der Artikel <verweis norm="Art. 4">4</verweis> oder <verweis norm="Art. 5">5</verweis> zu Unrecht gezahlten Beträge;</nummer>
+        <nummer zahl="2.">auf nationaler Ebene der im Zusammenhang mit der Begehung der Straftaten im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Buchstabe d oder der Artikel <verweis norm="Art. 4">4</verweis> oder <verweis norm="Art. 5">5</verweis> nicht gezahlten Mehrwertsteuerbeträge.</nummer>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Verhältnis zu anderen anwendbaren Rechtsvorschriften der Union</titel>
+      <text>
+        <satz zahl="1">Die Anwendung von verwaltungsrechtlichen Maßnahmen, Strafen und Geldbußen, die im Unionsrecht, insbesondere in Artikel <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> der Verordnung (EG, Euratom) Nr. 2988/95, oder in im Einklang mit einer besonderen unionsrechtlichen Verpflichtung erlassenen nationalen Rechtsvorschriften festgelegt sind, lässt diese Richtlinie unberührt.</satz>
+        <satz zahl="2">Die Mitgliedstaaten stellen sicher, dass die ordnungsgemäße und wirksame Anwendung von im Unionsrecht oder in nationalen Umsetzungsvorschriften festgelegten verwaltungsrechtlichen Maßnahmen, Strafen und Geldbußen, die nicht mit einem strafrechtlichen Verfahren gleichgesetzt werden können, nicht durch Strafverfahren übermäßig beeinträchtigt wird, die auf der Grundlage nationaler Vorschriften zur Umsetzung dieser Richtlinie eingeleitet worden sind.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>TITEL IV</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Zusammenarbeit zwischen den Mitgliedstaaten und der Kommission (OLAF) und anderen Organen, Einrichtungen oder sonstigen Stellen der Union</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Unbeschadet der Vorschriften über die grenzüberschreitende Zusammenarbeit und die Rechtshilfe in Strafsachen arbeiten die Mitgliedstaaten, Eurojust, die Europäische Staatsanwaltschaft und die Kommission im Rahmen ihrer jeweiligen Zuständigkeiten bei der Bekämpfung von Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> zusammen.</satz>
+          <satz zahl="2">Hierzu leisten die Kommission und gegebenenfalls Eurojust die technische und operative Hilfe, die die zuständigen nationalen Behörden zur besseren Koordinierung ihrer Untersuchungen benötigen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die zuständigen Behörden in den Mitgliedstaaten können im Rahmen ihrer Zuständigkeiten Informationen mit der Kommission austauschen, um die Feststellung des Sachverhalts zu erleichtern und ein wirksames Vorgehen gegen Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> zu gewährleisten.</satz>
+          <satz zahl="2">Die Kommission und die zuständigen nationalen Behörden tragen in jedem einzelnen Fall den Erfordernissen der Vertraulichkeit und den Datenschutzbestimmungen Rechnung.</satz>
+          <satz zahl="3">Hierzu kann ein Mitgliedstaat unbeschadet des nationalen Rechts über den Zugang zu Informationen, wenn er der Kommission Informationen liefert, besondere Bedingungen für die Verwendung dieser Informationen durch die Kommission oder durch einen anderen Mitgliedstaat, an den die Informationen übermittelt werden, festlegen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Rechnungshof und die Rechnungsprüfer, die für die Prüfung der Haushaltspläne der gemäß den Verträgen geschaffenen Organe, Einrichtungen und sonstigen Stellen der Union und der von den Organen verwalteten und überwachten Haushaltspläne zuständig sind, unterrichten das OLAF und andere zuständige Behörden über jeden Sachverhalt, von dem sie in Ausübung ihrer Pflichten Kenntnis erlangt haben, wenn er als Straftat im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> oder <verweis norm="Art. 5">5</verweis> gelten könnte.</satz>
+          <satz zahl="2">Die Mitgliedstaaten stellen sicher, dass die nationalen Rechnungsprüfungsorgane ebenso handeln.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Ersetzung des Übereinkommens zum Schutz der finanziellen Interessen der Europäischen Gemeinschaften</titel>
+      <text>
+        <unterabsatz zahl="[1]">Das Übereinkommen über den Schutz der finanziellen Interessen der Europäischen Gemeinschaften vom 26. Juli 1995 und die diesbezüglichen Protokolle vom 27. September 1996, 29. November 1996 und 19. Juni 1997 werden durch diese Richtlinie für die Mitgliedstaaten, die durch sie gebunden sind, mit Wirkung vom 6. Juli 2019 ersetzt.</unterabsatz>
+        <unterabsatz zahl="[2]">Für die Mitgliedstaaten, die durch diese Richtlinie gebunden sind, gelten Verweise auf das Übereinkommen als Verweise auf diese Richtlinie.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten erlassen und veröffentlichen bis 6. Juli 2019 die Rechts- und Verwaltungsvorschriften, die erforderlich sind, um dieser Richtlinie nachzukommen.</satz>
+            <satz zahl="2">Sie teilen der Kommission unverzüglich den Wortlaut dieser Maßnahmen mit.</satz>
+            <satz zahl="3">Sie wenden diese Maßnahmen ab dem 6. Juli 2019 an.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Wenn die Mitgliedstaaten diese Vorschriften erlassen, nehmen sie in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+            <satz zahl="2">Die Vorschriften enthalten zudem eine Erklärung dazu, dass für die Mitgliedstaaten, die durch die vorliegende Richtlinie gebunden sind, in bestehenden Rechts- und Verwaltungsvorschriften enthaltene Verweise auf das durch die vorliegende Richtlinie ersetzte Übereinkommen als Verweise auf diese Richtlinie gelten.</satz>
+            <satz zahl="3">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme und die Formulierung dieser Erklärung.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten nationalen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Berichterstattung und Bewertung</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission legt dem Europäischen Parlament und dem Rat bis zum 6. Juli 2021 einen Bericht vor, in dem sie bewertet, inwieweit die Mitgliedstaaten die Maßnahmen getroffen haben, die erforderlich sind, um dieser Richtlinie nachzukommen.</absatz>
+        <absatz zahl="(2)">Unbeschadet der in anderen Rechtsakten der Union festgelegten Berichtspflichten legen die Mitgliedstaaten der Kommission jährlich die folgenden statistischen Angaben in Bezug auf die Straftaten im Sinne der Artikel <verweis norm="Art. 3">3</verweis>, <verweis norm="Art. 4">4</verweis> und <verweis norm="Art. 5">5</verweis> vor, wenn sie auf zentraler Ebene in dem betreffenden Mitgliedstaat verfügbar sind:
+          <litera buchstabe="a)">die Anzahl der eingeleiteten Strafverfahren, die Anzahl der eingestellten Verfahren, die Anzahl der Verfahren, die zu einem Freispruch führten, die Anzahl der Verfahren, die zu einer Verurteilung führten, und die Anzahl der laufenden Verfahren,</litera>
+          <litera buchstabe="b)">die im Anschluss an Strafverfahren wiedererlangten Beträge und den geschätzten Schaden.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission legt dem Europäischen Parlament und dem Rat bis zum 6. Juli 2024 einen Bericht vor, in dem sie unter Berücksichtigung des gemäß Absatz 1 vorgelegten Berichts und der gemäß Absatz 2 vorgelegten statistischen Angaben der Mitgliedstaaten die Auswirkungen bewertet, die die nationalen Rechtsvorschriften zur Umsetzung dieser Richtlinie auf die Prävention von gegen die finanziellen Interessen der Union gerichtetem Betrug haben.</absatz>
+        <absatz zahl="(4)">Im Hinblick auf das allgemeine Ziel der Verbesserung des Schutzes der finanziellen Interessen der Union legt die Kommission dem Europäischen Parlament und dem Rat bis zum 6. Juli 2022 einen Bericht auf der Grundlage der von den Mitgliedstaaten gemäß Absatz 2 vorgelegten statistischen Angaben mit einer Einschätzung dazu vor, ob
+          <litera buchstabe="a)">der in Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 genannte Schwellenbetrag angemessen ist,</litera>
+          <litera buchstabe="b)">die Bestimmungen über die Verjährungsfristen gemäß Artikel <verweis norm="Art. 12">12</verweis> ausreichend wirksam sind,</litera>
+          <litera buchstabe="c)">mit dieser Richtlinie Fälle von Betrug im Zusammenhang mit der Vergabe öffentlicher Aufträge wirksam angegangen werden.</litera>
+        </absatz>
+        <absatz zahl="(5)">Den in den Absätzen 3 und 4 genannten Berichten wird erforderlichenfalls ein Gesetzgebungsvorschlag beigefügt, der eine spezifische Bestimmung über Betrug im Zusammenhang mit der Vergabe öffentlicher Aufträge enthalten kann.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist gemäß den Verträgen an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

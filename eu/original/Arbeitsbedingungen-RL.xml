@@ -1,0 +1,674 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie (EU) 2019/1152 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union</langtitel>
+    <kurztitel>Arbeitsbedingungen-RL</kurztitel>
+    <fundstelle>ABl. L 186 vom 11.7.2019, S. 105</fundstelle>
+    <ausfertigung>2019-06-20</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32019L1152"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:47:42Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>Artikel <verweis gesetz="GRCh" normgeber="eu" norm="Art. 31">31</verweis> der Charta der Grundrechte der Europäischen Union legt fest, dass jeder Arbeitnehmer das Recht auf gesunde, sichere und würdige Arbeitsbedingungen, auf eine Begrenzung der Höchstarbeitszeit, auf tägliche und wöchentliche Ruhezeiten sowie auf bezahlten Jahresurlaub hat.</text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>In Grundsatz Nr. 5 der europäischen Säule sozialer Rechte, die am 17. November 2017 in Göteborg proklamiert wurde, ist festgelegt, dass Arbeitnehmer ungeachtet der Art und Dauer des Arbeitsverhältnisses das Recht auf faire und gleiche Behandlung im Hinblick auf Arbeitsbedingungen sowie den Zugang zu sozialem Schutz und Fortbildung haben und dass der Übergang in eine unbefristete Arbeitsform zu fördern ist; dass im Einklang mit der Gesetzgebung und Kollektiv- bzw. Tarifverträgen die notwendige Flexibilität für Arbeitgeber zu gewährleisten ist, damit sie sich schnell an sich verändernde wirtschaftliche Rahmenbedingungen anpassen können; dass innovative Arbeitsformen, die gute Arbeitsbedingungen sicherstellen, zu fördern sind; dass Unternehmertum und Selbstständigkeit zu unterstützen sind und dass berufliche Mobilität zu erleichtern ist und dass Arbeitsverhältnisse, die zu prekären Arbeitsbedingungen führen, zu unterbinden sind, unter anderem durch das Verbot des Missbrauchs atypischer Verträge, und dass Probezeiten eine angemessene Dauer nicht zu überschreiten haben.</text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>In Grundsatz Nr. 7 der europäischen Säule sozialer Rechte ist festgelegt, dass Arbeitnehmer das Recht haben, am Beginn ihrer Beschäftigung schriftlich über ihre Rechte und Pflichten informiert zu werden, die sich aus dem Arbeitsverhältnis ergeben, auch in der Probezeit; dass sie bei jeder Kündigung das Recht haben, zuvor die Gründe zu erfahren und das Recht auf eine angemessene Kündigungsfrist haben und dass sie das Recht auf Zugang zu wirkungsvoller und unparteiischer Streitbeilegung und bei einer ungerechtfertigten Kündigung Anspruch auf Rechtsbehelfe einschließlich einer angemessenen Entschädigung haben.</text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>
+        <satz zahl="1">Seit dem Erlass der Richtlinie 91/533/EWG des Rates hat es auf den Arbeitsmärkten aufgrund der demografischen Entwicklung und der Digitalisierung, die zur Entstehung neuer Formen der Beschäftigung geführt haben, tief greifende Veränderungen gegeben, die Innovationen, die Schaffung von Arbeitsplätzen und die Belebung des Arbeitsmarktes gefördert haben.</satz>
+        <satz zahl="2">Einige neue Arbeitsformen unterscheiden sich erheblich von herkömmlichen Arbeitsverhältnissen im Hinblick auf ihre Vorhersehbarkeit und führen so aufseiten der Arbeitnehmer zu Ungewissheit bezüglich der geltenden Rechte und des sozialen Schutzes.</satz>
+        <satz zahl="3">In dieser sich wandelnden Arbeitswelt besteht daher eine größere Notwendigkeit für Arbeitnehmer, umfassend über ihre wesentlichen Arbeitsbedingungen unterrichtet zu sein, was zeitnah und schriftlich in einer für Arbeitnehmer leicht zugänglichen Form erfolgen sollte.</satz>
+        <satz zahl="4">Angesichts der Entwicklung neuer Arbeitsformen erscheint es angemessen, Arbeitnehmern in der Union außerdem eine Reihe neuer Mindestrechte zu gewähren, die darauf abzielen, die Sicherheit und die Vorhersehbarkeit in Arbeitsverhältnissen zu verbessern und dabei gleichzeitig eine Aufwärtskonvergenz in den Mitgliedstaaten herbeizuführen und die Anpassungsfähigkeit des Arbeitsmarktes zu erhalten.</satz>
+      </text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Gemäß der Richtlinie 91/533/EWG haben die meisten Arbeitnehmer in der Union Anspruch darauf, schriftliche Informationen über ihre Arbeitsbedingungen zu erhalten.</satz>
+        <satz zahl="2">Die Richtlinie 91/533/EWG gilt jedoch nicht für alle Arbeitnehmer in der Union.</satz>
+        <satz zahl="3">Darüber hinaus gibt es bei neuen Arbeitsformen, die seit 1991 aufgrund von Arbeitsmarktentwicklungen entstanden sind, Schutzlücken.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>Es sollten daher auf Unionsebene Mindestanforderungen für die Unterrichtung über die wesentlichen Aspekte des Arbeitsverhältnisses und für die Arbeitsbedingungen festgelegt werden, die für alle Arbeitnehmer gelten und ihnen ein angemessenes Maß an Transparenz und Vorhersehbarkeit ihrer Arbeitsbedingungen garantieren sollen, wobei gleichzeitig ein angemessenes Maß an Flexibilität atypischer Arbeitsverhältnisse beizubehalten ist, damit die Vorteile für Arbeitnehmer und für Arbeitgeber gewahrt werden.</text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>
+        <satz zahl="1">Die Kommission hat den Sozialpartnern gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 154">154</verweis> des Vertrags über die Arbeitsweise der Europäischen Union im Rahmen eines zweiphasigen Konsultationsverfahrens die Möglichkeit gegeben, sich zur Verbesserung des Anwendungsbereichs und der Wirksamkeit der Richtlinie 91/533/EWG sowie zur Erweiterung der Ziele der Richtlinie durch die Festlegung neuer Rechte für Arbeitnehmer zu äußern.</satz>
+        <satz zahl="2">Dies hat zu keiner Einigung der Sozialpartner geführt, Verhandlungen über diese Fragen aufzunehmen.</satz>
+        <satz zahl="3">Wie sich an den Ergebnissen der offenen öffentlichen Konsultationen, mit denen die Ansichten verschiedener Interessenträger und Bürgerinnen und Bürger eingeholt wurden, ablesen lässt, ist es jedoch wichtig, in diesem Bereich auf Unionsebene tätig zu werden und den gegenwärtigen Rechtsrahmen zu modernisieren und an neue Entwicklungen anzupassen.</satz>
+      </text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>
+        <satz zahl="1">In seiner Rechtsprechung hat der Gerichtshof der Europäischen Union (im Folgenden „Gerichtshof“) Kriterien für die Feststellung des Status eines Arbeitnehmers aufgestellt.</satz>
+        <satz zahl="2">Die Auslegung dieser Kriterien durch den Gerichtshof sollte bei der Umsetzung der Richtlinie berücksichtigt werden.</satz>
+        <satz zahl="3">Falls sie die genannten Kriterien erfüllen, könnten Hausangestellte, Arbeitnehmer, die auf Abruf, intermittierend, auf der Grundlage von Gutscheinen und auf Online-Plattformen beschäftigt sind, sowie Praktikanten und Auszubildende in den Anwendungsbereich dieser Richtlinie fallen.</satz>
+        <satz zahl="4">Personen, die tatsächlich selbstständig sind, sollten nicht in den Anwendungsbereich dieser Richtlinie fallen, da sie die Kriterien nicht erfüllen.</satz>
+        <satz zahl="5">Der Missbrauch des Status der selbstständigen Erwerbstätigkeit, wie er im nationalen Recht definiert ist — sei es auf nationaler Ebene oder in grenzüberschreitenden Situationen —, stellt eine Form der falsch deklarierten Erwerbstätigkeit dar, die häufig mit nicht angemeldeter Erwerbstätigkeit in Verbindung steht.</satz>
+        <satz zahl="6">Wenn eine Person die typischen Kriterien für das Vorliegen eines Arbeitsverhältnisses erfüllt, aber als selbstständig erwerbstätig bezeichnet wird, um bestimmte rechtliche und steuerliche Verpflichtungen zu umgehen, liegt Scheinselbstständigkeit vor.</satz>
+        <satz zahl="7">Diese Personen sollten in den Anwendungsbereich dieser Richtlinie fallen.</satz>
+        <satz zahl="8">Die Ermittlung des Vorliegens eines Arbeitsverhältnisses sollte sich an den Fakten orientieren, die sich auf die tatsächliche Arbeitsleistung beziehen, und nicht an der Beschreibung des Verhältnisses seitens der Parteien.</satz>
+      </text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>Es sollte den Mitgliedstaaten ermöglicht werden, festzulegen, dass gewisse Bestimmungen dieser Richtlinie, wenn dies aus objektiven Gründen aufgrund des besonderen Charakters der Aufgaben, die sie zu erfüllen haben, oder ihrer Beschäftigungsbedingungen, gerechtfertigt ist, nicht für bestimmte Kategorien von Beamten, Katastrophenschutzorganisationen, Streitkräfte, Polizeibehörden, Richter, Staatsanwälte, Ermittler und andere Strafverfolgungsbehörden gelten.</text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">Die in dieser Richtlinie festgelegten Anforderungen in Bezug auf die folgenden Sachverhalte sollten aufgrund der Besonderheiten ihrer Arbeitsbedingungen nicht für Seeleute oder Seefischer gelten: Mehrfachbeschäftigung, sofern sie mit der Arbeit auf Schiffen oder Fischereifahrzeugen unvereinbar sind, Mindestvorhersehbarkeit der Arbeit, Entsendung von Arbeitnehmern in einen anderen Mitgliedstaat oder in ein Drittland, Übergang zu einer anderen Arbeitsform und Informationen über die Identität der Sozialversicherungsträger, die die Sozialbeiträge erhalten.</satz>
+        <satz zahl="2">Für die Zwecke der vorliegenden Richtlinie sollten Seeleute und Seefischer im Sinne der Begriffsbestimmungen in den Richtlinien 2009/13/EG bzw. (EU) 2017/159 des Rates als innerhalb der Union arbeitend gelten, wenn sie an Bord von Schiffen oder Fischereifahrzeugen arbeiten, die in einem Mitgliedstaat zugelassen sindoder unter der Fahne eines Mitgliedstaats fahren.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>
+        <satz zahl="1">Angesichts der wachsenden Zahl von Arbeitnehmern, die aufgrund von Ausnahmeregelungen, welche die Mitgliedstaaten gemäß Artikel <verweis norm="Art. 1">1</verweis> der Richtlinie 91/533/EWG treffen, vom Anwendungsbereich der genannten Richtlinie ausgeschlossen sind, ist es notwendig, diese Ausnahmeregelungen durch eine Möglichkeit für die Mitgliedstaaten zu ersetzen, die Bestimmungen dieser Richtlinie nicht auf Arbeitsverhältnisse anzuwenden, deren im Voraus festgelegte und tatsächlich geleistete Arbeitsstunden in einem Referenzzeitraum von vier aufeinanderfolgenden Woche im Durchschnitt drei Stunden wöchentlich oder weniger beträgt.</satz>
+        <satz zahl="2">Bei der Berechnung dieser Stunden sollten alle tatsächlich für einen Arbeitgeber geleisteten Stunden einbezogen werden, z. B. Überstunden oder zusätzliche Arbeit zu der in einem Arbeitsvertrag oder Arbeitsverhältnis garantierten oder vorgesehenen Arbeit.</satz>
+        <satz zahl="3">Ab dem Zeitpunkt, zu dem ein Arbeitnehmer diesen Grenzwert überschritten hat, gelten die Bestimmungen dieser Richtlinie für ihn, unabhängig von den darauffolgend geleisteten Stunden oder den im Arbeitsvertrag angegebenen Arbeitsstunden.</satz>
+      </text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>
+        <satz zahl="1">Arbeitnehmer ohne garantierte Arbeitszeit, etwa diejenigen mit Null-Stunden-Verträgen oder bestimmten Abrufverträgen, sind besonders gefährdet.</satz>
+        <satz zahl="2">Daher sollten die Bestimmungen dieser Richtlinie unabhängig von der Anzahl der Stunden, die sie tatsächlich arbeiten, für sie gelten.</satz>
+      </text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>
+        <satz zahl="1">Mehrere verschiedene natürliche oder juristische Personen oder andere Organisationen können in der Praxis die Aufgaben und Zuständigkeiten eines Arbeitgebers wahrnehmen.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten frei sein, die Personen näher zu bestimmen, die als ganz oder teilweise verantwortlich für die Erfüllung der den Arbeitgebern durch diese Richtlinie auferlegten Verpflichtungen gelten, solange alle diese Verpflichtungen erfüllt werden.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sollten auch entscheiden können, dass diese Verpflichtungen teilweise oder ganz an eine natürliche oder juristische Person zu übertragen sind, die keine Partei des Arbeitsvertrags oder des Arbeitsverhältnisses ist.</satz>
+      </text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>Die Mitgliedstaaten sollten die Möglichkeit haben, besondere Regeln aufzustellen: um Einzelpersonen, die als Arbeitgeber für Hausangestellte im Haushalt fungieren, von den in dieser Richtlinie festgelegten Anforderungen in Bezug auf die folgenden Sachverhalte auszunehmen: um Anträge auf andere Arbeitsformen zu prüfen und darauf zu reagieren sowie kostenlose Pflichtfortbildung anzubieten, und Rechtsbehelfsregelungen sollten Anwendung finden, wonach bei Informationen, die in den Dokumenten, die dem Arbeitnehmer nach dieser Richtlinie bereitzustellen sind, fehlen, von günstigen Vermutungen ausgegangen wird.</text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Die Richtlinie 91/533/EWG enthielt erstmals eine Liste der wesentlichen Aspekte des Arbeitsvertrags oder Arbeitsverhältnisses, über die Arbeitnehmer schriftlich zu unterrichten sind.</satz>
+        <satz zahl="2">Es ist erforderlich, diese Liste anzupassen, die die Mitgliedstaaten erweitern können, um den Entwicklungen auf dem Arbeitsmarkt und insbesondere der Zunahme der atypischen Arbeitsformen Rechnung zu tragen.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>Hat ein Arbeitnehmer keinen festen oder vorherrschenden Arbeitsort, sollte er über die gegebenenfalls geltenden Vorkehrungen für Fahrten zwischen den Arbeitsorten informiert werden.</text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>Es sollte möglich sein, dass die Unterrichtung über den Anspruch auf vom Arbeitgeber bereitgestellte Fortbildung in der Form einer Information erfolgt, welche die Anzahl der Fortbildungstage, auf die der Arbeitnehmer gegebenenfalls pro Jahr Anspruch hat, und Angaben über die allgemeine Fortbildungsstrategie des Arbeitgebers enthält.</text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>Es sollte möglich sein, dass die Angaben zu dem bei der Kündigung des Arbeitsverhältnisses von Arbeitgeber und Arbeitnehmer einzuhaltenden Verfahren die Frist für die Einreichung einer Klage gegen die Kündigung enthalten.</text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>Die Unterrichtung über die Arbeitszeit sollte im Einklang mit der Richtlinie 2003/88/EG des Europäischen Parlaments und des Rates erfolgen und sollte Informationen über Ruhepausen, tägliche und wöchentliche Ruhezeiten sowie über den Umfang des bezahlten Urlaubs umfassen, sodass der Schutz der Sicherheit und der Gesundheit der Arbeitnehmer sichergestellt wird.</text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>
+        <satz zahl="1">Die Unterrichtung über die Vergütung sollte Informationen zu allen Bestandteilen der getrennt angegebenen Vergütung umfassen, einschließlich — falls zutreffend — der Beiträge in Form von Geld- oder Sachleistungen, Zahlungen für Überstunden, Boni und anderer Ansprüche, die der Arbeitnehmer im Hinblick auf ihre bzw. seine Arbeit direkt oder indirekt erhält.</satz>
+        <satz zahl="2">Unbeschadet der Erteilung solcher Informationen sollte es den Arbeitgebern unbenommen bleiben, zusätzliche Vergütungsbestandteile, etwa Einmal-Zahlungen, vorzusehen.</satz>
+        <satz zahl="3">Der Umstand, dass über Vergütungsbestandteile, die gesetzlich oder kollektiv — bzw. tarifvertraglich vorgesehen sind, nicht unterrichtet worden ist, sollte kein Grund sein, diese dem Arbeitnehmer nicht zu gewähren.</satz>
+      </text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>Falls es wegen der Art der Beschäftigung — etwa bei einem Abrufvertrag — nicht möglich ist, einen festen Arbeitsplan anzugeben, sollten die Arbeitgeber die Arbeitnehmer darüber informieren, wie ihre Arbeitszeiten festzulegen sind, einschließlich der Zeitfenster, in denen sie aufgefordert werden können zu arbeiten, und der Mindestankündigungsfrist, die sie vor Beginn eines Arbeitsauftrags zu erhalten haben.</text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>
+        <satz zahl="1">Die Unterrichtung über Sozialversicherungssysteme sollte Informationen über die Identität der Sozialversicherungsträger, die die Sozialbeiträge erhalten, gegebenenfalls Informationen zu Leistungen bei Krankheit, zu Leistungen bei Mutterschaft, Vaterschaft und Elternschaft, zu Leistungen bei Arbeitsunfällen und Berufskrankheiten sowie zu Leistungen bei Alter, bei Invalidität, für Hinterbliebene, bei Arbeitslosigkeit, bei Vorruhestand und für Familien umfassen.</satz>
+        <satz zahl="2">Wählt. der Arbeitnehmer den Sozialversicherungsträger selbst, sollten Arbeitgeber diese Informationen nicht bereitstellen müssen.</satz>
+        <satz zahl="3">Die Unterrichtung über den Sozialversicherungsschutz durch den Arbeitgeber sollte gegebenenfalls Informationen über das Bestehen von Zusatzrentensystemen im Sinne der Richtlinie 2014/50/EU des Europäischen Parlaments und des Rates und ergänzender Rentenregelungen im Sinne der Richtlinie 98/49/EG des Rates umfassen.</satz>
+      </text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>
+        <satz zahl="1">Arbeitnehmer sollten einen Anspruch darauf haben, bei Beschäftigungsbeginn schriftlich über ihre Rechte und Pflichten informiert zu werden, die sich aus dem Arbeitsverhältnis ergeben.</satz>
+        <satz zahl="2">Die grundlegenden Informationen sollten ihnen daher möglichst umgehend, spätestens innerhalb einer Kalenderwoche ab ihrem ersten Arbeitstag, zugehen.</satz>
+        <satz zahl="3">Die übrigen Informationen sollten ihnen innerhalb eines Monats ab ihrem ersten Arbeitstag zugehen.</satz>
+        <satz zahl="4">Der erste Arbeitstag sollte als tatsächlicher Beginn der Ausübung von Arbeiten durch den Arbeitnehmer im Rahmen des Arbeitsverhältnisses verstanden werden.</satz>
+        <satz zahl="5">Die Mitgliedstaaten sollten darauf hinwirken, dass Arbeitgeber vor dem Ende der ursprünglich vereinbarten Laufzeit des Arbeitsvertrags die einschlägigen Informationen über das Arbeitsverhältnis bereitstellen.</satz>
+      </text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>Im Hinblick auf den verstärkten Einsatz von digitalen Kommunikationsmitteln können die Informationen, die nach dieser Richtlinie schriftlich zur Verfügung zu stellen sind, auf elektronischem Wege übermittelt werden.</text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>
+        <satz zahl="1">Um den Arbeitgebern zu helfen, die Informationen zeitnah zu erteilen, sollten die Mitgliedstaaten auf nationaler Ebene Vorlagen bereitstellen können, einschließlich gezielter und ausreichend umfangreicher Informationen über den geltenden Rechtsrahmen.</satz>
+        <satz zahl="2">Diese Vorlagen könnten von nationalen Behörden und Sozialpartnern auf sektoraler oder lokaler Ebene weiterentwickelt werden.</satz>
+        <satz zahl="3">Die Kommission unterstützt die Mitgliedstaaten bei der Erarbeitung von Vorlagen und Modellen und macht sie gegebenenfalls umfassend zugänglich.</satz>
+      </text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>
+        <satz zahl="1">Arbeitnehmer, die ins Ausland geschickt werden, sollten zusätzliche Informationen betreffend ihre Situation erhalten.</satz>
+        <satz zahl="2">Bei aufeinanderfolgenden Arbeitsaufträgen in mehreren Mitgliedstaaten oder Drittländern sollte es ermöglicht werden, die Informationen für mehrere Arbeitsaufträge vor der ersten Abfahrt zu gruppieren und bei etwaigen Veränderungen später zu ändern.</satz>
+        <satz zahl="3">Arbeitnehmer, die entsandte Arbeitnehmer im Sinne der Richtlinie 96/71/EG des Europäischen Parlaments und des Rates sind, sollten außerdem über die einzige offizielle nationale Website des Aufnahmemitgliedstaats unterrichtet werden, wo sie die für ihre Situation geltenden Arbeitsbedingungen finden können.</satz>
+        <satz zahl="4">Sofern von den Mitgliedstaaten nicht anders geregelt, gelangen diese Verpflichtungen zur Anwendung, wenn die Dauer des Arbeitszeitraums im Ausland mehr als vier aufeinanderfolgende Wochen beträgt.</satz>
+      </text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>
+        <satz zahl="1">Die Probezeit gestattet es den Parteien des Arbeitsverhältnisses zu überprüfen, ob der Arbeitnehmer und die Stelle, für die er eingestellt worden ist, miteinander vereinbar sind, und dem Arbeitnehmer zugleich begleitende Hilfe anzubieten.</satz>
+        <satz zahl="2">Der Eintritt in den Arbeitsmarkt oder der Übergang auf eine neue Stelle sollte nicht mit einer längeren Ungewissheit einhergehen.</satz>
+        <satz zahl="3">Wie in der europäischen Säule sozialer Rechte festgelegt, sollten Probezeiten daher eine angemessene Dauer haben.</satz>
+      </text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>
+        <satz zahl="1">Zahlreiche Mitgliedstaaten haben eine generelle Höchstdauer der Probezeit zwischen drei und sechs Monaten festgesetzt, die als angemessen gelten sollte.</satz>
+        <satz zahl="2">Es sollte möglich sein, dass Probezeiten in Ausnahmefällen länger als sechs Monate dauern, wenn dies durch die Art der Tätigkeit gerechtfertigt ist, etwa bei Leitungs- oder Führungsfunktionen oder Stellen des öffentlichen Dienstes, oder wenn dies im Interesse des Arbeitnehmers ist, etwa im Zusammenhang mit spezifischen Maßnahmen zur Förderung dauerhafter Beschäftigung, insbesondere für junge Arbeitnehmer.</satz>
+        <satz zahl="3">Probezeiten sollten außerdem in Fällen entsprechend verlängert werden können, in denen der Arbeitnehmer während der Probezeit von der Arbeit fernblieb, beispielsweise aufgrund einer Krankheit oder aufgrund von Urlaub, damit der Arbeitgeber die Möglichkeit hat, die Eignung der Person für die betreffende Aufgabe zu beurteilen.</satz>
+        <satz zahl="4">Bei befristeten Arbeitsverhältnissen mit einer Dauer von weniger als zwölf Monaten sollten die Mitgliedstaaten dafür Sorge tragen, dass die Probezeitdauer angemessen ist und im Verhältnis zur erwarteten Dauer des Vertrags und der Art der Tätigkeit steht.</satz>
+        <satz zahl="5">Falls nach nationalem Recht oder gemäß den nationalen Gepflogenheiten vorgesehen, sollte es Arbeitnehmern ermöglicht werden, während der Probezeit Arbeitnehmerrechte zu erwerben.</satz>
+      </text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>
+        <satz zahl="1">Ein Arbeitgeber sollte Arbeitnehmern weder verbieten dürfen, außerhalb des mit ihm festgelegten Arbeitsplans eine Beschäftigung bei anderen Arbeitgebern aufzunehmen, noch sie benachteiligen, falls sie dies tun.</satz>
+        <satz zahl="2">Es sollte den Mitgliedstaaten ermöglicht werden, Bedingungen für die Anwendung von Unvereinbarkeitsbestimmungen im Sinne von Auflagen, wonach ein Arbeitnehmer nicht für andere Arbeitgeber arbeiten darf, aus objektiven Gründen festzulegen, etwa zum Schutz der Gesundheit und Sicherheit der Arbeitnehmer auch durch eine Begrenzung der Arbeitszeit, zum Schutz von Geschäftsgeheimnissen, der Integrität des öffentlichen Dienstes oder zur Vermeidung von Interessenkonflikten.</satz>
+      </text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>Arbeitnehmer mit einem völlig oder größtenteils unvorhersehbaren Arbeitsmuster sollten über ein Mindestmaß an Vorhersehbarkeit verfügen, wenn der Arbeitsplan hauptsächlich vom Arbeitgeber festgelegt wird, entweder direkt, etwa durch die Zuweisung von Arbeitsaufträgen, oder indirekt, etwa durch die Aufforderung an den Arbeitnehmer, auf Kundenwünsche zu reagieren.</text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>Zu Beginn des Arbeitsverhältnisses sollten schriftlich Referenzstunden und Referenztage im Sinne von Zeitfenstern festgelegt werden, in denen auf Aufforderung des Arbeitgebers gearbeitet werden darf.</text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>
+        <satz zahl="1">Eine angemessene Mindestankündigungsfrist — die als der Zeitraum zwischen dem Zeitpunkt, zu dem ein Arbeitnehmer über einen neuen Arbeitsauftrag informiert wird, und dem Beginn dieses Auftrags zu verstehen ist — stellt bei Arbeitsverhältnissen mit Arbeitsmustern, die völlig oder größtenteils unvorhersehbar sind, ein weiteres notwendiges Element der Vorhersehbarkeit bezüglich der Arbeit dar.</satz>
+        <satz zahl="2">Die Länge der Ankündigungsfrist darf je nach den Erfordernissen des betreffenden Sektors unterschiedlich sein, doch muss ein angemessener Schutz der Arbeitnehmer sichergestellt sein.</satz>
+        <satz zahl="3">Die Mindestankündigungsfrist gilt unbeschadet der Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates.</satz>
+      </text>
+    </norm>
+    <norm id="E33" typ="erwaegungsgrund">
+      <bezeichnung>E33</bezeichnung>
+      <text>
+        <satz zahl="1">Die Arbeitnehmer sollten die Möglichkeit haben, einen Arbeitsauftrag abzulehnen, wenn er außerhalb der Referenzstunden und Referenztage fällt oder, wenn der Arbeitnehmer nicht innerhalb der Mindestankündigungsfrist über den Arbeitsauftrag unterrichtet worden ist, ohne Nachteile für diese Ablehnung zu erleiden.</satz>
+        <satz zahl="2">Die Arbeitnehmer sollten auch die Möglichkeit haben, den Arbeitsauftrag anzunehmen, wenn sie dies wünschen.</satz>
+      </text>
+    </norm>
+    <norm id="E34" typ="erwaegungsgrund">
+      <bezeichnung>E34</bezeichnung>
+      <text>
+        <satz zahl="1">Hat ein Arbeitnehmer, dessen Arbeitsmuster völlig oder größtenteils unvorhersehbar ist, mit dem Arbeitgeber vereinbart, einen bestimmten Arbeitsauftrag zu übernehmen, der Arbeitnehmer in der Lage sein, entsprechend zu planen.</satz>
+        <satz zahl="2">Der Arbeitnehmer sollte durch eine angemessene Entschädigung vor Einkommenseinbußen aufgrund eines verspäteten Widerrufs eines vereinbarten Arbeitsauftrags geschützt sein.</satz>
+      </text>
+    </norm>
+    <norm id="E35" typ="erwaegungsgrund">
+      <bezeichnung>E35</bezeichnung>
+      <text>
+        <satz zahl="1">Abrufverträge oder ähnliche Arbeitsverträge wie Null-Stunden-Verträge, in deren Rahmen der Arbeitgeber über die Flexibilität verfügt, die Arbeitnehmer nach Bedarf zur Arbeit aufzufordern, sind für die Arbeitnehmer besonders unvorhersehbar.</satz>
+        <satz zahl="2">Mitgliedstaaten, in denen solche Verträge zulässig sind, sollten sicherstellen, dass es wirksame Maßnahmen zur Verhinderung eines Missbrauchs dieser Verträge gibt.</satz>
+        <satz zahl="3">Bei diesen Maßnahmen könnte es sich um Beschränkungen der Anwendung und Dauer dieser Verträge, eine widerlegbare Vermutung, dass ein Arbeitsvertrag oder Arbeitsverhältnis mit einem garantierten Umfang bezahlter Stunden ausgehend von den in einem vorherigen Referenzzeitraum geleisteten Stunden vorliegt, oder andere gleichwertige Maßnahmen handeln, mit denen missbräuchliche Praktiken wirksam verhindert werden.</satz>
+      </text>
+    </norm>
+    <norm id="E36" typ="erwaegungsgrund">
+      <bezeichnung>E36</bezeichnung>
+      <text>
+        <satz zahl="1">Wenn Arbeitgeber die Möglichkeit haben, Arbeitnehmern in atypischen Arbeitsverhältnissen Vollzeitarbeitsverträge oder unbefristete Arbeitsverträge anzubieten, sollte im Einklang mit den Grundsätzen im Sinne der europäischen Säule sozialer Rechte ein Übergang zu sichereren Arbeitsformen gefördert werden.</satz>
+        <satz zahl="2">Arbeitnehmer sollten das Recht haben, den Arbeitgeber um eine vorhersehbarere und sicherere Arbeitsformen zu ersuchen und eine begründete schriftliche Antwort des Arbeitgebers zu erhalten, in der auf die Bedürfnisse des Arbeitsgebers und die des Arbeitnehmers eingegangen wird.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sollten die Möglichkeit haben, die Häufigkeit solcher Ersuchen zu begrenzen.</satz>
+        <satz zahl="4">Diese Richtlinie sollte die Mitgliedstaaten nicht davon abhalten, festzulegen, dass es dem Arbeitnehmer im Fall von Stellen des öffentlichen Dienstes, die im Zuge eines Auswahlverfahrens besetzt werden, nicht möglich ist, einfach um diese Stellen zu ersuchen, und dass für diese daher nicht das Recht gilt, um eine Arbeitsform mit vorhersehbareren und sichereren Arbeitsbedingungen zu ersuchen.</satz>
+      </text>
+    </norm>
+    <norm id="E37" typ="erwaegungsgrund">
+      <bezeichnung>E37</bezeichnung>
+      <text>
+        <satz zahl="1">Wenn Arbeitgeber gemäß den Rechtsvorschriften der Union oder nationalen Rechtsvorschriften oder Kollektiv- bzw. Tarifverträgen verpflichtet sind, Arbeitnehmern Fortbildung anzubieten, damit diese die Arbeit durchführen können, für die sie beschäftigt werden, sollte sichergestellt sein, dass diese Fortbildung allen Arbeitnehmern angeboten wird, auch denjenigen in atypischen Arbeitsverhältnissen.</satz>
+        <satz zahl="2">Die Kosten für diese Fortbildung sollten dem Arbeitnehmer weder in Rechnung gestellt noch von ihrer bzw. seiner Vergütung einbehalten oder abgezogen werden.</satz>
+        <satz zahl="3">Die Fortbildung sollte als Arbeitszeit angerechnet und möglichst während der Arbeitszeit besucht werden.</satz>
+        <satz zahl="4">Diese Verpflichtung betrifft nicht die Berufsausbildung oder Fortbildung, die erforderlich ist, um eine Berufsqualifikation zu erlangen, aufrechtzuerhalten oder zu erneuern, solange der Arbeitgeber nicht gemäß den Rechtsvorschriften der Union oder nationalen Rechtsvorschriften oder Kollektiv- bzw. Tarifverträgen verpflichtet wird, sie dem Arbeitnehmer zur Verfügung zu stellen.</satz>
+        <satz zahl="5">Die Mitgliedstaaten sollten die Maßnahmen ergreifen, die erforderlich sind, um Arbeitnehmer vor missbräuchlichen Praktiken im Zusammenhang mit Fortbildung zu schützen.</satz>
+      </text>
+    </norm>
+    <norm id="E38" typ="erwaegungsgrund">
+      <bezeichnung>E38</bezeichnung>
+      <text>
+        <satz zahl="1">Die Autonomie der Sozialpartner und ihre Funktion als Vertretung der Arbeitnehmer und Arbeitgeber sollten gewahrt bleiben.</satz>
+        <satz zahl="2">Es sollte den Sozialpartnern daher offenstehen, übereinzukommen, dass in bestimmten Branchen oder Situationen andere Bestimmungen als die Mindeststandards gemäß dieser Richtlinie geeigneter sind, die Ziele dieser Richtlinie zu erreichen.</satz>
+        <satz zahl="3">Die Mitgliedstaaten sollten daher die Möglichkeit haben, den Sozialpartnern zu erlauben, kollektiv- oder Tarifverträge beizubehalten, auszuhandeln, zu schließen und durchzusetzen, die von bestimmten Bestimmungen in dieser Richtlinie abweichen, solange dabei das generelle Schutzniveau für die Arbeitnehmer nicht abgesenkt wird.</satz>
+      </text>
+    </norm>
+    <norm id="E39" typ="erwaegungsgrund">
+      <bezeichnung>E39</bezeichnung>
+      <text>
+        <satz zahl="1">Die öffentliche Konsultation zur europäischen Säule sozialer Rechte hat gezeigt, dass es notwendig ist, die Durchsetzung des Arbeitsrechts der Union zu stärken, um dessen Wirksamkeit sicherzustellen.</satz>
+        <satz zahl="2">Die Evaluierung der Richtlinie 91/533/EWG im Rahmen des Programms der Kommission zur Gewährleistung der Effizienz und Leistungsfähigkeit der Rechtsetzung hat bestätigt, dass strengere Durchsetzungsmechanismen die Wirksamkeit des Arbeitsrechts der Union verbessern könnten.</satz>
+        <satz zahl="3">Die Konsultation hat außerdem ergeben, dass Rechtsbehelfssysteme, die einzig auf Schadenersatzforderungen beruhen, weniger effektiv sind als Systeme, die auch Sanktionen (etwa pauschale Strafgelder oder den Entzug der Zulassung) für Arbeitgeber vorsehen, welche versäumen, schriftliche Erklärungen abzugeben.</satz>
+        <satz zahl="4">Sie hat ferner gezeigt, dass Arbeitnehmer während des Arbeitsverhältnisses nur selten Rechtsbehelfe einlegen, womit das Ziel der schriftlichen Erklärung, nämlich sicherzustellen, dass die Arbeitnehmer über die wesentlichen Merkmale des Arbeitsverhältnisses zu unterrichte werden, gefährdet ist.</satz>
+        <satz zahl="5">Es ist daher erforderlich, Durchsetzungsbestimmungen vorzusehen, mit denen sichergestellt wird, dass, wenn Informationen über das Arbeitsverhältnis nicht erteilt werden, günstige Vermutungen oder ein Verfahren angewandt wird, bei dem der Arbeitgeber zur Erteilung der fehlenden Informationen aufgefordert und, wenn er dieser Aufforderung nicht nachkommt, sanktioniert werden kann, oder beides.</satz>
+        <satz zahl="6">Es sollte möglich sein, dass diese günstigen Vermutungen die Vermutung enthalten, dass der Arbeitnehmer ein unbefristetes Arbeitsverhältnis hat, dass es keine Probezeit gibt oder dass der Arbeitnehmer eine Vollzeitstelle innehat, wenn die entsprechenden Informationen fehlen.</satz>
+        <satz zahl="7">Rechtsbehelfe könnten von der Durchführung eines Verfahrens abhängig gemacht werden, bei dem der Arbeitgeber von dem Arbeitnehmer oder Dritten, etwa einem Vertreter des Arbeitnehmers oder einer anderen zuständigen Behörde oder Stelle, auf das Fehlen der Informationen hingewiesen wird und rechtzeitig vollständige und korrekte Informationen bereitzustellen hat.</satz>
+      </text>
+    </norm>
+    <norm id="E40" typ="erwaegungsgrund">
+      <bezeichnung>E40</bezeichnung>
+      <text>Seit dem Erlass der Richtlinie 91/533/EWG ist ein umfangreiches System an Vorschriften für die Durchsetzung des sozialen Besitzstands in der Union angenommen worden, insbesondere im Bereich Gleichbehandlung, die zum Teil auf diese Richtlinie angewandt werden sollten, damit sichergestellt ist, dass Arbeitnehmer im Einklang mit Grundsatz Nr. 7 der europäischen Säule sozialer Rechte Zugang zu wirkungsvoller und unparteiischer Streitbeilegung, etwa einem Zivil- oder Arbeitsgericht, sowie Anspruch auf Rechtsbehelfe haben, was auch eine angemessene Entschädigung umfassen kann.</text>
+    </norm>
+    <norm id="E41" typ="erwaegungsgrund">
+      <bezeichnung>E41</bezeichnung>
+      <text>Insbesondere sollten Arbeitnehmer angesichts des grundlegenden Anspruchs auf wirksamen Rechtsschutz auch nach dem Ende des Arbeitsverhältnisses, in dessen Verlauf es zu einem vermuteten Verstoß gegen ihre in dieser Richtlinie verankerten Rechte gekommen ist, in den Genuss dieses Schutzes kommen.</text>
+    </norm>
+    <norm id="E42" typ="erwaegungsgrund">
+      <bezeichnung>E42</bezeichnung>
+      <text>Die wirksame Durchführung dieser Richtlinie erfordert einen angemessenen gerichtlichen und administrativen Schutz vor Benachteiligungen infolge eines Versuchs, ein in dieser Richtlinie vorgesehenes Recht wahrzunehmen, infolge einer Beschwerde beim Arbeitgeber oder infolge der Einleitung von Rechts- oder Verwaltungsverfahren zur Durchsetzung der Einhaltung dieser Richtlinie.</text>
+    </norm>
+    <norm id="E43" typ="erwaegungsgrund">
+      <bezeichnung>E43</bezeichnung>
+      <text>
+        <satz zahl="1">Arbeitnehmer, die in dieser Richtlinie vorgesehene Rechte wahrnehmen, sollten vor Kündigung oder vergleichbarer Benachteiligung — indem zum Beispiel ein auf Abruf tätiger Arbeitnehmer keine Arbeit mehr zugewiesen bekommt — oder vor jeglicher Vorbereitung auf eine mögliche Kündigung, weil sie versucht haben, diese Rechte wahrzunehmen, geschützt sein.</satz>
+        <satz zahl="2">Ist ein Arbeitnehmer der Ansicht, ihm sei aus den genannten Gründen gekündigt worden oder habe vergleichbare Nachteile erlitten, sollte er und die zuständigen Behörden oder Stellen die Möglichkeit haben, den Arbeitgeber aufzufordern, hinreichend genau bezeichnete Gründe für die Kündigung oder die Maßnahme mit gleicher Wirkung zu nennen.</satz>
+      </text>
+    </norm>
+    <norm id="E44" typ="erwaegungsgrund">
+      <bezeichnung>E44</bezeichnung>
+      <text>
+        <satz zahl="1">Die Beweislast dafür, dass die Kündigung oder die gleichwertige Benachteiligung nicht erfolgt ist, weil der Arbeitnehmer seine ihm aufgrund dieser Richtlinie zustehenden Rechte wahrgenommen hat, sollte beim Arbeitgeber liegen, wenn der Arbeitnehmer vor einem Gericht oder einer anderen zuständigen Behörde oder Stelle Tatsachen anführt, die darauf schließen lassen, dass ihm aus solchen Gründen gekündigt oder er einer gleichwertigen Benachteiligung ausgesetzt worden ist.</satz>
+        <satz zahl="2">Es sollte den Mitgliedstaaten offenstehen, diese Regel in Verfahren nicht anzuwenden, in denen ein Gericht oder eine andere zuständige Behörde oder Stelle den Sachverhalt untersuchen müsste, insbesondere in Systemen, wo eine Kündigung zuvor bereits von einer derartigen Behörde oder Stelle genehmigt werden muss.</satz>
+      </text>
+    </norm>
+    <norm id="E45" typ="erwaegungsgrund">
+      <bezeichnung>E45</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten wirksame, verhältnismäßige und abschreckende Sanktionen für die Verletzung der aus dieser Richtlinie erwachsenden Verpflichtungen festlegen.</satz>
+        <satz zahl="2">Sanktionen können administrative und finanzielle Sanktionen, wie Geldbußen oder Entschädigungszahlungen, sowie andere Arten von Sanktionen umfassen.</satz>
+      </text>
+    </norm>
+    <norm id="E46" typ="erwaegungsgrund">
+      <bezeichnung>E46</bezeichnung>
+      <text>
+        <satz zahl="1">Da die Ziele dieser Richtlinie, nämlich die Verbesserung der Arbeitsbedingungen durch die Förderung transparenterer und vorhersehbarere Beschäftigung bei gleichzeitiger Gewährleistung der Anpassungsfähigkeit des Arbeitsmarktes von den Mitgliedstaaten nicht ausreichend verwirklicht werden können, sondern vielmehr wegen der Notwendigkeit, gemeinsame Mindestanforderungen festzulegen, auf Unionsebene besser zu verwirklichen sind, kann die Union im Einklang mit dem in Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 5">5</verweis> des Vertrags über die Europäische Union verankerten Subsidiaritätsprinzip tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Richtlinie nicht über das für die Verwirklichung dieser Ziele erforderliche Maß hinaus.</satz>
+      </text>
+    </norm>
+    <norm id="E47" typ="erwaegungsgrund">
+      <bezeichnung>E47</bezeichnung>
+      <text>
+        <satz zahl="1">Mit dieser Richtlinie werden Mindestanforderungen festgelegt, sodass das Recht der Mitgliedstaaten unberührt bleibt, günstigere Bestimmungen einzuführen oder beizubehalten.</satz>
+        <satz zahl="2">Gemäß dem derzeitigen Rechtsrahmen erworbene Ansprüche sollten weiterhin gelten, es sei denn, durch diese Richtlinie werden günstigere Bestimmungen eingeführt.</satz>
+        <satz zahl="3">Die Umsetzung dieser Richtlinie darf weder dazu genutzt werden, bestehende Rechte abzubauen, die in vorhandenem Unionsrecht oder nationalem Recht festgelegt sind, noch darf sie als Rechtfertigung dienen, das allgemeine Schutzniveau für Arbeitnehmer in dem von der Richtlinie erfassten Bereich zu senken.</satz>
+        <satz zahl="4">Insbesondere sollte sie nicht als Grundlage für die Einführung von Null-Stunden-Verträgen oder ähnlichen Arbeitsverträgen dienen.</satz>
+      </text>
+    </norm>
+    <norm id="E48" typ="erwaegungsgrund">
+      <bezeichnung>E48</bezeichnung>
+      <text>
+        <satz zahl="1">Bei der Umsetzung dieser Richtlinie sollten die Mitgliedstaaten administrative, finanzielle oder rechtliche Auflagen vermeiden, die der Gründung und dem Ausbau von Kleinstunternehmen, kleinen und mittleren Unternehmen entgegenstehen.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sind daher aufgefordert, die Auswirkungen ihres Umsetzungsrechtsakts auf kleine und mittlere Unternehmen zu prüfen, um sicherzustellen, dass sie nicht unverhältnismäßig beeinträchtigt werden — wobei ein besonderes Augenmerk auf Kleinstunternehmen und auf dem Verwaltungsaufwand liegen sollte —, und das Ergebnis dieser Prüfung zu veröffentlichen.</satz>
+      </text>
+    </norm>
+    <norm id="E49" typ="erwaegungsgrund">
+      <bezeichnung>E49</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten können den Sozialpartnern die Umsetzung dieser Richtlinie übertragen, wenn die Sozialpartner dies gemeinsam beantragen und sofern die Mitgliedstaaten alle erforderlichen Maßnahmen treffen, um jederzeit gewährleisten zu können, dass die mit dieser Richtlinie angestrebten Ergebnisse erzielt werden.</satz>
+        <satz zahl="2">Außerdem sollten sie im Einklang mit den nationalen Rechtsvorschriften und Gepflogenheiten angemessene Maßnahmen ergreifen, um sicherzustellen, dass die Sozialpartner wirksam einbezogen werden, und um den sozialen Dialog zu fördern und zu verbessern, damit die Bestimmungen dieser Richtlinie umgesetzt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E50" typ="erwaegungsgrund">
+      <bezeichnung>E50</bezeichnung>
+      <text>Die Mitgliedstaaten sollten jedwede angemessenen Maßnahmen ergreifen, um die Erfüllung der Verpflichtungen aus dieser Richtlinie sicherzustellen, indem beispielsweise gegebenenfalls Prüfungen vorgenommen werden.</text>
+    </norm>
+    <norm id="E51" typ="erwaegungsgrund">
+      <bezeichnung>E51</bezeichnung>
+      <text>
+        <satz zahl="1">Angesichts der erheblichen Änderungen, die diese Richtlinie hinsichtlich des Zwecks, des Anwendungsbereichs und des Inhalts der Richtlinie 91/533/EWG mit sich bringt, ist es nicht angezeigt, die genannte Richtlinie zu ändern.</satz>
+        <satz zahl="2">Die Richtlinie 91/533/EWG sollte daher aufgehoben werden.</satz>
+      </text>
+    </norm>
+    <norm id="E52" typ="erwaegungsgrund">
+      <bezeichnung>E52</bezeichnung>
+      <text>
+        <satz zahl="1">Gemäß der Gemeinsamen Politischen Erklärung vom 28. September 2011 der Mitgliedstaaten und der Kommission zu Erläuternde Dokumente haben sich die Mitgliedstaaten verpflichtet, in begründeten Fällen zusätzlich zur Mitteilung ihrer Umsetzungsmaßnahmen ein oder mehrere Dokumente zu übermitteln, in denen der Zusammenhang zwischen den Bestandteilen einer Richtlinie und den entsprechenden Teilen nationaler Umsetzungsinstrumente erläutert wird.</satz>
+        <satz zahl="2">In Bezug auf diese Richtlinie hält der Gesetzgeber die Übermittlung derartiger Dokumente für gerechtfertigt —</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Zweck, Gegenstand und Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Zweck dieser Richtlinie ist es, die Arbeitsbedingungen zu verbessern, indem eine transparentere und vorhersehbarere Beschäftigung gefördert und zugleich die Anpassungsfähigkeit des Arbeitsmarktes gewährleistet wird.</absatz>
+        <absatz zahl="(2)">In dieser Richtlinie werden die Mindestrechte festgelegt, die für jeden Arbeitnehmer in der Union gelten, der nach den Rechtsvorschriften, Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten in dem jeweiligen Mitgliedstaat einen Arbeitsvertrag hat oder in einem Arbeitsverhältnis steht, wobei die Rechtsprechung des Gerichtshofs zu berücksichtigen ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Mitgliedstaaten können entscheiden, dass die Verpflichtungen aus dieser Richtlinie nicht für Arbeitnehmer mit einem Arbeitsverhältnis gelten, dessen im Voraus festgelegte und tatsächlich geleistete Arbeitszeit in einem Referenzzeitraum von vier aufeinanderfolgenden Wochen im Durchschnitt nicht mehr als drei Stunden wöchentlich beträgt.</satz>
+          <satz zahl="2">Alle Zeiten, die bei Arbeitgebern gearbeitet werden, welche ein Unternehmen, eine Gruppe oder eine Organisation bilden oder einem Unternehmen, einer Gruppe oder einer Organisation angehören, werden diesem Dreistunden-Durchschnitt zugerechnet.</satz>
+        </absatz>
+        <absatz zahl="(4)">Absatz 3 ist nicht anwendbar auf Arbeitsverhältnisse, bei denen vor dem Beschäftigungsbeginn kein garantierter Umfang bezahlter Arbeit festgelegt ist.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten können bestimmen, welche Personen für die Erfüllung der den Arbeitgebern durch diese Richtlinie auferlegten Verpflichtungen verantwortlich sind, solange alle diese Verpflichtungen erfüllt werden.</satz>
+            <satz zahl="2">Sie können auch entscheiden, dass diese Verpflichtungen ganz oder teilweise einer natürlichen oder juristischen Person übertragen werden müssen, die keine Partei des Arbeitsverhältnisses ist.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Dieser Absatz lässt die Richtlinie 2008/104/EG des Europäischen Parlaments und des Rates unberührt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Die Mitgliedstaaten können aus objektiven Gründen festlegen, dass die Bestimmungen des Kapitels III nicht für Beamte, Katastrophenschutzorganisationen, die Streitkräfte, die Polizeibehörden, Richter, Staatsanwälte, Ermittler oder andere Strafverfolgungsbehörden gelten.</absatz>
+        <absatz zahl="(7)">Die Mitgliedstaaten können entscheiden, die Verpflichtungen aus den Artikeln <verweis norm="Art. 12">12</verweis> und <verweis norm="Art. 13">13</verweis> sowie aus Artikel <verweis norm="Art. 15">15</verweis> Absatz 1 Buchstabe a nicht auf natürliche Personen anzuwenden, die als Arbeitgeber in Haushalten fungieren, in denen Arbeit für diese Haushalte erbracht wird.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Unbeschadet der Richtlinien 2009/13/EG und (EU) 2017/159 des Rates ist Kapitel II dieser Richtlinie auf Seeleute bzw. Seefischer anwendbar.</satz>
+          <satz zahl="2">Die Verpflichtungen nach Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 Buchstaben m und o sowie nach den Artikeln <verweis norm="Art. 7">7</verweis>, <verweis norm="Art. 9">9</verweis>, <verweis norm="Art. 10">10</verweis> und <verweis norm="Art. 12">12</verweis> gelten nicht für Seeleute oder Seefischer.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Richtlinie bezeichnet der Ausdruck
+        <litera buchstabe="a)">„Arbeitsplan“ einen Plan, in dem die Uhrzeiten und die Tage festgelegt sind, zu bzw. an denen die Arbeit beginnt und endet;</litera>
+        <litera buchstabe="b)">„Referenzstunden und Referenztage“ Zeitfenster an festgelegten Tagen, in denen auf Aufforderung des Arbeitgebers Arbeit stattfinden kann;</litera>
+        <litera buchstabe="c)">„Arbeitsmuster“ die Organisationsform der Arbeitszeit nach einem bestimmten Schema, das vom Arbeitgeber festgelegt wird.</litera>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Bereitstellung von Informationen</titel>
+      <text>
+        <satz zahl="1">Der Arbeitgeber stellt jedem Arbeitnehmer die gemäß dieser Richtlinie erforderlichen Informationen schriftlich zur Verfügung.</satz>
+        <satz zahl="2">Die Informationen sind in Papierform oder — sofern die Informationen für den Arbeitnehmer zugänglich sind, gespeichert und ausgedruckt werden können und der Arbeitgeber einen Übermittlungs- oder Empfangsnachweis erhält — in elektronischer Form zur Verfügung zu stellen und zu übermitteln.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Unterrichtung über das Arbeitsverhältnis</titel>
+    </gliederung>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Pflicht zur Unterrichtung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass den Arbeitgebern vorgeschrieben wird, die Arbeitnehmer über die wesentlichen Aspekte des Arbeitsverhältnisses zu unterrichten.</absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannte Unterrichtung umfasst mindestens folgende Informationen:
+          <litera buchstabe="a)">die Personalien der Parteien des Arbeitsverhältnisses;</litera>
+          <litera buchstabe="b)">den Arbeitsort; falls es sich nicht um einen festen oder vorherrschenden Arbeitsort handelt: den Hinweis darauf, dass der Arbeitnehmer grundsätzlich an verschiedenen Orten tätig wird oder ihren bzw. seinen Arbeitsort frei wählen kann, sowie den Sitz des Unternehmens oder gegebenenfalls den Wohnsitz des Arbeitgebers;</litera>
+          <litera buchstabe="c)">entweder
+            <litera buchstabe="i)">die Funktionsbezeichnung, den Grad sowie die Art oder Kategorie der Arbeit, die dem Arbeitnehmer bei der Einstellung zugewiesen wurden, oder</litera>
+            <litera buchstabe="ii)">eine kurze Charakterisierung oder Beschreibung der Arbeit;</litera>
+          </litera>
+          <litera buchstabe="d)">den Zeitpunkt des Beginns des Arbeitsverhältnisses;</litera>
+          <litera buchstabe="e)">bei befristeten Arbeitsverhältnissen: das Enddatum oder die erwartete Dauer des Arbeitsverhältnisses;</litera>
+          <litera buchstabe="f)">bei Leiharbeitnehmern: die Identität der entleihenden Unternehmen, wenn und sobald bekannt;</litera>
+          <litera buchstabe="g)">gegebenenfalls die Dauer und die Bedingungen der Probezeit;</litera>
+          <litera buchstabe="h)">gegebenenfalls den Anspruch auf vom Arbeitgeber bereitgestellte Fortbildung;</litera>
+          <litera buchstabe="i)">die Dauer des bezahlten Urlaubs, auf den der Arbeitnehmer Anspruch hat, oder, falls dies zum Zeitpunkt der Unterrichtung nicht angegeben werden kann, die Modalitäten der Gewährung und der Festlegung dieses Urlaubs;</litera>
+          <litera buchstabe="j)">das bei der Kündigung des Arbeitsverhältnisses vom Arbeitgeber und vom Arbeitnehmer einzuhaltende Verfahren, einschließlich der formellen Anforderungen und der Länge der Kündigungsfristen, oder, falls die Kündigungsfristen zum Zeitpunkt der Unterrichtung nicht angegeben werden können, die Modalitäten der Festsetzung der Kündigungsfristen;</litera>
+          <litera buchstabe="k)">die Vergütung, einschließlich des anfänglichen Grundbetrags, sofern vorhanden anderer Bestandteile, die getrennt anzugeben sind, und der Periodizität und der Art der Auszahlung der Vergütung, auf die der Arbeitnehmer Anspruch hat;</litera>
+          <litera buchstabe="l)">falls die Arbeitsmuster völlig oder größtenteils vorhersehbar sind: die Länge des Standardarbeitstages oder der Standardarbeitswoche des Arbeitnehmers sowie gegebenenfalls die Modalitäten und die Vergütung von Überstunden und, sofern zutreffend, etwaige Modalitäten von Schichtänderungen;</litera>
+          <litera buchstabe="m)">falls die Arbeitsmuster völlig oder größtenteils unvorhersehbar sind, teilt der Arbeitgeber dem Arbeitnehmer Folgendes mit:
+            <litera buchstabe="i)">den Grundsatz, dass der Arbeitsplan variabel ist, die Anzahl der garantierten bezahlten Stunden und die Vergütung für zusätzlich zu diesen garantierten Stunden erbrachte Arbeiten;</litera>
+            <litera buchstabe="ii)">die Referenzstunden und die Referenztage, innerhalb derer der Arbeitnehmer aufgefordert werden kann zu arbeiten;</litera>
+            <litera buchstabe="iii)">die Mindestankündigungsfrist, auf die der Arbeitnehmer vor Beginn eines Arbeitsauftrags Anspruch hat, und, falls zutreffend, die Frist für einen Widerruf nach Artikel <verweis norm="Art. 10">10</verweis> Absatz 3;</litera>
+          </litera>
+          <litera buchstabe="n)">gegebenenfalls die Angabe der Kollektiv- bzw. Tarifverträge, in denen die Arbeitsbedingungen des Arbeitnehmers geregelt sind, oder bei außerhalb des Unternehmens durch einzelne paritätische Stellen oder Institutionen abgeschlossenen Kollektiv- bzw. Tarifverträgen: Angabe solcher Stellen oder paritätischen Institutionen, in deren Rahmen sie abgeschlossen wurden;</litera>
+          <litera buchstabe="o)">falls der Arbeitgeber dafür zuständig ist: die Identität der Sozialversicherungsträger, die die Sozialbeiträge im Zusammenhang mit dem Arbeitsverhältnis und einem gegebenenfalls vom Arbeitgeber gewährten Sozialversicherungsschutz erhalten.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Informationen gemäß Absatz 2 Buchstaben g bis l und o können gegebenenfalls durch einen Hinweis auf die Rechts- und Verwaltungsvorschriften bzw. die Satzungsbestimmungen oder Kollektiv- bzw. Tarifverträge erteilt werden, die für die entsprechenden Bereiche gelten.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Zeitpunkt und Form der Unterrichtung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Sofern sie nicht früher bereitgestellt wurden, werden die Informationen gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 Buchstaben a bis e, g, k, l und m dem Arbeitnehmer individuell zwischen dem ersten Arbeitstag und spätestens dem siebten Kalendertag in Form eines oder mehrerer Dokumente zur Verfügung gestellt.</satz>
+          <satz zahl="2">Die übrigen Informationen gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 werden dem Arbeitnehmer individuell innerhalb eines Monats ab dem ersten Arbeitstag in Form eines Dokuments bereitgestellt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können Vorlagen und Modelle für die in Absatz 1 genannten Dokumente entwickeln, die sie dem Arbeitnehmer sowie dem Arbeitgeber unter anderem auf einer einzigen offiziellen nationalen Website oder im Rahmen anderer angemessener Maßnahmen zugänglich machen.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten stellen sicher, dass die Informationen über die Rechts- und Verwaltungsvorschriften bzw. die Satzungsbestimmungen oder allgemeinverbindlichen Kollektiv- bzw. Tarifverträge, die den anwendbaren Rechtsrahmen regeln und von Arbeitgebern kommuniziert werden müssen, allgemein und kostenlos sowie in klarer, transparenter, umfassender und leicht zugänglicher Art und Weise durch Fernkommunikationsmittel und auf elektronischem Wege zur Verfügung gestellt werden, darunter auf bestehenden Online-Portalen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Änderungen des Arbeitsverhältnisses</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass der Arbeitgeber dem Arbeitnehmer Informationen über Änderungen von in Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 genannten Aspekten des Arbeitsverhältnisses oder über Änderungen der zusätzlichen Informationen für in einen anderen Mitgliedstaat oder in ein Drittland geschickte Arbeitnehmer gemäß Artikel <verweis norm="Art. 7">7</verweis> bei erster Gelegenheit, spätestens aber an dem Tag, an dem diese Änderungen wirksam werden, in Form eines Dokuments zur Verfügung stellt.</absatz>
+        <absatz zahl="(2)">Das Dokument nach Absatz 1 ist nicht erforderlich im Fall von Änderungen, mit denen lediglich einer Änderung der Rechts- und Verwaltungsvorschriften bzw. der Satzungsbestimmungen oder Kollektiv- bzw. Tarifverträge, auf die die Dokumente nach Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 und gegebenenfalls nach Artikel <verweis norm="Art. 7">7</verweis> Bezug nehmen, Rechnung getragen wird.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Zusätzliche Informationen für in einen anderen Mitgliedstaat oder in ein Drittland geschickte Arbeitnehmer</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass der Arbeitgeber einem Arbeitnehmer der in einem Mitgliedstaat, der nicht der Mitgliedstaat ist, in dem er für gewöhnlich arbeitet, oder in einem Drittland arbeiten soll, vor seiner Abreise die in Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 genannten Dokumente bereitstellt und dass in den Dokumenten zusätzlich zumindest Folgendes angegeben ist:
+          <litera buchstabe="a)">das Land oder die Länder, in dem bzw. in denen die Arbeit im Ausland geleistet werden soll, und die geplante Dauer der Arbeit;</litera>
+          <litera buchstabe="b)">die Währung, in der die Vergütung erfolgt;</litera>
+          <litera buchstabe="c)">falls anwendbar: die mit den Arbeitsaufträgen verbundenen Geld- oder Sachleistungen;</litera>
+          <litera buchstabe="d)">Angaben dazu, ob eine Rückführung vorgesehen ist, und falls ja, die Bedingungen für die Rückführung des Arbeitnehmers.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten stellen sicher, dass die entsandten Arbeitnehmer im Sinne der Richtlinie 96/71/EG zusätzlich über Folgendes unterrichtet werden:
+          <litera buchstabe="a)">die Vergütung, auf die sie im Einklang mit dem geltenden Recht des Aufnahmemitgliedstaats Anspruch haben;</litera>
+          <litera buchstabe="b)">falls anwendbar: Entsendezulagen und Regelungen für die Erstattung von Reise-, Verpflegungs- und Unterbringungskosten;</litera>
+          <litera buchstabe="c)">den Link zu der einzigen offiziellen nationalen Website, die der Aufnahmemitgliedstaat gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 der Richtlinie 2014/67/EU des Europäischen Parlaments und des Rates eingerichtet hat.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Informationen gemäß Absatz 1 Buchstabe b und Absatz 2 Buchstabe a können gegebenenfalls durch einen Hinweis auf konkrete Bestimmungen der Rechts- und Verwaltungsvorschriften und Satzungen oder Kollektiv- bzw. Tarifverträge erteilt werden, die für diese Informationen gelten.</absatz>
+        <absatz zahl="(4)">Sofern die Mitgliedstaaten nichts anderes bestimmen, finden die Absätze 1 und 2 keine Anwendung, wenn die Dauer jedes einzelnen Arbeitszeitraums außerhalb des Mitgliedstaats, in dem der Arbeitnehmer für gewöhnlich arbeitet, nicht mehr als vier aufeinanderfolgende Wochen beträgt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Mindestanforderungen an die Arbeitsbedingungen</titel>
+    </gliederung>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Höchstdauer einer Probezeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass eine Probezeit, falls das Arbeitsverhältnis nach Maßgabe des nationalen Rechts oder der nationalen Gepflogenheiten eine solche umfasst, nicht länger als sechs Monate dauert.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei befristeten Arbeitsverhältnissen tragen die Mitgliedstaaten dafür Sorge, dass die Probezeitdauer im Verhältnis zur erwarteten Dauer des Vertrags und der Art der Tätigkeit steht.</satz>
+          <satz zahl="2">Bei einer Vertragsverlängerung für dieselbe Funktion und dieselben Aufgaben gilt für das Arbeitsverhältnis keine neue Probezeit.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Mitgliedstaaten können in Ausnahmefällen längere Probezeiten festsetzen, wenn dies durch die Art der Tätigkeit gerechtfertigt oder im Interesse des Arbeitnehmers ist.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können festlegen, dass die Probezeit in Fällen, in denen der Arbeitnehmer während der Probezeit der Arbeit ferngeblieben war, entsprechend verlängert werden kann.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Mehrfachbeschäftigung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass ein Arbeitgeber einem Arbeitnehmer weder verbieten darf, außerhalb des mit ihm festgelegten Arbeitsplans ein Arbeitsverhältnis mit anderen Arbeitgebern aufzunehmen, noch ihn benachteiligen darf, falls er dies tut.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten dürfen Bedingungen festlegen, bei deren Vorliegen die Arbeitgeber aus objektiven Gründen Unvereinbarkeitsbestimmungen anwenden dürfen, etwa aus Gründen der Gesundheit und der Sicherheit, zum Schutz von Geschäftsgeheimnissen, der Integrität des öffentlichen Dienstes oder zur Vermeidung von Interessenkonflikten.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Mindestvorhersehbarkeit der Arbeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass ein Arbeitnehmer, dessen Arbeitsmuster völlig oder größtenteils unvorhersehbar sind, nicht vom Arbeitgeber verpflichtet werden kann zu arbeiten, es sei denn, die beiden folgenden Voraussetzungen sind erfüllt:
+          <litera buchstabe="a)">Die Arbeit findet innerhalb der vorab bestimmten Referenzstunden und Referenztage im Sinne von Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 Buchstabe m Ziffer ii statt, und</litera>
+          <litera buchstabe="b)">der Arbeitgeber unterrichtet den Arbeitnehmer innerhalb einer angemessenen Ankündigungsfrist gemäß den nationalen Rechtsvorschriften, Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten nach Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 Buchstabe m Ziffer iii über einen Arbeitsauftrag.</litera>
+        </absatz>
+        <absatz zahl="(2)">Wenn eine oder beide der in Absatz 1 festgelegten Bedingungen nicht erfüllt werden, ist. der Arbeitnehmer berechtigt, einen Arbeitsauftrag abzulehnen, ohne dass ihm daraus Nachteile entstehen.</absatz>
+        <absatz zahl="(3)">Erlauben die Mitgliedstaaten dem Arbeitgeber, einen Arbeitsauftrag ohne Entschädigung zu widerrufen, so ergreifen die Mitgliedstaaten die erforderlichen Maßnahmen gemäß den nationalen Rechtsvorschriften, Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten, damit sichergestellt ist, dass der Arbeitnehmer Anspruch auf Entschädigung hat, falls der Arbeitgeber den zuvor mit dem Arbeitnehmer vereinbarten Arbeitsauftrag nach einer konkreten angemessenen Fristwiderruft.</absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten können Modalitäten im Einklang mit den nationalen Rechtsvorschriften, Kollektiv- bzw. Tarifverträgen oder Gepflogenheiten zur Anwendung dieses Artikels erlassen.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Zusatzmaßnahmen bei Abrufverträgen</titel>
+      <text>
+        <unterabsatz zahl="[1]">Erlauben die Mitgliedstaaten Abrufverträge oder ähnliche Arbeitsverträge, so ergreifen sie mindestens eine der folgenden Maßnahmen, um missbräuchliche Praktiken zu unterbinden:
+          <litera buchstabe="a)">Beschränkungen der Anwendung und Dauer von Abrufverträgen und ähnlichen Arbeitsverträgen;</litera>
+          <litera buchstabe="b)">eine widerlegbare Vermutung, dass ein Arbeitsvertrag mit einem garantierten Mindestumfang bezahlter Stunden ausgehend von den in einem bestimmten Zeitraum durchschnittlich geleisteten Stunden vorliegt;</litera>
+          <litera buchstabe="c)">andere gleichwertige Maßnahmen, mit denen missbräuchliche Praktiken wirksam verhindert werden.</litera>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Die Mitgliedstaaten unterrichten die Kommission über diese Maßnahmen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Übergang zu einer anderen Arbeitsform</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten stellen sicher, dass Arbeitnehmer, die — falls zutreffend — ihre Probezeit abgeschlossen haben und seit mindestens sechs Monaten bei demselben Arbeitgeber tätig sind, ihren Arbeitgeber um eine Arbeitsform mit vorhersehbaren und sichereren Arbeitsbedingungen, falls verfügbar, ersuchen dürfen und eine begründete schriftliche Antwort erhalten.</satz>
+          <satz zahl="2">Die Mitgliedstaaten können die Häufigkeit der Ersuchen begrenzen, in deren Folge die Verpflichtung nach Maßgabe dieses Artikels gilt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten sorgen dafür, dass der Arbeitgeber innerhalb eines Monats nach dem Ersuchen die in Absatz 1 genannte begründete schriftliche Antwort erteilt.</satz>
+          <satz zahl="2">Bei natürlichen Personen, die als Arbeitgeber fungieren und bei Kleinstunternehmen sowie bei kleinen und mittleren Unternehmen können die Mitgliedstaaten vorsehen, dass die genannte Frist auf höchstens drei Monate verlängert wird, und erlauben, dass die Antwort mündlich erfolgt, wenn derselbe Arbeitnehmer bereits ein ähnliches Ersuchen vorgebracht hat und die Begründung für die Antwort bezüglich der Situation des Arbeitnehmers gleich geblieben ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Pflichtfortbildungen</titel>
+      <text>Die Mitgliedstaaten stellen sicher, dass den Arbeitnehmern Fortbildung kostenlos angeboten wird, als Arbeitszeit angerechnet wird und möglichst während der Arbeitszeiten stattfindet, wenn der Arbeitgeber aufgrund von Rechtsvorschriften der Union oder nationalen Rechtsvorschriften oder Kollektiv- bzw. Tarifverträgen verpflichtet ist, den Arbeitnehmern Fortbildung im Hinblick auf die Arbeit anzubieten, die sie ausüben.</text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Kollektiv- bzw. Tarifverträge</titel>
+      <text>Die Mitgliedstaaten können den Sozialpartnern erlauben, im Einklang mit dem nationalen Recht oder den nationalen Gepflogenheiten Kollektiv- bzw. Tarifverträge beizubehalten, auszuhandeln, zu schließen und durchzusetzen, bei denen Regelungen bezüglich der Arbeitsbedingungen von Arbeitnehmern getroffen werden, die von den in den Artikeln <verweis norm="Art. 8">8</verweis> bis <verweis norm="Art. 13">13</verweis> beschriebenen Regelungen abweichen, sofern der Schutz der Arbeitnehmer insgesamt gewahrt bleibt.</text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Horizontale Bestimmungen</titel>
+    </gliederung>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Rechtsvermutungen und Verfahren für eine frühzeitige Streitbeilegung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass, wenn ein Arbeitnehmer innerhalb der Frist nicht alle oder nur Teile der Dokumente gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 oder Artikel <verweis norm="Art. 6">6</verweis> erhält, eine oder beide der folgenden Regelungen angewandt wird:
+          <litera buchstabe="a)">Der Arbeitnehmer kommt in den Genuss von für ihn günstigen Vermutungen, die vom Mitgliedstaat festgelegt werden und die vom Arbeitgeber widerlegt werden können;</litera>
+          <litera buchstabe="b)">der Arbeitnehmer erhält die Möglichkeit, bei einer zuständigen Behörde oder Stelle eine Beschwerde einzureichen zeitnah und wirksam und angemessene Abhilfe zu erhalten.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können festlegen, dass die die in Absatz 1 genannten Vermutungen und Mechanismen erst angewandt werden, wenn dem Arbeitgeber eine entsprechende Aufforderung übermittelt wurde und dieser es versäumt hat, die fehlenden Informationen rechtzeitig zur Verfügung zu stellen.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Anspruch auf Abhilfe</titel>
+      <text>Die Mitgliedstaaten stellen sicher, dass Arbeitnehmer, einschließlich solcher, deren Arbeitsverhältnis beendet ist, Zugang zu wirkungsvoller und unparteiischer Streitbeilegung und einen Anspruch auf Abhilfe haben, wenn die ihnen aufgrund dieser Richtlinie zustehenden Rechte verletzt werden.</text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Schutz vor Benachteiligung oder negativen Konsequenzen</titel>
+      <text>Die Mitgliedstaaten führen die notwendigen Maßnahmen ein, um Arbeitnehmer, darunter auch Arbeitnehmervertreter, vor jedweder Benachteiligung durch den Arbeitgeber und vor jedweden negativen Konsequenzen zu schützen, denen sie ausgesetzt sind, weil sie Beschwerde beim Arbeitgeber eingereicht oder ein Verfahren angestrengt haben mit dem Ziel, die Einhaltung der im Rahmen dieser Richtlinie gewährten Rechte durchzusetzen.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Kündigungsschutz und Beweislast</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten ergreifen die erforderlichen Maßnahmen, um eine Kündigung oder Maßnahmen mit gleicher Wirkung sowie jegliche Vorbereitung auf eine Kündigung von Arbeitnehmer zu untersagen, wenn diese Maßnahmen damit begründet werden, dass die Arbeitnehmer die in dieser Richtlinie vorgesehenen Rechte in Anspruch genommen haben.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Arbeitnehmer, die der Ansicht sind, dass ihnen aufgrund der Inanspruchnahme der in dieser Richtlinie vorgesehenen Rechte gekündigt worden ist oder dass sie deshalb Maßnahmen mit gleicher Wirkung ausgesetzt sind, können vom Arbeitgeber verlangen, dass er hinreichend genau bezeichnete Gründe für die Kündigung oder die Maßnahme mit gleicher Wirkung anführt.</satz>
+          <satz zahl="2">Der Arbeitgeber legt diese Gründe schriftlich dar.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten ergreifen die erforderlichen Maßnahmen, um sicherzustellen, dass in Fällen, in denen die in Absatz 2 genannten Arbeitnehmer vor einem Gericht oder einer anderen zuständigen Behörde oder Stelle Tatsachen anführen, die darauf schließen lassen, dass eine solche Kündigung oder Maßnahme mit gleicher Wirkung erfolgt ist, der Arbeitgeber nachzuweisen hat, dass die Kündigung aus anderen als den in Absatz 1 angeführten Gründen erfolgt ist.</absatz>
+        <absatz zahl="(4)">Absatz 3 lässt das Recht der Mitgliedstaaten, eine für die Arbeitnehmer günstigere Beweislastregelung vorzusehen, unberührt.</absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten sind nicht verpflichtet, Absatz 3 auf Verfahren anzuwenden, in denen die Ermittlung des Sachverhalts dem Gericht oder einer anderen zuständigen Behörde oder Stelle obliegt.</absatz>
+        <absatz zahl="(6)">Sofern von den Mitgliedstaaten nicht anders geregelt, findet Artikel <verweis norm="Art. 3">3</verweis> in Strafverfahren keine Anwendung.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten legen Regeln für Sanktionen fest, die bei Verstößen gegen nationale Rechtsvorschriften, welche gemäß dieser Richtlinie erlassen wurden, oder gegen bereits geltende einschlägige Vorschriften zu Rechten, die unter diese Richtlinie fallen, anwendbar sind.</satz>
+        <satz zahl="2">Die vorgesehenen Sanktionen müssen wirksam, angemessen und abschreckend sein.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Regressionsverbot und günstigere Bestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Diese Richtlinie rechtfertigt nicht eine Verringerung des den Arbeitnehmern in den Mitgliedstaaten bereits jetzt gewährten allgemeinen Schutzniveaus.</absatz>
+        <absatz zahl="(2)">Diese Richtlinie berührt nicht das Recht der Mitgliedstaaten, für die Arbeitnehmer günstigere Rechts- oder Verwaltungsvorschriften anzuwenden oder zu erlassen oder die Anwendung von für die Arbeitnehmer günstigeren Kollektiv- bzw. Tarifverträgen zu fördern oder zuzulassen.</absatz>
+        <absatz zahl="(3)">Diese Richtlinie lässt andere Rechte unberührt, die Arbeitnehmern durch andere Rechtsakte der Union erteilt worden sind.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Umsetzung und Durchführung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten ergreifen die Maßnahmen, die erforderlich sind, um dieser Richtlinie spätestens am 1. August 2022 nachzukommen.</satz>
+          <satz zahl="2">Sie setzen die Kommission hiervon unverzüglich in Kenntnis.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei Erlass der Maßnahmen nach Absatz 1 nehmen die Mitgliedstaaten in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+          <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten nationalen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten ergreifen im Einklang mit ihren nationalen Rechtsvorschriften und Gepflogenheiten angemessene Maßnahmen, um sicherzustellen, dass die Sozialpartner wirksam einbezogen werden, und um den sozialen Dialog zu fördern und zu verbessern, damit diese Richtlinie tatsächlich durchgeführt wird.</absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten können den Sozialpartnern die Durchführung dieser Richtlinie übertragen, wenn die Sozialpartner dies gemeinsam beantragen und sofern die Mitgliedstaaten alle erforderlichen Maßnahmen treffen, um jederzeit gewährleisten zu können, dass die mit dieser Richtlinie angestrebten Ergebnisse erzielt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Übergangsbestimmungen</titel>
+      <text>
+        <satz zahl="1">Die in dieser Richtlinie festgelegten Rechte und Pflichten gelten spätestens am 1. August 2022 für alle Arbeitsverhältnisse.</satz>
+        <satz zahl="2">Ein Arbeitgeber muss jedoch die in Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 und in Artikel <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> genannten Dokumente nur auf Aufforderung eines Arbeitsnehmers, der an diesem Tag bereits beschäftigt ist, bereitstellen oder ergänzen.</satz>
+        <satz zahl="3">Das Ausbleiben einer solchen Aufforderung darf nicht zur Folge haben, dass Arbeitnehmer von den mit den Artikeln <verweis norm="Art. 8">8</verweis> bis <verweis norm="Art. 13">13</verweis> eingeführten Mindestrechten ausgeschlossen werden.</satz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Überprüfung durch die Kommission</titel>
+      <text>Nach Konsultierung der Mitgliedstaaten und der Sozialpartner auf Unionsebene und unter Berücksichtigung der Auswirkungen auf Kleinstunternehmen sowie kleine und mittlere Unternehmen überprüft die Kommission spätestens bis 1. August 2027 die Umsetzung dieser Richtlinie und schlägt gegebenenfalls die notwendigen Änderungen der Rechtsvorschriften vor.</text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Aufhebung</titel>
+      <text>
+        <satz zahl="1">Die Richtlinie 91/533/EWG wird mit Wirkung vom 1. August 2022 aufgehoben.</satz>
+        <satz zahl="2">Bezugnahmen auf die aufgehobene Richtlinie gelten als Bezugnahmen auf die vorliegende Richtlinie.</satz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

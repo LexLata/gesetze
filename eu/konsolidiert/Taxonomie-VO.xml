@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates vom 18. Juni 2020 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088</langtitel>
+    <kurztitel>Taxonomie-VO</kurztitel>
+    <fundstelle>ABl. L 198 vom 22.6.2020, S. 13</fundstelle>
+    <ausfertigung>2020-06-18</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2020-06-22"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02020R0852-20200622"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:50:51Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Gegenstand, Anwendungsbereich und Begriffsbestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand und Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung enthält die Kriterien zur Bestimmung, ob eine Wirtschaftstätigkeit als ökologisch nachhaltig einzustufen ist, um damit den Grad der ökologischen Nachhaltigkeit einer Investition ermitteln zu können.</absatz>
+        <absatz zahl="(2)">Diese Verordnung gilt für
+          <litera buchstabe="a)">von den Mitgliedstaaten oder der Union verabschiedete Maßnahmen zur Festlegung von Anforderungen an Finanzmarktteilnehmer oder Emittenten im Zusammenhang mit Finanzprodukten oder Unternehmensanleihen, die als ökologisch nachhaltig bereitgestellt werden;</litera>
+          <litera buchstabe="b)">Finanzmarktteilnehmer, die Finanzprodukte bereitstellen;</litera>
+          <litera buchstabe="c)">Unternehmen, für die die Verpflichtung gilt, eine nichtfinanzielle Erklärung oder eine konsolidierte nichtfinanzielle Erklärung nach Artikel <verweis norm="Art. 19a">19a</verweis> bzw. Artikel <verweis norm="Art. 29a">29a</verweis> der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates zu veröffentlichen.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Verordnung bezeichnet der Ausdruck
+        <nummer zahl="1.">„ökologisch nachhaltige Investition“ eine Investition, in eine oder mehrere Wirtschaftstätigkeiten, die gemäß dieser Verordnung als ökologisch nachhaltig gelten;</nummer>
+        <nummer zahl="2.">„Finanzmarktteilnehmer“ einen Finanzmarktteilnehmer im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 1 der Verordnung (EU) 2019/2088; darunter fällt auch der Hersteller eines Altersvorsorgeprodukts, wenn ein Mitgliedstaat beschlossen hat, die genannte Verordnung gemäß ihres Artikels <verweis norm="Art. 16">16</verweis> auf diesen Hersteller anzuwenden;</nummer>
+        <nummer zahl="3.">„Finanzprodukt“ ein Finanzprodukt im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 12 der Verordnung (EU) 2019/2088;</nummer>
+        <nummer zahl="4.">„Emittent“ einen Emittenten im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Buchstabe h der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates;</nummer>
+        <nummer zahl="5.">„Klimaschutz“ die Vorgehensweise, den Anstieg der durchschnittlichen Erdtemperatur deutlich unter 2 °C zu halten und Anstrengungen zu seiner Begrenzung auf 1,5 °C über dem vorindustriellen Niveau zu unternehmen, wie im Übereinkommen von Paris festgelegt;</nummer>
+        <nummer zahl="6.">„Anpassung an den Klimawandel“ den Vorgang der Anpassung an den tatsächlichen und den erwarteten Klimawandel und dessen Auswirkungen;</nummer>
+        <nummer zahl="7.">„Treibhausgas“ ein in Anhang I der Verordnung (EU) Nr. 525/2013 des Europäischen Parlaments und des Rates aufgeführtes Treibhausgas;</nummer>
+        <nummer zahl="8.">„Abfallhierarchie“ die in Artikel <verweis norm="Art. 4">4</verweis> der Richtlinie 2008/98/EG festgelegte Abfallhierarchie;</nummer>
+        <nummer zahl="9.">„Kreislaufwirtschaft“ ein Wirtschaftssystem, bei dem der Wert von Produkten, Materialien und anderen Ressourcen in der Wirtschaft so lange wie möglich erhalten bleibt und ihre effiziente Nutzung in Produktion und Verbrauch verbessert wird, wodurch die Auswirkungen ihrer Nutzung auf die Umwelt reduziert und das Abfallaufkommen sowie die Freisetzung gefährlicher Stoffe in allen Phasen ihres Lebenszyklus minimiert werden, auch durch Anwendung der Abfallhierarchie;</nummer>
+        <nummer zahl="10.">„Schadstoffe“ Stoffe, Erschütterungen, Wärme, Lärm, Licht oder andere Kontaminanten in Luft, Wasser oder Boden, die der menschlichen Gesundheit oder der Umwelt schaden, die zu einer Schädigung von Sachwerten oder zu einer Beeinträchtigung oder Störung von Annehmlichkeiten und anderen legitimen Nutzungen der Umwelt führen können;</nummer>
+        <nummer zahl="11.">„Boden“ die oberste Schicht der Erdkruste, die sich zwischen dem Grundgestein und der Oberfläche befindet und die aus Mineralpartikeln, organischem Material, Wasser, Luft und lebenden Organismen besteht;</nummer>
+        <nummer zahl="12.">„Verschmutzung“
+          <litera buchstabe="a)">die durch menschliches Handeln direkt oder indirekt bewirkte Zuführung von Schadstoffen in Luft, Wasser oder Boden;</litera>
+          <litera buchstabe="b)">im Bereich der Meeresumwelt Verschmutzung im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Nummer 8 der Richtlinie 2008/56/EG;</litera>
+          <litera buchstabe="c)">im Bereich der Wasserumwelt Verschmutzung im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 33 der Richtlinie 2000/60/EG;</litera>
+        </nummer>
+        <nummer zahl="13.">„Ökosystem“ ein komplexes dynamisches Wirkungsgefüge von Pflanzen-, Tier- und Mikroorganismengemeinschaften und ihrer abiotischen Umwelt, die eine funktionelle Einheit bilden;</nummer>
+        <nummer zahl="14.">„Ökosystemdienstleistungen“ die direkten und indirekten Beiträge von Ökosystemen zu den wirtschaftlichen, sozialen, kulturellen und sonstigen Vorteilen, die Menschen aus diesen Ökosystemen ziehen;</nummer>
+        <nummer zahl="15.">„Biodiversität“ die Vielfalt unter lebenden Organismen jeder Herkunft, darunter Land-, Meeres- und sonstige aquatische Ökosysteme und die ökologischen Komplexe, zu denen sie gehören das umfasst auch die Vielfalt innerhalb der Arten, zwischen verschiedenen Arten und die Vielfalt der Ökosysteme;</nummer>
+        <nummer zahl="16.">„guter Zustand“ in Verbindung mit einem Ökosystem dass sich das Ökosystem in einem guten physikalischen, chemischen und biologischen Zustand befindet oder von guter physikalischer, chemischer und biologischer Qualität ist, das in der Lage ist, sich selbst zu reproduzieren oder sich selbst zu regenerieren, und bei dem die Artenzusammensetzung, die Ökosystemstruktur und die ökologischen Funktionen nicht beeinträchtigt sind;</nummer>
+        <nummer zahl="17.">„Energieeffizienz“ eine effizientere Energienutzung entlang der gesamten Energieversorgungskette von der Erzeugung bis zum Endverbrauch;</nummer>
+        <nummer zahl="18.">„Meeresgewässer“ Meeresgewässer im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Nummer 1 der Richtlinie 2008/56/EG;</nummer>
+        <nummer zahl="19.">„Oberflächengewässer“ Oberflächengewässer im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 1 der Richtlinie 2000/60/EG;</nummer>
+        <nummer zahl="20.">„Grundwasser“ Grundwasser im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 2 der Richtlinie 2000/60/EG;</nummer>
+        <nummer zahl="21.">„guter Umweltzustand“ den guten Umweltzustand im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Nummer 5 der Richtlinie 2008/56/EG;</nummer>
+        <nummer zahl="22.">„guter Zustand“
+          <litera buchstabe="a)">im Fall von Oberflächengewässern, sowohl einen „guten ökologischen Zustand“ im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 22 der Richtlinie 2000/60/EG als auch einen „guten chemischen Zustand des Oberflächengewässers“ gemäß Artikel <verweis norm="Art. 2">2</verweis> Nummer 24 jener Richtlinie;</litera>
+          <litera buchstabe="b)">im Fall von Grundwasser, sowohl einen „guten chemischen Zustand des Grundwassers“ im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 25 der Richtlinie 2000/60/EG als auch einen „guten mengenmäßigen Zustand“ gemäß Artikel <verweis norm="Art. 2">2</verweis> Nummer 28 jener Richtlinie;</litera>
+        </nummer>
+        <nummer zahl="23.">„gutes ökologisches Potenzial“ ein gutes ökologisches Potenzial im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 23 gemäß der Richtlinie 2000/60/EG;</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Ökologisch Nachhaltige Wirtschaftstätigkeiten</titel>
+    </gliederung>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Kriterien für ökologisch nachhaltige Wirtschaftstätigkeiten</titel>
+      <text>Zum Zwecke der Ermittlung des Grades der ökologischen Nachhaltigkeit einer Investition gilt eine Wirtschaftstätigkeit als ökologisch nachhaltig, wenn diese Wirtschaftstätigkeit:
+        <litera buchstabe="a)">gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 16">16</verweis> einen wesentlichen Beitrag zur Verwirklichung eines oder mehrerer der Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> leistet;</litera>
+        <litera buchstabe="b)">nicht zu einer in Artikel <verweis norm="Art. 17">17</verweis> bestimmten erheblichen Beeinträchtigung eines oder mehrerer der Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> führt;</litera>
+        <litera buchstabe="c)">unter Einhaltung des in Artikel <verweis norm="Art. 18">18</verweis> festgelegten Mindestschutzes ausgeübt wird;</litera>
+        <litera buchstabe="d)">technischen Bewertungskriterien, die die Kommission gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 3, Artikel <verweis norm="Art. 11">11</verweis> Absatz 3, Artikel <verweis norm="Art. 12">12</verweis> Absatz 2, Artikel <verweis norm="Art. 13">13</verweis> Absatz 2, Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 und Artikel <verweis norm="Art. 15">15</verweis> Absatz 2 festgelegt hat, entspricht.</litera>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Anwendung der Kriterien für ökologisch nachhaltige Wirtschaftstätigkeiten bei öffentlichen Maßnahmen, Normen und Kennzeichnungen</titel>
+      <text>Die Mitgliedstaaten und die Union bestimmen anhand der Kriterien des Artikels <verweis norm="Art. 3">3</verweis>, ob eine Wirtschaftstätigkeit als eine ökologisch nachhaltige Wirtschaftstätigkeit für die Zwecke aller Maßnahmen einzustufen ist, mit denen für Finanzmarktteilnehmer oder Emittenten Anforderungen an Finanzprodukte oder Unternehmensanleihen festgelegt werden, die als „ökologisch nachhaltig“ bereitgestellt werden.</text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Transparenz in vorvertraglichen Informationen und regelmäßigen Berichten bei ökologisch nachhaltigen Investitionen</titel>
+      <text>
+        <unterabsatz zahl="[1]">Wird mit einem Finanzprodukt im Sinne des Artikels <verweis norm="Art. 9">9</verweis> Absätze 1, 2 oder 3 der Verordnung (EU) 2019/2088 in eine Wirtschaftstätigkeit investiert, die zu einem Umweltziel im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 17 der genannten Verordnung beiträgt, so umfassen die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 und Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 der genannten Verordnung offenzulegenden Informationen Folgendes:
+          <litera buchstabe="a)">die Informationen über das Umweltziel oder die Umweltziele gemäß Artikel <verweis norm="Art. 9">9</verweis> der vorliegenden Verordnung, zu dessen bzw. deren Erreichung die dem Finanzprodukt zugrunde liegende Investition beiträgt; und</litera>
+          <litera buchstabe="b)">eine Beschreibung, wie und in welchem Umfang die dem Finanzprodukt zugrunde liegenden Investitionen solche in Wirtschaftstätigkeiten sind, die gemäß Artikel <verweis norm="Art. 3">3</verweis> der vorliegenden Verordnung als ökologisch nachhaltig einzustufen sind.</litera>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">In der Beschreibung gemäß Absatz 1 Buchstabe b des vorliegenden Artikels ist der Anteil der Investitionen in ökologisch nachhaltige Wirtschaftstätigkeiten, die für das Finanzprodukt ausgewählt wurden, einschließlich Einzelheiten zu den Anteilen der in Artikel <verweis norm="Art. 16">16</verweis> beziehungsweise Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 genannten ermöglichenden Tätigkeiten und der Übergangstätigkeiten, als Prozentsatz aller für das Finanzprodukt ausgewählten Investitionen anzugeben.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Transparenz in vorvertraglichen Informationen und regelmäßigen Berichten bei Finanzprodukten, mit denen ökologische Merkmale beworben werden</titel>
+      <text>
+        <unterabsatz zahl="[1]">Werden mit einem Finanzprodukt nach Artikel <verweis norm="Art. 8">8</verweis> Absatz 1 der Verordnung (EU) 2019/2088 ökologische Merkmale beworben, so gilt Artikel <verweis norm="Art. 5">5</verweis> der vorliegenden Verordnung entsprechend.</unterabsatz>
+        <unterabsatz zahl="[2]">
+          <satz zahl="1">Den gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 und Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 der Verordnung (EU) 2019/2088 offenzulegenden Informationen wird die folgende Erklärung beigefügt: „Der Grundsatz „Vermeidung erheblicher Beeinträchtigungen“ findet nur bei denjenigen dem Finanzprodukt zugrunde liegenden Investitionen Anwendung, die die EU-Kriterien für ökologisch nachhaltige Wirtschaftsaktivitäten berücksichtigen.</satz>
+          <satz zahl="2">Die dem verbleibenden Teil dieses Finanzprodukts zugrunde liegenden Investitionen berücksichtigen nicht die EU-Kriterien für ökologisch nachhaltige Wirtschaftsaktivitäten.“</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Transparenz in vorvertraglichen Informationen und regelmäßigen Berichten bei anderen Finanzprodukten</titel>
+      <text>Fällt ein Finanzprodukt nicht unter Artikel <verweis norm="Art. 8">8</verweis> Absatz 1 oder Artikel <verweis norm="Art. 9">9</verweis> Absatz 1, 2 oder 3 der Verordnung (EU) 2019/2088, so wird den Informationen, die gemäß den Bestimmungen der in Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 und Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 jener Verordnung genannten sektoralen Rechtsvorschriften offenzulegen sind, die folgende Erklärung beigefügt: „Die diesem Finanzprodukt zugrunde liegenden Investitionen berücksichtigen nicht die EU-Kriterien für ökologisch nachhaltige Wirtschaftsaktivitäten.“</text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Transparenz in nichtfinanziellen Erklärungen bei Unternehmen</titel>
+      <text>
+        <absatz zahl="(1)">Jedes Unternehmen, das verpflichtet ist, nichtfinanzielle Angaben nach Artikel <verweis norm="Art. 19a">19a</verweis> oder Artikel <verweis norm="Art. 29a">29a</verweis> der Richtlinie 2013/34/EU zu veröffentlichen, nimmt in seine nichtfinanzielle Erklärung oder konsolidierte nichtfinanzielle Erklärung Angaben darüber auf, wie und in welchem Umfang die Tätigkeiten des Unternehmens mit Wirtschaftstätigkeiten verbunden sind, die als ökologisch nachhaltige Wirtschaftstätigkeiten gemäß Artikel <verweis norm="Art. 3">3</verweis> und Artikel <verweis norm="Art. 9">9</verweis> der vorliegenden Verordnung einzustufen sind.</absatz>
+        <absatz zahl="(2)">Insbesondere geben Nicht-Finanzunternehmen Folgendes an:
+          <litera buchstabe="a)">den Anteil ihrer Umsatzerlöse, der mit Produkten oder Dienstleistungen, erzielt wird, die mit Wirtschaftstätigkeiten verbunden sind, die als ökologisch nachhaltige gemäß Artikel <verweis norm="Art. 3">3</verweis> und Artikel <verweis norm="Art. 9">9</verweis> einzustufen sind; und</litera>
+          <litera buchstabe="b)">den Anteil ihrer Investitionsausgaben und, soweit zutreffend, den Anteil der Betriebsausgaben im Zusammenhang mit Vermögensgegenständen oder Prozessen, die mit Wirtschaftstätigkeiten verbunden sind, die als ökologisch nachhaltig gemäß Artikel <verweis norm="Art. 3">3</verweis> und Artikel <verweis norm="Art. 9">9</verweis> einzustufen sind.</litera>
+        </absatz>
+        <absatz zahl="(3)">Veröffentlicht ein Unternehmen nichtfinanzielle Angaben nach Artikel <verweis norm="Art. 19a">19a</verweis> oder Artikel <verweis norm="Art. 29a">29a</verweis> der Richtlinie 2013/34/EU in einem gesonderten Bericht gemäß Artikel <verweis norm="Art. 19a">19a</verweis> Absatz 4 oder Artikel <verweis norm="Art. 29a">29a</verweis> Absatz 4 der Richtlinie 2013/34/EU, so werden die in den Absätzen 1 und 2 des vorliegenden Artikels genannten Angaben in dem gesonderten Bericht veröffentlicht.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission erlässt gemäß Artikel <verweis norm="Art. 23">23</verweis> einen delegierten Rechtsakt zur Ergänzung der Absätze 1 und 2 des vorliegenden Artikels, in dem der Inhalt und die Darstellung der gemäß den genannten Absätzen zu machenden Angaben, einschließlich der Methode näher erläutert wird, die anzuwenden ist, um diesen Absätzen zu entsprechen, und trägt dabei den Besonderheiten sowohl der Finanzunternehmen als auch der Nicht-Finanzunternehmen und den technischen Bewertungskriterien Rechnung, die gemäß der vorliegenden Verordnung erlassen wurden.</satz>
+          <satz zahl="2">Die Kommission erlässt diesen delegierten Rechtsakt bis zum 1. Juni 2021.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Umweltziele</titel>
+      <text>Für die Zwecke der vorliegenden Verordnung gilt Folgendes als Umweltziel:
+        <litera buchstabe="a)">Klimaschutz;</litera>
+        <litera buchstabe="b)">Anpassung an den Klimawandel;</litera>
+        <litera buchstabe="c)">die nachhaltige Nutzung und Schutz von Wasser- und Meeresressourcen;</litera>
+        <litera buchstabe="d)">der Übergang zu einer Kreislaufwirtschaft;</litera>
+        <litera buchstabe="e)">Vermeidung und Verminderung der Umweltverschmutzung;</litera>
+        <litera buchstabe="f)">der Schutz und Wiederherstellung der Biodiversität und der Ökosysteme.</litera>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Wesentlicher Beitrag zum Klimaschutz</titel>
+      <text>
+        <absatz zahl="(1)">Eine Wirtschaftstätigkeit wird als ein wesentlicher Beitrag zum Klimaschutz eingestuft, wenn sie wesentlich dazu beiträgt, die Treibhausgaskonzentrationen in der Atmosphäre auf einem Niveau zu stabilisieren, das eine gefährliche anthropogene Störung des Klimasystems verhindert, indem im Einklang mit dem langfristigen Temperaturziel des Übereinkommens von Paris Treibhausgasemissionen vermieden oder verringert werden oder die Speicherung von Treibhausgasen verstärkt wird, einschließlich durch Prozess- oder Produktinnovationen, durch:
+          <litera buchstabe="a)">Erzeugung, Übertragung, Speicherung, Verteilung oder Nutzung erneuerbarer Energien gemäß der Richtlinie (EU) 2018/2001, unter anderem durch den Einsatz innovativer Technologien mit Potenzial für erhebliche zukünftige Einsparungen oder durch eine notwendige Netzverstärkung oder -erweiterung;</litera>
+          <litera buchstabe="b)">Steigerung der Energieeffizienz; hiervon ausgenommen sind die in Artikel <verweis norm="Art. 19">19</verweis> Absatz 3 genannten Tätigkeiten zur Stromerzeugung;</litera>
+          <litera buchstabe="c)">Ausbau sauberer oder klimaneutraler Mobilität;</litera>
+          <litera buchstabe="d)">Umstellung auf die Nutzung erneuerbarer Materialien nachhaltiger Herkunft;</litera>
+          <litera buchstabe="e)">verstärkte Nutzung umweltverträglicher Technologien der CO2-Abscheidung und -Nutzung (CCU) bzw. der CO2-Abscheidung und -Speicherung (CCS), die Nettoemissionsminderungen bei Treibhausgasen bewirken;</litera>
+          <litera buchstabe="f)">Stärkung von CO2-Senken auf dem Land, unter anderem durch Verhinderung von Entwaldung und Waldschädigung, durch Wiederherstellung von Wäldern, durch nachhaltige Bewirtschaftung und Wiederherstellung von Ackerflächen, Grünflächen und Feuchtgebieten, durch Aufforstung und durch regenerative Landwirtschaft;</litera>
+          <litera buchstabe="g)">Einrichtung der Energieinfrastruktur, die für die Ermöglichung der Dekarbonisierung der Energiesysteme erforderlich ist;</litera>
+          <litera buchstabe="h)">Erzeugung sauberer und effizienter Kraftstoffe aus erneuerbaren oder CO2-neutralen Quellen; oder</litera>
+          <litera buchstabe="i)">Ermöglichung jeder der in den Buchstaben a bis h dieses Absatzes genannten Tätigkeiten gemäß Artikel <verweis norm="Art. 16">16</verweis>.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Für die Zwecke von Absatz 1 leistet eine Wirtschaftstätigkeit, für die es keine technologisch und wirtschaftlich durchführbare CO2-arme Alternative gibt, einen wesentlichen Beitrag zum Klimaschutz, wenn sie den Übergang zu einer klimaneutralen Wirtschaft unterstützt, im Einklang mit dem Weg hin zur Begrenzung des Temperaturanstiegs auf 1,5 °C gegenüber dem vorindustriellen Niveau, auch durch die schrittweise Einstellung von Treibhausgasemissionen, insbesondere aus festen fossilen Brennstoffen, und wenn diese Wirtschaftstätigkeit
+            <litera buchstabe="a)">Treibhausgasemissionswerte aufweist, die den besten Leistungen des Sektors oder der Industrie entsprechen,</litera>
+            <litera buchstabe="b)">die Entwicklung und Einführung CO2-armer Alternativen nicht behindert, und</litera>
+            <litera buchstabe="c)">in Anbetracht der wirtschaftlichen Lebensdauer von CO2-intensiven Vermögenswerten nicht zu Lock-in-Effekten bei diesen Vermögenswerten führt.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Für den Zweck dieses Absatzes und die Festlegung technischer Bewertungskriterien gemäß Artikel <verweis norm="Art. 19">19</verweis> bewertet die Kommission den potenziellen Beitrag und die Durchführbarkeit aller relevanten bestehenden Technologien.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission erlässt gemäß Artikel <verweis norm="Art. 23">23</verweis> einen delegierten Rechtsakt, um
+          <litera buchstabe="a)">zur Ergänzung der Absätze 1 und 2 des vorliegenden Artikels technische Bewertungskriterien festzulegen, anhand deren bestimmt wird unter welchen Bedingungen davon auszugehen ist, dass eine bestimmte Wirtschaftstätigkeit einen wesentlichen Beitrag zum Klimaschutz leistet; und</litera>
+          <litera buchstabe="b)">zur Ergänzung von Artikel <verweis norm="Art. 17">17</verweis> technische Bewertungskriterien für jedes relevante Umweltziel festzulegen, anhand deren bestimmt wird ob eine Wirtschaftstätigkeit, für die gemäß Buchstabe a des vorliegenden Absatzes technische Bewertungskriterien festgelegt werden, eines oder mehrere dieser Ziele erheblich beeinträchtigt.</litera>
+        </absatz>
+        <absatz zahl="(4)">Vor dem Erlass des delegierten Rechtsakts nach Absatz 3 des vorliegenden Artikels konsultiert die Kommission die in Artikel <verweis norm="Art. 20">20</verweis> genannte Plattform zu den in Absatz 3 dieses Artikels genannten technischen Bewertungskriterien.</absatz>
+        <absatz zahl="(5)">Die Kommission legt die in Absatz 3 des vorliegenden Artikels genannten technischen Bewertungskriterien in einem einzigen delegierten Rechtsakt fest und trägt dabei den Anforderungen des Artikels <verweis norm="Art. 19">19</verweis> Rechnung.</absatz>
+        <absatz zahl="(6)">Die Kommission erlässt den in Absatz 3 genannten delegierten Rechtsakt bis zum 31. Dezember 2020, um seine Anwendung ab dem 1. Januar 2022 zu gewährleisten.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Wesentlicher Beitrag zur Anpassung an den Klimawandel</titel>
+      <text>
+        <absatz zahl="(1)">Eine Wirtschaftstätigkeit wird dann als einen wesentlichen Beitrag zur Anpassung an den Klimawandel leistend eingestuft, wenn sie
+          <litera buchstabe="a)">Anpassungslösungen umfasst, die entweder das Risiko der nachteiligen Auswirkungen des gegenwärtigen und des erwarteten künftigen Klimas auf die Wirtschaftstätigkeit selbst erheblich verringern oder diese nachteiligen Auswirkungen erheblich verringern, ohne das Risiko nachteiliger Auswirkungen auf Menschen, Natur oder Vermögenswerte zu erhöhen; oder</litera>
+          <litera buchstabe="b)">Anpassungslösungen bietet, die zusätzlich zur Erfüllung der Anforderungen des Artikels <verweis norm="Art. 16">16</verweis> wesentlich dazu beitragen, das Risiko der nachteiligen Auswirkungen des gegenwärtigen und des erwarteten künftigen Klimas auf Menschen, Natur oder Vermögenswerte zu vermeiden oder zu verringern, ohne das Risiko nachteiliger Auswirkungen auf Menschen, Natur oder Vermögenswerte zu erhöhen.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die in Absatz 1 Buchstabe a genannten Anpassungslösungen werden bewertet und unter Heranziehung der besten verfügbaren Klimaprognosen nach Prioritäten gereiht; sie müssen mindestens Folgendes vermeiden oder verringern:
+          <litera buchstabe="a)">die standort- und kontextspezifischen nachteiligen Auswirkungen des Klimawandels auf die Wirtschaftstätigkeit; oder</litera>
+          <litera buchstabe="b)">die etwaigen nachteiligen Auswirkungen des Klimawandels auf die Umwelt, in der die Wirtschaftstätigkeit stattfindet.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission erlässt einen delegierten Rechtsakt gemäß Artikel <verweis norm="Art. 23">23</verweis>, um
+          <litera buchstabe="a)">in Ergänzung der Absätze 1 und 2 des vorliegenden Artikels technische Bewertungskriterien festzulegen, anhand deren bestimmt wird, unter welchen Bedingungen davon auszugehen ist, dass eine bestimmte Wirtschaftstätigkeit einen wesentlichen Beitrag zur Anpassung an den Klimawandel leistet; und</litera>
+          <litera buchstabe="b)">in Ergänzung des Artikels <verweis norm="Art. 17">17</verweis> technische Bewertungskriterien für jedes relevante Umweltziel festzulegen, anhand deren bestimmt wird, ob eine Wirtschaftstätigkeit, für die gemäß Buchstabe a des vorliegenden Absatzes technische Bewertungskriterien festgelegt worden sind, eines oder mehrere dieser Ziele erheblich beeinträchtigt.</litera>
+        </absatz>
+        <absatz zahl="(4)">Vor dem Erlass des delegierten Rechtsakts nach Absatz 3 des vorliegenden Artikels konsultiert die Kommission die in Artikel <verweis norm="Art. 20">20</verweis> genannte Plattform zu den in Absatz 3 dieses Artikels genannten technischen Bewertungskriterien.</absatz>
+        <absatz zahl="(5)">Die Kommission legt die in Absatz 3 des vorliegenden Artikels genannten technischen Bewertungskriterien in einem einzigen delegierten Rechtsakt fest und trägt dabei den Anforderungen des Artikels <verweis norm="Art. 19">19</verweis> Rechnung.</absatz>
+        <absatz zahl="(6)">Die Kommission erlässt den in Absatz 3 genannten delegierten Rechtsakt bis zum 31. Dezember 2020, um seine Anwendung ab dem 1. Januar 2022 zu gewährleisten.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Wesentlicher Beitrag zur nachhaltigen Nutzung und zum Schutz von Wasser- und Meeresressourcen</titel>
+      <text>
+        <absatz zahl="(1)">Eine Wirtschaftstätigkeit leistet einen wesentlichen Beitrag zur nachhaltigen Nutzung und zum Schutz von Wasser- und Meeresressourcen, wenn sie entweder wesentlich zur Erreichung des guten Zustands von Gewässern, einschließlich Oberflächenwasser und Grundwasserkörper, oder zur Vermeidung der Verschlechterung von Gewässern, wenn sie sich bereits in gutem Zustand befinden, oder zur Erreichung des guten Umweltzustands von Meeresgewässern oder zur Vermeidung einer Verschlechterung von Meeresgewässern, die sie sich bereits in gutem Umweltzustand befinden, beiträgt durch:
+          <litera buchstabe="a)">Schutz der Umwelt vor den nachteiligen Auswirkungen der Einleitung von städtischem und industriellem Abwasser, unter anderem vor zunehmend besorgniserregenden Kontaminanten wie Arzneimittel und Mikroplastik, indem beispielsweise die sachgerechte Sammlung, Behandlung und Entsorgung kommunaler und industrieller Abwässer sichergestellt wird;</litera>
+          <litera buchstabe="b)">Schutz der menschlichen Gesundheit vor den nachteiligen Auswirkungen einer Verunreinigung von Wasser für den menschlichen Verbrauch, indem sichergestellt wird, dass es frei von Mikroorganismen, Parasiten und Stoffen ist, die eine potenzielle Gefährdung der menschlichen Gesundheit darstellen, und indem der Zugang der Bevölkerung zu sauberem Trinkwasser Wasser für den menschlichen Verbrauch für alle, insbesondere für benachteiligte Gruppen und Randgruppen, verbessert oder aufrechterhalten wird;</litera>
+          <litera buchstabe="c)">Verbesserung der Wasserbewirtschaftung und der Wassereffizienz, auch durch den Schutz und die Verbesserung des Zustands aquatischer Ökosysteme, durch Förderung der nachhaltigen Nutzung von Wasser mithilfe eines langfristigen Schutzes von verfügbaren Wasserressourcen unter anderem durch Nutzung von Maßnahmen wie der Wiederverwendung von Wasser durch die Sicherstellung der schrittweisen Verringerung von Schadstoffemissionen in Oberflächengewässer und Grundwässer, dabei einen Beitrag zur Verringerung der Auswirkungen von Überschwemmungen und Dürren leistend, oder jede andere Tätigkeit, die den Zustand von Gewässern in qualitativer und quantitativer Hinsicht schützt oder verbessert;</litera>
+          <litera buchstabe="d)">Gewährleistung der nachhaltigen Nutzung der Dienstleistungen von marinen Ökosystemen oder Leistung von Beiträgen zum guten Umweltzustand von Meeresgewässern, unter anderem durch Schutz, Erhaltung oder Wiederherstellung der Meeresumwelt und durch Vermeidung oder Verringerung von Einträgen in die Meeresumwelt; oder</litera>
+          <litera buchstabe="e)">Ermöglichung jeder der in Buchstaben a bis d dieses Absatzes aufgeführten Tätigkeiten gemäß Artikel <verweis norm="Art. 16">16</verweis>.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission erlässt gemäß Artikel <verweis norm="Art. 23">23</verweis> einen delegierten Rechtsakt, um
+          <litera buchstabe="a)">in Ergänzung des Absatzes 1 des vorliegenden Artikels technische Bewertungskriterien festzulegen, anhand deren bestimmt wird, unter welchen Bedingungen davon auszugehen ist, dass eine bestimmte Wirtschaftstätigkeit einen wesentlichen Beitrag zur nachhaltigen Nutzung und zum Schutz von Wasser- und Meeresressourcen leistet; und</litera>
+          <litera buchstabe="b)">in Ergänzung des Artikels <verweis norm="Art. 17">17</verweis> technische Bewertungskriterien für jedes relevante Umweltziel festzulegen, anhand deren bestimmt wird, ob eine Wirtschaftstätigkeit, für die gemäß Buchstabe a des vorliegenden Absatzes technische Bewertungskriterien festgelegt werden, eines oder mehrere dieser Ziele erheblich beeinträchtigt.</litera>
+        </absatz>
+        <absatz zahl="(3)">Vor dem Erlass des delegierten Rechtsakts nach Absatz 2 des vorliegenden Artikels konsultiert die Kommission die in Artikel <verweis norm="Art. 20">20</verweis> genannte Plattform in Bezug auf die in Absatz 2 dieses Artikels genannten technischen Bewertungskriterien.</absatz>
+        <absatz zahl="(4)">Die Kommission legt die in Absatz 2 des vorliegenden Artikels genannten technischen Bewertungskriterien in einem einzigen delegierten Rechtsakt fest und trägt dabei den Anforderungen des Artikels <verweis norm="Art. 19">19</verweis> Rechnung.</absatz>
+        <absatz zahl="(5)">Die Kommission erlässt den in Absatz 2 genannten delegierten Rechtsakt bis zum 31. Dezember 2021, um seine Anwendung ab dem 1. Januar 2023 zu gewährleisten.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Wesentlicher Beitrag zum Übergang zur Kreislaufwirtschaft</titel>
+      <text>
+        <absatz zahl="(1)">Eine Wirtschaftstätigkeit leistet einen wesentlichen Beitrag zum Übergang zu einer Kreislaufwirtschaft einschließlich Abfallvermeidung, Wiederverwendung und Recycling, wenn sie:
+          <litera buchstabe="a)">die natürlicher Ressourcen, einschließlich beschaffter biobasierter und anderer Rohstoffe nachhaltiger Herkunft, in der Produktion, effizienter nutzt, unter anderem durch
+            <litera buchstabe="i)">einen reduzierten Einsatz von Primärrohstoffen oder eine Steigerung der Verwendung von Nebenprodukten und Sekundärrohstoffen; oder</litera>
+            <litera buchstabe="ii)">Ressourcen- und Energieeffizienzmaßnahmen;</litera>
+          </litera>
+          <litera buchstabe="b)">die Haltbarkeit, Reparaturfähigkeit, Nachrüstbarkeit oder Wiederverwendbarkeit von Produkten, insbesondere bei den Entwicklungs- und Fertigungstätigkeiten, verbessert;</litera>
+          <litera buchstabe="c)">die Recyclingfähigkeit von Produkten, einschließlich der der in diesen Produkten enthaltenen einzelnen Materialien, unter anderem durch die Ersetzung oder eingeschränkte Verwendung von nicht wiederverwendbaren Produkten und Materialien, insbesondere bei den Entwicklungs- und Fertigungstätigkeiten, verbessert;</litera>
+          <litera buchstabe="d)">den an gefährlichen Stoffen wesentlich verringert und besonders besorgniserregender Stoffe in Materialien und Produkten während ihres gesamten Lebenszyklus gemäß den im Unionsrecht festgelegten Zielen ersetzt, unter anderem durch Ersetzung dieser Stoffe durch sicherere Alternativen und durch Gewährleistung der Rückverfolgbarkeit;</litera>
+          <litera buchstabe="e)">die Nutzung von Produkten, unter anderem durch Wiederverwendung, Design für Langlebigkeit, Umfunktionierung, Demontage, Wiederaufarbeitung, Modernisierung und Reparatur sowie gemeinsame Nutzung von Produkten, verlängert;</litera>
+          <litera buchstabe="f)">Sekundärrohstoffe verstärkt nutzt und ihre Qualität steigert, unter anderem durch eine hochwertiges Recycling von Abfällen;</litera>
+          <litera buchstabe="g)">die Abfallerzeugung, einschließlich der Erzeugung von Abfall bei der Gewinnung von Mineralien sowie bei Bau und Abriss von Gebäuden, vermieden oder verringert;</litera>
+          <litera buchstabe="h)">die Wiederverwendung und das Recycling von Abfällen verstärkt vorbereitet;</litera>
+          <litera buchstabe="i)">die Infrastruktur für die Abfallbewirtschaftung, die für die Vermeidung, die Vorbereitung für die Wiederverwendung und das Recycling erforderlich ist, stärker ausbaut, wobei gleichzeitig gewährleistet wird, dass die wiedergewonnenen Materialien als hochwertige Sekundärrohstoffe für die Produktion unter Vermeidung eines Downcycling recycelt werden;</litera>
+          <litera buchstabe="j)">die Abfallverbrennung möglichst verringert und die Abfallbeseitigung, einschließlich der Deponierung, vermeidet, gemäß den Grundsätzen der Abfallhierarchie;</litera>
+          <litera buchstabe="k)">Abfall vermeidet oder verringert, oder</litera>
+          <litera buchstabe="l)">jede der in den Buchstaben a bis k dieses Absatzes genannten Tätigkeiten gemäß Artikel <verweis norm="Art. 16">16</verweis> fördert.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission erlässt gemäß Artikel <verweis norm="Art. 23">23</verweis> einen delegierten Rechtsakt, um
+          <litera buchstabe="a)">in Ergänzung des Absatzes 1 dieses Artikels technische Bewertungskriterien festzulegen, anhand deren festgestellt wird, unter welchen Bedingungen davon auszugehen ist, dass eine bestimmte Wirtschaftstätigkeit einen wesentlichen Beitrag zum Übergang zu einer kreislauforientierten Wirtschaft leistet; und</litera>
+          <litera buchstabe="b)">in Ergänzung des Artikels <verweis norm="Art. 17">17</verweis> technische Bewertungskriterien für jedes relevante Umweltziel festzulegen, anhand deren festgestellt wird, ob davon auszugehen ist, dass eine Wirtschaftstätigkeit, für die gemäß Buchstabe a des vorliegenden Absatzes technische Bewertungskriterien festgelegt werden, eines oder mehrere dieser Ziele erheblich beeinträchtigt.</litera>
+        </absatz>
+        <absatz zahl="(3)">Vor dem Erlass des delegierten Rechtsakts nach Absatz 2 des vorliegenden Artikels konsultiert die Kommission die in Artikel <verweis norm="Art. 20">20</verweis> genannte Plattform zu den in Absatz 2 des vorliegenden Artikels genannten technischen Bewertungskriterien</absatz>
+        <absatz zahl="(4)">Die Kommission legt die in Absatz 2 des vorliegenden Artikels genannten technischen Bewertungskriterien in einem einzigen delegierten Rechtsakt fest und trägt dabei den Anforderungen des Artikels <verweis norm="Art. 19">19</verweis> Rechnung.</absatz>
+        <absatz zahl="(5)">Die Kommission erlässt den in Absatz 2 genannten delegierten Rechtsakt bis zum 31. Dezember 2021, um seine Anwendung ab dem 1. Januar 2023 zu gewährleisten.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Wesentlicher Beitrag zur Vermeidung und Verminderung der Umweltverschmutzung</titel>
+      <text>
+        <absatz zahl="(1)">Eine Wirtschaftstätigkeit leistet einen wesentlichen Beitrag zur Vermeidung und Verminderung der Umweltverschmutzung, wenn sie wesentlich zum Schutz vor Umweltverschmutzung beiträgt durch:
+          <litera buchstabe="a)">Vermeidung oder, sofern nicht durchführbar, Verringerung von Emissionen, mit Ausnahme von Treibhausgasen, in Luft, Wasser oder Boden;</litera>
+          <litera buchstabe="b)">Verbesserung der Luft-, Wasser- oder Bodenqualität in den Gebieten, in denen die Wirtschaftstätigkeit stattfindet, bei gleichzeitiger Minimierung aller nachteiligen Auswirkungen auf die menschliche Gesundheit und die Umwelt oder Risiken solcher Auswirkungen;</litera>
+          <litera buchstabe="c)">Vermeidung oder Minimierung nachteiliger Auswirkungen auf die menschliche Gesundheit und die Umwelt bei der Herstellung, Verwendung oder Beseitigung von Chemikalien;</litera>
+          <litera buchstabe="d)">Beseitigung von Abfällen und sonstigen Schadstoffen; oder</litera>
+          <litera buchstabe="e)">Ermöglichung jeder der in Buchstaben a bis d des vorliegenden Absatzes genannten Tätigkeiten gemäß Artikel <verweis norm="Art. 16">16</verweis>.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission erlässt gemäß Artikel <verweis norm="Art. 23">23</verweis> einen delegierten Rechtsakt, um
+          <litera buchstabe="a)">zur Ergänzung des Absatzes 1 des vorliegenden Artikels technische Bewertungskriterien festzulegen, anhand deren bestimmt wird, unter welchen Bedingungen davon auszugehen ist, dass eine bestimmte Wirtschaftstätigkeit einen wesentlichen Beitrag zur Vermeidung und Verminderung der Umweltverschmutzung leistet; und</litera>
+          <litera buchstabe="b)">zur Ergänzung von Artikel <verweis norm="Art. 17">17</verweis> technische Bewertungskriterien für jedes relevante Umweltziel festzulegen, anhand deren bestimmt wird, ob eine Wirtschaftstätigkeit, für die gemäß Buchstabe a des vorliegenden Absatzes technische Bewertungskriterien festgelegt werden, eines oder mehrere dieser Ziele erheblich beeinträchtigt.</litera>
+        </absatz>
+        <absatz zahl="(3)">Vor dem Erlass des delegierten Rechtsakts nach Absatz 2 des vorliegenden Artikels konsultiert die Kommission die in Artikel <verweis norm="Art. 20">20</verweis> genannte Plattform zu den in Absatz 2 dieses Artikels genannten technischen Bewertungskriterien</absatz>
+        <absatz zahl="(4)">Die Kommission legt die in Absatz 2 des vorliegenden Artikels genannten technischen Bewertungskriterien in einem einzigen delegierten Rechtsakt fest und trägt dabei den Anforderungen des Artikels <verweis norm="Art. 19">19</verweis> Rechnung.</absatz>
+        <absatz zahl="(5)">Die Kommission erlässt den in Absatz 2 delegierten Rechtsakt bis zum 31. Dezember 2021, um seine Anwendung ab dem 1. Januar 2023 zu gewährleisten.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Wesentlicher Beitrag zum Schutz und zur Wiederherstellung der Biodiversität und der Ökosysteme</titel>
+      <text>
+        <absatz zahl="(1)">Eine Wirtschaftstätigkeit leistet einen wesentlichen Beitrag zum Schutz und zur Wiederherstellung der Biodiversität und der Ökosysteme, wenn sie wesentlich zum Schutz, zur Erhaltung oder zur Wiederherstellung der Biodiversität oder zur Erreichung des guten Zustands von Ökosystemen oder zum Schutz von Ökosystemen, die sich bereits in gutem Zustand befinden, beiträgt durch:
+          <litera buchstabe="a)">Erhaltung der Natur und der Biodiversität, einschließlich der Erreichung eines günstigen Erhaltungszustands von natürlichen und naturnahen Lebensräumen und Arten oder der Vermeidung einer Verschlechterung, wenn sie sich bereits in einem günstigen Erhaltungszustand befinden, des Schutzes und der Wiederherstellung von terrestrischen, marinen und anderen aquatischen Ökosystemen, um ihren Zustand und ihre Fähigkeit zur Erbringung von Ökosystemdienstleistungen zu verbessern;</litera>
+          <litera buchstabe="b)">nachhaltige Landnutzung und -bewirtschaftung, einschließlich eines angemessenen Schutzes der Biodiversität in Böden, Neutralität gegenüber der Landdegradation Bodendegradierung und Sanierung schadstoffbelasteter Standorte;</litera>
+          <litera buchstabe="c)">nachhaltige landwirtschaftliche Verfahren, einschließlich solcher, die dazu beitragen, Biodiversität zu fördern oder Bodendegradierung und die Degradierung anderer Ökosysteme, Entwaldung oder Verlust von Lebensraum aufzuhalten oder zu verhindern;</litera>
+          <litera buchstabe="d)">nachhaltige Waldbewirtschaftung, einschließlich Handhabung und Nutzung von Wäldern und Waldflächen, die dazu beitragen, die Biodiversität zu fördern oder die Degradation von Ökosystemen, Entwaldung und Verlust von Lebensraum aufzuhalten oder zu verhindern; oder</litera>
+          <litera buchstabe="e)">Ermöglichung jeder der unter Buchstaben a bis d dieses Absatzes genannten Tätigkeiten gemäß Artikel <verweis norm="Art. 16">16</verweis>.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission erlässt gemäß Artikel <verweis norm="Art. 23">23</verweis> einen delegierten Rechtsakt, um
+          <litera buchstabe="a)">in Ergänzung des Absatzes 1 des vorliegenden Artikels technische Bewertungskriterien festzulegen, anhand deren bestimmt wird, unter welchen Bedingungen davon auszugehen ist, dass eine bestimmte Wirtschaftstätigkeit einen wesentlichen Beitrag zum Schutz und zur Wiederherstellung der Biodiversität und der Ökosysteme leistet; und</litera>
+          <litera buchstabe="b)">in Ergänzung von Artikel <verweis norm="Art. 17">17</verweis> technische Bewertungskriterien für jedes relevante Umweltziel festzulegen, anhand deren bestimmt wird, ob eine Wirtschaftstätigkeit, für die gemäß Buchstabe a des vorliegenden Absatzes technische Bewertungskriterien festgelegt werden, eines oder mehrere dieser Ziele erheblich beeinträchtigt.</litera>
+        </absatz>
+        <absatz zahl="(3)">Vor dem Erlass des delegierten Rechtsakts nach Absatz 2 des vorliegenden Artikels konsultiert die Kommission die in Artikel <verweis norm="Art. 20">20</verweis> genannte Plattform zu den in Artikel <verweis norm="Art. 20">20</verweis> genannten technischen Bewertungskriterien.</absatz>
+        <absatz zahl="(4)">Die Kommission legt die in Absatz 2 des vorliegenden Artikels genannten technischen Bewertungskriterien in einem einzigen delegierten Rechtsakt fest und trägt dabei den Anforderungen des Artikels <verweis norm="Art. 19">19</verweis> Rechnung.</absatz>
+        <absatz zahl="(5)">Die Kommission erlässt den in Absatz 2 genannten delegierten Rechtsakt bis zum 31. Dezember 2021, um seine Anwendung ab dem 1. Januar 2023 zu gewährleisten.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Ermöglichende Tätigkeiten</titel>
+      <text>Eine Wirtschaftstätigkeit leistet einen wesentlichen Beitrag zu einem oder mehreren der in Artikel <verweis norm="Art. 9">9</verweis> genannten Umweltziele, indem sie es unmittelbar anderen Tätigkeiten ermöglicht, einen wesentlichen Beitrag zu einem oder mehreren dieser Ziele leisten, und wenn diese Wirtschaftstätigkeit
+        <litera buchstabe="a)">in Anbetracht der wirtschaftlichen Lebensdauer von Vermögenswerten, die den langfristigen Umweltzielen abträglich sind, nicht zu Lock-in-Effekten bei diesen Vermögenswerten führt; und</litera>
+        <litera buchstabe="b)">auf der Grundlage von Lebenszyklusüberlegungen wesentliche positive Auswirkungen auf die Umwelt hat.</litera>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Erhebliche Beeinträchtigung der Umweltziele</titel>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke des Artikels <verweis norm="Art. 3">3</verweis> Buchstabe b gilt eine Wirtschaftstätigkeit — unter Berücksichtigung des Lebenszyklus der durch eine Wirtschaftstätigkeit bereitgestellten Produkte und Dienstleistungen, darunter auch von Erkenntnissen aus vorhandenen Lebenszyklusanalysen, — als erheblich beeinträchtigend für
+          <litera buchstabe="a)">den Klimaschutz, wenn diese Tätigkeit zu erheblichen Treibhausgasemissionen führt;</litera>
+          <litera buchstabe="b)">die Anpassung an den Klimawandel, wenn diese Tätigkeit die nachteiligen Auswirkungen des derzeitigen und des erwarteten zukünftigen Klimas auf die Tätigkeit selbst oder auf Menschen, die Natur oder Vermögenswerte verstärkt;</litera>
+          <litera buchstabe="c)">die nachhaltige Nutzung und den Schutz der Wasser- und Meeresressourcen, wenn diese Tätigkeit
+            <litera buchstabe="i)">den guten Zustand oder das gute ökologische Potenzial von Gewässern, einschließlich Oberflächengewässern und Grundwässern; oder</litera>
+            <litera buchstabe="ii)">den guten Umweltzustand von Meeresgewässern schädigt;</litera>
+          </litera>
+          <litera buchstabe="d)">die Kreislaufwirtschaft, einschließlich Abfallvermeidung und Recycling, wenn
+            <litera buchstabe="i)">diese Tätigkeit zu einer erheblichen Ineffizienz bei der Materialnutzung oder der unmittelbaren oder mittelbaren Nutzung natürlicher Ressourcen wie nicht erneuerbaren Energiequellen, Rohstoffen, Wasser und Boden in einer oder mehreren Phasen des Lebenszyklus von Produkten führt, unter anderem bei Haltbarkeit, Reparaturfähigkeit, Nachrüstbarkeit, Wiederverwendbarkeit oder Recyclingfähigkeit der Produkte;</litera>
+            <litera buchstabe="ii)">diese Tätigkeit zu einer deutlichen Zunahme bei der Erzeugung, Verbrennung oder Beseitigung von Abfällen — mit Ausnahme der Verbrennung von nicht recycelbaren gefährlichen Abfällen — führt, oder</litera>
+            <litera buchstabe="iii)">die langfristige Abfallbeseitigung eine erhebliche und langfristige Beeinträchtigung der Umwelt verursachen kann;</litera>
+          </litera>
+          <litera buchstabe="e)">die Vermeidung und Verminderung der Umweltverschmutzung, wenn diese Tätigkeit — im Vergleich zur Lage vor Beginn der Tätigkeit — zu einem erheblichen Anstieg der Schadstoffemissionen in Luft, Wasser oder Boden führt; oder</litera>
+          <litera buchstabe="f)">den Schutz und die Wiederherstellung der Biodiversität und der Ökosysteme, wenn diese Tätigkeit
+            <litera buchstabe="i)">den guten Zustand und die Widerstandsfähigkeit von Ökosystemen erheblich schädigt, oder</litera>
+            <litera buchstabe="ii)">den Erhaltungszustand der Lebensräume und Arten, einschließlich derjenigen von Unionsinteresse, schädigt.</litera>
+          </litera>
+        </absatz>
+        <absatz zahl="(2)">Bei der Bewertung einer Wirtschaftstätigkeit anhand der Kriterien des Absatzes 1 ist sowohl den Umweltauswirkungen der Tätigkeit selbst als auch den Umweltauswirkungen der durch diese Tätigkeit bereitgestellten Produkte und Dienstleistungen während ihres gesamten Lebenszyklus zu berücksichtigen, insbesondere durch Beachtung der Herstellung, der Verwendung und des Endes der Lebensdauer dieser Produkte und Dienstleistungen.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Mindestschutz</titel>
+      <text>
+        <absatz zahl="(1)">Bei dem in Artikel <verweis norm="Art. 3">3</verweis> Buchstabe c genannten Mindestschutz handelt es sich um Verfahren, die von einem eine Wirtschaftstätigkeit ausübenden Unternehmen durchgeführt werden, um sicherzustellen, dass die OECD-Leitsätze für multinationale Unternehmen und die Leitprinzipien der Vereinten Nationen für Wirtschaft und Menschenrechte, einschließlich der Grundprinzipien und Rechte aus den acht Kernübereinkommen, die in der Erklärung der Internationalen Arbeitsorganisation über grundlegende Prinzipien und Rechte bei der Arbeit festgelegt sind, und aus der Internationalen Charta der Menschenrechte, befolgt werden.</absatz>
+        <absatz zahl="(2)">Bei der Umsetzung der Verfahren gemäß Absatz 1 des vorliegenden Artikels halten sich die Unternehmen an den Grundsatz „Vermeidung erheblicher Beeinträchtigungen“ nach Artikel <verweis norm="Art. 2">2</verweis> Nummer 17 der Verordnung (EU) 2019/2088.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Anforderungen an technische Bewertungskriterien</titel>
+      <text>
+        <absatz zahl="(1)">Die gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 3, Artikel <verweis norm="Art. 11">11</verweis> Absatz 3, Artikel <verweis norm="Art. 12">12</verweis> Absatz 2, Artikel <verweis norm="Art. 13">13</verweis> Absatz 2, Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 und Artikel <verweis norm="Art. 15">15</verweis> Absatz 2 festgelegten technischen Bewertungskriterien müssen
+          <litera buchstabe="a)">die wichtigsten potenziellen Beiträge zu dem jeweiligen Umweltziel unter Wahrung des Grundsatzes der Technologieneutralität nennen und dabei sowohl die kurzfristigen als auch die langfristigen Auswirkungen einer bestimmten Wirtschaftstätigkeit berücksichtigen;</litera>
+          <litera buchstabe="b)">die Mindestanforderungen angeben, die erfüllt sein müssen, um eine erhebliche Beeinträchtigung auch nur eines einschlägigen Umweltziele zu vermeiden, und dabei sowohl die kurzfristigen als auch die langfristigen Auswirkungen einer bestimmten Wirtschaftstätigkeit berücksichtigen;</litera>
+          <litera buchstabe="c)">quantitativer Art sein und Schwellenwerte enthalten, soweit das möglich ist, und andernfalls qualitativer Art sein;</litera>
+          <litera buchstabe="d)">gegebenenfalls auf Kennzeichnungs- und Zertifizierungssystemen der Union, auf Unionsmethoden für die Bewertung des ökologischen Fußabdrucks und auf statistischen Klassifizierungssystemen der Union aufbauen und dabei einschlägige bestehende Unionsvorschriften berücksichtigen;</litera>
+          <litera buchstabe="e)">Nachhaltigkeitsindikatoren nach Artikel <verweis norm="Art. 4">4</verweis> Absatz 6 der Verordnung (EU) 2019/2088, verwenden, soweit das durchführbar ist;</litera>
+          <litera buchstabe="f)">sich auf schlüssige wissenschaftliche Erkenntnisse und auf das in Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 191">191</verweis> AEUV verankerte Vorsorgeprinzip stützen;</litera>
+          <litera buchstabe="g)">dem Lebenszyklus sowie den Erkenntnissen aus vorhandenen Lebenszyklusanalysen Rechnung tragen, indem sowohl die Umweltauswirkung der Wirtschaftstätigkeit selbst als auch die Umwelteinwirkungen der durch sie bereitgestellten Produkte und Dienstleistungen berücksichtigt werden, insbesondere durch Beachtung der Herstellung, der Verwendung und des Endes der Lebensdauer dieser Produkte und Dienstleistungen;</litera>
+          <litera buchstabe="h)">Art und Umfang der Wirtschaftstätigkeit berücksichtigen, darunter auch die Frage,
+            <litera buchstabe="i)">ob es sich um eine ermöglichende Tätigkeit t nach Artikel <verweis norm="Art. 16">16</verweis> handelt;</litera>
+            <litera buchstabe="ii)">ob es sich um eine Übergangstätigkeit nach Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 handelt;</litera>
+          </litera>
+          <litera buchstabe="i)">die potenziellen Auswirkungen des Übergangs zu einer nachhaltigeren Wirtschaft auf den Markt berücksichtigen, einschließlich des Risikos, dass bestimmte Vermögenswerte infolge des Übergangs wertlos werden, sowie des Risikos, widersprüchliche Anreize für nachhaltige Investitionen zu schaffen;</litera>
+          <litera buchstabe="j)">alle relevanten Wirtschaftstätigkeiten innerhalb eines bestimmten Sektors abdecken und sicherstellen, dass diese Tätigkeiten gleich behandelt werden, wenn sie in gleichem Maße zur Erreichung der Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> der vorliegenden Verordnung beitragen, um eine Wettbewerbsverzerrung auf dem Markt zu vermeiden; und</litera>
+          <litera buchstabe="k)">
+            <satz zahl="1">einfach anzuwenden sein und so festgelegt werden, dass die Überprüfung ihrer Einhaltung erleichtert wird.</satz>
+            <satz zahl="2">Ferner ist in den technischen Bewertungskriterien klar und deutlich anzugeben, ob die Wirtschaftstätigkeit einer der unter Buchstabe h genannten Kategorien angehört.</satz>
+          </litera>
+        </absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannten technischen Bewertungskriterien umfassen auch Kriterien für Tätigkeiten im Zusammenhang mit dem Übergang zu sauberer Energie, der mit dem Weg hin zur Begrenzung des Temperaturanstiegs auf 1,5 °C gegenüber dem vorindustriellen Niveau vereinbar ist, insbesondere mit Energieeffizienz und erneuerbaren Energien, soweit diese Tätigkeiten wesentlich zur Erreichung mindestens eines der Umweltziele beitragen.</absatz>
+        <absatz zahl="(3)">Die in Absatz 1 genannten technischen Bewertungskriterien müssen sicherstellen, dass Stromerzeugungstätigkeiten, bei denen feste fossile Brennstoffe verwendet werden, nicht als ökologisch nachhaltige Wirtschaftstätigkeiten gelten.</absatz>
+        <absatz zahl="(4)">Die in Absatz 1 genannten technischen Bewertungskriterien umfassen auch Kriterien für Tätigkeiten im Zusammenhang mit dem Übergang zu sauberer oder klimaneutraler Mobilität, auch durch Verkehrsverlagerung, Effizienzmaßnahmen und alternative Kraftstoffe, soweit diese wesentlich zur Erreichung mindestens eines der Umweltziele beitragen.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die Kommission überprüft die in Absatz 1 genannten technischen Bewertungskriterien regelmäßig und passt die gemäß dieser Verordnung erlassenen delegierten Rechtsakte gegebenenfalls an wissenschaftliche und technische Entwicklungen an.</unterabsatz>
+          <unterabsatz zahl="[2]">In diesem Zusammenhang bewertet die Kommission vor der Änderung oder Ersetzung eines delegierten Rechtsakts die Umsetzung dieser Kriterien unter Berücksichtigung des Ergebnisses ihrer Anwendung durch Finanzmarktteilnehmer und ihre Auswirkungen auf die Kapitalmärkte, einschließlich der Lenkung von Investitionen hin zu ökologisch nachhaltigen Wirtschaftstätigkeiten.</unterabsatz>
+          <unterabsatz zahl="[3]">Um sicherzustellen, dass die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 genannten Wirtschaftstätigkeiten beim Übergang zu einer klimaneutralen Wirtschaft auf einem damit vereinbaren glaubwürdigen Weg bleiben, überprüft die Kommission die technischen Bewertungskriterien für diese Tätigkeiten mindestens alle drei Jahre und ändert gegebenenfalls den in Artikel <verweis norm="Art. 10">10</verweis> Absatz 3 genannten delegierten Rechtsakt entsprechend den wissenschaftlichen und technologischen Entwicklungen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Plattform für ein nachhaltiges Finanzwesen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission richtet eine Plattform für ein nachhaltiges Finanzwesen (im Folgenden „Plattform“) ein.</satz>
+          <satz zahl="2">Diese setzt sich in ausgewogener Weise aus folgenden Gruppen zusammen:
+            <litera buchstabe="a)">Vertreter:
+              <litera buchstabe="i)">der Europäischen Umweltagentur,</litera>
+              <litera buchstabe="ii)">der ESAs,</litera>
+              <litera buchstabe="iii)">der Europäischen Investitionsbank und des Europäischen Investitionsfonds,</litera>
+              <litera buchstabe="iv)">der Agentur der Europäischen Union für Grundrechte;</litera>
+            </litera>
+            <litera buchstabe="b)">Sachverständigen, die einschlägige private Interessenträger vertreten, unter anderem Finanz- und Nichtfinanzmarktteilnehmer und Unternehmen, die einschlägige Wirtschaftszweige repräsentieren, und Personen mit Expertenwissen im Bereich Rechnungslegung und Berichterstattung;</litera>
+            <litera buchstabe="c)">Sachverständigen, die die Zivilgesellschaft repräsentieren, auch Personen mit Expertenwissen im Bereich Umwelt, Soziales, Arbeitswelt und Unternehmensführung;</litera>
+            <litera buchstabe="d)">ad personam ernannten Sachverständigen, die nachweislich über Kenntnisse und Erfahrungen in den von dieser Verordnung erfassten Bereichen verfügen;</litera>
+            <litera buchstabe="e)">Sachverständigen, die die akademische Welt einschließlich Universitäten, Forschungsinstituten und anderen wissenschaftlichen Einrichtungen repräsentieren, auch Personen mit umfassendem Fachwissen.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Die Plattform
+          <litera buchstabe="a)">berät die Kommission zu den in Artikel <verweis norm="Art. 19">19</verweis> genannten technischen Bewertungskriterien sowie zu einer gegebenenfalls erforderlichen Aktualisierung dieser Kriterien;</litera>
+          <litera buchstabe="b)">analysiert die Auswirkungen der technischen Bewertungskriterien in Form von potenziellen Kosten und Nutzen ihrer Anwendung;</litera>
+          <litera buchstabe="c)">unterstützt die Kommission bei der Prüfung von Anfragen von Interessenträgern in Bezug auf die Ausarbeitung oder Änderung technischer Bewertungskriterien für eine bestimmte Wirtschaftstätigkeit;</litera>
+          <litera buchstabe="d)">berät die Kommission — soweit angemessen — zur möglichen Rolle von Standards für die Nachhaltigkeitsrechnungslegung und -berichterstattung bei der Förderung der Anwendung der technischen Bewertungskriterien;</litera>
+          <litera buchstabe="e)">beobachtet bei Kapitalflüssen in nachhaltige Investitionen auf Ebene der Union und der Mitgliedstaaten und erstattet der Kommission regelmäßig darüber Bericht;</litera>
+          <litera buchstabe="f)">berät die Kommission zu der möglicherweise erforderlichen Entwicklung weiterer Maßnahmen zur Verbesserung der Datenverfügbarkeit und -qualität;</litera>
+          <litera buchstabe="g)">berät die Kommission zur Nutzbarkeit der technischen Bewertungskriterien unter Berücksichtigung der Notwendigkeit, unnötigen Verwaltungsaufwand zu vermeiden;</litera>
+          <litera buchstabe="h)">berät die Kommission zu einer gegebenenfalls erforderlichen Änderung dieser Verordnung;</litera>
+          <litera buchstabe="i)">berät die Kommission zu der Bewertung und Entwicklung von politischen Maßnahmen, die auf ein nachhaltiges Finanzwesen ausgerichtet sind, darunter auch zu Fragen der Politikkohärenz;</litera>
+          <litera buchstabe="j)">berät die Kommission zu dem Eingehen auf andere Nachhaltigkeitsziele, einschließlich sozialer Ziele;</litera>
+          <litera buchstabe="k)">berät die Kommission zur Anwendung des Artikels <verweis norm="Art. 18">18</verweis> und einer möglicherweise erforderlichen Ergänzung der Anforderungen des genannten Artikels.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Plattform berücksichtigt die Ansichten eines breiten Spektrums von Interessenträgern.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Den Vorsitz der Plattform führt die Kommission, und die Plattform wird entsprechend den horizontalen Regeln der Kommission über die Einsetzung und die Arbeitsweise von Sachverständigengruppen konstituiert.</satz>
+          <satz zahl="2">In diesem Zusammenhang kann die Kommission ad hoc Sachverständige mit besonderem Fachwissen einladen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Plattform nimmt ihre Aufgaben gemäß dem Grundsatz der Transparenz wahr.</satz>
+          <satz zahl="2">Die Kommission veröffentlicht die Protokolle der Sitzungen der Plattform sowie andere einschlägige Dokumente auf der Internetseite der Kommission.</satz>
+        </absatz>
+        <absatz zahl="(6)">Falls Finanzmarktteilnehmer der Ansicht sind, dass eine Wirtschaftstätigkeit, die nicht den gemäß dieser Verordnung festgelegten technischen Bewertungskriterien entspricht, oder für die noch keine solchen technischen Bewertungskriterien festgelegt worden sind, als ökologisch nachhaltig gelten sollte, können sie die Plattform davon in Kenntnis setzen.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Zuständige Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten tragen dafür Sorge, dass die in Artikel <verweis norm="Art. 14">14</verweis> Absatz 1 der Verordnung (EU) 2019/2088 genannten zuständigen Behörden die Einhaltung der Anforderungen der Artikel <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> der vorliegenden Verordnung durch die Finanzmarktteilnehmer überwachen.</satz>
+          <satz zahl="2">Die Mitgliedstaaten stellen sicher, dass ihre zuständigen Behörden sämtliche Aufsichts- und Ermittlungsbefugnisse erhalten, die notwendig sind, um ihre Aufgaben gemäß der vorliegenden Verordnung zu erfüllen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für die Zwecke dieser Verordnung arbeiten die zuständigen Behörden zusammen und übermitteln einander unverzüglich die Informationen, die für die Wahrnehmung ihrer Aufgaben gemäß dieser Verordnung von Bedeutung sind.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Maßnahmen und Sanktionen</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten legen die Vorschriften für Maßnahmen und Sanktionen bei Verstößen gegen die Artikel <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> fest.</satz>
+        <satz zahl="2">Die vorgesehenen Maßnahmen und Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.</satz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel festgelegten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 8">8</verweis> Absatz 4, Artikel <verweis norm="Art. 10">10</verweis> Absatz 3, Artikel <verweis norm="Art. 11">11</verweis> Absatz 3, Artikel <verweis norm="Art. 12">12</verweis> Absatz 2, Artikel <verweis norm="Art. 13">13</verweis> Absatz 2, Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 und Artikel <verweis norm="Art. 15">15</verweis> Absatz 2 wird der Kommission auf unbestimmte Zeit ab dem 12. Juli 2020 übertragen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 8">8</verweis> Absatz 4, Artikel <verweis norm="Art. 10">10</verweis> Absatz 3, Artikel <verweis norm="Art. 11">11</verweis> Absatz 3, Artikel <verweis norm="Art. 12">12</verweis> Absatz 2, Artikel <verweis norm="Art. 13">13</verweis> Absatz 2, Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 und Artikel <verweis norm="Art. 15">15</verweis> Absatz 2 kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="3">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem im Beschluss über den Widerruf angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="4">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission holt vor der Annahme und während der Ausarbeitung delegierter Rechtsakte das gesamte erforderliche Fachwissen ein, unter anderem durch Konsultation der Sachverständigen der in Artikel <verweis norm="Art. 24">24</verweis> genannten Sachverständigengruppe der Mitgliedstaaten für nachhaltiges Finanzwesen.</satz>
+          <satz zahl="2">Vor dem Erlass eines delegierten Rechtsakts handelt die Kommission gemäß den in der Interinstitutionellen Vereinbarung vom 13. April 2016 über bessere Rechtsetzung enthaltenen Grundsätzen und Verfahren.</satz>
+        </absatz>
+        <absatz zahl="(5)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 8">8</verweis> Absatz 4, Artikel <verweis norm="Art. 10">10</verweis> Absatz 3, Artikel <verweis norm="Art. 11">11</verweis> Absatz 3, Artikel <verweis norm="Art. 12">12</verweis> Absatz 2, Artikel <verweis norm="Art. 13">13</verweis> Absatz 2, Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 und Artikel <verweis norm="Art. 15">15</verweis> Absatz 2 erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von vier Monaten nach Übermittlung dieses Rechtsakts an das Europäische Parlament und den Rat Einwände erhoben haben oder wenn vor Ablauf dieser Frist sowohl das Europäische Parlament als auch der Rat der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Sachverständigengruppe der Mitgliedstaaten für nachhaltiges Finanzwesen</titel>
+      <text>
+        <absatz zahl="(1)">Eine Sachverständigengruppe der Mitgliedstaaten für nachhaltiges Finanzwesen (im Folgenden „Sachverständigengruppe der Mitgliedstaaten“) berät die Kommission über die Angemessenheit der technischen Bewertungskriterien und des Ansatzes, den die Plattform zur Ausarbeitung der Kriterien gemäß Artikel <verweis norm="Art. 19">19</verweis> verfolgt.</absatz>
+        <absatz zahl="(2)">Die Kommission unterrichtet die Mitgliedstaaten im Wege von Sitzungen der Sachverständigengruppe der Mitgliedstaaten, um einen raschen Gedankenaustausch zwischen den Mitgliedstaaten und der Kommission zu erleichtern, insbesondere was die wichtigsten Ergebnisse der Plattform anbelangt, wie z. B. neue technische Bewertungskriterien oder wesentliche Aktualisierungen derselben oder Entwürfe von Berichten.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Änderung der Verordnung (EU) 2019/2088</titel>
+      <text>Die Verordnung (EU) 2019/2088 wird wie folgt geändert:
+        <nummer zahl="1.">
+          <satz zahl="1">Folgender Artikel wird eingefügt: „Artikel <verweis norm="Art. 2">2</verweis>aGrundsatz der Vermeidung erheblicher Beeinträchtigungen (1) Die durch die Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 des Europäischen Parlaments und des Rates eingerichteten Europäischen Aufsichtsbehörden arbeiten mithilfe des Gemeinsamen Ausschusses Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der Informationen in Zusammenhang mit dem Grundsatz der Vermeidung erheblicher Beeinträchtigungen gemäß Artikel <verweis norm="Art. 2">2</verweis> Nummer 17 der vorliegenden Verordnung näher festzulegen, die Inhalt, Methoden und Darstellung von Nachhaltigkeits-Indikatoren für nachteilige Auswirkungen nach Artikel <verweis norm="Art. 4">4</verweis> Absätze 6 und 7 der vorliegenden Verordnung entsprechen.</satz>
+          <satz zahl="2">(2) Die Europäischen Aufsichtsbehörden übermitteln der Kommission die in Absatz 1 genannten Entwürfe technischer Regulierungsstandards bis zum 30. Dezember 2020. (3) Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Absatz 1 des vorliegenden Artikels genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.“</satz>
+        </nummer>
+        <nummer zahl="2.">Artikel <verweis norm="Art. 8">8</verweis> wird wie folgt geändert:
+          <litera buchstabe="a)">Folgender Absatz wird eingefügt: „(2a) Stellen Finanzmarktteilnehmer ein Finanzprodukt nach Artikel <verweis norm="Art. 6">6</verweis> der Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates bereit, so nehmen sie die nach Artikel <verweis norm="Art. 6">6</verweis> der Verordnung (EU) 2020/852 vorgeschriebenen Informationen in die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 der vorliegenden Verordnung offenzulegenden Informationen auf.“</litera>
+          <litera buchstabe="b)">Absatz 3 Unterabsatz 1 erhält folgende Fassung: „3. Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der nach den Absätzen 1 und 2 des vorliegenden Artikels offenzulegenden Informationen näher festzulegen.</litera>
+          <litera buchstabe="c)">Folgender Absatz wird angefügt: „(4) Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der in Absatz 2a des vorliegenden Artikels genannten Informationen näher festzulegen.<zeilenumbruch/>Bei der Ausarbeitung der in Unterabsatz 1 des vorliegenden Absatzes genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre Merkmale und die Unterschiede zwischen ihnen sowie das Ziel, dass Offenlegungen zutreffend, redlich, klar, nicht irreführend, einfach und knapp sein müssen, und erstellen, soweit zur Erreichung dieses Ziels erforderlich, Änderungsentwürfe der in Absatz 3 des vorliegenden Artikels genannten technischen Regulierungsstandards.<zeilenumbruch/>Die Entwürfe technischer Regulierungsstandards tragen den in Artikel <verweis norm="Art. 27">27</verweis> Absatz 2 Buchstaben a und b der Verordnung (EU) 2020/852 genannten Zeitpunkten des Geltungsbeginns für die Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> der genannten Verordnung Rechnung.<zeilenumbruch/>Die Europäischen Aufsichtsbehörden legen der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards:
+            <litera buchstabe="a)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben a und b der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2021, und</litera>
+            <litera buchstabe="b)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2022 vor.</litera>
+            <zeilenumbruch/>Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Unterabsatz 1 des vorliegenden Absatzes genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.“
+          </litera>
+        </nummer>
+        <nummer zahl="3.">Artikel <verweis norm="Art. 9">9</verweis> wird wie folgt geändert:
+          <litera buchstabe="a)">Folgender Absatz wird eingefügt: „(4a) Finanzmarktteilnehmer nehmen die nach Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) 2020/852 erforderlichen Informationen in die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 1 und 3 der vorliegenden Verordnung offenzulegenden Informationen auf.“</litera>
+          <litera buchstabe="b)">Absatz 5 Unterabsatz 1 erhält folgende Fassung: „5. Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der nach den Absätzen 1 bis 4 des vorliegenden Artikels offenzulegenden Informationen näher festzulegen.“</litera>
+          <litera buchstabe="c)">Folgender Absatz wird angefügt: „(6) Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der Informationen nach Absatz 4a des vorliegenden Artikels näher festzulegen.<zeilenumbruch/>Bei der Ausarbeitung der in Unterabsatz 1 des vorliegenden Absatzes genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre/deren?<zeilenumbruch/>Ziele gemäß Absatz 4a und die Unterschiede zwischen ihnen, sowie das Ziel, dass Offenlegungen zutreffend, redlich, klar, nicht irreführend, einfach und knapp sein müssen, und erstellen, soweit zur Erreichung dieses Ziels erforderlich, die in Absatz 5 genannten Änderungsentwürfe der technischen Regulierungsstandards.<zeilenumbruch/>Die Entwürfe technischer Regulierungsstandards tragen den in Artikel <verweis norm="Art. 27">27</verweis> Absatz 2 Buchstaben a und b der Verordnung (EU) 2020/852 genannten Zeitpunkten des Geltungsbeginns für die Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> der genannten Verordnung Rechnung.<zeilenumbruch/>Die Europäischen Aufsichtsbehörden legen der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards
+            <litera buchstabe="a)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben a und b der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2021 und</litera>
+            <litera buchstabe="b)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2022 vor.</litera>
+            <zeilenumbruch/>Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Unterabsatz 1 des vorliegenden Absatzes genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.“
+          </litera>
+        </nummer>
+        <nummer zahl="4.">Artikel <verweis norm="Art. 11">11</verweis> wird wie folgt geändert:
+          <litera buchstabe="a)">In Absatz 1 werden folgende Buchstaben angefügt:
+            <litera buchstabe="„c)">für ein Finanzprodukt, für das Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) 2020/852 gilt, die Informationen gemäß jenem Artikel;</litera>
+            <litera buchstabe="d)">für ein Finanzprodukt, für das Artikel <verweis norm="Art. 6">6</verweis> der Verordnung (EU) 2020/852 gilt, die Informationen gemäß jenem Artikel.“</litera>
+          </litera>
+          <litera buchstabe="b)">Absatz 4 Unterabsatz 1 erhält folgende Fassung: „4. Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, in denen die Einzelheiten zu Inhalt und Darstellung der Informationen nach Absatz 1 Buchstaben a und b näher festgelegt werden.“</litera>
+          <litera buchstabe="c)">Folgender Absatz wird angefügt: „(5) Die Europäischen Aufsichtsbehörden arbeiten über den Gemeinsamen Ausschuss Entwürfe technischer Regulierungsstandards aus, um die Einzelheiten zu Inhalt und Darstellung der Informationen nach Absatz 1 Buchstaben c und d näher festzulegen.<zeilenumbruch/>Bei der Ausarbeitung der in Unterabsatz 1 des vorliegenden Absatzes genannten Entwürfe technischer Regulierungsstandards berücksichtigen die Europäischen Aufsichtsbehörden die verschiedenen Arten von Finanzprodukten, ihre Merkmale und Ziele und die Unterschiede zwischen ihnen und erstellen erforderlichenfalls Änderungsentwürfe der in Absatz 4 des vorliegenden Artikels genannten technischen Regulierungsstandards.<zeilenumbruch/>Die Entwürfe technischer Regulierungsstandards tragen den in Artikel <verweis norm="Art. 27">27</verweis> Absatz 2 Buchstaben a und b der Verordnung (EU) 2020/852 festgelegten Zeitpunkten des Geltungsbeginns für die Umweltziele des Artikels <verweis norm="Art. 9">9</verweis> der genannten Verordnung Rechnung.<zeilenumbruch/>Die Europäischen Aufsichtsbehörden aktualisieren die technischen Regulierungsstandards unter Berücksichtigung rechtlicher und technischer Entwicklungen.<zeilenumbruch/>Die Europäischen Aufsichtsbehörden legen der Kommission die in Unterabsatz 1 genannten Entwürfe technischer Regulierungsstandards
+            <litera buchstabe="a)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben a und b der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2021 und</litera>
+            <litera buchstabe="b)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f der Verordnung (EU) 2020/852 genannten Umweltziele bis zum 1. Juni 2022 vor.</litera>
+            <zeilenumbruch/>Der Kommission wird die Befugnis übertragen, diese Verordnung durch Annahme der in Unterabsatz 1 des vorliegenden Absatzes genannten technischen Regulierungsstandards gemäß den Artikeln <verweis norm="Art. 10">10</verweis> bis <verweis norm="Art. 14">14</verweis> der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 1094/2010 und (EU) Nr. 1095/2010 zu ergänzen.“
+          </litera>
+        </nummer>
+        <nummer zahl="5.">Artikel <verweis norm="Art. 20">20</verweis> Absatz 3 erhält folgende Fassung: „(3) Abweichend von Absatz 2 des vorliegenden Artikels gelten:
+          <litera buchstabe="a)">Artikel <verweis norm="Art. 4">4</verweis> Absätze 6 und 7, Artikel <verweis norm="Art. 8">8</verweis> Absatz 3, Artikel <verweis norm="Art. 9">9</verweis> Absatz 5, Artikel <verweis norm="Art. 10">10</verweis> Absatz 2, Artikel <verweis norm="Art. 11">11</verweis> Absatz 4, Artikel <verweis norm="Art. 13">13</verweis> Absatz 2 ab dem 29. Dezember 2019;</litera>
+          <litera buchstabe="b)">Artikel <verweis norm="Art. 2a">2a</verweis> Artikel <verweis norm="Art. 8">8</verweis> Absatz 4, Artikel <verweis norm="Art. 9">9</verweis> Absatz 6, Artikel <verweis norm="Art. 11">11</verweis> Absatz 5 ab dem 12. Juli 2020;</litera>
+          <litera buchstabe="c)">Artikel <verweis norm="Art. 8">8</verweis> Absatz 2a und Artikel <verweis norm="Art. 9">9</verweis> Absatz 4a
+            <litera buchstabe="i)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstabe a und b der Verordnung (EU) 2020/852 genannten Umweltziele ab dem 1. Januar 2022;</litera>
+            <litera buchstabe="ii)">für die in Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f der Verordnung (EU) 2020/852 genannten Umweltziele ab dem 1. Januar 2023.</litera>
+          </litera>
+          <litera buchstabe="d)">Artikel <verweis norm="Art. 11">11</verweis> Absätze 1, 2 und 3 gelten ab dem 1. Januar 2022.“</litera>
+        </nummer>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Überprüfung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission veröffentlicht spätestens am 13. Juli 2022 und danach alle drei Jahre einen Bericht über die Anwendung dieser Verordnung.</satz>
+          <satz zahl="2">In diesem Bericht wird Folgendes bewertet:
+            <litera buchstabe="a)">die Fortschritte bei der Durchführung dieser Verordnung bei der Entwicklung technischer Bewertungskriterien für ökologisch nachhaltige Wirtschaftstätigkeiten;</litera>
+            <litera buchstabe="b)">die gegebenenfalls notwendige Überarbeitung und Ergänzung der in Artikel <verweis norm="Art. 3">3</verweis> festgelegten Kriterien für die Einstufung einer Wirtschaftstätigkeit als ökologisch nachhaltig;</litera>
+            <litera buchstabe="c)">die Verwendung der Begriffsbestimmung für ökologisch nachhaltige Investitionen im Unionsrecht und auf Ebene der Mitgliedstaaten, einschließlich der Bestimmungen, die für die Einführung von Mechanismen zur Überprüfung der Einhaltung der in der vorliegenden Verordnung festgelegten Kriterien erforderlich sind;</litera>
+            <litera buchstabe="d)">die Wirksamkeit der Anwendung der technischen Bewertungskriterien gemäß dieser Verordnung auf die Lenkung privater Investitionen hin zu ökologisch nachhaltigen Wirtschaftstätigkeiten, insbesondere der Kapitalflüsse — einschließlich Eigenkapital — in private Unternehmen und andere Rechtsträger, sowohl durch Finanzprodukte, die unter diese Verordnung fallen als auch durch andere Finanzprodukte;</litera>
+            <litera buchstabe="e)">der Zugang von Finanzmarktteilnehmern im Sinne dieser Verordnung und von Anlegern zu zuverlässigen, raschen und überprüfbaren Informationen und Daten über private Unternehmen und andere Rechtsträger, einschließlich Unternehmen, in die investiert wird, innerhalb und außerhalb des Anwendungsbereichs dieser Verordnung, und in beiden Fällen hinsichtlich Eigen- und Fremdkapital, wobei der damit verbundene Verwaltungsaufwand zu berücksichtigen ist, sowie die Verfahren zur Überprüfung der Daten, die zur Bestimmung des Grades der Angleichung an die technischen Bewertungskriterien und zur Gewährleistung von deren Einhaltung erforderlich sind;</litera>
+            <litera buchstabe="f)">die Anwendung der Artikel <verweis norm="Art. 21">21</verweis> und <verweis norm="Art. 22">22</verweis>.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission veröffentlicht spätestens am 31. Dezember 2021 einen Bericht, in dem die Bestimmungen, die für die Ausweitung des Anwendungsbereichs dieser Verordnung über ökologisch nachhaltige Wirtschaftstätigkeiten hinaus notwendig wären, und die erforderlichen Bestimmungen erläutert werden, um Folgendes abzudecken:
+          <litera buchstabe="a)">ökologisch Wirtschaftstätigkeiten, die keine erheblichen Auswirkungen auf die ökologische Nachhaltigkeit haben, sowie Wirtschaftstätigkeiten, die die ökologische Nachhaltigkeit erheblich beeinträchtigen, sowie die Überprüfung der Angemessenheit besonderer Offenlegungspflichten im Zusammenhang mit Übergangstätigkeiten und ermöglichenden Tätigkeiten; und</litera>
+          <litera buchstabe="b)">andere Nachhaltigkeitsziele wie soziale Ziele.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission bewertet spätestens am 13. Juli 2022 die Wirksamkeit der Beratungsverfahren für die Ausarbeitung der technischen Bewertungskriterien dieser Verordnung.</absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Inkrafttreten und Anwendung</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</absatz>
+        <absatz zahl="(2)">Die Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> sowie Artikel <verweis norm="Art. 8">8</verweis> Absätze 1, 2 und 3 finden Anwendung:
+          <litera buchstabe="a)">ab dem 1. Januar 2022 auf die Umweltziele nach Artikel <verweis norm="Art. 9">9</verweis> Buchstaben a und b;</litera>
+          <litera buchstabe="b)">ab dem 1. Januar 2023 auf die Umweltziele nach Artikel <verweis norm="Art. 9">9</verweis> Buchstaben c bis f.</litera>
+        </absatz>
+        <absatz zahl="(3)">Artikel <verweis norm="Art. 4">4</verweis> gilt nicht für Steueranreize auf Grundlage von Zertifikaten, die vor Inkrafttreten dieser Verordnung bestehen und mit denen Anforderungen an Finanzprodukte festgelegt werden, die zur Finanzierung nachhaltiger Projekte dienen sollen.</absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

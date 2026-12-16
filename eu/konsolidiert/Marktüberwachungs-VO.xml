@@ -1,0 +1,851 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EU) 2019/1020 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011</langtitel>
+    <kurztitel>Marktüberwachungs-VO</kurztitel>
+    <fundstelle>ABl. L 169 vom 25.6.2019, S. 1</fundstelle>
+    <ausfertigung>2019-06-20</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2026-08-12"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02019R1020-20260812"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:49:57Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Allgemeines</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <absatz zahl="(1)">Ziel dieser Verordnung ist es, das Funktionieren des Binnenmarktes durch Stärkung der Marktüberwachung von Produkten, die unter die in Artikel <verweis norm="Art. 2">2</verweis> genannten Harmonisierungsrechtsvorschriften der Union fallen zu verbessern, sodass sichergestellt ist, dass nur konforme Produkte auf dem Unionsmarkt bereitgestellt werden, welche die Anforderungen an ein hohes Schutzniveau bei öffentlichen Interessen wie Gesundheit und Sicherheit im Allgemeinen, Gesundheit und Sicherheit am Arbeitsplatz, Verbraucher- und Umweltschutz sowie der öffentlichen Sicherheit und anderer durch diese Rechtsvorschriften geschützter öffentlicher Interessen erfüllen,.</absatz>
+        <absatz zahl="(2)">In dieser Verordnung werden außerdem Regeln für Wirtschaftsakteure und Verfahren bei Produkten festgelegt, die bestimmten Harmonisierungsrechtsvorschriften der Union unterliegen, und es wird ein Rahmen für die Zusammenarbeit mit Wirtschaftsakteuren geschaffen.</absatz>
+        <absatz zahl="(3)">Mit dieser Verordnung wird ferner ein Rahmen für die Kontrolle von Produkten geschaffen, die auf den Unionsmarkt gelangen.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung gilt insoweit für Produkte, die den in Anhang I angeführten Harmonisierungsrechtsvorschriften der Union (im Folgenden „Harmonisierungsrechtsvorschriften der Union“) unterliegen, als es in den Harmonisierungsrechtsvorschriften der Union keine speziellen Bestimmungen gibt, mit denen dasselbe Ziel verfolgt wird und bestimmte Aspekte der Marktüberwachung und der Durchsetzung konkreter geregelt werden.</absatz>
+        <absatz zahl="(2)">Die Artikel <verweis norm="Art. 25">25</verweis> bis <verweis norm="Art. 28">28</verweis> gelten insoweit für vom Unionsrecht erfasste Produkte, als es keine spezifischen Bestimmungen über die Organisation von Kontrollen von Produkten, die auf den Unionsmarkt gelangen, enthält.</absatz>
+        <absatz zahl="(3)">Die Anwendung dieser Verordnung hindert die Marktüberwachungsbehörden nicht daran, speziellere Maßnahmen gemäß der Richtlinie 2001/95/EG zu ergreifen.</absatz>
+        <absatz zahl="(4)">Diese Verordnung lässt die Artikel <verweis norm="Art. 12">12</verweis> bis <verweis norm="Art. 15">15</verweis> der Richtlinie 2000/31/EG unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Verordnung bezeichnet der Ausdruck
+        <nummer zahl="1.">„Bereitstellung auf dem Markt“ jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, Verbrauch oder zur Verwendung auf dem Unionsmarkt im Rahmen einer Geschäftstätigkeit;</nummer>
+        <nummer zahl="2.">„Inverkehrbringen“ die erstmalige Bereitstellung eines Produkts auf dem Unionsmarkt;</nummer>
+        <nummer zahl="3.">„Marktüberwachung“ die von den Marktüberwachungsbehörden durchgeführten Tätigkeiten und von ihnen getroffenen Maßnahmen, durch die sichergestellt werden soll, dass die Produkte den Anforderungen der geltenden Harmonisierungsrechtsvorschriften der Union genügen und das in jenen Rechtsvorschriften erfasste öffentliche Interesse geschützt wird;</nummer>
+        <nummer zahl="4.">„Marktüberwachungsbehörde“ eine von einem Mitgliedstaat nach Artikel <verweis norm="Art. 10">10</verweis> zur Durchführung der Marktüberwachung in dessen Hoheitsgebiet zuständig benannte Behörde;</nummer>
+        <nummer zahl="5.">„ersuchende Behörde“ die Marktüberwachungsbehörde, die um Amtshilfe ersucht;</nummer>
+        <nummer zahl="6.">„ersuchte Behörde“ die Marktüberwachungsbehörde, die um Amtshilfe ersucht wird;</nummer>
+        <nummer zahl="7.">„Nichtkonformität“ jede Nichteinhaltung der Anforderungen gemäß den Harmonisierungsrechtsvorschriften der Union oder dieser Verordnung;</nummer>
+        <nummer zahl="8.">„Hersteller“ jede natürliche oder juristische Person, die ein Produkt herstellt oder entwickeln oder herstellen lässt und dieses Produkt in ihrem eigenen Namen oder unter ihrer eigenen Handelsmarke vermarktet;</nummer>
+        <nummer zahl="9.">„Einführer“ jede in der Union ansässige natürliche oder juristische Person, die ein Produkt aus einem Drittstaat auf dem Unionsmarkt in Verkehr bringt;</nummer>
+        <nummer zahl="10.">„Händler“ jede natürliche oder juristische Person in der Lieferkette, die ein Produkt auf dem Markt bereitstellt, mit Ausnahme des Herstellers und des Einführers;</nummer>
+        <nummer zahl="11.">„Fulfilment-Dienstleister“ jede natürliche oder juristische Person, die im Rahmen einer Geschäftstätigkeit mindestens zwei der folgenden Dienstleistungen anbietet: Lagerhaltung, Verpackung, Adressierung und Versand von Produkten, an denen sie kein Eigentumsrecht hat, ausgenommen Postdienste im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 1 der Richtlinie 97/67/EG des Europäischen Parlaments und des Rates, Paketzustelldienste im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 der Verordnung (EU) 2018/644 des Europäischen Parlaments und des Rates und alle sonstigen Postdienste oder Frachtverkehrsdienstleistungen;</nummer>
+        <nummer zahl="12.">„Bevollmächtigter“ jede in der Union ansässige natürliche oder juristische Person, die vom Hersteller schriftlich beauftragt wurde, in seinem Namen bestimmte Aufgaben in Erfüllung der einschlägigen Harmonisierungsrechtsvorschriften der Union oder der Anforderungen dieser Verordnung wahrzunehmen;</nummer>
+        <nummer zahl="13.">„Wirtschaftsakteur“ den Hersteller, Bevollmächtigten, Einführer, Händler, Fulfilment-Dienstleister oder jede andere natürliche oder juristische Person, die Verpflichtungen im Zusammenhang mit der Herstellung von Produkten, deren Bereitstellung auf dem Markt oder deren Inbetriebnahme gemäß den einschlägigen Harmonisierungsrechtsvorschriften der Union unterliegt;</nummer>
+        <nummer zahl="14.">„Anbieter von Diensten der Informationsgesellschaft“ einen Anbieter eines Dienstes im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 1 Buchstabe b der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates;</nummer>
+        <nummer zahl="15.">„Online-Schnittstelle“ eine Software, einschließlich einer Website, Teilen einer Website oder einer Anwendung, die von einem Wirtschaftsakteur oder in dessen Auftrag betrieben wird und dazu dient, Endnutzern die Produkte des Wirtschaftsakteurs zugänglich zu machen;</nummer>
+        <nummer zahl="16.">„Korrekturmaßnahme“ jede von einem Wirtschaftsakteur ergriffene Maßnahme, mit der auf Verlangen einer Marktüberwachungsbehörde oder aus eigener Initiative eine Nichtkonformität beendet werden soll;</nummer>
+        <nummer zahl="17.">„freiwillige Maßnahme“ eine Korrekturmaßnahme, die nicht von einer Marktüberwachungsbehörde verlangt wird;</nummer>
+        <nummer zahl="18.">„Risiko“ das Verhältnis zwischen der Eintrittswahrscheinlichkeit einer Gefahr, die einen Schaden verursacht, und der Schwere des Schadens;</nummer>
+        <nummer zahl="19.">„Produkt, mit dem ein Risiko verbunden ist“ ein Produkt, das Gesundheit und Sicherheit von Personen im Allgemeinen, Gesundheit und Sicherheit am Arbeitsplatz, Verbraucherschutz, Umwelt, öffentliche Sicherheit und andere öffentliche Interessen, die durch die geltenden Harmonisierungsrechtsvorschriften der Union geschützt werden, stärker beeinträchtigen kann als das im Verhältnis zu seiner Zweckbestimmung oder bei normaler oder nach vernünftigem Ermessen vorhersehbarer Verwendung des betreffenden Produkts – einschließlich der Gebrauchsdauer sowie gegebenenfalls der Anforderungen an Inbetriebnahme, Installation und Wartung – als vernünftig und vertretbar gilt;</nummer>
+        <nummer zahl="20.">„Produkt, mit dem ein ernstes Risiko verbunden ist“ ein Produkt, das ein Risiko birgt und bei dem das Verhältnis zwischen der Eintrittswahrscheinlichkeit einer Gefahr, die einen Schaden verursacht, und der Schwere des Schadens auf der Grundlage einer Risikobewertung und unter Berücksichtigung der normalen und vorhersehbaren Verwendung des Produkts ein rasches Eingreifen der Marktüberwachungsbehörden erforderlich macht, auch wenn das Risiko keine unmittelbare Auswirkung hat;</nummer>
+        <nummer zahl="21.">„Endnutzer“ jede natürliche oder juristische Person mit Wohnsitz oder Niederlassung in der Union, der ein Produkt entweder als Verbraucher außerhalb seiner gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit oder als beruflicher Endnutzer im Rahmen seiner gewerblichen oder beruflichen Tätigkeit bereitgestellt wird;</nummer>
+        <nummer zahl="22.">„Rückruf“ jede Maßnahme, die auf Erwirkung der Rückgabe eines dem Endnutzer bereits bereitgestellten Produkts abzielt;</nummer>
+        <nummer zahl="23.">„Rücknahme vom Markt“ jede Maßnahme, mit der verhindert werden soll, dass ein in der Lieferkette befindliches Produkt auf dem Markt bereitgestellt wird;</nummer>
+        <nummer zahl="24.">„Zollbehörden“ die Zollbehörden gemäß der Begriffsbestimmung in Artikel <verweis norm="Art. 5">5</verweis> Nummer 1 der Verordnung (EU) Nr. 952/2013;</nummer>
+        <nummer zahl="25.">„Überlassung zum zollrechtlich freien Verkehr“ das Verfahren gemäß Artikel <verweis norm="Art. 201">201</verweis> der Verordnung (EU) Nr. 952/2013;</nummer>
+        <nummer zahl="26.">„Produkte, die auf den Unionsmarkt gelangen“ Produkte aus Drittstaaten, die in der Union in Verkehr gebracht oder der privaten Nutzung oder dem privaten Verbrauch innerhalb des Zollgebiets der Union zugeführt und in das Verfahren „Überlassung zum zollrechtlich freien Verkehr“ überführt werden sollen.</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Aufgaben der Wirtschaftsakteure</titel>
+    </gliederung>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Aufgaben der Wirtschaftsakteure hinsichtlich Produkten, die bestimmten Harmonisierungsrechtsvorschriften der Union unterliegen</titel>
+      <text>
+        <absatz zahl="(1)">Unbeschadet etwaiger Verpflichtungen, die sich aus den anwendbaren Harmonisierungsrechtsvorschriften der Union ergeben, darf ein Produkt, das den in Absatz 5 genannten Rechtsvorschriften unterliegt, nur in Verkehr gebracht werden, wenn ein in der Union niedergelassener Wirtschaftsakteur für dieses Produkt für die in Absatz 3 genannten Aufgaben verantwortlich ist.</absatz>
+        <absatz zahl="(2)">Für die Zwecke dieses Artikels bezeichnet der in Absatz 1 verwendete Begriff „Wirtschaftsakteur“ entweder
+          <litera buchstabe="a)">den in der Union niedergelassenen Hersteller,</litera>
+          <litera buchstabe="b)">einen Einführer, wenn der Hersteller nicht in der Union niedergelassen ist,</litera>
+          <litera buchstabe="c)">einen Bevollmächtigten, der vom Hersteller schriftlich beauftragt wurde, die in Absatz 3 festgelegten Aufgaben im Namen des Herstellers wahrzunehmen, oder</litera>
+          <litera buchstabe="d)">für von ihm abgefertigte Produkte einen in der Union niedergelassenen Fulfilment-Dienstleister, sofern kein anderer Wirtschaftsakteur nach den Buchstaben a, b und c in der Union niedergelassen ist.</litera>
+        </absatz>
+        <absatz zahl="(3)">Unbeschadet etwaiger Pflichten der Wirtschaftsakteure nach den anwendbaren Harmonisierungsrechtsvorschriften der Union nimmt der in Absatz 1 genannte Wirtschaftsakteur folgende Aufgaben wahr:
+          <litera buchstabe="a)">Falls in den für ein Produkt geltenden Harmonisierungsrechtsvorschriften der Union eine EU-Konformitätserklärung oder eine Leistungserklärung und technische Unterlagen vorgeschrieben sind: Überprüfung, dass die EU-Konformitätserklärung oder die Leistungserklärung und die technischen Unterlagen erstellt wurden, Bereithaltung der Konformitätserklärung oder der Leistungserklärung für die Marktüberwachungsbehörden während des vorgeschriebenen Zeitraums und Sicherstellung, dass die technischen Unterlagen diesen Behörden auf Aufforderung zur Verfügung gestellt werden können;</litera>
+          <litera buchstabe="b)">auf begründetes Verlangen einer Marktüberwachungsbehörde: Übermittlung aller zum Nachweis der Konformität des Produkts erforderlichen Informationen und Unterlagen an die Behörde in einer Sprache, die für diese Behörde leicht verständlich ist;</litera>
+          <litera buchstabe="c)">sofern Gründe für die Annahme vorliegen, dass ein bestimmtes Produkt ein Risiko darstellt: Unterrichtung der Marktüberwachungsbehörden;</litera>
+          <litera buchstabe="d)">Zusammenarbeit mit den Marktüberwachungsbehörden und – auf begründetes Verlangen – Gewährleistung, dass unverzüglich die notwendigen Korrekturaktivitäten ergriffen werden, um in einem Fall der Nichtkonformität mit den Anforderungen, die in den für das betreffende Produkt geltenden Harmonisierungsrechtsvorschriften der Union festgelegt sind, Abhilfe zu schaffen oder, falls dies nicht möglich ist, die von diesem Produkt ausgehenden Risiken zu mindern, und zwar entweder nach Aufforderung durch die Marktüberwachungsbehörden oder auf eigene Initiative, wenn der in Absatz 1 genannte Wirtschaftsakteur der Ansicht ist oder Grund zu der Annahme hat, dass das betreffende Produkt ein Risiko darstellt.</litera>
+        </absatz>
+        <absatz zahl="(4)">Unbeschadet der jeweiligen Verpflichtungen der Wirtschaftsakteure nach den anwendbaren Harmonisierungsrechtsvorschriften der Union sind auf dem Produkt oder seiner Verpackung, dem Paket oder in einem Begleitdokument der Name, der eingetragene Handelsname oder die eingetragene Handelsmarke und die Kontaktdaten einschließlich der Postanschrift des Wirtschaftsakteurs gemäß Absatz 1 anzugeben.</absatz>
+        <absatz zahl="(5)">Dieser Artikel gilt nur für Produkte, die Gegenstand der Verordnungen (EU) Nr. 305/2011, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1542 und (EU) 2024/1252 und der Richtlinien 2000/14/EG, 2006/42/EG, 2009/48/EG, 2009/125/EG, 2011/65/EU, 2013/29/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU und 2014/68/EU des Europäischen Parlaments und des Rates sind.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Bevollmächtigter</titel>
+      <text>
+        <absatz zahl="(1)">Unbeschadet aller übrigen aus den einschlägigen Harmonisierungsrechtsvorschriften der Union hervorgehenden Aufgaben wird für die Zwecke von Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 Buchstabe c der Bevollmächtigte vom Hersteller im Wege eines Mandats beauftragt, die in Artikel <verweis norm="Art. 4">4</verweis> Absatz 3 genannten Aufgaben wahrzunehmen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Bevollmächtigte nimmt die im Mandat genannten Aufgaben wahr.</satz>
+          <satz zahl="2">Er stellt den Marktüberwachungsbehörden auf Aufforderung eine Kopie des Mandats in einer von der Marktüberwachungsbehörde zu bestimmenden Unionssprache zur Verfügung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Bevollmächtigte müssen über die geeigneten Mittel zur Wahrnehmung ihrer Aufgaben verfügen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Fernabsatz</titel>
+      <text>
+        <satz zahl="1">Wird ein Produkt online oder über eine andere Form des Fernabsatzes zum Verkauf angeboten, gilt das Produkt als auf dem Markt bereitgestellt, wenn sich das Angebot an Endnutzer in der Union richtet.</satz>
+        <satz zahl="2">Ein Verkaufsangebot gilt als an Endnutzer in der Union gerichtet, wenn der betreffende Wirtschaftsakteur seine Tätigkeiten in irgendeiner Weise auf einen Mitgliedstaat ausrichtet.</satz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Verpflichtung zur Zusammenarbeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Wirtschaftsakteure arbeiten mit den Marktüberwachungsbehörden bei Maßnahmen zusammen, durch die die Risiken vermieden oder gemindert werden könnten, welche mit von diesen Akteuren auf dem Markt bereitgestellten Produkten verbunden sind.</absatz>
+        <absatz zahl="(2)">Anbieter von Diensten der Informationsgesellschaft arbeiten auf Aufforderung der Marktüberwachungsbehörden und in konkreten Fällen mit diesen zur Unterstützung von Maßnahmen zusammen, um die Risiken abzuwenden oder – falls das nicht möglich ist – zu mindern, die von einem Produkt ausgehen, das über ihre Dienste online zum Verkauf angeboten wurde oder wird.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Unterstützung von und Zusammenarbeit mit Wirtschaftsakteuren</titel>
+    </gliederung>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Informationen für Wirtschaftsakteure</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission trägt im Einklang mit der Verordnung (EU) 2018/1724 dafür Sorge, dass das Portal „Ihr Europa“ Nutzern einen einfachen Online-Zugang zu Informationen über die Produktanforderungen und die Rechte, Pflichten und Bestimmungen im Zusammenhang mit den Harmonisierungsrechtsvorschriften der Union bietet.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten richten Verfahren ein, mit denen Wirtschaftsakteure auf Anfrage unentgeltlich auf Informationen über die einzelstaatliche Umsetzung und Durchführung der für ein Produkt geltenden Harmonisierungsrechtsvorschriften der Union zugreifen können.</satz>
+          <satz zahl="2">Für diese Zwecke findet Artikel <verweis norm="Art. 9">9</verweis> Absätze 1, 4 und 5 der Verordnung (EU) 2019/515 Anwendung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Gemeinsame Tätigkeiten zur Förderung der Konformität</titel>
+      <text>
+        <absatz zahl="(1)">Die Marktüberwachungsbehörden können mit anderen zuständigen Behörden oder mit Organisationen, die Wirtschaftsakteure oder Endnutzer vertreten, die Durchführung gemeinsamer Tätigkeiten vereinbaren, um Konformität zu fördern, Nichtkonformität festzustellen, zu sensibilisieren und Orientierung zu den Harmonisierungsrechtsvorschriften der Union und zu bestimmten Produktkategorien zu geben, und zwar insbesondere zu denjenigen, bei denen oft festgestellt wird, dass sie ein ernstes Risiko darstellen, einschließlich online angebotener Produkte.</absatz>
+        <absatz zahl="(2)">Die betreffende Marküberwachungsbehörde und die in Absatz 1 genannten Parteien tragen dafür Sorge, dass die Vereinbarung über gemeinsame Tätigkeiten weder einen unfairen Wettbewerb zwischen Wirtschaftsakteuren nach sich zieht noch die Objektivität, Unabhängigkeit oder Unparteilichkeit der Parteien beeinträchtigt.</absatz>
+        <absatz zahl="(3)">Eine Marktüberwachungsbehörde kann alle im Rahmen gemeinsamer Tätigkeiten, die Teil einer von ihr durchgeführten Ermittlung einer Nichtkonformität waren, gewonnenen Informationen nutzen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die betreffende Marktüberwachungsbehörde macht die Vereinbarung über gemeinsame Tätigkeiten einschließlich der Namen der Beteiligten der Öffentlichkeit zugänglich und gibt sie in das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem ein.</satz>
+          <satz zahl="2">Das gemäß Artikel <verweis norm="Art. 29">29</verweis> eingerichtete Netzwerk leistet auf Ersuchen eines Mitgliedstaats Hilfestellung bei der Ausarbeitung der Vereinbarung über gemeinsame Tätigkeiten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Organisation, Tätigkeiten und Pflichten der Marktüberwachungsbehörden und der Zentralen Verbindungsstelle</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Benennung der Marktüberwachungsbehörden und der zentralen Verbindungsstelle</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten organisieren und führen die Marktüberwachung gemäß dieser Verordnung durch.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Zwecke von Absatz 1 dieses Artikels benennt jeder Mitgliedstaat auf seinem Hoheitsgebiet eine oder mehrere Marktüberwachungsbehörden.</satz>
+          <satz zahl="2">Er unterrichtet die Kommission und die anderen Mitgliedstaaten über seine Marktüberwachungsbehörden und deren jeweilige Zuständigkeitsbereiche und greift hierfür auf das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem zurück.</satz>
+        </absatz>
+        <absatz zahl="(3)">Jeder Mitgliedstaat benennt eine zentrale Verbindungsstelle.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die zentrale Verbindungsstelle ist zumindest für die Vertretung der abgestimmten Haltung der Marktüberwachungsbehörden und der nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden und für die Übermittlung der nationalen Strategien nach Artikel <verweis norm="Art. 13">13</verweis> zuständig.</satz>
+          <satz zahl="2">Außerdem unterstützt die zentrale Verbindungsstelle die Zusammenarbeit der Marktüberwachungsbehörden in den einzelnen Mitgliedstaaten gemäß Kapitel VI.</satz>
+        </absatz>
+        <absatz zahl="(5)">Damit online und offline auf dem Markt bereitgestellte Produkte mit der gleichen Effizienz für alle Vertriebskanäle überwacht werden können, gewährleisten die Mitgliedstaaten, dass ihre Marktüberwachungsbehörden und die zentralen Verbindungsstellen über die erforderlichen Ressourcen, einschließlich ausreichender Haushalts- und sonstiger Ressourcen, wie kompetentes Personal in ausreichender Zahl, Fachwissen, Verfahren und andere Vorkehrungen für die ordnungsgemäße Erfüllung ihrer Aufgaben verfügen.</absatz>
+        <absatz zahl="(6)">Gibt es in einem Mitgliedstaat mehrere Marktüberwachungsbehörden, sorgt dieser Mitgliedstaat dafür, dass die jeweiligen Aufgaben dieser Behörden klar definiert sind und dass geeignete Mechanismen für die Kommunikation und die Koordinierung geschaffen werden, damit diese Behörden eng zusammenarbeiten und ihre Aufgaben effektiv wahrnehmen können.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Tätigkeiten der Marktüberwachungsbehörden</titel>
+      <text>
+        <absatz zahl="(1)">Die Marktüberwachungsbehörden gewährleisten im Rahmen der Ausführung ihrer Tätigkeiten
+          <litera buchstabe="a)">in ihrem Hoheitsgebiet die effektive Marktüberwachung von online und offline bereitgestellten Produkten, die den Harmonisierungsrechtsvorschriften der Union unterliegen,</litera>
+          <litera buchstabe="b)">die Durchführung geeigneter und angemessener Korrekturmaßnahmen durch die Wirtschaftsakteure im Zusammenhang mit der Konformität mit den Harmonisierungsrechtsvorschriften und dieser Verordnung,</litera>
+          <litera buchstabe="c)">die Durchführung zweckdienlicher und angemessener Maßnahmen, wenn der Wirtschaftsakteur keine Korrekturmaßnahmen ergreift.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Marktüberwachungsbehörden sind bei der Ausübung ihrer Befugnisse und der Wahrnehmung ihrer Aufgaben unabhängig, unparteiisch und unvoreingenommen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Im Rahmen ihrer Tätigkeiten gemäß Absatz 1 dieses Artikels nehmen die Marktüberwachungsbehörden in angemessenem Umfang geeignete Überprüfungen der Merkmale von Produkten vor, indem sie die Unterlagen überprüfen und gegebenenfalls anhand angemessener Stichproben physische Überprüfungen und Laborprüfungen durchführen und ihre Ressourcen und Maßnahmen dahingehend ausrichten, dass sie den Markt wirksam überwachen können und der nationalen Marktüberwachungsstrategie nach Artikel <verweis norm="Art. 13">13</verweis> Rechnung tragen.</unterabsatz>
+          <unterabsatz zahl="[2]">Bei der Entscheidung darüber, welche Arten von Produkten in welchem Umfang welchen Überprüfungen unterworfen werden sollen, gehen die Marktüberwachungsbehörden nach einem risikobasierten Ansatz vor und berücksichtigen die folgenden Parameter:
+            <litera buchstabe="a)">möglicherweise mit dem Produkt verbundene Gefahren und Nichtkonformitäten und – sofern verfügbar – seine Marktdurchdringung,</litera>
+            <litera buchstabe="b)">die Tätigkeiten und Vorgänge unter der Kontrolle des Wirtschaftsakteurs,</litera>
+            <litera buchstabe="c)">die Fälle von Nichtkonformität bei dem Wirtschaftsakteur in der Vergangenheit,</litera>
+            <litera buchstabe="d)">gegebenenfalls das von den nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden erstellte Risikoprofil,</litera>
+            <litera buchstabe="e)">Verbraucherbeschwerden und andere auf Nichtkonformität hindeutende Informationen von anderen Behörden, Wirtschaftsakteuren, Medien und aus anderen Quellen.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Bei bestimmten Produkten oder Produktkategorien, bei denen kontinuierlich spezifische Risiken oder schwerwiegende Verstöße gegen die anwendbaren Harmonisierungsrechtsvorschriften der Union festgestellt wurden, kann die Kommission nach Konsultation des Netzwerks zur Gewährleistung eines hohen Maßes an Schutz der Gesundheit und Sicherheit sowie anderer durch die genannten Rechtsvorschriften geschützter öffentlicher Interessen Durchführungsrechtsakte erlassen, um für diese Produkte oder Produktkategorien einheitliche Bedingungen für die Überprüfung, Kriterien für die Festlegung der Häufigkeit der Überprüfungen und die Anzahl der zu überprüfenden Stichproben auf Unionsebene festzulegen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 43">43</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Legen Wirtschaftsakteure Prüfberichte oder Bescheinigungen über die Konformität ihrer Produkte mit den Harmonisierungsrechtsvorschriften der Union vor, die von einer gemäß der Verordnung (EG) Nr. 765/2008 akkreditierten Konformitätsbewertungsstelle ausgestellt wurden, werden diese Prüfberichte oder Konformitätsbescheinigungen von den Marktüberwachungsbehörden gebührend berücksichtigt.</absatz>
+        <absatz zahl="(6)">Beweismittel, die von einer Marktüberwachungsbehörde in einem Mitgliedstaat verwendet werden, können für Ermittlungen von Marktüberwachungsbehörden in einem anderen Mitgliedstaat ohne weitere formale Anforderungen zur Überprüfung der Konformität eines Produkts verwendet werden.</absatz>
+        <absatz zahl="(7)">Die Marktüberwachungsbehörden richten die folgenden Verfahren im Zusammenhang mit Produkten ein, die den Harmonisierungsrechtsvorschriften der Union unterliegen:
+          <litera buchstabe="a)">Verfahren für die Behandlung von Beschwerden oder Berichten über Risiken oder Nichtkonformität betreffende Fragen,</litera>
+          <litera buchstabe="b)">Verfahren für die Prüfung, ob die von Wirtschaftsakteuren zu ergreifenden Korrekturmaßnahmen ergriffen wurden.</litera>
+        </absatz>
+        <absatz zahl="(8)">Im Interesse der Kommunikation und der Abstimmung mit ihren Pendants in anderen Mitgliedstaaten beteiligen sich die Marktüberwachungsbehörden aktiv an den Gruppen zur administrativen Zusammenarbeit (ADCO - administrative cooperation groups) nach Artikel <verweis norm="Art. 30">30</verweis> Absatz 2.</absatz>
+        <absatz zahl="(9)">Unbeschadet eines etwaigen Schutzklauselverfahrens der Union gemäß den anwendbaren Harmonisierungsrechtsvorschriften der Union ist bei Produkten, bei denen aufgrund der Entscheidung einer Marktüberwachungsbehörde in einem Mitgliedstaat eine Nichtkonformität festgestellt wurde, auch von den Marktüberwachungsbehörden in einem anderen Mitgliedstaat von einer Nichtkonformität auszugehen, es sei denn, eine zuständige Marktüberwachungsbehörde in einem anderen Mitgliedstaat ist auf der Grundlage eigener Ermittlungen unter Berücksichtigung etwaiger Beiträge eines Wirtschaftsakteurs zu einem gegenteiligen Schluss gekommen.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Peer Reviews</titel>
+      <text>
+        <absatz zahl="(1)">Für Marktüberwachungsbehörden, die an Peer Reviews teilnehmen möchten, werden solche Reviews organisiert, um die Kohärenz der Marktüberwachungsaktivitäten mit Blick auf die Anwendung dieser Verordnung zu stärken.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Netzwerk erarbeitet die Methodik und den fortlaufenden Plan für die Peer Reviews zwischen den teilnehmenden Marktüberwachungsbehörden.</satz>
+          <satz zahl="2">Bei der Ausarbeitung der Methodik und des fortlaufenden Plans berücksichtigt das Netzwerk zumindest die Zahl und die Größe der Marktüberwachungsbehörden in den Mitgliedstaaten, die Zahl der zur Verfügung stehenden Mitarbeiter und andere Ressourcen für die Durchführung der Reviews sowie weitere einschlägige Kriterien.</satz>
+        </absatz>
+        <absatz zahl="(3)">Peer Reviews befassen sich mit von einigen Marktüberwachungsbehörden entwickelten bewährten Verfahren, die anderen Marktüberwachungsbehörden zugutekommen können, sowie anderen einschlägigen Aspekten im Zusammenhang mit der Wirksamkeit der Marktüberwachungsaktivitäten.</absatz>
+        <absatz zahl="(4)">Die Ergebnisse der Peer Reviews werden dem Netzwerk mitgeteilt.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Nationale Marktüberwachungsstrategien</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder Mitgliedstaat erstellt mindestens alle vier Jahre eine übergreifende nationale Marktüberwachungsstrategie.</satz>
+          <satz zahl="2">Jeder Mitgliedstaat erstellt die erste solche Strategie bis zum 16. Juli 2022. Die nationale Strategie fördert einen einheitlichen, umfassenden und integrierten Ansatz für die Marktüberwachung und die Durchsetzung der Harmonisierungsrechtsvorschriften der Union in dem Gebiet des Mitgliedstaats.</satz>
+          <satz zahl="3">Bei der Ausarbeitung der nationalen Marktüberwachungsstrategie werden alle den Harmonisierungsrechtsvorschriften der Union unterliegenden Sektoren und alle Stufen der Produktlieferkette, einschließlich der Einfuhren und der digitalen Lieferketten, berücksichtigt.</satz>
+          <satz zahl="4">Die Prioritäten im Arbeitsprogramm des Netzwerks können ebenfalls berücksichtigt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die nationale Marktüberwachungsstrategie umfasst zumindest die folgenden Elemente, sofern sie die Marktüberwachungsaktivitäten nicht beeinträchtigen:
+          <litera buchstabe="a)">die verfügbaren Informationen über die Marktdurchdringung nicht konformer Produkte unter besonderer Berücksichtigung der in Artikel <verweis norm="Art. 11">11</verweis> Absatz 3 bzw. Artikel <verweis norm="Art. 25">25</verweis> Absatz 3 genannten Überprüfungen und Kontrollen sowie – falls angezeigt – die Markttrends, welche die Nichtkonformitätsquoten für die Produktkategorien beeinflussen könnten, und etwaige Gefahren und Risiken im Zusammenhang mit aufstrebenden Technologien,</litera>
+          <litera buchstabe="b)">die Bereiche, die von den Mitgliedstaaten für die Durchsetzung der Harmonisierungsrechtsvorschriften der Union als prioritär eingestuft wurden,</litera>
+          <litera buchstabe="c)">die Durchsetzungsaktivitäten, die geplant sind, um Nichtkonformität in den als prioritär eingestuften Bereichen zu verringern, einschließlich der gegebenenfalls vorgesehenen Mindestkontrollniveaus für Produktkategorien, in denen ein hohes Maß an Nichtkonformität besteht,</litera>
+          <litera buchstabe="d)">eine Bewertung der Zusammenarbeit mit den Marktüberwachungsbehörden in anderen Mitgliedstaaten gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 8 und Kapitel VI.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Mitgliedstaaten teilen ihre jeweilige nationale Marktüberwachungsstrategie der Kommission und anderen Mitgliedstaaten durch das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem mit.</satz>
+          <satz zahl="2">Jeder Mitgliedstaat veröffentlicht eine Zusammenfassung seiner Strategie.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Befugnisse und Maßnahmen der Marktüberwachung</titel>
+    </gliederung>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Befugnisse der Marktüberwachungsbehörden</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten übertragen ihren Marktüberwachungsbehörden die Befugnisse für Marktüberwachung, Ermittlung und Durchsetzung, die für die Anwendung dieser Verordnung und der Harmonisierungsrechtsvorschriften der Union erforderlich sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Marktüberwachungsbehörden üben ihre Befugnisse nach diesem Artikel effizient und effektiv und im Einklang mit dem Grundsatz der Verhältnismäßigkeit in jenem Umfang aus, wie es dem Gegenstand, dem Zweck der Maßnahmen und der Art und dem tatsächlichen oder potenziellen Gesamtschaden des Falls von Nichtkonformität entspricht.</satz>
+          <satz zahl="2">Bei der Übertragung und Wahrnehmung ihrer Befugnisse befolgen sie das Unionsrecht und das nationale Recht einschließlich der Grundsätze der Charta der Grundrechte der Europäischen Union, die im einzelstaatlichen Recht niedergelegten Grundsätze im Zusammenhang mit freier Meinungsäußerung und Medienfreiheit und -pluralismus, die anwendbaren Verfahrensgarantien und der Unionsvorschriften zum Datenschutz, insbesondere die Verordnung (EU) 2016/679.</satz>
+        </absatz>
+        <absatz zahl="(3)">Bei der Übertragung der Befugnisse nach Absatz 1 können die Mitgliedstaaten vorsehen, dass die Befugnis je nach den Erfordernissen auf eine der folgenden Arten ausgeübt wird:
+          <litera buchstabe="a)">unmittelbar durch die Marktüberwachungsbehörden in eigener Zuständigkeit,</litera>
+          <litera buchstabe="b)">mit Beteiligung anderer Behörden unter Beachtung der Gewaltenteilung und der institutionellen und administrativen Struktur des betreffenden Mitgliedstaats,</litera>
+          <litera buchstabe="c)">durch Antrag an ein Gericht, das für die erforderliche Entscheidung zur Genehmigung der Ausübung dieser Befugnis zuständig ist, gegebenenfalls auch durch Einlegen von Rechtsmitteln, wenn der Antrag auf Erlass der erforderlichen Entscheidung keinen Erfolg hatte.</litera>
+        </absatz>
+        <absatz zahl="(4)">Zu den den Marktüberwachungsbehörden gemäß Absatz 1 übertragenen Befugnissen gehören zumindest
+          <litera buchstabe="a)">die Befugnis, von Wirtschaftsakteuren die Vorlage von relevanten Dokumenten, technischen Spezifikationen, Daten oder Informationen über die Konformität und technische Aspekte des Produkts zu verlangen, einschließlich des Zugangs zu eingebetteter Software, sofern ein solcher Zugang für die Bewertung der Konformität des Produkts mit den geltenden Harmonisierungsrechtsvorschriften der Union erforderlich ist, in jeder Form und jedem Format und unabhängig von Speichermedium oder Speicherort solcher Dokumente, technischer Spezifikationen, Daten oder Informationen, und die Befugnis, Kopien davon anzufertigen oder zu erhalten,</litera>
+          <litera buchstabe="b)">die Befugnis, von Wirtschaftsakteuren die Vorlage relevanter Informationen zur Lieferkette, zu den Details des Vertriebsnetzes, zu den auf dem Markt befindlichen Produktmengen und zu anderen Produktmodellen zu verlangen, die dieselben technischen Merkmale wie das betreffende Produkt aufweisen, sofern diese für die Konformität mit den anwendbaren Anforderungen nach den Harmonisierungsrechtsvorschriften der Union von Belang sind,</litera>
+          <litera buchstabe="c)">die Befugnis, von Wirtschaftsakteuren die Vorlage einschlägiger Informationen zu verlangen, die für die Feststellung des Eigentums an Websites erforderlich sind, wenn die betreffenden Informationen im Zusammenhang mit dem Gegenstand der Ermittlung stehen,</litera>
+          <litera buchstabe="d)">die Befugnis, unangekündigte Inspektionen vor Ort und physische Überprüfungen von Produkten durchzuführen,</litera>
+          <litera buchstabe="e)">die Befugnis, alle Räumlichkeiten, Grundstücke oder Beförderungsmittel zu betreten, die der Wirtschaftsakteur für Zwecke im Zusammenhang mit seiner gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit nutzt, um Nichtkonformitäten festzustellen und Beweismittel zu sichern,</litera>
+          <litera buchstabe="f)">die Befugnis, Ermittlungen auf eigene Initiative der Marktüberwachungsbehörden einzuleiten, um Nichtkonformitäten festzustellen und zu beenden,</litera>
+          <litera buchstabe="g)">die Befugnis, die Wirtschaftsakteure zur Ergreifung geeigneter Maßnahmen aufzufordern, um einen Fall von Nichtkonformität oder das Risiko zu beenden,</litera>
+          <litera buchstabe="h)">die Befugnis, geeignete Korrekturmaßnahmen zu ergreifen, einschließlich der Befugnis, die Bereitstellung eines Produkts auf dem Markt zu verbieten oder einzuschränken oder anzuordnen, dass das Produkt vom Markt genommen oder zurückgerufen wird, wenn der Wirtschaftsakteur keine geeigneten Maßnahmen ergreift oder wenn die Nichtkonformität oder das Risiko bestehen bleibt,</litera>
+          <litera buchstabe="i)">die Befugnis, Sanktionen gemäß Artikel <verweis norm="Art. 41">41</verweis> zu verhängen,</litera>
+          <litera buchstabe="j)">die Befugnis, auch unter falscher Identität Produktproben zu erwerben, sie zu überprüfen und im Wege der Nachkonstruktion (reverse engineering) zu analysieren, um Nichtkonformität festzustellen und Beweismaterial zu sichern,</litera>
+          <litera buchstabe="k)">sofern es keine anderen Möglichkeiten gibt, ein ernstes Risiko zu beseitigen, die Befugnis,
+            <litera buchstabe="i)">die Entfernung von Inhalten von einer Online-Schnittstelle, in der auf die betreffenden Produkte Bezug genommen wird, zu verlangen oder die ausdrückliche Anzeige eines Warnhinweises für Endnutzer, die auf die Online-Schnittstelle zugreifen, zu verlangen oder</litera>
+            <litera buchstabe="ii)">sofern eine Aufforderung nach Ziffer i nicht befolgt wurde, Anbieter von Diensten der Informationsgesellschaft anzuweisen, den Zugang zu der Online-Schnittstelle einzuschränken, unter anderem auch dadurch, dass ein einschlägiger Dritter zur Durchführung dieser Maßnahmen aufgefordert wird.</litera>
+          </litera>
+        </absatz>
+        <absatz zahl="(5)">Die Marktüberwachungsbehörden können alle Informationen, Dokumente, Erkenntnisse, Aussagen oder jede andere Information unabhängig von ihrem Speicherformat oder -medium als Beweismittel für die Zwecke ihrer Ermittlungen verwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Rückerstattung der Kosten der Marktüberwachungsbehörden</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten können ihre Marktüberwachungsbehörden ermächtigen, von den einschlägigen Wirtschaftsakteuren die Erstattung sämtlicher Kosten ihrer Tätigkeit im Zusammenhang mit Fällen von Nichtkonformität zu verlangen.</absatz>
+        <absatz zahl="(2)">Zu den in Absatz 1 genannten Kosten können die Kosten der Durchführung von Prüfungen, die Kosten für Maßnahmen gemäß Artikel <verweis norm="Art. 28">28</verweis> Absätze 1 und 2, die Kosten für die Verwahrung und für Tätigkeiten im Zusammenhang mit Produkten, bei denen eine Nichtkonformität festgestellt wurde und die vor ihrer Überlassung zum zollrechtlich freien Verkehr oder vor dem Inverkehrbringen einer Korrekturmaßnahme bedurften, zählen.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Marktüberwachungsmaßnahmen</titel>
+      <text>
+        <absatz zahl="(1)">Die Marktüberwachungsbehörden ergreifen geeignete Maßnahmen, wenn ein Produkt, für das die Harmonisierungsrechtsvorschriften der Union gelten, bei einem bestimmungsgemäßen Gebrauch oder beim Gebrauch unter Bedingungen, die nach vernünftigem Ermessen vorhersehbar sind, und bei ordnungsgemäßer Installation und Wartung
+          <litera buchstabe="a)">wahrscheinlich die Gesundheit oder Sicherheit der Nutzer gefährdet oder</litera>
+          <litera buchstabe="b)">nicht den geltenden Harmonisierungsrechtsvorschriften der Union entspricht.</litera>
+        </absatz>
+        <absatz zahl="(2)">Stellen die Marktüberwachungsbehörden einen Sachverhalt gemäß Absatz 1 Buchstaben a oder b fest, fordern sie den einschlägigen Wirtschaftsakteur unverzüglich auf, angemessene und verhältnismäßige Korrekturmaßnahmen zu ergreifen, um die Nichtkonformität oder das Risiko binnen eines von ihnen festzulegenden Zeitraums zu beenden.</absatz>
+        <absatz zahl="(3)">Für die Zwecke von Absatz 2 kann der Wirtschaftsakteur beispielsweise zur Ergreifung der folgenden Korrekturmaßnahmen aufgefordert werden:
+          <litera buchstabe="a)">Herstellung der Konformität des Produkts einschließlich der Berichtigung einer formellen Nichtkonformität gemäß den anwendbaren Harmonisierungsrechtsvorschriften der Union oder Sicherstellung, dass von dem Produkt kein Risiko mehr ausgeht,</litera>
+          <litera buchstabe="b)">Verhinderung der Bereitstellung des Produkts auf dem Markt,</litera>
+          <litera buchstabe="c)">unverzügliche Rücknahme vom Markt oder unverzüglicher Rückruf des Produkts und Warnung der Öffentlichkeit vor dem von dem Produkt ausgehenden Risiko,</litera>
+          <litera buchstabe="d)">Vernichtung des Produkts oder seiner Funktionsfähigkeit, oder Unbrauchbarmachung des Produkts auf andere Weise,</litera>
+          <litera buchstabe="e)">Anbringen geeigneter, eindeutig formulierter und leicht verständlicher Warnhinweise auf dem Produkt, mit denen auf die möglicherweise von dem Produkt ausgehenden Risiken aufmerksam gemacht wird, in der oder den von dem Mitgliedstaat, in dem das Produkt auf dem Markt bereitgestellt wird, bestimmten Sprache bzw. Sprachen,</litera>
+          <litera buchstabe="f)">Festlegung von Vorbedingungen für die Bereitstellung des betreffenden Produkts auf dem Markt,</litera>
+          <litera buchstabe="g)">unverzügliche Warnung der von dem Risiko betroffenen Endnutzer in geeigneter Form, auch durch Veröffentlichung besonderer Warnhinweise in der oder den von dem Mitgliedstaat, in dem das Produkt auf dem Markt bereitgestellt wird, bestimmten Sprache bzw. Sprachen.</litera>
+        </absatz>
+        <absatz zahl="(4)">Die in Absatz 3 Buchstaben e, f und g aufgeführten Korrekturmaßnahmen dürfen nur in den Fällen verlangt werden, in denen das Produkt nur unter bestimmten Bedingungen und nur bei bestimmten Endnutzern ein Risiko darstellen könnte.</absatz>
+        <absatz zahl="(5)">Ergreift der Wirtschaftsakteur keine Korrekturmaßnahmen nach Absatz 3 oder wird die Nichtkonformität oder das Risiko nach Absatz 1 nicht beseitigt, stellen die Marktüberwachungsbehörden sicher, dass das Produkt vom Markt genommen oder zurückgerufen wird oder dass seine Bereitstellung auf dem Markt untersagt oder eingeschränkt wird und dass die Öffentlichkeit, die Kommission und die anderen Mitgliedstaaten entsprechend informiert werden.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Unterrichtung der Kommission und der anderen Mitgliedstaaten nach Absatz 5 dieses Artikels erfolgt unter Rückgriff auf das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem.</satz>
+          <satz zahl="2">Diese Unterrichtung erfüllt außerdem die Anforderungen an die Meldepflicht für die anwendbaren Schutzklauselverfahren der Harmonisierungsrechtsvorschriften der Union.</satz>
+        </absatz>
+        <absatz zahl="(7)">Wird eine nationale Maßnahme gemäß dem anwendbaren Schutzklauselverfahren als gerechtfertigt erachtet oder kam keine Marktüberwachungsbehörde eines anderen Mitgliedstaats nach Artikel <verweis norm="Art. 11">11</verweis> Absatz 9 zu einem gegenteiligen Schluss, so ergreifen die zuständigen Marktüberwachungsbehörden in den anderen Mitgliedstaaten die erforderlichen Maßnahmen gegenüber dem nichtkonformen Produkt und geben die einschlägigen Informationen in das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem ein.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Verwendung von Informationen sowie von Berufs- und Geschäftsgeheimnissen</titel>
+      <text>
+        <satz zahl="1">Die Marktüberwachungsbehörden üben ihre Tätigkeiten mit einem hohen Maß an Transparenz aus und machen der Öffentlichkeit alle Informationen zugänglich, die ihrer Ansicht nach für den Schutz der Interessen der Endnutzer in der Union von Bedeutung sind.</satz>
+        <satz zahl="2">Die Marktüberwachungsbehörden wahren den Grundsatz der Vertraulichkeit und des Berufs- und Geschäftsgeheimnisses und schützen personenbezogene Daten nach Maßgabe des Unionsrechts und des nationalen Rechts.</satz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Verfahrensrechte für Wirtschaftsakteure</titel>
+      <text>
+        <absatz zahl="(1)">Jede Maßnahme, Entscheidung oder Anordnung, die von den Marktüberwachungsbehörden gemäß den Harmonisierungsrechtsvorschriften der Union oder dieser Verordnung ergriffen, getroffen oder erlassen wird, muss eine genaue Angabe ihrer Grundlage enthalten.</absatz>
+        <absatz zahl="(2)">Derartige Maßnahmen, Entscheidungen oder Anordnungen werden dem betroffenen Wirtschaftsakteur unverzüglich bekannt gegeben; dabei wird ihm auch mitgeteilt, welche Rechtsmittel ihm aufgrund der Rechtsvorschriften des betreffenden Mitgliedstaats zur Verfügung stehen und innerhalb welcher Fristen sie einzulegen sind.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Bevor eine Maßnahme, Entscheidung oder Anordnung gemäß Absatz 1 ergriffen, getroffen oder erlassen wird, erhält der betroffene Wirtschaftsakteur Gelegenheit, sich innerhalb einer angemessenen Frist, die nicht kürzer als zehn Arbeitstage sein darf, zu äußern, es sei denn, dies ist nicht möglich, weil die Dringlichkeit der Maßnahme, der Entscheidung oder der Anordnung aufgrund von Anforderungen der einschlägigen Harmonisierungsrechtsvorschriften der Union über Gesundheit, Sicherheit oder andere Gründe im Zusammenhang mit dem öffentlichen Interesse dem entgegensteht.</unterabsatz>
+          <unterabsatz zahl="[2]">Wird eine Maßnahme, Entscheidung oder Anordnung ergriffen, getroffen oder erlassen, ohne dem Wirtschaftsakteur Gelegenheit zur Äußerung zu geben, so ist dies möglichst rasch nachzuholen, und die Maßnahme, Entscheidung oder Anordnung ist umgehend von der Marktüberwachungsbehörde zu überprüfen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Produkte, mit denen ein ernstes Risiko verbunden ist</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Marktüberwachungsbehörden tragen dafür Sorge, dass Produkte, von denen ein ernstes Risiko ausgeht, zurückgerufen oder vom Markt genommen werden, sofern es keine andere wirksame Möglichkeit zur Beseitigung des ernsten Risikos gibt, oder dass ihre Bereitstellung auf dem Markt untersagt wird.</satz>
+          <satz zahl="2">Die Marktüberwachungsbehörden benachrichtigen die Kommission unverzüglich gemäß Artikel <verweis norm="Art. 20">20</verweis> hierüber.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Entscheidung, ob mit einem Produkt ein ernstes Risiko verbunden ist oder nicht, wird auf der Grundlage einer angemessenen Risikobewertung unter Berücksichtigung der Art der Gefahr und der Wahrscheinlichkeit ihres Eintritts getroffen.</satz>
+          <satz zahl="2">Die Möglichkeit, einen höheren Sicherheitsgrad zu erreichen, und die Verfügbarkeit anderer Produkte, mit denen ein geringeres Risiko verbunden ist, sind keine ausreichenden Gründe für die Annahme, dass mit einem Produkt ein ernstes Risiko verbunden ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>System zum raschen Informationsaustausch</titel>
+      <text>
+        <absatz zahl="(1)">Ergreift eine Marktüberwachungsbehörde eine Maßnahme nach Artikel <verweis norm="Art. 19">19</verweis> oder beabsichtigt das und ist sie der Auffassung, dass die Gründe für die Maßnahme oder die Auswirkungen dieser Maßnahme über das Hoheitsgebiet ihres Mitgliedstaats hinausreichen, so meldet sie der Kommission die getroffene Maßnahme unverzüglich gemäß Absatz 4. Außerdem informiert die Marktüberwachungsbehörde die Kommission unverzüglich über die Änderung oder die Rücknahme einer solchen Maßnahme.</absatz>
+        <absatz zahl="(2)">Ist ein Produkt, mit dem ein ernstes Risiko verbunden ist, auf dem Markt bereitgestellt worden, so melden die Marktüberwachungsbehörden der Kommission ferner unverzüglich alle von einem Wirtschaftsakteur ergriffenen und ihr mitgeteilten freiwilligen Maßnahmen.</absatz>
+        <absatz zahl="(3)">Die Übermittlung der Informationen nach den Absätzen 1 und 2 enthält alle verfügbaren Angaben, insbesondere die erforderlichen Daten für die Identifizierung des Produkts, die Herkunft und Lieferkette des Produkts, die mit dem Produkt verbundenen Risiken, die Art und die Dauer der getroffenen nationalen Maßnahme sowie die von Wirtschaftsakteuren freiwillig getroffenen Maßnahmen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Für die Zwecke der Absätze 1, 2 und 3 dieses Artikels findet das System zum raschen Informationsaustausch (RAPEX - Rapid Information Exchange System) gemäß Artikel <verweis norm="Art. 12">12</verweis> der Richtlinie 2001/95/EG Anwendung.</satz>
+          <satz zahl="2">Artikel <verweis norm="Art. 12">12</verweis> Absätze 2, 3 und 4 jener Richtlinie gelten entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Kommission stellt eine Datenschnittstelle zwischen dem RAPEX-System und dem in Artikel <verweis norm="Art. 34">34</verweis> genannten Informations- und Kommunikationssystem bereit und betreibt diese, damit Daten keinesfalls doppelt eingegeben werden müssen.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Unionsprüfeinrichtungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Unionsprüfeinrichtungen dienen dem Zweck, einen Beitrag zur Verbesserung der Laborkapazitäten sowie von Zuverlässigkeit und Kohärenz der Prüfungen für Zwecke der Marktüberwachung innerhalb der Union zu leisten.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Kommission kann für die Zwecke von Absatz 1 eine öffentliche Prüfeinrichtung eines Mitgliedstaats als Unionsprüfeinrichtung für bestimmte Produktkategorien oder für bestimmte mit einer Produktkategorie verbundene Risiken benennen.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission kann außerdem eine ihrer eigenen Prüfeinrichtungen als Unionsprüfeinrichtung für bestimmte Produktkategorien oder für bestimmte mit einer Produktkategorie verbundene Risiken oder für Produkte, für die es gar keine oder keine ausreichenden Prüfkapazitäten gibt, benennen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Unionsprüfeinrichtungen werden gemäß der Verordnung (EG) Nr. 765/2008 akkreditiert.</absatz>
+        <absatz zahl="(4)">Die Benennung von Unionsprüfeinrichtungen berührt nicht das Recht der Marktüberwachungsbehörden, des Netzwerks und der Kommission, Prüfeinrichtungen für die Zwecke ihrer Tätigkeiten auszuwählen.</absatz>
+        <absatz zahl="(5)">Benannte Unionsprüfeinrichtungen erbringen ihre Dienstleistungen ausschließlich den Marktüberwachungsbehörden, dem Netzwerk, der Kommission und sonstigen staatlichen oder zwischenstaatlichen Einrichtungen.</absatz>
+        <absatz zahl="(6)">Die Unionsprüfeinrichtungen erfüllen im Rahmen ihres Zuständigkeitsbereichs die folgenden Aufgaben:
+          <litera buchstabe="a)">Durchführung von Produktprüfungen auf Ersuchen der Marktüberwachungsbehörden, des Netzwerks oder der Kommission,</litera>
+          <litera buchstabe="b)">auf Anfrage des Netzwerks unabhängige Beratung in fachlichen oder wissenschaftlichen Fragen,</litera>
+          <litera buchstabe="c)">Entwicklung neuer Analyseverfahren und -methoden.</litera>
+        </absatz>
+        <absatz zahl="(7)">Die in Absatz 6 dieses Artikels genannten Tätigkeiten werden vergütet und können von der Union im Einklang mit Artikel <verweis norm="Art. 36">36</verweis> Absatz 2 finanziert werden.</absatz>
+        <absatz zahl="(8)">Die Unionsprüfeinrichtungen können im Einklang mit Artikel <verweis norm="Art. 36">36</verweis> Absatz 2 eine Finanzierung von der Union erhalten, um ihre Prüfkapazitäten zu erweitern oder neue Prüfkapazitäten für bestimmte Produktkategorien oder für bestimmte mit einer Produktkategorie verbundene Risiken, für die es keine oder unzureichende Prüfkapazitäten gibt, zu schaffen.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte zur Festlegung der Verfahren für die Benennung von Unionsprüfeinrichtungen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 43">43</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Grenzübergreifende Amtshilfe</titel>
+    </gliederung>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Amtshilfe</titel>
+      <text>
+        <absatz zahl="(1)">Zwischen den Marktüberwachungsbehörden der Mitgliedstaaten und zwischen den Marktüberwachungsbehörden, der Kommission und den zuständigen Agenturen der Union finden eine effiziente Zusammenarbeit und ein effizienter Informationsaustausch statt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist eine Marktüberwachungsbehörde wegen der Unzugänglichkeit bestimmter Informationen nicht in der Lage, ihre Ermittlungen abzuschließen, obwohl sie alle angemessenen Anstrengungen unternommen hat, diese Informationen zu erhalten, kann sie ein begründetes Ersuchen an die Marktüberwachungsbehörde eines anderen Mitgliedstaats richten, bei der der Zugang zu den Informationen durchgesetzt werden kann.</satz>
+          <satz zahl="2">In diesem Fall übermittelt die ersuchte Behörde der ersuchenden Behörde unverzüglich, spätestens aber innerhalb von 30 Tagen, alle Informationen, die die ersuchte Behörde für die Feststellung, ob ein Produkt nicht konform ist, für erforderlich erachtet.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die ersuchte Behörde unternimmt geeignete Ermittlungen oder ergreift andere Maßnahmen, die geeignet sind, um die angeforderten Auskünfte zu beschaffen.</satz>
+          <satz zahl="2">Gegebenenfalls werden diese Ermittlungen mit der Unterstützung anderer Marktüberwachungsbehörden durchgeführt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Zuständigkeit für die eingeleitete Ermittlung bleibt bei der ersuchenden Behörde, es sei denn, die ersuchte Behörde erklärt sich zur Übernahme der Zuständigkeit bereit.</absatz>
+        <absatz zahl="(5)">In hinreichend begründeten Fällen kann eine ersuchte Behörde ein Ersuchen um Informationen nach Absatz 2 ablehnen, wenn:
+          <litera buchstabe="a)">die ersuchende Behörde nicht hinreichend nachgewiesen hat, dass die angefragten Informationen für die Feststellung der Nichtkonformität erforderlich sind,</litera>
+          <litera buchstabe="b)">die ersuchte Behörde stichhaltige Gründe vorlegt, aus denen hervorgeht, dass eine Befolgung des Ersuchens die Wahrnehmung ihrer eigenen Aufgaben erheblich beeinträchtigen würde.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Durchsetzungsersuchen</titel>
+      <text>
+        <absatz zahl="(1)">Falls die Beendigung einer Nichtkonformität eines Produkts Maßnahmen innerhalb des Hoheitsbereichs eines anderen Mitgliedstaats erfordert und diese Maßnahmen nicht mit den Anforderungen nach Artikel <verweis norm="Art. 16">16</verweis> Absatz 7 abgedeckt sind, kann eine ersuchende Behörde ein ordnungsgemäß begründetes Durchsetzungsersuchen an eine ersuchte Behörde in dem anderen Mitgliedstaat richten.</absatz>
+        <absatz zahl="(2)">Die ersuchte Behörde ergreift unverzüglich alle geeigneten und erforderlichen Durchsetzungsmaßnahmen, indem sie die ihr gemäß dieser Verordnung übertragenen Befugnisse ausübt, um einen Fall von Nichtkonformität zu beenden, und indem sie die in Artikel <verweis norm="Art. 14">14</verweis> vorgesehenen Befugnisse sowie etwaige im nationalen Recht vorgesehene zusätzliche Befugnisse ausübt.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die ersuchte Behörde informiert die ersuchende Behörde über die in Absatz 2 genannten Maßnahmen, die ergriffen wurden oder ergriffen werden sollen.</unterabsatz>
+          <unterabsatz zahl="[2]">Eine ersuchte Behörde kann ein Durchsetzungsersuchen ablehnen, wenn
+            <litera buchstabe="a)">die ersuchte Behörde zu dem Schluss kommt, dass die ersuchende Behörde nicht genügend Informationen bereitgestellt hat,</litera>
+            <litera buchstabe="b)">die ersuchte Behörde der Ansicht ist, dass das Ersuchen gegen die Harmonisierungsrechtsvorschriften der Union verstößt,</litera>
+            <litera buchstabe="c)">die ersuchte Behörde vernünftige Gründe vorlegt, aus denen hervorgeht, dass eine Befolgung des Ersuchens die Wahrnehmung ihrer eigenen Aufgaben erheblich beeinträchtigen würde.</litera>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Verfahren für Amtshilfeersuchen</titel>
+      <text>
+        <absatz zahl="(1)">Bevor die ersuchende Behörde ein Ersuchen nach den Artikeln <verweis norm="Art. 22">22</verweis> und <verweis norm="Art. 23">23</verweis> stellt, ist sie bestrebt, selbst alle sinnvollerweise möglichen Ermittlungen durchzuführen.</absatz>
+        <absatz zahl="(2)">Bei Ersuchen gemäß den Artikeln <verweis norm="Art. 22">22</verweis> oder <verweis norm="Art. 23">23</verweis> erteilt die ersuchende Behörde alle verfügbaren Auskünfte, einschließlich aller erforderlichen und nur in dem Mitgliedstaat der ersuchenden Behörde verfügbaren Beweismittel, damit die ersuchte Behörde dem Ersuchen nachkommen kann.</absatz>
+        <absatz zahl="(3)">Für Ersuchen gemäß den Artikeln <verweis norm="Art. 22">22</verweis> und <verweis norm="Art. 23">23</verweis> sowie alle damit verbundenen Mitteilungen sind die elektronischen Standardformulare mithilfe des in Artikel <verweis norm="Art. 34">34</verweis> genannten Informations- und Kommunikationssystems zu verwenden.</absatz>
+        <absatz zahl="(4)">Die Kommunikation findet entweder direkt zwischen den beteiligten Marktüberwachungsbehörden oder über die zentralen Verbindungsstellen der betreffenden Mitgliedstaaten statt.</absatz>
+        <absatz zahl="(5)">Die für Ersuchen gemäß den Artikeln <verweis norm="Art. 22">22</verweis> und <verweis norm="Art. 23">23</verweis> sowie alle damit verbundenen Mitteilungen zu verwendenden Sprachen werden von den betroffenen zuständigen Marktüberwachungsbehörden gemeinsam festgelegt.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Kann von den betroffenen Marktüberwachungsbehörden kein Einvernehmen über die zu verwendenden Sprachen erzielt werden, dann sind Ersuchen gemäß den Artikeln <verweis norm="Art. 22">22</verweis> und <verweis norm="Art. 23">23</verweis> in der Amtssprache des Mitgliedstaats der ersuchenden Behörde und die Antworten auf diese Ersuchen in der Amtssprache des Mitgliedstaats der ersuchten Behörde zu übermitteln.</satz>
+          <satz zahl="2">In einem solchen Fall lassen die ersuchende Behörde und die ersuchte Behörde die Ersuchen, Antworten oder sonstigen Dokumente, die sie von der jeweils anderen Behörde erhalten, übersetzen.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem stellt den beteiligten zentralen Verbindungsstellen strukturierte Informationen über Amtshilfefälle bereit.</satz>
+          <satz zahl="2">Die zentralen Verbindungsstellen leisten unter Rückgriff auf diese Informationen die erforderliche Unterstützung bei der Amtshilfe.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>KAPITEL VII</bezeichnung>
+      <titel>Produkte, die auf den Unionsmarkt Gelangen</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Kontrollen von Produkten, die auf den Unionsmarkt gelangen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten benennen die Zollbehörden, eine oder mehrere Marktüberwachungsbehörden oder jede andere Behörde in ihrem Hoheitsgebiet als die Behörden, die für Kontrollen von Produkten, die auf den Unionsmarkt gelangen, zuständig sind.</unterabsatz>
+          <unterabsatz zahl="[2]">Jeder Mitgliedstaat unterrichtet die Kommission und die anderen Mitgliedstaaten durch das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem über die gemäß Unterabsatz 1 benannten Behörden und deren Zuständigkeitsbereiche.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die nach Absatz 1 benannten Behörden verfügen über die erforderlichen Befugnisse und Ressourcen zur ordnungsgemäßen Wahrnehmung ihrer in jenem Absatz genannten Aufgaben.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Dem Unionsrecht unterliegende Produkte, die in das Zollverfahren „Überlassung zum zollrechtlich freien Verkehr“ überführt werden sollen, werden von den nach Absatz 1 benannten Behörden Kontrollen unterzogen.</satz>
+          <satz zahl="2">Die Behörden führen diese Kontrollen auf der Grundlage von Risikoanalysen nach den Artikeln <verweis norm="Art. 46">46</verweis> und <verweis norm="Art. 47">47</verweis> der Verordnung (EU) Nr. 952/2013 und – falls angezeigt – auf der Grundlage des risikobasierten Ansatzes gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 3 Unterabsatz 2 der vorliegenden Verordnung durch.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Risikobezogene Informationen werden ausgetauscht zwischen:
+            <litera buchstabe="a)">den nach Absatz 1 dieses Artikels benannten Behörden gemäß Artikel <verweis norm="Art. 47">47</verweis> Absatz 2 der Verordnung (EU) Nr. 952/2013, und</litera>
+            <litera buchstabe="b)">den Zollbehörden gemäß Artikel <verweis norm="Art. 46">46</verweis> Absatz 5 der Verordnung (EU) Nr. 952/2013.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Wenn Zollbehörden am ersten Eingangsort Grund zur Annahme haben, dass dem Unionsrecht unterliegende Produkte, die sich in vorübergehender Verwahrung oder in einem anderen Zollverfahren als der „Überlassung zum zollrechtlich freien Verkehr“ befinden, nicht mit dem anwendbaren Unionsrecht konform sind oder ein Risiko darstellen, übermitteln sie der zuständigen Bestimmungszollstelle alle sachdienlichen Informationen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Marktüberwachungsbehörden informieren die nach Absatz 1 benannten Behörden über die Produktkategorien oder die Identität der Wirtschaftsakteure, bei denen ein höheres Risiko der Nichtkonformität festgestellt wurde.</absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Bis zum 31. März eines jeden Jahres übermitteln die Mitgliedstaaten der Kommission detaillierte statistische Daten über im vorausgegangenen Kalenderjahr durch die nach Absatz 1 benannten Behörden durchgeführte Kontrollen von Produkten, die dem Unionsrecht unterliegen.</satz>
+            <satz zahl="2">Die statistischen Daten umfassen die Anzahl der Eingriffe im Bereich von Kontrollen solcher Produkte im Hinblick auf Produktsicherheit und -konformität.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission erstellt jedes Jahr bis zum 30. Juni einen Bericht, in dem die von den Mitgliedstaaten vorgelegten Informationen für das vorangegangene Kalenderjahr und eine Analyse der übermittelten Daten enthalten sind.</satz>
+            <satz zahl="2">Der Bericht wird in dem in Artikel <verweis norm="Art. 34">34</verweis> genannten Informations- und Kommunikationssystem veröffentlicht.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">Erlangt die Kommission Kenntnis davon, dass von Produkten, die dem Unionsrecht unterliegen und aus einem Drittstaat eingeführt werden, ein ernstes Risiko ausgeht, so empfiehlt sie dem betreffenden Mitgliedstaat, geeignete Marktüberwachungsmaßnahmen zu ergreifen.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Um eine einheitliche Durchsetzung des Unionsrechts zu gewährleisten, die Kontrolle von Produkten, die auf den Unionsmarkt gelangen, zu stärken und ein wirksames und einheitliches Maß solcher Kontrollen sicherzustellen, kann die Kommission nach Konsultation des Netzwerks Durchführungsrechtsakte erlassen um Referenzwerte und Techniken für Überprüfungen auf der Grundlage einer gemeinsamen Risikoanalyse auf Unionsebene festzulegen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 43">43</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die Kommission legt ferner im Wege von Durchführungsrechtsakten die Details der gemäß Absatz 6 dieses Artikels vorzulegenden Daten fest.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 43">43</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Aussetzung der Überlassung zum zollrechtlich freien Verkehr</titel>
+      <text>
+        <absatz zahl="(1)">Die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden setzen die Überlassung eines Produkts zum zollrechtlich freien Verkehr aus, wenn im Rahmen der Kontrollen gemäß Artikel <verweis norm="Art. 25">25</verweis> Absatz 3 festgestellt wird, dass
+          <litera buchstabe="a)">dem Produkt nicht die im Unionsrecht vorgeschriebenen Unterlagen beiliegen oder begründete Zweifel an der Echtheit, der Richtigkeit oder der Vollständigkeit dieser Unterlagen bestehen,</litera>
+          <litera buchstabe="b)">das Produkt nicht nach dem darauf anwendbaren Unionsrecht gekennzeichnet oder etikettiert ist,</litera>
+          <litera buchstabe="c)">das Produkt eine CE-Kennzeichnung oder eine andere nach dem darauf anwendbaren Unionsrecht vorgeschriebene Kennzeichnung trägt, die auf nicht wahrheitsgemäße oder irreführende Weise angebracht worden ist,</litera>
+          <litera buchstabe="d)">der Name, der eingetragene Handelsname oder die eingetragene Handelsmarke und die Kontaktangaben, einschließlich der Postanschrift, eines Wirtschaftsakteurs, der für das Produkt, das bestimmten Harmonisierungsrechtsvorschriften der Union unterliegt, zuständig ist, nicht gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 4 angegeben oder erkennbar sind, oder</litera>
+          <litera buchstabe="e)">aus anderen Gründen Anlass zu der Annahme besteht, dass das Produkt den für es geltenden Harmonisierungsrechtsvorschriften der Union nicht entspricht oder dass es ein ernstes Risiko für Gesundheit, Sicherheit, Umwelt oder ein anderes öffentliches Interesse nach Artikel <verweis norm="Art. 1">1</verweis> darstellt.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden melden den Marktüberwachungsbehörden unverzüglich eine etwaige Aussetzung der Überlassung im Sinne von Absatz 1 dieses Artikels.</absatz>
+        <absatz zahl="(3)">Falls die Marktüberwachungsbehörden berechtigten Grund zu der Annahme haben, dass ein Produkt nicht den für es geltenden Harmonisierungsrechtsvorschriften der Union entspricht oder ein ernstes Risiko darstellt, ersuchen sie die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden, das Verfahren für die Überlassung zum zollrechtlich freien Verkehr auszusetzen.</absatz>
+        <absatz zahl="(4)">Meldungen nach Absatz 2 und Ersuchen nach Absatz 3 des vorliegenden Artikels können mithilfe des in Artikel <verweis norm="Art. 34">34</verweis> genannten Informations- und Kommunikationssystems erfolgen, wobei auch auf elektronische Schnittstellen – sofern verfügbar – zwischen diesem System und den von den Zollbehörden verwendeten Systemen zurückgegriffen werden kann.</absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Überlassung zum zollrechtlich freien Verkehr</titel>
+      <text>
+        <unterabsatz zahl="[1]">Wurde die Überlassung eines Produkts zum zollrechtlich freien Verkehr gemäß Artikel <verweis norm="Art. 26">26</verweis> ausgesetzt, so ist dieses Produkt zum zollrechtlich freien Verkehr zu überlassen, wenn alle übrigen Anforderungen und Förmlichkeiten für diese Überlassung sowie eine der folgenden Voraussetzungen erfüllt sind:
+          <litera buchstabe="a)">Innerhalb von vier Arbeitstagen nach der Aussetzung wurden die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden von den Marktüberwachungsbehörden nicht gebeten, die Aussetzung aufrechtzuerhalten.</litera>
+          <litera buchstabe="b)">Die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden wurden von den Marktüberwachungsbehörden über deren Zustimmung zur Überlassung zum zollrechtlich freien Verkehr in Kenntnis gesetzt.</litera>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Die Überlassung zum zollrechtlich freien Verkehr gilt nicht als Nachweis für die Konformität mit dem Unionsrecht.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Ablehnung der Überlassung zum zollrechtlich freien Verkehr</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Kommen die Marktüberwachungsbehörden zu dem Ergebnis, dass von einem Produkt ein ernstes Risiko ausgeht, treffen sie Maßnahmen, um das Inverkehrbringen des Produkts zu untersagen, und fordern die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden auf, es nicht zum zollrechtlich freien Verkehr zu überlassen.</satz>
+            <satz zahl="2">Außerdem verpflichten sie diese Behörden, den folgenden Hinweis in das Zoll-Datenverarbeitungssystem und gegebenenfalls in die dem Produkt beigefügte Warenrechnung und in alle sonstigen einschlägigen Begleitunterlagen aufzunehmen: „Gefährliches Produkt – Überlassung zum zollrechtlich freien Verkehr nicht gestattet – Verordnung (EU) 2019/1020“.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Marktüberwachungsbehörden geben diese Informationen unverzüglich in das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem ein.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Kommen die Marktüberwachungsbehörden zu dem Ergebnis, dass ein Produkt nicht in Verkehr gebracht werden darf, weil es dem anwendbaren Unionsrecht nicht entspricht, treffen sie Maßnahmen, um das Inverkehrbringen des Produkts zu untersagen, und fordern die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden auf, es nicht zum zollrechtlich freien Verkehr zu überlassen.</satz>
+            <satz zahl="2">Außerdem fordern sie diese Behörden auf, den folgenden Hinweis in das Zoll-Datenverarbeitungssystem und gegebenenfalls in die dem Produkt beigefügte Warenrechnung und in alle sonstigen einschlägigen Begleitunterlagen aufzunehmen: „Nichtkonformes Produkt – Überlassung zum zollrechtlich freien Verkehr nicht gestattet – Verordnung (EU) 2019/1020“.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Marktüberwachungsbehörden geben diese Informationen unverzüglich in das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem ein.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Wird ein in Absatz 1 oder 2 genanntes Produkt anschließend für ein anderes Zollverfahren als die Überlassung zum zollrechtlich freien Verkehr angemeldet und erheben die Marktüberwachungsbehörden keinen Einwand, werden ebenfalls die in Absatz 1 oder 2 genannten Hinweise unter den gleichen Voraussetzungen wie in Absatz 1 oder 2 vorgeschrieben in die Unterlagen für dieses Verfahren aufgenommen.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Wenn sie dies für erforderlich und verhältnismäßig erachten, können die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden ein Produkt, das ein Risiko für die Gesundheit und Sicherheit von Endnutzern darstellt, vernichten oder auf andere Weise unbrauchbar machen.</satz>
+            <satz zahl="2">Die Kosten einer solchen Maßnahme trägt die natürliche oder juristische Person, die das Produkt für die Überlassung zum zollrechtlich freien Verkehr angemeldet hat.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Artikel <verweis norm="Art. 197">197</verweis> und <verweis norm="Art. 198">198</verweis> der Verordnung (EU) Nr. 952/2013 gelten entsprechend.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>KAPITEL VIII</bezeichnung>
+      <titel>Koordinierte Durchsetzung und Internationale Zusammenarbeit</titel>
+    </gliederung>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Unionsnetzwerk für Produktkonformität</titel>
+      <text>
+        <absatz zahl="(1)">Hiermit wird ein Unionsnetzwerk für Produktkonformität (im Folgenden „Netzwerk“) eingerichtet.</absatz>
+        <absatz zahl="(2)">Das Netzwerk soll als Plattform für eine strukturierte Koordinierung und Zusammenarbeit zwischen den vollziehenden Behörden der Mitgliedstaaten und der Kommission dienen und eine Straffung der Marktüberwachungspraktiken in der Union ermöglichen, um so die Wirksamkeit der Marktüberwachung zu verbessern.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Zusammensetzung und Funktionsweise des Netzwerks</titel>
+      <text>
+        <absatz zahl="(1)">Das Netzwerk besteht aus Vertretern der einzelnen Mitgliedstaaten einschließlich eines Vertreters der zentralen Verbindungsstelle nach Artikel <verweis norm="Art. 10">10</verweis> und – auf Wunsch – eines nationalen Sachverständigen, den Vorsitzenden der ADCO und Vertretern der Kommission.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Für die einheitliche Anwendung der Harmonisierungsrechtsvorschriften der Union werden getrennte oder gemeinsame ADCO eingesetzt.</satz>
+            <satz zahl="2">Die ADCO setzen sich aus Vertretern der nationalen Marktüberwachungsbehörden und gegebenenfalls Vertretern der zentralen Verbindungsstellen zusammen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Sitzungen der ADCOs sind ausschließlich für Vertreter der Marktüberwachungsbehörden und die Kommission bestimmt.</unterabsatz>
+          <unterabsatz zahl="[3]">Einschläge Interessenträger wie Organisationen, die die Interessen der Wirtschaft, kleiner und mittlerer Unternehmen (KMU), der Verbraucher, der Prüflabore und der Normungs- und Konformitätsbewertungsstellen auf Unionsebene vertreten, können je nach zu erörterndem Gegenstand zu den Sitzungen der ADCO eingeladen werden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission unterstützt und fördert die Zusammenarbeit zwischen den Marktüberwachungsbehörden durch das Netzwerk und nimmt an den Sitzungen des Netzwerks, seiner Untergruppen und der ADCO teil.</absatz>
+        <absatz zahl="(4)">Das Netzwerk tritt in regelmäßigen Abständen sowie – falls nötig – auf begründetes Ersuchen der Kommission oder eines Mitgliedstaats zusammen.</absatz>
+        <absatz zahl="(5)">Das Netzwerk kann ständige oder nichtständige Untergruppen zu spezifischen Fragen und Aufgaben einrichten.</absatz>
+        <absatz zahl="(6)">Das Netzwerk kann Sachverständige und andere Dritte, darunter auch Organisationen, die die Interessen der Wirtschaft, KMU, der Verbraucher, der Prüflabore und der Normungs- und Konformitätsbewertungsstellen auf Unionsebene vertreten, als Beobachter zu den Sitzungen einladen oder dazu auffordern, schriftliche Stellungnahmen einzureichen.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Das Netzwerk bemüht sich nach Kräften, ein Einvernehmen zu erzielen.</satz>
+          <satz zahl="2">Beschlüsse des Netzwerks sind rechtlich nicht bindende Empfehlungen.</satz>
+        </absatz>
+        <absatz zahl="(8)">Das Netzwerk gibt sich eine Geschäftsordnung.</absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Rolle und Aufgaben des Netzwerks</titel>
+      <text>
+        <absatz zahl="(1)">Bei der Wahrnehmung seiner Aufgaben nach Absatz 2 befasst sich das Netzwerk mit allgemeinen übergreifenden Themen der Marktüberwachung und zielt darauf ab, die Zusammenarbeit zwischen den zentralen Verbindungsstellen und der Kommission zu verbessern.</absatz>
+        <absatz zahl="(2)">Das Netzwerk nimmt folgende Aufgaben wahr:
+          <litera buchstabe="a)">Es bereitet sein Arbeitsprogramm vor, nimmt es an und überwacht seine Durchführung.</litera>
+          <litera buchstabe="b)">Es fördert die Ermittlung gemeinsamer Prioritäten bei Marktüberwachungsaktivitäten und den sektorübergreifenden Austausch von Informationen über Produktbewertungen einschließlich Risikobewertungen, Prüfmethoden und Ergebnissen, über aktuelle wissenschaftliche Entwicklungen, neue Technologien, neu auftretende Risiken und andere für die Überwachungstätigkeiten relevante Aspekte sowie über die Umsetzung der nationalen Marktüberwachungsstrategien und -aktivitäten.</litera>
+          <litera buchstabe="c)">Es koordiniert die ADCO und deren Arbeit.</litera>
+          <litera buchstabe="d)">Es organisiert sektorübergreifende gemeinsame Marktüberwachungs- und Prüfprojekte und legt deren Prioritäten fest.</litera>
+          <litera buchstabe="e)">Es pflegt den Austausch von Fachwissen und über bewährte Verfahren, insbesondere für die Durchführung von nationalen Marktüberwachungsstrategien.</litera>
+          <litera buchstabe="f)">Es erleichtert die Organisation von Schulungs- und Austauschprogrammen für Personal.</litera>
+          <litera buchstabe="g)">Es organisiert gemeinsam mit der Kommission Informationskampagnen und Programme für freiwillige gegenseitige Besuche unter den Marktüberwachungsbehörden.</litera>
+          <litera buchstabe="h)">Es erörtert Fragen, die sich aus dem Verfahren für die grenzübergreifende Amtshilfe ergeben.</litera>
+          <litera buchstabe="i)">Es trägt zur Ausarbeitung von Leitlinien für die wirkungsvolle und einheitliche Anwendung dieser Verordnung bei.</litera>
+          <litera buchstabe="j)">Es schlägt die Finanzierung der in Artikel <verweis norm="Art. 36">36</verweis> genannten Tätigkeiten vor.</litera>
+          <litera buchstabe="k)">Es trägt zu einer einheitlichen Verwaltungspraxis bei der Marktüberwachung in den Mitgliedstaaten bei.</litera>
+          <litera buchstabe="l)">Es berät und unterstützt die Kommission bei Fragen im Zusammenhang mit der Weiterentwicklung des RAPEX und des in Artikel <verweis norm="Art. 34">34</verweis> genannten Informations- und Kommunikationssystems.</litera>
+          <litera buchstabe="m)">Es fördert die Zusammenarbeit und den Austausch von Fachwissen und über bewährte Verfahren zwischen den Marktüberwachungsbehörden und den für die Kontrollen an den Außengrenzen der Union zuständigen Behörden.</litera>
+          <litera buchstabe="n)">Es fördert und erleichtert die Zusammenarbeit mit weiteren einschlägigen Netzwerken und Gruppen, um die Möglichkeiten der Verwendung neuer Technologien für die Marktüberwachung und die Rückverfolgbarkeit von Produkten auszuloten.</litera>
+          <litera buchstabe="o)">Es bewertet regelmäßig die nationalen Marktüberwachungsstrategien, und zwar erstmalig bis spätestens 16. Juli 2024.</litera>
+          <litera buchstabe="p)">Es befasst sich mit weiteren Problemen der Aktivitäten in seinem Zuständigkeitsbereich, um zum wirksamen Funktionieren der Marktüberwachung in der Union beizutragen.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <titel>Rolle und Aufgaben der Gruppen zur administrativen Zusammenarbeit</titel>
+      <text>
+        <absatz zahl="(1)">Bei der Wahrnehmung der in Absatz 2 genannten Aufgaben gehen die ADCO auf spezifische Fragen der Marktüberwachung und sektorspezifische Angelegenheiten ein.</absatz>
+        <absatz zahl="(2)">Die ADCO haben folgende Aufgaben:
+          <litera buchstabe="a)">Erleichterung der einheitlichen Anwendung der Harmonisierungsrechtsvorschriften der Union in ihrem Zuständigkeitsbereich, um die Effizienz der Marktüberwachung im gesamten Binnenmarkt zu erhöhen,</litera>
+          <litera buchstabe="b)">Förderung der Kommunikation zwischen den Marktüberwachungsbehörden und dem Netzwerk und Aufbau von gegenseitigem Vertrauen zwischen den nationalen Marktüberwachungsbehörden,</litera>
+          <litera buchstabe="c)">Festlegung und Koordinierung gemeinsamer Projekte wie grenzübergreifender gemeinsamer Marktüberwachungsmaßnahmen,</litera>
+          <litera buchstabe="d)">Entwicklung gemeinsamer Verfahren und Methoden für eine wirksame Marktüberwachung,</litera>
+          <litera buchstabe="e)">gegenseitige Information über nationale Marktüberwachungsmethoden und -maßnahmen sowie Entwicklung und Förderung bewährter Verfahren,</litera>
+          <litera buchstabe="f)">Ermittlung von Fragen von gemeinsamem Interesse im Zusammenhang mit der Marktüberwachung und Unterbreitung von Vorschlägen für gemeinsame Ansätze,</litera>
+          <litera buchstabe="g)">Erleichterung sektorspezifischer Produktbewertungen, einschließlich Risikobewertung, Testmethoden und -ergebnissen, aktueller wissenschaftlicher Entwicklungen und anderer für die Überwachung erheblicher Aspekte.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <titel>Rolle und Aufgaben der Kommission</titel>
+      <text>Die Kommission hat folgende Aufgaben:
+        <litera buchstabe="a)">Unterstützung des Netzwerks, seiner Untergruppen und der ADCO durch ein Exekutivsekretariat, das technische und logistische Unterstützung leistet,</litera>
+        <litera buchstabe="b)">Pflege und Bereitstellung einer aktualisierten Liste der ADCO-Vorsitze einschließlich ihrer Kontaktangaben für die zentralen Verbindungsstellen und die ADCO-Vorsitze,</litera>
+        <litera buchstabe="c)">Unterstützung des Netzwerks bei der Ausarbeitung und Überwachung seines Arbeitsprogramms,</litera>
+        <litera buchstabe="d)">Unterstützung bei dem Betrieb der Produktinfostellen, denen von den Mitgliedstaaten Pflichten im Zusammenhang mit den Harmonisierungsrechtsvorschriften der Union zugewiesen wurden,</litera>
+        <litera buchstabe="e)">Ermittlung – in Absprache mit dem Netzwerk – des Bedarfs an zusätzlichen Prüfkapazitäten und Unterbreitung von Vorschlägen für diesbezügliche Lösungen gemäß Artikel <verweis norm="Art. 21">21</verweis>,</litera>
+        <litera buchstabe="f)">Anwendung der in Artikel <verweis norm="Art. 35">35</verweis> genannten Instrumente der internationalen Zusammenarbeit,</litera>
+        <litera buchstabe="g)">Unterstützung bei der Einrichtung von separaten oder gemeinsamen ADCO,</litera>
+        <litera buchstabe="h)">Entwicklung und Pflege des in Artikel <verweis norm="Art. 34">34</verweis> genannten Informations- und Kommunikationssystems einschließlich der in Artikel <verweis norm="Art. 34">34</verweis> Absatz 7 genannten Schnittstelle sowie der Schnittstelle mit den nationalen Datenbanken für die Marktüberwachung und Bereitstellung von Informationen für die Öffentlichkeit mittels des Systems,</litera>
+        <litera buchstabe="i)">Unterstützung des Netzwerks bei der Ausführung von vorbereitenden oder begleitenden Arbeiten in Verbindung mit Marktüberwachungstätigkeiten zur Anwendung von Harmonisierungsrechtsvorschriften der Union – etwa Studien, Programme, Bewertungen, vergleichende Analysen, wechselseitige Besuche und Besuchsprogramme, Austausch von Personal, Forschungsarbeiten, Laborarbeiten, Leistungstests, Labor-Ringprüfungen und Arbeiten zur Konformitätsbewertung,</litera>
+        <litera buchstabe="j)">Vorbereitung europäischer Marktüberwachungskampagnen und ähnlicher Tätigkeiten und Hilfe bei deren Durchführung,</litera>
+        <litera buchstabe="k)">Organisation gemeinsamer Marktüberwachungs- und Prüfprojekte, und gemeinsamer Schulungsprogramme, Erleichterung des Austauschs von Personal zwischen Marktüberwachungsbehörden sowie gegebenenfalls mit den Marktüberwachungsbehörden von Drittländern oder mit internationalen Organisationen, und Organisation von Informationskampagnen und freiwilligen Programmen für gegenseitige Besuche zwischen Marktüberwachungsbehörden,</litera>
+        <litera buchstabe="l)">Durchführung von Tätigkeiten im Rahmen von Programmen zur technischen Unterstützung, Zusammenarbeit mit Drittländern und Förderung und Aufwertung der Marktüberwachungsmaßnahmen und -systeme der Union bei den betroffenen Parteien auf Unions- und internationaler Ebene,</litera>
+        <litera buchstabe="m)">Förderung von technischem oder wissenschaftlichem Fachwissen zur Umsetzung der Zusammenarbeit der Verwaltungsbehörden in der Marktüberwachung,</litera>
+        <litera buchstabe="n)">Prüfung – auf Ersuchen des Netzwerks oder auf eigene Initiative – aller Fragen zur Anwendung dieser Verordnung und Herausgabe von Leitlinien, Empfehlungen und bewährten Verfahrensweisen, um die kohärente Anwendung dieser Verordnung voranzutreiben.</litera>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>Artikel 34</bezeichnung>
+      <titel>Informations- und Kommunikationssystem</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission entwickelt ein Informations- und Kommunikationssystem für die Erfassung, Verarbeitung und Speicherung von Informationen in strukturierter Form zu Themen im Zusammenhang mit der Durchsetzung der Harmonisierungsrechtsvorschriften der Union weiter, und pflegt dieses System, wobei das Ziel verfolgt wird, die Weitergabe von Daten zwischen den Mitgliedstaaten zu verbessern, unter anderem im Zusammenhang mit Informationsersuchen, und so einen umfassenden Überblick über Marktüberwachungstätigkeiten, -ergebnisse und -tendenzen zu liefern.</satz>
+          <satz zahl="2">Zugang zu diesem System haben die Kommission, die Marktüberwachungsbehörden, die zentralen Verbindungsstellen und die nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden.</satz>
+          <satz zahl="3">Die Kommission entwickelt und pflegt die öffentliche Benutzerschnittstelle dieses Systems, über die den Endnutzern wesentliche Informationen über Marktüberwachungstätigkeiten zur Verfügung gestellt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Kommission entwickelt und pflegt außerdem die elektronischen Schnittstellen zwischen dem in Absatz 1 genannten System und den nationalen Marktüberwachungssystemen.</absatz>
+        <absatz zahl="(3)">Die zentralen Verbindungsstellen geben folgende Angaben in das Informations- und Kommunikationssystem ein:
+          <litera buchstabe="a)">die Identität der Marktüberwachungsbehörden in ihrem Mitgliedstaat und die Zuständigkeitsbereiche dieser Behörden gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 2,</litera>
+          <litera buchstabe="b)">die Identität der nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden,</litera>
+          <litera buchstabe="c)">die von dem jeweiligen Mitgliedstaat ausgearbeiteten Marktüberwachungsstrategien gemäß Artikel <verweis norm="Art. 13">13</verweis> und die Ergebnisse der Überprüfung und Bewertung der Marktüberwachungsstrategie.</litera>
+        </absatz>
+        <absatz zahl="(4)">Die Marktüberwachungsbehörden geben für Produkte, die auf dem Markt bereitgestellt wurden und für die eine tiefergehende Konformitätsprüfung durchgeführt wurde – unbeschadet des Artikels <verweis norm="Art. 12">12</verweis> der Richtlinie 2001/95/EG und des Artikels <verweis norm="Art. 20">20</verweis> dieser Verordnung –, sowie, sofern zutreffend, für auf den Unionsmarkt gelangende Produkte und für die das Verfahren der Überlassung zum zollrechtlich freien Verkehr gemäß Artikel <verweis norm="Art. 26">26</verweis> der vorliegenden Verordnung in ihrem Hoheitsgebiet ausgesetzt wurde, folgende Angaben in das Informations- und Kommunikationssystem ein über:
+          <litera buchstabe="a)">Maßnahmen gemäß Artikel <verweis norm="Art. 16">16</verweis> Absatz 5, die von dieser Marktüberwachungsbehörde ergriffen wurden,</litera>
+          <litera buchstabe="b)">Berichte über von ihnen durchgeführte Prüfungen,</litera>
+          <litera buchstabe="c)">von betroffenen Wirtschaftsakteuren ergriffene Korrekturmaßnahmen,</litera>
+          <litera buchstabe="d)">leicht zugängliche Berichte über von dem betreffenden Produkt verursachte Personenschäden,</litera>
+          <litera buchstabe="e)">jeden Einwand, der von einem Mitgliedstaat gemäß dem geltenden Schutzklauselverfahren der Harmonisierungsrechtsvorschriften der Union für das Produkt erhoben wurde, und eventuelle Folgemaßnahmen,</litera>
+          <litera buchstabe="f)">gegebenenfalls Nichteinhaltung von Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 durch Bevollmächtigte,</litera>
+          <litera buchstabe="g)">gegebenenfalls Nichteinhaltung von Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 durch Hersteller.</litera>
+        </absatz>
+        <absatz zahl="(5)">Wenn die Marktüberwachungsbehörden dies als nützlich erachten, können sie zusätzliche Informationen im Zusammenhang mit von ihnen durchgeführten Überprüfungen und Ergebnisse von Prüfungen, die von ihnen oder auf ihre Aufforderung durchgeführt werden, in das Informations- und Kommunikationssystem eingeben.</absatz>
+        <absatz zahl="(6)">Sofern für die Durchsetzung der Harmonisierungsrechtsvorschriften der Union und zur Risikominimierung erforderlich, extrahieren die Zollbehörden aus den nationalen Zollsystemen Daten zu Produkten, die in das Zollverfahren „Überlassung zum zollrechtlich freien Verkehr“ überführt wurden, in Verbindung mit der Durchsetzung der Harmonisierungsrechtsvorschriften der Union und übermitteln diese an das Informations- und Kommunikationssystem.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Die Kommission entwickelt eine elektronische Schnittstelle, um die Übermittlung von Daten zwischen nationalen Zollsystemen und dem Informations- und Kommunikationssystem zu ermöglichen.</satz>
+          <satz zahl="2">Diese Schnittstelle steht innerhalb von vier Jahren nach dem Datum der Annahme des einschlägigen Durchführungsrechtsakts gemäß Absatz 8 zur Verfügung.</satz>
+        </absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte zur Präzisierung der Einzelheiten der Umsetzung der Absätze 1 bis 7 des vorliegenden Artikels, insbesondere zur Verarbeitung der gemäß Absatz 1 des vorliegenden Artikels erhobenen Daten und zur Festlegung der gemäß den Absätzen 6 und 7 des vorliegenden Artikels zu übermittelnden Daten.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 43">43</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>Artikel 35</bezeichnung>
+      <titel>Internationale Zusammenarbeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Um die Marktüberwachung in der Union wirksamer zu gestalten, kann die Kommission mit Regulierungsbehörden in Drittländern oder internationalen Organisationen zusammenarbeiten und im Rahmen der zwischen der Union und Drittländern oder internationalen Organisationen abgeschlossenen Vereinbarungen Informationen im Zusammenhang mit der Marktüberwachung mit ihnen austauschen.</satz>
+          <satz zahl="2">Derartige Vereinbarungen müssen auf Gegenseitigkeit beruhen, Bestimmungen zur Vertraulichkeit enthalten, die den in der Union geltenden entsprechen, und sicherstellen, dass jeder Informationsaustausch mit dem geltenden Unionrecht in Einklang steht.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Zusammenarbeit oder der Austausch von Informationen kann unter anderem Folgendes betreffen:
+          <litera buchstabe="a)">für die Risikobewertung genutzte Methoden und die Ergebnisse von Produktprüfungen,</litera>
+          <litera buchstabe="b)">koordinierte Produktrückrufe oder andere vergleichbare Schritte,</litera>
+          <litera buchstabe="c)">die von den Marktüberwachungsbehörden nach Artikel <verweis norm="Art. 16">16</verweis> ergriffenen Maßnahmen.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Kommission kann ein besonderes System der produktbezogenen Kontrollen vor der Ausfuhr genehmigen, die ein Drittland unmittelbar vor der Ausfuhr von Produkten in die Union vornimmt, um zu überprüfen, dass diese Produkte den Anforderungen der für sie geltenden Harmonisierungsrechtsvorschriften der Union entsprechen.</satz>
+          <satz zahl="2">Die Genehmigung kann für eines oder mehrere Produkte, für eine oder mehrere Produktkategorien oder für Produkte oder Produktkategorien, die von bestimmten Herstellern gefertigt werden, erteilt werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Kommission erstellt und pflegt ein Verzeichnis dieser Produkte oder Produktkategorien, für die eine Genehmigung nach Absatz 3 erteilt wurde, und macht dieses Verzeichnis der Öffentlichkeit zugänglich.</absatz>
+        <absatz zahl="(5)">Die Genehmigung nach Absatz 3 kann einem Drittland nur erteilt werden, wenn folgende Bedingungen erfüllt sind:
+          <litera buchstabe="a)">Das Drittland verfügt über ein effizientes System zur Überprüfung der Konformität der in die Union ausgeführten Produkte, und die in diesem Drittland durchgeführten Kontrollen sind effizient und wirksam genug, um Einfuhrkontrollen zu ersetzen oder zu verringern.</litera>
+          <litera buchstabe="b)">Prüfungen innerhalb der Union und gegebenenfalls im Drittland zeigen, dass die aus diesem Drittland in die Union ausgeführten Produkte den Anforderungen der Harmonisierungsrechtsvorschriften der Union entsprechen.</litera>
+        </absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Wurde eine solche Genehmigung erteilt, umfasst die Risikobewertung für die Einfuhrkontrollen für diese in Absatz 3 genannten Produkte oder Produktkategorien, die auf den Unionsmarkt gelangen, die erteilten Genehmigungen.</unterabsatz>
+          <unterabsatz zahl="[2]">Die gemäß Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 benannten Behörden können dennoch Kontrollen dieser Produkte oder Produktkategorien, die auf den Unionsmarkt gelangen, durchführen, unter anderem um sicherzustellen, dass die vom Drittland durchgeführten Kontrollen vor der Ausfuhr für die Feststellung der Konformität mit den Harmonisierungsrechtsvorschriften der Union wirksam sind.</unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">In der in Absatz 3 genannten Genehmigung wird die zuständige Behörde des Drittlandes festgelegt, unter deren Verantwortung die Kontrollen vor der Ausfuhr durchzuführen sind, und diese zuständige Behörde ist der Ansprechpartner für alle Kontakte mit der Union.</absatz>
+        <absatz zahl="(8)">Die in Absatz 7 genannte zuständige Behörde stellt die amtliche Überprüfung der Produkte vor ihrer Einfuhr in die Union sicher.</absatz>
+        <absatz zahl="(9)">Wird bei Kontrollen von in Absatz 3 des vorliegenden Artikels genannten Produkten, die auf den Unionsmarkt gelangen, erhebliche Nichtkonformität festgestellt, unterrichten die Marktüberwachungsbehörden die Kommission unverzüglich über das in Artikel <verweis norm="Art. 34">34</verweis> genannte Informations- und Kommunikationssystem und passen den Umfang der Kontrollen solcher Produkte an.</absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte, um jedes spezifische System der produktbezogenen Kontrollen vor der Ausfuhr gemäß Absatz 3 dieses Artikels zu genehmigen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 43">43</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(11)">
+          <satz zahl="1">Die Kommission überprüft regelmäßig, ob die Genehmigungen nach Absatz 3 dieses Artikels ordnungsgemäß erteilt werden.</satz>
+          <satz zahl="2">Die Kommission erlässt Durchführungsrechtsakte zur Zurückziehung dieser Genehmigungen, wenn aufgedeckt wird, dass die auf den Unionsmarkt gelangenden Produkte in einer erheblichen Anzahl von Fällen nicht den Harmonisierungsrechtsvorschriften der Union entsprechen.</satz>
+          <satz zahl="3">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 43">43</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+          <satz zahl="4">Die Kommission unterrichtet das betroffene Drittland darüber.</satz>
+        </absatz>
+        <absatz zahl="(12)">Das System der produktbezogenen Kontrolle vor der Ausfuhr wird gemäß Artikel <verweis norm="Art. 42">42</verweis> Absatz 4 bewertet.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090">
+      <bezeichnung>KAPITEL IX</bezeichnung>
+      <titel>Finanzbestimmungen</titel>
+    </gliederung>
+    <norm id="36">
+      <bezeichnung>Artikel 36</bezeichnung>
+      <titel>Finanzierungstätigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Union finanziert die Durchführung der Aufgaben des in Artikel <verweis norm="Art. 29">29</verweis> genannten Netzwerks und die in Artikel <verweis norm="Art. 12">12</verweis> genannten Peer Reviews.</absatz>
+        <absatz zahl="(2)">Die Union kann im Zusammenhang mit der Durchführung dieser Verordnung folgende Tätigkeiten finanzieren:
+          <litera buchstabe="a)">den Betrieb der Produktinfostellen,</litera>
+          <litera buchstabe="b)">die Einrichtung und den Betrieb der in Artikel <verweis norm="Art. 21">21</verweis> genannten Unionsprüfeinrichtungen,</litera>
+          <litera buchstabe="c)">die Entwicklung der in Artikel <verweis norm="Art. 35">35</verweis> genannten Instrumente der internationalen Zusammenarbeit,</litera>
+          <litera buchstabe="d)">die Abfassung und Aktualisierung von Beiträgen zu Leitlinien für die Marktüberwachung,</litera>
+          <litera buchstabe="e)">die Bereitstellung von technischem oder wissenschaftlichem Fachwissen für die Kommission zu deren Unterstützung bei der Umsetzung der Zusammenarbeit der Verwaltungsbehörden in der Marktüberwachung,</litera>
+          <litera buchstabe="f)">die Umsetzung der in Artikel <verweis norm="Art. 13">13</verweis> genannten nationalen Marktüberwachungsstrategien,</litera>
+          <litera buchstabe="g)">Marktüberwachungskampagnen der Mitgliedstaaten und der Union und damit verbundene Tätigkeiten, einschließlich Ressourcen und Ausrüstung, IT-Tools und Schulungen,</litera>
+          <litera buchstabe="h)">die Ausführung von vorbereitenden oder begleitenden Arbeiten im Zusammenhang mit Marktüberwachungstätigkeiten zur Anwendung von Harmonisierungsrechtsvorschriften der Union – etwa Studien, Programme, Bewertungen, Leitlinien, vergleichende Analysen, wechselseitige Besuche und Besuchsprogramme, Austausch von Personal, Forschungsarbeiten, Schulungstätigkeiten, Laborarbeiten, Leistungstests, Labor-Ringprüfungen und Arbeiten zur Konformitätsbewertung,</litera>
+          <litera buchstabe="i)">Tätigkeiten, die im Rahmen von Programmen zur technischen Unterstützung durchgeführt werden, die Zusammenarbeit mit Drittländern und die Förderung und Aufwertung der Marktüberwachungsmaßnahmen und -systeme der Union bei den betroffenen Parteien auf Unions- und internationaler Ebene.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Union finanziert die in Artikel <verweis norm="Art. 34">34</verweis> Absatz 7 genannte elektronische Schnittstelle, einschließlich der Entwicklung des in Artikel <verweis norm="Art. 34">34</verweis> genannten Informations- und Kommunikationssystems um es ihm zu ermöglichen automatische Datenströme von den nationalen Zollsystemen zu empfangen.</absatz>
+        <absatz zahl="(4)">Die Union finanziert die in Artikel <verweis norm="Art. 34">34</verweis> Absatz 2 genannten elektronischen Schnittstellen, sodass der Datenaustausch zwischen dem in Artikel <verweis norm="Art. 34">34</verweis> genannten Informations- und Kommunikationssystem und den nationalen Marktüberwachungssystemen möglich wird.</absatz>
+        <absatz zahl="(5)">Die finanzielle Unterstützung der Union für die Maßnahmen im Rahmen dieser Verordnung wird gemäß der Verordnung (EU, Euratom) Nr. 2018/1046 des Europäischen Parlaments und des Rates ausgeführt, und zwar entweder direkt oder durch die Betrauung der in Artikel <verweis norm="Art. 62">62</verweis> Absatz 1 Buchstabe c der Verordnung genannten Einrichtungen mit Haushaltsdurchführungsaufgaben.</absatz>
+        <absatz zahl="(6)">Die Haushaltsbehörde setzt die Mittel, die für die in dieser Verordnung genannten Tätigkeiten bereitgestellt werden, jährlich innerhalb der Grenzen des geltenden Finanzrahmens fest.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Die Mittel, die die Haushaltsbehörde zur Finanzierung der Marktüberwachungstätigkeiten bereitstellt, können auch zur Deckung der Ausgaben für Vorbereitung, Überwachung, Kontrolle, Audit und Bewertung verwendet werden, die für die Verwaltung der Tätigkeiten nach dieser Verordnung und für die Verwirklichung ihrer Ziele erforderlich sind.</satz>
+          <satz zahl="2">Diese Ausgaben umfassen die Kosten für Studien, die Organisation von Sitzungen von Sachverständigen, Informations- und Kommunikationstätigkeiten, einschließlich der institutionellen Kommunikation über die politischen Prioritäten der Europäischen Union, soweit diese mit den allgemeinen Zielen der Marktüberwachungstätigkeiten zusammenhängen, Ausgaben für IT-Netze zur Verarbeitung und zum Austausch von Informationen sowie alle sonstigen Ausgaben für Verwaltungshilfe und technische Unterstützung, die der Kommission entstehen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>Artikel 37</bezeichnung>
+      <titel>Schutz der finanziellen Interessen der Union</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission gewährleistet bei der Durchführung der nach dieser Verordnung finanzierten Tätigkeiten den Schutz der finanziellen Interessen der Union durch geeignete Präventivmaßnahmen gegen Betrug, Korruption und sonstige rechtswidrige Handlungen, durch wirksame Kontrollen und – bei Feststellung von Unregelmäßigkeiten – durch Rückerstattung zu Unrecht gezahlter Beträge sowie gegebenenfalls durch wirksame, verhältnismäßige und abschreckende verwaltungsrechtliche und finanzielle Sanktionen.</absatz>
+        <absatz zahl="(2)">Die Kommission oder ihre Vertreter und der Rechnungshof sind befugt, bei allen Begünstigten, Auftragnehmern und Unterauftragnehmern, die Unionsmittel nach dieser Verordnung erhalten haben, Rechnungsprüfungen anhand von Belegkontrollen und Kontrollen vor Ort durchzuführen.</absatz>
+        <absatz zahl="(3)">Das Europäische Amt für Betrugsbekämpfung (OLAF) kann gemäß den Bestimmungen und Verfahren der Verordnung (EU, Euratom) Nr. 883/2013 des Europäischen Parlaments und des Rates und der Verordnung (Euratom, EG) Nr. 2185/96 des Rates Untersuchungen, einschließlich Kontrollen und Überprüfungen vor Ort, durchführen, um festzustellen, ob im Zusammenhang mit einer Finanzhilfevereinbarung, einem Finanzhilfebeschluss oder einem Finanzierungsvertrag im Rahmen dieser Verordnung ein Betrugs- oder Korruptionsdelikt oder eine sonstige rechtswidrige Handlung zum Nachteil der finanziellen Interessen der Union vorliegt.</absatz>
+        <absatz zahl="(4)">Unbeschadet der Absätze 1, 2 und 3 ist der Kommission, dem Rechnungshof und dem OLAF in Kooperationsabkommen mit Drittstaaten und internationalen Organisationen, in Verträgen, Finanzhilfevereinbarungen und Finanzhilfebeschlüssen, die sich aus der Umsetzung dieser Verordnung ergeben, ausdrücklich die Befugnis zu erteilen, derartige Rechnungsprüfungen und Untersuchungen im Rahmen ihrer jeweiligen Zuständigkeiten durchzuführen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="100">
+      <bezeichnung>KAPITEL X</bezeichnung>
+      <titel>Änderungen</titel>
+    </gliederung>
+    <norm id="38">
+      <bezeichnung>Artikel 38</bezeichnung>
+      <titel>Änderungen der Richtlinie 2004/42/EG</titel>
+      <text>Die Artikel <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> der Richtlinie 2004/42/EG des Europäischen Parlaments und des Rates werden gestrichen.</text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>Artikel 39</bezeichnung>
+      <titel>Änderungen der Verordnung (EG) Nr. 765/2008</titel>
+      <text>
+        <absatz zahl="(1)">Die Verordnung (EG) Nr. 765/2008 wird wie folgt geändert:
+          <nummer zahl="1.">Der Titel erhält folgende Fassung: „Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rats vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und zur Aufhebung der Verordnung (EWG) Nr. 339/93“;</nummer>
+          <nummer zahl="2.">In Artikel <verweis norm="Art. 1">1</verweis> werden die Absätze 2 und 3 aufgehoben;</nummer>
+          <nummer zahl="3.">In Artikel <verweis norm="Art. 2">2</verweis> werden die Nummern 1, 2, 14, 15, 17, 18 und 19 aufgehoben;</nummer>
+          <nummer zahl="4.">Titel und Inhalt von Kapitel III, mit den Artikeln <verweis norm="Art. 15">15</verweis> bis <verweis norm="Art. 29">29</verweis>, werden aufgehoben;</nummer>
+          <nummer zahl="5.">Artikel <verweis norm="Art. 32">32</verweis> Absatz 1 wird wie folgt geändert:
+            <litera buchstabe="a)">Buchstabe c erhält folgende Fassung: den Entwurf und die Aktualisierung von Beiträgen für Leitfäden in den Bereichen Akkreditierung, Notifizierung von Konformitätsbewertungsstellen bei der Kommission und Konformitätsbewertung;“</litera>
+            <litera buchstabe="b)">Buchstaben d und e werden aufgehoben;</litera>
+            <litera buchstabe="c)">Buchstaben f und g erhalten folgende Fassung:
+              <litera buchstabe="„f)">die Ausführung von vorbereitenden oder begleitenden Arbeiten in Verbindung mit der Konformitätsbewertung, mit dem Messwesen und der Akkreditierungstätigkeiten zur Durchführung des Gemeinschaftsrechts, etwa Studien, Programme, Bewertungen, Leitlinien, vergleichende Analysen, wechselseitige Besuche, Forschungsarbeiten, die Entwicklung und Pflege von Datenbanken, Schulungen, Laborarbeiten, Leistungstests, Labor-Ringprüfungen und Arbeiten zur Konformitätsbewertung;</litera>
+              <litera buchstabe="g)">Tätigkeiten, die im Rahmen von Programmen der technischen Unterstützung durchgeführt werden, die Zusammenarbeit mit Drittländern und die Förderung und Aufwertung der europäischen Konformitätsbewertung und Akkreditierungsmaßnahmen und -systeme bei den betroffenen Parteien in der Gemeinschaft und auf internationaler Ebene.“</litera>
+            </litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(2)">Bezugnahmen auf die aufgehobenen Bestimmungen der Verordnung (EG) Nr. 765/2008 gelten als Bezugnahmen auf die Bestimmungen der vorliegenden Verordnung und sind nach Maßgabe der Entsprechungstabelle in Anhang III der vorliegenden Verordnung zu lesen.</absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>Artikel 40</bezeichnung>
+      <titel>Änderungen der Verordnung (EU) Nr. 305/2011</titel>
+      <text>
+        <satz zahl="1">Artikel <verweis norm="Art. 56">56</verweis> Absatz 1 Unterabsatz 1 der Verordnung (EU) Nr. 305/2011 erhält folgende Fassung: „(1) Haben die Marktüberwachungsbehörden eines Mitgliedstaats hinreichenden Grund zu der Annahme, dass ein Bauprodukt, das unter eine harmonisierte Norm fällt oder für das eine Europäische Technische Bewertung ausgestellt wurde, die erklärte Leistung nicht erbringt und die Einhaltung der unter diese Verordnung fallenden Grundanforderungen an Bauwerke gefährdet, Bewerten sie, ob das betreffende Produkt die in dieser Verordnung jeweils festgelegten Anforderungen erfüllt.</satz>
+        <satz zahl="2">Die betroffenen Wirtschaftsakteure arbeiten im erforderlichen Umfang mit den Marktüberwachungsbehörden zusammen.“</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="110">
+      <bezeichnung>KAPITEL XI</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="41">
+      <bezeichnung>Artikel 41</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten legen Regelungen für Sanktionen für Verstöße gegen diese Verordnung und gegen Bestimmungen der in Anhang II aufgeführten Harmonisierungsrechtsvorschriften der Union fest, die den Wirtschaftsakteuren Verpflichtungen auferlegen, und treffen die zu ihrer Durchsetzung erforderlichen Maßnahmen nach Maßgabe des nationalen Rechts.</absatz>
+        <absatz zahl="(2)">Die vorgesehenen Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten teilen der Kommission die entsprechenden Bestimmungen bis zum 16. Oktober 2021 mit, sofern eine solche Mitteilung nicht zu einem früheren Zeitpunkt erfolgt ist, und teilen ihr unverzüglich alle späteren Änderungen mit, die sich auf sie auswirken.</absatz>
+      </text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>Artikel 42</bezeichnung>
+      <titel>Bewertung, Überprüfung und Leitlinien</titel>
+      <text>
+        <absatz zahl="(1)">Zum 31. Dezember 2026 und danach alle fünf Jahre führt die Kommission eine Bewertung dieser Verordnung gemessen an den damit verfolgten Zielen durch und legt dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht mit den wichtigsten Ergebnissen vor.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im Bericht wird bewertet, ob mit dieser Verordnung die Ziele erreicht wurden, vor allem bei der Reduzierung der Zahl der nicht konformen Produkte auf dem Unionsmarkt, die Sicherstellung einer wirksamen und effizienten Durchsetzung der Harmonisierungsrechtsvorschriften der Union innerhalb der Union, die Verbesserung der Zusammenarbeit zwischen den zuständigen Behörden und den Ausbau der Kontrollen an Produkten, die auf den Unionsmarkt gelangen, wobei die Auswirkungen auf Unternehmen, insbesondere auf KMU, berücksichtigt werden.</satz>
+          <satz zahl="2">Außerdem werden im Rahmen der Bewertung auch der Anwendungsbereich dieser Verordnung, die Effizienz des Peer-Review-Systems und der Marktüberwachungsaktivitäten, die Finanzmittel von der Union erhalten, und die Möglichkeiten, die Zusammenarbeit zwischen den Marktüberwachungsbehörden und den Zollbehörden weiter zu verbessern, im Lichte der Anforderungen der Maßnahmen und des Unionrechts beurteilt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bis zum 16. Juli 2023 erstellt die Kommission einen Bewertungsbericht über die Umsetzung von Artikel <verweis norm="Art. 4">4</verweis>. In dem Bericht werden insbesondere der Anwendungsbereich dieses Artikels, seine Auswirkungen sowie seine Kosten und Nutzen bewertet.</satz>
+          <satz zahl="2">Der Bericht wird erforderlichenfalls zusammen mit einem Gesetzgebungsvorschlag vorgelegt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Innerhalb von vier Jahren nach der ersten Genehmigung eines in Artikel <verweis norm="Art. 35">35</verweis> Absatz 3 genannten spezifischen Systems der produktbezogenen Kontrollen vor der Ausfuhr, führt die Kommission eine Bewertung seiner Auswirkungen und Kosteneffizienz durch.</absatz>
+        <absatz zahl="(5)">Um die Durchführung dieser Verordnung zu erleichtern, erstellt die Kommission Leitlinien für die praktische Umsetzung von Artikel <verweis norm="Art. 4">4</verweis> für die Zwecke der Marktüberwachungsbehörden und der Wirtschaftsakteure.</absatz>
+      </text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>Artikel 43</bezeichnung>
+      <titel>Ausschussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird von einem Ausschuss unterstützt.</satz>
+          <satz zahl="2">Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</unterabsatz>
+          <unterabsatz zahl="[2]">Gibt der Ausschuss keine Stellungnahme ab, so erlässt die Kommission den Durchführungsrechtsakt in Bezug auf die Durchführungsbefugnisse nach Maßgabe von Artikel <verweis norm="Art. 11">11</verweis> Absatz 4, Artikel <verweis norm="Art. 21">21</verweis> Absatz 9, Artikel <verweis norm="Art. 25">25</verweis> Absatz 8, Artikel <verweis norm="Art. 35">35</verweis> Absatz 10 und Artikel <verweis norm="Art. 35">35</verweis> Absatz 11 der vorliegenden Verordnung nicht, und Artikel <verweis norm="Art. 5">5</verweis> Absatz 4 Unterabsatz 3 der Verordnung (EU) Nr. 182/2011 findet Anwendung.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>Artikel 44</bezeichnung>
+      <titel>Inkrafttreten und Anwendung</titel>
+      <text>
+        <unterabsatz zahl="[1]">Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</unterabsatz>
+        <unterabsatz zahl="[2]">Sie gilt ab dem 16. Juli 2021. Die Artikel <verweis norm="Art. 29">29</verweis>, <verweis norm="Art. 30">30</verweis>, <verweis norm="Art. 31">31</verweis>, <verweis norm="Art. 32">32</verweis>, <verweis norm="Art. 33">33</verweis> und <verweis norm="Art. 36">36</verweis> gelten dagegen ab dem 1. Januar 2021.</unterabsatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

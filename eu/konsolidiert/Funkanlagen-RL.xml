@@ -1,0 +1,1032 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 16. April 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG</langtitel>
+    <kurztitel>Funkanlagen-RL</kurztitel>
+    <fundstelle>ABl. L 153 vom 22.5.2014, S. 62</fundstelle>
+    <ausfertigung>2014-04-16</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2026-05-30"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02014L0053-20260530"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:49:25Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand und Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Mit dieser Richtlinie wird in der Union ein Regelungsrahmen für die Bereitstellung auf dem Markt und die Inbetriebnahme von Funkanlagen festgelegt.</absatz>
+        <absatz zahl="(2)">Diese Richtlinie gilt nicht für die in Anhang I aufgeführten Geräte.</absatz>
+        <absatz zahl="(3)">Diese Richtlinie gilt nicht für Funkanlagen, die ausschließlich für Tätigkeiten im Zusammenhang mit der öffentlichen Sicherheit, der Verteidigung, der Sicherheit des Staates einschließlich seines wirtschaftlichen Wohls, wenn sich die Tätigkeiten auf Angelegenheiten der staatlichen Sicherheit beziehen, oder für die Tätigkeiten des Staates im strafrechtlichen Bereich benutzt werden.</absatz>
+        <absatz zahl="(4)">Mit Ausnahme der Fälle gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe a werden Funkanlagen, die in den Anwendungsbereich dieser Richtlinie fallen, nicht von der Richtlinie 2014/35/EU erfasst.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke dieser Richtlinie bezeichnet der Ausdruck
+          <nummer zahl="1.">„Funkanlage“ ein elektrisches oder elektronisches Erzeugnis, das zum Zweck der Funkkommunikation und/oder der Funkortung bestimmungsgemäß Funkwellen ausstrahlt und/oder empfängt, oder ein elektrisches oder elektronisches Erzeugnis, das Zubehör, etwa eine Antenne, benötigt, damit es zum Zweck der Funkkommunikation und/oder der Funkortung bestimmungsgemäß Funkwellen ausstrahlen und/oder empfangen kann;</nummer>
+          <nummer zahl="2.">„Funkkommunikation“ elektronische Kommunikation mittels Funkwellen;</nummer>
+          <nummer zahl="3.">„Funkortung“ die Bestimmung der Position, Geschwindigkeit und/oder anderer Merkmale eines Objekts oder die Erfassung von Daten in Bezug auf diese Parameter mittels der Ausbreitungseigenschaften von Funkwellen;</nummer>
+          <nummer zahl="4.">„Funkwellen“ elektromagnetische Wellen mit Frequenzen unter 3000 GHz, die sich ohne künstliche Führung im Raum ausbreiten;</nummer>
+          <nummer zahl="5.">„Funkschnittstelle“ die Spezifikation der regulierten Nutzung von Funkfrequenzen;</nummer>
+          <nummer zahl="6.">„Funkanlagenklasse“ eine Klassenbezeichnung für bestimmte Kategorien von Funkanlagen, die im Sinne dieser Richtlinie als vergleichbar gelten, und zur Vorgabe der Funkschnittstellen, für die die Funkanlagen ausgelegt wurden;</nummer>
+          <nummer zahl="7.">„funktechnische Störung“ eine funktechnische Störung im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Buchstabe r der Richtlinie 2002/21/EG des Europäischen Parlaments und des Rates;</nummer>
+          <nummer zahl="8.">„elektromagnetische Störung“ eine elektromagnetische Störung im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 Nummer 5 der Richtlinie 2014/30/EU;</nummer>
+          <nummer zahl="9.">„Bereitstellung auf dem Markt“ jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, Verbrauch oder zur Verwendung auf dem Unionsmarkt im Rahmen einer Geschäftstätigkeit;</nummer>
+          <nummer zahl="10.">„Inverkehrbringen“ die erstmalige Bereitstellung von Funkanlagen auf dem Unionsmarkt;</nummer>
+          <nummer zahl="11.">„Inbetriebnahme“ die erstmalige Verwendung von Funkanlagen in der Union durch ihren Endnutzer;</nummer>
+          <nummer zahl="12.">„Hersteller“ jede natürliche oder juristische Person, die Funkanlagen herstellt oder Funkanlagen entwickeln oder herstellen lässt und sie unter ihrem Namen oder ihrer Handelsmarke in Verkehr bringt;</nummer>
+          <nummer zahl="13.">„Bevollmächtigter“ jede in der Union ansässige natürliche oder juristische Person, die vom Hersteller schriftlich ermächtigt wurde, in seinem Namen bestimmte Aufgaben wahrzunehmen;</nummer>
+          <nummer zahl="14.">„Einführer“ jede in der Union ansässige natürliche oder juristische Person, die eine Funkanlage aus einem Drittstaat auf dem Unionsmarkt in Verkehr bringt;</nummer>
+          <nummer zahl="15.">„Händler“ jede natürliche oder juristische Person in der Lieferkette außer dem Hersteller oder dem Einführer, die Funkanlagen auf dem Markt bereitstellt;</nummer>
+          <nummer zahl="16.">„Wirtschaftsakteur“ den Hersteller, den Bevollmächtigten, den Einführer und den Händler;</nummer>
+          <nummer zahl="17.">„technische Spezifikation“ ein Dokument, in dem die technischen Anforderungen vorgeschrieben sind, die eine Funkanlage erfüllen muss;</nummer>
+          <nummer zahl="18.">„harmonisierte Norm“ eine harmonisierte Norm im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012;</nummer>
+          <nummer zahl="19.">„Akkreditierung“ eine Akkreditierung im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 10 der Verordnung (EG) Nr. 765/2008;</nummer>
+          <nummer zahl="20.">„nationale Akkreditierungsstelle“ eine nationale Akkreditierungsstelle im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 11 der Verordnung (EG) Nr. 765/2008;</nummer>
+          <nummer zahl="21.">„Konformitätsbewertung“ das Verfahren, mit dem festgestellt wird, ob die grundlegenden Anforderungen dieser Richtlinie an Funkanlagen erfüllt wurden;</nummer>
+          <nummer zahl="22.">„Konformitätsbewertungsstelle“ eine Stelle, die Konformitätsbewertungstätigkeiten durchführt;</nummer>
+          <nummer zahl="23.">„Rückruf“ jede Maßnahme, die auf Erwirkung der Rückgabe einer dem Endnutzer bereits bereitgestellten Funkanlage abzielt;</nummer>
+          <nummer zahl="24.">„Rücknahme“ jede Maßnahme, mit der verhindert werden soll, dass eine in der Lieferkette befindliche Funkanlage auf dem Markt bereitgestellt wird;</nummer>
+          <nummer zahl="25.">„Harmonisierungsrechtsvorschriften der Union“ Rechtsvorschriften der Union zur Harmonisierung der Bedingungen für die Vermarktung von Produkten;</nummer>
+          <nummer zahl="26.">„CE-Kennzeichnung“ eine Kennzeichnung, durch die der Hersteller erklärt, dass die Funkanlage den geltenden Anforderungen genügt, die in den Harmonisierungsrechtsvorschriften der Union über ihre Anbringung festgelegt sind;</nummer>
+          <nummer zahl="27.">„krisenrelevante Waren“ krisenrelevante Waren im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Nummer 6 der Verordnung (EU) 2024/2747 des Europäischen Parlaments und des Rates;</nummer>
+          <nummer zahl="28.">„Notfallmodus für den Binnenmarkt“ den Notfallmodus für den Binnenmarkt im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Nummer 3 der Verordnung (EU) 2024/2747.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kommission kann Durchführungsrechtsakte erlassen, in denen sie festlegt, ob bestimmte Kategorien elektrischer oder elektronischer Produkte der Definition in Absatz 1 Nummer 1 dieses Artikels entsprechen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 3 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Grundlegende Anforderungen</titel>
+      <text>
+        <absatz zahl="(1)">Funkanlagen müssen so gebaut sein, dass Folgendes gewährleistet ist:
+          <litera buchstabe="a)">der Schutz der Gesundheit und Sicherheit von Menschen und Haus- und Nutztieren sowie der Schutz von Gütern einschließlich der in der Richtlinie 2014/35/EU enthaltenen Ziele in Bezug auf die Sicherheitsanforderungen, jedoch ohne Anwendung der Spannungsgrenze,</litera>
+          <litera buchstabe="b)">ein angemessenes Niveau an elektromagnetischer Verträglichkeit gemäß der Richtlinie 2014/30/EU.</litera>
+        </absatz>
+        <absatz zahl="(2)">Funkanlagen müssen so gebaut sein, dass sowohl eine effektive Nutzung von Funkfrequenzen erfolgt als auch eine Unterstützung zur effizienten Nutzung von Funkfrequenzen gegeben ist, damit keine funktechnischen Störungen auftreten.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Funkanlagen müssen in bestimmten Kategorien oder Klassen so konstruiert sein, dass sie die folgenden grundlegenden Anforderungen erfüllen:
+            <litera buchstabe="a)">Sie sind mit anderem Zubehör kompatibel als den Ladenetzteilen für die in Anhang Ia Teil I aufgeführten Kategorien oder Klassen von Funkanlagen, die in Absatz 4 des vorliegenden Artikels ausdrücklich genannt sind,</litera>
+            <litera buchstabe="b)">Sie arbeiten über Netzwerke mit anderen Funkanlagen zusammen.</litera>
+            <litera buchstabe="c)">Sie können unionsweit über Schnittstellen des geeigneten Typs miteinander verbunden werden.</litera>
+            <litera buchstabe="d)">Sie haben weder schädliche Auswirkungen auf das Netz oder seinen Betrieb noch bewirken sie eine missbräuchliche Nutzung von Netzressourcen, wodurch eine unannehmbare Beeinträchtigung des Dienstes verursacht würde.</litera>
+            <litera buchstabe="e)">Sie verfügen über Sicherheitsvorrichtungen, die sicherstellen, dass personenbezogene Daten und die Privatsphäre des Nutzers und des Teilnehmers geschützt werden.</litera>
+            <litera buchstabe="f)">Sie unterstützen bestimmte Funktionen zum Schutz vor Betrug.</litera>
+            <litera buchstabe="g)">Sie unterstützen bestimmte Funktionen, die den Zugang zu Rettungsdiensten sicherstellen.</litera>
+            <litera buchstabe="h)">Sie unterstützen bestimmte Funktionen, die ihre Bedienung durch Menschen mit Behinderungen erleichtern sollen.</litera>
+            <litera buchstabe="i)">Sie unterstützen bestimmte Funktionen, mit denen sichergestellt werden soll, dass nur solche Software geladen werden kann, für die die Konformität ihrer Kombination mit der Funkanlage nachgewiesen wurde.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 44">44</verweis> delegierte Rechtsakte zu erlassen, in denen festgelegt wird, welche Kategorien oder Klassen von Funkanlagen von den einzelnen in diesem Absatz in Unterabsatz 1 Buchstaben a bis i genannten Anforderungen betroffen sind.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Funkanlagen der in Anhang Ia Teil I genannten Kategorien oder Klassen sind so konstruiert, dass sie den in diesem Anhang für die jeweilige Kategorie oder Klasse von Funkanlagen festgelegten Spezifikationen für Ladefunktionen entsprechen.</unterabsatz>
+          <unterabsatz zahl="[2]">Hinsichtlich Funkanlagen, die über eine kabelgebundene Ladefunktion aufladbar sind, wird der Kommission die Befugnis übertragen, delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 44">44</verweis> zu erlassen, mit denen Anhang Ia Teil I entsprechend dem wissenschaftlichen und technischen Fortschritt oder der Marktentwicklung geändert werden kann, um ein Mindestmaß an allgemeiner Interoperabilität zwischen Funkanlagen und ihren Ladenetzteilen sicherzustellen, sowie die Verbraucherfreundlichkeit zu verbessern, umweltgefährdende Abfälle zu verringern und eine Fragmentierung des Marktes zu verhindern, indem
+            <litera buchstabe="a)">Kategorien oder Klassen von Funkanlagen geändert, hinzugefügt oder gestrichen werden,</litera>
+            <litera buchstabe="b)">technische Spezifikationen, einschließlich Verweisen und Beschreibungen, zu Ladeanschlüssen und Ladeprotokollen für jede Kategorie oder Klasse der betreffenden Funkanlagen geändert, hinzugefügt oder gestrichen werden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission bewertet fortwährend die Marktentwicklungen, die Marktfragmentierung und den technischen Fortschritt, um diejenigen Kategorien oder Klassen von Funkanlagen mit kabelgebundener Ladefunktion zu ermitteln, in deren Fall die Aufnahme in Anhang Ia Teil I zu einer deutlichen Verbesserung der Verbraucherfreundlichkeit und einer wesentlichen Verringerung umweltgefährdender Abfälle führen würde.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Kommission übermittelt dem Europäischen Parlament und dem Rat erstmals bis zum 28. Dezember 2025 und danach alle fünf Jahre einen Bericht über die in Unterabsatz 3 genannte Bewertung und erlässt entsprechende delegierte Rechtsakte gemäß Unterabsatz 2 Buchstabe a.</unterabsatz>
+          <unterabsatz zahl="[5]">Hinsichtlich Funkanlagen, die anders als mit kabelgebundener Ladefunktion aufladbar sind, wird der Kommission die Befugnis übertragen, delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 44">44</verweis> zu erlassen, mit denen Anhang Ia Teil I entsprechend dem wissenschaftlichen und technischen Fortschritt oder der Marktentwicklung geändert, um ein Mindestmaß an allgemeiner Interoperabilität zwischen Funkanlagen und ihren Ladenetzteilen sicherzustellen sowie die Verbraucherfreundlichkeit zu verbessern, umweltgefährdende Abfälle zu verringern und eine Fragmentierung des Marktes zu verhindern, indem
+            <litera buchstabe="a)">Kategorien oder Klassen von Funkanlagen eingeführt, geändert, hinzugefügt oder gestrichen werden,</litera>
+            <litera buchstabe="b)">technische Spezifikationen, einschließlich Verweisen und Beschreibungen, zu Ladeanschlüssen und Ladeprotokollen für jede Kategorie oder Klasse der betreffenden Funkanlagen eingeführt, geändert, hinzugefügt oder gestrichen werden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[6]">
+            <satz zahl="1">Die Kommission beauftragt gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 der Verordnung (EU) Nr. 1025/2012 und bis zum 28. Dezember 2024 eine oder mehrere europäische Normungsorganisationen damit, harmonisierte Normen zu erarbeiten, in denen die technischen Spezifikationen für die Ladeschnittstellen und die Ladeprotokolle für Funkanlagen festgelegt sind, die anders als über eine kabelgebundene Ladefunktion aufladbar sind.</satz>
+            <satz zahl="2">Nach dem Verfahren des Artikels <verweis norm="Art. 10">10</verweis> Absatz 2 der Verordnung (EU) Nr. 1025/2012 konsultiert die Kommission den nach Artikel <verweis norm="Art. 45">45</verweis> Absatz 1 der vorliegenden Richtlinie eingesetzten Ausschuss.</satz>
+            <satz zahl="3">Die Anforderungen an den Inhalt der in Auftrag gegebenen harmonisierten Normen beruhen auf einer von der Kommission durchgeführten Bewertung des gegenwärtigen Entwicklungsstands bei Technologien für das drahtlose Aufladen von Funkanlagen, die sich insbesondere auf die Marktentwicklungen, die Marktdurchdringung, die Marktfragmentierung, die technologische Leistung, die Interoperabilität, die Energieeffizienz und die Ladeleistung erstreckt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[7]">
+            <satz zahl="1">Bei der Ausarbeitung der in diesem Artikel genannten delegierten Rechtsakte für Funkanlagen, die über eine kabelgebundene Ladefunktion aufladbar sind, sowie für Funkanlagen, die anders als über eine kabelgebundene Ladefunktion aufladbar sind, trägt die Kommission dem Grad der Marktakzeptanz der betreffenden technischen Spezifikationen, der daraus resultierenden Verbraucherfreundlichkeit, dem Maß der Verringerung umweltgefährdender Abfälle und der Marktfragmentierung Rechnung, die bei diesen technischen Spezifikationen zu erwarten sind.</satz>
+            <satz zahl="2">Bei technischen Spezifikationen, die auf einschlägigen verfügbaren europäischen oder internationalen Normen beruhen, wird davon ausgegangen, dass die im vorstehenden Satz genannten Ziele erfüllt werden.</satz>
+            <satz zahl="3">Wenn jedoch keine europäischen oder internationalen Normen vorliegen oder die Kommission auf der Grundlage ihrer technischen Bewertung feststellt, dass diese Ziele damit nicht in optimaler Weise erreicht werden, kann die Kommission andere technische Spezifikationen festlegen, mit denen diese Ziele besser erreicht werden.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3a">
+      <bezeichnung>Artikel 3a</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Möglichkeit für Verbraucher und andere Endnutzer bestimmte Kategorien oder Klassen von Funkanlagen ohne Ladenetzteile zu erwerben
+          <litera buchstabe="(1)">Bietet ein Wirtschaftsakteur Verbrauchern und anderen Endnutzern die Möglichkeit an, die in Artikel <verweis norm="Art. 3">3</verweis> Absatz 4 genannten Funkanlagen zusammen mit einem Ladenetzteil zu erwerben, so bietet der Wirtschaftsakteur den Verbrauchern und anderen Endnutzern auch die Möglichkeit an, die Funkanlage ohne Ladenetzteil zu erwerben.</litera>
+          <litera buchstabe="(2)">
+            <satz zahl="1">Die Wirtschaftsakteure stellen sicher, dass die Information, ob ein Ladenetzteil im Lieferumfang von Funkanlagen im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 4 enthalten ist, durch grafische Darstellung anhand eines benutzerfreundlichen und leicht zugänglichen Piktogramms gemäß Anhang Ia Teil III dargestellt wird, wenn die Funkanlage Verbrauchern und anderen Endnutzern zur Verfügung gestellt wird.</satz>
+            <satz zahl="2">Das Piktogramm wird auf die Verpackung gedruckt oder als Aufkleber auf der Verpackung angebracht.</satz>
+            <satz zahl="3">Wenn die Funkanlage Verbrauchern und anderen Endnutzern zur Verfügung gestellt wird, ist das Piktogramm gut sichtbar und leserlich angebracht; im Falle des Fernabsatzes befindet sich das Piktogramm in der Nähe der Preisangabe.</satz>
+          </litera>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 44">44</verweis> delegierte Rechtsakte zu erlassen, um Anhang Ia Teil III infolge von Änderungen der Teile I und II des genannten Anhangs oder infolge künftiger Änderungen der Kennzeichnungsvorschriften oder angesichts des technischen Fortschritts durch die Einführung, Änderung, Hinzufügung oder Entfernung von Grafik- oder Textelementen zu ändern.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Bereitstellung von Informationen über die Konformität von Kombinationen aus Funkanlagen und Software</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Hersteller von Funkanlagen und von Software, die die bestimmungsgemäße Nutzung von Funkanlagen ermöglicht, liefern den Mitgliedstaaten und der Kommission Informationen über die Konformität beabsichtigter Kombinationen von Funkanlagen und Software mit den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis>. Solche Informationen sind das Ergebnis einer Konformitätsbewertung nach Maßgabe des Artikels <verweis norm="Art. 17">17</verweis> und werden in Form eines Hinweises zur Konformität erteilt, der die in Anhang VI aufgeführten Angaben beinhaltet.</satz>
+          <satz zahl="2">In Abhängigkeit von der jeweiligen spezifischen Kombination aus Funkanlage und Software muss aus den Informationen eindeutig hervorgehen, welche Funkanlage und Software bewertet wurden, und die Informationen sind stets auf dem aktuellen Stand zu halten.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 44">44</verweis> delegierte Rechtsakte zu erlassen, in denen festgelegt wird, welche Kategorien oder Klassen von Funkanlagen von den Anforderungen in Absatz 1 betroffen sind.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte, in denen sie in Bezug auf die Kategorien und Klassen, die in nach Maßgabe von Absatz 2 erlassenen delegierten Rechtsakten festgelegt wurden, die praktischen Regelungen dazu festlegt, wie die Informationen über die Konformität verfügbar zu machen sind.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 3 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Registrierung von Funkanlagentypen bestimmter Kategorien</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ab dem 12. Juni 2018 müssen Hersteller Funkanlagentypen, die zu Gerätekategorien mit einem geringen Maß an Konformität mit den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> gehören, in einem zentralen System gemäß Absatz 4 dieses Artikels registrieren, bevor die zu den genannten Kategorien gehörenden Funkanlagen in Verkehr gebracht werden.</satz>
+          <satz zahl="2">Bei der Registrierung solcher Funkanlagentypen geben die Hersteller einige der oder — falls angezeigt — alle Elemente der technischen Unterlagen an, die in Anhang V Buchstaben a, d, e, f, g, h und i aufgeführt sind.</satz>
+          <satz zahl="3">Die Kommission vergibt für jeden registrierten Funkanlagentyp eine Registriernummer, die vom Hersteller an den in Verkehr gebrachten Funkanlagen anzubringen ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 44">44</verweis> delegierte Rechtsakte zu erlassen, in denen — unter Berücksichtigung der gemäß Artikel <verweis norm="Art. 47">47</verweis> Absatz 1 von den Mitgliedstaaten gelieferten Informationen über die Konformität der Funkanlagen und im Anschluss an eine Bewertung der Risiken einer fehlenden Umsetzung der grundlegenden Anforderungen — die von den Anforderungen in Absatz 1 betroffenen Kategorien von Funkanlagen und die Elemente der bereitzustellenden technischen Unterlagen festgelegt werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte, in denen sie in Bezug auf die Kategorien, die in nach Maßgabe von Absatz 2 erlassenen delegierten Rechtsakten festgelegt wurden, praktische Regelungen dazu festlegt, wie die Registrierung und die Anbringung der Registriernummer an der Funkanlage zu erfolgen haben.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 3 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission stellt ein zentrales System zur Registrierung der erforderlichen Informationen durch die Hersteller zur Verfügung.</satz>
+          <satz zahl="2">Mit diesem System wird die angemessene Kontrolle des Zugangs zu vertraulichen Informationen sichergestellt.</satz>
+        </absatz>
+        <absatz zahl="(5)">Nach dem Datum des Inkrafttretens eines delegierten Rechtsakts, der gemäß Absatz 2 dieses Artikel erlassen wurde, werden in Berichten, die nach Maßgabe von Artikel <verweis norm="Art. 47">47</verweis> Absätze 1 und 2 erstellt werden, die Folgen dieses delegierten Rechtsakts bewertet.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Bereitstellung auf dem Markt</titel>
+      <text>Die Mitgliedstaaten treffen geeignete Maßnahmen, um sicherzustellen, dass Funkanlagen nur auf dem Markt bereitgestellt werden, wenn sie den Bestimmungen dieser Richtlinie entsprechen.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Inbetriebnahme und Nutzung</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten gestatten die Inbetriebnahme und Nutzung von Funkanlagen, wenn die Funkanlagen bei korrekter Installation und Wartung sowie bei bestimmungsgemäßer Nutzung den Bestimmungen dieser Richtlinie entsprechen.</satz>
+        <satz zahl="2">Unbeschadet ihrer Pflichten aufgrund der Entscheidung Nr. 676/2002/EG und der Bedingungen, an die die Genehmigung zur Frequenznutzung nach dem Unionsrecht, insbesondere nach Artikel <verweis norm="Art. 9">9</verweis> Absätze 3 und 4 der Richtlinie 2002/21/EG, geknüpft ist, können die Mitgliedstaaten nur dann zusätzliche Anforderungen an die Inbetriebnahme und/oder die Verwendung von Funkanlagen einführen, wenn die Gründe hierfür in der effektiven und effizienten Nutzung der Funkfrequenzen, der Verhütung funktechnischer Störungen, der Vermeidung elektromagnetischer Störungen oder der öffentlichen Gesundheit liegen.</satz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Mitteilung von Spezifikationen zu Funkschnittstellen und Zuweisung von Funkanlagenklassen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten melden nach dem in der Richtlinie 98/34/EG festgelegten Verfahren die Funkschnittstellen, die sie zu regulieren beabsichtigen; ausgenommen davon sind:
+          <litera buchstabe="a)">Funkschnittstellen, die vollständig und ohne Abweichungen von Entscheidungen der Kommission über die harmonisierte Nutzung von Funkfrequenzen, die nach Maßgabe der Entscheidung Nr. 676/2002/EG erlassen werden, im Einklang stehen, und</litera>
+          <litera buchstabe="b)">Funkschnittstellen, die gemäß den Durchführungsrechtsakten, die gemäß Absatz 2 erlassen wurden, Eigenschaften beschreiben, die Funkanlagen entsprechen, die in der Union uneingeschränkt in Betrieb genommen und genutzt werden dürfen.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte, zur Festlegung der Äquivalenz zwischen den mitgeteilten Funkschnittstellen und zur Zuteilung einer Funkanlagenklasse, die im Amtsblatt der Europäischen Union im Einzelnen veröffentlicht wird.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 3 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Freier Verkehr von Funkanlagen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten dürfen aus Gründen im Zusammenhang mit den von dieser Richtlinie erfassten Aspekten die Bereitstellung von Funkanlagen auf dem Markt, die dieser Richtlinie entsprechen, in ihrem Hoheitsgebiet nicht behindern.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Auf Messen, Ausstellungen und ähnlichen Veranstaltungen dürfen die Mitgliedstaaten die Ausstellung von Funkanlagen, die den Anforderungen dieser Richtlinie nicht entsprechen, nicht behindern, falls ein sichtbares Schild deutlich darauf hinweist, dass sie erst auf dem Markt bereitgestellt oder in Betrieb genommen oder verwendet werden dürfen, nachdem sie mit den Bestimmungen dieser Richtlinie in Einklang gebracht worden sind.</satz>
+          <satz zahl="2">Die Vorführung von Funkanlagen darf nur stattfinden, falls angemessene Maßnahmen, die von den Mitgliedstaaten vorgeschrieben wurden, ergriffen wurden, um funktechnische und elektromagnetische Störungen zu vermeiden sowie Gefahren für die Gesundheit oder Sicherheit von Menschen oder Haus- und Nutztieren oder für Güter abzuwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Pflichten der Wirtschaftsakteure</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Pflichten der Hersteller</titel>
+      <text>
+        <absatz zahl="(1)">Die Hersteller gewährleisten, wenn sie ihre Funkanlagen in Verkehr bringen, dass diese entsprechend den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> entworfen und hergestellt wurden.</absatz>
+        <absatz zahl="(2)">Die Hersteller gewährleisten, dass Funkanlagen so konstruiert sind, dass sie in mindestens einem Mitgliedstaat betrieben werden können, ohne die geltenden Vorschriften über die Nutzung der Funkfrequenzen zu verletzen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Hersteller erstellen die technischen Unterlagen gemäß Artikel <verweis norm="Art. 21">21</verweis> und führen das einschlägige Konformitätsbewertungsverfahren gemäß Artikel <verweis norm="Art. 17">17</verweis> durch oder lassen es durchführen.</unterabsatz>
+          <unterabsatz zahl="[2]">Wurde die Konformität der Funkanlage mit den geltenden Anforderungen im Rahmen dieses Konformitätsbewertungsverfahrens nachgewiesen, stellt der Hersteller eine EU-Konformitätserklärung aus und bringt das CE-Zeichen an.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Hersteller bewahren die technischen Unterlagen und die EU-Konformitätserklärung zehn Jahre ab dem Inverkehrbringen der Funkanlage auf.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Hersteller gewährleisten durch geeignete Verfahren, dass stets Konformität mit dieser Richtlinie bei Serienfertigung sichergestellt ist.</satz>
+            <satz zahl="2">Änderungen des Entwurfs einer Funkanlage oder an ihren Merkmalen sowie Änderungen der harmonisierten Normen oder sonstiger technischer Spezifikationen, auf die bei Erklärung der Konformität einer Funkanlage verwiesen wird, werden angemessen berücksichtigt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Hersteller nehmen, falls dies angesichts der von einer Funkanlage ausgehenden Gefahren als zweckmäßig betrachtet wird, zum Schutz der Gesundheit und der Sicherheit der Endnutzer Stichproben von auf dem Markt bereitgestellten Funkanlagen, nehmen Prüfungen vor, führen erforderlichenfalls ein Verzeichnis der Beschwerden, der nichtkonformen Funkanlagen und der Rückrufe und halten die Händler über diese Überwachung auf dem Laufenden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Die Hersteller gewährleisten, dass die von ihnen in Verkehr gebrachten Funkanlagen eine Typen-, Chargen- oder Seriennummer oder ein anderes Kennzeichen zu seiner Identifikation tragen, oder, falls dies aufgrund der Größe oder Art der Funkanlage nicht möglich ist, dass die erforderlichen Informationen auf der Verpackung oder in den der Funkanlage beigefügten Unterlagen angegeben werden.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke sowie ihre Postanschrift, unter der sie erreichbar sind, auf der Funkanlage selbst oder, falls dies aufgrund der Größe oder Art der Funkanlage nicht möglich ist, auf der Verpackung oder in den der Funkanlage beigefügten Unterlagen an.</satz>
+          <satz zahl="2">In der Anschrift wird eine zentrale Stelle angegeben, unter der der Hersteller kontaktiert werden kann.</satz>
+          <satz zahl="3">Die Kontaktangaben sind in einer für die Endnutzer und Marktüberwachungsbehörden leicht verständlichen Sprache abzufassen.</satz>
+        </absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Hersteller stellen sicher, dass der Funkanlage eine Gebrauchsanleitung und Sicherheitsinformationen beiliegen.</satz>
+            <satz zahl="2">Die Gebrauchsanleitung umfasst die Informationen, die für die bestimmungsgemäße Verwendung der Funkanlage erforderlich sind.</satz>
+            <satz zahl="3">Dazu gehört gegebenenfalls eine Beschreibung des Zubehörs und der Bestandteile, einschließlich Software, die den bestimmungsgemäßen Betrieb der Funkanlage ermöglichen.</satz>
+            <satz zahl="4">Die Gebrauchsanleitung und die Sicherheitsinformationen sowie alle Kennzeichnungen sind klar, verständlich und deutlich.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Strahlt die Funkanlage bestimmungsgemäß Funkwellen aus, so müssen in der Gebrauchsanleitung auch die folgenden Informationen enthalten sein:
+            <litera buchstabe="a)">das Frequenzband oder die Frequenzbänder, in dem bzw. denen die Funkanlage betrieben wird,</litera>
+            <litera buchstabe="b)">die in dem Frequenzband oder den Frequenzbändern, in dem bzw. denen die Funkanlage betrieben wird, ausgestrahlte maximale Sendeleistung.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Bei Funkanlagen im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 4 sind gemäß Anhang Ia Teil II in der Gebrauchsanleitung die Angaben zur Ladefunktion der Funkanlagen und zu den kompatiblen Ladenetzteilen enthalten.</satz>
+            <satz zahl="2">Stellen die Hersteller Verbrauchern und anderen Endnutzern solche Funkanlagen zur Verfügung, sind diese Informationen nicht nur in der Gebrauchsanleitung, sondern auch auf einem Etikett gemäß Anhang Ia Teil IV anzugeben.</satz>
+            <satz zahl="3">Das Etikett wird in der Gebrauchsanleitung abgedruckt und auf die Verpackung gedruckt oder als Aufkleber auf der Verpackung angebracht.</satz>
+            <satz zahl="4">Wenn es keine Verpackung gibt, wird der Aufkleber mit dem Etikett auf der Funkanlage angebracht.</satz>
+            <satz zahl="5">Wenn die Funkanlage Verbrauchern und anderen Endnutzern zur Verfügung gestellt wird, ist das Etikett gut sichtbar und leserlich angebracht; im Falle des Fernabsatzes befindet sich das Etikett in der Nähe der Preisangabe.</satz>
+            <satz zahl="6">Wenn dies aufgrund der Größe oder der Art der Funkanlage nicht möglich ist, kann das Etikett als gesondertes Begleitdokument zu der Funkanlage ausgedruckt werden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Die Gebrauchsanleitung und die Sicherheitsinformationen im Sinne der Unterabsätze 1, 2 und 3 dieses Absatzes sind in einer von dem betreffenden Mitgliedstaat festgelegten Sprache verfasst, die von Verbrauchern und sonstigen Endbenutzern leicht verstanden werden kann.</unterabsatz>
+          <unterabsatz zahl="[5]">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 44">44</verweis> delegierte Rechtsakte zu erlassen, um Anhang Ia Teile II und IV infolge von Änderungen an Teil I des genannten Anhangs oder infolge künftiger Änderungen der Kennzeichnungsvorschriften oder angesichts des technischen Fortschritts durch die Einführung, Änderung, Hinzufügung oder Entfernung von Einzelheiten bezüglich der in dem vorliegenden Artikel genannten Informations-, Grafik- oder Textelemente zu ändern.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die Hersteller gewährleisten, dass jeder Funkanlage eine Kopie der EU-Konformitätserklärung oder eine vereinfachte EU-Konformitätserklärung beigefügt ist.</satz>
+          <satz zahl="2">Wird nur eine vereinfachte EU-Konformitätserklärung bereitgestellt, muss darin die genaue Internetadresse angegeben sein, unter der der vollständige Text der EU-Konformitätserklärung erhältlich ist.</satz>
+        </absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Im Fall von Beschränkungen der Inbetriebnahme oder im Fall von für die Nutzungsgenehmigung zu erfüllenden Anforderungen muss aus den Angaben auf der Verpackung der Mitgliedstaat oder das geografische Gebiet innerhalb eines Mitgliedstaats hervorgehen, in dem Beschränkungen oder für die Nutzungsgenehmigung zu erfüllende Anforderungen gelten.</satz>
+          <satz zahl="2">Diese Angaben sind in der der Funkanlage beiliegenden Gebrauchsanleitung vollständig vorzunehmen.</satz>
+          <satz zahl="3">Die Kommission kann Durchführungsrechtsakte erlassen, in denen die Aufmachung dieser Informationen festgelegt wird.</satz>
+          <satz zahl="4">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(11)">
+          <satz zahl="1">Hersteller, die der Ansicht sind oder Grund zu der Annahme haben, dass von ihnen in Verkehr gebrachte Funkanlagen die Anforderungen dieser Richtlinie nicht erfüllen, ergreifen unverzüglich die erforderlichen Korrekturmaßnahmen, die notwendig sind, um die Konformität der betreffenden Funkanlagen herzustellen oder sie gegebenenfalls zurückzunehmen oder zurückzurufen.</satz>
+          <satz zahl="2">Zudem unterrichten die Hersteller, wenn von Funkanlagen eine Gefahr ausgeht, hiervon unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Funkanlage auf dem Markt bereitgestellt haben, und machen dabei ausführliche Angaben insbesondere über die fehlende Konformität, die getroffenen Korrekturmaßnahmen und deren Ergebnisse.</satz>
+        </absatz>
+        <absatz zahl="(12)">
+          <satz zahl="1">Die Hersteller stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der Funkanlage mit dieser Richtlinie erforderlich sind, in Papierform oder auf elektronischem Wege in einer für diese Behörde leicht verständlichen Sprache zur Verfügung.</satz>
+          <satz zahl="2">Sie kooperieren mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Gefahren durch von ihnen in Verkehr gebrachte Funkanlagen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Bevollmächtigte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Ein Hersteller kann schriftlich einen Bevollmächtigten notifizieren.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Pflichten gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 und die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 3 aufgestellte Pflicht zur Erstellung von technischen Unterlagen sind nicht Teil des Auftrags eines Bevollmächtigten.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ein Bevollmächtigter nimmt die Aufgaben wahr, die der Hersteller in seinem Auftrag an ihn festgelegt hat.</satz>
+          <satz zahl="2">Der Auftrag muss dem Bevollmächtigten gestatten, mindestens folgende Aufgaben wahrzunehmen:
+            <litera buchstabe="a)">Bereithaltung der EU-Konformitätserklärung und der technischen Unterlagen für die nationalen Marktüberwachungsbehörden über einen Zeitraum von zehn Jahren nach Inverkehrbringen einer Funkanlage,</litera>
+            <litera buchstabe="b)">auf begründetes Verlangen einer zuständigen nationalen Behörde Bereitstellung aller erforderlichen Informationen und Unterlagen zum Nachweis der Konformität einer Funkanlage an diese Behörde,</litera>
+            <litera buchstabe="c)">auf Verlangen der zuständigen nationalen Behörden Kooperation bei allen Maßnahmen zur Abwendung der Gefahren, die von Funkanlagen ausgehen, die zum Aufgabenbereich des Bevollmächtigten gehören.</litera>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Pflichten der Einführer</titel>
+      <text>
+        <absatz zahl="(1)">Einführer bringen nur konforme Funkanlagen in Verkehr.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Einführer gewährleisten vor dem Inverkehrbringen einer Funkanlage, dass vom Hersteller das geeignete Konformitätsbewertungsverfahren gemäß Artikel <verweis norm="Art. 17">17</verweis> durchgeführt wurde und dass die Funkanlage so gebaut ist, dass sie in mindestens einem Mitgliedstaat betrieben werden kann, ohne die geltenden Vorschriften über die Nutzung von Funkfrequenzen zu verletzen.</satz>
+            <satz zahl="2">Sie gewährleisten, dass der Hersteller die technischen Unterlagen erstellt hat, dass die Funkanlage mit der CE-Kennzeichnung versehen ist, dass ihr die Informationen und Unterlagen gemäß Artikel <verweis norm="Art. 10">10</verweis> Absätze 8, 9 und 10 beigefügt sind und dass der Hersteller die Anforderungen von Artikel <verweis norm="Art. 10">10</verweis> Absätze 6 und 7 erfüllt hat.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Ist ein Einführer der Auffassung oder hat er Grund zu der Annahme, dass eine Funkanlage die grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> nicht erfüllt, bringt er diese Funkanlage nicht in Verkehr, bevor ihre Konformität hergestellt ist.</satz>
+            <satz zahl="2">Wenn mit der Funkanlage eine Gefahr verbunden ist, unterrichtet der Einführer zudem den Hersteller und die Marktüberwachungsbehörden hiervon.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Einführer geben auf der Funkanlage ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke und die Postanschrift, unter der sie erreichbar sind, oder, wenn dies nicht möglich ist, auf der Verpackung oder in den der Funkanlage beigefügten Unterlagen an.</satz>
+          <satz zahl="2">Dies gilt auch für Fälle, in denen dies aufgrund der Größe der Funkanlage nicht möglich ist oder der Einführer zum Anbringen seines Namens und seiner Anschrift die Verpackung öffnen müsste.</satz>
+          <satz zahl="3">Die Kontaktangaben sind in einer für die Endnutzer und Marktüberwachungsbehörden leicht verständlichen Sprache abzufassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die Einführer gewährleisten, dass der Funkanlage eine Gebrauchsanleitung und Sicherheitsinformationen beigefügt sind; diese müssen in einer für die Verbraucher und sonstigen Endnutzer leicht verständlichen Sprache abgefasst sein, die von dem betreffenden Mitgliedstaat festgelegt wird.</unterabsatz>
+          <unterabsatz zahl="[2]">Wenn Einführer Verbrauchern und anderen Endnutzern Funkanlagen im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 4 zur Verfügung stellen, sorgen sie dafür, dass
+            <litera buchstabe="a)">die Funkanlage ein Etikett gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 Unterabsatz 3 aufweist oder mit diesem Etikett geliefert wird,</litera>
+            <litera buchstabe="b)">das Etikett gut sichtbar und leserlich ist und sich im Falle des Fernabsatzes in der Nähe der Preisangabe befindet.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Einführer gewährleisten, dass die Lagerungs- oder Transportbedingungen einer Funkanlage, solange diese sich in ihrer Verantwortung befindet, deren Konformität mit den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> nicht beeinträchtigen.</absatz>
+        <absatz zahl="(6)">Die Einführer nehmen, falls dies angesichts der von einer Funkanlage ausgehenden Gefahren als zweckmäßig betrachtet wird, zum Schutz der Gesundheit und der Sicherheit der Endnutzer Stichproben von auf dem Markt bereitgestellten Funkanlagen, nehmen Prüfungen vor, führen erforderlichenfalls ein Verzeichnis der Beschwerden, der nichtkonformen Funkanlagen und der Rückrufe und halten die Händler über diese Überwachung auf dem Laufenden.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Einführer, die der Ansicht sind oder Grund zu der Annahme haben, dass eine von ihnen in Verkehr gebrachte Funkanlage die Anforderungen dieser Richtlinie nicht erfüllt, ergreifen unverzüglich die Korrekturmaßnahmen, die notwendig sind, um die Konformität der betreffenden Funkanlagen herzustellen oder sie gegebenenfalls zurückzunehmen oder zurückzurufen.</satz>
+          <satz zahl="2">Zudem unterrichten die Einführer, falls von einer Funkanlage eine Gefahr ausgeht, hiervon sofort die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Funkanlage auf dem Markt bereitgestellt haben, und machen dabei genaue Angaben insbesondere über die fehlende Konformität und die getroffenen Korrekturmaßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(8)">Die Einführer halten über einen Zeitraum von zehn Jahren ab Inverkehrbringen der Funkanlage eine Kopie der EU-Konformitätserklärung für die Marktüberwachungsbehörden bereit und sorgen dafür, dass sie ihnen die technischen Unterlagen auf Verlangen vorlegen können.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die Einführer stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der Funkanlage mit dieser Richtlinie erforderlich sind, in Papierform oder auf elektronischem Wege in einer für die Behörde leicht verständlichen Sprache zur Verfügung.</satz>
+          <satz zahl="2">Sie kooperieren mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Gefahren durch von ihnen in Verkehr gebrachte Funkanlagen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Pflichten der Händler</titel>
+      <text>
+        <absatz zahl="(1)">Die Händler berücksichtigen die Anforderungen dieser Richtlinie mit gebührender Sorgfalt, wenn sie eine Funkanlage auf dem Markt bereitstellen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Händler überprüfen, bevor sie eine Funkanlage auf dem Markt bereitstellen, ob sie mit der CE-Kennzeichnung versehen ist, ob ihr die gemäß dieser Richtlinie erforderlichen Unterlagen sowie die Gebrauchsanleitung und die Sicherheitsinformationen in einer für die Verbraucher und sonstigen Endnutzer in dem Mitgliedstaat, in dem die Funkanlage auf dem Markt bereitgestellt werden soll, leicht verständlichen Sprache beigefügt sind und ob der Hersteller und der Einführer die Anforderungen von Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 und Absätze 6 bis 10 und von Artikel <verweis norm="Art. 12">12</verweis> Absatz 3 erfüllt haben.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass eine Funkanlage die grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> nicht erfüllt, stellt er diese Funkanlage nicht auf dem Markt bereit, bevor ihre Konformität hergestellt ist.</satz>
+            <satz zahl="2">Wenn mit der Funkanlage eine Gefahr verbunden ist, unterrichtet der Händler zudem den Hersteller oder den Einführer sowie die Marktüberwachungsbehörden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Wenn Händler Verbrauchern und anderen Endnutzern Funkanlagen im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 4 zur Verfügung stellen, sorgen sie dafür, dass
+            <litera buchstabe="a)">die Funkanlage ein Etikett gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 Unterabsatz 3 aufweist oder mit diesem Etikett geliefert wird,</litera>
+            <litera buchstabe="b)">das Etikett gut sichtbar und leserlich ist und sich im Falle des Fernabsatzes in der Nähe der Preisangabe befindet.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die Händler gewährleisten, dass die Lagerungs- oder Transportbedingungen einer Funkanlage, solange diese sich in ihrer Verantwortung befindet, deren Konformität mit den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> nicht beeinträchtigen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Händler, die der Ansicht sind oder Grund zu der Annahme haben, dass eine von ihnen auf dem Markt bereitgestellte Funkanlage die Anforderungen dieser Richtlinie nicht erfüllt, vergewissern sich, dass die Korrekturmaßnahmen, die notwendig sind, um die Konformität der betreffenden Funkanlage herzustellen oder sie gegebenenfalls zurückzunehmen oder zurückzurufen, getroffen werden.</satz>
+          <satz zahl="2">Zudem unterrichten die Händler, falls von Funkanlagen eine Gefahr ausgeht, hiervon sofort die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Funkanlage auf dem Markt bereitgestellt haben, und machen dabei genaue Angaben insbesondere über die fehlende Konformität und die getroffenen Korrekturmaßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Händler stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität eines elektrischen Betriebsmittels erforderlich sind, in Papierform oder auf elektronischem Wege zur Verfügung.</satz>
+          <satz zahl="2">Sie kooperieren mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Gefahren durch von ihnen auf dem Markt bereitgestellte Funkanlagen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Fälle, in denen die Pflichten des Herstellers auch für Einführer und Händler gelten</titel>
+      <text>Ein Einführer oder Händler gilt als Hersteller in Sinne dieser Richtlinie und unterliegt den Pflichten eines Herstellers nach Artikel <verweis norm="Art. 10">10</verweis>, wenn er eine Funkanlage unter seinem eigenen Namen oder seiner eigenen Handelsmarke in Verkehr bringt oder eine bereits in Verkehr befindliche Funkanlage so verändert, dass die Konformität mit dieser Richtlinie beeinträchtigt werden kann.</text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Identifizierung der Wirtschaftsakteure</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Wirtschaftsakteure notifizieren den Marktüberwachungsbehörden auf Verlangen alle Wirtschaftsakteure,
+          <litera buchstabe="a)">von denen sie eine Funkanlage bezogen haben,</litera>
+          <litera buchstabe="b)">an die sie eine Funkanlage abgegeben haben.</litera>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Die Wirtschaftsakteure müssen die Informationen nach Absatz 1 über einen Zeitraum von zehn Jahren nach dem Bezug bzw. zehn Jahren nach der Abgabe der Funkanlage vorlegen können.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Konformität von Funkanlagen</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Vermutung der Konformität von Funkanlagen</titel>
+      <text>Funkanlagen, die mit harmonisierten Normen oder Teilen davon, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, übereinstimmen, wird eine Konformität mit den grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis> vermutet, die von diesen Normen oder Teilen davon abgedeckt werden.</text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Konformitätsbewertungsverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Hersteller führen eine Konformitätsbewertung der Funkanlage durch, um festzustellen, ob die grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis> erfüllt sind.</satz>
+          <satz zahl="2">Bei der Konformitätsbewertung werden alle bestimmungsgemäßen Betriebsbedingungen berücksichtigt, und in Bezug auf die grundlegende Anforderung gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe a werden außerdem die nach vernünftigem Ermessen vorhersehbaren Nutzungsbedingungen berücksichtigt.</satz>
+          <satz zahl="3">Kann eine Funkanlage in unterschiedlichen Konfigurationen betrieben werden, so ist bei der Konformitätsbewertung zu prüfen, ob die Funkanlage die grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis> in allen möglichen Konfigurationen erfüllt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Hersteller weisen die Konformität von Funkanlagen mit den in Artikel <verweis norm="Art. 3">3</verweis> Absätze 1 und 4 aufgeführten grundlegenden Anforderungen mit einem der folgenden Konformitätsbewertungsverfahren nach:
+          <litera buchstabe="a)">interne Fertigungskontrolle gemäß Anhang II,</litera>
+          <litera buchstabe="b)">EU-Baumusterprüfung und anschließend Prüfung der Konformität mit dem Baumuster auf der Grundlage einer internen Fertigungskontrolle gemäß Anhang III,</litera>
+          <litera buchstabe="c)">Übereinstimmung aufgrund einer umfassenden Qualitätssicherung gemäß Anhang IV.</litera>
+        </absatz>
+        <absatz zahl="(3)">Hat der Hersteller bei der Bewertung der Konformität von Funkanlagen mit den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> Absätze 2 und 3 harmonisierte Normen angewandt, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, so wendet er eines der folgenden Verfahren an:
+          <litera buchstabe="a)">interne Fertigungskontrolle gemäß Anhang II,</litera>
+          <litera buchstabe="b)">EU-Baumusterprüfung und anschließend Prüfung der Konformität mit dem Baumuster auf der Grundlage einer internen Fertigungskontrolle gemäß Anhang III,</litera>
+          <litera buchstabe="c)">Übereinstimmung aufgrund einer umfassenden Qualitätssicherung gemäß Anhang IV.</litera>
+        </absatz>
+        <absatz zahl="(4)">Hat der Hersteller bei der Bewertung der Konformität von Funkanlagen mit den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> Absätze 2 und 3 harmonisierte Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, nicht oder nur zum Teil angewandt oder sind solche harmonisierten Normen nicht vorhanden, so sind die Funkanlagen im Hinblick auf die grundlegenden Anforderungen einem der folgenden Verfahren zu unterziehen:
+          <litera buchstabe="a)">EU-Baumusterprüfung und anschließend Prüfung der Konformität mit dem Baumuster auf der Grundlage einer internen Fertigungskontrolle gemäß Anhang III,</litera>
+          <litera buchstabe="b)">Übereinstimmung aufgrund einer umfassenden Qualitätssicherung gemäß Anhang IV.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>EU-Konformitätserklärung</titel>
+      <text>
+        <absatz zahl="(1)">Die EU-Konformitätserklärung besagt, dass die Erfüllung der in Artikel <verweis norm="Art. 3">3</verweis> aufgeführten grundlegenden Anforderungen nachgewiesen wurde.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die EU-Konformitätserklärung entspricht in ihrem Aufbau dem Muster in Anhang VI, enthält die in diesem Anhang aufgeführten Elemente und wird stets auf dem aktuellen Stand gehalten.</satz>
+            <satz zahl="2">Sie wird in die Amtssprache bzw. Amtssprachen übersetzt, die der Mitgliedstaat vorschreibt, in dem die Funkanlage in Verkehr gebracht wird oder auf dem Markt bereitgestellt wird.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die vereinfachte EU-Konformitätserklärung gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 9 enthält die in Anhang VII aufgeführten Elemente und wird stets auf dem aktuellen Stand gehalten.</satz>
+            <satz zahl="2">Sie wird in die Amtssprache bzw. Amtssprachen übersetzt, die der Mitgliedstaat vorschreibt, in dem die Funkanlage in Verkehr gebracht oder auf dem Markt bereitgestellt wird.</satz>
+            <satz zahl="3">Der über eine in der vereinfachten EU-Konformitätserklärung angegebenen Internetadresse erhältliche vollständige Text der EU-Konformitätserklärung steht in der Amtssprache oder den Amtssprachen zur Verfügung, die der Mitgliedstaat vorschreibt, in dem die Funkanlage in Verkehr gebracht oder auf dem Markt bereitgestellt wird.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Unterliegt eine Funkanlage mehreren Rechtsakten der Union, die eine EU-Konformitätserklärung vorschreiben, wird für alle Rechtsakte der Union eine einzige EU-Konformitätserklärung ausgestellt.</satz>
+          <satz zahl="2">In dieser Erklärung sind die betroffenen Rechtsvorschriften der Union samt ihrer Fundstelle im Amtsblatt anzugeben.</satz>
+        </absatz>
+        <absatz zahl="(4)">Mit der Ausstellung der EU-Konformitätserklärung übernimmt der Hersteller die Verantwortung für die Konformität der Funkanlage mit den Anforderungen gemäß dieser Richtlinie.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Allgemeine Grundsätze der CE-Kennzeichnung</titel>
+      <text>
+        <absatz zahl="(1)">Für die CE-Kennzeichnung gelten die allgemeinen Grundsätze gemäß Artikel <verweis norm="Art. 30">30</verweis> der Verordnung (EG) Nr. 765/2008.</absatz>
+        <absatz zahl="(2)">Aufgrund der Art der Funkanlage kann die Höhe des daran angebrachten CE-Kennzeichens unter der Bedingung, dass es weiterhin sichtbar und lesbar ist, unter 5 mm betragen.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Vorschriften und Bedingungen für die Anbringung der CE-Kennzeichnung und der Kennnummer der notifizierten Stelle</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die CE-Kennzeichnung wird gut sichtbar, leserlich und dauerhaft auf der Funkanlage oder ihrer Datenplakette angebracht, es sei denn, dies ist aufgrund der Art der Funkanlage nicht möglich oder nicht gerechtfertigt.</satz>
+          <satz zahl="2">Die CE-Kennzeichnung wird außerdem sichtbar und lesbar an der Verpackung angebracht.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die CE-Kennzeichnung ist anzubringen, bevor die Funkanlage in Verkehr gebracht wird.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Auf das CE-Kennzeichen folgt die Kennnummer der notifizierten Stelle, wenn das Konformitätsbewertungsverfahren gemäß Anhang IV angewandt wird.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kennnummer der notifizierten Stelle muss dieselbe Höhe haben wie die CE-Kennzeichnung.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Kennnummer der notifizierten Stelle ist entweder von der notifizierten Stelle selbst oder nach ihren Anweisungen durch den Hersteller oder seinen Bevollmächtigten anzubringen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten bauen auf bestehenden Mechanismen auf, um eine ordnungsgemäße Durchführung des Systems der CE-Kennzeichnung sicherzustellen, und leiten im Fall einer missbräuchlichen Verwendung dieser Kennzeichnung angemessene Maßnahmen ein.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Technische Unterlagen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die technischen Unterlagen enthalten alle einschlägigen Daten oder Angaben darüber, wie der Hersteller sicherstellt, dass die Funkanlage die in Artikel <verweis norm="Art. 3">3</verweis> aufgeführten grundlegenden Anforderungen erfüllt.</satz>
+          <satz zahl="2">Sie enthalten zumindest die in Anhang V dargelegten Elemente.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die technischen Unterlagen werden vor dem Inverkehrbringen der Funkanlage erstellt und stets auf dem aktuellen Stand gehalten.</absatz>
+        <absatz zahl="(3)">Die technischen Unterlagen und die Korrespondenz im Zusammenhang mit EU-Baumusterprüfverfahren sind in einer Amtssprache des Mitgliedstaats, in dem die notifizierte Stelle ansässig ist, oder in einer von dieser Stelle zugelassenen Sprache abzufassen.</absatz>
+        <absatz zahl="(4)">Erfüllen die technischen Unterlagen die Anforderungen der Absätze 1, 2 und 3 nicht, sodass die vorgelegten einschlägigen Daten oder die Mittel zur Sicherstellung der Konformität von Funkanlagen mit den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> nicht ausreichend sind, kann die Marktüberwachungsbehörde den Hersteller oder den Einführer auffordern, dass er innerhalb einer bestimmten Frist die Konformität mit den grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> durch eine von der Marktüberwachungsbehörde zugelassenen Stelle auf eigene Kosten überprüfen lässt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Notifizierung von Konformitätsbewertungsstellen</titel>
+    </gliederung>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Notifizierung</titel>
+      <text>Die Mitgliedstaaten notifizieren der Kommission und den übrigen Mitgliedstaaten die Stellen, die befugt sind, als unabhängige Dritte Konformitätsbewertungsaufgaben gemäß dieser Richtlinie wahrzunehmen.</text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Notifizierende Behörden</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten notifizieren eine notifizierende Behörde, die für die Einrichtung und Durchführung der erforderlichen Verfahren für die Bewertung und Notifizierung von Konformitätsbewertungsstellen und für die Überwachung der notifizierten Stellen einschließlich der Einhaltung von Artikel <verweis norm="Art. 28">28</verweis> zuständig ist.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können entscheiden, dass die Bewertung und Überwachung nach Absatz 1 von einer nationalen Akkreditierungsstelle im Sinne von und im Einklang mit der Verordnung (EG) Nr. 765/2008 ausgeführt wird.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Falls die notifizierende Behörde die in Absatz 1 genannte Bewertung, Notifizierung oder Überwachung an eine nicht hoheitliche Stelle delegiert oder ihr auf andere Weise überträgt, so muss diese Stelle eine juristische Person sein und den Anforderungen des Artikels <verweis norm="Art. 24">24</verweis> entsprechend genügen.</satz>
+          <satz zahl="2">Außerdem muss diese Stelle Vorsorge zur Deckung von aus ihrer Tätigkeit entstehenden Haftungsansprüchen treffen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die notifizierende Behörde trägt die volle Verantwortung für die von der in Absatz 3 genannten Stelle durchgeführten Tätigkeiten.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Anforderungen an notifizierende Behörden</titel>
+      <text>
+        <absatz zahl="(1)">Eine notifizierende Behörde wird so eingerichtet, dass es zu keinerlei Interessenkonflikt mit den Konformitätsbewertungsstellen kommt.</absatz>
+        <absatz zahl="(2)">Eine notifizierende Behörde gewährleistet durch ihre Organisation und Arbeitsweise, dass bei der Ausübung ihrer Tätigkeit Objektivität und Unparteilichkeit gewahrt sind.</absatz>
+        <absatz zahl="(3)">Eine notifizierende Behörde wird so strukturiert, dass jede Entscheidung über die Notifizierung einer Konformitätsbewertungsstelle von kompetenten Personen getroffen wird, die nicht mit den Personen identisch sind, die die Bewertung durchgeführt haben.</absatz>
+        <absatz zahl="(4)">Eine notifizierende Behörde darf weder Tätigkeiten, die Konformitätsbewertungsstellen durchführen, noch Beratungsleistungen auf einer gewerblichen oder wettbewerblichen Basis anbieten oder erbringen.</absatz>
+        <absatz zahl="(5)">Eine notifizierende Behörde gewährleistet die Vertraulichkeit der von ihr erlangten Informationen.</absatz>
+        <absatz zahl="(6)">Einer notifizierende Behörde stehen kompetente Mitarbeiter in ausreichender Zahl zur Verfügung, sodass sie ihre Aufgaben ordnungsgemäß wahrnehmen kann.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Informationspflichten der notifizierenden Behörden</titel>
+      <text>
+        <unterabsatz zahl="[1]">Jeder Mitgliedstaat unterrichtet die Kommission über seine Verfahren zur Bewertung und Notifizierung von Konformitätsbewertungsstellen und zur Überwachung notifizierter Stellen sowie über diesbezügliche Änderungen.</unterabsatz>
+        <unterabsatz zahl="[2]">Die Kommission macht diese Informationen der Öffentlichkeit zugänglich.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Anforderungen an notifizierte Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Eine Konformitätsbewertungsstelle erfüllt für die Zwecke der Notifizierung die Anforderungen der Absätze 2 bis11.</absatz>
+        <absatz zahl="(2)">Eine Konformitätsbewertungsstelle ist nach dem nationalen Recht eines Mitgliedstaats gegründet und ist mit Rechtspersönlichkeit ausgestattet.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Bei einer Konformitätsbewertungsstelle muss es sich um einen unabhängigen Dritten handeln, der mit der Einrichtung oder der Funkanlage, die er bewertet, in keinerlei Verbindung steht.</unterabsatz>
+          <unterabsatz zahl="[2]">Eine Stelle, die einem Wirtschaftsverband oder einem Fachverband angehört und die Funkanlagen bewertet, an deren Entwurf, Herstellung, Bereitstellung, Montage, Verwendung oder Wartung Unternehmen beteiligt sind, die von diesem Verband vertreten werden, kann als solche Stelle gelten, falls ihre Unabhängigkeit sowie das Fehlen jedweder Interessenskonflikte nachgewiesen sind.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Eine Konformitätsbewertungsstelle, ihre oberste Leitungsebene und die für die Ausführung der Konformitätsbewertungsaufgaben zuständigen Mitarbeiter dürfen nicht Konstrukteur, Hersteller, Lieferant, Installateur, Käufer, Eigentümer, Verwender oder Wartungsbetrieb der zu bewertenden Funkanlagen oder Vertreter einer dieser Parteien sein.</satz>
+            <satz zahl="2">Dies schließt nicht die Verwendung von bereits einer Konformitätsbewertung unterzogenen Funkanlagen, die für die Tätigkeit der Konformitätsbewertungsstelle nötig sind, oder die Verwendung solcher Funkanlagen zum persönlichen Gebrauch aus.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Eine Konformitätsbewertungsstelle, ihre oberste Leitungsebene und die für die Ausführung der Konformitätsbewertungsaufgaben zuständigen Mitarbeiter dürfen weder direkt an Entwurf, Herstellung bzw. Bau, Vermarktung, Installation, Verwendung oder Wartung der betreffenden Funkanlage beteiligt sein noch die an diesen Tätigkeiten beteiligten Parteien vertreten.</satz>
+            <satz zahl="2">Sie dürfen sich nicht mit Tätigkeiten befassen, die ihre Unabhängigkeit bei der Beurteilung oder ihre Integrität im Zusammenhang mit den Konformitätsbewertungsmaßnahmen, für die sie notifiziert sind, beeinträchtigen könnten.</satz>
+            <satz zahl="3">Dies gilt besonders für Beratungsdienstleistungen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Konformitätsbewertungsstellen gewährleisten, dass Tätigkeiten ihrer Zweigstellen oder Unterauftragnehmer die Vertraulichkeit, Objektivität oder Unparteilichkeit ihrer Konformitätsbewertungstätigkeiten nicht beeinträchtigen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Konformitätsbewertungsstellen und ihre Mitarbeiter führen die Konformitätsbewertungstätigkeiten mit der größtmöglichen Professionalität und der erforderlichen fachlichen Kompetenz in dem betreffenden Bereich durch; sie dürfen keinerlei Einflussnahme, insbesondere finanzieller Art, ausgesetzt sein, die sich auf ihre Beurteilung oder die Ergebnisse ihrer Konformitätsbewertungsarbeit auswirken könnte; dies gilt speziell für Einflussnahmen durch Personen oder Personengruppen, die ein Interesse am Ergebnis dieser Tätigkeiten haben.</absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Eine Konformitätsbewertungsstelle ist in der Lage, alle Konformitätsbewertungsaufgaben zu bewältigen, die ihr nach Maßgabe der Anhänge III und IV zufallen und für die sie notifiziert wurde, unabhängig davon, ob diese Aufgaben von der Stelle selbst, in ihrem Auftrag oder unter ihrer Verantwortung erfüllt werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Eine Konformitätsbewertungsstelle verfügt jederzeit, für jedes Konformitätsbewertungsverfahren und für jede Art und Kategorie von Funkanlagen, für die sie notifiziert wurde, über:
+            <litera buchstabe="a)">das erforderliche Personal mit Fachkenntnis und ausreichender einschlägiger Erfahrung, um die bei der Konformitätsbewertung anfallenden Aufgaben auszuführen;</litera>
+            <litera buchstabe="b)">
+              <satz zahl="1">Beschreibungen von Verfahren, nach denen die Konformitätsbewertung durchgeführt wird, um die Transparenz und die Wiederholbarkeit dieser Verfahren sicherzustellen.</satz>
+              <satz zahl="2">Sie verfügt über eine angemessene Politik und geeignete Verfahren, bei denen zwischen den Aufgaben, die sie als notifizierte Stelle wahrnimmt, und anderen Tätigkeiten unterschieden wird;</satz>
+            </litera>
+            <litera buchstabe="c)">Verfahren zur Durchführung der Tätigkeiten, bei denen die Größe eines Unternehmens, der Sektor, in dem es tätig ist, seine Struktur, der Grad an Komplexität der jeweiligen Funkanlagentechnologie und der Umstand, dass es sich bei dem Produktionsprozess um Massenfertigung oder Serienproduktion handelt, gebührend berücksichtigt werden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Einer Konformitätsbewertungsstelle stehen die erforderlichen Mittel zur angemessenen Erledigung der technischen und administrativen Aufgaben zur Verfügung, die mit der Konformitätsbewertung verbunden sind.</unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">Das Personal, das für die Ausführung der Konformitätsbewertungsaufgaben zuständig ist, verfügt über:
+          <litera buchstabe="a)">eine solide Fach- und Berufsausbildung, die alle Tätigkeiten für die Konformitätsbewertung in dem Bereich umfasst, für den die Konformitätsbewertungsstelle notifiziert wurde;</litera>
+          <litera buchstabe="b)">eine ausreichende Kenntnis der Anforderungen, die mit den durchzuführenden Bewertungen verbunden sind, und die entsprechende Befugnis, solche Bewertungen durchzuführen;</litera>
+          <litera buchstabe="c)">angemessene Kenntnisse und angemessenes Verständnis der grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis>, der geltenden harmonisierten Normen und der einschlägigen Bestimmungen der Harmonisierungsrechtsvorschriften der Union sowie der nationalen Rechtsvorschriften;</litera>
+          <litera buchstabe="d)">die Fähigkeit zur Erstellung von EU-Baumusterprüfbescheinigungen oder Zulassungen von Qualitätssicherungssystemen, Protokollen und Berichten als Nachweis für durchgeführte Bewertungen.</litera>
+        </absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Die Unparteilichkeit der Konformitätsbewertungsstellen, ihrer obersten Leitungsebenen und des für die Ausführung der Konformitätsbewertungsaufgaben zuständigen Personals wird garantiert.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Entlohnung der obersten Leitungsebene und des für die Ausführung der Konformitätsbewertungsaufgaben zuständigen Personals darf sich nicht nach der Anzahl der durchgeführten Bewertungen oder deren Ergebnissen richten.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">Die Konformitätsbewertungsstellen schließen eine Haftpflichtversicherung ab, sofern die Haftpflicht nicht aufgrund der nationalen Rechtsvorschriften vom Staat übernommen wird oder der Mitgliedstaat selbst unmittelbar für die Konformitätsbewertung verantwortlich ist.</absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Informationen, die das Personal einer Konformitätsbewertungsstelle bei der Ausführung seiner Aufgaben gemäß den Anhängen III und IV oder einer der einschlägigen nationalen Durchführungsvorschriften erhält, fallen unter die berufliche Schweigepflicht, die jedoch nicht gegenüber den zuständigen Behörden des Mitgliedstaats gilt, in dem es seine Tätigkeiten ausübt.</satz>
+          <satz zahl="2">Eigentumsrechte werden geschützt.</satz>
+        </absatz>
+        <absatz zahl="(11)">Die Konformitätsbewertungsstellen wirken an den einschlägigen Normungsaktivitäten, den Regelungstätigkeiten auf dem Gebiet der Funkanlagen und der Frequenzplanung und den Aktivitäten der Koordinierungsgruppe notifizierter Stellen mit, die im Rahmen der jeweiligen Harmonisierungsrechtsvorschriften der Union geschaffen wurde, bzw. sorgen dafür, dass ihr für die Ausführung von Konformitätsbewertungsaufgaben zuständiges Personal darüber informiert wird, und wenden die von dieser Gruppe ausgearbeiteten Verwaltungsentscheidungen und Dokumente als allgemeine Leitlinie an.</absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Vermutung der Konformität von notifizierten Stellen</titel>
+      <text>Weist eine Konformitätsbewertungsstelle nach, dass sie die Kriterien der einschlägigen harmonisierten Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht wurden, oder von Teilen davon erfüllt, wird davon ausgegangen, dass sie die Anforderungen nach Artikel <verweis norm="Art. 26">26</verweis>, soweit diese von den geltenden Normen abgedeckt werden, erfüllt.</text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Zweigstellen von notifizierten Stellen und Vergabe von Unteraufträgen durch notifizierte Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Vergibt die notifizierte Stelle bestimmte mit der Konformitätsbewertung verbundene Aufgaben an Unterauftragnehmer oder überträgt sie diese einer Zweigstelle, stellt sie sicher, dass der Unterauftragnehmer oder die Zweigstelle die Anforderungen von Artikel <verweis norm="Art. 26">26</verweis> erfüllt, und unterrichtet die notifizierende Behörde entsprechend.</absatz>
+        <absatz zahl="(2)">Die notifizierten Stellen tragen die volle Verantwortung für die Arbeiten, die von Unterauftragnehmern oder Zweigstellen ausgeführt werden, unabhängig davon, wo diese niedergelassen sind.</absatz>
+        <absatz zahl="(3)">Arbeiten dürfen nur mit Zustimmung des Kunden an einen Unterauftragnehmer vergeben oder eine Zweigstelle übertragen werden.</absatz>
+        <absatz zahl="(4)">Die notifizierten Stellen halten die einschlägigen Unterlagen über die Begutachtung der Qualifikation des Unterauftragnehmers oder der Zweigstelle und die von ihm/ihr gemäß den Anhängen III und IV ausgeführten Arbeiten für die notifizierende Behörde bereit.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Anträge auf Notifizierung</titel>
+      <text>
+        <absatz zahl="(1)">Eine Konformitätsbewertungsstelle beantragt ihre Notifizierung bei der notifizierenden Behörde des Mitgliedstaats, in dem sie ansässig ist.</absatz>
+        <absatz zahl="(2)">Dem Antrag auf Notifizierung legt sie eine Beschreibung der Konformitätsbewertungstätigkeiten, des Konformitätsbewertungsmoduls oder der Konformitätsbewertungsmodule und der Funkanlage, für die diese Stelle Kompetenz beansprucht, sowie — falls vorhanden — eine Akkreditierungsurkunde bei, die von einer nationalen Akkreditierungsstelle ausgestellt wurde und in der diese bescheinigt, dass die Konformitätsbewertungsstelle die Anforderungen von Artikel <verweis norm="Art. 26">26</verweis> erfüllt.</absatz>
+        <absatz zahl="(3)">Kann die Konformitätsbewertungsstelle keine Akkreditierungsurkunde vorweisen, legt sie der notifizierenden Behörde als Nachweis alle Unterlagen vor, die erforderlich sind, um zu überprüfen, festzustellen und regelmäßig zu überwachen, ob sie die Anforderungen von Artikel <verweis norm="Art. 26">26</verweis> erfüllt.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Notifizierungsverfahren</titel>
+      <text>
+        <absatz zahl="(1)">Die notifizierenden Behörden dürfen nur Konformitätsbewertungsstellen notifiziern, die den Anforderungen von Artikel <verweis norm="Art. 26">26</verweis> genügen.</absatz>
+        <absatz zahl="(2)">Sie unterrichten die Kommission und die übrigen Mitgliedstaaten mit Hilfe des elektronischen Notifizierungsinstruments, das von der Kommission entwickelt und verwaltet wird.</absatz>
+        <absatz zahl="(3)">Eine Notifizierung enthält vollständige Angaben zu den Konformitätsbewertungstätigkeiten, dem betreffenden Konformitätsbewertungsmodul oder den betreffenden Konformitätsbewertungsmodulen und der betreffenden Funkanlage sowie die einschlägige Bestätigung der Kompetenz.</absatz>
+        <absatz zahl="(4)">Beruht eine Notifizierung nicht auf einer Akkreditierungsurkunde gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 2, legt die notifizierende Behörde der Kommission und den übrigen Mitgliedstaaten die Unterlagen, mit denen die Kompetenz der Konformitätsbewertungsstelle nachgewiesen wird, sowie die Vereinbarungen vor, die getroffen wurden, um sicherzustellen, dass die Stelle regelmäßig überwacht wird und stets den Anforderungen nach Artikel <verweis norm="Art. 26">26</verweis> genügt.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die betreffende Stelle darf die Aufgaben einer notifizierten Stelle nur dann wahrnehmen, wenn weder die Kommission noch die übrigen Mitgliedstaaten innerhalb von zwei Wochen nach einer Notifizierung, wenn eine Akkreditierungsurkunde vorliegt, oder innerhalb von zwei Monaten nach einer Notifizierung, wenn keine Akkreditierung vorliegt, Einwände erhoben haben.</unterabsatz>
+          <unterabsatz zahl="[2]">Nur eine solche Stelle gilt für die Zwecke dieser Richtlinie als notifizierte Stelle.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Die notifizierende Behörde meldet der Kommission und den übrigen Mitgliedstaaten jede später eintretende Änderung der Notifizierung.</absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Kennnummern und Verzeichnis notifizierter Stellen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Kommission weist einer notifizierten Stelle eine Kennnummer zu.</unterabsatz>
+          <unterabsatz zahl="[2]">Selbst wenn eine Stelle für mehrere Rechtsvorschriften der Union notifiziert ist, erhält sie nur eine einzige Kennnummer.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Kommission veröffentlicht das Verzeichnis der nach dieser Richtlinie notifizierten Stellen samt den ihnen zugewiesenen Kennnummern und den Tätigkeiten, für die sie notifiziert wurden.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission trägt dafür Sorge, dass das Verzeichnis stets auf dem neuesten Stand gehalten wird.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <titel>Änderungen der Notifizierungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Falls eine notifizierende Behörde feststellt oder darüber unterrichtet wird, dass eine notifizierte Stelle die Anforderungen nach Artikel <verweis norm="Art. 26">26</verweis> nicht mehr erfüllt oder dass sie ihren Verpflichtungen nicht nachkommt, so schränkt sie die Notifizierung gegebenenfalls ein, setzt sie aus oder widerruft sie, wobei sie das Ausmaß berücksichtigt, in dem diesen Anforderungen nicht genügt oder diesen Verpflichtungen nicht nachgekommen wurde.</satz>
+          <satz zahl="2">Sie unterrichtet die Kommission und die übrigen Mitgliedstaaten unverzüglich darüber.</satz>
+        </absatz>
+        <absatz zahl="(2)">Bei Einschränkung, Aussetzung oder Widerruf der Notifizierung oder bei Einstellung der Tätigkeit der notifizierten Stelle ergreift der notifizierende Mitgliedstaat geeignete Maßnahmen, damit die Akten dieser Stelle von einer anderen notifizierten Stelle weiterbearbeitet bzw. für die zuständigen notifizierenden Behörden und Marktüberwachungsbehörden auf deren Verlangen bereitgehalten werden.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <titel>Anfechtung der Kompetenz von notifizierten Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission untersucht alle Fälle, in denen sie die Kompetenz einer notifizierten Stelle oder die dauerhafte Erfüllung der entsprechenden Anforderungen und Pflichten durch eine notifizierte Stelle anzweifelt oder ihr Zweifel daran zur Kenntnis gebracht werden.</absatz>
+        <absatz zahl="(2)">Der notifizierende Mitgliedstaat erteilt der Kommission auf Verlangen sämtliche Auskünfte über die Grundlage für die Notifizierung oder die Erhaltung der Kompetenz der betreffenden notifizierten Stelle.</absatz>
+        <absatz zahl="(3)">Die Kommission stellt sicher, dass alle im Verlauf ihrer Untersuchungen erlangten sensiblen Informationen vertraulich behandelt werden.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Stellt die Kommission fest, dass eine notifizierte Stelle die Voraussetzungen für ihre Notifizierung nicht oder nicht mehr erfüllt, erlässt sie einen Durchführungsrechtsakt, in dem sie den notifizierenden Mitgliedstaat auffordert, die erforderlichen Korrekturmaßnahmen zu treffen, einschließlich eines Widerrufs der Notifizierung, sofern dies nötig ist.</unterabsatz>
+          <unterabsatz zahl="[2]">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>Artikel 34</bezeichnung>
+      <titel>Pflichten der notifizierten Stellen in Bezug auf ihre Tätigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Die notifizierten Stellen führen die Konformitätsbewertung im Einklang mit den Konformitätsbewertungsverfahren gemäß den Anhängen III und IV durch.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Konformitätsbewertungen werden unter Wahrung der Verhältnismäßigkeit durchgeführt, wobei unnötige Belastungen der Wirtschaftsakteure vermieden werden.</satz>
+            <satz zahl="2">Die Konformitätsbewertungsstellen üben ihre Tätigkeiten unter gebührender Berücksichtigung der Größe eines Unternehmens, des Sektors, in dem es tätig ist, seiner Struktur, des Grades an Komplexität der betreffenden Funkanlagen und des Massenfertigungs- oder Seriencharakters des Fertigungsprozesses aus.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Hierbei gehen sie allerdings so streng vor und halten ein solches Schutzniveau ein, wie dies für die Konformität von Funkanlagen mit dieser Richtlinie erforderlich ist.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Stellt eine notifizierte Stelle fest, dass ein Hersteller die grundlegenden Anforderungen in Artikel <verweis norm="Art. 3">3</verweis> bzw. entsprechende harmonisierte Normen oder technische Spezifikationen nicht erfüllt hat, fordert sie den Hersteller auf, angemessene Korrekturmaßnahmen zu ergreifen, und stellt keine EU-Baumusterprüfbescheinigung oder Zulassung eines Qualitätssicherungssystems aus.</absatz>
+        <absatz zahl="(4)">Hat eine notifizierte Stelle bereits eine EU-Baumusterprüfbescheinigung oder Zulassung eines Qualitätssicherungssystems ausgestellt und stellt im Rahmen der Überwachung der Konformität fest, dass die Funkanlage die grundlegenden Anforderungen nicht mehr erfüllt, fordert sie den Hersteller auf, angemessene Korrekturmaßnahmen zu ergreifen, und setzt die EU-Baumusterprüfbescheinigung oder Zulassung eines Qualitätssicherungssystems falls nötig aus oder zieht sie zurück.</absatz>
+        <absatz zahl="(5)">Werden keine Korrekturmaßnahmen ergriffen oder zeigen sie nicht die nötige Wirkung, schränkt die notifizierte Stelle alle betreffenden EG-Baumusterprüfbescheinigungen oder Zulassungen eines Qualitätssicherungssystems ein, setzt sie aus oder zieht sie zurück.</absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>Artikel 35</bezeichnung>
+      <titel>Einspruch gegen Entscheidungen notifizierter Stellen</titel>
+      <text>Die Mitgliedstaaten stellen sicher, dass ein Einspruchsverfahren gegen die Entscheidungen notifizierter Stellen vorgesehen ist.</text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>Artikel 36</bezeichnung>
+      <titel>Informationspflicht der notifizierten Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Die notifizierten Stellen melden der notifizierenden Behörde
+          <litera buchstabe="a)">im Einklang mit den Anforderungen der Anhänge III und IV jede Verweigerung, Einschränkung, Aussetzung oder Rücknahme einer EU-Baumusterprüfbescheinigung oder Zulassung eines Qualitätssicherungssystems,</litera>
+          <litera buchstabe="b)">alle Umstände, die Folgen für den Geltungsbereich oder die Bedingungen der Notifizierung haben,</litera>
+          <litera buchstabe="c)">jedes Auskunftsersuchen über Konformitätsbewertungstätigkeiten, das sie von den Marktüberwachungsbehörden erhalten haben,</litera>
+          <litera buchstabe="d)">auf Verlangen, welchen Konformitätsbewertungstätigkeiten sie im Geltungsbereich ihrer Notifizierung nachgegangen sind und welche anderen Tätigkeiten, einschließlich grenzüberschreitender Tätigkeiten und Vergabe von Unteraufträgen, sie ausgeführt haben.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die notifizierten Stellen übermitteln den übrigen Stellen, die nach dieser Richtlinie notifiziert sind und ähnlichen Konformitätsbewertungstätigkeiten für dieselben Produkte nachgehen, im Einklang mit den Anforderungen der Anhänge III und IV einschlägige Informationen über die negativen und auf Verlangen auch über die positiven Ergebnisse von Konformitätsbewertungen.</absatz>
+        <absatz zahl="(3)">Die notifizierten Stellen unterliegen den Informationspflichten gemäß den Anhängen III und IV.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>Artikel 37</bezeichnung>
+      <titel>Erfahrungsaustausch</titel>
+      <text>Die Kommission organisiert den Erfahrungsaustausch zwischen den für die Notifizierungspolitik zuständigen nationalen Behörden der Mitgliedstaaten.</text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>Artikel 38</bezeichnung>
+      <titel>Koordinierung der notifizierten Stellen</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Kommission sorgt dafür, dass eine zweckmäßige Koordinierung und Kooperation zwischen den im Rahmen dieser Richtlinie notifizierten Stellen in Form einer sektoralen Gruppe notifizierter Stellen eingerichtet und ordnungsgemäß weitergeführt wird.</unterabsatz>
+        <unterabsatz zahl="[2]">Die Mitgliedstaaten stellen sicher, dass sich die von ihnen notifizierten Stellen an der Arbeit dieser Gruppe direkt oder über benannte Bevollmächtigte beteiligen.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Überwachung des Unionsmarktes, Kontrolle der auf den Unionsmarkt Eingeführten Funkanlagen und Schutzklauselverfahren der Union</titel>
+    </gliederung>
+    <norm id="39">
+      <bezeichnung>Artikel 39</bezeichnung>
+      <titel>Überwachung des Unionsmarktes und Kontrolle der auf den Unionsmarkt eingeführten Funkanlagen</titel>
+      <text>Artikel <verweis norm="Art. 15">15</verweis> Absatz 3 sowie die Artikel <verweis norm="Art. 16">16</verweis> bis <verweis norm="Art. 29">29</verweis> der Verordnung (EG) Nr. 765/2008 gelten für Funkanlagen.</text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>Artikel 40</bezeichnung>
+      <titel>Verfahren auf nationaler Ebene für die Behandlung von Funkanlagen, von denen eine Gefahr ausgeht oder die nicht die grundlegenden Anforderungen erfüllen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Haben die Marktüberwachungsbehörden eines Mitgliedstaats hinreichend Grund zu der Annahme, dass eine von dieser Richtlinie erfasste Funkanlage die Gesundheit oder Sicherheit von Menschen oder andere im öffentlichen Interesse schützenswerte Aspekte gefährdet, die unter diese Richtlinie fallen, oder mindestens einer der anwendbaren grundlegenden Anforderungen nach Artikel <verweis norm="Art. 3">3</verweis> nicht entspricht, nehmen sie eine Bewertung der betreffenden Funkanlage nach allen in dieser Richtlinie festgelegten einschlägigen Anforderungen vor.</satz>
+            <satz zahl="2">Die betreffenden Wirtschaftsakteure arbeiten zu diesem Zweck im erforderlichen Umfang mit den Marktüberwachungsbehörden zusammen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Gelangen die Marktüberwachungsbehörden im Verlauf der Beurteilung nach Unterabsatz 1 zu dem Ergebnis, dass die Funkanlage die Anforderungen dieser Richtlinie nicht erfüllt, so fordern sie unverzüglich den betreffenden Wirtschaftsakteur auf, innerhalb einer von der Behörde vorgeschriebenen, der Art der Gefahr angemessen vertretbaren Frist alle geeigneten Korrekturmaßnahmen zu ergreifen, um die Übereinstimmung der Funkanlage mit diesen Anforderungen herzustellen oder die Funkanlage gegebenenfalls zurückzunehmen oder zurückzurufen.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Marktüberwachungsbehörden unterrichten die entsprechende notifizierte Stelle.</unterabsatz>
+          <unterabsatz zahl="[4]">Artikel <verweis norm="Art. 21">21</verweis> der Verordnung (EG) Nr. 765/2008 gilt für die in Unterabsatz 2 genannten Maßnahmen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Gelangen die Marktüberwachungsbehörden zu der Auffassung, dass sich die fehlende Konformität nicht auf das Hoheitsgebiet des Mitgliedstaats beschränkt, unterrichten sie die Kommission und die übrigen Mitgliedstaaten über die Ergebnisse der Beurteilung und die Maßnahmen, zu denen sie den Wirtschaftsakteur aufgefordert haben.</absatz>
+        <absatz zahl="(3)">Der Wirtschaftsakteur stellt sicher, dass sich alle geeigneten Korrekturmaßnahmen, die er ergreift, auf sämtliche Funkanlagen erstrecken, die er in der Union auf dem Markt bereitgestellt hat.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Ergreift der betreffende Wirtschaftsakteur innerhalb der in Absatz 1 Unterabsatz 2 genannten Frist keine angemessenen Korrekturmaßnahmen, so treffen die Marktüberwachungsbehörden alle geeigneten vorläufigen Maßnahmen, um die Bereitstellung der Funkanlage auf ihrem nationalen Markt zu untersagen oder einzuschränken oder sie vom Markt zu nehmen oder zurückzurufen.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Marktüberwachungsbehörden unterrichten die Kommission und die übrigen Mitgliedstaaten unverzüglich über diese Maßnahmen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Aus den in Absatz 4 Unterabsatz 2 genannten Informationen gehen alle verfügbaren Angaben hervor, insbesondere die Daten für die Identifizierung der nicht konformen Funkanlage, die Herkunft der Funkanlage, die Art der mutmaßlich fehlenden Konformität und der Gefahr sowie die Art und Dauer der ergriffenen nationalen Maßnahmen und die Argumente des betreffenden Wirtschaftsakteurs.</satz>
+          <satz zahl="2">Die Marktüberwachungsbehörden geben insbesondere an, ob die fehlende Konformität auf eine der folgenden Ursachen zurückzuführen ist:
+            <litera buchstabe="a)">fehlende Erfüllung der in Artikel <verweis norm="Art. 3">3</verweis> festgelegten einschlägigen grundlegenden Anforderungen durch die Funkanlage oder</litera>
+            <litera buchstabe="b)">Mängel in den harmonisierten Normen, bei deren Einhaltung laut Artikel <verweis norm="Art. 16">16</verweis> eine Konformitätsvermutung gilt.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(6)">Die Mitgliedstaaten außer jenem, der das Verfahren nach diesem Artikel eingeleitet hat, unterrichten die Kommission und die übrigen Mitgliedstaaten unverzüglich über alle erlassenen Maßnahmen und jede weitere ihnen vorliegende Information über die fehlende Konformität der Funkanlage sowie, falls sie der erlassenen nationalen Maßnahme nicht zustimmen, über ihre Einwände.</absatz>
+        <absatz zahl="(7)">Erhebt weder ein Mitgliedstaat noch die Kommission innerhalb von drei Monaten nach Erhalt der in Absatz 4 Unterabsatz 2 genannten Informationen Einwand gegen eine vorläufige Maßnahme eines Mitgliedstaats, so gilt diese Maßnahme als gerechtfertigt.</absatz>
+        <absatz zahl="(8)">Die Mitgliedstaaten stellen sicher, dass unverzüglich geeignete restriktive Maßnahmen hinsichtlich der betreffenden Funkanlage — wie etwa die Rücknahme der Funkanlage vom Markt — getroffen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>Artikel 41</bezeichnung>
+      <titel>Schutzklauselverfahren der Union</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Wurden nach Abschluss des Verfahrens gemäß Artikel <verweis norm="Art. 40">40</verweis> Absätze 3 und 4 Einwände gegen eine Maßnahme eines Mitgliedstaats erhoben oder ist die Kommission der Auffassung, dass diese nationale Maßnahme gegen das Unionsrecht verstößt, so konsultiert die Kommission unverzüglich die Mitgliedstaaten und den betreffenden Wirtschaftsakteur oder die betreffenden Wirtschaftsakteure und nimmt eine Beurteilung der nationalen Maßnahme vor.</satz>
+            <satz zahl="2">Anhand der Ergebnisse dieser Beurteilung erlässt die Kommission einen Durchführungsrechtsakt, in dem sie festlegt, ob die nationale Maßnahme gerechtfertigt ist.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission richtet ihren Beschluss an alle Mitgliedstaaten und teilt ihn diesen und dem betreffenden Wirtschaftsakteur oder den betreffenden Wirtschaftsakteuren unverzüglich mit.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Hält sie die nationale Maßnahme für gerechtfertigt, so ergreifen alle Mitgliedstaaten die erforderlichen Maßnahmen, um sicherzustellen, dass die nicht konforme Funkanlage von ihrem Markt genommen oder zurückgerufen wird, und unterrichten die Kommission darüber.</satz>
+          <satz zahl="2">Hält sie die nationale Maßnahme nicht für gerechtfertigt, muss der betreffende Mitgliedstaat sie rückgängig machen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Gilt die nationale Maßnahme als gerechtfertigt und wird die fehlende Konformität der Funkanlage auf Mängel der harmonisierten Normen gemäß Artikel <verweis norm="Art. 40">40</verweis> Absatz 5 Buchstabe b zurückgeführt, so leitet die Kommission das Verfahren nach Artikel <verweis norm="Art. 11">11</verweis> der Verordnung (EU) Nr. 1025/2012 ein.</absatz>
+      </text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>Artikel 42</bezeichnung>
+      <titel>Gefährdung durch konforme Funkanlagen</titel>
+      <text>
+        <absatz zahl="(1)">Stellt ein Mitgliedstaat nach einer Beurteilung gemäß Artikel <verweis norm="Art. 40">40</verweis> Absatz 1 fest, dass eine Funkanlage eine Gefahr für die Gesundheit oder Sicherheit von Menschen oder für andere im öffentlichen Interesse schützenswerte Aspekte, die unter diese Richtlinie fallen, darstellt, obwohl sie die Anforderungen dieser Richtlinie erfüllt, so fordert er den betreffenden Wirtschaftsakteur auf, alle geeigneten Maßnahmen zu ergreifen, um dafür zu sorgen, dass die betreffende Funkanlage bei ihrem Inverkehrbringen diese Gefahr nicht mehr aufweist oder dass sie innerhalb einer der Art der Gefahr angemessenen, vertretbaren Frist, die er vorschreiben kann, vom Markt genommen oder zurückgerufen wird.</absatz>
+        <absatz zahl="(2)">Der Wirtschaftsakteur gewährleistet, dass sich seine Korrekturmaßnahmen auf sämtliche betroffenen Funkanlagen erstrecken, die er in der Union auf dem Markt bereitgestellt hat.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Mitgliedstaat unterrichtet die Kommission und die anderen Mitgliedstaaten unverzüglich.</satz>
+          <satz zahl="2">Aus diesen Informationen gehen alle verfügbaren Angaben hervor, insbesondere die Daten für die Identifizierung der betreffenden Funkanlage, ihre Herkunft, ihre Lieferkette, die Art der Gefahr sowie die Art und Dauer der ergriffenen nationalen Maßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Kommission konsultiert unverzüglich die Mitgliedstaaten und den betreffenden Wirtschaftsakteur bzw. die betreffenden Wirtschaftsakteure und nimmt eine Beurteilung der ergriffenen nationalen Maßnahmen vor.</satz>
+            <satz zahl="2">Anhand der Ergebnisse dieser Beurteilung entscheidet die Kommission im Wege von Durchführungsrechtsakten, ob die nationalen Maßnahmen gerechtfertigt sind, und schlägt, falls erforderlich, geeignete Maßnahmen vor.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die in Unterabsatz 1 genannten Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz genannten Prüfverfahren erlassen.</unterabsatz>
+          <unterabsatz zahl="[3]">In hinreichend begründeten Fällen äußerster Dringlichkeit im Zusammenhang mit dem Schutz der Gesundheit und Sicherheit von Menschen erlässt die Kommission gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 4 genannten Verfahren sofort geltende Durchführungsrechtsakte.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Kommission richtet ihren Beschluss an alle Mitgliedstaaten und teilt ihn diesen und dem betreffenden Wirtschaftsakteur oder den betreffenden Wirtschaftsakteuren unverzüglich mit.</absatz>
+      </text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>Artikel 43</bezeichnung>
+      <titel>Formal fehlende Konformität</titel>
+      <text>
+        <absatz zahl="(1)">Unbeschadet des Artikels <verweis norm="Art. 40">40</verweis> fordert ein Mitgliedstaat den betreffenden Wirtschaftsakteur auf, die betreffende fehlende Konformität zu beseitigen, falls er einen der folgenden Fälle feststellt:
+          <litera buchstabe="a)">Die CE-Kennzeichnung wurde unter Missachtung von Artikel <verweis norm="Art. 30">30</verweis> der Verordnung (EG) Nr. 765/2008 oder von Artikel <verweis norm="Art. 20">20</verweis> dieser Richtlinie angebracht.</litera>
+          <litera buchstabe="b)">Die CE-Kennzeichnung wurde nicht angebracht.</litera>
+          <litera buchstabe="c)">Die Kennnummer der notifizierten Stelle — falls das Konformitätsbewertungsverfahren nach Anhang IV angewendet wird — wurde unter Missachtung von Artikel <verweis norm="Art. 20">20</verweis> angebracht oder nicht angebracht.</litera>
+          <litera buchstabe="d)">Die EU-Konformitätserklärung wurde nicht ausgestellt.</litera>
+          <litera buchstabe="e)">Die EU-Konformitätserklärung wurde nicht korrekt ausgestellt.</litera>
+          <litera buchstabe="f)">Die technischen Unterlagen sind entweder nicht verfügbar oder unvollständig.</litera>
+          <litera buchstabe="fa)">Das Piktogramm gemäß Artikel <verweis norm="Art. 3a">3a</verweis> Absatz 2 oder das Etikett gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 wurde nicht ordnungsgemäß erstellt.</litera>
+          <litera buchstabe="fb)">Das Etikett gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 liegt der betreffenden Funkanlage nicht bei.</litera>
+          <litera buchstabe="fc)">Das Piktogramm oder das Etikett ist nicht gemäß Artikel <verweis norm="Art. 3a">3a</verweis> Absatz 2 bzw. Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 angebracht oder abgebildet.</litera>
+          <litera buchstabe="g)">Die in Artikel <verweis norm="Art. 10">10</verweis> Absätze 6 oder 7 oder Artikel <verweis norm="Art. 12">12</verweis> Absatz 3 genannten Angaben fehlen, sind falsch oder unvollständig.</litera>
+          <litera buchstabe="h)">Die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 genannten Informationen, die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 9 genannten Informationen über die EU-Konformitätserklärung oder die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 10 genannten Informationen über Nutzungsbeschränkungen liegen der Funkanlage nicht bei.</litera>
+          <litera buchstabe="i)">Die Anforderungen bezüglich der Identifizierung der Wirtschaftsakteure gemäß Artikel <verweis norm="Art. 15">15</verweis> werden nicht erfüllt.</litera>
+          <litera buchstabe="j)">Die Anforderungen von Artikel <verweis norm="Art. 3a">3a</verweis> Absatz 1 oder Artikel <verweis norm="Art. 5">5</verweis> werden nicht erfüllt.</litera>
+        </absatz>
+        <absatz zahl="(2)">Besteht die fehlende Konformität gemäß Absatz 1 weiter, so trifft der betroffene Mitgliedstaat alle geeigneten Maßnahmen, um die Bereitstellung der betreffenden Funkanlage auf dem Markt zu beschränken oder zu untersagen oder um dafür zu sorgen, dass sie vom Markt genommen oder zurückgerufen wird.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL Va</bezeichnung>
+      <titel>Notfallverfahren</titel>
+    </gliederung>
+    <norm id="43a">
+      <bezeichnung>Artikel 43a</bezeichnung>
+      <titel>Anwendung der Notfallverfahren</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass die Maßnahmen zur Umsetzung der Artikel <verweis norm="Art. 43b">43b</verweis> bis <verweis norm="Art. 43e">43e</verweis> der vorliegenden Richtlinie nur dann zur Anwendung kommen, wenn die Kommission einen Durchführungsrechtsakt gemäß Artikel <verweis norm="Art. 28">28</verweis> der Verordnung (EU) 2024/2747 in Bezug auf unter die vorliegende Richtlinie fallende Funkanlagen erlassen hat.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten stellen sicher, dass die Maßnahmen zur Umsetzung der Artikel <verweis norm="Art. 43b">43b</verweis> bis <verweis norm="Art. 43e">43e</verweis> der vorliegenden Richtlinie ausschließlich für Funkanlagen gelten, die gemäß Artikel <verweis norm="Art. 18">18</verweis> Absatz 4 der Verordnung (EU) 2024/2747 als krisenrelevante Waren eingestuft wurden.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten stellen sicher, dass die Maßnahmen zur Umsetzung der Artikel <verweis norm="Art. 43b">43b</verweis> bis <verweis norm="Art. 43e">43e</verweis> der vorliegenden Richtlinie nur während des Notfallmodus für den Binnenmarkt gelten, der gemäß Artikel <verweis norm="Art. 18">18</verweis> der Verordnung (EU) 2024/2747 aktiviert wurde.</unterabsatz>
+          <unterabsatz zahl="[2]">Artikel <verweis norm="Art. 43c">43c</verweis> Absatz 7 der vorliegenden Richtlinie gilt jedoch während des Notfallmodus für den Binnenmarkt sowie nach seinem Auslaufen oder seiner Deaktivierung.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission kann Durchführungsrechtsakte in Bezug auf die zu ergreifenden Abhilfemaßnahmen oder beschränkenden Maßnahmen, die zu befolgenden Verfahren und die spezifischen Anforderungen an die Kennzeichnung und Rückverfolgbarkeit in Bezug auf Funkanlagen erlassen, die gemäß den Artikeln <verweis norm="Art. 43c">43c</verweis> und <verweis norm="Art. 43d">43d</verweis> in Verkehr gebracht werden.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 3 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="43b">
+      <bezeichnung>Artikel 43b</bezeichnung>
+      <titel>Priorisierung der Konformitätsbewertung von als krisenrelevante Waren eingestuften Funkanlagen</titel>
+      <text>
+        <absatz zahl="(1)">Dieser Artikel gilt für Funkanlagen, die in dem in Artikel <verweis norm="Art. 43a">43a</verweis> Absatz 1 genannten Durchführungsrechtsakt aufgeführt sind und die den Konformitätsbewertungsverfahren gemäß Artikel <verweis norm="Art. 17">17</verweis> unterliegen, bei denen die Einschaltung einer notifizierten Stelle vorgeschrieben ist.</absatz>
+        <absatz zahl="(2)">Die notifizierten Stellen bemühen sich nach besten Kräften darum, Anträge auf Konformitätsbewertung der in Absatz 1 des vorliegenden Artikels genannten Funkanlagen vorrangig zu bearbeiten, und zwar unabhängig davon, ob diese Anträge vor oder nach der Aktivierung der Notfallverfahren gemäß Artikel <verweis norm="Art. 43a">43a</verweis> gestellt wurden.</absatz>
+        <absatz zahl="(3)">Die Priorisierung von Anträgen auf Konformitätsbewertung von Funkanlagen gemäß Absatz 2 darf für die antragstellenden Hersteller zu keinen zusätzlichen unverhältnismäßigen Kosten führen.</absatz>
+        <absatz zahl="(4)">Die notifizierten Stellen unternehmen zumutbare Anstrengungen, ihre Prüfkapazitäten für die in Absatz 1 genannten Funkanlagen, für die sie notifiziert wurden, zu erhöhen.</absatz>
+      </text>
+    </norm>
+    <norm id="43c">
+      <bezeichnung>Artikel 43c</bezeichnung>
+      <titel>Ausnahme von den Konformitätsbewertungsverfahren, bei denen die Einschaltung einer notifizierten Stelle vorgeschrieben ist</titel>
+      <text>
+        <absatz zahl="(1)">Abweichend von Artikel <verweis norm="Art. 17">17</verweis> kann ein Mitgliedstaat auf hinreichend begründeten Antrag eines Wirtschaftsakteurs das Inverkehrbringen einer bestimmten Funkanlage, die in dem in Artikel <verweis norm="Art. 43a">43a</verweis> Absatz 1 genannten Durchführungsrechtsakt aufgeführt ist und bei der die in Artikel <verweis norm="Art. 17">17</verweis> genannten Konformitätsbewertungsverfahren, bei denen die Einschaltung einer notifizierten Stelle vorgeschrieben ist, nicht durchgeführt wurden, im Hoheitsgebiet des betreffenden Mitgliedstaats genehmigen, wenn die Erfüllung aller in Artikel <verweis norm="Art. 3">3</verweis> festgelegten einschlägigen grundlegenden Anforderungen im Einklang mit den in der betreffenden Genehmigung genannten Verfahren nachgewiesen wurde.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Der Mitgliedstaat unterrichtet die Kommission und die anderen Mitgliedstaaten unverzüglich über jede gemäß Absatz 1 des vorliegenden Artikels erteilte Genehmigung.</satz>
+            <satz zahl="2">Sofern durch die in der Genehmigung festgelegten Anforderungen sichergestellt wird, dass die in Artikel <verweis norm="Art. 3">3</verweis> festgelegten einschlägigen grundlegenden Anforderungen eingehalten werden, erlässt die Kommission unverzüglich einen Durchführungsrechtsakt, mit dem die Gültigkeit der von einem Mitgliedstaat gemäß Absatz 1 des vorliegenden Artikels erteilten Genehmigung auf das Gebiet der gesamten Union erstreckt wird und legt die Bedingungen fest, unter denen die betreffende Funkanlage in Verkehr gebracht werden darf.</satz>
+            <satz zahl="3">Bei der Ausarbeitung des Entwurfs des Durchführungsrechtsakts kann die Kommission die nationalen Marktüberwachungsbehörden auffordern, zu der technischen Bewertung, die der in Absatz 1 des vorliegenden Artikels genannten Genehmigung zugrunde lag, sachdienliche Informationen bereitzustellen oder Stellung zu nehmen.</satz>
+            <satz zahl="4">Der Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 3 genannten Prüfverfahren erlassen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Auf Funkanlagen, für die die in Unterabsatz 1 genannte Erstreckung der Gültigkeit gilt, muss der Hinweis angebracht werden, dass sie als „krisenrelevante Waren“ in Verkehr gebracht werden.</satz>
+            <satz zahl="2">In dem in Unterabsatz 1 genannten Durchführungsrechtsakt werden der Inhalt und die Aufmachung dieses Hinweises festgelegt.</satz>
+            <satz zahl="3">Dieser Hinweis sowie sämtliche Kennzeichnungen müssen klar, verständlich und leserlich sowie, falls erforderlich, in einer für die Verbraucher und sonstigen Endnutzer leicht verständlichen Sprache entsprechend den Vorgaben des betreffenden Mitgliedstaats abgefasst sein.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">In hinreichend begründeten Fällen äußerster Dringlichkeit im Zusammenhang mit der Notwendigkeit, die Gesundheit und Sicherheit von Menschen zu schützen, erlässt die Kommission gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 4 genannten Verfahren unmittelbar geltende Durchführungsrechtsakte.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Solange kein in Absatz 2 oder 3 genannter Durchführungsrechtsakt erlassen wurde, ist die von einer zuständigen nationalen Behörde in einem Mitgliedstaat erteilte Genehmigung nur im Hoheitsgebiet dieses Mitgliedstaats sowie im Hoheitsgebiet jedes anderen Mitgliedstaats gültig, dessen zuständige nationale Behörde die Gültigkeit der betreffenden Genehmigung vor dem Erlass eines solchen Durchführungsrechtsakts anerkannt hat.</satz>
+          <satz zahl="2">Die Mitgliedstaaten unterrichten die Kommission und die anderen Mitgliedstaaten über jeden Beschluss, die Gültigkeit einer solchen Genehmigung anzuerkennen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Hersteller von Funkanlagen, die dem in Absatz 1 genannten Genehmigungsverfahren unterliegen, erklären auf eigene Verantwortung, dass die betreffenden Funkanlagen alle einschlägigen grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis> erfüllen, und sind für die Durchführung aller von der zuständigen nationalen Behörde vorgegebenen Konformitätsbewertungsverfahren verantwortlich.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Jede gemäß Absatz 1 erteilte Genehmigung enthält die Bedingungen und Anforderungen, unter denen die Funkanlage in Verkehr gebracht werden darf.</satz>
+          <satz zahl="2">Diese Genehmigungen enthalten mindestens Folgendes:
+            <litera buchstabe="a)">eine Beschreibung der Verfahren, mit denen die Einhaltung der einschlägigen grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis> der vorliegenden Richtlinie erfolgreich nachgewiesen wurde;</litera>
+            <litera buchstabe="b)">etwaige besondere Anforderungen in Bezug auf die Rückverfolgbarkeit der betreffenden Funkanlage;</litera>
+            <litera buchstabe="c)">ein Enddatum für die Gültigkeit der Genehmigung, das nicht über den letzten Tag des Zeitraums hinausgehen darf, für den der Notfallmodus für den Binnenmarkt gemäß Artikel <verweis norm="Art. 18">18</verweis> der Verordnung (EU) 2024/2747 aktiviert wurde;</litera>
+            <litera buchstabe="d)">etwaige besondere Anforderungen in Bezug auf die Notwendigkeit, die fortlaufende Konformitätsbewertung für die betreffende Funkanlage sicherzustellen;</litera>
+            <litera buchstabe="e)">Maßnahmen, die bei Auslaufen oder Deaktivierung des Notfallmodus für den Binnenmarkt in Bezug auf die in Verkehr gebrachte betreffende Funkanlage zu ergreifen sind.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(7)">Abweichend von den Artikeln <verweis norm="Art. 9">9</verweis>, <verweis norm="Art. 19">19</verweis> und <verweis norm="Art. 20">20</verweis> dürfen Funkanlagen, für die eine Genehmigung gemäß Absatz 1 des vorliegenden Artikels erteilt wurde, nicht mit der CE-Kennzeichnung versehen werden, und Artikel <verweis norm="Art. 9">9</verweis> findet keine Anwendung.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Marktüberwachungsbehörden eines Mitgliedstaats, in dem eine Genehmigung gemäß den Absätzen 1, 2 und 4 des vorliegenden Artikels gültig ist, sind in Bezug auf solche Funkanlagen befugt, auf nationaler Ebene alle in der Verordnung (EU) 2019/1020 des Europäischen Parlaments und des Rates und in der vorliegenden Richtlinie vorgesehenen Abhilfemaßnahmen und beschränkenden Maßnahmen zu ergreifen.</satz>
+          <satz zahl="2">Sie unterrichten die Kommission und die Marktüberwachungsbehörden aller anderen Mitgliedstaaten unverzüglich über diese Maßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(9)">Der Rückgriff auf das in den Absätzen 1 bis 4 des vorliegenden Artikels festgelegte Genehmigungsverfahren lässt die Anwendung der einschlägigen Konformitätsbewertungsverfahren gemäß Artikel <verweis norm="Art. 17">17</verweis> im Hoheitsgebiet des betreffenden Mitgliedstaats unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="43d">
+      <bezeichnung>Artikel 43d</bezeichnung>
+      <titel>Konformitätsvermutung auf der Grundlage von Normen und gemeinsamen Spezifikationen</titel>
+      <text>
+        <absatz zahl="(1)">In Bezug auf Funkanlagen, die als krisenrelevante Waren eingestuft wurden, wird der Kommission in folgenden Fällen die Befugnis übertragen, Durchführungsrechtsakte zu erlassen, in denen für diese Funkanlagen geeignete Normen aufgeführt oder gemeinsame Spezifikationen festgelegt werden, die die einschlägigen grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis> der vorliegenden Richtlinie abdecken:
+          <litera buchstabe="a)">Im Amtsblatt der Europäischen Union wurde keine Fundstelle harmonisierter Normen im Einklang mit der Verordnung (EU) Nr. 1025/2012 veröffentlicht, die die einschlägigen grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis> der vorliegenden Richtlinie abdecken, und es ist nicht zu erwarten, dass eine solche Fundstelle innerhalb eines vertretbaren Zeitraums veröffentlicht wird, oder</litera>
+          <litera buchstabe="b)">die Möglichkeiten der Hersteller zur Nutzung der harmonisierten Normen, die die einschlägigen grundlegenden Anforderungen gemäß Artikel <verweis norm="Art. 3">3</verweis> der vorliegenden Richtlinie abdecken und deren Fundstellen bereits im Einklang mit der Verordnung (EU) Nr. 1025/2012 im Amtsblatt der Europäischen Union veröffentlicht wurden, werden durch schwerwiegende Störungen des Funktionierens des Binnenmarkts, die zur Aktivierung des Notfallmodus für den Binnenmarkt gemäß Artikel <verweis norm="Art. 18">18</verweis> der Verordnung (EU) 2024/2747 geführt haben, erheblich eingeschränkt.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In den in Absatz 1 genannten Durchführungsrechtsakten wird die am besten geeignete alternative technische Lösung für die Zwecke der Begründung einer Konformitätsvermutung gemäß Absatz 5 festgelegt.</satz>
+          <satz zahl="2">Hierzu können in diesen Durchführungsrechtsakten die Fundstellen europäischer Normen oder die Fundstellen einschlägiger geltender nationaler oder internationaler Normen veröffentlicht werden oder, falls es keine europäische oder einschlägige geltende nationale oder internationale Norm gibt, mit diesen Durchführungsrechtsakten gemeinsame Spezifikationen festgelegt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die in Absatz 1 des vorliegenden Artikels genannten Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 45">45</verweis> Absatz 3 genannten Prüfverfahren erlassen und gelten bis zum letzten Tag des Zeitraums, in dem der Notfallmodus für den Binnenmarkt aktiviert ist, es sei denn, die betreffenden Durchführungsrechtsakte werden gemäß Absatz 7 des vorliegenden Artikels geändert oder aufgehoben.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Vor der Ausarbeitung des Entwurfs eines in Absatz 1 des vorliegenden Artikels genannten Durchführungsrechtsakts teilt die Kommission dem in Artikel <verweis norm="Art. 22">22</verweis> der Verordnung (EU) Nr. 1025/2012 genannten Ausschuss mit, dass die in Absatz 1 des vorliegenden Artikels vorgesehenen Bedingungen ihres Erachtens erfüllt worden sind.</satz>
+          <satz zahl="2">Bei der Ausarbeitung dieses Entwurfs eines Durchführungsrechtsakts berücksichtigt die Kommission die Standpunkte der einschlägigen Gremien oder Sachverständigengruppen, die im Rahmen der vorliegenden Richtlinie eingerichtet wurden, und konsultiert alle einschlägigen Interessenträger ordnungsgemäß.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Unbeschadet des Artikels <verweis norm="Art. 16">16</verweis> wird bei Funkanlagen, die mit den in Absatz 1 des vorliegenden Artikels genannten Normen oder gemeinsamen Spezifikationen oder Teilen davon übereinstimmen, eine Konformität mit den einschlägigen in Artikel <verweis norm="Art. 3">3</verweis> festgelegten grundlegenden Anforderungen vermutet, die von den betreffenden Normen, gemeinsamen Spezifikationen oder Teilen davon abgedeckt sind.</satz>
+          <satz zahl="2">Ab dem Tag, der auf das Auslaufen oder die Deaktivierung des Notfallmodus für den Binnenmarkt folgt, können sich die Hersteller nicht mehr auf die Konformitätsvermutung berufen, die durch die Normen oder gemeinsamen Spezifikationen begründet wird, die in den in Absatz 1 dieses Artikels genannten Durchführungsrechtsakten aufgeführt werden.</satz>
+        </absatz>
+        <absatz zahl="(6)">Sofern kein hinreichender Grund zu der Annahme besteht, dass die Funkanlagen, die unter die in Absatz 1 des vorliegenden Artikels genannten Normen oder gemeinsamen Spezifikationen fallen, eine Gefahr für die Gesundheit oder Sicherheit von Personen darstellen, gelten abweichend von Artikel <verweis norm="Art. 43a">43a</verweis> Absatz 3 in Verkehr gebrachte Funkanlagen, die diesen Normen oder gemeinsamen Spezifikationen entsprechen, auch nach dem Außerkrafttreten oder der Aufhebung eines gemäß Absatz 3 des vorliegenden Artikels erlassenen Durchführungsrechtsakts und dem Auslaufen oder der Deaktivierung des Notfallmodus für den Binnenmarkt als mit den geltenden in Artikel <verweis norm="Art. 3">3</verweis> genannten grundlegenden Anforderungen konform.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Ist ein Mitgliedstaat der Auffassung, dass eine in Absatz 1 des vorliegenden Artikels genannte Norm oder gemeinsame Spezifikation den einschlägigen in Artikel <verweis norm="Art. 3">3</verweis> festgelegten grundlegenden Anforderungen nicht in vollem Umfang entspricht, so setzt er die Kommission mittels einer ausführlichen Erläuterung davon in Kenntnis.</satz>
+          <satz zahl="2">Die Kommission prüft die ausführliche Erläuterung und kann den Durchführungsrechtsakt, in dem die betreffende Norm aufgeführt bzw. die betreffende gemeinsame Spezifikation festgelegt wird, gegebenenfalls ändern oder aufheben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="43e">
+      <bezeichnung>Artikel 43e</bezeichnung>
+      <titel>Priorisierung von Marktüberwachungstätigkeiten und gegenseitige Unterstützung der Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten räumen den Marktüberwachungstätigkeiten für Funkanlagen, die in dem in Artikel <verweis norm="Art. 43a">43a</verweis> Absatz 1 der vorliegenden Richtlinie genannten Durchführungsrechtsakt aufgeführt sind, Vorrang ein.</satz>
+          <satz zahl="2">Die Kommission unterstützt die Koordinierung dieser Priorisierungsbemühungen über das gemäß Artikel <verweis norm="Art. 29">29</verweis> der Verordnung (EU) 2019/1020 eingerichtete Unionsnetzwerk für Produktkonformität.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Marktüberwachungsbehörden der Mitgliedstaaten sorgen dafür, dass alle erdenklichen Anstrengungen unternommen werden, um andere Marktüberwachungsbehörden während eines Notfallmodus für den Binnenmarkt zu unterstützen, unter anderem durch die Mobilisierung und Entsendung von Expertenteams zur vorübergehenden Verstärkung des Personals der um Unterstützung ersuchenden Marktüberwachungsbehörden oder durch logistische Unterstützung, z. B. durch Ausbau der Prüfkapazitäten für Funkanlagen, die in dem in Artikel <verweis norm="Art. 43a">43a</verweis> Absatz 1 genannten Durchführungsrechtsakt aufgeführt sind.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Delegierte Rechtsakte, Durchführungsrechtsakte und der Ausschuss</titel>
+    </gliederung>
+    <norm id="44">
+      <bezeichnung>Artikel 44</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel festgelegten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 3 Unterabsatz 2, Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 und Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 wird der Kommission für einen Zeitraum von fünf Jahren ab dem 11. Juni 2014 übertragen.</satz>
+          <satz zahl="2">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 4, Artikel <verweis norm="Art. 3a">3a</verweis> Absatz 2 Unterabsatz 2 und Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 Unterabsatz 5 wird der Kommission für einen Zeitraum von fünf Jahren ab dem 27. Dezember 2022 übertragen.</satz>
+          <satz zahl="3">Die Kommission erstellt spätestens neun Monate vor Ablauf des Zeitraums von fünf Jahren einen Bericht über die Befugnisübertragung.</satz>
+          <satz zahl="4">Die Befugnisübertragung verlängert sich stillschweigend um Zeiträume gleicher Länge, es sei denn, das Europäische Parlament oder der Rat widersprechen einer solchen Verlängerung spätestens drei Monate vor Ablauf des jeweiligen Zeitraums.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 3 Unterabsatz 2, Artikel <verweis norm="Art. 3">3</verweis> Absatz 4, Artikel <verweis norm="Art. 3a">3a</verweis> Absatz 2 Unterabsatz 2, Artikel <verweis norm="Art. 4">4</verweis> Absatz 2, Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 und Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 Unterabsatz 5 kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="3">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem im Beschluss über den Widerruf angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="4">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(3a)">Vor dem Erlass eines delegierten Rechtsakts konsultiert die Kommission die von den einzelnen Mitgliedstaaten benannten Sachverständigen gemäß den in der Interinstitutionellen Vereinbarung vom 13. April 2016 über bessere Rechtsetzung festgelegten Grundsätzen.</absatz>
+        <absatz zahl="(4)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 3 Unterabsatz 2, Artikel <verweis norm="Art. 3">3</verweis> Absatz 4, Artikel <verweis norm="Art. 3a">3a</verweis> Absatz 2 Unterabsatz 2, Artikel <verweis norm="Art. 4">4</verweis> Absatz 2, Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 oder Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 Unterabsatz 5 erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von zwei Monaten nach Übermittlung dieses Rechtsakts Einwände erhoben haben oder wenn vor Ablauf dieser Frist das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>Artikel 45</bezeichnung>
+      <titel>Ausschussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird vom Ausschuss für Konformitätsbewertung von Telekommunikationsgeräten und Marktüberwachung unterstützt.</satz>
+          <satz zahl="2">Bei diesem Ausschuss handelt es sich um einen Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 4">4</verweis> der Verordnung (EU) Nr. 182/2011.</absatz>
+        <absatz zahl="(3)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</absatz>
+        <absatz zahl="(4)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 8">8</verweis> der Verordnung (EU) Nr. 182/2011 in Verbindung mit deren Artikel <verweis norm="Art. 5">5</verweis>.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die Kommission hört den Ausschuss zu allen Angelegenheiten, in denen nach der Verordnung (EU) Nr. 1025/2012 oder nach einem anderen Rechtsakt der Union eine Konsultation von Sachverständigen des Sektors vorgeschrieben ist.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Ausschuss kann darüber hinaus im Einklang mit seiner Geschäftsordnung jegliche anderen Angelegenheiten im Zusammenhang mit der Anwendung dieser Richtlinie prüfen, die entweder von seinem Vorsitz oder von einem Vertreter eines Mitgliedstaats vorgelegt werden.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>KAPITEL VII</bezeichnung>
+      <titel>Schluss- und Übergangsbestimmungen</titel>
+    </gliederung>
+    <norm id="46">
+      <bezeichnung>Artikel 46</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <unterabsatz zahl="[1]">
+          <satz zahl="1">Die Mitgliedstaaten legen Regeln für Sanktionen fest, die bei von Wirtschaftsakteuren begangenen Verstößen gegen die gemäß dieser Richtlinie erlassenen nationalen Rechtsvorschriften verhängt werden, und treffen die zu deren Durchsetzung erforderlichen Maßnahmen.</satz>
+          <satz zahl="2">In solchen Regeln können bei schweren Verstößen strafrechtliche Sanktionen vorgesehen sein.</satz>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Die vorgesehenen Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="47">
+      <bezeichnung>Artikel 47</bezeichnung>
+      <titel>Überprüfung und Berichterstattung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten legen der Kommission bis zum 12. Dezember 2027 einen Bericht über die Anwendung dieser Richtlinie vor, der den Zeitraum ab dem 13. Juni 2023 abdeckt; anschließend ist alle fünf Jahre ein neuer Bericht vorzulegen.</satz>
+          <satz zahl="2">Die Berichte enthalten eine Darstellung der Marktüberwachungstätigkeiten der Mitgliedstaaten und Informationen darüber, ob und in welchem Maß die Anforderungen der Richtlinie, insbesondere die Vorschriften über die Identifizierung von Wirtschaftsakteuren, erfüllt wurden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kommission überprüft die Anwendung dieser Richtlinie und erstattet dem Europäischen Parlament und dem Rat darüber bis zum 12. Juni 2018 und danach alle fünf Jahre Bericht.</satz>
+          <satz zahl="2">In dem Bericht werden die Fortschritte bei der Ausarbeitung der einschlägigen Normen sowie etwaige Probleme bei der Anwendung behandelt.</satz>
+          <satz zahl="3">In dem Bericht sind auch die Tätigkeiten des Ausschusses für Konformitätsbewertung von Telekommunikationsgeräten und Marktüberwachung darzulegen und die Fortschritte bei der Schaffung eines offenen, wettbewerbsgeprägten unionsweiten Marktes für Funkanlagen zu bewerten; außerdem ist in dem Bericht zu prüfen, wie der Regelungsrahmen für das Inverkehrbringen und die Inbetriebnahme von Funkanlagen weiterentwickelt werden sollte, um
+            <litera buchstabe="a)">dafür zu sorgen, dass ein kohärentes System für alle Funkanlagen auf Unionsebene verwirklicht wird,</litera>
+            <litera buchstabe="b)">die Konvergenz der Sektoren Telekommunikation, audiovisuelle Kommunikation und Informationstechnologie zu ermöglichen,</litera>
+            <litera buchstabe="c)">eine Harmonisierung der Regulierungsmaßnahmen auf internationaler Ebene zu ermöglichen,</litera>
+            <litera buchstabe="d)">ein hohes Verbraucherschutzniveau zu erreichen,</litera>
+            <litera buchstabe="e)">dafür zu sorgen, dass tragbare Funkanlagen mit Zubehör, insbesondere mit gemeinsamen Ladegeräten, kompatibel sind,</litera>
+            <litera buchstabe="f)">auf Funkanlagen mit einem integrierten Bildschirm die Anzeige der erforderlichen Informationen auf dem integrierten Bildschirm zu ermöglichen.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bis zum 28. Dezember 2026 übermittelt die Kommission dem Europäischen Parlament und dem Rat einen Bericht über die Auswirkungen der Möglichkeit zum Erwerb von Funkanlagen ohne Ladenetzteil und -kabel, in dem insbesondere auf die Verbraucherfreundlichkeit, die Verringerung umweltgefährdender Abfälle, Verhaltensänderungen und die Entwicklung der Marktpraktiken eingegangen wird.</satz>
+          <satz zahl="2">Diesem Bericht wird erforderlichenfalls ein Gesetzgebungsvorschlag zur Änderung dieser Richtlinie beigefügt, mit dem die verbindliche Entbündelung des Verkaufs von Ladenetzteilen und -kabeln vom Verkauf von Funkanlagen eingeführt wird.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>Artikel 48</bezeichnung>
+      <titel>Übergangsbestimmungen</titel>
+      <text>Die Mitgliedstaaten dürfen bei den unter diese Richtlinie fallenden Aspekten die Bereitstellung auf dem Markt oder die Inbetriebnahme von Funkanlagen, die unter diese Richtlinie fallen, mit den einschlägigen Harmonisierungsrechtsvorschriften der Union, die vor dem 13. Juni 2016 in Kraft getreten sind, im Einklang stehen und die vor dem 13. Juni 2017 in Verkehr gebracht wurden, nicht behindern.</text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>Artikel 49</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten erlassen und veröffentlichen bis zum 12. Juni 2016 die Rechts- und Verwaltungsvorschriften, die erforderlich sind, um dieser Richtlinie nachzukommen.</satz>
+            <satz zahl="2">Sie teilen der Kommission unverzüglich den Wortlaut dieser Vorschriften mit.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Sie wenden diese Vorschriften ab dem 13. Juni 2016 an.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Bei Erlass dieser Vorschriften nehmen die Mitgliedstaaten in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+            <satz zahl="2">In diese Vorschriften fügen sie die Erklärung ein, dass Bezugnahmen in den geltenden Rechts- und Verwaltungsvorschriften auf die durch die vorliegende Richtlinie aufgehobene Richtlinie als Bezugnahmen auf die vorliegende Richtlinie gelten.</satz>
+            <satz zahl="3">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme und die Formulierung dieser Erklärung.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten nationalen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+      </text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>Artikel 50</bezeichnung>
+      <titel>Aufhebung</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Richtlinie 1999/5/EG wird mit Wirkung vom 13. Juni 2016 aufgehoben.</unterabsatz>
+        <unterabsatz zahl="[2]">Bezugnahmen auf die aufgehobene Richtlinie gelten als Bezugnahmen auf die vorliegende Richtlinie und sind nach Maßgabe der Entsprechungstabelle in Anhang VIII zu lesen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>Artikel 51</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>Artikel 52</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

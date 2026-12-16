@@ -1,0 +1,1538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Durchführungsverordnung (EU) Nr. 282/2011 des Rates vom 15. März 2011 zur Festlegung von Durchführungsvorschriften zur Richtlinie 2006/112/EG über das gemeinsame Mehrwertsteuersystem (Neufassung)</langtitel>
+    <kurztitel>MwSt-DVO</kurztitel>
+    <fundstelle>ABl. L 077 vom 23.3.2011, S. 1</fundstelle>
+    <ausfertigung>2011-03-15</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2025-04-14" erwaegungsgruendeErgaenzt="true"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02011R0282-20250414"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:50:13Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>
+        <satz zahl="1">Die Verordnung (EG) Nr. 1777/2005 des Rates vom 17. Oktober 2005 zur Festlegung von Durchführungsvorschriften zur Richtlinie 77/388/EWG über das gemeinsame Mehrwertsteuersystem muss in einigen wesentlichen Punkten geändert werden.</satz>
+        <satz zahl="2">Aus Gründen der Klarheit und der Vereinfachung sollte die Verordnung neu gefasst werden.</satz>
+      </text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>
+        <satz zahl="1">Die Richtlinie 2006/112/EG legt Vorschriften im Bereich der Mehrwertsteuer fest, die in bestimmten Fällen für die Auslegung durch die Mitgliedstaaten offen sind.</satz>
+        <satz zahl="2">Der Erlass von gemeinsamen Vorschriften zur Durchführung der Richtlinie 2006/112/EG sollte gewährleisten, dass in Fällen, in denen es zu Divergenzen bei der Anwendung kommt oder kommen könnte, die nicht mit dem reibungslosen Funktionieren des Binnenmarkts zu vereinbaren sind, die Anwendung des Mehrwertsteuersystems stärker auf das Ziel eines solchen Binnenmarkts ausgerichtet wird.</satz>
+        <satz zahl="3">Diese Durchführungsvorschriften sind erst vom Zeitpunkt des Inkrafttretens dieser Verordnung an rechtsverbindlich; sie berühren nicht die Gültigkeit der von den Mitgliedstaaten in der Vergangenheit angenommenen Rechtsvorschriften und Auslegungen.</satz>
+      </text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>Die Änderungen, die sich aus dem Erlass der Richtlinie 2008/8/EG des Rates vom 12. Februar 2008 zur Änderung der Richtlinie 2006/112/EG bezüglich des Ortes der Dienstleistung ergeben, sollten in dieser Verordnung berücksichtigt werden.</text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>
+        <satz zahl="1">Das Ziel dieser Verordnung ist, die einheitliche Anwendung des Mehrwertsteuersystems in seiner derzeitigen Form dadurch sicherzustellen, dass Vorschriften zur Durchführung der Richtlinie 2006/112/EG erlassen werden, und zwar insbesondere in Bezug auf den Steuerpflichtigen, die Lieferung von Gegenständen und die Erbringung von Dienstleistungen sowie den Ort der steuerbaren Umsätze.</satz>
+        <satz zahl="2">Im Einklang mit dem Grundsatz der Verhältnismäßigkeit gemäß Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 5">5</verweis> Absatz 4 des Vertrags über die Europäische Union geht diese Verordnung nicht über das für die Erreichung dieses Ziels erforderliche Maß hinaus.</satz>
+        <satz zahl="3">Da sie in allen Mitgliedstaaten verbindlich ist und unmittelbar gilt, wird die Einheitlichkeit der Anwendung am besten durch eine Verordnung gewährleistet.</satz>
+      </text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Durchführungsvorschriften enthalten spezifische Regelungen zu einzelnen Anwendungsfragen und sind ausschließlich im Hinblick auf eine unionsweit einheitliche steuerliche Behandlung dieser Einzelfälle konzipiert.</satz>
+        <satz zahl="2">Sie sind daher nicht auf andere Fälle übertragbar und auf der Grundlage ihres Wortlauts restriktiv anzuwenden.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>Ändert ein Nichtsteuerpflichtiger seinen Wohnort und überführt er bei dieser Gelegenheit ein neues Fahrzeug oder wird ein neues Fahrzeug in den Mitgliedstaat zurücküberführt, aus dem es ursprünglich mehrwertsteuerfrei an den Nichtsteuerpflichtigen, der es zurücküberführt, geliefert worden war, so sollte klargestellt werden, dass es sich dabei nicht um den innergemeinschaftlichen Erwerb eines neuen Fahrzeugs handelt.</text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>Für bestimmte Dienstleistungen ist es ausreichend, dass der Dienstleistungserbringer nachweist, dass der steuerpflichtige oder nichtsteuerpflichtiger Empfänger dieser Dienstleistungen außerhalb der Gemeinschaft ansässig ist, damit die Erbringung dieser Dienstleistungen nicht der Mehrwertsteuer unterliegt.</text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>
+        <satz zahl="1">Die Zuteilung einer Mehrwertsteuer-Identifikationsnummer an einen Steuerpflichtigen, der eine Dienstleistung für einen Empfänger in einem anderen Mitgliedstaat erbringt oder der aus einem anderen Mitgliedstaat eine Dienstleistung erhält, für die die Mehrwertsteuer ausschließlich vom Dienstleistungsempfänger zu zahlen ist, sollte nicht das Recht dieses Steuerpflichtigen auf Nichtbesteuerung seiner innergemeinschaftlichen Erwerbe von Gegenständen beeinträchtigen.</satz>
+        <satz zahl="2">Teilt jedoch ein Steuerpflichtiger im Zusammenhang mit einem innergemeinschaftlichen Erwerb von Gegenständen dem Lieferer seine Mehrwertsteuer-Identifikationsnummer mit, so wird der Steuerpflichtige in jedem Fall so behandelt, als habe er von der Möglichkeit Gebrauch gemacht, diese Umsätze der Steuer zu unterwerfen.</satz>
+      </text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>
+        <satz zahl="1">Die weitere Integration des Binnenmarkts erfordert eine stärkere grenzüberschreitende Zusammenarbeit von in verschiedenen Mitgliedstaaten ansässigen Wirtschaftsbeteiligten und hat zu einer steigenden Anzahl von Europäischen wirtschaftlichen Interessenvereinigungen (EWIV) im Sinne der Verordnung (EWG) Nr. 2137/85 des Rates vom 25. Juli 1985 über die Schaffung einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV) geführt.</satz>
+        <satz zahl="2">Daher sollte klargestellt werden, dass EWIV steuerpflichtig sind, wenn sie gegen Entgelt Gegenstände liefern oder Dienstleistungen erbringen.</satz>
+      </text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>Es ist erforderlich, Restaurant- und Verpflegungsdienstleistungen, die Abgrenzung zwischen diesen beiden Dienstleistungen sowie ihre angemessene Behandlung klar zu definieren.</text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>Im Interesse der Klarheit sollten Umsätze, die als elektronisch erbrachte Dienstleistungen eingestuft werden, in Verzeichnissen aufgelistet werden, wobei diese Verzeichnisse weder endgültig noch erschöpfend sind.</text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>Es ist erforderlich, einerseits festzulegen, dass es sich bei einer Leistung, die nur aus der Montage verschiedener vom Dienstleistungsempfänger zur Verfügung gestellter Teile einer Maschine besteht, um eine Dienstleistung handelt, und andererseits, wo der Ort dieser Dienstleistung liegt, wenn sie an einen Nichtsteuerpflichtigen erbracht wird.</text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>Der Verkauf einer Option als Finanzinstrument sollte als Dienstleistung behandelt werden, die von den Umsätzen, auf die sich die Option bezieht, getrennt ist.</text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>
+        <satz zahl="1">Um die einheitliche Anwendung der Regeln für die Bestimmung des Ortes der steuerbaren Umsätze sicherzustellen, sollten der Begriff des Ortes, an dem ein Steuerpflichtiger den Sitz seiner wirtschaftlichen Tätigkeit hat, und der Begriff der festen Niederlassung, des Wohnsitzes und des gewöhnlichen Aufenthaltsortes klargestellt werden.</satz>
+        <satz zahl="2">Die Zugrundelegung möglichst klarer und objektiver Kriterien sollte die praktische Anwendung dieser Begriffe erleichtern, wobei der Rechtsprechung des Gerichtshofs Rechnung getragen werden sollte.</satz>
+      </text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>Es sollten Vorschriften erlassen werden, die eine einheitliche Behandlung von Lieferungen von Gegenständen gewährleisten, wenn ein Lieferer den Schwellenwert für Fernverkäufe in einen anderen Mitgliedstaat überschritten hat.</text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>Es sollte klargestellt werden, dass zur Bestimmung des innerhalb der Gemeinschaft stattfindenden Teils der Personenbeförderung die Reisestrecke des Beförderungsmittels und nicht die von den Fahrgästen zurückgelegte Reisestrecke ausschlaggebend ist.</text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>Das Recht des Erwerbsmitgliedstaats zur Besteuerung eines innergemeinschaftlichen Erwerbs sollte nicht durch die mehrwertsteuerliche Behandlung der Umsätze im Abgangsmitgliedstaat beeinträchtigt werden.</text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>
+        <satz zahl="1">Für die richtige Anwendung der Regeln über den Ort der Dienstleistung kommt es hauptsächlich auf den Status des Dienstleistungsempfängers als Steuerpflichtiger oder Nichtsteuerpflichtiger und die Eigenschaft, in der er handelt, an.</satz>
+        <satz zahl="2">Um den steuerlichen Status des Dienstleistungsempfängers zu bestimmen, sollte festgelegt werden, welche Nachweise sich der Dienstleistungserbringer vom Dienstleistungsempfänger vorlegen lassen muss.</satz>
+      </text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>
+        <satz zahl="1">Es sollte klargestellt werden, dass dann, wenn für einen Steuerpflichtigen erbrachte Dienstleistungen für den privaten Bedarf, einschließlich für den Bedarf des Personals des Dienstleistungsempfängers, bestimmt sind, dieser Steuerpflichtige nicht als in seiner Eigenschaft als Steuerpflichtiger handelnd eingestuft werden kann.</satz>
+        <satz zahl="2">Zur Entscheidung, ob der Dienstleistungsempfänger als Steuerpflichtiger handelt oder nicht, ist die Mitteilung seiner Mehrwertsteuer-Identifikationsnummer an den Dienstleistungserbringer ausreichend, um ihm die Eigenschaft als Steuerpflichtiger zuzuerkennen, es sei denn, dem Dienstleistungserbringer liegen gegenteilige Informationen vor.</satz>
+        <satz zahl="3">Es sollte außerdem sichergestellt werden, dass eine Dienstleistung, die sowohl für Unternehmenszwecke erworben als auch privat genutzt wird, nur an einem einzigen Ort besteuert wird.</satz>
+      </text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>Zur genauen Bestimmung des Ortes der Niederlassung des Dienstleistungsempfängers ist der Dienstleistungserbringer verpflichtet, die vom Dienstleistungsempfänger übermittelten Angaben zu überprüfen.</text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>
+        <satz zahl="1">Unbeschadet der allgemeinen Bestimmung über den Ort einer Dienstleistung an einen Steuerpflichtigen sollten Regeln festgelegt werden, um dem Dienstleistungserbringer für den Fall, dass Dienstleistungen an einen Steuerpflichtigen erbracht werden, der an mehr als einem Ort ansässig ist, zu helfen, den Ort der festen Niederlassung des Steuerpflichtigen, an die die Dienstleistung erbracht wird, unter Berücksichtigung der jeweiligen Umstände zu bestimmen.</satz>
+        <satz zahl="2">Wenn es dem Dienstleistungserbringer nicht möglich ist, diesen Ort zu bestimmen, sollten Bestimmungen zur Präzisierung der Pflichten des Dienstleistungserbringers festgelegt werden.</satz>
+        <satz zahl="3">Diese Bestimmungen sollten die Pflichten des Steuerpflichtigen weder berühren noch ändern.</satz>
+      </text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>Es sollte auch festgelegt werden, zu welchem Zeitpunkt der Dienstleistungserbringer den Status des Dienstleistungsempfängers als Steuerpflichtiger oder Nichtsteuerpflichtiger, seine Eigenschaft und seinen Ort bestimmen muss.</text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>Der Grundsatz in Bezug auf missbräuchliche Praktiken von Wirtschaftsbeteiligten gilt generell für die vorliegende Verordnung, doch ist es angezeigt, speziell im Zusammenhang mit einigen Bestimmungen dieser Verordnung auf seine Gültigkeit hinzuweisen.</text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Bestimmte Dienstleistungen wie die Erteilung des Rechts zur Fernsehübertragung von Fußballspielen, Textübersetzungen, Dienstleistungen im Zusammenhang mit der Mehrwertsteuererstattung und Dienstleistungen von Vermittlern, die an einen Nichtsteuerpflichtigen erbracht werden, sind mit grenzübergreifenden Sachverhalten verbunden oder beziehen sogar außerhalb der Gemeinschaft ansässige Wirtschaftsbeteiligte ein.</satz>
+        <satz zahl="2">Zur Verbesserung der Rechtssicherheit sollte der Ort dieser Dienstleistungen eindeutig bestimmt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>Es sollte festgelegt werden, dass für Dienstleistungen von Vermittlern, die im Namen und für Rechnung Dritter handeln und die Beherbergungsdienstleistungen in der Hotelbranche vermitteln, nicht die spezifische Regel für Dienstleistungen im Zusammenhang mit einem Grundstück gilt.</text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>Werden mehrere Dienstleistungen im Rahmen von Bestattungen als Bestandteil einer einheitlichen Dienstleistung erbracht, sollte festgelegt werden, nach welcher Vorschrift der Ort der Dienstleistung zu bestimmen ist.</text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>Um die einheitliche Behandlung von Dienstleistungen auf dem Gebiet der Kultur, der Künste, des Sports, der Wissenschaften, des Unterrichts sowie der Unterhaltung und ähnlichen Ereignissen sicherzustellen, sollten die Eintrittsberechtigung zu solchen Ereignissen und die mit der Eintrittsberechtigung zusammenhängenden Dienstleistungen definiert werden.</text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>Es sollte klargestellt werden, wie Restaurant- und Verpflegungsdienstleistungen zu behandeln sind, die an Bord eines Beförderungsmittels erbracht werden, sofern die Personenbeförderung auf dem Gebiet mehrerer Länder erfolgt.</text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>
+        <satz zahl="1">Da bestimmte Regeln für die Vermietung von Beförderungsmitteln auf die Dauer des Besitzes oder der Verwendung abstellen, muss nicht nur festgelegt werden, welche Fahrzeuge als Beförderungsmittel anzusehen sind, sondern es ist auch klarzustellen, wie solche Dienstleistungen zu behandeln sind, wenn mehrere aufeinanderfolgende Verträge abgeschlossen werden.</satz>
+        <satz zahl="2">Es ist auch der Ort festzulegen, an dem das Beförderungsmittel dem Dienstleistungsempfänger tatsächlich zur Verfügung gestellt wird.</satz>
+      </text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>Unter bestimmten Umständen sollte eine bei der Bezahlung eines Umsatzes mittels Kredit- oder Geldkarte anfallende Bearbeitungsgebühr nicht zu einer Minderung der Besteuerungsgrundlage für diesen Umsatz führen.</text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>Es muss klargestellt werden, dass auf die Vermietung von Zelten, Wohnanhängern und Wohnmobilen, die auf Campingplätzen aufgestellt sind und als Unterkünfte dienen, ein ermäßigter Steuersatz angewandt werden kann.</text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>Als Ausbildung, Fortbildung oder berufliche Umschulung sollten sowohl Schulungsmaßnahmen mit direktem Bezug zu einem Gewerbe oder einem Beruf als auch jegliche Schulungsmaßnahme im Hinblick auf den Erwerb oder die Erhaltung beruflicher Kenntnisse gelten, und zwar unabhängig von ihrer Dauer.</text>
+    </norm>
+    <norm id="E33" typ="erwaegungsgrund">
+      <bezeichnung>E33</bezeichnung>
+      <text>„Platinum Nobles“ sollten in allen Fällen von der Steuerbefreiung für Umsätze mit Devisen, Banknoten und Münzen ausgeschlossen sein.</text>
+    </norm>
+    <norm id="E34" typ="erwaegungsgrund">
+      <bezeichnung>E34</bezeichnung>
+      <text>Es sollte festgelegt werden, dass die Steuerbefreiung für Dienstleistungen im Zusammenhang mit der Einfuhr von Gegenständen, deren Wert in der Steuerbemessungsgrundlage für diese Gegenstände enthalten ist, auch für im Rahmen eines Wohnortwechsels erbrachte Beförderungsdienstleistungen gilt.</text>
+    </norm>
+    <norm id="E35" typ="erwaegungsgrund">
+      <bezeichnung>E35</bezeichnung>
+      <text>Die vom Abnehmer nach Orten außerhalb der Gemeinschaft beförderten und für die Ausrüstung oder die Versorgung von Beförderungsmitteln — die von Personen, die keine natürlichen Personen sind, wie etwa Einrichtungen des öffentlichen Rechts oder Vereine, für nichtgeschäftliche Zwecke genutzt werden — bestimmten Gegenstände sollten von der Steuerbefreiung bei Ausfuhrumsätzen ausgeschlossen sein.</text>
+    </norm>
+    <norm id="E36" typ="erwaegungsgrund">
+      <bezeichnung>E36</bezeichnung>
+      <text>Um eine einheitliche Verwaltungspraxis bei der Berechnung des Mindestwerts für die Steuerbefreiung der Ausfuhr von Gegenständen zur Mitführung im persönlichen Gepäck von Reisenden sicherzustellen, sollten die Bestimmungen für diese Berechnung harmonisiert werden.</text>
+    </norm>
+    <norm id="E37" typ="erwaegungsgrund">
+      <bezeichnung>E37</bezeichnung>
+      <text>Es sollte festgelegt werden, dass die Steuerbefreiung für bestimmte Umsätze, die Ausfuhren gleichgestellt sind, auch für Dienstleistungen gilt, die unter die besondere Regelung für elektronisch erbrachte Dienstleistungen fallen.</text>
+    </norm>
+    <norm id="E38" typ="erwaegungsgrund">
+      <bezeichnung>E38</bezeichnung>
+      <text>
+        <satz zahl="1">Eine entsprechend dem Rechtsrahmen für ein Konsortium für eine europäische Forschungsinfrastruktur (ERIC) zu schaffende Einrichtung sollte zum Zweck der Mehrwertsteuerbefreiung nur unter bestimmten Voraussetzungen als internationale Einrichtung gelten.</satz>
+        <satz zahl="2">Die für die Inanspruchnahme der Befreiung erforderlichen Voraussetzungen sollten daher festgelegt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E39" typ="erwaegungsgrund">
+      <bezeichnung>E39</bezeichnung>
+      <text>
+        <satz zahl="1">Lieferungen von Gegenständen und Dienstleistungen, die im Rahmen diplomatischer und konsularischer Beziehungen bewirkt oder anerkannten internationalen Einrichtungen oder bestimmten Streitkräften erbracht werden, sind vorbehaltlich bestimmter Beschränkungen und Bedingungen von der Mehrwertsteuer befreit.</satz>
+        <satz zahl="2">Damit ein Steuerpflichtiger, der eine solche Lieferung oder Dienstleistung von einem anderen Mitgliedstaat aus bewirkt, nachweisen kann, dass die Voraussetzungen für diese Befreiung vorliegen, sollte eine Freistellungsbescheinigung eingeführt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E40" typ="erwaegungsgrund">
+      <bezeichnung>E40</bezeichnung>
+      <text>Für die Ausübung des Rechts auf Vorsteuerabzug sollten auch elektronische Einfuhrdokumente zugelassen werden, wenn sie dieselben Anforderungen erfüllen wie Papierdokumente.</text>
+    </norm>
+    <norm id="E41" typ="erwaegungsgrund">
+      <bezeichnung>E41</bezeichnung>
+      <text>Hat ein Lieferer von Gegenständen oder ein Erbringer von Dienstleistungen eine feste Niederlassung in dem Gebiet des Mitgliedstaats, in dem die Steuer geschuldet wird, so sollte festgelegt werden, unter welchen Umständen die Steuer von dieser Niederlassung zu entrichten ist.</text>
+    </norm>
+    <norm id="E42" typ="erwaegungsgrund">
+      <bezeichnung>E42</bezeichnung>
+      <text>Es sollte klargestellt werden, dass ein Steuerpflichtiger, dessen Sitz der wirtschaftlichen Tätigkeit sich in dem Gebiet des Mitgliedstaats befindet, in dem die Mehrwertsteuer geschuldet wird, im Hinblick auf diese Steuerschuld selbst dann als ein in diesem Mitgliedstaat ansässiger Steuerschuldner anzusehen ist, wenn dieser Sitz nicht bei der Lieferung von Gegenständen oder der Erbringung von Dienstleistungen mitwirkt.</text>
+    </norm>
+    <norm id="E43" typ="erwaegungsgrund">
+      <bezeichnung>E43</bezeichnung>
+      <text>Es sollte klargestellt werden, dass jeder Steuerpflichtige verpflichtet ist, für bestimmte steuerbare Umsätze seine Mehrwertsteuer-Identifikationsnummer mitzuteilen, sobald er diese erhalten hat, damit eine gerechtere Steuererhebung gewährleistet ist.</text>
+    </norm>
+    <norm id="E44" typ="erwaegungsgrund">
+      <bezeichnung>E44</bezeichnung>
+      <text>Um die Gleichbehandlung der Wirtschaftsbeteiligten zu gewährleisten, sollte festgelegt werden, welche Anlagegold-Gewichte auf den Goldmärkten definitiv akzeptiert werden und an welchem Datum der Wert der Goldmünzen festzustellen ist.</text>
+    </norm>
+    <norm id="E45" typ="erwaegungsgrund">
+      <bezeichnung>E45</bezeichnung>
+      <text>
+        <satz zahl="1">Die Sonderregelung für die Erbringung elektronisch erbrachter Dienstleistungen durch nicht in der Gemeinschaft ansässige Steuerpflichtige an in der Gemeinschaft ansässige oder wohnhafte Nichtsteuerpflichtige ist an bestimmte Voraussetzungen geknüpft.</satz>
+        <satz zahl="2">Es sollte insbesondere genau angegeben werden, welche Folgen es hat, wenn diese Voraussetzungen nicht mehr erfüllt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E46" typ="erwaegungsgrund">
+      <bezeichnung>E46</bezeichnung>
+      <text>
+        <satz zahl="1">Bestimmte Änderungen resultieren aus der Richtlinie 2008/8/EG.</satz>
+        <satz zahl="2">Da diese Änderungen zum einen die Besteuerung der Vermietung von Beförderungsmitteln über einen längeren Zeitraum ab dem 1. Januar 2013 und zum anderen die Besteuerung elektronisch erbrachter Dienstleistungen ab dem 1. Januar 2015 betreffen, sollte festgelegt werden, dass die entsprechenden Bestimmungen dieser Verordnung erst ab diesen Daten anwendbar sind —</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Gegenstand</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <text>Diese Verordnung regelt die Durchführung einiger Bestimmungen der Titel I bis V und VII bis XII der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Anwendungsbereich (titel I der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <text>Folgendes führt nicht zu einem innergemeinschaftlichen Erwerb im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe b der Richtlinie 2006/112/EG:
+        <litera buchstabe="a)">die Verbringung eines neuen Fahrzeugs durch einen Nichtsteuerpflichtigen aufgrund eines Wohnortwechsels, vorausgesetzt, die Befreiung nach Artikel <verweis norm="Art. 138">138</verweis> Absatz 2 Buchstabe a der Richtlinie 2006/112/EG war zum Zeitpunkt der Lieferung nicht anwendbar;</litera>
+        <litera buchstabe="b)">die Rückführung eines neuen Fahrzeugs durch einen Nichtsteuerpflichtigen in denjenigen Mitgliedstaat, aus dem es ihm ursprünglich unter Inanspruchnahme der Steuerbefreiung nach Artikel <verweis norm="Art. 138">138</verweis> Absatz 2 Buchstabe a der Richtlinie 2006/112/EG geliefert wurde.</litera>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <text>Unbeschadet des Artikels <verweis norm="Art. 59a">59a</verweis> Absatz 1 Buchstabe b der Richtlinie 2006/112/EG unterliegt die Erbringung der nachstehend aufgeführten Dienstleistungen nicht der Mehrwertsteuer, wenn der Dienstleistungserbringer nachweist, dass der nach Kapitel V Abschnitt 4 Unterabschnitte 3 und 4 der vorliegenden Verordnung ermittelte Ort der Dienstleistung außerhalb der Gemeinschaft liegt:
+        <litera buchstabe="a)">ab 1. Januar 2013 die in Artikel <verweis norm="Art. 56">56</verweis> Absatz 2 Unterabsatz 1 der Richtlinie 2006/112/EG genannten Dienstleistungen;</litera>
+        <litera buchstabe="b)">ab 1. Januar 2015 die in Artikel <verweis norm="Art. 58">58</verweis> der Richtlinie 2006/112/EG aufgeführten Dienstleistungen;</litera>
+        <litera buchstabe="c)">die in Artikel <verweis norm="Art. 59">59</verweis> der Richtlinie 2006/112/EG aufgeführten Dienstleistungen.</litera>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Einem Steuerpflichtigen, dessen innergemeinschaftliche Erwerbe von Gegenständen gemäß Artikel <verweis norm="Art. 3">3</verweis> der Richtlinie 2006/112/EG nicht der Mehrwertsteuer unterliegen, steht dieses Recht auf Nichtbesteuerung auch dann weiterhin zu, wenn ihm nach Artikel <verweis norm="Art. 214">214</verweis> Absatz 1 Buchstabe d oder e jener Richtlinie für empfangene Dienstleistungen, für die er Mehrwertsteuer zu entrichten hat, oder für von ihm im Gebiet eines anderen Mitgliedstaats erbrachte Dienstleistungen, für die die Mehrwertsteuer ausschließlich vom Empfänger zu entrichten ist, eine Mehrwertsteuer-Identifikationsnummer zugeteilt wurde.</unterabsatz>
+        <unterabsatz zahl="[2]">Teilt dieser Steuerpflichtige jedoch im Zusammenhang mit dem innergemeinschaftlichen Erwerb von Gegenständen seine Mehrwertsteuer-Identifikationsnummer einem Lieferer mit, so gilt damit die Wahlmöglichkeit nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 3 der genannten Richtlinie als in Anspruch genommen.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Steuerpflichtiger (titel III der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <text>Eine gemäß der Verordnung (EWG) Nr. 2137/85 gegründete Europäische wirtschaftliche Interessenvereinigung (EWIV), die gegen Entgelt Lieferungen von Gegenständen oder Dienstleistungen an ihre Mitglieder oder an Dritte bewirkt, ist ein Steuerpflichtiger im Sinne von Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Steuerbarer Umsatz (titel IV der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="040010">
+      <bezeichnung>ABSCHNITT 1</bezeichnung>
+      <titel>Lieferung von Gegenständen (Artikel 14 bis 19 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="5a">
+      <bezeichnung>Artikel 5a</bezeichnung>
+      <text>
+        <satz zahl="1">Für die Anwendung von Artikel <verweis norm="Art. 14">14</verweis> Absatz 4 der Richtlinie 2006/112/EG gelten Gegenstände als durch den Lieferer oder für dessen Rechnung versandt oder befördert — einschließlich der mittelbaren Beteiligung des Lieferers an der Versendung oder Beförderung —, insbesondere wenn
+          <litera buchstabe="a)">die Versendung oder Beförderung der Gegenstände vom Lieferer als Unterauftrag an einen Dritten vergeben wird, der die Gegenstände an den Erwerber liefert;</litera>
+          <litera buchstabe="b)">die Versendung oder Beförderung der Gegenstände durch einen Dritten erfolgt, der Lieferer jedoch entweder die gesamte oder die teilweise Verantwortung für die Lieferung der Gegenstände an den Erwerber trägt;</litera>
+          <litera buchstabe="c)">der Lieferer dem Erwerber die Transportkosten in Rechnung stellt und diese einzieht und sie dann an einen Dritten weiterleitet, der die Versendung oder Beförderung der Waren übernimmt;</litera>
+          <litera buchstabe="d)">der Lieferer in jeglicher Weise gegenüber dem Erwerber die Zustelldienste eines Dritten bewirbt, den Kontakt zwischen dem Erwerber und einem Dritten herstellt oder einem Dritten auf andere Weise die Informationen, die dieser für die Zustellung der Gegenstände an den Erwerber benötigt, übermittelt.</litera>
+        </satz>
+        <satz zahl="2">Die Gegenstände gelten jedoch dann nicht als vom Lieferer oder für dessen Rechnung versandt oder befördert, wenn der Erwerber die Gegenstände selbst befördert oder wenn der Erwerber die Lieferung der Gegenstände selbst mit einem Dritten vereinbart und der Lieferer nicht mittelbar oder unmittelbar die Organisation der Versendung oder Beförderung dieser Gegenstände übernimmt oder dabei hilft.</satz>
+      </text>
+    </norm>
+    <norm id="5b">
+      <bezeichnung>Artikel 5b</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">
+          <satz zahl="1">Für die Anwendung von Artikel <verweis norm="Art. 14a">14a</verweis> der Richtlinie 2006/112/EG bezeichnet der Begriff ’unterstützen‘ die Nutzung einer elektronischen Schnittstelle, um es einem Erwerber und einem Lieferer, der über eine elektronische Schnittstelle Gegenstände zum Verkauf anbietet, zu ermöglichen, in Kontakt zu treten, woraus eine Lieferung von Gegenständen über die elektronische Schnittstelle an diesen Erwerber resultiert.</satz>
+          <satz zahl="2">Ein Steuerpflichtiger unterstützt die Lieferung von Gegenständen jedoch dann nicht, wenn alle folgenden Voraussetzungen erfüllt sind:
+            <litera buchstabe="a)">Der Steuerpflichtige legt weder unmittelbar noch mittelbar irgendeine der Bedingungen für die Lieferung der Gegenstände fest;</litera>
+            <litera buchstabe="b)">der Steuerpflichtige ist weder unmittelbar noch mittelbar an der Autorisierung der Abrechnung mit dem Erwerber bezüglich der getätigten Zahlung beteiligt;</litera>
+            <litera buchstabe="c)">der Steuerpflichtige ist weder unmittelbar noch mittelbar an der Bestellung oder Lieferung der Gegenstände beteiligt.</litera>
+          </satz>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Artikel <verweis norm="Art. 14a">14a</verweis> der Richtlinie 2006/112/EG findet auch keine Anwendung auf Steuerpflichtige, die lediglich eine der folgenden Leistungen anbieten:
+          <litera buchstabe="a)">die Verarbeitung von Zahlungen im Zusammenhang mit der Lieferung von Gegenständen;</litera>
+          <litera buchstabe="b)">die Auflistung von Gegenständen oder die Werbung für diese;</litera>
+          <litera buchstabe="c)">die Weiterleitung oder Vermittlung von Erwerbern an andere elektronische Schnittstellen, über die Gegenstände zum Verkauf angeboten werden, ohne dass eine weitere Einbindung in die Lieferung besteht.</litera>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="5c">
+      <bezeichnung>Artikel 5c</bezeichnung>
+      <text>Für die Anwendung von Artikel <verweis norm="Art. 14a">14a</verweis> der Richtlinie 2006/112/EG schuldet ein Steuerpflichtiger, der behandelt wird, als ob er die Gegenstände selbst erhalten und selbst geliefert hätte, nicht die Mehrwertsteuerbeträge, die die Mehrwertsteuer übersteigen, die er für diese Lieferungen erklärt und entrichtet hat, wenn alle folgenden Voraussetzungen erfüllt sind:
+        <litera buchstabe="a)">Der Steuerpflichtige ist auf die Angaben angewiesen, die von Lieferern, die Gegenstände über eine elektronische Schnittstelle verkaufen, oder von Dritten erteilt werden, um die Mehrwertsteuer für diese Lieferungen korrekt erklären und entrichten zu können;</litera>
+        <litera buchstabe="b)">die in Buchstabe a genannten Angaben sind falsch;</litera>
+        <litera buchstabe="c)">der Steuerpflichtige kann nachweisen, dass er nicht wusste und nach vernünftigem Ermessen nicht wissen konnte, dass diese Angaben nicht zutreffend waren.</litera>
+      </text>
+    </norm>
+    <norm id="5d">
+      <bezeichnung>Artikel 5d</bezeichnung>
+      <text>Sofern ihm keine gegenteiligen Angaben vorliegen, betrachtet der Steuerpflichtige, der gemäß Artikel <verweis norm="Art. 14a">14a</verweis> der Richtlinie 2006/112/EG so behandelt wird, als ob er die Gegenstände selbst erhalten und selbst geliefert hätte:
+        <litera buchstabe="a)">die Person, die die Gegenstände über eine elektronische Schnittstelle verkauft, als steuerpflichtig;</litera>
+        <litera buchstabe="b)">die Person, die diese Gegenstände kauft, als nicht steuerpflichtig.</litera>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040020">
+      <bezeichnung>ABSCHNITT 2</bezeichnung>
+      <titel>Erbringung von Dienstleistungen (Artikel 24 bis 29 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Als Restaurant- und Verpflegungsdienstleistungen gelten die Abgabe zubereiteter oder nicht zubereiteter Speisen und/oder Getränke, zusammen mit ausreichenden unterstützenden Dienstleistungen, die deren sofortigen Verzehr ermöglichen.</satz>
+          <satz zahl="2">Die Abgabe von Speisen und/oder Getränken ist nur eine Komponente der gesamten Leistung, bei der der Dienstleistungsanteil überwiegt.</satz>
+          <satz zahl="3">Restaurantdienstleistungen sind die Erbringung solcher Dienstleistungen in den Räumlichkeiten des Dienstleistungserbringers und Verpflegungsdienstleistungen sind die Erbringung solcher Dienstleistungen an einem anderen Ort als den Räumlichkeiten des Dienstleistungserbringers.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Abgabe von zubereiteten oder nicht zubereiteten Speisen und/oder Getränken mit oder ohne Beförderung, jedoch ohne andere unterstützende Dienstleistungen, gilt nicht als Restaurant- oder Verpflegungsdienstleistung im Sinne des Absatzes 1.</absatz>
+      </text>
+    </norm>
+    <norm id="6a">
+      <bezeichnung>Artikel 6a</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Telekommunikationsdienstleistungen im Sinne von Artikel <verweis norm="Art. 24">24</verweis> Absatz 2 der Richtlinie 2006/112/EG umfassen insbesondere
+          <litera buchstabe="a)">Festnetz- und Mobiltelefondienste zur wechselseitigen Ton-, Daten- und Videoübertragung einschließlich Telefondienstleistungen mit bildgebender Komponente (Videofonie),</litera>
+          <litera buchstabe="b)">über das Internet erbrachte Telefondienste einschließlich VoIP-Diensten (Voice over Internet Protocol);</litera>
+          <litera buchstabe="c)">Sprachspeicherung (Voicemail), Anklopfen, Rufumleitung, Anruferkennung, Dreiwegeanruf und andere Anrufverwaltungsdienste;</litera>
+          <litera buchstabe="d)">Personenrufdienste (Paging-Dienste);</litera>
+          <litera buchstabe="e)">Audiotextdienste;</litera>
+          <litera buchstabe="f)">Fax, Telegrafie und Fernschreiben;</litera>
+          <litera buchstabe="g)">den Zugang zum Internet einschließlich des World Wide Web;</litera>
+          <litera buchstabe="h)">private Netzanschlüsse für Telekommunikationsverbindungen zur ausschließlichen Nutzung durch den Dienstleistungsempfänger.</litera>
+        </absatz>
+        <absatz zahl="(2)">Telekommunikationsdienstleistungen im Sinne von Artikel <verweis norm="Art. 24">24</verweis> Absatz 2 der Richtlinie 2006/112/EG umfassen nicht
+          <litera buchstabe="a)">elektronisch erbrachte Dienstleistungen;</litera>
+          <litera buchstabe="b)">Rundfunk- und Fernsehdienstleistungen (im „Folgenden Rundfunkdienstleistungen.“).</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6b">
+      <bezeichnung>Artikel 6b</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Rundfunkdienstleistungen umfassen Dienstleistungen in Form von Audio- und audiovisuellen Inhalten wie Rundfunk- oder Fernsehsendungen, die auf der Grundlage eines Sendeplans über Kommunikationsnetze durch einen Mediendiensteanbieter unter dessen redaktioneller Verantwortung der Öffentlichkeit zum zeitgleichen Anhören oder Ansehen zur Verfügung gestellt werden.</absatz>
+        <absatz zahl="(2)">Unter Absatz 01 fällt insbesondere Folgendes:
+          <litera buchstabe="a)">Rundfunk- oder Fernsehsendungen, die über einen Rundfunk- oder Fernsehsender verbreitet oder weiterverbreitet werden;</litera>
+          <litera buchstabe="b)">Rundfunk — oder Fernsehsendungen, die über das Internet oder ein ähnliches elektronisches Netzwerk (IP-Streaming) verbreitet werden, wenn sie zeitgleich zu ihrer Verbreitung oder Weiterverbreitung durch einen Rundfunk- oder Fernsehsender übertragen werden.</litera>
+        </absatz>
+        <absatz zahl="(3)">Absatz 1 findet keine Anwendung auf
+          <litera buchstabe="a)">Telekommunikationsdienstleistungen;</litera>
+          <litera buchstabe="b)">elektronisch erbrachte Dienstleistungen;</litera>
+          <litera buchstabe="c)">die Bereitstellung von Informationen über bestimmte auf Abruf erhältliche Programme;</litera>
+          <litera buchstabe="d)">die Übertragung von Sende- oder Verbreitungsrechten;</litera>
+          <litera buchstabe="e)">das Leasing von Geräten und technischer Ausrüstung zum Empfang von Rundfunkdienstleistungen;</litera>
+          <litera buchstabe="f)">Rundfunk- oder Fernsehsendungen, die über das Internet oder ein ähnliches elektronisches Netz (IP-Streaming) verbreitet werden, es sei denn, sie werden zeitgleich zu ihrer Verbreitung oder Weiterverbreitung durch herkömmliche Rundfunk- oder Fernsehsender übertragen.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <text>
+        <absatz zahl="(1)">„Elektronisch erbrachte Dienstleistungen“ im Sinne der Richtlinie 2006/112/EG umfassen Dienstleistungen, die über das Internet oder ein ähnliches elektronisches Netz erbracht werden, deren Erbringung aufgrund ihrer Art im Wesentlichen automatisiert und nur mit minimaler menschlicher Beteiligung erfolgt und ohne Informationstechnologie nicht möglich wäre.</absatz>
+        <absatz zahl="(2)">Unter Absatz 1 fällt insbesondere das Folgende:
+          <litera buchstabe="a)">Überlassung digitaler Produkte allgemein, z. B. Software und zugehörige Änderungen oder Upgrades;</litera>
+          <litera buchstabe="b)">Dienste, die in elektronischen Netzen eine Präsenz zu geschäftlichen oder persönlichen Zwecken, z. B. eine Website oder eine Webpage, vermitteln oder unterstützen;</litera>
+          <litera buchstabe="c)">von einem Computer automatisch generierte Dienstleistungen über das Internet oder ein ähnliches elektronisches Netz auf der Grundlage spezifischer Dateninputs des Dienstleistungsempfängers;</litera>
+          <litera buchstabe="d)">Einräumung des Rechts, gegen Entgelt eine Leistung auf einer Website, die als Online-Marktplatz fungiert, zum Kauf anzubieten, wobei die potenziellen Käufer ihr Gebot im Wege eines automatisierten Verfahrens abgeben und die Beteiligten durch eine automatische, computergenerierte E-Mail über das Zustandekommen eines Verkaufs unterrichtet werden;</litera>
+          <litera buchstabe="e)">Internet-Service-Pakete, in denen die Telekommunikations-Komponente ein ergänzender oder untergeordneter Bestandteil ist (d. h. Pakete, die mehr ermöglichen als nur die Gewährung des Zugangs zum Internet und die weitere Elemente wie etwa Nachrichten, Wetterbericht, Reiseinformationen, Spielforen, Webhosting, Zugang zu Chatlines usw. umfassen);</litera>
+          <litera buchstabe="f)">die in Anhang I genannten Dienstleistungen.</litera>
+        </absatz>
+        <absatz zahl="(3)">Absatz 1 findet keine Anwendung auf:
+          <litera buchstabe="a)">Rundfunkdienstleistungen;</litera>
+          <litera buchstabe="b)">Telekommunikationsdienstleistungen;</litera>
+          <litera buchstabe="c)">Gegenstände bei elektronischer Bestellung und Auftragsbearbeitung;</litera>
+          <litera buchstabe="d)">CD-ROMs, Disketten und ähnliche körperliche Datenträger;</litera>
+          <litera buchstabe="e)">Druckerzeugnisse wie Bücher, Newsletter, Zeitungen und Zeitschriften;</litera>
+          <litera buchstabe="f)">CDs und Audiokassetten;</litera>
+          <litera buchstabe="g)">Videokassetten und DVDs;</litera>
+          <litera buchstabe="h)">Spiele auf CD-ROM;</litera>
+          <litera buchstabe="i)">Beratungsleistungen durch Rechtsanwälte, Finanzberater usw. per E-Mail;</litera>
+          <litera buchstabe="j)">Unterrichtsleistungen, wobei ein Lehrer den Unterricht über das Internet oder ein elektronisches Netz, d. h. über einen Remote Link, erteilt;</litera>
+          <litera buchstabe="k)">physische Offline-Reparatur von EDV-Ausrüstung;</litera>
+          <litera buchstabe="l)">Offline-Data-Warehousing;</litera>
+          <litera buchstabe="m)">Zeitungs-, Plakat- und Fernsehwerbung;</litera>
+          <litera buchstabe="n)">Telefon-Helpdesks;</litera>
+          <litera buchstabe="o)">Fernunterricht im herkömmlichen Sinne, z. B. per Post;</litera>
+          <litera buchstabe="p)">Versteigerungen herkömmlicher Art, bei denen Menschen direkt tätig werden, unabhängig davon, wie die Gebote abgegeben werden;</litera>
+          <litera buchstabe="q)">Videofonie, d. h. Telekommunikationsdienstleistungen mit Video-Komponente;</litera>
+          <litera buchstabe="r)">Gewährung des Zugangs zum Internet und zum World Wide Web;</litera>
+          <litera buchstabe="s)">Internettelefonie.</litera>
+          <litera buchstabe="t)">online gebuchte Eintrittskarten für Veranstaltungen auf dem Gebiet der Kultur, der Künste, des Sports, der Wissenschaft, des Unterrichts, der Unterhaltung und ähnliche Veranstaltungen;</litera>
+          <litera buchstabe="u)">online gebuchte Beherbergungsleistungen, Mietwagen, Restaurantdienstleistungen, Personenbeförderungsdienste oder ähnliche Dienstleistungen.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <text>Baut ein Steuerpflichtiger lediglich die verschiedenen Teile einer Maschine zusammen, die ihm alle vom Empfänger seiner Dienstleistung zur Verfügung gestellt wurden, so ist dieser Umsatz eine Dienstleistung im Sinne von Artikel <verweis norm="Art. 24">24</verweis> Absatz 1 der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <text>
+        <satz zahl="1">Der Verkauf einer Option, der in den Anwendungsbereich von Artikel <verweis norm="Art. 135">135</verweis> Absatz 1 Buchstabe f der Richtlinie 2006/112/EG fällt, ist eine Dienstleistung im Sinne von Artikel <verweis norm="Art. 24">24</verweis> Absatz 1 der genannten Richtlinie.</satz>
+        <satz zahl="2">Diese Dienstleistung ist von den der Option zugrunde liegenden Umsätzen zu unterscheiden.</satz>
+      </text>
+    </norm>
+    <norm id="9a">
+      <bezeichnung>Artikel 9a</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Für die Anwendung von Artikel <verweis norm="Art. 28">28</verweis> der Richtlinie 2006/112/EG gilt, dass wenn elektronisch erbrachte Dienstleistungen über ein Telekommunikationsnetz, eine Schnittstelle oder ein Portal wie einen Appstore erbracht werden, davon auszugehen ist, dass ein an dieser Erbringung beteiligter Steuerpflichtiger im eigenen Namen, aber für Rechnung des Anbieters dieser Dienstleistungen tätig ist, es sei denn, dass dieser Anbieter von dem Steuerpflichtigen ausdrücklich als Leistungserbringer genannt wird und dies in den vertraglichen Vereinbarungen zwischen den Parteien zum Ausdruck kommt.</unterabsatz>
+          <unterabsatz zahl="[2]">Damit der Anbieter der elektronisch erbrachten Dienstleistungen als vom Steuerpflichtigen ausdrücklich genannter Erbringer der elektronisch erbrachten Dienstleistungen angesehen werden kann, müssen die folgenden Bedingungen erfüllt sein:
+            <litera buchstabe="a)">Auf der von jedem an der Erbringung der elektronisch erbrachten Dienstleistungen beteiligten Steuerpflichtigen ausgestellten oder verfügbar gemachten Rechnung müssen die elektronisch erbrachten Dienstleistungen und der Erbringer dieser elektronisch erbrachten Dienstleistungen angegeben sein;</litera>
+            <litera buchstabe="b)">auf der dem Dienstleistungsempfänger ausgestellten oder verfügbar gemachten Rechnung oder Quittung müssen die elektronisch erbrachten Dienstleistungen und ihr Erbringer angegeben sein.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Für die Zwecke dieses Absatzes ist es einem Steuerpflichtigen nicht gestattet, eine andere Person ausdrücklich als Erbringer von elektronischen Dienstleistungen anzugeben, wenn er hinsichtlich der Erbringung dieser Dienstleistungen die Abrechnung mit dem Dienstleistungsempfänger autorisiert oder die Erbringung der Dienstleistungen genehmigt oder die allgemeinen Bedingungen der Erbringung festlegt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 findet auch Abwendung, wenn über das Internet erbrachte Telefondienste einschließlich VoIP-Diensten (Voice over Internet Protocol) über ein Telekommunikationsnetz, eine Schnittstelle oder ein Portal wie einen Appstore erbracht werden und diese Erbringung unter den in Absatz 1 genannten Bedingungen erfolgt.</absatz>
+        <absatz zahl="(3)">Dieser Artikel gilt nicht für einen Steuerpflichtigen, der lediglich Zahlungen in Bezug auf elektronisch erbrachte Dienstleistungen oder über das Internet erbrachte Telefondienste einschließlich VoIP-Diensten (Voice over Internet Protocol) abwickelt und nicht an der Erbringung dieser elektronisch erbrachten Dienstleistungen oder Telefondienste beteiligt ist.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>ORT des Steuerbaren Umsatzes</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="050010">
+      <bezeichnung>ABSCHNITT 1</bezeichnung>
+      <titel>Begriffe</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Für die Anwendung der Artikel <verweis norm="Art. 44">44</verweis> und <verweis norm="Art. 45">45</verweis> der Richtlinie 2006/112/EG gilt als Ort, an dem der Steuerpflichtige den Sitz seiner wirtschaftlichen Tätigkeit hat, der Ort, an dem die Handlungen zur zentralen Verwaltung des Unternehmens vorgenommen werden.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Zur Bestimmung des Ortes nach Absatz 1 werden der Ort, an dem die wesentlichen Entscheidungen zur allgemeinen Leitung des Unternehmens getroffen werden, der Ort seines satzungsmäßigen Sitzes und der Ort, an dem die Unternehmensleitung zusammenkommt, herangezogen.</unterabsatz>
+          <unterabsatz zahl="[2]">Kann anhand dieser Kriterien der Ort des Sitzes der wirtschaftlichen Tätigkeit eines Unternehmens nicht mit Sicherheit bestimmt werden, so wird der Ort, an dem die wesentlichen Entscheidungen zur allgemeinen Leitung des Unternehmens getroffen werden, zum vorrangigen Kriterium.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Allein aus dem Vorliegen einer Postanschrift kann nicht geschlossen werden, dass sich dort der Sitz der wirtschaftlichen Tätigkeit eines Unternehmens befindet.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Für die Anwendung des Artikels <verweis norm="Art. 44">44</verweis> der Richtlinie 2006/112/EG gilt als „feste Niederlassung“ jede Niederlassung mit Ausnahme des Sitzes der wirtschaftlichen Tätigkeit nach Artikel <verweis norm="Art. 10">10</verweis> dieser Verordnung, die einen hinreichenden Grad an Beständigkeit sowie eine Struktur aufweist, die es ihr von der personellen und technischen Ausstattung her erlaubt, Dienstleistungen, die für den eigenen Bedarf dieser Niederlassung erbracht werden, zu empfangen und dort zu verwenden.</absatz>
+        <absatz zahl="(2)">Für die Anwendung der folgenden Artikel gilt als „feste Niederlassung“ jede Niederlassung mit Ausnahme des Sitzes der wirtschaftlichen Tätigkeit nach Artikel <verweis norm="Art. 10">10</verweis> dieser Verordnung, die einen hinreichenden Grad an Beständigkeit sowie eine Struktur aufweist, die es von der personellen und technischen Ausstattung her erlaubt, Dienstleistungen zu erbringen:
+          <litera buchstabe="a)">Artikel <verweis norm="Art. 45">45</verweis> der Richtlinie 2006/112/EG;</litera>
+          <litera buchstabe="b)">ab 1. Januar 2013 Artikel <verweis norm="Art. 56">56</verweis> Absatz 2 Unterabsatz 2 der Richtlinie 2006/112/EG;</litera>
+          <litera buchstabe="c)">bis 31. Dezember 2014 Artikel <verweis norm="Art. 58">58</verweis> der Richtlinie 2006/112/EG;</litera>
+          <litera buchstabe="d)">Artikel <verweis norm="Art. 192a">192a</verweis> der Richtlinie 2006/112/EG.</litera>
+        </absatz>
+        <absatz zahl="(3)">Allein aus der Tatsache, dass eine Mehrwertsteuer-Identifikationsnummer zugeteilt wurde, kann nicht darauf geschlossen werden, dass ein Steuerpflichtiger eine „feste Niederlassung“ hat.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <text>Für die Anwendung der Richtlinie 2006/112/EG gilt als „Wohnsitz“ einer natürlichen Person, unabhängig davon, ob diese Person steuerpflichtig ist oder nicht, der im Melderegister oder in einem ähnlichen Register eingetragene Wohnsitz oder der Wohnsitz, den die betreffende Person bei der zuständigen Steuerbehörde angegeben hat, es sei denn, es liegen Anhaltspunkte dafür vor, dass dieser Wohnsitz nicht die tatsächlichen Gegebenheiten widerspiegelt.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Im Sinne der Richtlinie 2006/112/EG gilt als „gewöhnlicher Aufenthaltsort“ einer natürlichen Person, unabhängig davon, ob diese Person steuerpflichtig ist oder nicht, der Ort, an dem diese natürliche Person aufgrund persönlicher und beruflicher Bindungen gewöhnlich lebt.</unterabsatz>
+        <unterabsatz zahl="[2]">Liegen die beruflichen Bindungen einer natürlichen Person in einem anderen Land als dem ihrer persönlichen Bindungen oder gibt es keine beruflichen Bindungen, so bestimmt sich der gewöhnliche Aufenthaltsort nach den persönlichen Bindungen, die enge Beziehungen zwischen der natürlichen Person und einem Wohnort erkennen lassen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="13a">
+      <bezeichnung>Artikel 13a</bezeichnung>
+      <text>Als Ort, an dem eine nichtsteuerpflichtige juristische Person im Sinne von Artikel <verweis norm="Art. 54">54</verweis> Absatz 1 Unterabsatz 2, Artikel <verweis norm="Art. 56">56</verweis> Absatz 2 Unterabsatz 1, Artikel <verweis norm="Art. 58">58</verweis> und Artikel <verweis norm="Art. 59">59</verweis> der Richtlinie 2006/112/EG ansässig ist, gilt
+        <litera buchstabe="a)">der Ort, an dem Handlungen zu ihrer zentralen Verwaltung ausgeführt werden, oder</litera>
+        <litera buchstabe="b)">der Ort jeder anderen Niederlassung, die einen hinreichenden Grad an Beständigkeit sowie eine Struktur aufweist, die es ihr von der personellen und technischen Ausstattung her erlaubt, Dienstleistungen, die für den eigenen Bedarf dieser Niederlassung erbracht werden, zu empfangen und dort zu verwenden.</litera>
+      </text>
+    </norm>
+    <norm id="13b">
+      <bezeichnung>Artikel 13b</bezeichnung>
+      <text>Für die Zwecke der Anwendung der Richtlinie 2006/112/EG gilt als „Grundstück“
+        <litera buchstabe="a)">ein bestimmter über- oder unterirdischer Teil der Erdoberfläche, an dem Eigentum und Besitz begründet werden kann;</litera>
+        <litera buchstabe="b)">jedes mit oder in dem Boden über oder unter dem Meeresspiegel befestigte Gebäude oder jedes derartige Bauwerk, das nicht leicht abgebaut oder bewegt werden kann;</litera>
+        <litera buchstabe="c)">jede Sache, die einen wesentlichen Bestandteil eines Gebäudes oder eines Bauwerks bildet, ohne die das Gebäude oder das Bauwerk unvollständig ist, wie zum Beispiel Türen, Fenster, Dächer, Treppenhäuser und Aufzüge;</litera>
+        <litera buchstabe="d)">Sachen, Ausstattungsgegenstände oder Maschinen, die auf Dauer in einem Gebäude oder einem Bauwerk installiert sind, und die nicht bewegt werden können, ohne das Gebäude oder das Bauwerk zu zerstören oder zu verändern.</litera>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050020">
+      <bezeichnung>ABSCHNITT 2</bezeichnung>
+      <titel>Ort der Lieferung von Gegenständen (Artikel 31 bis 39 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Wird im Laufe eines Kalenderjahres der von einem Mitgliedstaat gemäß Artikel <verweis norm="Art. 34">34</verweis> der Richtlinie 2006/112/EG angewandte Schwellenwert überschritten, so ergibt sich aus Artikel <verweis norm="Art. 33">33</verweis> jener Richtlinie keine Änderung des Ortes der Lieferungen von nicht verbrauchsteuerpflichtigen Waren, die in dem fraglichen Kalenderjahr vor Überschreiten des von diesem Mitgliedstaat für das laufende Kalenderjahr angewandten Schwellenwerts getätigt wurden, unter der Bedingung, dass alle folgenden Voraussetzungen erfüllt sind:
+          <litera buchstabe="a)">der Lieferer hat nicht die Wahlmöglichkeit des Artikels <verweis norm="Art. 34">34</verweis> Absatz 4 jener Richtlinie in Anspruch genommen;</litera>
+          <litera buchstabe="b)">der Wert seiner Lieferungen von Gegenständen hat den Schwellenwert im vorangegangenen Jahr nicht überschritten.</litera>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Hingegen ändert Artikel <verweis norm="Art. 33">33</verweis> der Richtlinie 2006/112/EG den Ort folgender Lieferungen in den Mitgliedstaat der Beendigung des Versands oder der Beförderung:
+          <litera buchstabe="a)">die Lieferung von Gegenständen, mit der der vom Mitgliedstaat für das laufende Kalenderjahr angewandte Schwellenwert in dem laufenden Kalenderjahr überschritten wurde;</litera>
+          <litera buchstabe="b)">alle weiteren Lieferungen von Gegenständen in denselben Mitgliedstaat in dem betreffenden Kalenderjahr;</litera>
+          <litera buchstabe="c)">Lieferungen von Gegenständen in denselben Mitgliedstaat in dem Kalenderjahr, das auf das Jahr folgt, in dem das unter Buchstabe a genannte Ereignis eingetreten ist.</litera>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <text>Zur Bestimmung des innerhalb der Gemeinschaft stattfindenden Teils der Personenbeförderung im Sinne des Artikels <verweis norm="Art. 37">37</verweis> der Richtlinie 2006/112/EG ist die Reisestrecke des Beförderungsmittels, nicht die der beförderten Personen, ausschlaggebend.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050030">
+      <bezeichnung>ABSCHNITT 3</bezeichnung>
+      <titel>Ort des innergemeinschaftlichen Erwerbs von Gegenständen (Artikel 40, 41 und 42 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Der Mitgliedstaat der Beendigung des Versands oder der Beförderung der Gegenstände, in dem ein innergemeinschaftlicher Erwerb von Gegenständen im Sinne von Artikel <verweis norm="Art. 20">20</verweis> der Richtlinie 2006/112/EG erfolgt, nimmt seine Besteuerungskompetenz unabhängig von der mehrwertsteuerlichen Behandlung des Umsatzes im Mitgliedstaat des Beginns des Versands oder der Beförderung der Gegenstände wahr.</unterabsatz>
+        <unterabsatz zahl="[2]">Ein etwaiger vom Lieferer der Gegenstände gestellter Antrag auf Berichtigung der in Rechnung gestellten und gegenüber dem Mitgliedstaat des Beginns des Versands oder der Beförderung der Gegenstände erklärten Mehrwertsteuer wird von diesem Mitgliedstaat nach seinen nationalen Vorschriften bearbeitet.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050040">
+      <bezeichnung>ABSCHNITT 4</bezeichnung>
+      <titel>Ort der Dienstleistung (Artikel 43 bis 59 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="050040010">
+      <bezeichnung>Unterabschnitt 1</bezeichnung>
+      <titel>Status des Dienstleistungsempfängers</titel>
+    </gliederung>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Hängt die Bestimmung des Ortes der Dienstleistung davon ab, ob es sich bei dem Dienstleistungsempfänger um einen Steuerpflichtigen oder um einen Nichtsteuerpflichtigen handelt, so wird der Status des Dienstleistungsempfängers nach den Artikeln <verweis norm="Art. 9">9</verweis> bis <verweis norm="Art. 13">13</verweis> und <verweis norm="Art. 43">43</verweis> der Richtlinie 2006/112/EG bestimmt.</absatz>
+        <absatz zahl="(2)">Eine nicht steuerpflichtige juristische Person, der gemäß Artikel <verweis norm="Art. 214">214</verweis> Absatz 1 Buchstabe b der Richtlinie 2006/112/EG eine Mehrwertsteuer-Identifikationsnummer zugeteilt wurde oder die verpflichtet ist, sich für Mehrwertsteuerzwecke erfassen zu lassen, weil ihre innergemeinschaftlichen Erwerbe von Gegenständen der Mehrwertsteuer unterliegen oder weil sie die Wahlmöglichkeit in Anspruch genommen hat, diese Umsätze der Mehrwertsteuerpflicht zu unterwerfen, gilt als Steuerpflichtiger im Sinne des Artikels <verweis norm="Art. 43">43</verweis> jener Richtlinie.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Sofern dem Dienstleistungserbringer keine gegenteiligen Informationen vorliegen, kann er davon ausgehen, dass ein in der Gemeinschaft ansässiger Dienstleistungsempfänger den Status eines Steuerpflichtigen hat,
+          <litera buchstabe="a)">wenn der Dienstleistungsempfänger ihm seine individuelle Mehrwertsteuer-Identifikationsnummer mitgeteilt hat und er die Bestätigung der Gültigkeit dieser Nummer sowie die des zugehörigen Namens und der zugehörigen Anschrift gemäß Artikel <verweis norm="Art. 31">31</verweis> der Verordnung (EG) Nr. 904/2010 des Rates vom 7. Oktober 2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer erlangt hat;</litera>
+          <litera buchstabe="b)">wenn er, sofern der Dienstleistungsempfänger noch keine individuelle Mehrwertsteuer-Identifikationsnummer erhalten hat, jedoch mitteilt, dass er die Zuteilung einer solchen Nummer beantragt hat, anhand eines anderen Nachweises feststellt, dass es sich bei dem Dienstleistungsempfänger um einen Steuerpflichtigen oder eine nicht steuerpflichtige juristische Person handelt, die verpflichtet ist, sich für Mehrwertsteuerzwecke erfassen zu lassen, und mittels handelsüblicher Sicherheitsmaßnahmen (wie beispielsweise der Kontrolle der Angaben zur Person oder von Zahlungen) in zumutbarem Umfang die Richtigkeit der vom Dienstleistungsempfänger gemachten Angaben überprüft.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Sofern dem Dienstleistungserbringer keine gegenteiligen Informationen vorliegen, kann er davon ausgehen, dass ein in der Gemeinschaft ansässiger Dienstleistungsempfänger den Status eines Nichtsteuerpflichtigen hat, wenn er nachweist, dass Letzterer ihm seine individuelle Mehrwertsteuer-Identifikationsnummer nicht mitgeteilt hat.</unterabsatz>
+          <unterabsatz zahl="[2]">Ungeachtet gegenteiliger Informationen kann jedoch der Erbringer von Telekommunikations-, Rundfunk- oder elektronisch erbrachten Dienstleistungen oder von Dienstleistungen gemäß Artikel <verweis norm="Art. 54">54</verweis> Absatz 1 Unterabsatz 2 der Richtlinie 2006/112/EG davon ausgehen, dass ein innerhalb der Gemeinschaft ansässiger Dienstleistungsempfänger den Status eines Nichtsteuerpflichtigen hat, solange der Dienstleistungsempfänger ihm seine individuelle Mehrwertsteuer-Identifikationsnummer nicht mitgeteilt hat.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Sofern dem Dienstleistungserbringer keine gegenteiligen Informationen vorliegen, kann er davon ausgehen, dass ein außerhalb der Gemeinschaft ansässiger Dienstleistungsempfänger den Status eines Steuerpflichtigen hat,
+          <litera buchstabe="a)">wenn er vom Dienstleistungsempfänger die von den für den Dienstleistungsempfänger zuständigen Steuerbehörden ausgestellte Bescheinigung erlangt, wonach der Dienstleistungsempfänger eine wirtschaftliche Tätigkeit ausübt, die es ihm ermöglicht, eine Erstattung der Mehrwertsteuer gemäß der Richtlinie 86/560/EWG des Rates vom 17. November 1986 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Umsatzsteuern — Verfahren der Erstattung der Mehrwertsteuer an nicht im Gebiet der Gemeinschaft ansässige Steuerpflichtige zu erhalten;</litera>
+          <litera buchstabe="b)">wenn ihm, sofern der Dienstleistungsempfänger diese Bescheinigung nicht besitzt, eine Mehrwertsteuernummer oder eine ähnliche dem Dienstleistungsempfänger von seinem Ansässigkeitsstaat zugeteilte und zur Identifizierung von Unternehmen verwendete Nummer vorliegt oder er anhand eines anderen Nachweises feststellt, dass es sich bei dem Dienstleistungsempfänger um einen Steuerpflichtigen handelt, und er mittels handelsüblicher Sicherheitsmaßnahmen (wie beispielsweise derjenigen in Bezug auf die Kontrolle der Angaben zur Person oder von Zahlungen) in zumutbarem Umfang die Richtigkeit der vom Dienstleistungsempfänger gemachten Angaben überprüft.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050040020">
+      <bezeichnung>Unterabschnitt 2</bezeichnung>
+      <titel>Eigenschaft des Dienstleistungsempfängers</titel>
+    </gliederung>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Für die Zwecke der Anwendung der Bestimmungen über den Ort der Dienstleistung nach Artikel <verweis norm="Art. 44">44</verweis> und <verweis norm="Art. 45">45</verweis> der Richtlinie 2006/112/EG gilt ein Steuerpflichtiger oder eine als Steuerpflichtiger geltende nichtsteuerpflichtige juristische Person, der/die Dienstleistungen ausschließlich zum privaten Gebrauch, einschließlich zum Gebrauch durch sein/ihr Personal empfängt, als nicht steuerpflichtig.</unterabsatz>
+        <unterabsatz zahl="[2]">Sofern dem Dienstleistungserbringer keine gegenteiligen Informationen — wie etwa die Art der erbrachten Dienstleistungen — vorliegen, kann er davon ausgehen, dass es sich um Dienstleistungen für die unternehmerischen Zwecke des Dienstleistungsempfängers handelt, wenn Letzterer ihm für diesen Umsatz seine individuelle Mehrwertsteuer-Identifikationsnummer mitgeteilt hat.</unterabsatz>
+        <unterabsatz zahl="[3]">Ist ein und dieselbe Dienstleistung sowohl zum privaten Gebrauch, einschließlich zum Gebrauch durch das Personal, als auch für die unternehmerischen Zwecke des Dienstleistungsempfängers bestimmt, so fällt diese Dienstleistung ausschließlich unter Artikel <verweis norm="Art. 44">44</verweis> der Richtlinie 2006/112/EG, sofern keine missbräuchlichen Praktiken vorliegen.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050040030">
+      <bezeichnung>Unterabschnitt 3</bezeichnung>
+      <titel>Ort des Dienstleistungsempfängers</titel>
+    </gliederung>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Fällt eine Dienstleistung an einen Steuerpflichtigen oder an eine nicht steuerpflichtige juristische Person, die als Steuerpflichtiger gilt, in den Anwendungsbereich des Artikels <verweis norm="Art. 44">44</verweis> der Richtlinie 2006/112/EG und ist dieser Steuerpflichtige in einem einzigen Land ansässig oder befindet sich, in Ermangelung eines Sitzes der wirtschaftlichen Tätigkeit oder einer festen Niederlassung, sein Wohnsitz und sein gewöhnlicher Aufenthaltsort in einem einzigen Land, so ist diese Dienstleistung in diesem Land zu besteuern.</unterabsatz>
+        <unterabsatz zahl="[2]">Der Dienstleistungserbringer stellt diesen Ort auf der Grundlage der vom Dienstleistungsempfänger erhaltenen Informationen fest und überprüft diese Informationen mittels handelsüblicher Sicherheitsmaßnahmen, wie beispielsweise der Kontrolle der Angaben zur Person oder von Zahlungen.</unterabsatz>
+        <unterabsatz zahl="[3]">Die Information kann auch eine von dem Mitgliedstaat, in dem der Dienstleistungsempfänger ansässig ist, zugeteilten Mehrwertsteuer-Identifikationsnummer beinhalten.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Fällt eine Dienstleistung an einen Steuerpflichtigen oder an eine nicht steuerpflichtige juristische Person, die als Steuerpflichtiger gilt, in den Anwendungsbereich des Artikels <verweis norm="Art. 44">44</verweis> der Richtlinie 2006/112/EG und ist der Steuerpflichtige in mehr als einem Land ansässig, so ist diese Dienstleistung in dem Land zu besteuern, in dem der Dienstleistungsempfänger den Sitz seiner wirtschaftlichen Tätigkeit hat.</unterabsatz>
+        <unterabsatz zahl="[2]">Wird die Dienstleistung jedoch an eine feste Niederlassung des Steuerpflichtigen an einem anderen Ort erbracht als dem Ort, an dem sich der Sitz der wirtschaftlichen Tätigkeit des Dienstleistungsempfängers befindet, so ist diese Dienstleistung am Ort der festen Niederlassung zu besteuern, die Empfänger der Dienstleistung ist und sie für den eigenen Bedarf verwendet.</unterabsatz>
+        <unterabsatz zahl="[3]">Verfügt der Steuerpflichtige weder über einen Sitz der wirtschaftlichen Tätigkeit noch über eine feste Niederlassung, so ist die Dienstleistung am Wohnsitz des Steuerpflichtigen oder am Ort seines gewöhnlichen Aufenthalts zu besteuern.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Der Dienstleistungserbringer prüft die Art und die Verwendung der erbrachten Dienstleistung, um die feste Niederlassung des Dienstleistungsempfängers zu ermitteln, an die die Dienstleistung erbracht wird.</unterabsatz>
+          <unterabsatz zahl="[2]">Kann der Dienstleistungserbringer weder anhand der Art der erbrachten Dienstleistung noch ihrer Verwendung die feste Niederlassung ermitteln, an die die Dienstleistung erbracht wird, so prüft er bei der Ermittlung dieser festen Niederlassung insbesondere, ob der Vertrag, der Bestellschein und die vom Mitgliedstaat des Dienstleistungsempfängers vergebene und ihm vom Dienstleistungsempfänger mitgeteilte Mehrwertsteuer-Identifikationsnummer die feste Niederlassung als Dienstleistungsempfänger ausweisen und ob die feste Niederlassung die Dienstleistung bezahlt.</unterabsatz>
+          <unterabsatz zahl="[3]">Kann die feste Niederlassung des Dienstleistungsempfängers, an die die Dienstleistung erbracht wird, gemäß den Unterabsätzen 1 und 2 des vorliegenden Absatzes nicht bestimmt werden oder werden einem Steuerpflichtigen unter Artikel <verweis norm="Art. 44">44</verweis> der Richtlinie 2006/112/EG fallende Dienstleistungen innerhalb eines Vertrags erbracht, der eine oder mehrere Dienstleistungen umfasst, die auf nicht feststellbare oder nicht quantifizierbare Weise genutzt werden, so kann der Dienstleistungserbringer berechtigterweise davon ausgehen, dass diese Dienstleistungen an dem Ort erbracht werden, an dem der Dienstleistungsempfänger den Sitz seiner wirtschaftlichen Tätigkeit hat.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Pflichten des Dienstleistungsempfängers bleiben von der Anwendung dieses Artikels unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Ist eine Dienstleistung ab 1. Januar 2013 entsprechend Artikel <verweis norm="Art. 56">56</verweis> Absatz 2 Unterabsatz 1 der Richtlinie 2006/112/EG an dem Ort zu versteuern, an dem der Dienstleistungsempfänger ansässig ist, oder in Ermangelung eines solchen Sitzes an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthaltsort, so stellt der Dienstleistungserbringer diesen Ort auf der Grundlage der vom Dienstleistungsempfänger erhaltenen Sachinformationen fest und überprüft diese Informationen mittels handelsüblicher Sicherheitsmaßnahmen, wie beispielsweise der Kontrolle von Angaben zur Person oder von Zahlungen.</absatz>
+        <absatz zahl="(2)">Ist eine Dienstleistung gemäß Artikel <verweis norm="Art. 54">54</verweis> Absatz 1 Unterabsatz 2 und den Artikeln <verweis norm="Art. 58">58</verweis> und <verweis norm="Art. 59">59</verweis> der Richtlinie 2006/112/EG an dem Ort zu versteuern, an dem der Dienstleistungsempfänger ansässig ist, oder in Ermangelung eines solchen Sitzes an seinem Wohnsitz oder an seinem gewöhnlichen Aufenthaltsort, so stellt der Dienstleistungserbringer diesen Ort auf der Grundlage der vom Dienstleistungsempfänger erhaltenen Sachinformationen fest und überprüft diese Informationen mittels der handelsüblichen Sicherheitsmaßnahmen, wie beispielsweise der Kontrolle von Angaben zur Person oder von Zahlungen.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <text>Wird eine Dienstleistung, die unter Artikel <verweis norm="Art. 56">56</verweis> Absatz 2 Unterabsatz 1 oder unter die Artikel <verweis norm="Art. 58">58</verweis> und <verweis norm="Art. 59">59</verweis> der Richtlinie 2006/112/EG fällt, an einen Nichtsteuerpflichtigen erbracht, der in verschiedenen Ländern ansässig ist oder seinen Wohnsitz in einem Land und seinen gewöhnlichen Aufenthaltsort in einem anderen Land hat, so ist folgender Ort vorrangig:
+        <litera buchstabe="a)">im Fall einer nichtsteuerpflichtigen juristischen Person der in Artikel <verweis norm="Art. 13a">13a</verweis> Buchstabe a dieser Verordnung genannte Ort, es sei denn, es liegen Anhaltspunkte dafür vor, dass die Dienstleistung tatsächlich an dem in Artikel <verweis norm="Art. 13a">13a</verweis> Buchstabe b genannten Ort ihrer Niederlassung in Anspruch genommen wird;</litera>
+        <litera buchstabe="b)">im Fall einer natürlichen Person der gewöhnliche Aufenthaltsort, es sei denn, es liegen Anhaltspunkte dafür vor, dass die Dienstleistung am Wohnsitz der betreffenden Person in Anspruch genommen wird.</litera>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050040040">
+      <bezeichnung>Unterabschnitt 3a</bezeichnung>
+      <titel>Vermutungen bezüglich des Ortes des Dienstleistungsempfängers</titel>
+    </gliederung>
+    <norm id="24a">
+      <bezeichnung>Artikel 24a</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke der Anwendung der Artikel <verweis norm="Art. 44">44</verweis>, <verweis norm="Art. 58">58</verweis> und <verweis norm="Art. 59a">59a</verweis> der Richtlinie 2006/112/EG wird vermutet, dass wenn ein Dienstleistungserbringer Telekommunikations-, Rundfunk- oder elektronisch erbrachte Dienstleistungen an Orten wie Telefonzellen, Kiosk-Telefonen, WLAN-Hot-Spots, Internetcafés, Restaurants oder Hotellobbys erbringt, und der Dienstleistungsempfänger an diesem Ort physisch anwesend sein muss, damit ihm die Dienstleistung durch diesen Dienstleistungserbringer erbracht werden kann, der Dienstleistungsempfänger an dem betreffenden Ort ansässig ist oder seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort hat und dass die Dienstleistung an diesem Ort tatsächlich genutzt und ausgewertet wird.</absatz>
+        <absatz zahl="(2)">Befindet sich der Ort im Sinne von Absatz 1 des vorliegenden Artikels an Bord eines Schiffes, eines Flugzeugs oder in einer Eisenbahn während einer Personenbeförderung, die innerhalb der Gemeinschaft gemäß den Artikeln <verweis norm="Art. 37">37</verweis> und <verweis norm="Art. 57">57</verweis> der Richtlinie 2006/112/EG stattfindet, so ist das Land, in dem sich der Ort befindet, das Abgangsland der Personenbeförderung.</absatz>
+      </text>
+    </norm>
+    <norm id="24b">
+      <bezeichnung>Artikel 24b</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Für die Zwecke der Anwendung von Artikel <verweis norm="Art. 54">54</verweis> Absatz 1 Unterabsatz 2 oder Artikel <verweis norm="Art. 58">58</verweis> der Richtlinie 2006/112/EG gilt, dass wenn einem Nichtsteuerpflichtigen per Streaming übertragene oder auf andere Weise virtuell verfügbar gemachte Tätigkeiten, oder wenn einem Nichtsteuerpflichtigen Telekommunikations-, Rundfunk- oder elektronisch erbrachte Dienstleistungen:
+          <litera buchstabe="a)">über seinen Festnetzanschluss erbracht werden, die Vermutung gilt, dass der Dienstleistungsempfänger an dem Ort, an dem sich der Festnetzanschluss befindet, ansässig ist oder seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort hat;</litera>
+          <litera buchstabe="b)">über mobile Netze erbracht werden, die Vermutung gilt, dass der Dienstleistungsempfänger in dem Land, das durch den Ländercode der bei Inanspruchnahme der Dienstleistungen verwendeten SIM-Karte bezeichnet wird, ansässig ist oder seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort hat;</litera>
+          <litera buchstabe="c)">erbracht werden, für die ein Decoder oder ein ähnliches Gerät oder eine Programm- oder Satellitenkarte verwendet werden muss und kein Festnetzanschluss verwendet wird, die Vermutung gilt, dass der Dienstleistungsempfänger an dem Ort, an dem sich der Decoder oder das ähnliche Gerät befindet, oder, wenn dieser Ort unbekannt ist, an dem Ort, an den die Programm- oder Satellitenkarte zur Verwendung gesendet wird, ansässig ist oder seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort hat;</litera>
+          <litera buchstabe="d)">unter anderen als den in den Artikeln <verweis norm="Art. 24a">24a</verweis> und in den Buchstaben a, b und c des vorliegenden Artikels genannten Bedingungen erbracht werden, die Vermutung gilt, dass der Dienstleistungsempfänger an dem Ort ansässig ist oder seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort hat, der vom Leistungserbringer unter Verwendung von zwei einander nicht widersprechenden Beweismitteln gemäß Artikel <verweis norm="Art. 24f">24f</verweis> der vorliegenden Verordnung als solcher bestimmt wird.</litera>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Unbeschadet des Absatzes 1 Buchstabe d gilt für Dienstleistungen gemäß jenem Buchstaben in den Fällen, in denen der Gesamtwert dieser Dienstleistungen, die ein Steuerpflichtiger vom Sitz seiner wirtschaftlichen Tätigkeit oder seiner festen Niederlassung in einem Mitgliedstaat erbringt, ohne Mehrwertsteuer 100000 EUR oder den Gegenwert in Landeswährung im laufenden und im vorangegangenen Kalenderjahr nicht übersteigt, die Vermutung, dass der Dienstleistungsempfänger an dem Ort ansässig ist, seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort hat, der als solcher vom Dienstleistungserbringer unter Verwendung eines Beweismittels gemäß Artikel <verweis norm="Art. 24f">24f</verweis> Buchstaben a bis e, das von einer Person erbracht wird, die an der Erbringung der Dienstleistungen beteiligt ist und bei der es sich nicht um den Dienstleistungserbringer oder Dienstleistungsempfänger handelt, bestimmt wird.</unterabsatz>
+        <unterabsatz zahl="[3]">Wenn in einem Kalenderjahr der in Absatz 2 festgelegte Schwellenwert überschritten wird, so gilt dieser Absatz ab diesem Zeitpunkt und so lange nicht mehr, bis die in diesem Absatz festgelegten Bedingungen wieder erfüllt sind.</unterabsatz>
+        <unterabsatz zahl="[4]">Der Gegenwert in Landeswährung des Betrags wird unter Anwendung des von der Europäischen Zentralbank zum Tag der Annahme der Durchführungsverordnung (EU) 2017/2459 des Rates veröffentlichten Wechselkurses berechnet.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="24c">
+      <bezeichnung>Artikel 24c</bezeichnung>
+      <text>Werden einem Nichtsteuerpflichtigen Beförderungsmittel vermietet, ausgenommen die Vermietung über einen kürzeren Zeitraum, so ist für die Zwecke der Anwendung von Artikel <verweis norm="Art. 56">56</verweis> Absatz 2 der Richtlinie 2006/112/EG von der Vermutung auszugehen, dass der Dienstleistungsempfänger an dem Ort ansässig ist oder seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort hat, der vom Leistungserbringer unter Verwendung von zwei einander nicht widersprechenden Beweismitteln gemäß Artikel <verweis norm="Art. 24e">24e</verweis> der vorliegenden Verordnung als solcher bestimmt wird.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050040050">
+      <bezeichnung>Unterabschnitt 3b</bezeichnung>
+      <titel>Widerlegung von Vermutungen</titel>
+    </gliederung>
+    <norm id="24d">
+      <bezeichnung>Artikel 24d</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Erbringt ein Dienstleistungserbringer eine Dienstleistung gemäß Artikel <verweis norm="Art. 54">54</verweis> Absatz 1 Unterabsatz 2 der Richtlinie 2006/112/EG oder eine in Artikel <verweis norm="Art. 58">58</verweis> Absatz 1 jener Richtlinie aufgeführte Dienstleistung, so kann er eine Vermutung nach Artikel <verweis norm="Art. 24a">24a</verweis> oder Artikel <verweis norm="Art. 24b">24b</verweis> Unterabsatz 1 Buchstaben a, b oder c der vorliegenden Verordnung durch drei einander nicht widersprechende Beweismittel widerlegen, aus denen hervorgeht, dass der Dienstleistungsempfänger an einem anderen Ort ansässig ist oder seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort hat.</absatz>
+        <absatz zahl="(2)">Der Fiskus kann Vermutungen nach Artikel <verweis norm="Art. 24a">24a</verweis>, <verweis norm="Art. 24b">24b</verweis>, <verweis norm="Art. 24c">24c</verweis> widerlegen, wenn es Hinweise auf falsche Anwendung oder Missbrauch durch den Leistungserbringer gibt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050040060">
+      <bezeichnung>Unterabschnitt 3c</bezeichnung>
+      <titel>Beweismittel für die Bestimmung des Ortes des Dienstleistungsempfängers und Widerlegung von Vermutungen</titel>
+    </gliederung>
+    <norm id="24e">
+      <bezeichnung>Artikel 24e</bezeichnung>
+      <text>Für die Zwecke der Anwendung von Artikel <verweis norm="Art. 56">56</verweis> Absatz 2 der Richtlinie 2006/112/EG und der Erfüllung der Anforderungen gemäß Artikel <verweis norm="Art. 24c">24c</verweis> der vorliegenden Verordnung gilt als Beweismittel insbesondere Folgendes:
+        <litera buchstabe="a)">die Rechnungsanschrift des Dienstleistungsempfängers;</litera>
+        <litera buchstabe="b)">Bankangaben wie der Ort, an dem das für die Zahlung verwendete Bankkonto geführt wird, oder die der Bank vorliegende Rechnungsanschrift des Dienstleistungsempfängers;</litera>
+        <litera buchstabe="c)">die Zulassungsdaten des von dem Dienstleistungsempfänger gemieteten Beförderungsmittels, wenn dieses an dem Ort, an dem es genutzt wird, zugelassen sein muss, oder ähnliche Informationen;</litera>
+        <litera buchstabe="d)">sonstige wirtschaftlich relevante Informationen.</litera>
+      </text>
+    </norm>
+    <norm id="24f">
+      <bezeichnung>Artikel 24f</bezeichnung>
+      <text>Für die Zwecke der Anwendung von Artikel <verweis norm="Art. 54">54</verweis> Absatz 1 Unterabsatz 2 oder Artikel <verweis norm="Art. 58">58</verweis> der Richtlinie 2006/112/EG und der Erfüllung der Anforderungen gemäß Artikel <verweis norm="Art. 24b">24b</verweis> Unterabsatz 1 Buchstabe d oder Artikel <verweis norm="Art. 24d">24d</verweis> Absatz 1 der vorliegenden Verordnung gilt als Beweismittel insbesondere Folgendes:
+        <litera buchstabe="a)">die Rechnungsanschrift des Dienstleistungsempfängers;</litera>
+        <litera buchstabe="b)">die Internet-Protokoll-Adresse (IP-Adresse) des von dem Dienstleistungsempfänger verwendeten Geräts oder jedes Verfahren der Geolokalisierung;</litera>
+        <litera buchstabe="c)">Bankangaben wie der Ort, an dem das für die Zahlung verwendete Bankkonto geführt wird oder die der Bank vorliegende Rechnungsanschrift des Dienstleistungsempfängers;</litera>
+        <litera buchstabe="d)">der Mobilfunk-Ländercode (Mobile Country Code — MCC) der Internationalen Mobilfunk-Teilnehmerkennung (International Mobile Subscriber Identity — IMSI), der auf der von dem Dienstleistungsempfänger verwendeten SIM-Karte (Teilnehmer-Identifikationsmodul — Subscriber Identity Module) gespeichert ist;</litera>
+        <litera buchstabe="e)">der Ort des Festnetzanschlusses des Dienstleistungsempfängers, über den ihm die Dienstleistung erbracht wird;</litera>
+        <litera buchstabe="f)">sonstige wirtschaftlich relevante Informationen.</litera>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050040070">
+      <bezeichnung>Unterabschnitt 4</bezeichnung>
+      <titel>Allgemeine Bestimmungen zur Ermittlung des Status, der Eigenschaft und des Ortes des Dienstleistungsempfängers</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <text>
+        <satz zahl="1">Zur Anwendung der Vorschriften hinsichtlich des Ortes der Dienstleistung sind lediglich die Umstände zu dem Zeitpunkt zu berücksichtigen, zu dem der Steuertatbestand eintritt.</satz>
+        <satz zahl="2">Jede spätere Änderung des Verwendungszwecks der betreffenden Dienstleistung wirkt sich nicht auf die Bestimmung des Orts der Dienstleistung aus, sofern keine missbräuchlichen Praktiken vorliegen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050040080">
+      <bezeichnung>Unterabschnitt 5</bezeichnung>
+      <titel>Dienstleistungen, die unter die Allgemeinen Bestimmungen fallen</titel>
+    </gliederung>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <text>Die Erteilung des Rechts zur Fernsehübertragung von Fußballspielen durch Organisationen an Steuerpflichtige fällt unter Artikel <verweis norm="Art. 44">44</verweis> der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <text>Dienstleistungen, die in der Beantragung oder Vereinnahmung von Erstattungen der Mehrwertsteuer gemäß der Richtlinie 2008/9/EG des Rates vom 12. Februar 2008 zur Regelung der Erstattung der Mehrwertsteuer gemäß der Richtlinie 2006/112/EG an nicht im Mitgliedstaat der Erstattung, sondern in einem anderen Mitgliedstaat ansässige Steuerpflichtige bestehen, fallen unter Artikel <verweis norm="Art. 44">44</verweis> der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <text>Insoweit sie eine einheitliche Dienstleistung darstellen, fallen Dienstleistungen, die im Rahmen einer Bestattung erbracht werden, unter Artikel <verweis norm="Art. 44">44</verweis> und <verweis norm="Art. 45">45</verweis> der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <text>Unbeschadet des Artikels <verweis norm="Art. 41">41</verweis> der vorliegenden Verordnung fallen Dienstleistungen der Textübersetzung unter die Artikel <verweis norm="Art. 44">44</verweis> und <verweis norm="Art. 45">45</verweis> der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050040090">
+      <bezeichnung>Unterabschnitt 6</bezeichnung>
+      <titel>Dienstleistungen von Vermittlern</titel>
+    </gliederung>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <text>Unter den Begriff der Dienstleistung von Vermittlern in Artikel <verweis norm="Art. 46">46</verweis> der Richtlinie 2006/112/EG fallen sowohl Dienstleistungen von Vermittlern, die im Namen und für Rechnung des Empfängers der vermittelten Dienstleistung handeln, als auch Dienstleistungen von Vermittlern, die im Namen und für Rechnung des Erbringers der vermittelten Dienstleistungen handeln.</text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <text>Dienstleistungen von Vermittlern, die im Namen und für Rechnung Dritter handeln, und die in der Vermittlung einer Beherbergungsdienstleistung in der Hotelbranche oder in Branchen mit ähnlicher Funktion bestehen, fallen in den Anwendungsbereich:
+        <litera buchstabe="a)">des Artikels <verweis norm="Art. 44">44</verweis> der Richtlinie 2006/112/EG, wenn sie an einen Steuerpflichtigen, der als solcher handelt, oder an eine nichtsteuerpflichtige juristische Person, die als Steuerpflichtiger gilt, erbracht werden;</litera>
+        <litera buchstabe="b)">des Artikels <verweis norm="Art. 46">46</verweis> der genannten Richtlinie, wenn sie an einen Nichtsteuerpflichtigen erbracht werden.</litera>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050040100">
+      <bezeichnung>Unterabschnitt 6a</bezeichnung>
+      <titel>Dienstleistungen im Zusammenhang mit Grundstücken</titel>
+    </gliederung>
+    <norm id="31a">
+      <bezeichnung>Artikel 31a</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Dienstleistungen im Zusammenhang mit einem Grundstück im Sinne von Artikel <verweis norm="Art. 47">47</verweis> der Richtlinie 2006/112/EG umfassen nur Dienstleistungen, die in einen hinreichend direkten Zusammenhang mit dem Grundstück stehen.</satz>
+          <satz zahl="2">In folgenden Fällen sind Dienstleistungen als in einem hinreichend direkten Zusammenhang mit einem Grundstück stehend anzusehen:
+            <litera buchstabe="a)">wenn sie von einem Grundstück abgeleitet sind und das Grundstück einen wesentlichen Bestandteil der Dienstleistung darstellt und zentral und wesentlich für die erbrachte Dienstleistung ist;</litera>
+            <litera buchstabe="b)">wenn sie für das Grundstück selbst erbracht werden oder auf das Grundstück selbst gerichtet sind, und deren Zweck in rechtlichen oder physischen Veränderungen an dem Grundstück besteht.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Unter Absatz 1 fällt insbesondere Folgendes:
+          <litera buchstabe="a)">Erstellung von Bauplänen für Gebäude oder Gebäudeteile für ein bestimmtes Grundstück ungeachtet der Tatsache, ob dieses Gebäude tatsächlich errichtet wird oder nicht;</litera>
+          <litera buchstabe="b)">Bauaufsichtsmaßnahmen oder grundstücksbezogene Sicherheitsdienste, die vor Ort erbracht werden;</litera>
+          <litera buchstabe="c)">Errichtung eines Gebäudes an Land sowie Bauleistungen und Abrissarbeiten an einem Gebäude oder Gebäudeteil;</litera>
+          <litera buchstabe="d)">Errichtung anderer auf Dauer angelegter Konstruktionen an Land sowie Bauleistungen und Abrissarbeiten an anderen auf Dauer angelegten Konstruktionen wie Leitungen für Gas, Wasser, Abwasser und dergleichen;</litera>
+          <litera buchstabe="e)">Landbearbeitung einschließlich landwirtschaftlicher Dienstleistungen wie Landbestellung, Säen, Bewässerung und Düngung;</litera>
+          <litera buchstabe="f)">Vermessung und Begutachtung von Gefahr und Zustand von Grundstücken;</litera>
+          <litera buchstabe="g)">Bewertung von Grundstücken, auch zu Versicherungszwecken, zur Ermittlung des Grundstückswerts als Sicherheit für ein Darlehen oder für die Bewertung von Gefahren und Schäden in Streitfällen;</litera>
+          <litera buchstabe="h)">Vermietung und Verpachtung von Grundstücken mit der Ausnahme der unter Absatz 3 Buchstabe c genannten Dienstleistungen, einschließlich der Lagerung von Gegenständen, wenn hierfür ein bestimmter Teil des Grundstücks der ausschließlichen Nutzung durch den Dienstleistungsempfänger gewidmet ist;</litera>
+          <litera buchstabe="i)">Zurverfügungstellen von Unterkünften in der Hotelbranche oder in Branchen mit ähnlicher Funktion, wie zum Beispiel in Ferienlagern oder auf einem als Campingplatz hergerichteten Gelände einschließlich Umwandlung von Teilzeitnutzungsrechten (Timesharing) und dergleichen für Aufenthalte an einem bestimmten Ort;</litera>
+          <litera buchstabe="j)">Gewährung und Übertragung sonstiger nicht unter den Buchstaben h und i aufgeführter Nutzungsrechte an Grundstücken und Teilen davon einschließlich der Erlaubnis, einen Teil des Grundstücks zu nutzen, wie zum Beispiel die Gewährung von Fischereirechten und Jagdrechten oder die Zugangsberechtigung zu Warteräumen in Flughäfen, oder die Nutzung von Infrastruktur, für die Maut gefordert wird, wie Brücken oder Tunnel;</litera>
+          <litera buchstabe="k)">Wartungs-, Renovierungs- und Reparaturarbeiten an einem Gebäude oder an Gebäudeteilen einschließlich Reinigung, Verlegen von Fliesen und Parkett sowie Tapezieren;</litera>
+          <litera buchstabe="l)">Wartungs-, Renovierungs- und Reparaturarbeiten an anderen auf Dauer angelegten Strukturen wie Leitungen für Gas, Wasser oder Abwasser und dergleichen;</litera>
+          <litera buchstabe="m)">Installation oder Montage von Maschinen oder Ausstattungsgegenständen, die damit als Grundstück gelten;</litera>
+          <litera buchstabe="n)">Wartung und Reparatur sowie Kontrolle und Überwachung von Maschinen oder Ausstattungsgegenständen, die als Grundstück gelten;</litera>
+          <litera buchstabe="o)">Eigentumsverwaltung, mit Ausnahme von Portfolioverwaltung in Zusammenhang mit Eigentumsanteilen an Grundstücken unter Absatz 3 Buchstabe g, die sich auf den Betrieb von Geschäfts-, Industrie- oder Wohnimmobilien durch oder für den Eigentümer des Grundstücks bezieht;</litera>
+          <litera buchstabe="p)">Vermittlungsleistungen beim Verkauf oder bei der Vermietung oder Verpachtung von Grundstücken sowie bei der Begründung oder Übertragung von bestimmten Rechten an Grundstücken oder dinglichen Rechten an Grundstücken (unabhängig davon, ob diese Rechte einem körperlichen Gegenstand gleichgestellt sind), ausgenommen Vermittlungsleistungen gemäß Absatz 3 Buchstabe d;</litera>
+          <litera buchstabe="q)">juristische Dienstleistungen im Zusammenhang mit Grundstücksübertragungen sowie mit der Begründung oder Übertragung von bestimmten Rechten an Grundstücken oder dinglichen Rechten an Grundstücken (unabhängig davon ob diese Rechte einem körperlichen Gegenstand gleichgestellt sind), wie zum Beispiel die Tätigkeiten von Notaren, oder das Aufsetzen eines Vertrags über den Verkauf oder den Kauf eines Grundstücks, selbst wenn die zugrunde liegende Transaktion, die zur rechtlichen Veränderung an dem Grundstück führt, letztendlich nicht stattfindet.</litera>
+        </absatz>
+        <absatz zahl="(3)">Absatz 1 findet keine Anwendung auf
+          <litera buchstabe="a)">Erstellung von Bauplänen für Gebäude oder Gebäudeteile, die keinem bestimmten Grundstück zugeordnet sind;</litera>
+          <litera buchstabe="b)">Lagerung von Gegenständen auf einem Grundstück, wenn dem Kunden kein bestimmter Teil des Grundstücks zur ausschließlichen Nutzung zur Verfügung steht;</litera>
+          <litera buchstabe="c)">Bereitstellung von Werbung, selbst wenn dies die Nutzung eines Grundstücks einschließt;</litera>
+          <litera buchstabe="d)">Vermittlung der Beherbergung in einem Hotel oder Beherbergung in Branchen mit ähnlicher Funktion, wie zum Beispiel in Ferienlagern oder auf einem als Campingplatz hergerichteten Gelände, wenn der Vermittler im Namen und für die Rechnung eines Dritten handelt;</litera>
+          <litera buchstabe="e)">Bereitstellung eines Standplatzes auf einem Messe- oder Ausstellungsgelände zusammen mit anderen ähnlichen Dienstleistungen, die dem Aussteller die Darbietung seines Angebots ermöglichen, wie die Aufmachung und Gestaltung des Standes, die Beförderung und Lagerung der Ausstellungsstücke, die Bereitstellung von Maschinen, die Verlegung von Kabeln, Versicherungen und Werbung;</litera>
+          <litera buchstabe="f)">Installation oder Montage, Wartung und Reparatur sowie Kontrolle und Überwachung von Maschinen oder Ausstattungsgegenständen, die kein fester Bestandteil des Grundstücks sind oder sein werden;</litera>
+          <litera buchstabe="g)">Portfolioverwaltung im Zusammenhang mit Eigentumsanteilen an Grundstücken;</litera>
+          <litera buchstabe="h)">juristische Dienstleistungen, mit Ausnahme der unter Absatz 2 Buchstabe q genannten Dienstleistungen, einschließlich Beratungsdienstleistungen betreffend die Vertragsbedingungen eines Grundstücksübertragungsvertrags, die Durchsetzung eines solchen Vertrags oder den Nachweis, dass ein solcher Vertrag besteht, sofern diese Dienstleistungen nicht speziell mit der Übertragung von Rechten an Grundstücken zusammenhängen.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="31b">
+      <bezeichnung>Artikel 31b</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Wird einem Dienstleistungsempfänger Ausrüstung zur Durchführung von Arbeiten an einem Grundstück zur Verfügung gestellt, so ist diese Leistung nur dann eine Dienstleistung im Zusammenhang mit einem Grundstück, wenn der Dienstleistungserbringer für die Durchführung der Arbeiten verantwortlich ist.</unterabsatz>
+        <unterabsatz zahl="[2]">
+          <satz zahl="1">Stellt ein Dienstleistungserbringer dem Dienstleistungsempfänger neben der Ausrüstung ausreichendes Bedienpersonal zur Durchführung von Arbeiten zur Verfügung, so ist von der Vermutung auszugehen, dass er für die Durchführung der Arbeiten verantwortlich ist.</satz>
+          <satz zahl="2">Die Vermutung, dass der Dienstleistungserbringer für die Durchführung der Arbeiten verantwortlich ist, kann durch jegliche sachdienliche, auf Fakten oder Gesetz gestützte Mittel widerlegt werden.</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="31c">
+      <bezeichnung>Artikel 31c</bezeichnung>
+      <text>Erbringt ein im eigenen Namen handelnder Steuerpflichtiger neben der Beherbergung in der Hotelbranche oder in Branchen mit ähnlicher Funktion, wie zum Beispiel in Ferienlagern oder auf einem als Campingplatz hergerichteten Gelände, Telekommunikations-, Rundfunk- oder elektronisch erbrachte Dienstleistungen, so gelten diese für die Zwecke der Bestimmung des Ortes dieser Dienstleistung als an diesen Orten erbracht.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050040110">
+      <bezeichnung>Unterabschnitt 7</bezeichnung>
+      <titel>Dienstleistungen auf dem Gebiet der Kultur, der Künste, des Sports, der Wissenschaft, des Unterrichts, der Unterhaltung und ähnliche Veranstaltungen</titel>
+    </gliederung>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Zu den Dienstleistungen betreffend die Eintrittsberechtigung zu Veranstaltungen auf dem Gebiet der Kultur, der Künste, des Sports, der Wissenschaft, des Unterrichts, der Unterhaltung oder ähnlichen Veranstaltungen im Sinne des Artikels <verweis norm="Art. 53">53</verweis> der Richtlinie 2006/112/EG, gehören Dienstleistungen, deren wesentliche Merkmale darin bestehen, gegen eine Eintrittskarte oder eine Vergütung, auch in Form eines Abonnements, einer Zeitkarte oder einer regelmäßigen Gebühr, das Recht auf Eintritt zu einer Veranstaltung zu gewähren.</absatz>
+        <absatz zahl="(2)">Absatz 1 gilt insbesondere für:
+          <litera buchstabe="a)">das Recht auf Eintritt zu Darbietungen, Theateraufführungen, Zirkusvorstellungen, Freizeitparks, Konzerten, Ausstellungen sowie anderen ähnlichen kulturellen Veranstaltungen;</litera>
+          <litera buchstabe="b)">das Recht auf Eintritt zu Sportveranstaltungen wie Spielen oder Wettkämpfen;</litera>
+          <litera buchstabe="c)">das Recht auf Eintritt zu Veranstaltungen auf dem Gebiet des Unterrichts und der Wissenschaft, wie beispielsweise Konferenzen und Seminare.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Nutzung von Räumlichkeiten, wie beispielsweise Turnhallen oder anderen, gegen Zahlung einer Gebühr fällt nicht unter Absatz 1.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Zu den mit der Eintrittsberechtigung zu Veranstaltungen auf dem Gebiet der Kultur, der Künste, des Sports, der Wissenschaft, des Unterrichts, der Unterhaltung oder ähnlichen Veranstaltungen zusammenhängenden Dienstleistungen nach Artikel <verweis norm="Art. 53">53</verweis> der Richtlinie 2006/112/EG gehören die Dienstleistungen, die direkt mit der Eintrittsberechtigung zu diesen Veranstaltungen in Verbindung stehen und an die Person, die einer Veranstaltung beiwohnt, gegen eine Gegenleistung gesondert erbracht werden.</unterabsatz>
+        <unterabsatz zahl="[2]">Zu diesen zusammenhängenden Dienstleistungen gehören insbesondere die Nutzung von Garderoben oder von sanitären Einrichtungen, nicht aber bloße Vermittlungsleistungen im Zusammenhang mit dem Verkauf von Eintrittskarten.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="33a">
+      <bezeichnung>Artikel 33a</bezeichnung>
+      <text>Vertreibt ein Vermittler, der im eigenen Namen, aber für Rechnung des Veranstalters handelt, oder ein anderer Steuerpflichtiger als der Veranstalter, der auf eigene Rechnung handelt, Eintrittskarten für Veranstaltungen auf dem Gebiet der Kultur, der Künste, des Sports, der Wissenschaft, des Unterrichts, der Unterhaltung oder für ähnliche Veranstaltungen, so fällt diese Dienstleistung unter Artikel <verweis norm="Art. 53">53</verweis> und Artikel <verweis norm="Art. 54">54</verweis> Absatz 1 der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050040120">
+      <bezeichnung>Unterabschnitt 8</bezeichnung>
+      <titel>Nebentätigkeiten zur Beförderung, Begutachtung von beweglichen Gegenständen und Arbeiten an solchen Gegenständen</titel>
+    </gliederung>
+    <norm id="34">
+      <bezeichnung>Artikel 34</bezeichnung>
+      <text>Außer in den Fällen, in denen die zusammengebauten Gegenstände Bestandteil eines Grundstücks werden, bestimmt sich der Ort der Dienstleistungen an einen Nichtsteuerpflichtigen, die lediglich in der Montage verschiedener Teile einer Maschine durch einen Steuerpflichtigen bestehen, wobei der Dienstleistungsempfänger ihm alle Teile beigestellt hat, nach Artikel <verweis norm="Art. 54">54</verweis> der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050040130">
+      <bezeichnung>Unterabschnitt 9</bezeichnung>
+      <titel>Restaurant- und Verpflegungsdienstleistungen an Bord eines Beförderungsmittels</titel>
+    </gliederung>
+    <norm id="35">
+      <bezeichnung>Artikel 35</bezeichnung>
+      <text>Zur Bestimmung des innerhalb der Gemeinschaft stattfindenden Teils der Personenbeförderung im Sinne des Artikels <verweis norm="Art. 57">57</verweis> der Richtlinie 2006/112/EG ist die Reisestrecke des Beförderungsmittels, nicht die der beförderten Personen, ausschlaggebend.</text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>Artikel 36</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Werden die Restaurant- und Verpflegungsdienstleistungen während des innerhalb der Gemeinschaft stattfindenden Teils der Personenbeförderung erbracht, so fallen diese Dienstleistungen unter Artikel <verweis norm="Art. 57">57</verweis> der Richtlinie 2006/112/EG.</unterabsatz>
+        <unterabsatz zahl="[2]">Werden die Restaurant- und Verpflegungsdienstleistungen außerhalb dieses Teils der Personenbeförderung, aber im Gebiet eines Mitgliedstaats oder eines Drittlandes oder eines Drittgebiets erbracht, so fallen diese Dienstleistungen unter Artikel <verweis norm="Art. 55">55</verweis> der genannten Richtlinie.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>Artikel 37</bezeichnung>
+      <text>Der Ort der Dienstleistung einer Restaurant- oder Verpflegungsdienstleistung innerhalb der Gemeinschaft, die teilweise während, teilweise außerhalb des innerhalb der Gemeinschaft stattfindenden Teils der Personenbeförderung, aber auf dem Gebiet eines Mitgliedstaats erbracht wird, bestimmt sich für die gesamte Dienstleistung nach den Regeln für die Bestimmung des Ortes der Dienstleistung, die zu Beginn der Erbringung der Restaurant- oder Verpflegungsdienstleistung gelten.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050040140">
+      <bezeichnung>Unterabschnitt 10</bezeichnung>
+      <titel>Vermietung von Beförderungsmitteln</titel>
+    </gliederung>
+    <norm id="38">
+      <bezeichnung>Artikel 38</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Als „Beförderungsmittel“ im Sinne von Artikel <verweis norm="Art. 56">56</verweis> und Artikel <verweis norm="Art. 59">59</verweis> Unterabsatz 1 Buchstabe g der Richtlinie 2006/112/EG gelten motorbetriebene Fahrzeuge oder Fahrzeuge ohne Motor und sonstige Ausrüstungen und Vorrichtungen, die zur Beförderung von Gegenständen oder Personen von einem Ort an einen anderen konzipiert wurden und von Fahrzeugen gezogen oder geschoben werden können und die normalerweise zur Beförderung von Gegenständen oder Personen konzipiert und tatsächlich geeignet sind.</absatz>
+        <absatz zahl="(2)">Als Beförderungsmittel nach Absatz 1 gelten insbesondere folgende Fahrzeuge:
+          <litera buchstabe="a)">Landfahrzeuge wie Personenkraftwagen, Motorräder, Fahrräder, Dreiräder sowie Wohnanhänger;</litera>
+          <litera buchstabe="b)">Anhänger und Sattelanhänger;</litera>
+          <litera buchstabe="c)">Eisenbahnwagen;</litera>
+          <litera buchstabe="d)">Wasserfahrzeuge;</litera>
+          <litera buchstabe="e)">Luftfahrzeuge;</litera>
+          <litera buchstabe="f)">Fahrzeuge, die speziell für den Transport von Kranken oder Verletzten konzipiert sind;</litera>
+          <litera buchstabe="g)">landwirtschaftliche Zugmaschinen und andere landwirtschaftliche Fahrzeuge;</litera>
+          <litera buchstabe="h)">Rollstühle und ähnliche Fahrzeuge für Kranke und Körperbehinderte, mit mechanischen oder elektronischen Vorrichtungen zur Fortbewegung.</litera>
+        </absatz>
+        <absatz zahl="(3)">Als Beförderungsmittel nach Absatz 1 gelten nicht Fahrzeuge, die dauerhaft stillgelegt sind, sowie Container.</absatz>
+      </text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>Artikel 39</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Für die Anwendung des Artikels <verweis norm="Art. 56">56</verweis> der Richtlinie 2006/112/EG wird die Dauer des Besitzes oder der Verwendung eines Beförderungsmittels während eines ununterbrochenen Zeitraums, das Gegenstand einer Vermietung ist, auf der Grundlage der vertraglichen Vereinbarung zwischen den beteiligten Parteien bestimmt.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Vertrag begründet eine Vermutung, die durch jegliche auf Fakten oder Gesetz gestützte Mittel widerlegt werden kann, um die tatsächliche Dauer des Besitzes oder der Verwendung während eines ununterbrochenen Zeitraums festzustellen.</unterabsatz>
+          <unterabsatz zahl="[3]">Wird die vertraglich festgelegte Dauer einer Vermietung über einen kürzeren Zeitraum im Sinne des Artikels <verweis norm="Art. 56">56</verweis> der Richtlinie 2006/112/EG aufgrund höherer Gewalt überschritten, so ist dies für die Feststellung der Dauer des Besitzes oder der Verwendung des Beförderungsmittels während eines ununterbrochenen Zeitraums unerheblich.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Werden für ein und dasselbe Beförderungsmittel mehrere aufeinanderfolgende Mietverträge zwischen denselben Parteien geschlossen, so ist als Dauer des Besitzes oder der Verwendung dieses Beförderungsmittels während eines ununterbrochenen Zeitraums die Gesamtlaufzeit aller Verträge zugrunde zu legen.</unterabsatz>
+          <unterabsatz zahl="[2]">Für die Zwecke von Unterabsatz 1 sind ein Vertrag und die zugehörigen Verlängerungsverträge aufeinanderfolgende Verträge.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Laufzeit des Mietvertrags oder der Mietverträge über einen kürzeren Zeitraum, die einem als langfristig geltenden Mietvertrag vorausgehen, wird jedoch nicht in Frage gestellt, sofern keine missbräuchlichen Praktiken vorliegen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Sofern keine missbräuchlichen Praktiken vorliegen, gelten aufeinanderfolgende Mietverträge, die zwischen denselben Parteien geschlossen werden, jedoch unterschiedliche Beförderungsmittel zum Gegenstand haben, nicht als aufeinanderfolgende Verträge nach Absatz 2.</absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>Artikel 40</bezeichnung>
+      <text>Der Ort, an dem das Beförderungsmittel dem Dienstleistungsempfänger gemäß Artikel <verweis norm="Art. 56">56</verweis> Absatz 1 der Richtlinie 2006/112/EG tatsächlich zur Verfügung gestellt wird, ist der Ort, an dem der Dienstleistungsempfänger oder eine von ihm beauftragte Person es unmittelbar physisch in Besitz nimmt.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050040150">
+      <bezeichnung>Unterabschnitt 11</bezeichnung>
+      <titel>Dienstleistungen an Nichtsteuerpflichtige außerhalb der Gemeinschaft</titel>
+    </gliederung>
+    <norm id="41">
+      <bezeichnung>Artikel 41</bezeichnung>
+      <text>Dienstleistungen der Textübersetzung, die an einen außerhalb der Gemeinschaft ansässigen Nichtsteuerpflichtigen erbracht werden, fallen unter Artikel <verweis norm="Art. 59">59</verweis> Unterabsatz 1 Buchstabe c der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL Va</bezeichnung>
+      <titel>Steuertatbestand und Steueranspruch (titel VI der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="41a">
+      <bezeichnung>Artikel 41a</bezeichnung>
+      <text>Für die Anwendung von Artikel <verweis norm="Art. 66a">66a</verweis> der Richtlinie 2006/112/EG bezeichnet der Zeitpunkt, zu dem die Zahlung angenommen wurde, den Zeitpunkt, zu dem die Zahlung bestätigt wurde oder die Zahlungsgenehmigungsmeldung oder eine Zahlungszusage des Erwerbers beim Lieferer, der die Gegenstände über eine elektronische Schnittstelle verkauft, oder für dessen Rechnung eingeht, und zwar unabhängig davon, wann die tatsächliche Zahlung erfolgt, je nachdem, welcher Zeitpunkt der frühere ist.</text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Besteuerungsgrundlage (titel VII der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="42">
+      <bezeichnung>Artikel 42</bezeichnung>
+      <text>Verlangt ein Lieferer von Gegenständen oder ein Erbringer von Dienstleistungen als Bedingung für die Annahme einer Bezahlung mit Kredit- oder Geldkarte, dass der Dienstleistungsempfänger ihm oder einem anderen Unternehmen hierfür einen Betrag entrichtet und der von diesem Empfänger zu zahlende Gesamtpreis durch die Zahlungsweise nicht beeinflusst wird, so ist dieser Betrag Bestandteil der Besteuerungsgrundlage der Lieferung von Gegenständen oder der Dienstleistung gemäß Artikel <verweis norm="Art. 73">73</verweis> bis <verweis norm="Art. 80">80</verweis> der Richtlinie 2006/112/EG.</text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>KAPITEL VII</bezeichnung>
+      <titel>Steuersätze</titel>
+    </gliederung>
+    <norm id="43">
+      <bezeichnung>Artikel 43</bezeichnung>
+      <text>„Beherbergung in Ferienunterkünften“ gemäß Anhang III Nummer 12 der Richtlinie 2006/112/EG umfasst auch die Vermietung von Zelten, Wohnanhängern oder Wohnmobilen, die auf Campingplätzen aufgestellt sind und als Unterkünfte dienen.</text>
+    </norm>
+    <gliederung gliederungskennzahl="090">
+      <bezeichnung>KAPITEL VIII</bezeichnung>
+      <titel>Steuerbefreiungen</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="090010">
+      <bezeichnung>ABSCHNITT 1</bezeichnung>
+      <titel>Steuerbefreiungen für bestimmte, dem Gemeinwohl dienende Tätigkeiten (Artikel 132, 133 und 134 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="44">
+      <bezeichnung>Artikel 44</bezeichnung>
+      <text>
+        <satz zahl="1">Die Dienstleistungen der Ausbildung, Fortbildung oder beruflichen Umschulung, die unter den Voraussetzungen des Artikels <verweis norm="Art. 132">132</verweis> Absatz 1 Buchstabe i der Richtlinie 2006/112/EG erbracht werden, umfassen Schulungsmaßnahmen mit direktem Bezug zu einem Gewerbe oder einem Beruf sowie jegliche Schulungsmaßnahme, die dem Erwerb oder der Erhaltung beruflicher Kenntnisse dient.</satz>
+        <satz zahl="2">Die Dauer der Ausbildung, Fortbildung oder beruflichen Umschulung ist hierfür unerheblich.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090020">
+      <bezeichnung>ABSCHNITT 2</bezeichnung>
+      <titel>Steuerbefreiungen für andere Tätigkeiten (Artikel 135, 136 und 137 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="45">
+      <bezeichnung>Artikel 45</bezeichnung>
+      <text>Die Steuerbefreiung in Artikel <verweis norm="Art. 135">135</verweis> Absatz 1 Buchstabe e der Richtlinie 2006/112/EG findet keine Anwendung auf Platinum Nobles.</text>
+    </norm>
+    <gliederung gliederungskennzahl="090030">
+      <bezeichnung>ABSCHNITT 2a</bezeichnung>
+      <titel>Steuerbefreiungen bei innergemeinschaftlichen Umsätzen (Artikel 138 bis 142 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="45a">
+      <bezeichnung>Artikel 45a</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke der Anwendung der Befreiungen gemäß Artikel <verweis norm="Art. 138">138</verweis> der Richtlinie 2006/112/EG wird vermutet, dass Gegenstände von einem Mitgliedstaat an einen Bestimmungsort außerhalb seines Gebiets, jedoch innerhalb der Gemeinschaft versandt oder befördert wurden, wenn einer der folgenden Fälle eintritt:
+          <litera buchstabe="a)">Der Verkäufer gibt an, dass die Gegenstände von ihm oder auf seine Rechnung von einem Dritten versandt oder befördert wurden, und entweder ist der Verkäufer im Besitz von mindestens zwei einander nicht widersprechenden Nachweisen nach Absatz 3 Buchstabe a, die von zwei verschiedenen Parteien ausgestellt wurden, die voneinander, vom Verkäufer und vom Erwerber unabhängig sind, oder der Verkäufer ist im Besitz eines Schriftstücks nach Absatz 3 Buchstabe a und einem nicht widersprechenden Nachweis nach Absatz 3 Buchstabe b, mit dem der Versand oder die Beförderung bestätigt wird, welche von zwei verschiedenen Parteien ausgestellt wurden, die voneinander, vom Verkäufer und vom Erwerber unabhängig sind.</litera>
+          <litera buchstabe="b)">Der Verkäufer ist im Besitz folgender Unterlagen:
+            <litera buchstabe="i)">einer schriftlichen Erklärung des Erwerbers, aus der hervorgeht, dass die Gegenstände vom Erwerber oder auf Rechnung des Erwerbers von einem Dritten versandt oder befördert wurden, und in der der Bestimmungsmitgliedstaat der Gegenstände angegeben ist; in dieser schriftlichen Erklärung muss Folgendes angegeben sein: das Ausstellungsdatum; Name und Anschrift des Erwerbers; Menge und Art der Gegenstände; Ankunftsdatum und -ort der Gegenstände; bei Lieferung von Fahrzeugen die Identifikationsnummer des Fahrzeugs; die Identifikation der Person, die die Gegenstände auf Rechnung des Erwerbers entgegennimmt; und</litera>
+            <litera buchstabe="ii)">mindestens zwei einander nicht widersprechender Nachweise nach Absatz 3 Buchstabe a, die von zwei voneinander unabhängigen Parteien — vom Verkäufer und vom Erwerber — ausgestellt wurden, oder eines Schriftstücks nach Absatz 3 Buchstabe a zusammen mit einem nicht widersprechenden Nachweis nach Absatz 3 Buchstabe b, mit dem der Versand oder die Beförderung bestätigt wird, welche von zwei verschiedenen Parteien ausgestellt wurden, die voneinander, vom Verkäufer und vom Erwerber unabhängig sind.</litera>
+          </litera>
+Der Erwerber legt dem Verkäufer die schriftliche Erklärung gemäß Buchstabe b Ziffer i spätestens am zehnten Tag des auf die Lieferung folgenden Monats vor.
+        </absatz>
+        <absatz zahl="(2)">Eine Steuerbehörde kann Vermutungen gemäß Absatz 1 widerlegen.</absatz>
+        <absatz zahl="(3)">Für die Zwecke von Absatz 1 wird Folgendes als Nachweis des Versands oder der Beförderung akzeptiert:
+          <litera buchstabe="a)">Unterlagen zum Versand oder zur Beförderung der Gegenstände wie beispielsweise ein unterzeichneter CMR-Frachtbrief, ein Konnossement, eine Luftfracht-Rechnung oder eine Rechnung des Beförderers der Gegenstände;</litera>
+          <litera buchstabe="b)">die folgenden Dokumente:
+            <litera buchstabe="i)">eine Versicherungspolice für den Versand oder die Beförderung der Gegenstände oder Bankunterlagen, die die Bezahlung des Versands oder der Beförderung der Gegenstände belegen;</litera>
+            <litera buchstabe="ii)">von einer öffentlichen Stelle wie z. B. einem Notar ausgestellte offizielle Unterlagen, die die Ankunft der Gegenstände im Bestimmungsmitgliedstaat bestätigen;</litera>
+            <litera buchstabe="iii)">eine Quittung, ausgestellt von einem Lagerinhaber im Bestimmungsmitgliedstaat, durch die die Lagerung der Gegenstände in diesem Mitgliedstaat bestätigt wird.</litera>
+          </litera>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090040">
+      <bezeichnung>ABSCHNITT 3</bezeichnung>
+      <titel>Steuerbefreiungen bei der Einfuhr (Artikel 143, 144 und 145 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="46">
+      <bezeichnung>Artikel 46</bezeichnung>
+      <text>Die Steuerbefreiung in Artikel <verweis norm="Art. 144">144</verweis> der Richtlinie 2006/112/EG gilt auch für Beförderungsleistungen, die mit einer Einfuhr beweglicher körperlicher Gegenstände anlässlich eines Wohnortwechsels verbunden sind.</text>
+    </norm>
+    <gliederung gliederungskennzahl="090050">
+      <bezeichnung>ABSCHNITT 4</bezeichnung>
+      <titel>Steuerbefreiungen bei der Ausfuhr (Artikel 146 und 147 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="47">
+      <bezeichnung>Artikel 47</bezeichnung>
+      <text>„Privaten Zwecken dienende Beförderungsmittel“ im Sinne des Artikels <verweis norm="Art. 146">146</verweis> Absatz 1 Buchstabe b der Richtlinie 2006/112/EG umfassen auch Beförderungsmittel, die von Personen, die keine natürlichen Personen sind, wie etwa Einrichtungen des öffentlichen Rechts im Sinne von Artikel <verweis norm="Art. 13">13</verweis> der genannten Richtlinie oder Vereine, für nichtgeschäftliche Zwecke verwendet werden.</text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>Artikel 48</bezeichnung>
+      <text>
+        <satz zahl="1">Für die Feststellung, ob der von einem Mitgliedstaat gemäß Artikel <verweis norm="Art. 147">147</verweis> Absatz 1 Unterabsatz 1 Buchstabe c der Richtlinie 2006/112/EG festgelegte Schwellenwert überschritten wurde, was eine Bedingung für die Steuerbefreiung von Lieferungen zur Mitführung im persönlichen Gepäck von Reisenden ist, wird der Rechnungsbetrag zugrunde gelegt.</satz>
+        <satz zahl="2">Der Gesamtwert mehrerer Gegenstände darf nur dann zugrunde gelegt werden, wenn alle diese Gegenstände in ein und derselben Rechnung aufgeführt sind und diese Rechnung von ein und demselben Steuerpflichtigen, der diese Gegenstände liefert, an ein und denselben Abnehmer ausgestellt wurde.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090060">
+      <bezeichnung>ABSCHNITT 5</bezeichnung>
+      <titel>Steuerbefreiungen bei bestimmten, Ausfuhren gleichgestellten Umsätzen (Artikel 151 und 152 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="49">
+      <bezeichnung>Artikel 49</bezeichnung>
+      <text>Die in Artikel <verweis norm="Art. 151">151</verweis> der Richtlinie 2006/112/EG vorgesehene Steuerbefreiung ist auch auf elektronische Dienstleistungen anwendbar, wenn diese von einem Steuerpflichtigen erbracht werden, auf den die in den Artikeln <verweis norm="Art. 357">357</verweis> bis <verweis norm="Art. 369">369</verweis> jener Richtlinie vorgesehene Sonderregelung für elektronisch erbrachte Dienstleistungen anwendbar ist.</text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>Artikel 50</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Um als internationale Einrichtung für die Anwendung des Artikels <verweis norm="Art. 143">143</verweis> Absatz 1 Buchstabe g und des Artikels <verweis norm="Art. 151">151</verweis> Absatz 1 Unterabsatz 1 Buchstabe b der Richtlinie 2006/112/EG anerkannt werden zu können, muss eine Einrichtung, die als Konsortium für eine europäische Forschungsinfrastruktur (ERIC) im Sinne der Verordnung (EG) Nr. 723/2009 des Rates vom 25. Juni 2009 über den gemeinschaftlichen Rechtsrahmen für ein Konsortium für eine europäische Forschungsinfrastruktur (ERIC) gegründet werden soll, alle nachfolgenden Voraussetzungen erfüllen:
+          <litera buchstabe="a)">sie besitzt eine eigene Rechtspersönlichkeit und ist voll rechtsfähig;</litera>
+          <litera buchstabe="b)">sie wurde auf der Grundlage des Rechts der Europäischen Union errichtet und unterliegt diesem;</litera>
+          <litera buchstabe="c)">sie hat Mitgliedstaaten als Mitglieder und darf Drittländer und zwischenstaatliche Organisationen als Mitglieder einschließen, jedoch keine privaten Einrichtungen;</litera>
+          <litera buchstabe="d)">sie hat besondere und legitime Ziele, die gemeinsam verfolgt werden und im Wesentlichen nicht wirtschaftlicher Natur sind.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die in Artikel <verweis norm="Art. 143">143</verweis> Absatz 1 Buchstabe g und Artikel <verweis norm="Art. 151">151</verweis> Absatz 1 Unterabsatz 1 Buchstabe b der Richtlinie 2006/112/EG vorgesehene Steuerbefreiung ist auf eine ERIC im Sinne des Absatzes 1 anwendbar, wenn diese vom Aufnahmemitgliedstaat als internationale Einrichtung anerkannt wird.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Grenzen und Voraussetzungen dieser Steuerbefreiung werden in einem Abkommen zwischen den Mitgliedern der ERIC gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 Buchstabe d der Verordnung (EG) Nr. 723/2009 festgelegt.</satz>
+            <satz zahl="2">Bei Gegenständen, die nicht aus dem Mitgliedstaat versandt oder befördert werden, in dem ihre Lieferung bewirkt wird, und bei Dienstleistungen kann die Steuerbefreiung entsprechend Artikel <verweis norm="Art. 151">151</verweis> Absatz 2 der Richtlinie 2006/112/EG im Wege der Mehrwertsteuererstattung erfolgen.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>Artikel 51</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Ist der Empfänger eines Gegenstands oder einer Dienstleistung innerhalb der Gemeinschaft, aber nicht in dem Mitgliedstaat der Lieferung oder Dienstleistung ansässig, so dient die Bescheinigung über die Befreiung von der Mehrwertsteuer und/oder der Verbrauchsteuer nach dem Muster in Anhang II dieser Verordnung entsprechend den Erläuterungen im Anhang zu dieser Bescheinigung als Bestätigung dafür, dass der Umsatz nach Artikel <verweis norm="Art. 151">151</verweis> der Richtlinie 2006/112/EG von der Steuer befreit werden kann.</unterabsatz>
+          <unterabsatz zahl="[2]">Bei Verwendung der Bescheinigung kann der Mitgliedstaat, in dem der Empfänger eines Gegenstands oder einer Dienstleistung ansässig ist, entscheiden, ob er eine gemeinsame Bescheinigung für Mehrwertsteuer und Verbrauchsteuer oder zwei getrennte Bescheinigungen verwendet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die in Absatz 1 genannte Bescheinigung wird von den zuständigen Behörden des Aufnahmemitgliedstaats mit einem Dienststempelabdruck versehen.</satz>
+            <satz zahl="2">Sind die Gegenstände oder Dienstleistungen jedoch für amtliche Zwecke bestimmt, so können die Mitgliedstaaten bei Vorliegen von ihnen festzulegender Voraussetzungen auf die Anbringung des Dienststempelabdrucks verzichten.</satz>
+            <satz zahl="3">Diese Freistellung kann im Falle von Missbrauch widerrufen werden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Mitgliedstaaten teilen der Kommission mit, welche Kontaktstelle zur Angabe der für das Abstempeln der Bescheinigung zuständigen Dienststellen benannt wurde und in welchem Umfang sie auf das Abstempeln der Bescheinigung verzichten.</satz>
+            <satz zahl="2">Die Kommission gibt diese Information an die anderen Mitgliedstaaten weiter.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wendet der Mitgliedstaat der Lieferung oder Dienstleistung die direkte Befreiung an, so erhält der Lieferer oder Dienstleistungserbringer die in Absatz 1 genannte Bescheinigung vom Empfänger der Lieferung oder Dienstleistung und nimmt sie in seine Buchführung auf.</satz>
+          <satz zahl="2">Wird die Befreiung nach Artikel <verweis norm="Art. 151">151</verweis> Absatz 2 der Richtlinie 2006/112/EG im Wege der Mehrwertsteuererstattung gewährt, so ist die Bescheinigung dem in dem betreffenden Mitgliedstaat gestellten Erstattungsantrag beizufügen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="100">
+      <bezeichnung>KAPITEL IX</bezeichnung>
+      <titel>Vorsteuerabzug (titel X der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="52">
+      <bezeichnung>Artikel 52</bezeichnung>
+      <text>Verfügt der Einfuhrmitgliedstaat über ein elektronisches System zur Erfüllung der Zollformalitäten, so fallen unter den Begriff „die Einfuhr bescheinigendes Dokument“ in Artikel <verweis norm="Art. 178">178</verweis> Buchstabe e der Richtlinie 2006/112/EG auch die elektronischen Fassungen derartiger Dokumente, sofern sie eine Überprüfung des Vorsteuerabzugs erlauben.</text>
+    </norm>
+    <gliederung gliederungskennzahl="110">
+      <bezeichnung>KAPITEL X</bezeichnung>
+      <titel>Pflichten der Steuerpflichtigen und Bestimmter Nichtsteuerpflichtiger Personen (titel XI der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="110010">
+      <bezeichnung>ABSCHNITT 1</bezeichnung>
+      <titel>Steuerschuldner gegenüber dem Fiskus (Artikel 192a bis 205 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="53">
+      <bezeichnung>Artikel 53</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Für die Durchführung des Artikels <verweis norm="Art. 192a">192a</verweis> der Richtlinie 2006/112/EG wird eine feste Niederlassung eines Steuerpflichtigen nur dann berücksichtigt, wenn diese feste Niederlassung einen hinreichenden Grad an Beständigkeit sowie eine Struktur aufweist, die es ihr von der personellen und technischen Ausstattung her erlaubt, die Lieferung von Gegenständen oder die Erbringung von Dienstleistungen, an der sie beteiligt ist, auszuführen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Verfügt ein Steuerpflichtiger über eine feste Niederlassung in dem Gebiet des Mitgliedstaats, in dem die Mehrwertsteuer geschuldet wird, gilt diese feste Niederlassung als nicht an der Lieferung von Gegenständen oder der Erbringung von Dienstleistungen im Sinne des Artikels <verweis norm="Art. 192a">192a</verweis> Buchstabe b der Richtlinie 2006/112/EG beteiligt, es sei denn, der Steuerpflichtige nutzt die technische und personelle Ausstattung dieser Niederlassung für Umsätze, die mit der Ausführung der steuerbaren Lieferung dieser Gegenstände oder der steuerbaren Erbringung dieser Dienstleistungen vor oder während der Ausführung in diesem Mitgliedstaat notwendig verbunden sind.</unterabsatz>
+          <unterabsatz zahl="[2]">Wird die Ausstattung der festen Niederlassung nur für unterstützende verwaltungstechnische Aufgaben wie z. B. Buchhaltung, Rechnungsstellung und Einziehung von Forderungen genutzt, so gilt dies nicht als Nutzung bei der Ausführung der Lieferung oder der Dienstleistung.</unterabsatz>
+          <unterabsatz zahl="[3]">Wird eine Rechnung jedoch unter der durch den Mitgliedstaat der festen Niederlassung vergebenen Mehrwertsteuer-Identifikationsnummer ausgestellt, so gilt diese feste Niederlassung bis zum Beweis des Gegenteils als an der Lieferung oder Dienstleistung beteiligt.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>Artikel 54</bezeichnung>
+      <text>Hat ein Steuerpflichtiger den Sitz seiner wirtschaftlichen Tätigkeit in dem Mitgliedstaat, in dem die Mehrwertsteuer geschuldet wird, so findet Artikel <verweis norm="Art. 192a">192a</verweis> der Richtlinie 2006/112/EG keine Anwendung, unabhängig davon, ob dieser Sitz der wirtschaftlichen Tätigkeit an der von ihm getätigten Lieferung oder Dienstleistung innerhalb dieses Mitgliedstaats beteiligt ist.</text>
+    </norm>
+    <gliederung gliederungskennzahl="110020">
+      <bezeichnung>ABSCHNITT 1a</bezeichnung>
+      <titel>Allgemeine Pflichten (Artikel 242 bis 243 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="54a">
+      <bezeichnung>Artikel 54a</bezeichnung>
+      <text>
+        <absatz zahl="(1)">In dem Register gemäß Artikel <verweis norm="Art. 243">243</verweis> Absatz 3 der Richtlinie 2006/112/EG, das jeder Steuerpflichtige führen muss, der Gegenstände im Rahmen einer Konsignationslagerregelung verbringt, sind die folgenden Informationen zu verzeichnen:
+          <litera buchstabe="a)">der Mitgliedstaat, aus dem die Gegenstände versandt oder befördert wurden, und das Datum des Versands oder der Beförderung der Gegenstände;</litera>
+          <litera buchstabe="b)">die von dem Mitgliedstaat, in den die Gegenstände versandt oder befördert werden, ausgestellte Mehrwertsteuer-Identifikationsnummer des Steuerpflichtigen, für den die Gegenstände bestimmt sind;</litera>
+          <litera buchstabe="c)">der Mitgliedstaat, in den die Gegenstände versandt oder befördert werden, die Mehrwertsteuer-Identifikationsnummer des Lagerinhabers, die Anschrift des Lagers, in dem die Gegenstände nach der Ankunft gelagert werden, und das Ankunftsdatum der Gegenstände im Lager;</litera>
+          <litera buchstabe="d)">Wert, Beschreibung und Menge der im Lager angekommenen Gegenstände;</litera>
+          <litera buchstabe="e)">die Mehrwertsteuer-Identifikationsnummer des Steuerpflichtigen, der die in Buchstabe b dieses Absatzes genannte Person unter den Voraussetzungen des Artikels <verweis norm="Art. 17a">17a</verweis> Absatz 6 der Richtlinie 2006/112/EG ersetzt;</litera>
+          <litera buchstabe="f)">Steuerbemessungsgrundlage, Beschreibung und Menge der gelieferten Gegenstände, das Datum, an dem die Lieferung von Gegenständen gemäß Artikel <verweis norm="Art. 17a">17a</verweis> Absatz 3 Buchstabe a der Richtlinie 2006/112/EG erfolgt, und die Mehrwertsteuer-Identifikationsnummer des Erwerbers;</litera>
+          <litera buchstabe="g)">Steuerbemessungsgrundlage, Beschreibung und Menge der Gegenstände sowie das Datum, an dem eine der Voraussetzungen und der entsprechende Grund gemäß Artikel <verweis norm="Art. 17a">17a</verweis> Absatz 7 der Richtlinie 2006/112/EG gegeben sind;</litera>
+          <litera buchstabe="h)">Wert, Beschreibung und Menge der zurückgesandten Gegenstände und Rücksendedatum der Gegenstände gemäß Artikel <verweis norm="Art. 17a">17a</verweis> Absatz 5 der Richtlinie 2006/112/EG.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In dem Register gemäß Artikel <verweis norm="Art. 243">243</verweis> Absatz 3 der Richtlinie 2006/112/EG, das jeder Steuerpflichtige führen muss, an den Gegenstände im Rahmen einer Konsignationslagerregelung geliefert werden, sind die folgenden Informationen zu verzeichnen:
+            <litera buchstabe="a)">die Mehrwertsteuer-Identifikationsnummer des Steuerpflichtigen, der die Gegenstände im Rahmen einer Konsignationslagerregelung verbringt;</litera>
+            <litera buchstabe="b)">Beschreibung und Menge der für ihn bestimmten Gegenstände;</litera>
+            <litera buchstabe="c)">das Datum, an dem die für ihn bestimmten Gegenstände im Lager ankommen;</litera>
+            <litera buchstabe="d)">Steuerbemessungsgrundlage, Beschreibung und Menge der an ihn gelieferten Gegenstände und das Datum, an dem der innergemeinschaftliche Erwerb von Gegenständen gemäß Artikel <verweis norm="Art. 17a">17a</verweis> Absatz 3 Buchstabe b der Richtlinie 2006/112/EG erfolgt;</litera>
+            <litera buchstabe="e)">Beschreibung und Menge der Gegenstände und das Datum, an dem die Gegenstände auf Anordnung der in Buchstabe a genannten steuerpflichtigen Person aus dem Lager entnommen wurden;</litera>
+            <litera buchstabe="f)">Beschreibung und Menge der zerstörten oder fehlenden Gegenstände und das Datum der Zerstörung, des Verlusts oder des Diebstahls der zuvor im Lager angekommenen Gegenstände oder das Datum, an dem die Zerstörung oder das Fehlen der Gegenstände festgestellt wurde.</litera>
+          </satz>
+          <satz zahl="2">Wenn die Gegenstände im Rahmen einer Konsignationslagerregelung an einen Lagerinhaber versandt oder befördert werden, der mit dem Steuerpflichtigen, für den die Lieferung der Gegenstände bestimmt ist, nicht identisch ist, müssen die Informationen gemäß Unterabsatz 1 Buchstaben c, e und f im Register dieses Steuerpflichtigen nicht verzeichnet sein.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="110030">
+      <bezeichnung>ABSCHNITT 1B</bezeichnung>
+      <titel>Aufzeichnungen (Artikel 241 bis 249 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="54b">
+      <bezeichnung>Artikel 54b</bezeichnung>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für die Anwendung von Artikel <verweis norm="Art. 242a">242a</verweis> der Richtlinie 2006/112/EG bezeichnet der Begriff ’unterstützen‘ die Nutzung einer elektronischen Schnittstelle, um es einem Erwerber und einem Lieferer, der über eine elektronische Schnittstelle Dienstleistungen oder Gegenstände zum Verkauf anbietet, zu ermöglichen, in Kontakt zu treten, woraus eine Erbringung von Dienstleistungen oder eine Lieferung von Gegenständen über die elektronische Schnittstelle resultiert.</satz>
+          <satz zahl="2">Die Lieferung von Gegenständen oder die Erbringung von Dienstleistungen fallen jedoch dann nicht unter den Begriff ’unterstützen‘, wenn alle folgenden Voraussetzungen erfüllt sind:
+            <litera buchstabe="a)">Der Steuerpflichtige legt weder unmittelbar noch mittelbar irgendeine der Bedingungen für die Lieferung der Gegenstände bzw. die Erbringung der Dienstleistungen fest;</litera>
+            <litera buchstabe="b)">der Steuerpflichtige ist weder unmittelbar noch mittelbar an der Autorisierung der Abrechnung mit dem Erwerber bezüglich der getätigten Zahlung beteiligt;</litera>
+            <litera buchstabe="c)">der Steuerpflichtige ist weder unmittelbar noch mittelbar an der Bestellung oder Lieferung der Gegenstände oder der Bestellung oder Erbringung der Dienstleistungen beteiligt.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Für die Anwendung von Artikel <verweis norm="Art. 242a">242a</verweis> der Richtlinie 2006/112/EG fallen Situationen, in denen der Steuerpflichtige lediglich eine der folgenden Leistungen erbringt, nicht unter den Begriff ’unterstützen‘:
+          <litera buchstabe="a)">die Verarbeitung von Zahlungen im Zusammenhang mit der Lieferung von Gegenständen und der Erbringung von Dienstleistungen;</litera>
+          <litera buchstabe="b)">die Auflistung der Gegenstände oder Dienstleistungen oder die Werbung für diese;</litera>
+          <litera buchstabe="c)">die Weiterleitung oder Vermittlung von Erwerbern an andere elektronische Schnittstellen, über die Gegenstände oder Dienstleistungen angeboten werden, ohne dass eine weitere Einbindung in der Lieferung bzw. Dienstleistungserbringung besteht.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="54c">
+      <bezeichnung>Artikel 54c</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Ein Steuerpflichtiger gemäß Artikel <verweis norm="Art. 242a">242a</verweis> der Richtlinie 2006/112/EG muss die folgenden Aufzeichnungen über Leistungen führen, bezüglich derer er gemäß Artikel <verweis norm="Art. 14a">14a</verweis> der Richtlinie 2006/112/EG behandelt wird, als ob er die Gegenstände selbst erhalten und geliefert hätte, oder wenn er an der Erbringung elektronisch erbrachter Dienstleistungen beteiligt ist, bezüglich derer er gemäß Artikel <verweis norm="Art. 9a">9a</verweis> dieser Verordnung als im eigenen Namen handelnd angesehen wird:
+          <litera buchstabe="a)">Die Aufzeichnungen gemäß Artikel <verweis norm="Art. 63c">63c</verweis> dieser Verordnung, wenn sich der Steuerpflichtige entschieden hat, eine der Sonderregelungen nach Titel XII Kapitel 6 der Richtlinie 2006/112/EG in Anspruch zu nehmen;</litera>
+          <litera buchstabe="b)">die Aufzeichnungen gemäß Artikel <verweis norm="Art. 242">242</verweis> der Richtlinie 2006/112/EG, wenn sich der Steuerpflichtige nicht dafür entschieden hat, eine der Sonderregelungen nach Titel XII Kapitel 6 der Richtlinie 2006/112/EG in Anspruch zu nehmen.</litera>
+        </satz>
+        <satz zahl="2">(2) Ein Steuerpflichtiger gemäß Artikel <verweis norm="Art. 242a">242a</verweis> der Richtlinie 2006/112/EG muss die folgenden Angaben über Leistungen, die nicht unter Absatz 1 fallen, aufbewahren:
+          <litera buchstabe="a)">Name, Postanschrift und elektronische Adresse oder Website des Lieferers oder Dienstleistungserbringers, dessen Lieferungen oder Dienstleistungen durch die Nutzung der elektronischen Schnittstelle unterstützt werden, und — falls erhältlich —
+            <litera buchstabe="i)">die Mehrwertsteuer-Identifikationsnummer oder nationale Steuernummer des Lieferers oder Dienstleistungserbringers;</litera>
+            <litera buchstabe="ii)">die Bankverbindung oder Nummer des virtuellen Kontos des Lieferers oder Dienstleistungserbringers;</litera>
+          </litera>
+          <litera buchstabe="b)">eine Beschreibung der Gegenstände, ihres Wertes und des Ortes, an dem die Versendung oder die Beförderung der Gegenstände endet, zusammen mit dem Zeitpunkt der Lieferung, und falls erhältlich die Bestellnummer oder die eindeutige Transaktionsnummer;</litera>
+          <litera buchstabe="c)">eine Beschreibung der Dienstleistungen, ihres Wertes und Angaben, mittels derer Ort und Zeit der Erbringung der Dienstleistungen bestimmt werden können, und falls erhältlich die Bestellnummer oder die eindeutige Transaktionsnummer.</litera>
+        </satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="110040">
+      <bezeichnung>ABSCHNITT 2</bezeichnung>
+      <titel>Ergänzende Bestimmungen (Artikel 272 und 273 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="55">
+      <bezeichnung>Artikel 55</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Für Umsätze nach Artikel <verweis norm="Art. 262">262</verweis> der Richtlinie 2006/112/EG müssen Steuerpflichtige, denen nach Artikel <verweis norm="Art. 214">214</verweis> jener Richtlinie eine individuelle Mehrwertsteuer-Identifikationsnummer zuzuteilen ist, und nichtsteuerpflichtige juristische Personen, die für Mehrwertsteuerzwecke erfasst sind, wenn sie als solche handeln, ihren Lieferern oder Dienstleistungserbringern ihre Mehrwertsteuer-Identifikationsnummer mitteilen, sowie diese ihnen bekannt ist.</unterabsatz>
+        <unterabsatz zahl="[2]">Steuerpflichtige im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe b der Richtlinie 2006/112/EG, deren innergemeinschaftliche Erwerbe von Gegenständen nach Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 der vorliegenden Verordnung nicht der Mehrwertsteuer unterliegen, müssen ihren Lieferern ihre individuelle Mehrwertsteuer-Identifikationsnummer nicht mitteilen, wenn sie gemäß Artikel <verweis norm="Art. 214">214</verweis> Absatz 1 Buchstabe d oder e jener Richtlinie für Mehrwertsteuerzwecke erfasst sind.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120">
+      <bezeichnung>KAPITEL XI</bezeichnung>
+      <titel>Sonderregelungen</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="120010">
+      <bezeichnung>ABSCHNITT 1</bezeichnung>
+      <titel>Sonderregelung für Anlagegold (Artikel 344 bis 356 der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="56">
+      <bezeichnung>Artikel 56</bezeichnung>
+      <text>Der Begriff „mit einem von den Goldmärkten akzeptierten Gewicht“ in Artikel <verweis norm="Art. 344">344</verweis> Absatz 1 Nummer 1 der Richtlinie 2006/112/EG umfasst mindestens die in Anhang III dieser Verordnung aufgeführten Einheiten und Gewichte.</text>
+    </norm>
+    <norm id="57">
+      <bezeichnung>Artikel 57</bezeichnung>
+      <text>
+        <satz zahl="1">Für die Zwecke der Erstellung des in Artikel <verweis norm="Art. 345">345</verweis> der Richtlinie 2006/112/EG genannten Verzeichnisses von Goldmünzen beziehen sich die in Artikel <verweis norm="Art. 344">344</verweis> Absatz 1 Nummer 2 jener Richtlinie genannten Begriffe „Preis“ und „Offenmarktwert“ auf den Preis bzw. den Offenmarktwert am 1. April eines jeden Jahres.</satz>
+        <satz zahl="2">Fällt der 1. April nicht auf einen Tag, an dem derartige Preise bzw. Offenmarktwerte festgesetzt werden, so sind diejenigen des nächsten Tages, an dem eine Festsetzung erfolgt, zugrunde zu legen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120020">
+      <bezeichnung>ABSCHNITT 2</bezeichnung>
+      <titel>Sonderregelungen für Steuerpflichtige, die Dienstleistungen an Nichtsteuerpflichtige erbringen oder Fernverkäufe von Gegenständen oder bestimmte Lieferungen von Gegenständen innerhalb der Union tätigen (Artikel 358 bis 369x der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="120020010">
+      <bezeichnung>Unterabschnitt 1</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+    </gliederung>
+    <norm id="57a">
+      <bezeichnung>Artikel 57a</bezeichnung>
+      <text>Für die Zwecke dieses Abschnitts bezeichnet der Begriff
+        <nummer zahl="1.">’Nicht-EU-Regelung‘ die Sonderregelung für von nicht in der Gemeinschaft ansässigen Steuerpflichtigen erbrachte Dienstleistungen gemäß Titel XII Kapitel 6 Abschnitt 2 der Richtlinie 2006/112/EG;</nummer>
+        <nummer zahl="2.">’EU-Regelung‘ die Sonderregelung für innergemeinschaftliche Fernverkäufe von Gegenständen, für Lieferungen von Gegenständen innerhalb eines Mitgliedstaats, die über eine elektronische Schnittstelle zur Unterstützung dieser Lieferungen erfolgen, und für von in der Gemeinschaft, nicht aber im Mitgliedstaat des Verbrauchs ansässigen Steuerpflichtigen erbrachte Dienstleistungen gemäß Titel XII Kapitel 6 Abschnitt 3 der Richtlinie 2006/112/EG;</nummer>
+        <nummer zahl="3.">’Einfuhrregelung‘ die Sonderregelung für Fernverkäufe von aus Drittgebieten oder Drittländern eingeführten Gegenständen gemäß Titel XII Kapitel 6 Abschnitt 4 der Richtlinie 2006/112/EG;</nummer>
+        <nummer zahl="4.">’Sonderregelung‘ je nach Zusammenhang die ’Nicht-EU-Regelung‘, die ’EU-Regelung‘ oder die ’Einfuhrregelung‘;</nummer>
+        <nummer zahl="5.">’Steuerpflichtiger‘ einen Steuerpflichtigen im Sinne des Artikels <verweis norm="Art. 359">359</verweis> der Richtlinie 2006/112/EG, der die Nicht-EU-Regelung in Anspruch nehmen darf, einen Steuerpflichtigen im Sinne des Artikels <verweis norm="Art. 369b">369b</verweis> der genannten Richtlinie, der die EU-Regelung in Anspruch nehmen darf, oder einen Steuerpflichtigen im Sinne des Artikels <verweis norm="Art. 369m">369m</verweis> der genannten Richtlinie, der die Einfuhrregelung in Anspruch nehmen darf;</nummer>
+        <nummer zahl="6.">’Vermittler‘ eine Person im Sinne von Artikel <verweis norm="Art. 369l">369l</verweis> Absatz 2 Nummer 2 der Richtlinie 2006/112/EG.</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120020020">
+      <bezeichnung>Unterabschnitt 2</bezeichnung>
+      <titel>Anwendung der EU-Regelung</titel>
+    </gliederung>
+    <norm id="57b">
+      <bezeichnung>Artikel 57b</bezeichnung>
+      <text>(gestrichen)</text>
+    </norm>
+    <gliederung gliederungskennzahl="120020030">
+      <bezeichnung>Unterabschnitt 3</bezeichnung>
+      <titel>Geltungsbereich der EU-Regelung</titel>
+    </gliederung>
+    <norm id="57c">
+      <bezeichnung>Artikel 57c</bezeichnung>
+      <text>
+        <satz zahl="1">Die EU-Regelung gilt nicht für Dienstleistungen, die in einem Mitgliedstaat erbracht werden, in dem der Steuerpflichtige den Sitz seiner wirtschaftlichen Tätigkeit oder eine feste Niederlassung hat.</satz>
+        <satz zahl="2">Die Erbringung dieser Dienstleistungen wird den zuständigen Steuerbehörden dieses Mitgliedstaats in der Mehrwertsteuererklärung gemäß Artikel <verweis norm="Art. 250">250</verweis> der Richtlinie 2006/112/EG gemeldet.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120020040">
+      <bezeichnung>Unterabschnitt 4</bezeichnung>
+      <titel>Identifizierung</titel>
+    </gliederung>
+    <norm id="57d">
+      <bezeichnung>Artikel 57d</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Erklärt ein Steuerpflichtiger dem Mitgliedstaat der Identifizierung, dass er beabsichtigt, die Nicht-EU-Regelung oder die EU-Regelung in Anspruch zu nehmen, so gilt die betreffende Sonderregelung ab dem ersten Tag des folgenden Kalenderquartals.</satz>
+        <satz zahl="2">Erfolgt die erste Lieferung von Gegenständen oder Erbringung von Dienstleistungen, die unter die Nicht-EU-Regelung oder die EU-Regelung fallen, jedoch vor diesem Datum, so gilt die Sonderregelung ab dem Tag der ersten Lieferung oder Dienstleistungserbringung, vorausgesetzt der Steuerpflichtige unterrichtet den Mitgliedstaat der Identifizierung spätestens am zehnten Tag des Monats, der auf diese erste Lieferung oder Dienstleistungserbringung folgt, über die Aufnahme der unter die Regelung fallenden Tätigkeiten.</satz>
+        <satz zahl="3">(2) Teilt ein Steuerpflichtiger oder ein für seine Rechnung handelnder Vermittler dem Mitgliedstaat der Identifizierung seine Absicht mit, die Einfuhrregelung in Anspruch zu nehmen, so gilt diese Sonderregelung ab dem Tag, an dem dem Steuerpflichtigen oder dem Vermittler die individuelle Mehrwertsteuer-Identifikationsnummer für die Einfuhrregelung gemäß Artikel <verweis norm="Art. 369q">369q</verweis> Absätze 1 und 3 der Richtlinie 2006/112/EG zugeteilt wurde.</satz>
+      </text>
+    </norm>
+    <norm id="57e">
+      <bezeichnung>Artikel 57e</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Der Mitgliedstaat der Identifizierung identifiziert einen Steuerpflichtigen, der die EU-Regelung in Anspruch nimmt, anhand seiner Mehrwertsteuer-Identifikationsnummer gemäß den Artikeln <verweis norm="Art. 214">214</verweis> und <verweis norm="Art. 215">215</verweis> der Richtlinie 2006/112/EG.</unterabsatz>
+        <unterabsatz zahl="[2]">
+          <satz zahl="1">Die einem Vermittler gemäß Artikel <verweis norm="Art. 369q">369q</verweis> Absatz 2 der Richtlinie 2006/112/EG zugeteilte individuelle Identifikationsnummer ermöglicht es ihm, als Vermittler für Rechnung von Steuerpflichtigen zu handeln, die die Einfuhrregelung in Anspruch nehmen.</satz>
+          <satz zahl="2">Diese Nummer kann vom Vermittler jedoch nicht verwendet werden, um Mehrwertsteuer auf steuerbare Umsätze zu erklären.</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="57f">
+      <bezeichnung>Artikel 57f</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Erfüllt ein Steuerpflichtiger, der die EU-Regelung in Anspruch nimmt, nicht mehr die Voraussetzungen gemäß der Begriffsbestimmung in Artikel <verweis norm="Art. 369a">369a</verweis> Nummer 2 der Richtlinie 2006/112/EG, so ist der Mitgliedstaat, der ihm die Mehrwertsteuer-Identifikationsnummer zugeteilt hat, nicht mehr der Mitgliedstaat der Identifizierung.</satz>
+        <satz zahl="2">Erfüllt ein Steuerpflichtiger jedoch weiter die Voraussetzungen für die Inanspruchnahme dieser Sonderregelung, so nennt er, um diese Regelung weiterhin in Anspruch zu nehmen, als neuen Mitgliedstaat der Identifizierung den Mitgliedstaat, in dem er den Sitz seiner wirtschaftlichen Tätigkeit hat, oder, wenn er den Sitz seiner wirtschaftlichen Tätigkeit nicht in der Gemeinschaft hat, einen Mitgliedstaat, in dem er eine feste Niederlassung hat.</satz>
+        <satz zahl="3">Ist der Steuerpflichtige, der die EU-Regelung für die Lieferung von Gegenständen in Anspruch nimmt, nicht in der Gemeinschaft ansässig, so nennt er als neuen Mitgliedstaat der Identifizierung einen Mitgliedstaat, von dem aus er Gegenstände versendet oder befördert.</satz>
+        <satz zahl="4">Ändert sich der Mitgliedstaat der Identifizierung gemäß Unterabsatz 2, so gilt diese Änderung ab dem Tag, an dem der Steuerpflichtige nicht mehr den Sitz seiner wirtschaftlichen Tätigkeit oder keine feste Niederlassung mehr in dem zuvor als Mitgliedstaat der Identifizierung angegebenen Mitgliedstaat hat, oder ab dem Tag, an dem der Steuerpflichtige die Versendung oder Beförderung von Gegenständen aus diesem Mitgliedstaat einstellt.</satz>
+        <satz zahl="5">(2) Erfüllt ein Steuerpflichtiger, der die Einfuhrregelung in Anspruch nimmt, oder ein für seine Rechnung handelnder Vermittler nicht mehr die Voraussetzungen gemäß Artikel <verweis norm="Art. 369l">369l</verweis> Unterabsatz 2 Nummer 3 Buchstaben b bis e der Richtlinie 2006/112/EG, so ist der Mitgliedstaat, in dem der Steuerpflichtige oder sein Vermittler identifiziert wurde, nicht mehr der Mitgliedstaat der Identifizierung.</satz>
+        <satz zahl="6">Erfüllt ein Steuerpflichtiger oder sein Vermittler jedoch weiter die Voraussetzungen für die Inanspruchnahme dieser Sonderregelung, so nennt er, um diese Regelung weiterhin in Anspruch nehmen zu können, als neuen Mitgliedstaat der Identifizierung den Mitgliedstaat, in dem er den Sitz seiner wirtschaftlichen Tätigkeit hat, oder, wenn er den Sitz seiner wirtschaftlichen Tätigkeit nicht in der Gemeinschaft hat, einen Mitgliedstaat, in dem er eine feste Niederlassung hat.</satz>
+        <satz zahl="7">Ändert sich gemäß Unterabsatz 2 der Mitgliedstaat der Identifizierung, so gilt diese Änderung ab dem Tag, an dem der Steuerpflichtige oder sein Vermittler nicht mehr den Sitz seiner wirtschaftlichen Tätigkeit oder keine feste Niederlassung mehr in dem zuvor als Mitgliedstaat der Identifizierung angegebenen Mitgliedstaat hat.</satz>
+      </text>
+    </norm>
+    <norm id="57g">
+      <bezeichnung>Artikel 57g</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Ein Steuerpflichtiger, der die Nicht-EU-Regelung oder die EU-Regelung in Anspruch nimmt, kann die Inanspruchnahme dieser Sonderregelung beenden, und zwar unabhängig davon, ob er weiterhin Gegenstände liefert oder Dienstleistungen erbringt, die unter diese Sonderregelung fallen können.</satz>
+        <satz zahl="2">Der Steuerpflichtige unterrichtet den Mitgliedstaat der Identifizierung mindestens 15 Tage vor Ablauf des Kalenderquartals vor demjenigen, in dem er die Inanspruchnahme der Regelung beenden will.</satz>
+        <satz zahl="3">Eine Beendigung ist ab dem ersten Tag des nächsten Kalenderquartals wirksam.</satz>
+        <satz zahl="4">Mehrwertsteuerpflichten im Zusammenhang mit der Lieferung von Gegenständen oder der Erbringung von Dienstleistungen, die nach dem Zeitpunkt entstehen, zu dem die Beendigung der Inanspruchnahme wirksam wurde, wird direkt bei den Steuerbehörden des betreffenden Mitgliedstaats des Verbrauchs nachgekommen.</satz>
+        <satz zahl="5">(2) Ein Steuerpflichtiger, der die Einfuhrregelung in Anspruch nimmt, kann die Inanspruchnahme dieser Regelung beenden, und zwar unabhängig davon, ob er weiterhin Fernverkäufe von Gegenständen tätigt, die aus Drittgebieten oder Drittländern eingeführt werden.</satz>
+        <satz zahl="6">Der Steuerpflichtige oder der für seine Rechnung handelnde Vermittler unterrichtet den Mitgliedstaat der Identifizierung mindestens 15 Tage vor Ende des Monats, vor dem er die Inanspruchnahme der Regelung beenden will.</satz>
+        <satz zahl="7">Beendigungen sind ab dem ersten Tag des nächsten Monats wirksam, und der Steuerpflichtige darf die Regelung für ab diesem Tag erbrachte Lieferungen nicht mehr nutzen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120020050">
+      <bezeichnung>Unterabschnitt 5</bezeichnung>
+      <titel>Berichterstattungspflichten</titel>
+    </gliederung>
+    <norm id="57h">
+      <bezeichnung>Artikel 57h</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Ein Steuerpflichtiger oder ein für seine Rechnung handelnder Vermittler unterrichtet den Mitgliedstaat der Identifizierung spätestens am zehnten Tag des folgenden Monats auf elektronischem Wege von
+          <litera buchstabe="a)">der Beendigung seiner unter eine Sonderregelung fallenden Tätigkeiten;</litera>
+          <litera buchstabe="b)">sämtlichen Änderungen seiner unter eine Sonderregelung fallenden Tätigkeiten, durch die er die Voraussetzungen für die Inanspruchnahme dieser Sonderregelung nicht mehr erfüllt;</litera>
+          <litera buchstabe="c)">sämtlichen Änderungen der zuvor dem Mitgliedstaat der Identifizierung erteilten Angaben.</litera>
+        </satz>
+        <satz zahl="2">(2) Ändert sich der Mitgliedstaat der Identifizierung gemäß Artikel <verweis norm="Art. 57f">57f</verweis>, so unterrichtet der Steuerpflichtige oder der für seine Rechnung handelnde Vermittler die beiden betroffenen Mitgliedstaaten spätestens am zehnten Tag des Monats, der auf die Änderung folgt, über diese Änderung.</satz>
+        <satz zahl="3">Er teilt dem neuen Mitgliedstaat der Identifizierung die Registrierungsdaten mit, die erforderlich sind, wenn ein Steuerpflichtiger eine Sonderregelung erstmals in Anspruch nimmt.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120020060">
+      <bezeichnung>Unterabschnitt 6</bezeichnung>
+      <titel>Ausschluss</titel>
+    </gliederung>
+    <norm id="58">
+      <bezeichnung>Artikel 58</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Findet zumindest eines der Ausschlusskriterien gemäß Artikel <verweis norm="Art. 369e">369e</verweis> oder der Kriterien für die Streichung aus dem Identifikationsregister gemäß Artikel <verweis norm="Art. 363">363</verweis> oder Artikel <verweis norm="Art. 369r">369r</verweis> Absätze 1 und 3 der Richtlinie 2006/112/EG auf einen Steuerpflichtigen Anwendung, der eine der Sonderregelungen in Anspruch nimmt, so schließt der Mitgliedstaat der Identifizierung diesen Steuerpflichtigen von der betreffenden Regelung aus.</satz>
+        <satz zahl="2">Nur der Mitgliedstaat der Identifizierung kann einen Steuerpflichtigen von einer der Sonderregelungen ausschließen.</satz>
+        <satz zahl="3">Der Mitgliedstaat der Identifizierung stützt seine Entscheidung über den Ausschluss oder die Streichung auf alle verfügbaren Informationen, einschließlich Informationen eines anderen Mitgliedstaats.</satz>
+        <satz zahl="4">(2) Der Ausschluss eines Steuerpflichtigen von der Nicht-EU-Regelung oder der EU-Regelung ist ab dem ersten Tag des Kalenderquartals wirksam, das auf den Tag folgt, an dem die Entscheidung über den Ausschluss dem Steuerpflichtigen elektronisch übermittelt worden ist.</satz>
+        <satz zahl="5">Ist der Ausschluss jedoch auf eine Änderung des Sitzes der wirtschaftlichen Tätigkeit oder der festen Niederlassung oder des Ortes zurückzuführen, von dem aus die Versendung oder Beförderung von Gegenständen ausgeht, so ist der Ausschluss ab dem Tag dieser Änderung wirksam.</satz>
+        <satz zahl="6">(3) Der Ausschluss eines Steuerpflichtigen von der Einfuhrregelung ist ab dem ersten Tag des Monats wirksam, der auf den Tag folgt, an dem die Entscheidung über den Ausschluss dem Steuerpflichtigen elektronisch übermittelt worden ist; dies gilt nicht in den folgenden Fällen:
+          <litera buchstabe="a)">Ist der Ausschluss auf eine Änderung des Sitzes der wirtschaftlichen Tätigkeit oder der festen Niederlassung zurückzuführen, so ist der Ausschluss ab dem Tag dieser Änderung wirksam;</litera>
+          <litera buchstabe="b)">wird der Ausschluss wegen eines wiederholten Verstoßes gegen die Vorschriften der Einfuhrregelung vorgenommen, so ist der Ausschluss ab dem Tag wirksam, der auf den Tag folgt, an dem die Entscheidung über den Ausschluss dem Steuerpflichtigen elektronisch übermittelt worden ist.</litera>
+        </satz>
+        <satz zahl="7">(4) Mit Ausnahme der unter Absatz 3 Buchstabe b erfassten Fälle bleibt die individuelle Mehrwertsteuer-Identifikationsnummer, die für die Inanspruchnahme der Einfuhrregelung zugeteilt wurde, für den Zeitraum gültig, der für die Einfuhr der Gegenstände notwendig ist, die vor dem Ausschlussdatum geliefert wurden; dieser Zeitraum darf jedoch zwei Monate ab diesem Datum nicht überschreiten.</satz>
+        <satz zahl="8">(5) Findet eines der Streichungskriterien gemäß Artikel <verweis norm="Art. 369r">369r</verweis> Absatz 2 der Richtlinie 2006/112/EG auf einen Vermittler Anwendung, so streicht der Mitgliedstaat der Identifizierung diesen Vermittler aus dem Identifikationsregister und schließt die durch diesen Vermittler vertretenen Steuerpflichtigen von der Einfuhrregelung aus.</satz>
+        <satz zahl="9">Nur der Mitgliedstaat der Identifizierung kann einen Vermittler aus dem Identifikationsregister streichen.</satz>
+        <satz zahl="10">Der Mitgliedstaat der Identifizierung stützt seine Entscheidung über die Streichung auf alle verfügbaren Informationen, einschließlich Informationen eines anderen Mitgliedstaats.</satz>
+        <satz zahl="11">Die Streichung eines Vermittlers aus dem Identifikationsregister ist ab dem ersten Tag des Monats wirksam, der auf den Tag folgt, an dem die Entscheidung über die Streichung dem Vermittler und den durch ihn vertretenen Steuerpflichtigen elektronisch übermittelt worden ist; dies gilt nicht in den folgenden Fällen:
+          <litera buchstabe="a)">Ist die Streichung auf eine Änderung des Sitzes der wirtschaftlichen Tätigkeit oder der festen Niederlassung zurückzuführen, so ist die Streichung ab dem Tag dieser Änderung wirksam;</litera>
+          <litera buchstabe="b)">wird die Streichung des Vermittlers wegen eines wiederholten Verstoßes gegen die Vorschriften der Einfuhrregelung vorgenommen, so ist die Streichung ab dem Tag wirksam, der auf den Tag folgt, an dem die Entscheidung über die Streichung dem Vermittler und den durch ihn vertretenen Steuerpflichtigen elektronisch übermittelt worden ist.</litera>
+        </satz>
+      </text>
+    </norm>
+    <norm id="58a">
+      <bezeichnung>Artikel 58a</bezeichnung>
+      <text>
+        <satz zahl="1">Hinsichtlich eines Steuerpflichtigen, der eine Sonderregelung in Anspruch nimmt und der über einen Zeitraum von zwei Jahren in keinem Mitgliedstaat des Verbrauchs der betreffenden Regelung unterliegende Gegenstände geliefert oder Dienstleistungen erbracht hat, wird davon ausgegangen, dass er seine steuerbaren Tätigkeiten im Sinne des Artikels <verweis norm="Art. 363">363</verweis> Buchstabe b, des Artikels <verweis norm="Art. 369e">369e</verweis> Buchstabe b, des Artikels <verweis norm="Art. 369r">369r</verweis> Absatz 1 Buchstabe b bzw. des Artikels <verweis norm="Art. 369r">369r</verweis> Absatz 3 Buchstabe b der Richtlinie 2006/112/EG eingestellt hat.</satz>
+        <satz zahl="2">Diese Einstellung der Tätigkeit hindert ihn nicht daran, bei Wiederaufnahme seiner unter eine Sonderregelung fallenden Tätigkeiten eine Sonderregelung in Anspruch zu nehmen.</satz>
+      </text>
+    </norm>
+    <norm id="58b">
+      <bezeichnung>Artikel 58b</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Der Ausschluss eines Steuerpflichtigen von einer der Sonderregelungen wegen wiederholten Verstoßes gegen die einschlägigen Vorschriften gilt in jedem Mitgliedstaat und für alle Sonderregelungen während des Zeitraums von zwei Jahren, der auf den Erklärungszeitraum folgt, in dem der Steuerpflichtige ausgeschlossen wurde.</satz>
+        <satz zahl="2">Unterabsatz 1 gilt jedoch nicht für die Einfuhrregelung, wenn der Ausschluss durch einen wiederholten Verstoß gegen die Vorschriften durch den Vermittler bedingt war, der für Rechnung des Steuerpflichtigen gehandelt hat.</satz>
+        <satz zahl="3">Wird ein Vermittler aufgrund eines wiederholten Verstoßes gegen die Vorschriften der Einfuhrregelung aus dem Identifikationsregister gestrichen, ist es ihm untersagt, während der zwei Jahre, die auf den Monat folgen, in dem er aus dem Register gestrichen wurde, als Vermittler tätig zu werden.</satz>
+        <satz zahl="4">(2) Als wiederholter Verstoß gegen die Vorschriften einer der Sonderregelungen im Sinne des Artikels <verweis norm="Art. 363">363</verweis> Buchstabe d, des Artikels <verweis norm="Art. 369e">369e</verweis> Buchstabe d, des Artikels <verweis norm="Art. 369r">369r</verweis> Absatz 1 Buchstabe d, des Artikels <verweis norm="Art. 369r">369r</verweis> Absatz 2 Buchstabe c oder des Artikels <verweis norm="Art. 369r">369r</verweis> Absatz 3 Buchstabe d der Richtlinie 2006/112/EG durch einen Steuerpflichtigen oder einen Vermittler gelten mindestens die folgenden Fälle:
+          <litera buchstabe="a)">Dem Steuerpflichtigen oder dem für seine Rechnung handelnden Vermittler wurden vom Mitgliedstaat der Identifizierung für drei unmittelbar vorangegangene Erklärungszeiträume Erinnerungen gemäß Artikel <verweis norm="Art. 60a">60a</verweis> erteilt, und die Mehrwertsteuererklärung wurde für jeden dieser Erklärungszeiträume nicht binnen zehn Tagen, nachdem die Erinnerung erteilt wurde, abgegeben;</litera>
+          <litera buchstabe="b)">dem Steuerpflichtigen oder dem für seine Rechnung handelnden Vermittler wurden vom Mitgliedstaat der Identifizierung für drei unmittelbar vorangegangene Erklärungszeiträume Erinnerungen gemäß Artikel <verweis norm="Art. 63a">63a</verweis> erteilt, und der Gesamtbetrag der erklärten Mehrwertsteuer wurde vom Steuerpflichtigen oder von dem für seine Rechnung handelnden Vermittler nicht binnen zehn Tagen, nachdem die Erinnerung erteilt wurde, für jeden dieser Erklärungszeiträume gezahlt, außer wenn der ausstehende Betrag weniger als 100 EUR für jeden dieser Erklärungszeiträume beträgt;</litera>
+          <litera buchstabe="c)">der Steuerpflichtige oder der für seine Rechnung handelnde Vermittler hat nach einer Aufforderung des Mitgliedstaats der Identifizierung und einen Monat nach einer nachfolgenden Erinnerung des Mitgliedstaats der Identifizierung die in den Artikeln <verweis norm="Art. 369">369</verweis>, <verweis norm="Art. 369k">369k</verweis> und <verweis norm="Art. 369x">369x</verweis> der Richtlinie 2006/112/EG genannten Aufzeichnungen nicht elektronisch zur Verfügung gestellt.</litera>
+        </satz>
+      </text>
+    </norm>
+    <norm id="58c">
+      <bezeichnung>Artikel 58c</bezeichnung>
+      <text>Ein Steuerpflichtiger, der von der Nicht-EU-Regelung oder der EU-Regelung ausgeschlossen worden ist, kommt allen seinen Mehrwertsteuerpflichten im Zusammenhang mit der Lieferung von Gegenständen und der Erbringung von Dienstleistungen, die nach dem Zeitpunkt entstehen, zu dem der Ausschluss wirksam wurde, direkt bei den Steuerbehörden des betreffenden Mitgliedstaats des Verbrauchs nach.</text>
+    </norm>
+    <gliederung gliederungskennzahl="120020070">
+      <bezeichnung>Unterabschnitt 7</bezeichnung>
+      <titel>Mehrwertsteuererklärung</titel>
+    </gliederung>
+    <norm id="59">
+      <bezeichnung>Artikel 59</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Jeder Erklärungszeitraum im Sinne der Artikel <verweis norm="Art. 364">364</verweis>, <verweis norm="Art. 369f">369f</verweis> oder <verweis norm="Art. 369s">369s</verweis> der Richtlinie 2006/112/EG ist ein eigenständiger Erklärungszeitraum.</satz>
+        <satz zahl="2">(2) Gilt die Nicht-EU-Regelung oder die EU-Regelung gemäß Artikel <verweis norm="Art. 57d">57d</verweis> Absatz 1 Unterabsatz 2 ab dem ersten Tag der Lieferung bzw. Dienstleistungserbringung, so gibt der Steuerpflichtige eine gesonderte Mehrwertsteuererklärung für das Kalenderquartal ab, in dem die erste Dienstleistungserbringung erfolgt ist.</satz>
+        <satz zahl="3">(3) Wurde ein Steuerpflichtiger während eines Erklärungszeitraums im Rahmen der Nicht-EU-Regelung und der EU-Regelung registriert, so richtet er im Rahmen jeder Regelung Mehrwertsteuererklärungen und entsprechende Zahlungen hinsichtlich der Lieferung von Gegenständen bzw. Erbringung von Dienstleistungen und der von dieser Regelung erfassten Zeiträume an den Mitgliedstaat der Identifizierung.</satz>
+        <satz zahl="4">(4) Ändert sich gemäß Artikel <verweis norm="Art. 57f">57f</verweis> der Mitgliedstaat der Identifizierung nach dem ersten Tag des betreffenden Erklärungszeitraums, so richtet der Steuerpflichtige oder der für seine Rechnung handelnde Vermittler Mehrwertsteuererklärungen und entsprechende Mehrwertsteuerzahlungen an den ehemaligen und an den neuen Mitgliedstaat der Identifizierung, die sich auf die Lieferung von Gegenständen bzw. Erbringung von Dienstleistungen während der Zeiträume beziehen, in denen die Mitgliedstaaten jeweils der Mitgliedstaat der Identifizierung waren.</satz>
+      </text>
+    </norm>
+    <norm id="59a">
+      <bezeichnung>Artikel 59a</bezeichnung>
+      <text>Hat ein Steuerpflichtiger, der eine Sonderregelung in Anspruch nimmt, während eines Erklärungszeitraums keine Gegenstände oder Dienstleistungen in irgendeinem Mitgliedstaat des Verbrauchs im Rahmen dieser Sonderregelung geliefert bzw. erbracht und hat er keine Berichtigungen an früheren Erklärungen vorzunehmen, so reicht er oder der für seine Rechnung handelnde Vermittler eine Mehrwertsteuererklärung ein, aus der hervorgeht, dass in dem Zeitraum keine Lieferungen getätigt bzw. Dienstleistungen erbracht wurden (MwSt.-Nullmeldung).</text>
+    </norm>
+    <norm id="60">
+      <bezeichnung>Artikel 60</bezeichnung>
+      <text>
+        <satz zahl="1">Die Beträge in den Mehrwertsteuererklärungen im Rahmen der Sonderregelungen werden nicht auf die nächste volle Einheit auf- oder abgerundet.</satz>
+        <satz zahl="2">Es wird jeweils der genaue Mehrwertsteuerbetrag angegeben und abgeführt.</satz>
+      </text>
+    </norm>
+    <norm id="60a">
+      <bezeichnung>Artikel 60a</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">
+          <satz zahl="1">Der Mitgliedstaat der Identifizierung erinnert Steuerpflichtige oder auf ihre Rechnung handelnde Vermittler, die keine Mehrwertsteuererklärung gemäß den Artikeln <verweis norm="Art. 364">364</verweis>, <verweis norm="Art. 369f">369f</verweis> oder <verweis norm="Art. 369s">369s</verweis> der Richtlinie 2006/112/EG abgegeben haben, auf elektronischem Wege an ihre Verpflichtung zur Abgabe dieser Erklärung.</satz>
+          <satz zahl="2">Der Mitgliedstaat der Identifizierung erteilt die Erinnerung am zehnten Tag, der auf den Tag folgt, an dem die Erklärung hätte vorliegen sollen, und unterrichtet die übrigen Mitgliedstaaten auf elektronischem Wege über die Erteilung einer Erinnerung.</satz>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Für alle nachfolgenden Erinnerungen und sonstigen Schritte zur Festsetzung und Erhebung der Mehrwertsteuer ist der betreffende Mitgliedstaat des Verbrauchs zuständig.</unterabsatz>
+        <unterabsatz zahl="[3]">Der Steuerpflichtige oder der für seine Rechnung handelnde Vermittler gibt die Mehrwertsteuererklärung ungeachtet jeglicher durch den Mitgliedstaat des Verbrauchs erteilter Erinnerungen und getroffener Maßnahmen im Mitgliedstaat der Identifizierung ab.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="61">
+      <bezeichnung>Artikel 61</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Änderungen der Zahlen, die in einer Mehrwertsteuerklärung enthalten sind, die sich auf Zeiträume bis einschließlich zum zweiten Erklärungszeitraum im Jahr 2021 bezieht, werden nach der Abgabe dieser Mehrwertsteuerklärung ausschließlich im Wege von Änderungen dieser Erklärung und nicht durch Berichtigungen in einer nachfolgenden Erklärung vorgenommen.</satz>
+        <satz zahl="2">Änderungen der Zahlen, die in einer Mehrwertsteuerklärung enthalten sind, die sich auf Zeiträume ab dem dritten Erklärungszeitraum 2021 bezieht, werden nach der Abgabe dieser Mehrwertsteuerklärung ausschließlich durch Berichtigungen in einer nachfolgenden Erklärung vorgenommen.</satz>
+        <satz zahl="3">(2) Die Änderungen gemäß Absatz 1 werden dem Mitgliedstaat der Identifizierung innerhalb von drei Jahren ab dem Tag, an dem die ursprüngliche Erklärung abzugeben war, auf elektronischem Wege übermittelt.</satz>
+        <satz zahl="4">Die Vorschriften des Mitgliedstaats des Verbrauchs in Bezug auf Steuerfestsetzungen und Änderungen bleiben jedoch unberührt.</satz>
+      </text>
+    </norm>
+    <norm id="61a">
+      <bezeichnung>Artikel 61a</bezeichnung>
+      <text>
+        <satz zahl="1">(1) Der Steuerpflichtige oder der für seine Rechnung handelnde Vermittler richtet seine abschließende Mehrwertsteuererklärung sowie jegliche verspätete Abgabe vorangegangener Mehrwertsteuererklärungen und die entsprechenden Zahlungen an den Mitgliedstaat, der vor der Beendigung, dem Ausschluss oder der Änderung der Mitgliedstaat der Identifizierung war, wenn er
+          <litera buchstabe="a)">die Inanspruchnahme einer der Sonderregelungen beendet,</litera>
+          <litera buchstabe="b)">von den Sonderregelungen ausgeschlossen wird oder</litera>
+          <litera buchstabe="c)">den Mitgliedstaat der Identifizierung gemäß Artikel <verweis norm="Art. 57f">57f</verweis> ändert.</litera>
+        </satz>
+        <satz zahl="2">Berichtigungen der abschließenden Erklärung und früherer Erklärungen, die sich nach der Abgabe der abschließenden Erklärung ergeben, wird direkt bei den Steuerbehörden des betreffenden Mitgliedstaats des Verbrauchs nachgekommen.</satz>
+        <satz zahl="3">(2) Für alle Steuerpflichtigen, für deren Rechnung er handelt, richtet ein Vermittler die abschließenden Mehrwertsteuererklärungen sowie jegliche verspätete Abgabe vorangegangener Mehrwertsteuererklärungen und die entsprechenden Zahlungen an den Mitgliedstaat, der vor der Streichung oder der Änderung der Mitgliedstaat der Identifizierung war, wenn er
+          <litera buchstabe="a)">aus dem Identifikationsregister gestrichen wird oder</litera>
+          <litera buchstabe="b)">den Mitgliedstaat der Identifizierung gemäß Artikel <verweis norm="Art. 57f">57f</verweis> Absatz 2 ändert.</litera>
+        </satz>
+        <satz zahl="4">Berichtigungen der abschließenden Erklärung und früherer Erklärungen, die sich nach der Abgabe der abschließenden Erklärung ergeben, wird direkt bei den Steuerbehörden des betreffenden Mitgliedstaats des Verbrauchs nachgekommen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120020080">
+      <bezeichnung>Unterabschnitt 7a</bezeichnung>
+      <titel>Einfuhrregelung — Steuertatbestand</titel>
+    </gliederung>
+    <norm id="61b">
+      <bezeichnung>Artikel 61b</bezeichnung>
+      <text>Für die Anwendung von Artikel <verweis norm="Art. 369n">369n</verweis> der Richtlinie 2006/112/EG bezeichnet der Zeitpunkt, zu dem die Zahlung angenommen wurde, den Zeitpunkt, zu dem die Zahlung bestätigt wurde oder die Zahlungsgenehmigungsmeldung oder eine Zahlungszusage des Erwerbers beim Steuerpflichtigen, der die Einfuhrregelung in Anspruch nimmt, oder für dessen Rechnung eingegangen ist, und zwar unabhängig davon, wann die tatsächliche Zahlung erfolgt, je nachdem, welcher Zeitpunkt der frühere ist.</text>
+    </norm>
+    <gliederung gliederungskennzahl="120020090">
+      <bezeichnung>Unterabschnitt 8</bezeichnung>
+      <titel>Währung</titel>
+    </gliederung>
+    <norm id="61c">
+      <bezeichnung>Artikel 61c</bezeichnung>
+      <text>Bestimmt ein Mitgliedstaat der Identifizierung, dessen Währung nicht der Euro ist, dass Mehrwertsteuererklärungen in seiner Landeswährung zu erstellen sind, so gilt diese Bestimmung für die Mehrwertsteuererklärungen von allen Steuerpflichtigen, die Sonderregelungen in Anspruch nehmen.</text>
+    </norm>
+    <gliederung gliederungskennzahl="120020100">
+      <bezeichnung>Unterabschnitt 9</bezeichnung>
+      <titel>Zahlungen</titel>
+    </gliederung>
+    <norm id="62">
+      <bezeichnung>Artikel 62</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Unbeschadet des Artikels <verweis norm="Art. 63a">63a</verweis> Unterabsatz 3 und des Artikels <verweis norm="Art. 63b">63b</verweis> richtet ein Steuerpflichtiger oder ein für seine Rechnung handelnder Vermittler alle Zahlungen an den Mitgliedstaat der Identifizierung.</unterabsatz>
+        <unterabsatz zahl="[2]">
+          <satz zahl="1">Mehrwertsteuerzahlungen des Steuerpflichtigen oder des für seine Rechnung handelnden Vermittlers gemäß den Artikeln <verweis norm="Art. 367">367</verweis>, <verweis norm="Art. 369i">369i</verweis> oder <verweis norm="Art. 369v">369v</verweis> der Richtlinie 2006/112/EG beziehen sich nur auf die gemäß den Artikeln <verweis norm="Art. 364">364</verweis>, <verweis norm="Art. 369f">369f</verweis> oder <verweis norm="Art. 369s">369s</verweis> dieser Richtlinie abgegebene Mehrwertsteuererklärung.</satz>
+          <satz zahl="2">Jede spätere Berichtigung der gezahlten Beträge durch den Steuerpflichtigen oder den für seine Rechnung handelnden Vermittler wird ausschließlich unter Bezugnahme auf diese Erklärung vorgenommen und darf weder einer anderen Erklärung zugeordnet noch bei einer späteren Erklärung berichtigt werden.</satz>
+          <satz zahl="3">Bei jeder Zahlung ist die Referenznummer der betreffenden Steuererklärung anzugeben.</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="63">
+      <bezeichnung>Artikel 63</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Hat ein Mitgliedstaat der Identifizierung einen Betrag vereinnahmt, der höher ist, als es der Mehrwertsteuererklärung gemäß den Artikeln <verweis norm="Art. 364">364</verweis>, <verweis norm="Art. 369f">369f</verweis> oder <verweis norm="Art. 369s">369s</verweis> der Richtlinie 2006/112/EG entspricht, so erstattet er dem betreffenden Steuerpflichtigen oder dem für seine Rechnung handelnden Vermittler den zu viel gezahlten Betrag direkt.</unterabsatz>
+        <unterabsatz zahl="[2]">Hat ein Mitgliedstaat der Identifizierung einen Betrag aufgrund einer Mehrwertsteuererklärung erhalten, die sich später als unrichtig herausstellt, und hat er diesen Betrag bereits an die Mitgliedstaaten des Verbrauchs weitergeleitet, so erstatten diese Mitgliedstaaten des Verbrauchs dem Steuerpflichtigen oder dem für seine Rechnung handelnden Vermittler direkt ihren jeweiligen Anteil an dem zu viel gezahlten Betrag.</unterabsatz>
+        <unterabsatz zahl="[3]">Beziehen sich die zu viel gezahlten Beträge jedoch auf Zeiträume bis einschließlich zum letzten Erklärungszeitraum im Jahr 2018, erstattet der Mitgliedstaat der Identifizierung den betreffenden Anteil des entsprechenden Teils des gemäß Artikel <verweis norm="Art. 46">46</verweis> Absatz 3 der Verordnung (EU) Nr. 904/2010 einbehaltenen Betrags, und der Mitgliedstaat des Verbrauchs erstattet den zu viel gezahlten Betrag abzüglich des vom Mitgliedstaat der Identifizierung erstatteten Betrags.</unterabsatz>
+        <unterabsatz zahl="[4]">Die Mitgliedstaaten des Verbrauchs unterrichten den Mitgliedstaat der Identifizierung auf elektronischem Wege über den Betrag dieser Erstattungen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="63a">
+      <bezeichnung>Artikel 63a</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Gibt ein Steuerpflichtiger oder ein für seine Rechnung handelnder Vermittler zwar eine Mehrwertsteuererklärung gemäß den Artikeln <verweis norm="Art. 364">364</verweis>, <verweis norm="Art. 369f">369f</verweis> oder <verweis norm="Art. 369s">369s</verweis> der Richtlinie 2006/112/EG ab, aber es wird keine Zahlung oder eine geringere Zahlung als die sich aus der Erklärung ergebende Zahlung geleistet, so schickt der Mitgliedstaat der Identifizierung dem Steuerpflichtigen oder dem für seine Rechnung handelnden Vermittler am zehnten Tag nach dem Tag, an dem die Zahlung gemäß den Artikeln <verweis norm="Art. 367">367</verweis>, <verweis norm="Art. 369i">369i</verweis> oder <verweis norm="Art. 369v">369v</verweis> der Richtlinie 2006/112/EG spätestens zu leisten war, wegen der überfälligen Mehrwertsteuer eine Erinnerung auf elektronischem Wege.</unterabsatz>
+        <unterabsatz zahl="[2]">Der Mitgliedstaat der Identifizierung unterrichtet die Mitgliedstaaten des Verbrauchs auf elektronischem Wege über die Versendung der Erinnerung.</unterabsatz>
+        <unterabsatz zahl="[3]">
+          <satz zahl="1">Für alle nachfolgenden Erinnerungen und sonstigen Schritte zur Erhebung der Mehrwertsteuer ist der betreffende Mitgliedstaat des Verbrauchs zuständig.</satz>
+          <satz zahl="2">Sind vom Mitgliedstaat des Verbrauchs nachfolgende Erinnerungen erteilt worden, erfolgt die entsprechende Mehrwertsteuerzahlung an diesen Mitgliedstaat.</satz>
+        </unterabsatz>
+        <unterabsatz zahl="[4]">Der Mitgliedstaat des Verbrauchs unterrichtet den Mitgliedstaat der Identifizierung auf elektronischem Wege über die Erteilung der Erinnerung.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="63b">
+      <bezeichnung>Artikel 63b</bezeichnung>
+      <text>
+        <satz zahl="1">Ist keine Mehrwertsteuererklärung abgegeben worden, oder ist die Mehrwertsteuererklärung zu spät abgegeben worden, oder ist sie unvollständig oder unrichtig, oder wird die Mehrwertsteuer zu spät gezahlt, so werden etwaige Zinsen, Geldbußen oder sonstige Abgaben von dem Mitgliedstaat des Verbrauchs berechnet und festgesetzt.</satz>
+        <satz zahl="2">Der Steuerpflichtige oder für seine Rechnung handelnde Vermittler zahlt diese Zinsen, Geldbußen oder sonstige Abgaben direkt an den Mitgliedstaat des Verbrauchs.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120020110">
+      <bezeichnung>Unterabschnitt 10</bezeichnung>
+      <titel>Aufzeichnungen</titel>
+    </gliederung>
+    <norm id="63c">
+      <bezeichnung>Artikel 63c</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">(1) Um als hinreichend ausführlich im Sinne der Artikel <verweis norm="Art. 369">369</verweis> und <verweis norm="Art. 369k">369k</verweis> der Richtlinie 2006/112/EG zu gelten, enthalten die vom Steuerpflichtigen zu führenden Aufzeichnungen die folgenden Informationen:
+          <litera buchstabe="a)">den Mitgliedstaat des Verbrauchs, in den die Gegenstände geliefert oder in dem die Dienstleistungen erbracht werden;</litera>
+          <litera buchstabe="b)">die Art der erbrachten Dienstleistung oder die Beschreibung und die Menge der gelieferten Gegenstände;</litera>
+          <litera buchstabe="c)">das Datum der Lieferung der Gegenstände oder der Erbringung der Dienstleistungen;</litera>
+          <litera buchstabe="d)">die Steuerbemessungsgrundlage unter Angabe der verwendeten Währung;</litera>
+          <litera buchstabe="e)">jede anschließende Erhöhung oder Senkung der Steuerbemessungsgrundlage;</litera>
+          <litera buchstabe="f)">den anzuwendenden Mehrwertsteuersatz;</litera>
+          <litera buchstabe="g)">den Betrag der zu zahlenden Mehrwertsteuer unter Angabe der verwendeten Währung;</litera>
+          <litera buchstabe="h)">das Datum und den Betrag der erhaltenen Zahlungen;</litera>
+          <litera buchstabe="i)">alle vor Lieferung der Gegenstände oder Erbringung der Dienstleistung erhaltenen Vorauszahlungen;</litera>
+          <litera buchstabe="j)">falls eine Rechnung ausgestellt wurde, die darin enthaltenen Informationen;</litera>
+          <litera buchstabe="k)">in Bezug auf Dienstleistungen die Informationen, die zur Bestimmung des Ortes verwendet werden, an dem der Erwerber ansässig ist oder seinen Wohnsitz oder gewöhnlichen Aufenthaltsort hat, und in Bezug auf Gegenstände die Informationen, die zur Bestimmung des Ortes verwendet werden, an dem die Versendung oder Beförderung der Gegenstände zum Erwerber beginnt und endet;</litera>
+          <litera buchstabe="l)">jegliche Nachweise über etwaige Rücksendungen von Gegenständen, einschließlich der Steuerbemessungsgrundlage und des anzuwendenden Mehrwertsteuersatzes.</litera>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">(2) Um als hinreichend ausführlich im Sinne des Artikels <verweis norm="Art. 369x">369x</verweis> der Richtlinie 2006/112/EG zu gelten, enthalten die vom Steuerpflichtigen oder für seine Rechnung handelnden Vermittler zu führenden Aufzeichnungen die folgenden Informationen:
+          <litera buchstabe="a)">den Mitgliedstaat des Verbrauchs, in den die Gegenstände geliefert werden;</litera>
+          <litera buchstabe="b)">die Beschreibung und die Menge der gelieferten Gegenstände;</litera>
+          <litera buchstabe="c)">das Datum der Lieferung der Gegenstände;</litera>
+          <litera buchstabe="d)">die Steuerbemessungsgrundlage unter Angabe der verwendeten Währung;</litera>
+          <litera buchstabe="e)">jede anschließende Erhöhung oder Senkung der Steuerbemessungsgrundlage;</litera>
+          <litera buchstabe="f)">den anzuwendenden Mehrwertsteuersatz;</litera>
+          <litera buchstabe="g)">den Betrag der zu zahlenden Mehrwertsteuer unter Angabe der verwendeten Währung;</litera>
+          <litera buchstabe="h)">das Datum und den Betrag der erhaltenen Zahlungen;</litera>
+          <litera buchstabe="i)">falls eine Rechnung ausgestellt wurde, die darin enthaltenen Informationen;</litera>
+          <litera buchstabe="j)">die zur Bestimmung des Ortes, an dem die Versendung oder Beförderung der Gegenstände zum Erwerber beginnt und endet, verwendeten Informationen;</litera>
+          <litera buchstabe="k)">Nachweise über etwaige Rücksendungen von Gegenständen, einschließlich der Steuerbemessungsgrundlage und des anzuwendenden Mehrwertsteuersatzes;</litera>
+          <litera buchstabe="l)">die Bestellnummer oder die eindeutige Transaktionsnummer;</litera>
+          <litera buchstabe="m)">die eindeutige Sendungsnummer, falls der Steuerpflichtige unmittelbar an der Lieferung beteiligt ist.</litera>
+        </unterabsatz>
+        <unterabsatz zahl="[3]">
+          <satz zahl="1">(3) Der Steuerpflichtige oder der für seine Rechnung handelnde Vermittler erfasst die Informationen gemäß den Absätzen 1 und 2 so, dass sie unverzüglich und für jeden einzelnen gelieferten Gegenstand oder jede einzelne erbrachte Dienstleistung auf elektronischem Wege zur Verfügung gestellt werden können.</satz>
+          <satz zahl="2">Wurde der Steuerpflichtige oder der für seine Rechnung handelnde Vermittler aufgefordert, die Aufzeichnungen gemäß den Artikeln <verweis norm="Art. 369">369</verweis>, <verweis norm="Art. 369k">369k</verweis> und <verweis norm="Art. 369x">369x</verweis> der Richtlinie 2006/112/EG elektronisch zu übermitteln, und ist er dieser Aufforderung nicht innerhalb von 20 Tagen nach dem Datum der Aufforderung nachgekommen, so erinnert der Mitgliedstaat der Identifizierung den Steuerpflichtigen oder den für seine Rechnung handelnden Vermittler an die Übermittlung der genannten Aufzeichnungen.</satz>
+          <satz zahl="3">Der Mitgliedstaat der Identifizierung unterrichtet die Mitgliedstaaten des Verbrauchs auf elektronischem Wege über die Versendung der Erinnerung.</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120030">
+      <bezeichnung>ABSCHNITT 3</bezeichnung>
+      <titel>Sonderregelungen für die Erklärung und Entrichtung der Mehrwertsteuer bei der Einfuhr (Artikel 369y bis 369zb der Richtlinie 2006/112/EG)</titel>
+    </gliederung>
+    <norm id="63d">
+      <bezeichnung>Artikel 63d</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Die Anwendung der monatlichen Zahlung der Mehrwertsteuer bei der Einfuhr gemäß den in Titel XII Kapitel 7 der Richtlinie 2006/112/EG vorgesehenen Sonderregelungen für die Erklärung und Entrichtung der Mehrwertsteuer bei der Einfuhr kann an die Bedingungen für einen Zahlungsaufschub gemäß der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates geknüpft sein.</unterabsatz>
+        <unterabsatz zahl="[2]">Für die Zwecke der Anwendung der Sonderregelungen können die Mitgliedstaaten die Bedingung, dass die Gegenstände beim Zoll im Namen der Person, für die die Gegenstände bestimmt sind, vorzuführen sind, als erfüllt ansehen, wenn die Person, die die Gegenstände beim Zoll vorführt, ihre Absicht erklärt, von den Sonderregelungen Gebrauch zu machen und die Mehrwertsteuer von der Person, für die die Gegenstände bestimmt sind, einzutreiben.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="130">
+      <bezeichnung>KAPITEL XII</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="64">
+      <bezeichnung>Artikel 64</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Die Verordnung (EG) Nr. 1777/2005 wird aufgehoben.</unterabsatz>
+        <unterabsatz zahl="[2]">Bezugnahmen auf die aufgehobene Verordnung gelten als Bezugnahmen auf die vorliegende Verordnung und sind nach Maßgabe der Entsprechungstabelle in Anhang IV zu lesen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="65">
+      <bezeichnung>Artikel 65</bezeichnung>
+      <text>
+        <unterabsatz zahl="[1]">Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</unterabsatz>
+        <unterabsatz zahl="[2]">Sie gilt ab 1. Juli 2011.</unterabsatz>
+        <unterabsatz zahl="[3]">Jedoch
+          <litera buchstabe="-">gelten Artikel <verweis norm="Art. 3">3</verweis> Buchstabe a, Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 Buchstabe b, Artikel <verweis norm="Art. 23">23</verweis> Absatz 1 und Artikel <verweis norm="Art. 24">24</verweis> Absatz 1 ab dem 1. Januar 2013;</litera>
+          <litera buchstabe="-">gilt Artikel <verweis norm="Art. 3">3</verweis> Buchstabe b ab dem 1. Januar 2015;</litera>
+          <litera buchstabe="-">gilt Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 Buchstabe c bis zum 31. Dezember 2014.</litera>
+        </unterabsatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

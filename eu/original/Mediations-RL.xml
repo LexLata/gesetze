@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie 2008/52/EG des Europäischen Parlaments und des Rates vom 21. Mai 2008 über bestimmte Aspekte der Mediation in Zivil- und Handelssachen</langtitel>
+    <kurztitel>Mediations-RL</kurztitel>
+    <fundstelle>ABl. L 136 vom 24.5.2008, S. 3</fundstelle>
+    <ausfertigung>2008-05-21</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32008L0052"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:49:58Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>
+        <satz zahl="1">Die Gemeinschaft hat sich zum Ziel gesetzt, einen Raum der Freiheit, der Sicherheit und des Rechts, in dem der freie Personenverkehr gewährleistet ist, zu erhalten und weiterzuentwickeln.</satz>
+        <satz zahl="2">Hierzu muss die Gemeinschaft unter anderem im Bereich der justiziellen Zusammenarbeit in Zivilsachen die für das reibungslose Funktionieren des Binnenmarkts erforderlichen Maßnahmen erlassen.</satz>
+      </text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>Das Prinzip des Zugangs zum Recht ist von grundlegender Bedeutung; im Hinblick auf die Erleichterung eines besseren Zugangs zum Recht hat der Europäische Rat die Mitgliedstaaten auf seiner Tagung in Tampere am 15. und 16. Oktober 1999 aufgefordert, alternative außergerichtliche Verfahren zu schaffen.</text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>Im Mai 2000 nahm der Rat Schlussfolgerungen über alternative Streitbeilegungsverfahren im Zivil- und Handelsrecht an, in denen er festhielt, dass die Aufstellung grundlegender Prinzipien in diesem Bereich einen wesentlichen Schritt darstellt, der die Entwicklung und angemessene Anwendung außergerichtlicher Streitbeilegungsverfahren in Zivil- und Handelssachen und somit einen einfacheren und verbesserten Zugang zum Recht ermöglichen soll.</text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>Im April 2002 legte die Kommission ein Grünbuch über alternative Verfahren zur Streitbeilegung im Zivil- und Handelsrecht vor, in dem die bestehende Situation im Bereich der alternativen Verfahren der Streitbeilegung in der Europäischen Union darlegt wird und mit dem umfassende Konsultationen mit den Mitgliedstaaten und interessierten Parteien über mögliche Maßnahmen zur Förderung der Nutzung der Mediation eingeleitet werden.</text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">Das Ziel der Sicherstellung eines besseren Zugangs zum Recht als Teil der Strategie der Europäischen Union zur Schaffung eines Raums der Freiheit, der Sicherheit und des Rechts sollte den Zugang sowohl zu gerichtlichen als auch zu außergerichtlichen Verfahren der Streitbeilegung umfassen.</satz>
+        <satz zahl="2">Diese Richtlinie sollte insbesondere in Bezug auf die Verfügbarkeit von Mediationsdiensten zum reibungslosen Funktionieren des Binnenmarkts beitragen.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mediation kann durch auf die Bedürfnisse der Parteien zugeschnittene Verfahren eine kostengünstige und rasche außergerichtliche Streitbeilegung in Zivil- und Handelssachen bieten.</satz>
+        <satz zahl="2">Vereinbarungen, die im Mediationsverfahren erzielt wurden, werden eher freiwillig eingehalten und wahren eher eine wohlwollende und zukunftsfähige Beziehung zwischen den Parteien.</satz>
+        <satz zahl="3">Diese Vorteile werden in Fällen mit grenzüberschreitenden Elementen noch deutlicher.</satz>
+      </text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>Um die Nutzung der Mediation weiter zu fördern und sicherzustellen, dass die Parteien, die die Mediation in Anspruch nehmen, sich auf einen vorhersehbaren rechtlichen Rahmen verlassen können, ist es erforderlich, Rahmenregeln einzuführen, in denen insbesondere die wesentlichen Aspekte des Zivilprozessrechts behandelt werden.</text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>Die Bestimmungen dieser Richtlinie sollten nur für die Mediation bei grenzüberschreitenden Streitigkeiten gelten; den Mitgliedstaaten sollte es jedoch freistehen, diese Bestimmungen auch auf interne Mediationsverfahren anzuwenden.</text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>Diese Richtlinie sollte dem Einsatz moderner Kommunikationstechnologien im Mediationsverfahren in keiner Weise entgegenstehen.</text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte für Verfahren gelten, bei denen zwei oder mehr Parteien einer grenzüberschreitenden Streitigkeit mit Hilfe eines Mediators auf freiwilliger Basis selbst versuchen, eine gütliche Einigung über die Beilegung ihrer Streitigkeit zu erzielen.</satz>
+        <satz zahl="2">Sie sollte für Zivil- und Handelssachen gelten.</satz>
+        <satz zahl="3">Sie sollte jedoch nicht für Rechte und Pflichten gelten, über die die Parteien nach dem einschlägigen anwendbaren Recht nicht selbst verfügen können.</satz>
+        <satz zahl="4">Derartige Rechte und Pflichten finden sich besonders häufig im Familienrecht und im Arbeitsrecht.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>Diese Richtlinie sollte weder für vorvertragliche Verhandlungen gelten noch für schiedsrichterliche Verfahren, wie beispielsweise bestimmte gerichtliche Schlichtungsverfahren, Verbraucherbeschwerdeverfahren, Schiedsverfahren oder Schiedsgutachten, noch für Verfahren, die von Personen oder Stellen abgewickelt werden, die eine förmliche Empfehlung zur Streitbeilegung abgeben, unabhängig davon, ob diese rechtlich verbindlich ist oder nicht.</text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte für Fälle gelten, in denen ein Gericht die Parteien auf die Mediation verweist oder in denen nach nationalem Recht die Mediation vorgeschrieben ist.</satz>
+        <satz zahl="2">Ferner sollte diese Richtlinie dort, wo nach nationalem Recht ein Richter als Mediator tätig werden kann, auch für die Mediation durch einen Richter gelten, der nicht für ein Gerichtsverfahren in der oder den Streitsachen zuständig ist.</satz>
+        <satz zahl="3">Diese Richtlinie sollte sich jedoch nicht auf Bemühungen zur Streitbelegung durch das angerufene Gericht oder den angerufenen Richter im Rahmen des Gerichtsverfahrens über die betreffende Streitsache oder auf Fälle erstrecken, in denen das befasste Gericht oder der befasste Richter eine sachkundige Person zur Unterstützung oder Beratung heranzieht.</satz>
+      </text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>
+        <satz zahl="1">Die in dieser Richtlinie vorgesehene Mediation sollte ein auf Freiwilligkeit beruhendes Verfahren in dem Sinne sein, dass die Parteien selbst für das Verfahren verantwortlich sind und es nach ihrer eigenen Vorstellung organisieren und jederzeit beenden können.</satz>
+        <satz zahl="2">Nach nationalem Recht sollte es den Gerichten jedoch möglich sein, Fristen für ein Mediationsverfahren zu setzen.</satz>
+        <satz zahl="3">Außerdem sollten die Gerichte die Parteien auf die Möglichkeit der Mediation hinweisen können, wann immer dies zweckmäßig ist.</satz>
+      </text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>
+        <satz zahl="1">Diese Richtlinie sollte nationale Rechtsvorschriften, nach denen die Inanspruchnahme der Mediation verpflichtend oder mit Anreizen oder Sanktionen verbunden ist, unberührt lassen, sofern diese Rechtsvorschriften die Parteien nicht daran hindern, ihr Recht auf Zugang zum Gerichtssystem wahrzunehmen.</satz>
+        <satz zahl="2">Ebenso sollte diese Richtlinie bestehende, auf Selbstverantwortlichkeit der Parteien beruhende Mediationssysteme unberührt lassen, insoweit sie Aspekte betreffen, die nicht unter diese Richtlinie fallen.</satz>
+      </text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Im Interesse der Rechtssicherheit sollte in dieser Richtlinie angegeben werden, welcher Zeitpunkt für die Feststellung maßgeblich ist, ob eine Streitigkeit, die die Parteien durch Mediation beizulegen versuchen, eine grenzüberschreitende Streitigkeit ist.</satz>
+        <satz zahl="2">Wurde keine schriftliche Vereinbarung getroffen, so sollte davon ausgegangen werden, dass die Parteien zu dem Zeitpunkt einer Inanspruchnahme der Mediation zustimmen, zu dem sie spezifische Schritte unternehmen, um das Mediationsverfahren einzuleiten.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>Um das nötige gegenseitige Vertrauen in Bezug auf die Vertraulichkeit, die Wirkung auf Verjährungsfristen sowie die Anerkennung und Vollstreckung von im Mediationsverfahren erzielten Vereinbarungen sicherzustellen, sollten die Mitgliedstaaten die Aus- und Fortbildung von Mediatoren und die Einrichtung wirksamer Mechanismen zur Qualitätskontrolle in Bezug auf die Erbringung von Mediationsdiensten mit allen ihnen geeignet erscheinenden Mitteln fördern.</text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten derartige Mechanismen festlegen, die auch den Rückgriff auf marktgestützte Lösungen einschließen können, aber sie sollten nicht verpflichtet sein, diesbezüglich Finanzmittel bereitzustellen.</satz>
+        <satz zahl="2">Die Mechanismen sollten darauf abzielen, die Flexibilität des Mediationsverfahrens und die Autonomie der Parteien zu wahren und sicherzustellen, dass die Mediation auf wirksame, unparteiische und sachkundige Weise durchgeführt wird.</satz>
+        <satz zahl="3">Die Mediatoren sollten auf den Europäischen Verhaltenskodex für Mediatoren hingewiesen werden, der im Internet auch der breiten Öffentlichkeit zur Verfügung gestellt werden sollte.</satz>
+      </text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>
+        <satz zahl="1">Im Bereich des Verbraucherschutzes hat die Kommission eine förmliche Empfehlung mit Mindestqualitätskriterien angenommen, die an der einvernehmlichen Beilegung von Verbraucherstreitigkeiten beteiligte außergerichtliche Einrichtungen ihren Nutzern bieten sollten.</satz>
+        <satz zahl="2">Alle Mediatoren oder Organisationen, die in den Anwendungsbereich dieser Empfehlung fallen, sollten angehalten werden, die Grundsätze der Empfehlung zu beachten.</satz>
+        <satz zahl="3">Um die Verbreitung von Informationen über diese Einrichtungen zu erleichtern, sollte die Kommission eine Datenbank über außergerichtliche Verfahren einrichten, die nach Ansicht der Mitgliedstaaten die Grundsätze der genannten Empfehlung erfüllen.</satz>
+      </text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mediation sollte nicht als geringerwertige Alternative zu Gerichtsverfahren in dem Sinne betrachtet werden, dass die Einhaltung von im Mediationsverfahren erzielten Vereinbarungen vom guten Willen der Parteien abhinge.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten daher sicherstellen, dass die Parteien einer im Mediationsverfahren erzielten schriftlichen Vereinbarung veranlassen können, dass der Inhalt der Vereinbarung vollstreckbar gemacht wird.</satz>
+        <satz zahl="3">Ein Mitgliedstaat sollte es nur dann ablehnen können, eine Vereinbarung vollstreckbar zu machen, wenn deren Inhalt seinem Recht, einschließlich seines internationalen Privatrechts, zuwiderläuft oder die Vollstreckbarkeit des Inhalts der spezifischen Vereinbarung in seinem Recht nicht vorgesehen ist.</satz>
+        <satz zahl="4">Dies könnte der Fall sein, wenn die in der Vereinbarung bezeichnete Verpflichtung ihrem Wesen nach nicht vollstreckungsfähig ist.</satz>
+      </text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>
+        <satz zahl="1">Der Inhalt einer im Mediationsverfahren erzielten Vereinbarung, die in einem Mitgliedstaat vollstreckbar gemacht wurde, sollte gemäß dem anwendbaren Gemeinschaftsrecht oder nationalen Recht in den anderen Mitgliedstaaten anerkannt und für vollstreckbar erklärt werden.</satz>
+        <satz zahl="2">Dies könnte beispielsweise auf der Grundlage der Verordnung (EG) Nr. 44/2001 des Rates vom 22. Dezember 2000 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen oder der Verordnung (EG) Nr. 2201/2003 des Rates vom 27. November 2003 über die Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Ehesachen und in Verfahren betreffend die elterliche Verantwortung erfolgen.</satz>
+      </text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>
+        <satz zahl="1">In der Verordnung (EG) Nr. 2201/2003 ist ausdrücklich vorgesehen, dass Vereinbarungen zwischen den Parteien in dem Mitgliedstaat, in dem sie geschlossen wurden, vollstreckbar sein müssen, wenn sie in einem anderen Mitgliedstaat vollstreckbar sein sollen.</satz>
+        <satz zahl="2">In Fällen, in denen der Inhalt einer im Mediationsverfahren erzielten Vereinbarung über eine familienrechtliche Streitigkeit in dem Mitgliedstaat, in dem die Vereinbarung geschlossen und ihre Vollstreckbarkeit beantragt wurde, nicht vollstreckbar ist, sollte diese Richtlinie die Parteien daher nicht dazu veranlassen, das Recht dieses Mitgliedstaats zu umgehen, indem sie ihre Vereinbarung in einem anderen Mitgliedstaat vollstreckbar machen lassen.</satz>
+      </text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>Die Vorschriften der Mitgliedstaaten für die Vollstreckung von im Mediationsverfahren erzielten Vereinbarungen sollten von dieser Richtlinie unberührt bleiben.</text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>Die Vertraulichkeit des Mediationsverfahrens ist wichtig und daher sollte in dieser Richtlinie ein Mindestmaß an Kompatibilität der zivilrechtlichen Verfahrensvorschriften hinsichtlich der Wahrung der Vertraulichkeit der Mediation in nachfolgenden zivil- und handelsrechtlichen Gerichts- oder Schiedsverfahren vorgesehen werden.</text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Um die Parteien dazu anzuregen, die Mediation in Anspruch zu nehmen, sollten die Mitgliedstaaten gewährleisten, dass ihre Regeln über Verjährungsfristen die Parteien bei einem Scheitern der Mediation nicht daran hindern, ein Gericht oder ein Schiedsgericht anzurufen.</satz>
+        <satz zahl="2">Die Mitgliedstaaten sollten dies sicherstellen, auch wenn mit dieser Richtlinie die nationalen Regeln über Verjährungsfristen nicht harmonisiert werden.</satz>
+        <satz zahl="3">Die Bestimmungen über Verjährungsfristen in von den Mitgliedstaaten umgesetzten internationalen Übereinkünften, z. B. im Bereich des Verkehrsrechts, sollten von dieser Richtlinie nicht berührt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten darauf hinwirken, dass der breiten Öffentlichkeit Informationen darüber zur Verfügung gestellt werden, wie mit Mediatoren und Organisationen, die Mediationsdienste erbringen, Kontakt aufgenommen werden kann.</satz>
+        <satz zahl="2">Sie sollten ferner die Angehörigen der Rechtsberufe dazu anregen, ihre Mandanten über die Möglichkeit der Mediation zu unterrichten.</satz>
+      </text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>Nach Nummer 34 der Interinstitutionellen Vereinbarung über bessere Rechtsetzung werden die Mitgliedstaaten angehalten, für ihre eigenen Zwecke und im Interesse der Gemeinschaft eigene Tabellen aufzustellen, aus denen im Rahmen des Möglichen die Entsprechungen zwischen dieser Richtlinie und den Umsetzungsmaßnahmen zu entnehmen sind, und diese zu veröffentlichen.</text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>Diese Richtlinie soll der Förderung der Grundrechte dienen und berücksichtigt die Grundsätze, die insbesondere mit der Charta der Grundrechte der Europäischen Union anerkannt wurden.</text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>
+        <satz zahl="1">Da das Ziel dieser Richtlinie auf Ebene der Mitgliedstaaten nicht ausreichend verwirklicht werden kann und daher wegen des Umfangs oder der Wirkungen der Maßnahme besser auf Gemeinschaftsebene zu verwirklichen ist, kann die Gemeinschaft im Einklang mit dem in Artikel <verweis norm="Art. 5">5</verweis> des Vertrags niedergelegten Subsidiaritätsprinzip tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel niedergelegten Grundsatz der Verhältnismäßigkeit geht diese Richtlinie nicht über das für die Erreichung dieses Ziels erforderliche Maß hinaus.</satz>
+      </text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>Gemäß Artikel <verweis norm="Art. 3">3</verweis> des dem Vertrag über die Europäische Union und dem Vertrag zur Gründung der Europäischen Gemeinschaft beigefügten Protokolls über die Position des Vereinigten Königreichs und Irlands haben das Vereinigte Königreich und Irland mitgeteilt, dass sie sich an der Annahme und Anwendung dieser Richtlinie beteiligen möchten.</text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>Gemäß den Artikeln <verweis norm="Art. 1">1</verweis> und <verweis norm="Art. 2">2</verweis> des dem Vertrag über die Europäische Union und dem Vertrag zur Gründung der Europäischen Gemeinschaft beigefügten Protokolls über die Position Dänemarks beteiligt sich Dänemark nicht an der Annahme dieser Richtlinie, die für Dänemark nicht bindend oder anwendbar ist —</text>
+    </norm>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Ziel und Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Ziel dieser Richtlinie ist es, den Zugang zur alternativen Streitbeilegung zu erleichtern und die gütliche Beilegung von Streitigkeiten zu fördern, indem zur Nutzung der Mediation angehalten und für ein ausgewogenes Verhältnis zwischen Mediation und Gerichtsverfahren gesorgt wird.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Diese Richtlinie gilt bei grenzüberschreitenden Streitigkeiten für Zivil- und Handelssachen, nicht jedoch für Rechte und Pflichten, über die die Parteien nach dem einschlägigen anwendbaren Recht nicht verfügen können.</satz>
+          <satz zahl="2">Sie gilt insbesondere nicht für Steuer- und Zollsachen sowie verwaltungsrechtliche Angelegenheiten oder die Haftung des Staates für Handlungen oder Unterlassungen im Rahmen der Ausübung hoheitlicher Rechte („acta iure imperii“).</satz>
+        </absatz>
+        <absatz zahl="(3)">In dieser Richtlinie bezeichnet der Ausdruck „Mitgliedstaat“ die Mitgliedstaaten mit Ausnahme Dänemarks.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Grenzüberschreitende Streitigkeiten</titel>
+      <text>
+        <absatz zahl="(1)">Eine grenzüberschreitende Streitigkeit im Sinne dieser Richtlinie liegt vor, wenn mindestens eine der Parteien zu dem Zeitpunkt, zu dem
+          <litera buchstabe="a)">die Parteien vereinbaren, die Mediation zu nutzen, nachdem die Streitigkeit entstanden ist,</litera>
+          <litera buchstabe="b)">die Mediation von einem Gericht angeordnet wird,</litera>
+          <litera buchstabe="c)">nach nationalem Recht eine Pflicht zur Nutzung der Mediation entsteht, oder</litera>
+          <litera buchstabe="d)">eine Aufforderung an die Parteien im Sinne des Artikels <verweis norm="Art. 5">5</verweis> ergeht,</litera>
+ihren Wohnsitz oder gewöhnlichen Aufenthalt in einem anderen Mitgliedstaat als dem einer der anderen Parteien hat.
+        </absatz>
+        <absatz zahl="(2)">Ungeachtet des Absatzes 1 ist eine grenzüberschreitende Streitigkeit im Sinne der Artikel <verweis norm="Art. 7">7</verweis> und <verweis norm="Art. 8">8</verweis> auch eine Streitigkeit, bei der nach einer Mediation zwischen den Parteien ein Gerichts- oder ein Schiedsverfahren in einem anderen Mitgliedstaat als demjenigen eingeleitet wird, in dem die Parteien zu dem in Absatz 1 Buchstaben a, b oder c genannten Zeitpunkt ihren Wohnsitz oder gewöhnlichen Aufenthalt hatten.</absatz>
+        <absatz zahl="(3)">Der Wohnsitz im Sinne der Absätze 1 und 2 bestimmt sich nach den Artikeln <verweis norm="Art. 59">59</verweis> und <verweis norm="Art. 60">60</verweis> der Verordnung (EG) Nr. 44/2001.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Im Sinne dieser Richtlinie bezeichnet der Ausdruck
+        <litera buchstabe="a)">
+          <satz zahl="1">„Mediation“ ein strukturiertes Verfahren unabhängig von seiner Bezeichnung, in dem zwei oder mehr Streitparteien mit Hilfe eines Mediators auf freiwilliger Basis selbst versuchen, eine Vereinbarung über die Beilegung ihrer Streitigkeiten zu erzielen.</satz>
+          <satz zahl="2">Dieses Verfahren kann von den Parteien eingeleitet oder von einem Gericht vorgeschlagen oder angeordnet werden oder nach dem Recht eines Mitgliedstaats vorgeschrieben sein.</satz>
+          <satz zahl="3">Es schließt die Mediation durch einen Richter ein, der nicht für ein Gerichtsverfahren in der betreffenden Streitsache zuständig ist.</satz>
+          <satz zahl="4">Nicht eingeschlossen sind Bemühungen zur Streitbeilegung des angerufenen Gerichts oder Richters während des Gerichtsverfahrens über die betreffende Streitsache;</satz>
+        </litera>
+        <litera buchstabe="b)">„Mediator“ eine dritte Person, die ersucht wird, eine Mediation auf wirksame, unparteiische und sachkundige Weise durchzuführen, unabhängig von ihrer Bezeichnung oder ihrem Beruf in dem betreffenden Mitgliedstaat und der Art und Weise, in der sie für die Durchführung der Mediation benannt oder mit dieser betraut wurde.</litera>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Sicherstellung der Qualität der Mediation</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten fördern mit allen ihnen geeignet erscheinenden Mitteln die Entwicklung und Einhaltung von freiwilligen Verhaltenskodizes durch Mediatoren und Organisationen, die Mediationsdienste erbringen, sowie andere wirksame Verfahren zur Qualitätskontrolle für die Erbringung von Mediationsdiensten.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten fördern die Aus- und Fortbildung von Mediatoren, um sicherzustellen, dass die Mediation für die Parteien wirksam, unparteiisch und sachkundig durchgeführt wird.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Inanspruchnahme der Mediation</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Gericht, das mit einer Klage befasst wird, kann gegebenenfalls und unter Berücksichtigung aller Umstände des Falles die Parteien auffordern, die Mediation zur Streitbeilegung in Anspruch zu nehmen.</satz>
+          <satz zahl="2">Das Gericht kann die Parteien auch auffordern, an einer Informationsveranstaltung über die Nutzung der Mediation teilzunehmen, wenn solche Veranstaltungen durchgeführt werden und leicht zugänglich sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">Diese Richtlinie lässt nationale Rechtsvorschriften unberührt, nach denen die Inanspruchnahme der Mediation vor oder nach Einleitung eines Gerichtsverfahrens verpflichtend oder mit Anreizen oder Sanktionen verbunden ist, sofern diese Rechtsvorschriften die Parteien nicht daran hindern, ihr Recht auf Zugang zum Gerichtssystem wahrzunehmen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Vollstreckbarkeit einer im Mediationsverfahren erzielten Vereinbarung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten stellen sicher, dass von den Parteien — oder von einer Partei mit ausdrücklicher Zustimmung der anderen — beantragt werden kann, dass der Inhalt einer im Mediationsverfahren erzielten schriftlichen Vereinbarung vollstreckbar gemacht wird.</satz>
+          <satz zahl="2">Der Inhalt einer solchen Vereinbarung wird vollstreckbar gemacht, es sei denn, in dem betreffenden Fall steht der Inhalt der Vereinbarung dem Recht des Mitgliedstaats, in dem der Antrag gestellt wurde, entgegen oder das Recht dieses Mitgliedstaats sieht die Vollstreckbarkeit des Inhalts nicht vor.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Inhalt der Vereinbarung kann von einem Gericht oder einer anderen zuständigen öffentlichen Stelle durch ein Urteil oder eine Entscheidung oder in einer öffentlichen Urkunde nach dem Recht des Mitgliedstaats, in dem der Antrag gestellt wurde, vollstreckbar gemacht werden.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten teilen der Kommission mit, welche Gerichte oder sonstigen öffentlichen Stellen zuständig sind, einen Antrag nach den Absätzen 1 und 2 entgegenzunehmen.</absatz>
+        <absatz zahl="(4)">Die Vorschriften für die Anerkennung und Vollstreckung einer nach Absatz 1 vollstreckbar gemachten Vereinbarung in einem anderen Mitgliedstaat werden durch diesen Artikel nicht berührt.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Vertraulichkeit der Mediation</titel>
+      <text>
+        <absatz zahl="(1)">Da die Mediation in einer Weise erfolgen soll, die die Vertraulichkeit wahrt, gewährleisten die Mitgliedstaaten, sofern die Parteien nichts anderes vereinbaren, dass weder Mediatoren noch in die Durchführung des Mediationsverfahrens eingebundene Personen gezwungen sind, in Gerichts- oder Schiedsverfahren in Zivil- und Handelssachen Aussagen zu Informationen zu machen, die sich aus einem Mediationsverfahren oder im Zusammenhang mit einem solchen ergeben, es sei denn,
+          <litera buchstabe="a)">dies ist aus vorrangigen Gründen der öffentlichen Ordnung (ordre public) des betreffenden Mitgliedstaats geboten, um insbesondere den Schutz des Kindeswohls zu gewährleisten oder eine Beeinträchtigung der physischen oder psychischen Integrität einer Person abzuwenden, oder</litera>
+          <litera buchstabe="b)">die Offenlegung des Inhalts der im Mediationsverfahren erzielten Vereinbarung ist zur Umsetzung oder Vollstreckung dieser Vereinbarung erforderlich.</litera>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 steht dem Erlass strengerer Maßnahmen durch die Mitgliedstaaten zum Schutz der Vertraulichkeit der Mediation nicht entgegen.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Auswirkung der Mediation auf Verjährungsfristen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass die Parteien, die eine Streitigkeit im Wege der Mediation beizulegen versucht haben, im Anschluss daran nicht durch das Ablaufen der Verjährungsfristen während des Mediationsverfahrens daran gehindert werden, ein Gerichts- oder Schiedsverfahren hinsichtlich derselben Streitigkeit einzuleiten.</absatz>
+        <absatz zahl="(2)">Bestimmungen über Verjährungsfristen in internationalen Übereinkommen, denen Mitgliedstaaten angehören, bleiben von Absatz 1 unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Information der breiten Öffentlichkeit</titel>
+      <text>Die Mitgliedstaaten fördern mit allen ihnen geeignet erscheinenden Mitteln, insbesondere über das Internet, die Bereitstellung von Informationen für die breite Öffentlichkeit darüber, wie mit Mediatoren und Organisationen, die Mediationsdienste erbringen, Kontakt aufgenommen werden kann.</text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Informationen über zuständige Gerichte und öffentliche Stellen</titel>
+      <text>Die Kommission macht die Angaben über die zuständigen Gerichte und öffentlichen Stellen, die ihr die Mitgliedstaaten gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 3 mitteilen, mit allen geeigneten Mitteln öffentlich zugänglich.</text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Überprüfung</titel>
+      <text>
+        <satz zahl="1">Die Kommission legt dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss bis zum 21. Mai 2016 einen Bericht über die Anwendung dieser Richtlinie vor.</satz>
+        <satz zahl="2">In dem Bericht wird auf die Entwicklung der Mediation in der gesamten Europäischen Union sowie auf die Auswirkungen dieser Richtlinie in den Mitgliedstaaten eingegangen.</satz>
+        <satz zahl="3">Dem Bericht sind, soweit erforderlich, Vorschläge zur Anpassung dieser Richtlinie beizufügen.</satz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten setzen vor dem 21. Mai 2011 die Rechts- und Verwaltungsvorschriften in Kraft, die erforderlich sind, um dieser Richtlinie nachzukommen; hiervon ausgenommen ist Artikel <verweis norm="Art. 10">10</verweis>, dem spätestens bis zum 21. November 2010 nachzukommen ist.</satz>
+            <satz zahl="2">Sie setzen die Kommission unverzüglich davon in Kenntnis.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Wenn die Mitgliedstaaten diese Vorschriften erlassen, nehmen sie in den entsprechenden Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+            <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten der Bezugnahme.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten nationalen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

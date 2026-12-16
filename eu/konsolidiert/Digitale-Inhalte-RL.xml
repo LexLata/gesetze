@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie (EU) 2019/770 des Europäischen Parlaments und des Rates vom 20. Mai 2019 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen</langtitel>
+    <kurztitel>Digitale-Inhalte-RL</kurztitel>
+    <fundstelle>ABl. L 136 vom 22.5.2019, S. 1</fundstelle>
+    <ausfertigung>2019-05-20</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2019-05-22"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02019L0770-20190522"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:48:37Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand und Zweck</titel>
+      <text>Ziel dieser Richtlinie ist es, zum reibungslosen Funktionieren des Binnenmarktes beizutragen und dabei ein hohes Verbraucherschutzniveau herzustellen, indem gemeinsame Vorschriften über bestimmte Anforderungen an zwischen Unternehmern und Verbrauchern geschlossene Verträge über die Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen festgelegt werden, insbesondere die Regelungen über
+        <litera buchstabe="-">die Vertragsmäßigkeit digitaler Inhalte oder digitaler Dienstleistungen,</litera>
+        <litera buchstabe="-">die Abhilfen bei Vertragswidrigkeit oder nicht erfolgter Bereitstellung und die Art und Weise der Inanspruchnahme dieser Abhilfen, und</litera>
+        <litera buchstabe="-">die Änderung digitaler Inhalte oder digitaler Dienstleistungen.</litera>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Im Sinne dieser Richtlinie bezeichnet der Ausdruck
+        <nummer zahl="1.">„digitale Inhalte“ Daten, die in digitaler Form erstellt und bereitgestellt werden;</nummer>
+        <nummer zahl="2.">„digitale Dienstleistungen“
+          <litera buchstabe="a)">Dienstleistungen, die dem Verbraucher die Erstellung, Verarbeitung oder Speicherung von Daten in digitaler Form oder den Zugang zu solchen Daten ermöglichen, oder</litera>
+          <litera buchstabe="b)">Dienstleistungen, die die gemeinsame Nutzung der vom Verbraucher oder von anderen Nutzern der entsprechenden Dienstleistung in digitaler Form hochgeladenen oder erstellten Daten oder sonstige Interaktionen mit diesen Daten ermöglichen;</litera>
+        </nummer>
+        <nummer zahl="3.">„Waren mit digitalen Elementen“ bewegliche körperliche Gegenstände, die in einer Weise digitale Inhalte oder digitale Dienstleistungen enthalten oder mit ihnen verbunden sind, dass die Waren ihre Funktionen ohne diese digitalen Inhalte oder digitalen Dienstleistungen nicht erfüllen könnten;</nummer>
+        <nummer zahl="4.">„Integration“ die Verbindung und die Einbindung von digitalen Inhalten oder digitalen Dienstleistungen mit den bzw. in die Komponenten der digitalen Umgebung des Verbrauchers, damit die digitalen Inhalte oder digitalen Dienstleistungen gemäß den in dieser Richtlinie festgelegten Anforderungen an die Vertragsmäßigkeit genutzt werden können;</nummer>
+        <nummer zahl="5.">„Unternehmer“ jede natürliche oder juristische Person, unabhängig davon, ob letztere öffentlicher oder privater Natur ist, die in Bezug auf von dieser Richtlinie erfasste Verträge selbst oder durch eine andere Person, die in ihrem Namen oder Auftrag handelt, zu Zwecken handelt, die innerhalb ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit liegen;</nummer>
+        <nummer zahl="6.">„Verbraucher“ jede natürliche Person, die in Bezug auf von dieser Richtlinie erfasste Verträge zu Zwecken handelt, die außerhalb ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit liegen;</nummer>
+        <nummer zahl="7.">„Preis“ Geld oder eine digitale Darstellung eines Werts, das bzw. die im Austausch für die Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen geschuldet wird;</nummer>
+        <nummer zahl="8.">„personenbezogene Daten“ personenbezogene Daten im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 4">4</verweis> Nummer 1 der Verordnung (EU) 2016/679;</nummer>
+        <nummer zahl="9.">„digitale Umgebung“ Hardware, Software und Netzverbindungen aller Art, die von dem Verbraucher für den Zugang zu oder die Nutzung von digitalen Inhalten oder digitalen Dienstleistungen verwendet werden;</nummer>
+        <nummer zahl="10.">„Kompatibilität“ die Fähigkeit digitaler Inhalte oder digitaler Dienstleistungen, mit Hardware oder Software zu funktionieren, mit der digitale Inhalte oder digitale Dienstleistungen derselben Art in der Regel genutzt werden, ohne dass die digitalen Inhalte oder digitalen Dienstleistungen konvertiert werden müssen;</nummer>
+        <nummer zahl="11.">„Funktionalität“ die Fähigkeit digitaler Inhalte oder digitaler Dienstleistungen, ihre Funktionen ihrem Zweck entsprechend zu erfüllen;</nummer>
+        <nummer zahl="12.">„Interoperabilität“ die Fähigkeit digitaler Inhalte oder digitaler Dienstleistungen, mit anderer Hardware oder Software als derjenigen, mit der digitale Inhalte oder digitale Dienstleistungen derselben Art in der Regel genutzt werden, zu funktionieren;</nummer>
+        <nummer zahl="13.">„dauerhafter Datenträger“ jedes Medium, das es dem Verbraucher oder dem Unternehmer gestattet, an ihn persönlich gerichtete Informationen derart zu speichern, dass er sie in der Folge für eine für die Zwecke der Informationen angemessene Dauer einsehen kann, und das die unveränderte Wiedergabe der gespeicherten Informationen ermöglicht.</nummer>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Diese Richtlinie gilt für alle Verträge, auf deren Grundlage der Unternehmer dem Verbraucher digitale Inhalte oder digitale Dienstleistungen bereitstellt oder deren Bereitstellung zusagt und der Verbraucher einen Preis zahlt oder dessen Zahlung zusagt.</unterabsatz>
+          <unterabsatz zahl="[2]">Diese Richtlinie gilt auch, wenn der Unternehmer dem Verbraucher digitale Inhalte oder digitale Dienstleistungen bereitstellt oder deren Bereitstellung zusagt und der Verbraucher dem Unternehmer personenbezogene Daten bereitstellt oder deren Bereitstellung zusagt, außer in Fällen, in denen die vom Verbraucher bereitgestellten personenbezogenen Daten durch den Unternehmer ausschließlich zur Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen im Einklang mit dieser Richtlinie oder zur Erfüllung von vom Unternehmer einzuhaltenden rechtlichen Anforderungen verarbeitet werden und der Unternehmer diese Daten zu keinen anderen Zwecken verarbeitet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Diese Richtlinie gilt auch, wenn die digitalen Inhalte oder digitalen Dienstleistungen nach den Spezifikationen des Verbrauchers entwickelt werden.</absatz>
+        <absatz zahl="(3)">Mit Ausnahme der Artikel <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 13">13</verweis> gilt diese Richtlinie auch für alle körperlichen Datenträger, die ausschließlich als Träger digitaler Inhalte dienen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Diese Richtlinie gilt nicht für digitale Inhalte oder digitale Dienstleistungen, die im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 3 in Waren enthalten oder mit ihnen verbunden sind und gemäß einem diese Waren betreffenden Kaufvertrag mit diesen Waren bereitgestellt werden, unabhängig davon, ob diese digitalen Inhalte oder digitalen Dienstleistungen vom Verkäufer oder von einem Dritten bereitgestellt werden.</satz>
+          <satz zahl="2">Bestehen Zweifel, ob die Bereitstellung in einer Ware enthaltener oder mit ihr verbundener digitaler Inhalte oder in ihr enthaltener oder mit ihr verbundener digitaler Dienstleistungen Bestandteil des Kaufvertrags ist, so wird vermutet, dass die digitalen Inhalte oder digitalen Dienstleistungen vom Kaufvertrag umfasst sind.</satz>
+        </absatz>
+        <absatz zahl="(5)">Diese Richtlinie gilt nicht für Verträge, die Folgendes zum Gegenstand haben:
+          <litera buchstabe="a)">die Erbringung von Dienstleistungen, die keine digitalen Dienstleistungen sind, unabhängig davon, ob der Unternehmer digitale Formen oder Mittel einsetzt, um das Ergebnis der Dienstleistung zu generieren oder es dem Verbraucher zu liefern oder zu übermitteln;</litera>
+          <litera buchstabe="b)">elektronische Kommunikationsdienste im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 4 der Richtlinie (EU) 2018/1972, ausgenommen nummernunabhängige interpersonelle Kommunikationsdienste im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 7 der genannten Richtlinie;</litera>
+          <litera buchstabe="c)">Gesundheitsdienstleistungen im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Buchstabe a der Richtlinie 2011/24/EU;</litera>
+          <litera buchstabe="d)">elektronisch oder mit jeder anderen Technologie, die eine Kommunikation ermöglicht, und auf individuellen Abruf eines Empfängers erbrachte Glücksspieldienstleistungen, also Dienstleistungen, die bei Glücksspielen wie Lotterien, Kasinospielen, Pokerspielen und Wetten, einschließlich Spielen, die eine gewisse Geschicklichkeit voraussetzen, einen geldwerten Einsatz erfordern;</litera>
+          <litera buchstabe="e)">Finanzdienstleistungen im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Buchstabe b der Richtlinie 2002/65/EG;</litera>
+          <litera buchstabe="f)">Software, die der Unternehmer im Rahmen einer freien und quelloffenen Lizenz anbietet, sofern der Verbraucher keinen Preis zahlt und die vom Verbraucher bereitgestellten personenbezogenen Daten durch den Unternehmer ausschließlich zur Verbesserung der Sicherheit, der Kompatibilität oder der Interoperabilität dieser speziellen Software verarbeitet werden;</litera>
+          <litera buchstabe="g)">die Bereitstellung digitaler Inhalte, wenn die digitalen Inhalte der Öffentlichkeit auf eine andere Weise als durch Signalübermittlung als Teil einer Darbietung oder Veranstaltung, wie einer digitalen Kinovorführung, zugänglich gemacht werden;</litera>
+          <litera buchstabe="h)">digitale Inhalte, die gemäß der Richtlinie 2003/98/EG des Europäischen Parlaments und des Rates von öffentlichen Stellen der Mitgliedstaaten bereitgestellt werden.</litera>
+        </absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Unbeschadet des Absatzes 4 dieses Artikels gilt diese Richtlinie bei einem einzigen Vertrag zwischen demselben Unternehmer und demselben Verbraucher, der in einem Paket neben der Bereitstellung digitaler Inhalte oder Dienstleistungen Elemente der Bereitstellung anderer Dienstleistungen oder Waren enthält, nur für die Elemente des Vertrags, die die digitalen Inhalte bzw. Dienstleistungen betreffen.</unterabsatz>
+          <unterabsatz zahl="[2]">Artikel <verweis norm="Art. 19">19</verweis> der vorliegenden Richtlinie gilt nicht, wenn ein Paket im Sinne der Richtlinie (EU) 2018/1972 Elemente eines Internetzugangsdienstes im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 2 der Verordnung (EU) 2015/2120 des Europäischen Parlaments und des Rates oder nummerngebundener interpersoneller Kommunikationsdienste im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 6 der Richtlinie (EU) 2018/1972 umfasst.</unterabsatz>
+          <unterabsatz zahl="[3]">Unbeschadet des Artikels <verweis norm="Art. 107">107</verweis> Absatz 2 der Richtlinie (EU) 2018/1972 werden die Auswirkungen, die die Beendigung eines Elements eines Paketvertrags auf die übrigen Elemente des Paketvertrags haben kann, vom nationalen Recht geregelt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">Kollidiert eine Bestimmung dieser Richtlinie mit einer Bestimmung eines anderen Unionsrechtsakts, der einen bestimmten Sektor oder Gegenstand regelt, so hat die Bestimmung dieses anderen Unionsrechtsakts Vorrang vor dieser Richtlinie.</absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Das Unionsrecht betreffend den Schutz personenbezogener Daten gilt für alle personenbezogenen Daten, die im Zusammenhang mit Verträgen gemäß Absatz 1 verarbeitet werden.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Insbesondere lässt diese Richtlinie die Verordnung (EU) 2016/679 und die Richtlinie 2002/58/EG unberührt.</satz>
+            <satz zahl="2">Im Fall von Widersprüchen zwischen Bestimmungen dieser Richtlinie und dem Unionsrecht zum Schutz personenbezogener Daten ist letzteres maßgeblich.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">Diese Richtlinie lässt das Unionsrecht und das nationale Recht auf dem Gebiet des Urheberrechts und der verwandten Schutzrechte, einschließlich der Richtlinie 2001/29/EG des Europäischen Parlaments und des Rates, unberührt.</absatz>
+        <absatz zahl="(10)">Diese Richtlinie lässt die Freiheit der Mitgliedstaaten zur Regelung von Aspekten des allgemeinen Vertragsrechts, wie der Bestimmungen über das Zustandekommen, die Wirksamkeit, die Nichtigkeit oder die Wirkungen eines Vertrags einschließlich der Folgen der Vertragsbeendigung, soweit diese Aspekte nicht in dieser Richtlinie geregelt werden, oder zur Regelung des Rechts auf Schadensersatz unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Grad der Harmonisierung</titel>
+      <text>Sofern in dieser Richtlinie nichts anderes bestimmt ist, dürfen die Mitgliedstaaten in ihrem nationalen Recht keine von den Bestimmungen dieser Richtlinie abweichenden Vorschriften aufrechterhalten oder einführen; dies gilt auch für strengere oder weniger strenge Vorschriften zur Gewährleistung eines anderen Verbraucherschutzniveaus.</text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Bereitstellung der digitalen Inhalte oder digitaler Dienstleistungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Unternehmer stellt die digitalen Inhalte oder digitalen Dienstleistungen dem Verbraucher bereit.</satz>
+          <satz zahl="2">Sofern die Parteien nichts anderes vereinbart haben, stellt der Unternehmer die digitalen Inhalte oder digitalen Dienstleistungen nach Vertragsschluss unverzüglich bereit.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Unternehmer hat die Verpflichtung zur Bereitstellung erfüllt, sobald
+          <litera buchstabe="a)">die digitalen Inhalte oder jedes Mittel, die/das für den Zugang zu den digitalen Inhalten oder deren Herunterladen geeignet ist, dem Verbraucher oder einer von ihm zu diesem Zweck bestimmten körperlichen oder virtuellen Einrichtung zur Verfügung gestellt oder zugänglich gemacht worden ist;</litera>
+          <litera buchstabe="b)">die digitale Dienstleistung dem Verbraucher oder einer von ihm zu diesem Zweck bestimmten körperlichen oder virtuellen Einrichtung zugänglich gemacht worden ist.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Vertragsmäßigkeit der digitalen Inhalte oder digitalen Dienstleistungen</titel>
+      <text>Der Unternehmer stellt dem Verbraucher digitale Inhalte oder digitale Dienstleistungen bereit, die unbeschadet des Artikels <verweis norm="Art. 10">10</verweis> und soweit jeweils anwendbar, die Anforderungen der Artikel <verweis norm="Art. 7">7</verweis>, <verweis norm="Art. 8">8</verweis> und <verweis norm="Art. 9">9</verweis> erfüllen.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Subjektive Anforderungen an die Vertragsmäßigkeit</titel>
+      <text>Die digitalen Inhalte oder digitalen Dienstleistungen sind vertragsgemäß, wenn sie, soweit zutreffend, insbesondere
+        <litera buchstabe="a)">hinsichtlich der Beschreibung, Quantität und Qualität, der Funktionalität, der Kompatibilität, der Interoperabilität und sonstiger Merkmale den Anforderungen entsprechen, die sich aus dem Vertrag ergeben;</litera>
+        <litera buchstabe="b)">sich für einen bestimmten vom Verbraucher angestrebten Zweck eignen, den der Verbraucher dem Unternehmer spätestens bei Vertragsschluss zur Kenntnis gebracht hat und dem der Unternehmer zugestimmt hat;</litera>
+        <litera buchstabe="c)">den Anforderungen des Vertrags entsprechend mit sämtlichem Zubehör, sämtlichen Anleitungen — einschließlich zur Installation — und Kundendienst bereitgestellt werden und</litera>
+        <litera buchstabe="d)">wie im Vertrag bestimmt aktualisiert werden.</litera>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Objektive Anforderungen an die Vertragsmäßigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Zusätzlich zur Einhaltung der subjektiven Anforderungen an die Vertragsmäßigkeit müssen die digitalen Inhalte oder digitalen Dienstleistungen
+          <litera buchstabe="a)">sich für die Zwecke eignen, für die digitale Inhalte oder digitale Dienstleistungen derselben Art in der Regel genutzt werden, soweit anwendbar unter Berücksichtigung des geltenden Unions- und nationalen Rechts, technischer Normen oder, in Ermangelung solcher technischer Normen, anwendbarer sektorspezifischer Verhaltenskodizes;</litera>
+          <litera buchstabe="b)">der Quantität, den Eigenschaften und den Leistungsmerkmalen — darunter Funktionalität, Kompatibilität, Zugänglichkeit, Kontinuität und Sicherheit — entsprechen, die bei digitalen Inhalten oder digitalen Dienstleistungen derselben Art üblich sind und die der Verbraucher aufgrund der Art der digitalen Inhalte oder digitalen Dienstleistungen und unter Berücksichtigung öffentlicher Erklärungen, die von dem Unternehmer oder anderen Personen in vorhergehenden Gliedern der Vertragskette oder in deren Namen insbesondere in der Werbung oder auf dem Etikett abgegeben werden, vernünftigerweise erwarten kann, es sei denn, der Unternehmer weist nach, dass
+            <litera buchstabe="i)">der Unternehmer die betreffende öffentliche Erklärung nicht kannte und vernünftigerweise nicht kennen konnte,</litera>
+            <litera buchstabe="ii)">die öffentliche Erklärung bis zum Zeitpunkt des Vertragsschlusses in derselben oder einer vergleichbaren Weise wie jener, in der sie abgegeben wurde, berichtigt worden ist, oder</litera>
+            <litera buchstabe="iii)">die Entscheidung, die digitalen Inhalte oder digitalen Dienstleistungen zu erwerben, nicht durch die öffentliche Erklärung beeinflusst worden sein konnte;</litera>
+          </litera>
+          <litera buchstabe="c)">soweit zutreffend mit dem Zubehör und den Anleitungen, deren Erhalt der Verbraucher vernünftigerweise erwarten kann, bereitgestellt werden und</litera>
+          <litera buchstabe="d)">der durch den Unternehmer vor Vertragsschluss zur Verfügung gestellten Testversion oder Voranzeige der digitalen Inhalte oder digitalen Dienstleistungen entsprechen.</litera>
+        </absatz>
+        <absatz zahl="(2)">Der Unternehmer stellt sicher, dass der Verbraucher über Aktualisierungen, einschließlich Sicherheitsaktualisierungen, die für den Erhalt der Vertragsmäßigkeit der digitalen Inhalte und digitalen Dienstleistungen erforderlich sind, informiert wird und dass diese ihm bereitgestellt werden, und zwar während des Zeitraums,
+          <litera buchstabe="a)">in dem die digitalen Inhalte oder digitalen Dienstleistungen im Rahmen des Vertrags bereitzustellen sind, wenn der Vertrag eine fortlaufende Bereitstellung über einen Zeitraum vorsieht, oder</litera>
+          <litera buchstabe="b)">den der Verbraucher aufgrund der Art und des Zwecks der digitalen Inhalte oder digitalen Dienstleistungen und unter Berücksichtigung der Umstände und der Art des Vertrags vernünftigerweise erwarten kann, wenn der Vertrag eine einmalige Bereitstellung oder eine Reihe einzelner Bereitstellungen vorsieht.</litera>
+        </absatz>
+        <absatz zahl="(3)">Installiert der Verbraucher Aktualisierungen, die ihm vom Unternehmer in Übereinstimmung mit Absatz 2 bereitgestellt wurden, nicht innerhalb einer angemessenen Frist, so haftet der Unternehmer nicht für eine etwaige Vertragswidrigkeit, die allein auf das Fehlen der entsprechenden Aktualisierung zurückzuführen ist, sofern
+          <litera buchstabe="a)">der Unternehmer den Verbraucher über die Verfügbarkeit der Aktualisierung und darüber, welche Folgen es hat, wenn der Verbraucher diese nicht installiert, informiert hat und</litera>
+          <litera buchstabe="b)">die Tatsache, dass der Verbraucher die Aktualisierung nicht oder unsachgemäß installiert hat, nicht auf eine vom Unternehmer bereitgestellte mangelhafte Installationsanleitung zurückzuführen ist.</litera>
+        </absatz>
+        <absatz zahl="(4)">Sieht ein Vertrag die fortlaufende Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen über einen Zeitraum vor, so müssen die digitalen Inhalte oder digitalen Dienstleistungen während des gesamten Zeitraums vertragsgemäß sein.</absatz>
+        <absatz zahl="(5)">Es liegt keine Vertragswidrigkeit im Sinne der Absätze 1 oder 2 vor, wenn der Verbraucher zum Zeitpunkt des Vertragsschlusses eigens darüber in Kenntnis gesetzt wurde, dass ein bestimmtes Merkmal der digitalen Inhalte oder digitalen Dienstleistungen von den in den Absätzen 1 und 2 vorgesehenen objektiven Anforderungen an die Vertragsmäßigkeit abweicht, und er bei Vertragsschluss diese Abweichung ausdrücklich und gesondert akzeptiert hat.</absatz>
+        <absatz zahl="(6)">Sofern die Vertragsparteien nichts anderes vereinbart haben, müssen digitale Inhalte oder digitale Dienstleistungen in der zum Zeitpunkt des Vertragsschlusses neuesten verfügbaren Version bereitgestellt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Unsachgemäße Integration der digitalen Inhalte oder digitalen Dienstleistungen</titel>
+      <text>Jede durch die unsachgemäße Integration der digitalen Inhalte oder digitalen Dienstleistungen in die digitale Umgebung des Verbrauchers verursachte Vertragswidrigkeit ist als Vertragswidrigkeit der digitalen Inhalte oder digitalen Dienstleistungen anzusehen, wenn
+        <litera buchstabe="a)">die digitalen Inhalte oder digitalen Dienstleistungen vom Unternehmer oder unter seiner Verantwortung integriert wurden oder</litera>
+        <litera buchstabe="b)">die digitalen Inhalte oder digitalen Dienstleistungen vom Verbraucher zu integrieren waren und die unsachgemäße Integration auf eine mangelhafte, vom Unternehmer bereitgestellte Anleitung zurückzuführen ist.</litera>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Rechte Dritter</titel>
+      <text>Wenn eine Beschränkung, die sich aus der Verletzung von Rechten Dritter — insbesondere von Rechten des geistigen Eigentums — ergibt, die Nutzung der digitalen Inhalte oder digitalen Dienstleistungen im Sinne der Artikel <verweis norm="Art. 7">7</verweis> und <verweis norm="Art. 8">8</verweis> verhindert oder einschränkt, stellen die Mitgliedstaaten sicher, dass der Verbraucher Anspruch auf die Abhilfen bei Vertragswidrigkeit gemäß Artikel <verweis norm="Art. 14">14</verweis> hat, es sei denn, im nationalen Recht ist in solchen Fällen die Nichtigkeit oder Aufhebung des Vertrags über die Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen vorgesehen.</text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Haftung des Unternehmers</titel>
+      <text>
+        <absatz zahl="(1)">Der Unternehmer haftet für jede nicht in Übereinstimmung mit Artikel <verweis norm="Art. 5">5</verweis> erfolgte Bereitstellung der digitalen Inhalte oder Dienstleistungen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Sieht ein Vertrag eine einmalige Bereitstellung oder eine Reihe einzelner Bereitstellungen vor, so haftet der Unternehmer unbeschadet des Artikels <verweis norm="Art. 8">8</verweis> Absatz 2 Buchstabe b für jede Vertragswidrigkeit im Sinne der Artikel <verweis norm="Art. 7">7</verweis>, <verweis norm="Art. 8">8</verweis> und <verweis norm="Art. 9">9</verweis>, die zum Zeitpunkt der Bereitstellung besteht.</unterabsatz>
+          <unterabsatz zahl="[2]">Ist der Unternehmer gemäß dem nationalen Recht nur für Vertragswidrigkeiten haftbar, die innerhalb eines bestimmten Zeitraums nach der Bereitstellung offenbar werden, so beträgt dieser Zeitraum unbeschadet des Artikels <verweis norm="Art. 8">8</verweis> Absatz 2 Buchstabe b nicht weniger als zwei Jahre ab dem Zeitpunkt der Bereitstellung.</unterabsatz>
+          <unterabsatz zahl="[3]">Unterliegen die Ansprüche nach Artikel <verweis norm="Art. 14">14</verweis> gemäß dem nationalen Recht unter anderem oder ausschließlich einer Verjährungsfrist, so stellen die Mitgliedstaaten sicher, dass es diese Verjährungsfrist dem Verbraucher ermöglicht, die Abhilfen nach Artikel <verweis norm="Art. 14">14</verweis> bei einer Vertragswidrigkeit, die zu dem in Unterabsatz 1 genannten Zeitpunkt besteht und innerhalb des in Unterabsatz 2 genannten Zeitraums offenbar wird, in Anspruch zu nehmen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Sieht ein Vertrag eine fortlaufende Bereitstellung über einen Zeitraum vor, so haftet der Unternehmer für eine Vertragswidrigkeit im Sinne der Artikel <verweis norm="Art. 7">7</verweis>, <verweis norm="Art. 8">8</verweis> und <verweis norm="Art. 9">9</verweis>, die während des Zeitraums, in dem die digitalen Inhalte oder Dienstleistungen aufgrund des Vertrags bereitzustellen sind, eintritt oder offenbar wird.</unterabsatz>
+          <unterabsatz zahl="[2]">Unterliegen die Ansprüche nach Artikel <verweis norm="Art. 14">14</verweis> gemäß dem nationalen Recht unter anderem oder ausschließlich einer Verjährungsfrist, so stellen die Mitgliedstaaten sicher, dass es diese Verjährungsfrist den Verbrauchern ermöglicht, die Abhilfen nach Artikel <verweis norm="Art. 14">14</verweis> bei einer Vertragswidrigkeit, die während des in Unterabsatz 1 genannten Zeitraums eintritt oder offenbar wird, in Anspruch zu nehmen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Beweislast</titel>
+      <text>
+        <absatz zahl="(1)">Die Beweislast dafür, dass die digitalen Inhalte oder digitalen Dienstleistungen im Einklang mit Artikel <verweis norm="Art. 5">5</verweis> bereitgestellt wurden, trägt der Unternehmer.</absatz>
+        <absatz zahl="(2)">In den Fällen nach Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 trägt der Unternehmer bei einer Vertragswidrigkeit, die innerhalb eines Jahres nach Bereitstellung der digitalen Inhalte oder digitalen Dienstleistungen offenbar wird, die Beweislast dafür, dass die digitalen Inhalte oder digitalen Dienstleistungen zu dem Zeitpunkt der Bereitstellung in vertragsgemäßem Zustand waren.</absatz>
+        <absatz zahl="(3)">In den Fällen nach Artikel <verweis norm="Art. 11">11</verweis> Absatz 3 trägt der Unternehmer für eine Vertragswidrigkeit, die während des Zeitraums, in dem die digitalen Inhalte oder digitalen Dienstleistungen im Rahmen des Vertrags bereitzustellen sind, offenbar wird, die Beweislast dafür, dass die digitalen Inhalte oder digitalen Dienstleistungen während dieses Zeitraums in vertragsgemäßem Zustand waren.</absatz>
+        <absatz zahl="(4)">Die Absätze 2 und 3 finden keine Anwendung, wenn der Unternehmer nachweist, dass die digitale Umgebung des Verbrauchers in Bezug auf die technischen Anforderungen der digitalen Inhalte oder digitalen Dienstleistungen nicht kompatibel ist, und wenn er den Verbraucher vor Vertragsschluss in klarer und verständlicher Weise von diesen Anforderungen in Kenntnis gesetzt hat.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der Verbraucher arbeitet mit dem Unternehmer zusammen, soweit dies vernünftigerweise notwendig und möglich ist, um festzustellen, ob die Ursache für die Vertragswidrigkeit der digitalen Inhalte oder Dienstleistungen zu dem in Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 oder Absatz 3 genannten Zeitpunkt in der digitalen Umgebung des Verbrauchers lag.</satz>
+          <satz zahl="2">Die Pflicht zur Zusammenarbeit ist auf die technisch verfügbaren Mittel beschränkt, die für den Verbraucher den geringsten Eingriff darstellen.</satz>
+          <satz zahl="3">Kommt der Verbraucher seiner Pflicht zur Zusammenarbeit nicht nach und hat der Unternehmer den Verbraucher vor Vertragsschluss in klarer und verständlicher Weise von dieser Pflicht in Kenntnis gesetzt, trägt der Verbraucher die Beweislast dafür, dass die Vertragswidrigkeit zu dem in Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 bzw. 3 genannten Zeitpunkt vorlag.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Abhilfe bei nicht erfolgter Bereitstellung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Hat der Unternehmer die digitalen Inhalte oder digitalen Dienstleistungen nicht gemäß Artikel <verweis norm="Art. 5">5</verweis> bereitgestellt, so fordert der Verbraucher den Unternehmer auf, die digitalen Inhalte oder Dienstleistungen bereitzustellen.</satz>
+          <satz zahl="2">Versäumt es der Unternehmer daraufhin, die digitalen Inhalte oder Dienstleistungen unverzüglich oder innerhalb einer ausdrücklich zwischen den Vertragsparteien vereinbarten zusätzlichen Frist bereitzustellen, so ist der Verbraucher zur Beendigung des Vertrags berechtigt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 findet keine Anwendung und der Verbraucher ist zur sofortigen Beendigung des Vertrags berechtigt, wenn
+          <litera buchstabe="a)">der Unternehmer erklärt hat oder aus den Umständen eindeutig zu erkennen ist, dass er die digitalen Inhalte oder Dienstleistungen nicht bereitstellen wird;</litera>
+          <litera buchstabe="b)">der Verbraucher und der Unternehmer vereinbart haben oder aus den den Vertragsschluss begleitenden Umständen eindeutig zu erkennen ist, dass für den Verbraucher ein bestimmter Zeitpunkt für die Bereitstellung von wesentlicher Bedeutung ist, und der Unternehmer es versäumt, die digitalen Inhalte oder Dienstleistungen bis zu oder zu diesem Zeitpunkt bereitzustellen.</litera>
+        </absatz>
+        <absatz zahl="(3)">Beendet der Verbraucher den Vertrag gemäß Absatz 1 oder Absatz 2 des vorliegenden Artikels, so finden die Artikel <verweis norm="Art. 15">15</verweis> bis <verweis norm="Art. 18">18</verweis> entsprechend Anwendung.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Abhilfen bei Vertragswidrigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Bei Vertragswidrigkeit hat der Verbraucher unter den in diesem Artikel genannten Bedingungen Anspruch auf Herstellung des vertragsgemäßen Zustands der digitalen Inhalte oder digitalen Dienstleistungen, auf eine anteilmäßige Preisminderung oder auf Beendigung des Vertrags.</absatz>
+        <absatz zahl="(2)">Der Verbraucher hat Anspruch auf Herstellung des vertragsgemäßen Zustands der digitalen Inhalte oder digitalen Dienstleistungen, es sei denn, dies wäre unmöglich oder würde dem Unternehmer Kosten verursachen, die unter Berücksichtigung aller Umstände des Einzelfalls unverhältnismäßig wären; zu diesen Umständen zählt Folgendes:
+          <litera buchstabe="a)">der Wert, den die digitalen Inhalte oder digitalen Dienstleistungen hätten, wenn keine Vertragswidrigkeit vorläge, und</litera>
+          <litera buchstabe="b)">die Bedeutung der Vertragswidrigkeit.</litera>
+        </absatz>
+        <absatz zahl="(3)">Der Unternehmer hat den vertragsgemäßen Zustand der digitalen Inhalte oder digitalen Dienstleistungen gemäß Absatz 2 innerhalb einer angemessenen Frist, nachdem er vom Verbraucher von der Vertragswidrigkeit in Kenntnis gesetzt wurde, unentgeltlich und ohne erhebliche Unannehmlichkeiten für den Verbraucher herzustellen, wobei die Art der digitalen Inhalte oder digitalen Dienstleistungen und der Zweck, für den der Verbraucher die digitalen Inhalte oder digitalen Dienstleistungen benötigt, zu berücksichtigen sind.</absatz>
+        <absatz zahl="(4)">Der Verbraucher hat Anspruch entweder auf eine anteilmäßige Minderung des Preises gemäß Absatz 5, wenn die digitalen Inhalte oder digitalen Dienstleistungen gegen Zahlung eines Preises bereitgestellt werden, oder auf Beendigung des Vertrags gemäß Absatz 6, wenn einer der folgenden Fälle vorliegt:
+          <litera buchstabe="a)">Die Herstellung des vertragsgemäßen Zustands der digitalen Inhalte oder digitalen Dienstleistungen ist gemäß Absatz 2 unmöglich oder unverhältnismäßig;</litera>
+          <litera buchstabe="b)">der Unternehmer hat den vertragsgemäßen Zustand der digitalen Inhalte oder digitalen Dienstleistungen nicht gemäß Absatz 3 hergestellt;</litera>
+          <litera buchstabe="c)">eine Vertragswidrigkeit tritt trotz des Versuchs des Unternehmers ein, den vertragsgemäßen Zustand der digitalen Inhalte oder digitalen Dienstleistungen herzustellen;</litera>
+          <litera buchstabe="d)">die Vertragswidrigkeit ist derart schwerwiegend, dass eine sofortige Preisminderung oder Beendigung des Vertrags gerechtfertigt ist; oder</litera>
+          <litera buchstabe="e)">der Unternehmer hat erklärt oder es ist klar aus den Umständen zu erkennen, dass er den vertragsgemäßen Zustand der digitalen Inhalte oder digitalen Dienstleistungen nicht innerhalb einer angemessenen Frist bzw. nicht ohne erhebliche Unannehmlichkeiten für den Verbraucher herstellen wird.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die Preisminderung bemisst sich nach dem Verhältnis, in dem der verminderte Wert der dem Verbraucher bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen zu dem Wert steht, den die digitalen Inhalte oder digitalen Dienstleistungen gehabt hätten, wenn sie vertragsgemäß gewesen wären.</unterabsatz>
+          <unterabsatz zahl="[2]">Ist in dem Vertrag festgelegt, dass die digitalen Inhalte oder digitalen Dienstleistungen über einen Zeitraum gegen Zahlung eines Preises bereitgestellt werden, so gilt die Preisminderung für den Zeitraum, in dem die digitalen Inhalte oder digitalen Dienstleistungen nicht in vertragsgemäßem Zustand waren.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Wurden die digitalen Inhalte oder digitalen Dienstleistungen gegen Zahlung eines Preises bereitgestellt, so ist der Verbraucher nur dann berechtigt, den Vertrag zu beenden, wenn die Vertragswidrigkeit nicht geringfügig ist.</satz>
+          <satz zahl="2">Der Unternehmer trägt die Beweislast dafür, dass die Vertragswidrigkeit geringfügig ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Ausübung des Rechts auf Beendigung des Vertrags</titel>
+      <text>Der Verbraucher übt sein Recht auf Vertragsbeendigung durch eine Erklärung an den Unternehmer aus, die seinen Entschluss zur Vertragsbeendigung zum Ausdruck bringt.</text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Pflichten des Unternehmers im Fall der Beendigung des Vertrags</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Im Fall der Beendigung des Vertrags hat der Unternehmer dem Verbraucher alle im Rahmen des Vertrags gezahlten Beträge zurückzuerstatten.</unterabsatz>
+          <unterabsatz zahl="[2]">In Fällen, in denen der Vertrag die Bereitstellung der digitalen Inhalte oder digitalen Dienstleistungen gegen Zahlung eines Preises und über einen Zeitraum vorsieht und in denen die digitalen Inhalte oder digitalen Dienstleistungen während eines Zeitraums vor der Beendigung des Vertrags in vertragsgemäßem Zustand waren, hat der Unternehmer dem Verbraucher jedoch nur den Anteil des gezahlten Preises zurückzuerstatten, der dem Zeitraum entspricht, in dem die digitalen Inhalte oder digitalen Dienstleistungen nicht in vertragsgemäßem Zustand waren, sowie gegebenenfalls den Teil des Preises, den der Verbraucher im Voraus für den verbleibenden Zeitraum des Vertrags — wenn dieser nicht beendet worden wäre — gezahlt hat.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">In Bezug auf personenbezogene Daten des Verbrauchers hat der Unternehmer die gemäß der Verordnung (EU) 2016/679 geltenden Verpflichtungen einzuhalten.</absatz>
+        <absatz zahl="(3)">Der Unternehmer darf Inhalte, die nicht personenbezogene Daten sind, und die vom Verbraucher bei der Nutzung der vom Unternehmer bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen bereitgestellt oder erstellt wurden, nicht verwenden, es sei denn, diese Inhalte
+          <litera buchstabe="a)">haben außerhalb des Kontextes der von dem Unternehmer bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen keinen Nutzen,</litera>
+          <litera buchstabe="b)">hängen ausschließlich mit der Nutzung der von dem Unternehmer bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen durch den Verbraucher zusammen,</litera>
+          <litera buchstabe="c)">wurden vom Unternehmer mit anderen Daten aggregiert und können nicht oder nur mit unverhältnismäßigem Aufwand disaggregiert werden oder</litera>
+          <litera buchstabe="d)">wurden vom Verbraucher gemeinsam mit anderen erzeugt, und andere Verbraucher können die Inhalte weiterhin nutzen.</litera>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Mit Ausnahme der in Absatz 3 Buchstaben a, b oder c genannten Fälle stellt der Unternehmer dem Verbraucher auf dessen Ersuchen alle Inhalte, die nicht personenbezogene Daten sind, bereit, welche vom Verbraucher bei der Nutzung der vom Unternehmer bereitgestellten digitalen Inhalte oder digitalen Dienstleistungen bereitgestellt oder erstellt wurden.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Verbraucher ist berechtigt, diese digitalen Inhalte unentgeltlich, ohne Behinderung durch den Unternehmer, innerhalb einer angemessenen Frist und in einem allgemein gebräuchlichen und maschinenlesbaren Format wiederzuerlangen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Der Unternehmer darf jede weitere Nutzung der digitalen Inhalte oder digitalen Dienstleistungen durch den Verbraucher unterbinden, insbesondere indem er unbeschadet des Absatzes 4 den Zugang des Verbrauchers zu den digitalen Inhalten oder digitalen Dienstleistungen oder das Nutzerkonto des Verbrauchers sperrt.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Pflichten des Verbrauchers im Fall der Beendigung des Vertrags</titel>
+      <text>
+        <absatz zahl="(1)">Nach Beendigung des Vertrags hat der Verbraucher die Nutzung der digitalen Inhalte bzw. digitalen Dienstleistungen sowie deren Zurverfügungstellung an Dritte zu unterlassen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Sofern die digitalen Inhalte auf einem körperlichen Datenträger bereitgestellt wurden, hat der Verbraucher auf Aufforderung und auf Kosten des Unternehmers den körperlichen Datenträger dem Unternehmer unverzüglich zurückzusenden.</satz>
+          <satz zahl="2">Beschließt der Unternehmer, die Rückgabe des körperlichen Datenträgers zu fordern, so muss diese Aufforderung innerhalb von 14 Tagen ab dem Tag erfolgen, an dem der Unternehmer über den Entschluss des Verbrauchers, den Vertrag zu beenden, in Kenntnis gesetzt wurde.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Verbraucher ist für die Nutzung der digitalen Inhalte oder digitalen Dienstleistungen vor Beendigung des Vertrags in dem Zeitraum, in dem die digitalen Inhalte oder digitalen Dienstleistungen nicht in vertragsgemäßem Zustand waren, nicht zahlungspflichtig.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Fristen und Zahlungsmittel für die Erstattung durch den Unternehmer</titel>
+      <text>
+        <absatz zahl="(1)">Jede Erstattung, die der Unternehmer dem Verbraucher gemäß Artikel <verweis norm="Art. 14">14</verweis> Absatz 4 und 5 oder gemäß Artikel <verweis norm="Art. 16">16</verweis> Absatz 1 aufgrund einer Preisminderung oder der Beendigung des Vertrags schuldet, hat unverzüglich und in jedem Fall innerhalb von 14 Tagen ab dem Tag, an dem der Unternehmer über den Entschluss des Verbrauchers, sein Recht auf eine Preisminderung oder auf Beendigung des Vertrags in Anspruch zu nehmen, in Kenntnis gesetzt wurde, zu erfolgen.</absatz>
+        <absatz zahl="(2)">Der Unternehmer nimmt die Erstattung unter Verwendung der gleichen Zahlungsmittel vor, die der Verbraucher zur Zahlung der digitalen Inhalte oder digitalen Dienstleistungen verwendet hat, es sei denn, der Verbraucher stimmt ausdrücklich einer anderslautenden Vereinbarung zu, und vorausgesetzt, dass für den Verbraucher infolge einer solchen Erstattung keine Gebühren anfallen.</absatz>
+        <absatz zahl="(3)">Der Unternehmer berechnet dem Verbraucher für die Erstattung keine Gebühr.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Änderung der digitalen Inhalte oder digitalen Dienstleistungen</titel>
+      <text>
+        <absatz zahl="(1)">Über das zur Erhaltung der Vertragsmäßigkeit der digitalen Inhalte oder digitalen Dienstleistungen gemäß den Artikeln <verweis norm="Art. 7">7</verweis> und <verweis norm="Art. 8">8</verweis> erforderliche Maß hinausgehende Änderungen der digitalen Inhalte oder digitalen Dienstleistungen, die dem Vertrag zufolge dem Verbraucher während eines Zeitraums bereitzustellen oder zugänglich zu machen sind, können vom Unternehmer vorgenommen werden, wenn die folgenden Bedingungen erfüllt sind:
+          <litera buchstabe="a)">Der Vertrag gestattet eine solche Änderung und enthält einen triftigen Grund dafür;</litera>
+          <litera buchstabe="b)">die Änderung ist für den Verbraucher nicht mit zusätzlichen Kosten verbunden;</litera>
+          <litera buchstabe="c)">der Verbraucher wird in klarer und verständlicher Weise von der Änderung in Kenntnis gesetzt und</litera>
+          <litera buchstabe="d)">in den in Absatz 2 genannten Fällen wird der Verbraucher innerhalb einer angemessenen Frist im Voraus mittels eines dauerhaften Datenträgers über Merkmale und Zeitpunkt der Änderung und über sein Recht, den Vertrag gemäß Absatz 2 zu beenden, oder über die Möglichkeit, die digitalen Inhalte oder digitalen Dienstleistungen gemäß Absatz 4 unverändert beizubehalten, unterrichtet.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Verbraucher ist berechtigt, den Vertrag zu beenden, falls durch die Änderung der Zugang des Verbrauchers zu den digitalen Inhalten oder digitalen Dienstleistungen oder deren Nutzung durch den Verbraucher beeinträchtigt wird, es sei denn, diese Beeinträchtigung ist nur geringfügig.</satz>
+          <satz zahl="2">In diesem Fall ist der Verbraucher berechtigt, den Vertrag innerhalb von 30 Tagen nach Eingang der Information oder nach dem Zeitpunkt unentgeltlich zu beenden, zu dem die digitalen Inhalte oder digitalen Dienstleistungen vom Unternehmer geändert wurden, je nachdem, welcher Zeitpunkt der spätere ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">Beendet der Verbraucher den Vertrag auf der Grundlage von Absatz 2 dieses Artikels, so gelten die Artikel <verweis norm="Art. 15">15</verweis> bis <verweis norm="Art. 18">18</verweis> entsprechend.</absatz>
+        <absatz zahl="(4)">Die Absätze 2 und 3 des vorliegenden Artikels finden keine Anwendung, wenn der Unternehmer dem Verbraucher ermöglicht hat, die digitalen Inhalte oder digitalen Dienstleistungen ohne zusätzliche Kosten unverändert beizubehalten, und wenn die Vertragsmäßigkeit der digitalen Inhalte oder digitalen Dienstleistungen gewahrt bleibt.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Rückgriffsansprüche</titel>
+      <text>
+        <satz zahl="1">Haftet der Unternehmer dem Verbraucher für die nicht erfolgte oder die nicht vertragsgemäße Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen infolge eines Handelns oder Unterlassens einer Person in vorhergehenden Gliedern der Vertragskette, ist der Unternehmer berechtigt, den oder die innerhalb der gewerblichen Vertragskette Haftenden in Regress zu nehmen.</satz>
+        <satz zahl="2">Welche Person der Unternehmer in Regress nehmen kann, sowie die diesbezüglichen Maßnahmen und Bedingungen für die Geltendmachung der Rückgriffsansprüche bestimmt das nationale Recht.</satz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Rechtsdurchsetzung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass angemessene und wirksame Mittel vorhanden sind, mit denen die Einhaltung dieser Richtlinie sichergestellt wird.</absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannten Mittel schließen Vorschriften ein, nach denen eine oder mehrere der folgenden nach den nationalen Rechtsvorschriften bestimmten Einrichtungen die Gerichte oder die zuständigen Verwaltungsbehörden nach Maßgabe des jeweiligen nationalen Rechts anrufen können, um die Anwendung der nationalen Vorschriften zur Umsetzung dieser Richtlinie sicherzustellen:
+          <litera buchstabe="a)">öffentliche Einrichtungen oder ihre Vertreter,</litera>
+          <litera buchstabe="b)">Verbraucherverbände, die ein berechtigtes Interesse am Schutz der Verbraucher haben,</litera>
+          <litera buchstabe="c)">Berufsverbände, die ein berechtigtes Interesse daran haben, tätig zu werden,</litera>
+          <litera buchstabe="d)">Einrichtungen, Organisationen oder Vereinigungen ohne Gewinnerzielungsabsicht, die im Bereich des Schutzes der Rechte und Freiheiten von betroffenen Personen in Bezug auf den Schutz ihrer personenbezogenen Daten tätig sind, wie in Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 80">80</verweis> der Verordnung (EU) 2016/679 beschrieben.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Zwingender Charakter</titel>
+      <text>
+        <absatz zahl="(1)">Vertragsklauseln, die die Anwendung nationaler Maßnahmen zur Umsetzung dieser Richtlinie zum Nachteil des Verbrauchers ausschließen, davon abweichen oder deren Wirkungen abändern, bevor der Verbraucher dem Unternehmer die nicht erfolgte Bereitstellung oder die Vertragswidrigkeit zur Kenntnis gebracht hat oder bevor der Unternehmer dem Verbraucher die Änderung der digitalen Inhalte oder digitalen Dienstleistungen gemäß Artikel <verweis norm="Art. 19">19</verweis> zur Kenntnis gebracht hat, sind für den Verbraucher nicht bindend, es sei denn, diese Richtlinie bestimmt etwas anderes.</absatz>
+        <absatz zahl="(2)">Diese Richtlinie hindert den Unternehmer nicht daran, dem Verbraucher Vertragsbedingungen anzubieten, die über den in dieser Richtlinie vorgesehenen Schutz hinausgehen.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Änderungen der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG</titel>
+      <text>
+        <absatz zahl="(1)">Im Anhang der Verordnung (EU) 2017/2394 wird folgende Nummer eingefügt:
+          <litera buchstabe="„28.">Richtlinie (EU) 2019/770 des Europäischen Parlaments und des Rates vom 20. Mai 2019 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen (ABl. L 136 vom 22.5.2019, S. 1)“.</litera>
+        </absatz>
+        <absatz zahl="(2)">In Anhang I der Richtlinie 2009/22/EG wird folgende Nummer eingefügt:
+          <litera buchstabe="„17.">Richtlinie (EU) 2019/770 des Europäischen Parlaments und des Rates vom 20. Mai 2019 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen (ABl. L 136 vom 22.5.2019, S. 1)“.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Bis zum 1. Juli 2021 erlassen und veröffentlichen die Mitgliedstaaten die erforderlichen Rechts- und Verwaltungsvorschriften, um dieser Richtlinie nachzukommen.</satz>
+            <satz zahl="2">Sie setzen die Kommission umgehend davon in Kenntnis.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Sie wenden diese Vorschriften ab dem 1. Januar 2022 an.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Bei Erlass dieser Vorschriften nehmen die Mitgliedstaaten in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf die vorliegende Richtlinie Bezug.</satz>
+            <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Die Mitgliedstaaten teilen der Kommission den Wortlaut der nationalen Vorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Bestimmungen dieser Richtlinie gelten für die Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen, die ab dem 1. Januar erfolgt mit Ausnahme der Artikel <verweis norm="Art. 19">19</verweis> und <verweis norm="Art. 20">20</verweis> dieser Richtlinie, die nur auf Verträge Anwendung finden, die ab diesem Tag geschlossen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Überprüfung</titel>
+      <text>
+        <satz zahl="1">Die Kommission überprüft die Anwendung dieser Richtlinie spätestens am 12. Juni 2024 und legt dem Europäischen Parlament, dem Rat und dem Europäischen Wirtschafts- und Sozialausschuss einen Bericht vor.</satz>
+        <satz zahl="2">In dem Bericht ist unter anderem zu prüfen, ob es einer Harmonisierung der Vorschriften für Verträge über die Bereitstellung digitaler Inhalte oder digitaler Dienstleistungen, die nicht von dieser Richtlinie erfasst sind, bedarf, einschließlich Verträge über die Bereitstellung gegen Erbringung einer Gegenleistung in Form von Werbung.</satz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

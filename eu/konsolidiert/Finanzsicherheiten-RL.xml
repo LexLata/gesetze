@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie 2002/47/EG des Europäischen Parlaments und des Rates vom 6. Juni 2002 über Finanzsicherheiten</langtitel>
+    <kurztitel>Finanzsicherheiten-RL</kurztitel>
+    <fundstelle>ABl. L 168 vom 27.6.2002, S. 43</fundstelle>
+    <ausfertigung>2002-06-06</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2022-08-12"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02002L0047-20220812"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:49:23Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <absatz zahl="(1)">Diese Richtlinie legt eine Gemeinschaftsregelung für die Finanzsicherheiten fest, die den Anforderungen der Absätze 2 und 5 genügen bzw. gemäß den Absätzen 4 und 5 bestellt wurden.</absatz>
+        <absatz zahl="(2)">Sowohl der Sicherungsnehmer als auch der Sicherungsgeber muss einer der folgenden Kategorien angehören:
+          <litera buchstabe="a)">öffentlich-rechtliche Körperschaften, mit Ausnahme von Unternehmen, die mit einer öffentlichen Garantie ausgestattet sind, sofern sie nicht durch die Buchstaben b) bis e) erfasst werden, einschließlich
+            <litera buchstabe="i)">der öffentlichen Stellen der Mitgliedstaaten, die für die Verwaltung der Schulden der öffentlichen Hand zuständig sind oder daran mitwirken, und</litera>
+            <litera buchstabe="ii)">der öffentlichen Stellen der Mitgliedstaaten, die berechtigt sind, Konten für Kunden zu führen,</litera>
+          </litera>
+          <litera buchstabe="b)">Zentralbanken, die Europäische Zentralbank, die Bank für Internationalen Zahlungsausgleich, multilaterale Entwicklungsbanken gemäß Anhang VI Teil 1 Abschnitt 4 der Richtlinie 2006/48/EG des Europäischen Parlaments und des Rates vom 14. Juni 2006 über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (Neufassung), der Internationale Währungsfonds und die Europäische Investitionsbank,</litera>
+          <litera buchstabe="c)">beaufsichtigte Finanzinstitute, einschließlich der
+            <litera buchstabe="i)">Kreditinstitute im Sinne von Artikel <verweis norm="Art. 4">4</verweis> Nummer 1 der Richtlinie 2006/48/EG einschließlich der in Artikel <verweis norm="Art. 2">2</verweis> derselben Richtlinie bezeichneten Institute,</litera>
+            <litera buchstabe="ii)">Wertpapierfirmen im Sinne von Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 Nummer 1 der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über Märkte für Finanzinstrumente,</litera>
+            <litera buchstabe="iii)">Finanzinstitute im Sinne von Artikel <verweis norm="Art. 4">4</verweis> Nummer 5 der Richtlinie 2006/48/EG,</litera>
+            <litera buchstabe="iv)">Versicherungsunternehmen im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Buchstabe a der Richtlinie 92/49/EWG des Rates vom 18. Juni 1992 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Direktversicherung (mit Ausnahme der Lebensversicherung) und Versicherungsunternehmen im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 1 Buchstabe a der Richtlinie 2002/83/EG des Europäischen Parlaments und des Rates vom 5. November 2002 über Lebensversicherungen,</litera>
+            <litera buchstabe="v)">Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 der Richtlinie 85/611/EWG des Rates vom 20. Dezember 1985 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW),</litera>
+            <litera buchstabe="vi)">Verwaltungsgesellschaften im Sinne von Artikel <verweis norm="Art. 1a">1a</verweis> Absatz 2 der Richtlinie 85/611/EWG,</litera>
+          </litera>
+          <litera buchstabe="d)">zentrale Vertragsparteien, Verrechnungsstellen und Clearingstellen im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Buchstabe c) bzw. Buchstabe d) bzw. Buchstabe e) der Richtlinie 98/26/EG und vergleichbare Einrichtungen, die einer Aufsicht nach dem Recht eines Mitgliedstaats unterliegen und für Terminkontrakt-, Options- und Derivatemärkte fungieren, soweit sie nicht bereits von der genannten Richtlinie erfasst werden sowie juristische Personen, die als Treuhänder oder Vertreter für eine oder mehrere Personen tätig sind, insbesondere für Anleihegläubiger oder Inhaber sonstiger verbriefter Forderungen oder für eine Einrichtung im Sinne der Buchstaben a) bis d),</litera>
+          <litera buchstabe="e)">andere als natürliche Personen sowie Einzelkaufleute und Personengesellschaften, sofern die andere Vertragspartei eine Einrichtung im Sinne der Buchstaben a) bis d) ist.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten können Finanzsicherheiten aus dem Anwendungsbereich dieser Richtlinie ausnehmen, wenn eine der Vertragsparteien der Kategorie unter Absatz 2 Buchstabe e) angehört.</unterabsatz>
+          <unterabsatz zahl="[2]">Wenn ein Mitgliedstaat von dieser Möglichkeit Gebrauch macht, teilt er dies der Kommission mit, welche die übrigen Mitgliedstaaten unterrichtet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <litera buchstabe="a)">Finanzsicherheiten sind eine Barsicherheit, Finanzinstrumente oder Kreditforderungen.</litera>
+          <litera buchstabe="b)">Die Mitgliedstaaten können Finanzsicherheiten aus dem Anwendungsbereich dieser Richtlinie ausnehmen, wenn es sich dabei um eigene Anteile des Sicherungsgebers, Anteile an verbundenen Unternehmen im Sinne der Richtlinie 83/349/EWG vom 13. Juni 1983 über den konsolidierten Abschluss oder Anteile an Unternehmen handelt, die ausschließlich dazu dienen, das Eigentum an zentralen Produktionsmitteln für den Geschäftsbetrieb des Sicherungsgebers oder an Immobilien innezuhaben.</litera>
+          <litera buchstabe="c)">Die Mitgliedstaaten können vom Anwendungsbereich dieser Richtlinie Kreditforderungen ausschließen, bei denen der Schuldner ein Verbraucher im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Buchstabe a der Richtlinie 2008/48/EG des Europäischen Parlaments und des Rates vom 23. April 2008 über Verbraucherkreditverträge oder ein Kleinstunternehmen oder kleines Unternehmen im Sinne von Artikel <verweis norm="Art. 1">1</verweis> und Artikel <verweis norm="Art. 2">2</verweis> Absätze 2 und 3 des Anhangs der Empfehlung 2003/361/EG der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen ist, sofern es sich bei dem Sicherungsnehmer oder dem Sicherungsgeber dieser Kreditforderungen nicht um ein Institut gemäß Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe b dieser Richtlinie handelt.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Diese Richtlinie gilt für besitzgebundene Finanzsicherheiten, bei denen die Besitzverschaffung schriftlich nachgewiesen werden kann.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Der Nachweis der Besitzverschaffung muss die Identifizierung der betreffenden Finanzsicherheit ermöglichen.</satz>
+            <satz zahl="2">Hierfür gilt u. a. als ausreichend, wenn im Effektengiro übertragbare Wertpapiere dem maßgeblichen Konto gutgeschrieben wurden oder ein entsprechendes Guthaben in solchen Wertpapieren besteht oder wenn die Barsicherheit einem bezeichneten Konto gutgeschrieben wurde oder ein entsprechendes Barguthaben besteht.</satz>
+            <satz zahl="3">Bei Kreditforderungen ist die Aufnahme in eine Liste von Kreditforderungen, die dem Sicherungsnehmer in schriftlicher oder rechtlich gleichwertiger Form übermittelt wird, ausreichend, um die Forderung zu identifizieren und ihre Bestellung als Finanzsicherheit zwischen den Parteien nachzuweisen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Unbeschadet des Unterabsatzes 2 können die Mitgliedstaaten vorsehen, dass die Aufnahme in eine Liste von Kreditforderungen, die schriftlich oder in rechtlich gleichwertiger Form dem Sicherungsnehmer übermittelt wird, ebenfalls ausreicht, um die Forderung zu identifizieren und ihre Bestellung als Finanzsicherheit gegenüber dem Schuldner und/oder Dritten nachzuweisen.</unterabsatz>
+          <unterabsatz zahl="[4]">Diese Richtlinie gilt für Finanzsicherheiten, deren Bestellung schriftlich oder in rechtlich gleichwertiger Form nachgewiesen werden kann.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Die Artikel <verweis norm="Art. 4">4</verweis> bis <verweis norm="Art. 7">7</verweis> dieser Richtlinie gelten nicht für Beschränkungen der Durchsetzung von Sicherheitsvereinbarungen oder Beschränkungen der Wirksamkeit von Finanzsicherheitsvereinbarungen in Form eines beschränkten dinglichen Rechts, Glattstellungs-Saldierungsvereinbarungen oder Aufrechnungsvereinbarungen, die aufgrund von Titel IV Kapitel V bzw. Kapitel VI der Richtlinie 2014/59/EU des Europäischen Parlaments und des Rates oder von Titel V Kapitel III Abschnitt 3 bzw. Kapitel IV der Verordnung (EU) 2021/23 des Europäischen Parlaments und des Rates auferlegt werden, oder für vergleichbare Beschränkungen, die durch ähnliche Befugnisse im Recht eines Mitgliedstaats auferlegt werden, damit Institute gemäß Absatz 2 Buchstabe c Ziffer iv bzw. Buchstabe d des vorliegenden Artikels, für die mindestens den in Titel IV Kapitel VII der Richtlinie 2014/59/EU bzw. in Titel V Kapitel V der Verordnung (EU) 2021/23 genannten Garantien gleichwertige Sicherheiten vorgesehen sind, ordentlich aufgelöst werden können.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Für die Zwecke dieser Richtlinie gelten folgende Begriffsbestimmungen:
+          <litera buchstabe="a)">„Finanzsicherheit“ ist eine Sicherheit, die in Form der Vollrechtübertragung oder in Form eines beschränkten dinglichen Sicherungsrechts bestellt wird; hierbei ist unerheblich, ob diese Geschäfte einem Rahmenvertrag oder allgemeinen Geschäftsbedingungen unterliegen oder nicht.</litera>
+          <litera buchstabe="b)">„Finanzsicherheit in Form der Vollrechtsübertragung“ ist die vollständige Übereignung bzw. Zession eines Finanzaktivums oder die Übertragung aller Rechte daran zum Zwecke der Besicherung oder anderweitigen Deckung von Verbindlichkeiten; hierzu gehören auch Wertpapierpensionsgeschäfte.</litera>
+          <litera buchstabe="c)">„Finanzsicherheit in Form eines beschränkten dinglichen Rechts“ ist ein Sicherungsrecht an einem Finanzaktivum durch einen Sicherungsgeber, wobei das volle oder bedingte/beschränkte Eigentum oder die Inhaberschaft an der Sicherheit zum Zeitpunkt der Bestellung beim Sicherungsgeber verbleibt.</litera>
+          <litera buchstabe="d)">„Barsicherheit“ ist ein in beliebiger Währung auf einem Konto gutgeschriebener Betrag oder vergleichbare Geldforderungen, beispielsweise Geldmarkt-Sichteinlagen.</litera>
+          <litera buchstabe="e)">„Finanzinstrumente“ sind Aktien und andere, diesen gleichzustellende Wertpapiere, Schuldverschreibungen und sonstige verbriefte und unverbriefte Schuldtitel, die auf dem Kapitalmarkt gehandelt werden können, und alle anderen üblicherweise gehandelten Titel, die zum Erwerb solcher Aktien, Schuldverschreibungen oder anderer Wertpapiere durch Zeichnung, Kauf oder Austausch berechtigen oder zu einer Barzahlung führen, mit Ausnahme von Zahlungsmitteln, einschließlich Anteilen an Organismen für gemeinsame Anlagen, Geldmarktinstrumenten sowie jegliche Rechte oder Ansprüche im Zusammenhang mit irgendeinem der vorgenannten Aktiva.</litera>
+          <litera buchstabe="f)">„Maßgebliche Verbindlichkeiten“ sind Verbindlichkeiten, die durch Finanzsicherheiten besichert sind und ein Recht auf Barzahlung und/oder Lieferung von Finanzinstrumenten begründen.<zeilenumbruch/>Maßgebliche Verbindlichkeiten können ganz oder teilweise bestehen aus
+            <litera buchstabe="i)">gegenwärtigen oder künftigen, bedingten oder unbedingten, fälligen oder betagten Verbindlichkeiten (einschließlich solcher, die aus einem Rahmenvertrag oder einer ähnlichen Vereinbarung erwachsen),</litera>
+            <litera buchstabe="ii)">Verbindlichkeiten einer anderen Person als der des Sicherungsgebers gegenüber dem Sicherungsnehmer oder</litera>
+            <litera buchstabe="iii)">Verbindlichkeiten, die lediglich allgemein oder ihrer Art nach bestimmt oder bestimmbar sind und gelegentlich entstehen.</litera>
+          </litera>
+          <litera buchstabe="g)">„Im Effektengiro übertragbare Wertpapiere“ sind Finanzsicherheiten in Form von Finanzinstrumenten, bei denen die Eigentumsverhältnisse durch einen Registereintrag oder eine Buchung auf einem von einem Intermediär oder für den Intermediär selbst geführten Depotkonto nachgewiesen werden.</litera>
+          <litera buchstabe="h)">„Maßgebliches Konto“ ist in Bezug auf im Effektengiro übertragbare Wertpapiere, die als Finanzsicherheit gestellt werden, das Register oder Depotkonto — das auch vom Sicherungsnehmer selbst geführt werden kann —, in dem der maßgebliche Eintrag bzw. auf dem die maßgebliche Buchung erfolgt, aufgrund deren der Sicherungnehmer die Sicherheit erlangt.</litera>
+          <litera buchstabe="i)">„Sicherheit derselben Art“ ist
+            <litera buchstabe="i)">in Bezug auf Barsicherheiten die Zahlung eines Betrags in gleicher Höhe und gleicher Währung;</litera>
+            <litera buchstabe="ii)">in Bezug auf Finanzinstrumente ein anderes Finanzinstrument desselben Emittenten oder Schuldners, das Bestandteil derselben Emission oder Serie ist, auf den gleichen Nennwert und die gleiche Währung lautet und das gleiche Recht verbrieft; hierzu zählen, sofern vereinbart, auch Vermögenswerte, die infolge eines Ereignisses, das die als Finanzsicherheit gestellten Finanzinstrumente betrifft, an die Stelle des Finanzinstruments treten.</litera>
+          </litera>
+          <litera buchstabe="j)">„Liquidationsverfahren“ ist ein Gesamtverfahren, bei dem das Vermögen verwertet und der Erlös in angemessener Weise unter den Gläubigern, Anteilseignern oder Mitgliedern verteilt wird, wozu das Tätigwerden einer Behörde oder eines Gerichts erforderlich ist; dazu zählen auch Gesamtverfahren, die durch einen Vergleich oder eine ähnliche Maßnahme abgeschlossen werden; es ist unerheblich, ob das Verfahren infolge Zahlungsunfähigkeit eröffnet wird oder nicht oder ob es freiwillig oder zwangsweise eingeleitet wird.</litera>
+          <litera buchstabe="k)">„Sanierungsmaßnahmen“ sind Maßnahmen, die das Tätigwerden einer Behörde oder eines Gerichts mit dem Ziel beinhalten, die finanzielle Lage zu sichern oder wieder herzustellen, und die die bestehenden Rechte Dritter beeinträchtigen; dazu zählen unter anderem auch Maßnahmen, die die Aussetzung der Zahlungen, die Aussetzung der Vollstreckungsmaßnahmen oder eine Kürzung der Forderungen beinhalten.</litera>
+          <litera buchstabe="l)">„Verwertungs- bzw. Beendigungsfall“ ist eine Vertragsverletzung oder jedes Ereignis, das die Vertragsparteien kraft Vereinbarung einer Vertragsverletzung gleichstellen, bei deren/dessen Eintreten der Sicherungsnehmer vertraglich oder kraft Gesetzes zur Verwertung bzw. Aneignung der Finanzsicherheit bzw. zur Aufrechnung infolge Beendigung („close out netting“) berechtigt ist.</litera>
+          <litera buchstabe="m)">„Verfügungsrecht“ ist das Recht des Inhabers eines beschränkten dinglichen Sicherungsrechts an einem Finanzaktivum, über dieses Aktivum vereinbarungsgemäß als Eigentümer zu verfügen.</litera>
+          <litera buchstabe="n)">„Aufrechnung infolge Beendigung“ („close out netting“) ist eine vertragliche Bestimmung im Rahmen der Bestellung einer Finanzsicherheit bzw. einer Vereinbarung, die die Bestellung einer Finanzsicherheit umfasst, oder — sofern nichts vereinbart wurde — eine Rechtsvorschrift, wonach der Eintritt eines Verwertungs- bzw. Beendigungsfalls (im Wege der Verrechnung, Aufrechnung oder auf andere Weise) Folgendes nach sich zieht:
+            <litera buchstabe="i)">die entsprechenden Verpflichtungen werden entweder sofort fällig und in eine Zahlungsverpflichtung in Höhe ihres geschätzten aktuellen Werts umgewandelt oder beendigt und durch einen entsprechenden Zahlungsanspruch ersetzt und/oder</litera>
+            <litera buchstabe="ii)">der Wert der beiderseits fälligen finanziellen Verpflichtungen wird ermittelt, wobei die Partei mit den höheren Verbindlichkeiten den errechneten Nettosaldo an die andere Partei zu zahlen hat.</litera>
+          </litera>
+          <litera buchstabe="o)">„Kreditforderungen“ sind Geldforderungen aus einer Vereinbarung, aufgrund derer ein Kreditinstitut im Sinne von Artikel <verweis norm="Art. 4">4</verweis> Nummer 1 der Richtlinie 2006/48/EG, einschließlich der in Artikel <verweis norm="Art. 2">2</verweis> jener Richtlinie bezeichneten Institute, einen Kredit in Form eines Darlehens gewährt.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">„Bestellung“ bzw. „bestellt“ im Sinne dieser Richtlinie bedeutet, dass dem Sicherungsnehmer oder seinem Vertreter eine Finanzsicherheit geliefert oder im Wege des Effektengiros gutgeschrieben wurde oder ihnen auf sonstige Weise der Besitz oder die Kontrolle daran verschafft wurde, sofern er den Besitz oder die Kontrolle nicht bereits innehatte.</satz>
+          <satz zahl="2">Der Besitzverschaffung gemäß dieser Richtlinie steht nicht entgegen, dass der Sicherungsgeber Anspruch auf Rückgewähr bestellter Sicherheiten im Austausch gegen andere Sicherheiten oder auf Rückgewähr überschüssiger Sicherheiten hat oder im Falle von Kreditforderungen bis auf Weiteres die Erträge aus diesen Forderungen einziehen kann.</satz>
+        </absatz>
+        <absatz zahl="(3)">„Schriftlich“ im Sinne dieser Richtlinie bezeichnet auch die elektronische Aufzeichnung sowie jede andere Art der Aufzeichnung mittels eines dauerhaften Datenträgers.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Formerfordernisse</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten verlangen nicht, dass die Bestellung und die Wirksamkeit einer Finanzsicherheit sowie die prozessuale Beweisführung bei einer Finanzsicherheit oder die Besitzverschaffung an einer Finanzsicherheit von der Erfüllung von Formerfordernissen abhängen.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Werden Kreditforderungen als Finanzsicherheit gestellt, verlangen die Mitgliedstaaten unbeschadet von Artikel <verweis norm="Art. 1">1</verweis> Absatz 5 nicht, dass ihre Bestellung, ihre Wirksamkeit, ihr Abschluss, ihr Rang, ihre Vollstreckbarkeit oder ihre prozessuale Beweisführung von der Erfüllung von Formerfordernissen wie der Registrierung oder der Anzeige an den Schuldner der als Sicherheit bestellten Forderung abhängen.</satz>
+            <satz zahl="2">Die Mitgliedstaaten können jedoch Formerfordernisse wie die Anzeige an den Schuldner oder eine Registrierungen zum Zwecke des Abschlusses, der Rangsicherung, der Vollstreckbarkeit oder der prozessualen Beweisführung gegenüber dem Schuldner oder Dritten beibehalten.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Bis zum 30. Juni 2014 unterrichtet die Kommission das Europäische Parlament und den Rat darüber, ob die Bestimmungen dieses Absatzes weiterhin angemessen sind.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 hindert nicht, dass diese Richtlinie für besitzgebundene Finanzsicherheiten gilt, bei denen die Besitzverschaffung schriftlich nachgewiesen werden kann, und sofern die Bestellung der Finanzsicherheit schriftlich oder in rechtlich gleichwertiger Form nachgewiesen werden kann.</absatz>
+        <absatz zahl="(3)">Unbeschadet der Richtlinie 93/13/EWG des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen und einzelstaatlicher Vorschriften über missbräuchliche Vertragsklauseln stellen die Mitgliedstaaten sicher, dass die Schuldner von Kreditforderungen auf folgende Rechte schriftlich oder in rechtlich gleichwertiger Form rechtswirksam verzichten können:
+          <litera buchstabe="i)">ihre Rechte auf Aufrechnung gegenüber dem Gläubiger der Kreditforderung und gegenüber Personen, an die der Gläubiger die Kreditforderung abgetreten, verpfändet oder anderweitig als Sicherheit eingesetzt hat, und</litera>
+          <litera buchstabe="ii)">ihre aus Bestimmungen zum Bankgeheimnis erwachsenden Rechte, die anderenfalls den Gläubiger der Kreditforderungen daran hindern oder in seinen Möglichkeiten beschränken würden, Auskünfte über die Kreditforderung oder den Schuldner — mit Blick auf eine Verwendung der Kreditforderung als Sicherheit — zu erteilen.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Verwertung der Sicherheit</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass im Verwertungs- bzw. Beendigungsfall der Sicherungsnehmer jede in Form eines beschränkten dinglichen Sicherungsrechts bestellte Finanzsicherheit vereinbarungsgemäß wie folgt verwerten kann:
+          <litera buchstabe="a)">bei Finanzinstrumenten durch Verkauf oder Aneignung und anschließende Verrechnung ihres Werts mit den maßgeblichen Verbindlichkeiten oder Verwendung an Zahlungs statt;</litera>
+          <litera buchstabe="b)">bei Barsicherheiten durch Aufrechnung des Betrags gegen die maßgeblichen Verbindlichkeiten oder durch Verwendung an Zahlungs statt;</litera>
+          <litera buchstabe="c)">bei Kreditforderungen durch Veräußerung oder Einziehung und anschließende Verrechnung ihres Werts mit den maßgeblichen Verbindlichkeiten oder Verwendung an Zahlungs statt.</litera>
+        </absatz>
+        <absatz zahl="(2)">Eine Aneignung ist nur möglich, wenn
+          <litera buchstabe="a)">die Parteien dies bei der Bestellung des Sicherungsrechts vereinbart haben und</litera>
+          <litera buchstabe="b)">die Sicherungsvereinbarung eine Bewertung der Finanzinstrumente und Kreditforderungen ermöglicht.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Mitgliedstaaten, die am 27. Juni 2002 eine Aneignung nicht zulassen, sind nicht verpflichtet, die Aneignung anzuerkennen.</unterabsatz>
+          <unterabsatz zahl="[2]">Wenn ein Mitgliedstaat von dieser Möglichkeit Gebrauch macht, teilt er dies der Kommission mit, welche ihrerseits die übrigen Mitgliedstaaten unterrichtet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Finanzsicherheiten können vorbehaltlich der Bedingungen der Sicherheitsvereinbarung in der vorgenannten Weise verwertet werden, ohne dass
+          <litera buchstabe="a)">eine Verwertungsandrohung erforderlich ist;</litera>
+          <litera buchstabe="b)">ein Gericht, ein Beauftragter einer öffentlichen Stelle oder eine andere Person den Verwertungsbedingungen zugestimmt haben muss;</litera>
+          <litera buchstabe="c)">die Verwertung mittels einer Auktion oder auf eine andere vorgeschriebene Art und Weise stattfinden muss oder</litera>
+          <litera buchstabe="d)">eine zusätzliche Wartefrist verstrichen sein muss.</litera>
+        </absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten stellen sicher, dass eine Finanzsicherheit vereinbarungsgemäß wirksam werden kann, auch wenn gegenüber dem Sicherungsgeber oder -nehmer ein Liquidationsverfahren eröffnet wurde oder Sanierungsmaßnahmen eingeleitet wurden oder das Verfahren bzw. die Maßnahmen andauern.</absatz>
+        <absatz zahl="(6)">Etwaige Verpflichtungen nach einzelstaatlichem Recht, die Ver- oder Bewertung von Finanzsicherheiten und die Ermittlung der Höhe der maßgeblichen Verbindlichkeiten nach wirtschaftlichen Gesichtspunkten vorzunehmen, werden von diesem Artikel und den Artikeln <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 6">6</verweis> und <verweis norm="Art. 7">7</verweis> nicht berührt.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Verfügungsrecht über Finanzsicherheiten in Form eines beschränkten dinglichen Sicherungsrechts</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass der Sicherungsnehmer, soweit bei der Bestellung der Finanzsicherheit vorgesehen, ein Verfügungsrecht über Finanzsicherheiten in Form eines beschränkten dinglichen Sicherungsrechts ausüben kann.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Übt ein Sicherungsnehmer ein Verfügungsrecht aus, geht er damit die Verpflichtung ein, eine Sicherheit derselben Art zu beschaffen, die spätestens zum Fälligkeitstermin der maßgeblichen Verbindlichkeiten an die Stelle der ursprünglichen Sicherheit tritt.</unterabsatz>
+          <unterabsatz zahl="[2]">Wahlweise kann der Sicherungsnehmer zum Fälligkeitstermin der maßgeblichen Verbindlichkeiten entweder Sicherheiten derselben Art rückübereignen oder, soweit in der Sicherungsvereinbarung vorgesehen, den Wert der Sicherheiten derselben Art gegen die maßgeblichen Verbindlichkeiten aufrechnen oder die Sicherheiten an Zahlungs statt verwenden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die in Erfüllung der Verpflichtung gemäß Absatz 2 Unterabsatz 1 beschaffte Sicherheit derselben Art ist Gegenstand derselben Vereinbarung über die Bestellung einer Finanzsicherheit in Form eines beschränkten dinglichen Rechts wie die ursprüngliche Sicherheit und wird so behandelt, als wäre sie zum selben Zeitpunkt wie diese bestellt worden.</absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten stellen sicher, dass die vereinbarungsgemäßen Rechte des Sicherungsnehmers in Bezug auf die von ihm in Erfüllung der Verpflichtung gemäß Absatz 2 Unterabsatz 1 beschaffte Finanzsicherheit nicht dadurch unwirksam oder nichtig werden, dass er gemäß diesem Artikel über die Finanzsicherheit verfügt.</absatz>
+        <absatz zahl="(5)">Tritt ein Verwertungs- bzw. Beendigungsfall ein, bevor eine in Absatz 2 Unterabsatz 1 beschriebene Verpflichtung erfüllt wurde, so kann diese Verpflichtung in die Aufrechnung infolge Beendigung einbezogen werden.</absatz>
+        <absatz zahl="(6)">Dieser Artikel gilt nicht für Kreditforderungen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Anerkennung von Finanzsicherheiten in Form der Vollrechtsübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass eine Finanzsicherheit in Form der Vollrechtsübertragung vereinbarungsgemäß wirksam werden kann.</absatz>
+        <absatz zahl="(2)">Tritt ein Verwertungs- bzw. Beendigungsfall ein, bevor der Sicherungsnehmer seine Verpflichtung zur Rückübereignung einer Sicherheit derselben Art gemäß einer Vereinbarung über die Bestellung einer Finanzsicherheit in Form der Vollrechtsübertragung erfüllt hat, kann diese Verpflichtung in die Aufrechnung infolge Beendigung einbezogen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Anerkennung der Aufrechnung infolge Beendigung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass die Aufrechnung infolge Beendigung vereinbarungsgemäß wirksam werden kann,
+          <litera buchstabe="a)">auch wenn gegenüber dem Sicherungsgeber oder -nehmer ein Liquidationsverfahren eröffnet wurde oder Sanierungsmaßnahmen eingeleitet wurden oder das Verfahren bzw. die Maßnahmen andauern, und/oder</litera>
+          <litera buchstabe="b)">ungeachtet behaupteter Zessionen, gerichtlicher oder sonstiger Pfändungen oder anderweitiger Verfügungen über jene Rechte.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten stellen sicher, dass die Erfordernisse gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 4 für die Aufrechnung infolge Beendigung nicht gelten, sofern die Parteien nicht etwas anderes vereinbaren.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Nichtanwendung bestimmter Insolvenzbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass die Bestellung einer Finanzsicherheit sowie die Besitzverschaffung daran nicht allein deshalb für unwirksam oder nichtig erklärt oder rückgängig gemacht werden dürfen, weil die Bestellung oder die Besitzverschaffung
+          <litera buchstabe="a)">am Tag der Eröffnung eines Liquidationsverfahrens oder der Einleitung von Sanierungsmaßnahmen, jedoch vor Erlass des hierfür erforderlichen Gerichtsbeschlusses oder Verwaltungsakts, oder</litera>
+          <litera buchstabe="b)">innerhalb eines bestimmten Zeitraums vor der Eröffnung eines Liquidationsverfahrens oder der Einleitung von Sanierungsmaßnahmen oder vor dem Erlass eines Gerichtsbeschlusses oder Verwaltungsakts oder vor sonstigen Maßnahmen oder Ereignissen im Laufe derartiger Verfahren bzw. Maßnahmen erfolgte.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten stellen sicher, dass die Bestellung einer Finanzsicherheit oder die Besicherung einer Verbindlichkeit oder die Besitzverschaffung an einer Finanzsicherheit, die am Tag der Eröffnung, jedoch nach der Eröffnung eines Liquidationsverfahrens oder der Einleitung von Sanierungsmaßnahmen erfolgt, rechtlich verbindlich und absolut wirksam ist, wenn der Sicherungsnehmer nachweisen kann, dass er von der Eröffnung des Verfahrens bzw. der Einleitung der Maßnahmen keine Kenntnis hatte und auch nicht haben konnte.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Enthält die Sicherungsvereinbarung entweder
+            <litera buchstabe="a)">die Verpflichtung, eine Finanzsicherheit bzw. eine zusätzliche Finanzsicherheit zu bestellen, um Änderungen im Wert der Finanzsicherheit oder im Betrag der maßgeblichen Verbindlichkeit Rechnung zu tragen, oder</litera>
+            <litera buchstabe="b)">das Recht, eine Finanzsicherheit zurückzuverlangen, wenn dafür als Ersatz oder im Austausch eine Finanzsicherheit gleichen Werts bestellt wird,</litera>
+so stellen die Mitgliedstaaten sicher, dass die Bestellung einer Finanzsicherheit, einer zusätzlichen Finanzsicherheit oder einer Finanzsicherheit als Ersatz oder im Austausch gemäß einer solchen Verpflichtung bzw. einem solchen Recht nicht allein deswegen als unwirksam angesehen oder rückgängig gemacht oder für nichtig erklärt werden kann, weil
+          </satz>
+          <satz zahl="2">
+            <litera buchstabe="i)">sie am Tag der Eröffnung eines Liquidationsverfahrens oder der Einleitung von Sanierungsmaßnahmen, jedoch vor dem Erlass des hierfür erforderlichen Gerichtsbeschlusses oder Verwaltungsakts oder innerhalb eines bestimmten Zeitraums vor der Eröffnung eines Liquidationsverfahrens oder der Einleitung von Sanierungsmaßnahmen oder vor dem Erlass eines Gerichtsbeschlusses oder Verwaltungsakts oder vor sonstigen Maßnahmen oder Ereignissen im Laufe derartiger Verfahren bzw. Maßnahmen erfolgte oder</litera>
+            <litera buchstabe="ii)">die maßgebliche Verbindlichkeit vor der Bestellung der Finanzsicherheit, der zusätzlichen Finanzsicherheit oder der Ersatz- bzw. Austauschsicherheit entstanden ist.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(4)">Unbeschadet der Absätze 1 bis 3 berührt diese Richtlinie nicht die allgemeinen einzelstaatlichen Insolvenzvorschriften in Bezug auf die Anfechtbarkeit oder Nichtigkeit von Geschäften, die während des in Absatz 1 Buchstabe b) und Absatz 3 Ziffer i) genannten Zeitraums getätigt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Internationales Privatrecht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die in Absatz 2 genannten Regelungsgegenstände im Hinblick auf im Effektengiro übertragbare Wertpapiere unterliegen dem Recht des Landes, in dem das maßgebliche Konto geführt wird.</satz>
+          <satz zahl="2">Der Verweis auf das Recht eines Landes ist als Sachnormverweisung zu verstehen, d. h. es wird jegliche Vorschrift ausgeschlossen, die für die jeweilige Rechtsfrage auf das Recht eines anderen Staates verweist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die von Absatz 1 erfassten Regelungsgegenstände sind:
+          <litera buchstabe="a)">Rechtsnatur und dingliche Wirkung von im Effektengiro übertragbaren Wertpapieren;</litera>
+          <litera buchstabe="b)">Anforderungen an eine in jeder Hinsicht wirksame Bestellung eines Sicherungsrechts an im Effektengiro übertragbaren Wertpapieren und die Besitzverschaffung an solchen Wertpapieren sowie generell die für die absolute Wirksamkeit der Bestellung und Besitzverschaffung erforderlichen Rechtshandlungen;</litera>
+          <litera buchstabe="c)">die Frage, ob das Eigentum oder sonstige dingliche Rechte an im Effektengiro übertragbaren Wertpapieren durch das Eigentum oder sonstige dingliche Rechte eines Dritten verdrängt werden oder diesem gegenüber nachrangig sind oder ein gutgläubiger Erwerb eingetreten ist;</litera>
+          <litera buchstabe="d)">Schritte, die zur Verwertung von im Effektengiro übertragbaren Wertpapieren nach Eintritt des Verwertungs- bzw. Beendingungsfalls erforderlich sind.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9a">
+      <bezeichnung>Artikel 9a</bezeichnung>
+      <titel>Richtlinie 2008/48/EG, Richtlinie 2014/59/EU und Verordnung (EU) 2021/23</titel>
+      <text>Diese Richtlinie gilt unbeschadet der Richtlinie 2008/48/EG, der Richtlinie 2014/59/EU und der Verordnung (EU) 2021/23.</text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Bericht der Kommission</titel>
+      <text>Spätestens am 27. Dezember 2006 legt die Kommission dem Europäischen Parlament und dem Rat einen Bericht über die Anwendung dieser Richtlinie, insbesondere der Artikel <verweis norm="Art. 1">1</verweis> Absatz 3, Artikel <verweis norm="Art. 4">4</verweis> Absatz 3 und Artikel <verweis norm="Art. 5">5</verweis> vor und unterbreitet gegebenenfalls Vorschläge für ihre Überprüfung.</text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <unterabsatz zahl="[1]">
+          <satz zahl="1">Die Mitgliedstaaten setzen die Rechts- und Verwaltungsvorschriften in Kraft, die erforderlich sind, um dieser Richtlinie spätestens ab dem 27. Dezember 2003 nachzukommen.</satz>
+          <satz zahl="2">Sie setzen die Kommission unverzüglich davon in Kenntnis.</satz>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">
+          <satz zahl="1">Wenn die Mitgliedstaaten diese Vorschriften erlassen, nehmen sie in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+          <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten der Bezugnahme.</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am Tag ihrer Veröffentlichung im Amtsblatt der Europäischen Gemeinschaften in Kraft.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an alle Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

@@ -1,0 +1,1460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EU) 2023/956 des Europäischen Parlaments und des Rates vom 10. Mai 2023 zur Schaffung eines CO2-Grenzausgleichssystems</langtitel>
+    <kurztitel>CBAM</kurztitel>
+    <fundstelle>ABl. L 130 vom 16.5.2023, S. 52</fundstelle>
+    <ausfertigung>2023-05-10</ausfertigung>
+    <fassung art="original"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R0956"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:47:56Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="000">
+      <bezeichnung>Erwägungsgründe</bezeichnung>
+    </gliederung>
+    <norm id="E1" typ="erwaegungsgrund">
+      <bezeichnung>E1</bezeichnung>
+      <text>
+        <satz zahl="1">Die Kommission hat in ihrer Mitteilung vom 11. Dezember 2019 mit dem Titel „Der europäische Grüne Deal“ eine neue Wachstumsstrategie vorgestellt.</satz>
+        <satz zahl="2">Mit dieser Strategie soll sich die Union zu einer fairen und wohlhabenden Gesellschaft mit einer modernen, ressourceneffizienten und wettbewerbsfähigen Wirtschaft wandeln, in der spätestens im Jahr 2050 keine Nettoemissionen (Emissionen nach Abzug des Abbaus) von Treibhausgasen (im Folgenden „Treibhausgasemissionen“) mehr freigesetzt werden und das Wirtschaftswachstum von der Ressourcennutzung abgekoppelt ist.</satz>
+        <satz zahl="3">Durch den europäischen Grünen Deal sollen das Naturkapital der Union geschützt, bewahrt und verbessert und die Gesundheit und das Wohlergehen der Menschen vor umweltbedingten Risiken und Auswirkungen geschützt werden.</satz>
+        <satz zahl="4">Gleichzeitig muss dieser Übergang gerecht und inklusiv sein, ohne dass jemand zurückgelassen wird.</satz>
+        <satz zahl="5">Die Kommission kündigte außerdem in ihrer Mitteilung vom 12. Mai 2021 mit dem Titel „Auf dem Weg zu einem gesunden Planeten für alle — EU-Aktionsplan: ‚Schadstofffreiheit von Luft, Wasser und Boden‘“ die weitere Förderung maßgeblicher Instrumente und Anreize zur besseren Umsetzung des Verursacherprinzips nach Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 191">191</verweis> Absatz 2 des Vertrags über die Arbeitsweise der Europäischen Union (im Folgenden „AEUV“) und folglich zur endgültigen Einstellung einer „Umweltverschmutzung zum Nulltarif“ an, um die Synergieeffekte zwischen der Dekarbonisierung und dem Null-Schadstoff-Ziel zu maximieren.</satz>
+      </text>
+    </norm>
+    <norm id="E2" typ="erwaegungsgrund">
+      <bezeichnung>E2</bezeichnung>
+      <text>
+        <satz zahl="1">Das Übereinkommen von Paris, das am 12. Dezember 2015 im Rahmen des Rahmenübereinkommens der Vereinten Nationen über Klimaänderungen (im Folgenden „UNFCCC“) angenommen wurde (im Folgenden „Übereinkommen von Paris“), trat am 4. November 2016 in Kraft.</satz>
+        <satz zahl="2">Die Vertragsparteien des Übereinkommens von Paris haben vereinbart, den Anstieg der globalen Durchschnittstemperatur deutlich unter 2 °C über dem vorindustriellen Niveau zu halten und Anstrengungen zu unternehmen, um den Temperaturanstieg auf 1,5 °C über dem vorindustriellen Niveau zu begrenzen.</satz>
+        <satz zahl="3">Im Rahmen des Klimapakts von Glasgow, der am 13. November 2021 angenommen wurde, erkannte die als Tagung der Vertragsparteien des Übereinkommens von Paris dienende Konferenz der Vertragsparteien des UNFCCC außerdem an, dass eine Begrenzung des Anstiegs der globalen Durchschnittstemperatur auf 1,5 °C über dem vorindustriellen Niveau die Risiken und Auswirkungen des Klimawandels erheblich verringern würde, und verpflichtete sich, bis Ende 2022 die Ziele für 2030 zu verstärken, um die Lücke bei den Anstrengungen zu schließen.</satz>
+      </text>
+    </norm>
+    <norm id="E3" typ="erwaegungsgrund">
+      <bezeichnung>E3</bezeichnung>
+      <text>
+        <satz zahl="1">Der Kampf gegen den Klimawandel und die Bewältigung anderer ökologischer Herausforderungen sowie die Verwirklichung der Ziele des Übereinkommens von Paris stehen im Mittelpunkt des europäischen Grünen Deals.</satz>
+        <satz zahl="2">Die Bedeutung des europäischen Grünen Deals ist angesichts der äußerst schwerwiegenden Auswirkungen der COVID-19-Pandemie auf die Gesundheit und das wirtschaftliche Wohlergehen der Bürger der Union noch deutlicher geworden.</satz>
+      </text>
+    </norm>
+    <norm id="E4" typ="erwaegungsgrund">
+      <bezeichnung>E4</bezeichnung>
+      <text>Die Union hat sich verpflichtet, die gesamtwirtschaftlichen Nettotreibhausgasemissionen der Union bis 2030 um mindestens 55 % gegenüber 1990 zu senken, wie in der Vorlage beim UNFCCC im Namen der Europäischen Union und ihrer Mitgliedstaaten zur Aktualisierung des national festgelegten Beitrags der Europäischen Union und ihrer Mitgliedstaaten niedergelegt.</text>
+    </norm>
+    <norm id="E5" typ="erwaegungsgrund">
+      <bezeichnung>E5</bezeichnung>
+      <text>
+        <satz zahl="1">In der Verordnung (EU) 2021/1119 des Europäischen Parlaments und des Rates wurde das Ziel einer gesamtwirtschaftlichen Klimaneutralität bis spätestens 2050 in einem Rechtsakt festgeschrieben.</satz>
+        <satz zahl="2">Diese Verordnung sieht auch ein verbindliches Ziel der Union für die Senkung der Nettotreibhausgasemissionen (Emissionen nach Abzug des Abbaus) bis 2030 um mindestens 55 % gegenüber 1990 vor.</satz>
+      </text>
+    </norm>
+    <norm id="E6" typ="erwaegungsgrund">
+      <bezeichnung>E6</bezeichnung>
+      <text>
+        <satz zahl="1">Der Sonderbericht des Weltklimarats (IPCC) von 2018 über die Folgen einer globalen Erwärmung um 1,5 °C gegenüber dem vorindustriellen Niveau und die damit verbundenen globalen Treibhausgasemissionspfade liefert eine fundierte wissenschaftliche Grundlage für die Bekämpfung des Klimawandels und verdeutlicht, dass noch mehr für den Klimaschutz getan werden muss.</satz>
+        <satz zahl="2">Der Bericht bestätigt, dass die Treibhausgasemissionen dringend reduziert werden müssen und dass die Erwärmung durch den Klimawandel auf 1,5 °C begrenzt werden muss, um die Wahrscheinlichkeit extremer Wetterereignisse zu verringern.</satz>
+        <satz zahl="3">Außerdem müssen, wenn die Klimaschutzpfade, die mit der Begrenzung der Erderwärmung auf 1,5 °C über dem vorindustriellen Niveau vereinbar sind, nicht rasch aktiviert werden, viel teurere und komplexere Anpassungsmaßnahmen ergriffen werden, um den Auswirkungen einer noch stärkeren Erderwärmung entgegenzuwirken.</satz>
+        <satz zahl="4">In dem Beitrag der Arbeitsgruppe I zum sechsten Sachstandsbericht des IPCC mit dem Titel „Klimawandel 2021: Naturwissenschaftliche Grundlagen“ wird darauf hingewiesen, dass sich der Klimawandel bereits auf alle Regionen der Erde auswirkt, und prognostiziert, dass die Klimaänderungen in den kommenden Jahrzehnten in allen Regionen zunehmen werden.</satz>
+        <satz zahl="5">In diesem Bericht wird betont, dass eine Begrenzung der Erwärmung auf circa 1,5 oC oder sogar 2 oC außer Reichweite sein wird, sofern nicht eine unmittelbare, rasche und umfassende Verringerung der Treibhausgasemissionen erfolgt.</satz>
+      </text>
+    </norm>
+    <norm id="E7" typ="erwaegungsgrund">
+      <bezeichnung>E7</bezeichnung>
+      <text>
+        <satz zahl="1">Die Union verfolgt eine ehrgeizige Klimaschutzpolitik und hat einen Rechtsrahmen dafür geschaffen, ihre Zielvorgabe für die Verringerung der Treibhausgasemissionen bis 2030 zu erreichen.</satz>
+        <satz zahl="2">Zu den Rechtsvorschriften zur Umsetzung dieser Zielvorgabe gehören unter anderem die Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates, mit der ein System für den Handel mit Treibhausgasemissionszertifikaten („EU-EHS“) geschaffen und eine harmonisierte Bepreisung von Treibhausgasemissionen auf Unionsebene für energieintensive Sektoren und Teilsektoren eingeführt wurde, die Verordnung (EU) 2018/842 des Europäischen Parlaments und des Rates, mit der nationale Zielvorgaben für die Reduzierung der Treibhausgasemissionen bis 2030 eingeführt wurden, und die Verordnung (EU) 2018/841 des Europäischen Parlaments und des Rates, nach der die Mitgliedstaaten verpflichtet sind, die Emissionen von Treibhausgasen aus Landnutzung durch den Abbau von Treibhausgasen aus der Atmosphäre auszugleichen.</satz>
+      </text>
+    </norm>
+    <norm id="E8" typ="erwaegungsgrund">
+      <bezeichnung>E8</bezeichnung>
+      <text>
+        <satz zahl="1">Die Union hat zwar ihre internen Treibhausgasemissionen erheblich reduziert, doch die durch in die Union eingeführte Produkte verursachten Treibhausgasemissionen sind angestiegen, was die Bemühungen der Union zur Reduzierung ihres globalen Fußabdrucks in Bezug auf die Treibhausgasemissionen untergräbt.</satz>
+        <satz zahl="2">Die Union steht in der Pflicht, weiterhin eine führende Rolle im globalen Klimaschutz einzunehmen.</satz>
+      </text>
+    </norm>
+    <norm id="E9" typ="erwaegungsgrund">
+      <bezeichnung>E9</bezeichnung>
+      <text>
+        <satz zahl="1">Solange eine bedeutende Zahl der internationalen Partner der Union Konzepte und Ansätze vertritt, mit denen nicht dasselbe Ambitionsniveau beim Klimaschutz erreicht wird, besteht die Gefahr der Verlagerung von CO2-Emissionen (Carbon Leakage).</satz>
+        <satz zahl="2">Eine solche findet statt, wenn Unternehmen in bestimmten Sektoren und Teilsektoren der Industrie aus Kostengründen ihre Produktion in andere Länder verlagern oder Einfuhren aus solchen Ländern gleichwertige Erzeugnisse, die weniger Treibhausgasemissionen verursachen, ersetzen.</satz>
+        <satz zahl="3">Dies könnte zu einem Ansteigen der Gesamtemissionen weltweit führen und somit die Senkung der Treibhausgasemissionen gefährden, die dringend notwendig ist, wenn die Welt den Anstieg der durchschnittlichen Erdtemperatur deutlich unter 2 oC über dem vorindustriellen Niveau halten und Anstrengungen zur Begrenzung des Temperaturanstiegs auf 1,5 oC über dem vorindustriellen Niveau unternehmen will.</satz>
+        <satz zahl="4">Da die Union ihr Ambitionsniveau beim Klimaschutz erhöht, könnte das Risiko der Verlagerung von CO2-Emissionen die Wirksamkeit der Strategien der Union zur Verringerung der Emissionen untergraben.</satz>
+      </text>
+    </norm>
+    <norm id="E10" typ="erwaegungsgrund">
+      <bezeichnung>E10</bezeichnung>
+      <text>
+        <satz zahl="1">Die Initiative für ein CO2-Grenzausgleichssystem (Carbon Border Adjustment Mechanism, CBAM) ist Teil des Legislativpakets „Fit für 55“.</satz>
+        <satz zahl="2">Das CBAM soll ein wesentlicher Bestandteil des Instrumentariums der Union sein, mit dem das Ziel einer klimaneutralen Union bis spätestens 2050 im Einklang mit dem Übereinkommen von Paris erreicht und den sich aus den angehobenen Klimazielen der Union ergebenden Risiken der Verlagerung von CO2-Emissionen entgegengewirkt werden soll.</satz>
+        <satz zahl="3">Das CBAM wird voraussichtlich auch zur Förderung der Dekarbonisierung in Drittländern beitragen.</satz>
+      </text>
+    </norm>
+    <norm id="E11" typ="erwaegungsgrund">
+      <bezeichnung>E11</bezeichnung>
+      <text>
+        <satz zahl="1">Die bestehenden Mechanismen zur Eindämmung des Risikos der Verlagerung von CO2-Emissionen in den Sektoren oder Teilsektoren, in denen dieses Risiko besteht, sind die übergangsweise kostenlose Zuteilung von EU-EHS-Zertifikaten und finanzielle Maßnahmen zum Ausgleich der indirekten Emissionskosten, die durch die Weitergabe der Kosten von Treibhausgasemissionen über die Strompreise entstehen.</satz>
+        <satz zahl="2">Diese Mechanismen sind in Artikel <verweis norm="Art. 10a">10a</verweis> Absatz 6 bzw. Artikel <verweis norm="Art. 10b">10b</verweis> der Richtlinie 2003/87/EG festgelegt.</satz>
+        <satz zahl="3">Die kostenlose Zuteilung von EU-EHS-Zertifikaten auf der Ebene der leistungsstärksten Unternehmen war ein politisches Instrument für bestimmte Industriezweige, um dem Risiko der Verlagerung von CO2-Emissionen entgegenzuwirken.</satz>
+        <satz zahl="4">Im Vergleich zu einer vollständigen Versteigerung schwächt eine solche kostenlose Zuteilung jedoch das Preissignal des Mechanismus und mindert damit die Anreize für Investitionen in eine weitere Senkung der Treibhausgasemissionen.</satz>
+      </text>
+    </norm>
+    <norm id="E12" typ="erwaegungsgrund">
+      <bezeichnung>E12</bezeichnung>
+      <text>
+        <satz zahl="1">Das CBAM soll diese bestehenden Mechanismen ersetzen, indem dem Risiko der Verlagerung von CO2-Emissionen auf andere Weise begegnet wird, nämlich durch die Sicherstellung einer gleich hohen CO2-Bepreisung von Einfuhren und inländischen Erzeugnissen.</satz>
+        <satz zahl="2">Um einen allmählichen Übergang vom derzeitigen System der kostenlosen Zertifikate zum CBAM sicherzustellen, sollte das CBAM schrittweise eingeführt werden, während die kostenlosen Zertifikate in den Sektoren, die unter das CBAM fallen, schrittweise auslaufen.</satz>
+        <satz zahl="3">Die übergangsweise kombinierte Anwendung der kostenlos zugeteilten EU-EHS-Zertifikate und des CBAM sollte in keinem Fall zu einer günstigeren Behandlung der Unionswaren im Vergleich zu in das Zollgebiet der Union eingeführten Waren führen.</satz>
+      </text>
+    </norm>
+    <norm id="E13" typ="erwaegungsgrund">
+      <bezeichnung>E13</bezeichnung>
+      <text>
+        <satz zahl="1">Der CO2-Preis steigt, und Unternehmen benötigen langfristige Perspektiven, Vorhersehbarkeit und Rechtssicherheit, um ihre Investitionsentscheidungen im Bereich der Dekarbonisierung industrieller Prozesse treffen zu können.</satz>
+        <satz zahl="2">Um den Rechtsrahmen zur Bekämpfung der Verlagerung von CO2-Emissionen zu stärken, sollte daher eine klare Vorgehensweise für die schrittweise weitere Ausweitung des Anwendungsbereichs des CBAM auf Produkte, Sektoren und Teilsektoren, bei denen ein Risiko der Verlagerung von CO2-Emissionen besteht, festgelegt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E14" typ="erwaegungsgrund">
+      <bezeichnung>E14</bezeichnung>
+      <text>
+        <satz zahl="1">Ziel des CBAM ist es, dem Risiko der Verlagerung von CO2-Emissionen vorzubeugen; die vorliegende Verordnung würde aber gleichzeitig auch Anreize für Hersteller in Drittländern setzen, Technologien einzusetzen, die bei der Senkung der Treibhausgasemissionen effizienter sind, sodass geringere Emissionen entstehen.</satz>
+        <satz zahl="2">Aus diesem Grund wird erwartet, dass das CBAM wirksam zur Verringerung der Treibhausgasemissionen in Drittländern beiträgt.</satz>
+      </text>
+    </norm>
+    <norm id="E15" typ="erwaegungsgrund">
+      <bezeichnung>E15</bezeichnung>
+      <text>
+        <satz zahl="1">Als Instrument zur Verhinderung der Verlagerung von CO2-Emissionen und zur Senkung der Treibhausgasemissionen sollte das CBAM auch sicherstellen, dass eingeführte Erzeugnisse einem Regelungssystem unterliegen, in dem die gleichen CO2-Kosten angewandt werden, wie sie auch im EU-EHS getragen werden müssen, sodass für eingeführte und inländische Produkte der gleiche CO2-Preis gilt.</satz>
+        <satz zahl="2">Das CBAM ist eine Klimaschutzmaßnahme, die die Verringerung der weltweiten Treibhausgasemissionen unterstützen und das Risiko einer Verlagerung von CO2-Emissionen verhindern soll und gleichzeitig mit den Rechtsvorschriften der Welthandelsorganisation vereinbar ist.</satz>
+      </text>
+    </norm>
+    <norm id="E16" typ="erwaegungsgrund">
+      <bezeichnung>E16</bezeichnung>
+      <text>Die vorliegende Verordnung sollte für in das Zollgebiet der Union aus Drittländern eingeführte Waren gelten, ausgenommen Waren, deren Herstellung aufgrund der Anwendung des EU-EHS auf Drittländer oder Drittlandgebiete bereits jetzt unter das EU-EHS fällt oder durch ein vollständig mit dem EU-EHS verknüpftes CO2-Bepreisungssystem abgedeckt wird.</text>
+    </norm>
+    <norm id="E17" typ="erwaegungsgrund">
+      <bezeichnung>E17</bezeichnung>
+      <text>Um sicherzustellen, dass der Übergang zu einer CO2-neutralen Wirtschaft kontinuierlich mit wirtschaftlichem und sozialem Zusammenhalt einhergeht, sollten bei einer künftigen Überarbeitung der vorliegenden Verordnung die besonderen Merkmale und Zwänge der Gebiete in äußerster Randlage gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 349">349</verweis> AEUV sowie der Inselstaaten, die Teil des Zollgebiets der Union sind, berücksichtigt werden, ohne die Integrität und Kohärenz der Rechtsordnung der Union, einschließlich des Binnenmarkts und der gemeinsamen Strategien, zu beeinträchtigen.</text>
+    </norm>
+    <norm id="E18" typ="erwaegungsgrund">
+      <bezeichnung>E18</bezeichnung>
+      <text>
+        <satz zahl="1">Im Hinblick auf die Verhinderung des Risikos der Verlagerung von CO2-Emissionen durch Offshore-Anlagen sollte die vorliegende Verordnung für Waren oder in der aktiven Veredelung dieser Waren entstandene Veredelungserzeugnisse gelten, die auf eine künstliche Insel, eine feste oder schwimmende Struktur oder eine andere Struktur auf dem Festlandsockel oder in der ausschließlichen Wirtschaftszone eines Mitgliedstaats, verbracht werden, sofern diese Einrichtung oder ausschließliche Wirtschaftszone an das Zollgebiet der Union angrenzt.</satz>
+        <satz zahl="2">Der Kommission sollten Durchführungsbefugnisse zur Festlegung detaillierter Bedingungen für die Anwendung des CBAM auf diese Waren übertragen werden.</satz>
+      </text>
+    </norm>
+    <norm id="E19" typ="erwaegungsgrund">
+      <bezeichnung>E19</bezeichnung>
+      <text>
+        <satz zahl="1">Die Treibhausgasemissionen, die dem CBAM unterliegen sollten, sollten den Treibhausgasemissionen entsprechen, die in Anhang I der Richtlinie 2003/87/EG erfasst sind, d. h. Kohlenstoffdioxid („CO2“) sowie gegebenenfalls Distickstoffmonoxid und perfluorierte Kohlenwasserstoffe.</satz>
+        <satz zahl="2">Das CBAM sollte anfangs, in Entsprechung zum Anwendungsbereich des EU-EHS, für direkte Emissionen dieser Treibhausgase aus der Herstellung von Waren bis zum Zeitpunkt der Einfuhr in das Zollgebiet der Union gelten, um Kohärenz sicherzustellen.</satz>
+        <satz zahl="3">Das CBAM sollte auch für indirekte Emissionen gelten.</satz>
+        <satz zahl="4">Bei diesen indirekten Emissionen handelt es sich um die Emissionen aus der Erzeugung des Stroms, der für die Herstellung der unter die vorliegende Verordnung fallenden Waren verwendet wird.</satz>
+        <satz zahl="5">Die Einbeziehung indirekter Emissionen würde die Umweltwirksamkeit des CBAM und das damit verfolgte Ziel, zur Bekämpfung des Klimawandels beizutragen, weiter stärken.</satz>
+        <satz zahl="6">Bei Waren, die in der Union finanziellen Maßnahmen unterliegen, mit denen die indirekten Emissionskosten ausgeglichen werden, die durch die Weitergabe der Kosten von Treibhausgasemissionen über die Strompreise entstehen, sollten die indirekten Emissionen jedoch zunächst nicht berücksichtigt werden.</satz>
+        <satz zahl="7">Diese Waren sind in Anhang II der vorliegenden Verordnung aufgeführt.</satz>
+        <satz zahl="8">Künftige Überarbeitungen des EU-EHS in der Richtlinie 2003/87/EG und insbesondere Überarbeitungen in Bezug auf Maßnahmen zum Ausgleich indirekter Kosten sollten im Hinblick auf den Anwendungsbereich des CBAM angemessen berücksichtigt werden.</satz>
+        <satz zahl="9">Während des Übergangszeitraums sollten Daten erhoben werden, um die Methodik für die Berechnung der indirekten Emissionen genauer festlegen zu können.</satz>
+        <satz zahl="10">Bei dieser Methodik sollten die Strommenge, die zur Herstellung der in Anhang I der vorliegenden Verordnung aufgeführten Waren verwendet wird, sowie das Ursprungsland, die Erzeugungsquelle und die Emissionsfaktoren im Zusammenhang mit diesem Strom berücksichtigt werden.</satz>
+        <satz zahl="11">Die spezifische Methodik sollte weiter präzisiert werden, um zu erreichen, dass die Verlagerung von CO2-Emissionen auf die am besten geeignete Art und Weise verhindert wird, und um die Umweltintegrität des CBAM sicherzustellen.</satz>
+      </text>
+    </norm>
+    <norm id="E20" typ="erwaegungsgrund">
+      <bezeichnung>E20</bezeichnung>
+      <text>
+        <satz zahl="1">Das EU-EHS und das CBAM verfolgen das gemeinsame Ziel, mit denselben Sektoren und Waren verbundene Treibhausgasemissionen durch die Verwendung von spezifischen Zertifikaten zu bepreisen.</satz>
+        <satz zahl="2">Beide Systeme haben Regelungscharakter und sind dadurch gerechtfertigt, dass es notwendig ist, die Treibhausgasemissionen im Einklang mit dem verbindlichen Umweltschutzziel zu senken, das im Unionsrecht in der Verordnung (EU) 2021/1119 festgelegt ist und darin besteht, die Nettotreibhausgasemissionen der Union bis 2030 um mindestens 55 % gegenüber 1990 zu senken und bis spätestens 2050 gesamtwirtschaftliche Klimaneutralität zu erreichen.</satz>
+      </text>
+    </norm>
+    <norm id="E21" typ="erwaegungsgrund">
+      <bezeichnung>E21</bezeichnung>
+      <text>
+        <satz zahl="1">Während im EU-EHS jedoch die Gesamtzahl der ausgegebenen Zertifikate (im Folgenden „Obergrenze“) für die Treibhausgasemissionen aus den unter das System fallenden Wirtschaftstätigkeiten festgelegt ist und die Zertifikate gehandelt werden dürfen („‚cap-and-trade‘-System“), sollten im Rahmen des CBAM keine Einfuhrhöchstmengen vorgesehen werden, sodass die Handelsströme nicht eingeschränkt werden.</satz>
+        <satz zahl="2">Darüber hinaus sollte das CBAM für bestimmte in das Zollgebiet der Union eingeführte Waren gelten, während das EU-EHS für Anlagen in der Union gilt.</satz>
+      </text>
+    </norm>
+    <norm id="E22" typ="erwaegungsgrund">
+      <bezeichnung>E22</bezeichnung>
+      <text>
+        <satz zahl="1">Das CBAM-System weist einige spezifische Merkmale im Vergleich zum EU-EHS auf; diese betreffen unter anderem die Berechnung des Preises der CBAM-Zertifikate, die Möglichkeiten des Handels mit CBAM-Zertifikaten und den Zeitraum ihrer Gültigkeit.</satz>
+        <satz zahl="2">Diese Besonderheiten sind notwendig, um die Wirksamkeit des CBAM als Maßnahme zur Verhinderung der Verlagerung von CO2-Emissionen im Laufe der Zeit zu erhalten.</satz>
+        <satz zahl="3">Sie stellen auch sicher, dass die Verwaltung des CBAM-Systems keinen übermäßigen Aufwand für die Betreiber bedeutet, was die ihnen auferlegten Verpflichtungen und die dafür notwendigen Verwaltungsressourcen betrifft, und gleichzeitig für die Betreiber im Rahmen des EU-EHS ein angemessenes Maß an Flexibilität gewahrt bleibt.</satz>
+        <satz zahl="4">Die Sicherstellung eines solchen Gleichgewichts ist für die betroffenen kleinen und mittleren Unternehmen (KMU) von besonderer Bedeutung.</satz>
+      </text>
+    </norm>
+    <norm id="E23" typ="erwaegungsgrund">
+      <bezeichnung>E23</bezeichnung>
+      <text>
+        <satz zahl="1">Um seine Wirksamkeit als Maßnahme zur Verhinderung der Verlagerung von CO2-Emissionen zu erhalten, muss das CBAM den EU-EHS-Preis möglichst genau abbilden.</satz>
+        <satz zahl="2">Während auf dem EU-EHS-Markt der Preis der für den Markt freigegebenen Zertifikate über Versteigerungen bestimmt wird, sollte der Preis für CBAM-Zertifikate den Preis dieser Versteigerungen angemessen widerspiegeln, indem wöchentliche Durchschnittswerte berechnet werden.</satz>
+        <satz zahl="3">Entsprechende wöchentliche Durchschnittspreise spiegeln die Preisschwankungen des EU-EHS recht genau wider und räumen den Einführern eine angemessene Spanne ein, um von Preisänderungen des EU-EHS zu profitieren, stellen aber auch sicher, dass das System für die Verwaltungsbehörden handhabbar bleibt.</satz>
+      </text>
+    </norm>
+    <norm id="E24" typ="erwaegungsgrund">
+      <bezeichnung>E24</bezeichnung>
+      <text>
+        <satz zahl="1">Im Rahmen des EU-EHS ist die Obergrenze ausschlaggebend für das Angebot an Emissionszertifikaten und bietet Gewissheit in Bezug auf die maximalen Treibhausgasemissionen.</satz>
+        <satz zahl="2">Der CO2-Preis wird durch das Gleichgewicht zwischen diesem Angebot und der Nachfrage auf dem Markt bestimmt.</satz>
+        <satz zahl="3">Preisanreize entstehen durch ein knappes Angebot.</satz>
+        <satz zahl="4">Im Rahmen der vorliegenden Verordnung ist nicht beabsichtigt, eine Obergrenze für die Zahl der für Einführer verfügbaren CBAM-Zertifikate festzulegen; hätten Einführer die Möglichkeit, CBAM-Zertifikate auf den folgenden Handelszeitraum zu übertragen und damit zu handeln, hätte dies zu Situationen führen können, in denen der Preis für CBAM-Zertifikate nicht mehr der Preisentwicklung im EU-EHS entspricht.</satz>
+        <satz zahl="5">Eine solche Situation würde den Anreiz für die Dekarbonisierung schwächen, die Verlagerung von CO2-Emissionen begünstigen und dem übergeordneten Klimaziel des CBAM zuwiderlaufen.</satz>
+        <satz zahl="6">Auch könnten sich daraus unterschiedliche Preise für Betreiber aus verschiedenen Ländern ergeben.</satz>
+        <satz zahl="7">Es ist daher gerechtfertigt, die Möglichkeiten einzuschränken, mit CBAM-Zertifikaten zu handeln und diese auf den folgenden Handelszeitraum zu übertragen, um zu verhindern, dass die Wirksamkeit und das Klimaziel des CBAM untergraben werden, und eine Gleichbehandlung der Betreiber aus verschiedenen Ländern sicherzustellen.</satz>
+        <satz zahl="8">Damit es den Einführern jedoch weiterhin möglich ist, ihre Kosten zu optimieren, sollte die vorliegende Verordnung auch ein System bieten, das es Behörden ermöglicht, eine bestimmte Menge an überzähligen Zertifikaten von Einführern zurückzukaufen.</satz>
+        <satz zahl="9">Diese Menge sollte so festgelegt werden, dass Einführern ein angemessener Spielraum geboten wird, um ihre Kosten über den Zeitraum der Gültigkeit der Zertifikate in einem angemessenen Rahmen zu halten, und gleichzeitig der Effekt der Preisweitergabe insgesamt erhalten bleibt, wodurch die Wahrung des Umweltziels des CBAM sichergestellt ist.</satz>
+      </text>
+    </norm>
+    <norm id="E25" typ="erwaegungsgrund">
+      <bezeichnung>E25</bezeichnung>
+      <text>
+        <satz zahl="1">Da das CBAM für Einfuhren von Waren in das Zollgebiet der Union und nicht für Anlagen gelten würde, müssten gewisse Anpassungen und Vereinfachungen auch auf das CBAM Anwendung finden.</satz>
+        <satz zahl="2">Eine solche Vereinfachung sollte in der Einführung eines einfachen und zugänglichen Anmeldesystems bestehen, über das die Einführer die gesamten geprüften grauen Treibhausgasemissionen, die mit den in einem bestimmten Kalenderjahr eingeführten Waren verbunden sind, anmelden.</satz>
+        <satz zahl="3">Auch sollte ein anderer Zeitrhythmus im Vergleich zum Erfüllungszyklus des EU-EHS gelten, um mögliche Engpässe, die sich aus den Verpflichtungen ergeben könnten, die akkreditierten Prüfstellen im Rahmen der vorliegenden Verordnung und der Richtlinie 2003/87/EG obliegen, zu vermeiden.</satz>
+      </text>
+    </norm>
+    <norm id="E26" typ="erwaegungsgrund">
+      <bezeichnung>E26</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten bei Verstößen gegen die vorliegende Verordnung Sanktionen verhängen und die Durchsetzung dieser Sanktionen sicherstellen.</satz>
+        <satz zahl="2">Konkret sollte die Höhe der Sanktionen, die für das Versäumnis der Abgabe von CBAM-Zertifikaten durch einen zugelassenen CBAM-Anmelder verhängt werden, identisch mit den Sanktionen sein, die nach Artikel <verweis norm="Art. 16">16</verweis> Absätze 3 und 4 der Richtlinie 2003/87/EG verhängt werden.</satz>
+        <satz zahl="3">Wurden die Waren jedoch von einer anderen Person als einem zugelassenen CBAM-Anmelder in die Union verbracht, ohne dass die Verpflichtungen gemäß der vorliegenden Verordnung erfüllt wurden, sollte der Betrag dieser Sanktionen höher sein, damit diese wirksam, verhältnismäßig und abschreckend sind, auch unter Berücksichtigung der Tatsache, dass diese Person nicht verpflichtet ist, CBAM-Zertifikate abzugeben.</satz>
+        <satz zahl="4">Die Verhängung von Sanktionen im Rahmen der vorliegenden Verordnung erfolgt unbeschadet von Sanktionen, die gegebenenfalls nach dem Unionsrecht oder dem einzelstaatlichen Recht wegen Verstößen gegen andere einschlägige Verpflichtungen, insbesondere diejenigen im Zusammenhang mit den Zollvorschriften, verhängt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E27" typ="erwaegungsgrund">
+      <bezeichnung>E27</bezeichnung>
+      <text>
+        <satz zahl="1">Während das EU-EHS für bestimmte Herstellungsprozesse und Tätigkeiten gilt, sollte das CBAM auf die entsprechenden Einfuhren von Waren ausgerichtet sein.</satz>
+        <satz zahl="2">Dies macht eine eindeutige Identifizierung der eingeführten Waren anhand ihrer Einreihung in die Kombinierte Nomenklatur („KN“), die in der Verordnung (EWG) Nr. 2658/87 des Rates festgelegt ist, und die Verknüpfung der Waren mit den verbundenen grauen Emissionen erforderlich.</satz>
+      </text>
+    </norm>
+    <norm id="E28" typ="erwaegungsgrund">
+      <bezeichnung>E28</bezeichnung>
+      <text>Der Kreis der vom CBAM erfassten Waren oder Veredelungserzeugnisse sollte den unter das EU-EHS fallenden Tätigkeiten entsprechen, da sich das EU-EHS auf quantitative und qualitative Kriterien stützt, die mit dem Umweltziel der Richtlinie 2003/87/EG verknüpft sind, und das umfassendste Regelungssystem für Treibhausgasemissionen in der Union darstellt.</text>
+    </norm>
+    <norm id="E29" typ="erwaegungsgrund">
+      <bezeichnung>E29</bezeichnung>
+      <text>Die Festlegung des Geltungsbereichs des CBAM in Entsprechung zu den unter das EU-EHS fallenden Tätigkeiten würde auch dazu beitragen, dass eingeführte Waren nicht weniger günstig behandelt werden als gleichartige Waren inländischen Ursprungs.</text>
+    </norm>
+    <norm id="E30" typ="erwaegungsgrund">
+      <bezeichnung>E30</bezeichnung>
+      <text>
+        <satz zahl="1">Auch wenn das oberste Ziel des CBAM ist, eine möglichst breite Palette an Waren abzudecken, wäre es ratsam, zunächst mit einer ausgewählten Anzahl an Sektoren mit relativ homogenen Waren, für die ein Risiko der Verlagerung von CO2-Emissionen besteht, zu beginnen.</satz>
+        <satz zahl="2">Die Sektoren in der Union, bei denen davon ausgegangen wird, dass für sie ein Risiko der Verlagerung von CO2-Emissionen besteht, sind im Delegierten Beschluss (EU) 2019/708 der Kommission festgelegt.</satz>
+      </text>
+    </norm>
+    <norm id="E31" typ="erwaegungsgrund">
+      <bezeichnung>E31</bezeichnung>
+      <text>
+        <satz zahl="1">Die Waren, auf die die vorliegende Verordnung Anwendung findet, sollten nach einer sorgfältigen Analyse ihrer Relevanz hinsichtlich der kumulierten Treibhausgasemissionen und des Risikos der Verlagerung von CO2-Emissionen in den entsprechenden EU-EHS-Sektoren ausgewählt werden, wobei gleichzeitig die Komplexität und der Verwaltungsaufwand für die betreffenden Betreiber möglichst gering zu halten sind.</satz>
+        <satz zahl="2">In die Auswahl sollten insbesondere Grundstoffe und Grunderzeugnisse aufgenommen werden, die unter das EU-EHS fallen, damit sichergestellt ist, dass für graue Emissionen, die mit in die Union eingeführten emissionsintensiven Erzeugnissen verbunden sind, ein CO2-Preis angewandt wird, der dem für Erzeugnisse aus der Union angewandten Preis entspricht, und das Risiko der Verlagerung von CO2-Emissionen gemindert wird.</satz>
+        <satz zahl="3">Als maßgebliche Kriterien zur Einengung der Auswahl sind zu nennen: erstens die Relevanz der Sektoren hinsichtlich der Emissionen, insbesondere, ob der betreffende Sektor zu den insgesamt größten Emittenten von Treibhausgasen gehört; zweitens das Bestehen eines erheblichen Risikos einer Verlagerung von CO2-Emissionen für den Sektor, wie in der Richtlinie 2003/87/EG definiert; und drittens das notwendige Gleichgewicht zwischen der Abdeckung einer breiten Palette an Waren unter dem Gesichtspunkt der Treibhausgasemissionen und einer Begrenzung der Komplexität und des Verwaltungsaufwands.</satz>
+      </text>
+    </norm>
+    <norm id="E32" typ="erwaegungsgrund">
+      <bezeichnung>E32</bezeichnung>
+      <text>Bei Anwendung des ersten Kriteriums würden sich die folgenden Industriesektoren nach kumulierten Emissionen auflisten lassen: Eisen und Stahl, Raffinerien, Zement, Aluminium, organische Grundchemikalien, Wasserstoff und Düngemittel.</text>
+    </norm>
+    <norm id="E33" typ="erwaegungsgrund">
+      <bezeichnung>E33</bezeichnung>
+      <text>Aufgrund ihrer besonderen Merkmale sollten jedoch bestimmte in dem Delegierten Beschluss (EU) 2019/708 aufgelistete Sektoren zum jetzigen Zeitpunkt nicht Gegenstand der vorliegenden Verordnung sein.</text>
+    </norm>
+    <norm id="E34" typ="erwaegungsgrund">
+      <bezeichnung>E34</bezeichnung>
+      <text>
+        <satz zahl="1">Insbesondere sollten organische chemische Erzeugnisse nicht unter die vorliegende Verordnung fallen, da es aufgrund technischer Einschränkungen zum Zeitpunkt der Annahme der vorliegenden Verordnung nicht möglich ist, die mit diesen eingeführten Waren verbundenen grauen Emissionen klar festzulegen.</satz>
+        <satz zahl="2">Der für diese Waren nach dem EU-EHS anwendbare Richtwert ist ein Parameter, der keine eindeutige Zuordnung der grauen Emissionen, die mit einzelnen eingeführten Waren verbunden sind, ermöglicht.</satz>
+        <satz zahl="3">Für eine genauere Zuordnung zu organischen chemischen Erzeugnissen werden mehr Daten und Analysen benötigt.</satz>
+      </text>
+    </norm>
+    <norm id="E35" typ="erwaegungsgrund">
+      <bezeichnung>E35</bezeichnung>
+      <text>
+        <satz zahl="1">Ähnliche technische Einschränkungen bestehen auch bei Raffinerieerzeugnissen; auch hier ist eine eindeutige Zuordnung von Treibhausgasemissionen zu den einzelnen gewonnenen Erzeugnissen nicht möglich.</satz>
+        <satz zahl="2">Gleichzeitig sind die betreffenden Richtwerte im EU-EHS nicht direkt auf spezifische Erzeugnisse wie Benzin, Diesel oder Kerosin bezogen, sondern auf die gesamte Raffinerieproduktion.</satz>
+      </text>
+    </norm>
+    <norm id="E36" typ="erwaegungsgrund">
+      <bezeichnung>E36</bezeichnung>
+      <text>
+        <satz zahl="1">Aluminiumerzeugnisse sollten im CBAM erfasst werden, da hier ein hohes Risiko der Verlagerung von CO2-Emissionen besteht.</satz>
+        <satz zahl="2">Darüber hinaus stehen Aluminiumerzeugnisse in manchen industriellen Anwendungen wegen ihrer sehr ähnlichen Merkmale in direkter Konkurrenz zu Stahlerzeugnissen.</satz>
+      </text>
+    </norm>
+    <norm id="E37" typ="erwaegungsgrund">
+      <bezeichnung>E37</bezeichnung>
+      <text>
+        <satz zahl="1">Zum Zeitpunkt der Annahme der vorliegenden Verordnung waren die Einfuhren von Wasserstoff in die Union relativ gering.</satz>
+        <satz zahl="2">Es wird jedoch davon ausgegangen, dass sich diese Situation in den kommenden Jahren erheblich ändern wird, da mit dem Paket „Fit für 55“ der Union die Nutzung von erneuerbarem Wasserstoff gefördert wird.</satz>
+        <satz zahl="3">Was die Dekarbonisierung der Industrie insgesamt betrifft, so wird die Nachfrage nach erneuerbarem Wasserstoff zunehmen und folglich zu nicht integrierten Herstellungsverfahren bei nachgelagerten Erzeugnissen führen, bei denen Wasserstoff ein Vorläufer ist.</satz>
+        <satz zahl="4">Die Aufnahme von Wasserstoff in den Anwendungsbereich des CBAM ist das geeignete Mittel, um die Dekarbonisierung von Wasserstoff weiter zu fördern.</satz>
+      </text>
+    </norm>
+    <norm id="E38" typ="erwaegungsgrund">
+      <bezeichnung>E38</bezeichnung>
+      <text>Entsprechend sollten bestimmte Erzeugnisse trotz der geringen Menge an verbundenen grauen Emissionen, die während ihres Herstellungsverfahrens entstehen, in den Anwendungsbereich des CBAM fallen, da es im Ausschlussfall wahrscheinlicher wäre, dass versucht wird, die Einbeziehung von Stahlerzeugnissen in das System zu umgehen, indem das Handelsgefüge in Richtung nachgelagerter Erzeugnisse verschoben wird.</text>
+    </norm>
+    <norm id="E39" typ="erwaegungsgrund">
+      <bezeichnung>E39</bezeichnung>
+      <text>Andererseits sollte die vorliegende Verordnung zunächst nicht für bestimmte Waren gelten, deren Herstellung keine bedeutenden Emissionen erzeugt, wie beispielsweise Eisenschrott, einige Ferrolegierungen und bestimmte Düngemittel.</text>
+    </norm>
+    <norm id="E40" typ="erwaegungsgrund">
+      <bezeichnung>E40</bezeichnung>
+      <text>
+        <satz zahl="1">Die Einfuhr von Strom sollte unter die vorliegende Verordnung fallen, da dieser Sektor für 30 Prozent der gesamten Treibhausgasemissionen in der Union verantwortlich ist.</satz>
+        <satz zahl="2">Die angehobenen Klimaziele der Union würden die Differenz bei den CO2-Kosten zwischen der Stromerzeugung in der Union und in Drittländern noch vergrößern.</satz>
+        <satz zahl="3">Diese Differenz sowie die Fortschritte bei der Vernetzung des Stromnetzes der Union mit dem der Nachbarländer würde das Risiko der Verlagerung von CO2-Emissionen durch wachsende Einfuhren von Strom, von denen ein wesentlicher Teil in Kohlekraftwerken erzeugt wird, noch erhöhen.</satz>
+      </text>
+    </norm>
+    <norm id="E41" typ="erwaegungsgrund">
+      <bezeichnung>E41</bezeichnung>
+      <text>
+        <satz zahl="1">Um einen übermäßigen Verwaltungsaufwand für die zuständigen nationalen Behörden und Einführer zu vermeiden, sollten die begrenzten Fälle festgelegt werden, in denen die Verpflichtungen aus der vorliegenden Verordnung nicht gelten sollten.</satz>
+        <satz zahl="2">Diese De-minimis-Regelung berührt jedoch nicht die weitere Anwendung der Bestimmungen des Unionsrechts oder des nationalen Rechts, die erforderlich sind, um die Einhaltung der Verpflichtungen aus der vorliegenden Verordnung sowie insbesondere von Zollvorschriften sicherzustellen, einschließlich Vorschriften zur Betrugsbekämpfung.</satz>
+      </text>
+    </norm>
+    <norm id="E42" typ="erwaegungsgrund">
+      <bezeichnung>E42</bezeichnung>
+      <text>
+        <satz zahl="1">Die Einführer der unter die vorliegende Verordnung fallenden Waren sollten die ihnen nach der Verordnung obliegenden Verpflichtungen nicht zum Zeitpunkt der Einfuhr erfüllen müssen, weshalb spezifische administrative Maßnahmen angewandt werden sollten, um sicherzustellen, dass diese Verpflichtungen zu einem späteren Zeitpunkt erfüllt werden.</satz>
+        <satz zahl="2">Einführer sollten daher nur dann zur Einfuhr von Waren, die der vorliegenden Verordnung unterliegen, berechtigt sein, wenn sie von den zuständigen Behörden eine entsprechende Zulassung erhalten haben.</satz>
+      </text>
+    </norm>
+    <norm id="E43" typ="erwaegungsgrund">
+      <bezeichnung>E43</bezeichnung>
+      <text>
+        <satz zahl="1">Die Zollbehörden sollten die Einfuhr von Waren durch andere Personen als zugelassene CBAM-Anmelder nicht gestatten.</satz>
+        <satz zahl="2">Gemäß den Artikeln <verweis norm="Art. 46">46</verweis> und <verweis norm="Art. 48">48</verweis> der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates sind die Zollbehörden berechtigt, die Waren zu überprüfen, unter anderem in Bezug auf die Identifizierung des zugelassenen CBAM-Anmelders, den achtstelligen KN-Code, die Menge und das Ursprungsland der eingeführten Waren, das Anmeldedatum und das Zollverfahren.</satz>
+        <satz zahl="3">Die Kommission sollte die Risiken im Zusammenhang mit dem CBAM bei der Festlegung gemeinsamer Risikokriterien und Standards gemäß Artikel <verweis norm="Art. 50">50</verweis> der Verordnung (EU) Nr. 952/2013 berücksichtigen.</satz>
+      </text>
+    </norm>
+    <norm id="E44" typ="erwaegungsgrund">
+      <bezeichnung>E44</bezeichnung>
+      <text>
+        <satz zahl="1">Während eines Übergangszeitraums sollten die Zollbehörden die Zollanmelder darüber unterrichten, dass sie Informationen melden müssen, damit ein Beitrag zur Sammlung von Informationen sowie zur Sensibilisierung dafür, dass gegebenenfalls der Status eines zugelassenen CBAM-Anmelders beantragt werden muss, geleistet wird.</satz>
+        <satz zahl="2">Diese Informationen sollten von den Zollbehörden in geeigneter Weise mitgeteilt werden, damit sichergestellt ist, dass diese Verpflichtung den Zollanmeldern zur Kenntnis gebracht wird.</satz>
+      </text>
+    </norm>
+    <norm id="E45" typ="erwaegungsgrund">
+      <bezeichnung>E45</bezeichnung>
+      <text>
+        <satz zahl="1">Das CBAM sollte sich auf ein Anmeldesystem stützen, bei dem ein zugelassener CBAM-Anmelder, der mehrere Einführer vertreten kann, jährlich eine Anmeldung der mit den Waren, die in das Zollgebiet der Union eingeführt wurden, verbundenen grauen Emissionen einreicht und CBAM-Zertifikate in der den angemeldeten Emissionen entsprechenden Anzahl abgibt.</satz>
+        <satz zahl="2">Die erste CBAM-Erklärung sollte bis zum 31. Mai 2027 für das Kalenderjahr 2026 vorgelegt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E46" typ="erwaegungsgrund">
+      <bezeichnung>E46</bezeichnung>
+      <text>Einem zugelassenen CBAM-Anmelder sollte es erlaubt sein, eine Kürzung der abzugebenden CBAM-Zertifikate entsprechend dem bereits im Ursprungsland für die angegebenen grauen Emissionen tatsächlich gezahlten CO2-Preis zu beantragen.</text>
+    </norm>
+    <norm id="E47" typ="erwaegungsgrund">
+      <bezeichnung>E47</bezeichnung>
+      <text>Die angemeldeten grauen Emissionen sollten durch eine Person geprüft werden, die von einer gemäß der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates oder gemäß der Durchführungsverordnung (EU) 2018/2067 der Kommission ernannten nationalen Akkreditierungsstelle akkreditiert wurde.</text>
+    </norm>
+    <norm id="E48" typ="erwaegungsgrund">
+      <bezeichnung>E48</bezeichnung>
+      <text>
+        <satz zahl="1">Das CBAM sollte es Betreibern von Anlagen in Drittländern ermöglichen, sich in einem CBAM-Register zu registrieren und die Angaben zu ihren geprüften, mit der Herstellung von Waren verbundenen grauen Emissionen zugelassenen CBAM-Anmeldern zur Verfügung zu stellen.</satz>
+        <satz zahl="2">Einem Betreiber sollte es auch möglich sein zu entscheiden, dass sein Name, seine Adresse und Kontaktdaten, die im CBAM-Register gespeichert sind, nicht der Öffentlichkeit zugänglich gemacht werden.</satz>
+      </text>
+    </norm>
+    <norm id="E49" typ="erwaegungsgrund">
+      <bezeichnung>E49</bezeichnung>
+      <text>
+        <satz zahl="1">CBAM-Zertifikate würden sich von EU-EHS-Zertifikaten darin unterscheiden, dass deren wesentliches Merkmal die tägliche Versteigerung ist.</satz>
+        <satz zahl="2">Das Erfordernis, einen eindeutigen Preis für CBAM-Zertifikate festzulegen, würde eine tägliche Veröffentlichung äußerst aufwendig und verwirrend für Betreiber machen, da das Risiko besteht, dass die tagesaktuellen Preise bereits bei der Veröffentlichung obsolet sind.</satz>
+        <satz zahl="3">Deshalb würde eine wöchentliche Veröffentlichung der CBAM-Preise die Preisentwicklung der für den Markt freigegebenen EU-EHS-Zertifikate genauer widerspiegeln und das gleiche Klimaziel verfolgen.</satz>
+        <satz zahl="4">Die Berechnung des Preises für CBAM-Zertifikate sollte sich daher auf einen längeren, wöchentlichen, Zeitrahmen stützen, als den für das EU-EHS festgelegten täglichen Zeitrahmen.</satz>
+        <satz zahl="5">Die Kommission sollte mit der Aufgabe betraut werden, diesen Durchschnittspreis zu berechnen und zu veröffentlichen.</satz>
+      </text>
+    </norm>
+    <norm id="E50" typ="erwaegungsgrund">
+      <bezeichnung>E50</bezeichnung>
+      <text>
+        <satz zahl="1">Um den zugelassenen CBAM-Anmeldern Flexibilität bei der Erfüllung ihrer Verpflichtungen gemäß dieser Verordnung einzuräumen und ihnen zu ermöglichen, von den Preisschwankungen der EU-EHS-Zertifikate zu profitieren, sollten CBAM-Zertifikate für einen begrenzten Zeitraum ab dem Tag ihres Kaufs gültig sein.</satz>
+        <satz zahl="2">Einem zugelassenen CBAM-Anmelder sollte es erlaubt sein, einen Teil der zu viel gekauften Zertifikate zurückzuverkaufen.</satz>
+        <satz zahl="3">Im Hinblick auf die Abgabe der CBAM-Zertifikate sollte der zugelassene CBAM-Anmelder während des Jahres schrittweise die Menge der benötigten Zertifikate ansammeln, die den am Ende jedes Quartals festgelegten Schwellenwerte entsprechen.</satz>
+      </text>
+    </norm>
+    <norm id="E51" typ="erwaegungsgrund">
+      <bezeichnung>E51</bezeichnung>
+      <text>
+        <satz zahl="1">Die physikalischen Merkmale von Strom als Ware rechtfertigen in dieser Hinsicht eine leicht abweichende Ausgestaltung des CBAM als bei anderen Waren.</satz>
+        <satz zahl="2">Unter genau festgelegten Bedingungen sollten Standardwerte verwendet werden, und die zugelassenen CBAM-Anmelder sollten die Möglichkeit haben, die Berechnung ihrer Verpflichtungen gemäß dieser Verordnung auf der Grundlage der tatsächlichen Emissionen zu beantragen.</satz>
+        <satz zahl="3">Der Stromhandel unterscheidet sich vom Handel mit anderen Waren, insbesondere da Strom über miteinander verbundene Stromnetze unter Einsatz von Strombörsen und spezifischen Handelsformen gehandelt wird.</satz>
+        <satz zahl="4">Marktkopplung ist eine stark regulierte Form des Stromhandels, die es ermöglicht, Gebote und Angebote in der gesamten Union zu sammeln.</satz>
+      </text>
+    </norm>
+    <norm id="E52" typ="erwaegungsgrund">
+      <bezeichnung>E52</bezeichnung>
+      <text>
+        <satz zahl="1">Um das Risiko einer Umgehung zu vermeiden und die Rückverfolgbarkeit der tatsächlichen CO2-Emissionen aus der Einfuhr von Strom und der Verwendung von Strom in Waren zu verbessern, sollte die Berechnung der tatsächlichen Emissionen nur unter bestimmten strengen Bedingungen zulässig sein.</satz>
+        <satz zahl="2">Insbesondere sollte nachgewiesen werden müssen, dass eine feste Zuweisung der vergebenen Verbindungskapazität vorliegt und eine direkte vertragliche Beziehung zwischen dem Käufer und dem Erzeuger des erneuerbaren Stroms oder zwischen dem Käufer und dem Erzeuger des Stroms, dessen Emissionen niedriger sind als der Standardwert, besteht.</satz>
+      </text>
+    </norm>
+    <norm id="E53" typ="erwaegungsgrund">
+      <bezeichnung>E53</bezeichnung>
+      <text>
+        <satz zahl="1">Um das Risiko der Verlagerung von CO2-Emissionen zu verringern, sollte die Kommission Maßnahmen ergreifen, um gegen Umgehungspraktiken vorzugehen.</satz>
+        <satz zahl="2">Die Kommission sollte das Risiko einer solchen Umgehung in allen Sektoren, für die die vorliegende Verordnung gilt, bewerten.</satz>
+      </text>
+    </norm>
+    <norm id="E54" typ="erwaegungsgrund">
+      <bezeichnung>E54</bezeichnung>
+      <text>Die Vertragsparteien des mit dem Beschluss 2006/500/EG des Rates geschlossenen Vertrags zur Gründung der Energiegemeinschaft und die Vertragsparteien von Assoziierungsabkommen, einschließlich Abkommen über vertiefte und umfassende Freihandelszonen, haben sich zu Dekarbonisierungsschritten verpflichtet, die letztlich zur Einführung von CO2-Bepreisungsmechanismen, die dem EU-EHS ähnlich oder mit diesem gleichwertig sind, oder zur Beteiligung am EU-EHS führen sollen.</text>
+    </norm>
+    <norm id="E55" typ="erwaegungsgrund">
+      <bezeichnung>E55</bezeichnung>
+      <text>
+        <satz zahl="1">Die Einbindung von Drittländern in den Strommarkt der Union ist für die betreffenden Länder ein wichtiger Faktor, um den Übergang zu Energiesystemen mit hohen Anteilen an Energie aus erneuerbaren Quellen zu beschleunigen.</satz>
+        <satz zahl="2">Durch die in der Verordnung (EU) 2015/1222 der Kommission vorgesehene Marktkopplung für Strom ist es Drittländern möglich, Strom aus erneuerbaren Energiequellen besser in den Strommarkt zu integrieren, diesen Strom effizienter über ein weiteres Gebiet auszutauschen und Angebot und Nachfrage innerhalb des größeren Unionsmarkts auszugleichen sowie die CO2-Emissionsintensität ihrer Stromerzeugung zu verringern.</satz>
+        <satz zahl="3">Die Einbindung von Drittländern in den Strommarkt der Union trägt auch zur Sicherstellung der Stromversorgung in den jeweiligen Ländern und in den benachbarten Mitgliedstaaten bei.</satz>
+      </text>
+    </norm>
+    <norm id="E56" typ="erwaegungsgrund">
+      <bezeichnung>E56</bezeichnung>
+      <text>
+        <satz zahl="1">Sobald die Strommärkte von Drittländern im Wege der Marktkopplung eng in jenen der Union integriert sind, sollten technische Lösungen gefunden werden, die die Anwendung des CBAM auf den aus diesen Ländern in das Zollgebiet der Union ausgeführten Strom sicherstellen.</satz>
+        <satz zahl="2">Falls keine technischen Lösungen gefunden werden können, sollten Drittländer, deren Märkte mit dem der Union gekoppelt sind, eine zeitlich begrenzte Befreiung vom CBAM bis 2030 und nur in Bezug auf die Ausfuhr von Strom in Anspruch nehmen können, sofern bestimmte Bedingungen erfüllt sind.</satz>
+        <satz zahl="3">Diese Drittländer sollten jedoch einen Fahrplan ausarbeiten und sich verpflichten, einen CO2-Preismechanismus mit einem dem EU-EHS gleichwertigen Preis einzuführen und bis spätestens 2050 CO2-Neutralität zu erreichen sowie eine Angleichung an die Rechtsvorschriften der Union in den Bereichen Umwelt, Klima, Wettbewerb und Energie vorzunehmen.</satz>
+        <satz zahl="4">Diese Befreiung sollte jederzeit entzogen werden können, falls Gründe für die Annahme bestehen, dass das betreffende Land seine Verpflichtungen nicht erfüllt oder bis 2030 kein dem EU-EHS gleichwertiges Emissionshandelssystem eingeführt hat.</satz>
+      </text>
+    </norm>
+    <norm id="E57" typ="erwaegungsgrund">
+      <bezeichnung>E57</bezeichnung>
+      <text>
+        <satz zahl="1">Übergangsbestimmungen sollten für einen begrenzten Zeitraum gelten.</satz>
+        <satz zahl="2">Zu diesem Zweck sollte das CBAM ohne finanzielle Anpassung zur Anwendung kommen, damit seine reibungslose Einführung erleichtert und dadurch das Risiko von störenden Auswirkungen auf den Handel verringert wird.</satz>
+        <satz zahl="3">Die Einführer sollten vierteljährlich die mit den Waren, die sie während des vorherigen Quartals des Kalenderjahres eingeführt haben, verbundenen grauen Emissionen melden und die direkten und indirekten Emissionen sowie gegebenenfalls den im Ausland tatsächlich gezahlten CO2-Preis angeben.</satz>
+        <satz zahl="4">Der letzte CBAM-Bericht, d. h. der für das letzte Quartal 2025 vorzulegende Bericht, sollte bis zum 31. Januar 2026 vorgelegt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E58" typ="erwaegungsgrund">
+      <bezeichnung>E58</bezeichnung>
+      <text>
+        <satz zahl="1">Um das reibungslose Funktionieren des CBAM zu erleichtern und sicherzustellen, sollte die Kommission die zuständigen Behörden bei der Ausübung ihrer Aufgaben und Verantwortlichkeiten im Rahmen der vorliegenden Verordnung unterstützen.</satz>
+        <satz zahl="2">Die Kommission sollte koordinieren, Leitlinien herausgeben und den Austausch bewährter Verfahren unterstützen.</satz>
+      </text>
+    </norm>
+    <norm id="E59" typ="erwaegungsgrund">
+      <bezeichnung>E59</bezeichnung>
+      <text>Um die vorliegende Verordnung kosteneffizient anzuwenden, sollte die Kommission das CBAM-Register verwalten, das Daten über die zugelassenen CBAM-Anmelder, Betreiber und Anlagen in Drittländern enthält.</text>
+    </norm>
+    <norm id="E60" typ="erwaegungsgrund">
+      <bezeichnung>E60</bezeichnung>
+      <text>
+        <satz zahl="1">Für den Verkauf und den Rückkauf von CBAM-Zertifikaten sollte eine zentrale gemeinsame Plattform eingerichtet werden.</satz>
+        <satz zahl="2">Im Hinblick auf die Beaufsichtigung der Transaktionen auf der zentralen gemeinsamen Plattform sollte die Kommission den Informationsaustausch und die Zusammenarbeit zwischen den zuständigen Behörden sowie zwischen diesen Behörden und der Kommission fördern.</satz>
+        <satz zahl="3">Darüber hinaus sollte ein rascher Informationsfluss zwischen der zentralen gemeinsamen Plattform und dem CBAM-Register eingerichtet werden.</satz>
+      </text>
+    </norm>
+    <norm id="E61" typ="erwaegungsgrund">
+      <bezeichnung>E61</bezeichnung>
+      <text>Um zur wirksamen Anwendung der vorliegenden Verordnung beizutragen, sollte die Kommission risikobasierte Kontrollen durchführen und den Inhalt der CBAM-Erklärungen entsprechend überprüfen.</text>
+    </norm>
+    <norm id="E62" typ="erwaegungsgrund">
+      <bezeichnung>E62</bezeichnung>
+      <text>
+        <satz zahl="1">Um ferner eine einheitliche Anwendung der vorliegenden Verordnung zu ermöglichen, sollte die Kommission den zuständigen Behörden als Vorabinformation ihre eigenen Berechnungen für die abzugebenden CBAM-Zertifikate zur Verfügung stellen, die auf ihrer Überprüfung der CBAM-Erklärungen beruhen.</satz>
+        <satz zahl="2">Vorabinformationen dieser Art sollten ausschließlich zur Orientierung und unbeschadet der endgültigen Berechnung durch die zuständige Behörde bereitgestellt werden.</satz>
+        <satz zahl="3">Insbesondere sollten gegen solche Vorabinformationen der Kommission keine Rechtsbehelfe und keine anderen Abhilfemaßnahmen zulässig sein.</satz>
+      </text>
+    </norm>
+    <norm id="E63" typ="erwaegungsgrund">
+      <bezeichnung>E63</bezeichnung>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten sollten auch in der Lage sein, zu Durchsetzungszwecken Überprüfungen einzelner CBAM-Erklärungen vorzunehmen.</satz>
+        <satz zahl="2">Die Schlussfolgerungen der Überprüfungen einzelner CBAM-Erklärungen sollten der Kommission übermittelt werden.</satz>
+        <satz zahl="3">Diese Schlussfolgerungen sollten auch anderen zuständigen Behörden im CBAM-Register zur Verfügung gestellt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E64" typ="erwaegungsgrund">
+      <bezeichnung>E64</bezeichnung>
+      <text>Die Mitgliedstaaten sollten dafür zuständig sein, die Einnahmen aus der Anwendung der vorliegenden Verordnung ordnungsgemäß zu ermitteln und zu erheben.</text>
+    </norm>
+    <norm id="E65" typ="erwaegungsgrund">
+      <bezeichnung>E65</bezeichnung>
+      <text>
+        <satz zahl="1">Die Kommission sollte die Anwendung der vorliegenden Verordnung regelmäßig evaluieren und dem Europäischen Parlament und dem Rat darüber Bericht erstatten.</satz>
+        <satz zahl="2">Diese Berichte sollten insbesondere auf die Möglichkeiten eingehen, wie Klimaschutzmaßnahmen zur Erreichung des Ziels einer klimaneutralen Union bis spätestens 2050 gestärkt werden können.</satz>
+        <satz zahl="3">Im Rahmen dieser Berichterstattung sollte die Kommission die Informationen einholen, die notwendig sind für eine möglichst baldige weitere Ausweitung des Anwendungsbereichs der vorliegenden Verordnung auf indirekte graue Emissionen von in Anhang II aufgelisteten Waren, sowie auf andere Waren und Dienstleistungen, für die das Risiko einer Verlagerung von CO2-Emissionen bestehen könnte, etwa nachgelagerte Erzeugnisse, und für die Entwicklung von Methoden für die Berechnung von grauen Emissionen auf der Grundlage der Methoden zur Berechnung des ökologischen Fußabdrucks gemäß der Empfehlung 2013/179/EU der Kommission.</satz>
+        <satz zahl="4">Diese Berichte sollten ferner eine Bewertung der Auswirkungen des CBAM auf die Verlagerung von CO2-Emissionen, auch im Zusammenhang mit Ausfuhren, sowie seiner wirtschaftlichen, sozialen und territorialen Auswirkungen in der gesamten Union enthalten, wobei auch die besonderen Merkmale und Zwänge der Gebiete in äußerster Randlage gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 349">349</verweis> AEUV und der Inselstaaten, die Teil des Zollgebiets der Union sind, zu berücksichtigen sind.</satz>
+      </text>
+    </norm>
+    <norm id="E66" typ="erwaegungsgrund">
+      <bezeichnung>E66</bezeichnung>
+      <text>
+        <satz zahl="1">Praktiken zur Umgehung der vorliegenden Verordnung sollten von der Kommission überwacht und angegangen werden, auch für den Fall, dass Betreiber ihre Waren leicht verändern, ohne ihre wesentlichen Merkmale zu ändern, oder Lieferungen künstlich aufteilen, um die nach der vorliegenden Verordnung geltenden Verpflichtungen zu umgehen.</satz>
+        <satz zahl="2">Ferner sollten Situationen, in denen Waren vor ihrer Einfuhr in den Unionsmarkt in ein Drittland oder eine Region in einem Drittland versandt werden, um die im Rahmen der vorliegenden Verordnung bestehenden Verpflichtungen zu umgehen, oder in denen Betreiber in Drittländern ihre weniger treibhausgasintensiven Waren in die Union einführen und ihre treibhausgasintensiveren Waren für andere Märkte vorhalten, oder in denen Ausführer oder Hersteller ihre Verkaufs- und Produktionskanäle umorganisieren oder andere Arten doppelter Produktions- und Verkaufspraktiken betreiben, um die im Rahmen der vorliegenden Verordnung bestehenden Verpflichtungen zu umgehen, überwacht werden.</satz>
+      </text>
+    </norm>
+    <norm id="E67" typ="erwaegungsgrund">
+      <bezeichnung>E67</bezeichnung>
+      <text>
+        <satz zahl="1">Die Arbeiten zur Ausweitung des Anwendungsbereichs der vorliegenden Verordnung sollten unter uneingeschränkter Achtung der in der vorliegenden Verordnung festgelegten Grundsätze darauf abzielen, bis 2030 alle unter die Richtlinie 2003/87/EG fallenden Sektoren einzubeziehen.</satz>
+        <satz zahl="2">Daher sollte die Kommission bei der Überprüfung und Bewertung der Anwendung der vorliegenden Verordnung weiterhin auf diesen Zeitplan Bezug nehmen und vorrangig darauf hinarbeiten, graue Treibhausgasemissionen in den Anwendungsbereich der vorliegenden Verordnung aufzunehmen, die mit Waren verbunden sind, bei denen das Risiko der Verlagerung von CO2-Emissionen am größten ist und die die höchste CO2-Intensität aufweisen, sowie mit nachgelagerten Erzeugnissen, die einen wesentlichen Anteil mindestens einer unter die vorliegende Verordnung fallenden Ware enthalten.</satz>
+        <satz zahl="3">Sollte die Kommission keinen Gesetzgebungsvorschlag für eine solche Ausweitung des Anwendungsbereichs der vorliegenden Verordnung bis 2030 vorlegen, sollte sie das Europäische Parlament und den Rat über die entsprechenden Gründe unterrichten und die erforderlichen Schritte einleiten, um das Ziel zu erreichen, möglichst bald alle unter die Richtlinie 2003/87/EG fallenden Sektoren einzubeziehen.</satz>
+      </text>
+    </norm>
+    <norm id="E68" typ="erwaegungsgrund">
+      <bezeichnung>E68</bezeichnung>
+      <text>
+        <satz zahl="1">Ferner sollte die Kommission dem Europäischen Parlament und dem Rat zwei Jahre nach dem Ende des Übergangszeitraums und danach alle zwei Jahre einen Bericht über die Anwendung der vorliegenden Verordnung vorlegen.</satz>
+        <satz zahl="2">Der Zeitplan für die Vorlage der Berichte sollte den Zeitplänen für das Funktionieren des CO2-Marktes gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 5 der Richtlinie 2003/87/EG entsprechen.</satz>
+        <satz zahl="3">Diese Berichte sollten eine Bewertung der Auswirkungen des CBAM umfassen.</satz>
+      </text>
+    </norm>
+    <norm id="E69" typ="erwaegungsgrund">
+      <bezeichnung>E69</bezeichnung>
+      <text>
+        <satz zahl="1">Um eine schnelle und wirksame Reaktion auf unvorhersehbare, außergewöhnliche und unprovozierte Umstände zu ermöglichen, die verheerende Auswirkungen auf die wirtschaftliche und industrielle Infrastruktur mindestens eines dem CBAM unterliegenden Drittlands haben, sollte die Kommission dem Europäischen Parlament und dem Rat soweit erforderlich einen Gesetzgebungsvorschlag zur Änderung der vorliegenden Verordnung vorlegen.</satz>
+        <satz zahl="2">Ein solcher Gesetzgebungsvorschlag sollte die Maßnahmen enthalten, die angesichts der Umstände, mit denen das Drittland konfrontiert ist bzw. die Drittländer konfrontiert sind, am besten geeignet sind, wobei die Ziele der vorliegenden Verordnung zu wahren sind.</satz>
+        <satz zahl="3">Diese Maßnahmen sollten zeitlich begrenzt sein.</satz>
+      </text>
+    </norm>
+    <norm id="E70" typ="erwaegungsgrund">
+      <bezeichnung>E70</bezeichnung>
+      <text>Der Dialog mit Drittländern sollte fortgeführt und es sollte Raum für Zusammenarbeit und Lösungen geschaffen werden, um Informationen zu erheben, die in die konkreten Entscheidungen über die Einzelheiten des CBAM, die während seiner Umsetzung und insbesondere während des Übergangszeitraums zu treffen sind, einfließen können.</text>
+    </norm>
+    <norm id="E71" typ="erwaegungsgrund">
+      <bezeichnung>E71</bezeichnung>
+      <text>
+        <satz zahl="1">Die Kommission sollte versuchen, mit den Drittländern, deren Handel mit der Union durch diese Verordnung berührt wird, fair und im Einklang mit den internationalen Verpflichtungen der Union zusammenzuarbeiten, um die Möglichkeit eines Dialogs und der Zusammenarbeit bei der Umsetzung der spezifischen Elemente des CBAM zu erkunden.</satz>
+        <satz zahl="2">Die Kommission sollte auch untersuchen, ob Vereinbarungen geschlossen werden können, die den CO2-Bepreisungsmechanismen von Drittländern Rechnung tragen.</satz>
+        <satz zahl="3">Die Union sollte Entwicklungsländern und den gemäß den Vereinten Nationen am wenigsten entwickelten Ländern entsprechende technische Hilfe leisten.</satz>
+      </text>
+    </norm>
+    <norm id="E72" typ="erwaegungsgrund">
+      <bezeichnung>E72</bezeichnung>
+      <text>
+        <satz zahl="1">Die Schaffung des CBAM erfordert die Entwicklung einer bilateralen, multilateralen und internationalen Zusammenarbeit mit Drittländern.</satz>
+        <satz zahl="2">Zu diesem Zweck sollte ein Forum von Ländern mit CO2-Bepreisungsinstrumenten oder anderen vergleichbaren Instrumenten („Klimaclub“) eingerichtet werden, um die Umsetzung ehrgeiziger Klimaschutzmaßnahmen in allen Ländern zu fördern und den Weg für einen globalen Rahmen für die Bepreisung von CO2-Emissionen zu ebnen.</satz>
+        <satz zahl="3">Der Klimaclub sollte offen, freiwillig und nicht exklusiv sein und insbesondere darauf ausgerichtet sein, hohe Klimaambitionen im Einklang mit dem Pariser Abkommen anzustreben.</satz>
+        <satz zahl="4">Der Klimaklub könnte unter der Schirmherrschaft einer multilateralen internationalen Organisation tätig sein und sollte den Vergleich und gegebenenfalls die Koordinierung einschlägiger Maßnahmen mit Auswirkungen auf die Emissionsminderung fördern.</satz>
+        <satz zahl="5">Der Klimaklub sollte auch die Vergleichbarkeit einschlägiger Klimaschutzmaßnahmen fördern, indem er die Qualität der Klimaüberwachung sowie der entsprechenden Berichterstattung und Prüfungen unter seinen Mitgliedern sicherstellt und Mittel für Engagement und Transparenz zwischen der Union und ihren Handelspartnern bereitstellt.</satz>
+      </text>
+    </norm>
+    <norm id="E73" typ="erwaegungsgrund">
+      <bezeichnung>E73</bezeichnung>
+      <text>
+        <satz zahl="1">Um die Verwirklichung der Ziele des Übereinkommens von Paris in Drittländern weiter zu unterstützen, ist es wünschenswert, dass die Union aus dem Unionshaushalt auch künftig finanzielle Unterstützung für den Klimaschutz und die Anpassung an den Klimawandel in den am wenigsten entwickelten Ländern bereitstellt, und zwar auch für deren Bemühungen um die Dekarbonisierung und den Wandel ihrer verarbeitenden Industrie.</satz>
+        <satz zahl="2">Diese Unterstützung durch die Union sollte auch dazu beitragen, die Anpassung der betroffenen Industriezweige an die neuen rechtlichen Anforderungen, die sich aus der vorliegenden Verordnung ergeben, zu erleichtern.</satz>
+      </text>
+    </norm>
+    <norm id="E74" typ="erwaegungsgrund">
+      <bezeichnung>E74</bezeichnung>
+      <text>
+        <satz zahl="1">Da das CBAM darauf abzielt, eine umweltfreundlichere Herstellung zu fördern, ist die Union entschlossen, im Rahmen der externen Dimension des europäischen Grünen Deals und im Einklang mit dem Übereinkommen von Paris mit Drittländern mit niedrigem und mittlerem Einkommen zusammenzuarbeiten und diese auf dem Weg zur Dekarbonisierung ihrer verarbeitenden Industrie zu unterstützen.</satz>
+        <satz zahl="2">Die Union sollte diese Länder und insbesondere die am wenigsten entwickelten Länder mit Mitteln aus dem Unionshaushalt unterstützen, um einen Beitrag zur Gewährleistung der Anpassung an die neuen Verpflichtungen gemäß dieser Verordnung zu leisten.</satz>
+        <satz zahl="3">Die Union sollte auch weiterhin den Klimaschutz und die Anpassung an den Klimawandel in diesen Ländern unterstützen, darunter auch deren Bemühungen um die Dekarbonisierung und den Wandel ihrer verarbeitenden Industrie, und zwar im Rahmen der Obergrenzen des mehrjährigen Finanzrahmens und der finanziellen Unterstützung, die die Union für die internationale Klimaschutzfinanzierung bereitstellt.</satz>
+        <satz zahl="4">Die Union arbeitet an der Einführung neuer Eigenmittel auf der Grundlage der Einnahmen aus den Verkäufen von CBAM-Zertifikaten.</satz>
+      </text>
+    </norm>
+    <norm id="E75" typ="erwaegungsgrund">
+      <bezeichnung>E75</bezeichnung>
+      <text>Die Bestimmungen dieser Verordnung lassen die Bestimmungen der Verordnungen (EU) 2016/679 und (EU) 2018/1725 des Europäischen Parlaments und des Rates unberührt.</text>
+    </norm>
+    <norm id="E76" typ="erwaegungsgrund">
+      <bezeichnung>E76</bezeichnung>
+      <text>Aus Effizienzgründen sollten die Bestimmungen der Verordnung (EG) Nr. 515/97 des Rates sinngemäß für die vorliegende Verordnung gelten.</text>
+    </norm>
+    <norm id="E77" typ="erwaegungsgrund">
+      <bezeichnung>E77</bezeichnung>
+      <text>
+        <satz zahl="1">Um bestimmte nicht wesentliche Vorschriften der vorliegenden Verordnung ergänzen oder ändern zu können, sollte der Kommission die Befugnis übertragen werden, gemäß Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 290">290</verweis> AEUV Rechtsakte zu den folgenden Zwecken zu erlassen:
+          <litera buchstabe="-">Ergänzung der vorliegenden Verordnung durch die Festlegung von Anforderungen und Verfahren für Drittländer und Gebiete, die aus der Liste in Anhang III Nummer 2 gestrichen wurden, um die Anwendung der vorliegenden Verordnung bezüglich der Elektrizität auf diese Länder und Gebiete sicherzustellen;</litera>
+          <litera buchstabe="-">Änderung der Liste der in Anhang III Nummer 1 oder 2 aufgeführten Drittländer und Gebiete, entweder durch Aufnahme dieser Länder oder Gebiete in diese Liste, um diejenigen Drittländer oder Gebiete, die bei künftigen Übereinkommen vollständig in das EU-EHS integriert oder mit diesem verknüpft werden, aus dem CBAM auszuschließen, oder indem Drittländer oder Gebiete von dieser Liste gestrichen werden, wodurch sie dem CBAM unterworfen werden, wenn sie den EU-EHS-Preis nicht tatsächlich auf in die Union ausgeführte Waren berechnen;</litera>
+          <litera buchstabe="-">Ergänzung der vorliegenden Verordnung durch Festlegung der Bedingungen für die Gewährung der Akkreditierung der Prüfstellen, für die Kontrolle und Beaufsichtigung der akkreditierten Prüfer, für den Entzug einer Akkreditierung sowie für die gegenseitige Anerkennung und die Beurteilung unter Gleichrangigen der Akkreditierungsstellen;</litera>
+          <litera buchstabe="-">Ergänzung der vorliegenden Verordnung durch eine genauere Festlegung des Zeitplans, der Verwaltung und anderer Aspekte in Bezug auf den Verkauf und Rückkauf von CBAM-Zertifikaten und</litera>
+          <litera buchstabe="-">Änderung der Warenliste in Anhang I durch Hinzufügung geringfügig geänderter Waren unter bestimmten Umständen, um die Maßnahmen zur Bekämpfung von Umgehungspraktiken zu verstärken.</litera>
+        </satz>
+        <satz zahl="2">Es ist von besonderer Bedeutung, dass die Kommission im Zuge ihrer Vorbereitungsarbeit angemessene Konsultationen, auch auf der Ebene von Sachverständigen, durchführt, die mit den Grundsätzen in Einklang stehen, die in der Interinstitutionellen Vereinbarung vom 13. April 2016 über bessere Rechtsetzung niedergelegt wurden.</satz>
+        <satz zahl="3">Um insbesondere für eine gleichberechtigte Beteiligung an der Vorbereitung delegierter Rechtsakte zu sorgen, erhalten das Europäische Parlament und der Rat alle Dokumente zur gleichen Zeit wie die Sachverständigen der Mitgliedstaaten, und ihre Sachverständigen haben systematisch Zugang zu den Sitzungen der Sachverständigengruppen der Kommission, die mit der Vorbereitung der delegierten Rechtsakte befasst sind.</satz>
+      </text>
+    </norm>
+    <norm id="E78" typ="erwaegungsgrund">
+      <bezeichnung>E78</bezeichnung>
+      <text>Diese Konsultationen sollten auf transparente Weise durchgeführt werden und können vorherige Konsultationen von Interessenträgern, also etwa von zuständigen Stellen, der Wirtschaft (einschließlich KMU), von Sozialpartnern, darunter etwa Gewerkschaften, von Organisationen der Zivilgesellschaft und von Umweltorganisationen umfassen.</text>
+    </norm>
+    <norm id="E79" typ="erwaegungsgrund">
+      <bezeichnung>E79</bezeichnung>
+      <text>
+        <satz zahl="1">Zur Gewährleistung einheitlicher Bedingungen für die Durchführung der vorliegenden Verordnung sollten der Kommission Durchführungsbefugnisse übertragen werden.</satz>
+        <satz zahl="2">Diese Befugnisse sollten im Einklang mit der Verordnung (EU) Nr. 182/2011 des Europäischen Parlaments und des Rates ausgeübt werden.</satz>
+      </text>
+    </norm>
+    <norm id="E80" typ="erwaegungsgrund">
+      <bezeichnung>E80</bezeichnung>
+      <text>
+        <satz zahl="1">Die finanziellen Interessen der Union sollten während des gesamten Ausgabenzyklus durch verhältnismäßige Maßnahmen geschützt werden, darunter Prävention, Aufdeckung und Untersuchung von Unregelmäßigkeiten, Rückforderung entgangener, zu Unrecht gezahlter oder nicht widmungsgemäß verwendeter Mittel und gegebenenfalls verwaltungsrechtliche und finanzielle Sanktionen.</satz>
+        <satz zahl="2">Das CBAM sollte daher auf geeigneten und wirksamen Mechanismen zur Abwendung von Einnahmeverlusten beruhen.</satz>
+      </text>
+    </norm>
+    <norm id="E81" typ="erwaegungsgrund">
+      <bezeichnung>E81</bezeichnung>
+      <text>
+        <satz zahl="1">Da die Ziele dieser Verordnung, nämlich die Vorbeugung des Risikos der Verlagerung von CO2-Emissionen und somit die Verringerung der globalen CO2-Emissionen, von den Mitgliedstaaten nicht ausreichend verwirklicht werden können, sondern vielmehr wegen ihres Umfangs und ihrer Wirkungen auf Unionsebene besser zu verwirklichen sind, kann die Union im Einklang mit dem in Artikel <verweis gesetz="EUV" normgeber="eu" norm="Art. 5">5</verweis> des Vertrags über die Europäische Union verankerten Subsidiaritätsprinzip tätig werden.</satz>
+        <satz zahl="2">Entsprechend dem in demselben Artikel genannten Grundsatz der Verhältnismäßigkeit geht diese Verordnung nicht über das für die Verwirklichung dieser Ziele erforderliche Maß hinaus.</satz>
+      </text>
+    </norm>
+    <norm id="E82" typ="erwaegungsgrund">
+      <bezeichnung>E82</bezeichnung>
+      <text>Diese Verordnung sollte am Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft treten, damit die delegierten Rechtsakte und Durchführungsrechtsakte nach dieser Verordnung rechtzeitig erlassen werden können —</text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Gegenstand, Anwendungsbereich und Begriffsbestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <absatz zahl="(1)">Mit dieser Verordnung wird ein CO2-Grenzausgleichssystem (CBAM) geschaffen, das bei der Einfuhr der Waren des Anhangs I in das Zollgebiet der Union den mit ihnen verbundenen (grauen) Treibhausgasemissionen Rechnung trägt, um der Gefahr der Verlagerung von CO2-Emissionen vorzubeugen, um die globalen CO2-Emissionen zu verringern und die Umsetzung der Ziele des Übereinkommens von Paris zu unterstützen, und zwar auch, indem für Betreiber in Drittländern Anreize zur Verringerung der Emissionen gesetzt werden.</absatz>
+        <absatz zahl="(2)">Das CBAM ergänzt das durch die Richtlinie 2003/87/EG eingerichtete System für den Handel mit Treibhausgasemissionszertifikaten in der Union (EU-EHS) durch die Anwendung eines gleichwertigen Regelwerks auf Einfuhren der in Artikel <verweis norm="Art. 2">2</verweis> der vorliegenden Verordnung angegebenen Waren in das Zollgebiet der Union.</absatz>
+        <absatz zahl="(3)">Um der Gefahr der Verlagerung von CO2-Emissionen vorzubeugen, soll das CBAM die durch die Richtlinie 2003/87/EG festgelegten Mechanismen ersetzen, um dem Umfang Rechnung zu tragen, in dem EU-EHS-Zertifikate nach Maßgabe des Artikels <verweis norm="Art. 10a">10a</verweis> dieser Richtlinie kostenlos zugeteilt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung gilt für die in Anhang I aufgelisteten Waren mit Ursprung in einem Drittland, sofern diese Waren oder in der aktiven Veredelung dieser Waren entstandene Veredelungserzeugnisse gemäß Artikel <verweis norm="Art. 256">256</verweis> der Verordnung (EU) Nr. 952/2013 in das Zollgebiet der Union eingeführt werden.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Diese Verordnung gilt auch für in Anhang I der vorliegenden Verordnung aufgelistete Waren mit Ursprung in einem Drittland, wenn diese Waren oder in der aktiven Veredelung dieser Waren entstandene Veredelungserzeugnisse gemäß Artikel <verweis norm="Art. 256">256</verweis> der Verordnung (EU) Nr. 952/2013 auf eine künstliche Insel, eine feste oder schwimmende Struktur oder eine andere Struktur auf dem Festlandsockel oder in der ausschließlichen Wirtschaftszone eines Mitgliedstaats, die an das Zollgebiet der Union angrenzt, verbracht werden.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte zur Festlegung detaillierter Bedingungen für die Anwendung des CBAM auf diese Waren, insbesondere in Bezug auf Begriffe, die mit denen der Einfuhr in das Zollgebiet der Union und der Überlassung in den zollrechtlich freien Verkehr gleichbedeutend sind, in Bezug auf die Verfahren für die Einreichung der CBAM-Erklärung für diese Waren und die von den Zollbehörden durchzuführenden Kontrollen.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 dieser Verordnung genannten Prüfverfahren erlassen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Abweichend von den Absätzen 1 und 2 gilt diese Verordnung nicht für:
+          <litera buchstabe="a)">in Anhang I der vorliegenden Verordnung aufgeführte Waren, die in das Zollgebiet der Union eingeführt werden, sofern der Einzelwert dieser Waren je Sendung den für Waren mit geringem Wert gemäß Artikel <verweis norm="Art. 23">23</verweis> der Verordnung (EG) Nr. 1186/2009 des Rates festgelegten Wert nicht übersteigt;</litera>
+          <litera buchstabe="b)">Waren, die sich im persönlichen Gepäck von Reisenden aus einem Drittland befinden, sofern der Einzelwert dieser Waren den für Waren mit geringem Wert gemäß Artikel <verweis norm="Art. 23">23</verweis> der Verordnung (EG) Nr. 1186/2009 festgelegten Wert nicht übersteigt;</litera>
+          <litera buchstabe="c)">im Rahmen militärischer Aktivitäten zu befördernde oder zu verwendende Waren gemäß Artikel <verweis norm="Art. 1">1</verweis> Nummer 49 der Delegierten Verordnung (EU) 2015/2446 der Kommission.</litera>
+        </absatz>
+        <absatz zahl="(4)">Abweichend von den Absätzen 1 und 2 gilt diese Verordnung nicht für Waren mit Ursprung in den in Anhang III Nummer 1 genannten Drittländern oder Gebieten.</absatz>
+        <absatz zahl="(5)">Eingeführte Waren gelten im Einklang mit den Vorschriften über den nichtpräferenziellen Ursprung gemäß Artikel <verweis norm="Art. 59">59</verweis> der Verordnung (EU) Nr. 952/2013 als Ursprungswaren von Drittländern.</absatz>
+        <absatz zahl="(6)">Drittländer und Gebiete werden in Anhang III Nummer 1 aufgeführt, wenn alle folgenden Bedingungen erfüllt sind:
+          <litera buchstabe="a)">Das EU-EHS gilt für dieses Drittland oder Gebiet, oder es wurde ein Abkommen zwischen dem Drittland oder Gebiet und der Union geschlossen, durch das das EU-EHS vollständig mit dem Emissionshandelssystem dieses Drittlands oder Gebiets verknüpft wird;</litera>
+          <litera buchstabe="b)">der in dem Land, in dem die Waren ihren Ursprung haben, gezahlte CO2-Preis wird ohne Abzüge, die über die im Einklang mit dem EU-EHS angewendeten Abzüge hinausgehen, tatsächlich auf die mit diesen Waren verbundenen Treibhausgasemissionen erhoben.</litera>
+        </absatz>
+        <absatz zahl="(7)">Verfügt ein Drittland oder Gebiet über einen Strommarkt, der durch Marktkopplung in den Elektrizitätsbinnenmarkt der Union integriert ist, und gibt es keine technische Lösung für die Anwendung des CBAM auf die Einfuhr von Strom aus diesem Drittland oder Gebiet in das Zollgebiet der Union, so ist die Einfuhr von Strom aus diesem Drittland oder Gebiet von der Anwendung des CBAM ausgenommen, sofern die Kommission zu der Einschätzung gelangt ist, dass alle folgenden Bedingungen im Einklang mit Absatz 8 erfüllt sind:
+          <litera buchstabe="a)">Das Drittland oder Gebiet hat mit der Union ein Abkommen geschlossen, in dem festgelegt ist, dass das Unionsrecht im Elektrizitätsbereich, einschließlich der Rechtsvorschriften über die Entwicklung erneuerbarer Energiequellen, und weitere Bestimmungen der Union in den Bereichen Energie, Umwelt und Wettbewerb anzuwenden sind;</litera>
+          <litera buchstabe="b)">die innerstaatlichen Rechtsvorschriften dieses Drittlands oder Gebiets setzen die wichtigsten Bestimmungen der Rechtsvorschriften der Union für den Strommarkt um, einschließlich der Bestimmungen über die Entwicklung erneuerbarer Energiequellen und über die Marktkopplung der Strommärkte;</litera>
+          <litera buchstabe="c)">das Drittland oder Gebiet hat der Kommission einen Fahrplan übermittelt, der einen Zeitplan für die Verabschiedung von Maßnahmen zur Erfüllung der in den Buchstaben d und e festgelegten Bedingungen enthält;</litera>
+          <litera buchstabe="d)">das Drittland oder Gebiet hat sich zur Klimaneutralität bis 2050 verpflichtet und dementsprechend gegebenenfalls eine an diesem Ziel ausgerichtete langfristige, bis zur Jahrhundertmitte reichende Strategie für eine hinsichtlich der Treibhausgase emissionsarme Entwicklung förmlich ausformuliert und an das Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (UNFCCC) übermittelt sowie diese Verpflichtung in seinen internen Rechtsvorschriften umgesetzt;</litera>
+          <litera buchstabe="e)">das Drittland oder Gebiet hat bei der Umsetzung des unter Buchstabe c genannten Fahrplans nachweislich die festgelegten Fristen eingehalten und wesentliche Fortschritte bei der Angleichung der internen Rechtsvorschriften an die Rechtsvorschriften der Union im Bereich der Klimapolitik auf der Grundlage dieses Fahrplans erzielt, auch hinsichtlich einer dem Niveau der Union entsprechenden CO2-Bepreisung — insbesondere in Bezug auf die Stromerzeugung; die Einführung eines Emissionshandelssystems für Elektrizität mit einem Preis, der dem des EU-EHS entspricht, wird bis zum 1. Januar 2030 abgeschlossen;</litera>
+          <litera buchstabe="f)">das Drittland oder Gebiet hat ein wirksames System eingerichtet, um die indirekte Einfuhr von Strom in die Union aus anderen Drittländern und Gebieten zu verhindern, die nicht die in den Buchstaben a bis e festgelegten Anforderungen erfüllen.</litera>
+        </absatz>
+        <absatz zahl="(8)">Ein Drittland oder Gebiet, das alle in Absatz 7 festgelegten Bedingungen erfüllt, wird in die Liste in Anhang III Nummer 2 aufgenommen und übermittelt zwei Berichte über die Erfüllung dieser Bedingungen, den ersten Bericht bis zum 1. Juli 2025 und den zweiten bis zum 31. Dezember 2027. Die Kommission prüft bis zum 31. Dezember 2025 bzw. bis zum 1. Juli 2028, insbesondere auf der Grundlage des in Absatz 7 Buchstabe c genannten Fahrplans und der von dem Drittland oder Gebiet eingegangenen Berichte, ob dieses Drittland oder Gebiet die in Absatz 7 festgelegten Bedingungen weiterhin erfüllt.</absatz>
+        <absatz zahl="(9)">Ein in der Liste in Anhang III Nummer 2 aufgeführtes Drittland oder Gebiet wird aus dieser Liste gestrichen, wenn mindestens eine der folgenden Bedingungen erfüllt ist:
+          <litera buchstabe="a)">wenn die Kommission Grund zu der Annahme hat, dass dieses Drittland oder Gebiet keine ausreichenden Fortschritte bei der Erfüllung einer der in Absatz 7 festgelegten Bedingungen erzielt hat, oder wenn dieses Drittland oder Gebiet Maßnahmen ergriffen hat, die nicht mit den in den Klima- und Umweltvorschriften der Union festgelegten Zielen vereinbar sind;</litera>
+          <litera buchstabe="b)">wenn dieses Drittland oder Gebiet Schritte unternommen hat, die seinen Dekarbonisierungszielen zuwiderlaufen, wie etwa die Gewährung einer öffentlichen Unterstützung für die Schaffung neuer Erzeugungskapazitäten, die Emissionen von mehr als 550 Gramm Kohlenstoffdioxid („CO2“) aus fossilen Brennstoffen je Kilowattstunde Elektrizität ausstoßen;</litera>
+          <litera buchstabe="c)">wenn der Kommission Nachweise vorliegen, dass die Emissionen aus der Stromerzeugung pro Kilowattstunde in dem betreffenden Land oder Gebiet erzeugten Stroms in dem Land oder Gebiet infolge der gestiegenen Stromausfuhren in die Union im Vergleich zum 1. Januar 2026 um mindestens 5 % zugenommen haben.</litera>
+        </absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 28">28</verweis> delegierte Rechtsakte zur Ergänzung der vorliegenden Verordnung um die Festlegung von Anforderungen und Verfahren für Drittländer und Gebiete zu erlassen, die aus der Liste in Anhang III Nummer 2 gestrichen wurden, um die Anwendung dieser Verordnung bezüglich der Elektrizität auf diese Länder und Gebiete sicherzustellen.</satz>
+          <satz zahl="2">Bleibt die Marktkopplung in solchen Fällen mit der Anwendung dieser Verordnung unvereinbar, kann die Kommission beschließen, diese Drittländer oder Gebiete von der EU-Marktkopplung auszuschließen und eine explizite Kapazitätsvergabe an der Grenze zwischen der Union und diesen Drittländern oder Gebieten zu verlangen, damit das CBAM angewendet werden kann.</satz>
+        </absatz>
+        <absatz zahl="(11)">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 28">28</verweis> delegierte Rechtsakte zu erlassen, um die Listen von Drittländern oder Gebieten in Anhang III Nummern 1 oder 2 zu ändern, indem ein Drittland oder Gebiet hinzugefügt oder gestrichen wird, abhängig davon, ob die Bedingungen gemäß den Absätzen 6, 7 und 9 für das Drittland oder Gebiet erfüllt sind.</absatz>
+        <absatz zahl="(12)">Die Union kann mit Drittländern oder Gebieten Abkommen schließen, um für die Zwecke der Anwendung von Artikel <verweis norm="Art. 9">9</verweis> den CO2-Bepreisungsmechanismen in solchen Ländern oder Gebieten Rechnung zu tragen.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Verordnung bezeichnet der Ausdruck
+        <nummer zahl="1.">„Waren“ die in Anhang I aufgelisteten Waren;</nummer>
+        <nummer zahl="2.">„Treibhausgase“ Treibhausgase im Sinne des Anhangs I in Bezug auf jede der in diesem Anhang aufgelisteten Waren;</nummer>
+        <nummer zahl="3.">„Emissionen“ die durch die Warenherstellung bedingte Freisetzung von Treibhausgasen in die Atmosphäre;</nummer>
+        <nummer zahl="4.">„Einfuhr“ die Überlassung zum zollrechtlich freien Verkehr gemäß Artikel <verweis norm="Art. 201">201</verweis> der Verordnung (EU) Nr. 952/2013;</nummer>
+        <nummer zahl="5.">„EU-EHS“ das System für den Handel mit Treibhausgasemissionszertifikaten in der Union in Bezug auf die in Anhang I der Richtlinie 2003/87/EG aufgelisteten Tätigkeiten, ausgenommen Luftverkehrstätigkeiten;</nummer>
+        <nummer zahl="6.">„Zollgebiet der Union“ das in Artikel <verweis norm="Art. 4">4</verweis> der Verordnung (EU) Nr. 952/2013 festgelegte Gebiet;</nummer>
+        <nummer zahl="7.">„Drittland“ ein Land oder Gebiet außerhalb des Zollgebiets der Union;</nummer>
+        <nummer zahl="8.">„Festlandsockel“ einen Festlandsockel gemäß Artikel <verweis norm="Art. 76">76</verweis> des Seerechtsübereinkommens der Vereinten Nationen;</nummer>
+        <nummer zahl="9.">„ausschließliche Wirtschaftszone“ eine ausschließliche Wirtschaftszone im gemäß Artikel <verweis norm="Art. 55">55</verweis> des Seerechtsübereinkommens der Vereinten Nationen, die von einem Mitgliedstaat gemäß diesem Übereinkommen als ausschließliche Wirtschaftszone ausgewiesen wurde;</nummer>
+        <nummer zahl="10.">„Einzelwert“ den Einzelwert von Waren zu kommerziellen Zwecken im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Nummer 48 der Delegierten Verordnung (EU) 2015/2446;</nummer>
+        <nummer zahl="11.">„Marktkopplung“ die Vergabe von Übertragungskapazitäten über ein Unionssystem, das im Einklang mit der Verordnung (EU) 2015/1222 gleichzeitig Aufträge abgleicht und zonenübergreifende Kapazitäten vergibt;</nummer>
+        <nummer zahl="12.">„explizite Kapazitätsvergabe“ die vom Stromhandel getrennte Vergabe grenzüberschreitender Übertragungskapazität;</nummer>
+        <nummer zahl="13.">„zuständige Behörde“ die gemäß Artikel <verweis norm="Art. 11">11</verweis> von den einzelnen Mitgliedstaaten benannten Behörden;</nummer>
+        <nummer zahl="14.">„Zollbehörden“ die Zollbehörden der Mitgliedstaaten gemäß Artikel <verweis norm="Art. 5">5</verweis> Nummer 1 der Verordnung (EU) Nr. 952/2013;</nummer>
+        <nummer zahl="15.">„Einführer“ entweder die Person, die in eigenem Namen und auf eigene Rechnung eine Zollanmeldung zur Überlassung von Waren zum zollrechtlich freien Verkehr abgibt, oder — wenn die Zollanmeldung von einem indirekten Zollvertreter gemäß Artikel <verweis norm="Art. 18">18</verweis> der Verordnung (EU) Nr. 952/2013 abgegeben wird — die Person, auf deren Rechnung eine solche Anmeldung abgegeben wird;</nummer>
+        <nummer zahl="16.">„Zollanmelder“ einen Anmelder gemäß der Begriffsbestimmung in Artikel <verweis norm="Art. 5">5</verweis> Nummer 15 der Verordnung (EU) Nr. 952/2013, der in eigenem Namen eine Zollanmeldung zur Überlassung von Waren zum zollrechtlich freien Verkehr abgibt, oder die Person, in deren Namen diese Anmeldung abgegeben wird;</nummer>
+        <nummer zahl="17.">„zugelassener CBAM-Anmelder“ eine von einer zuständigen Behörde gemäß Artikel <verweis norm="Art. 17">17</verweis> zugelassene Person;</nummer>
+        <nummer zahl="18.">„Person“ eine natürliche Person, eine juristische Person oder eine Personenvereinigung, die keine juristische Person ist, die jedoch nach Unionsrecht oder nach einzelstaatlichem Recht die Möglichkeit hat, im Rechtsverkehr wirksam aufzutreten;</nummer>
+        <nummer zahl="19.">„in einem Mitgliedstaat niedergelassen“
+          <litera buchstabe="a)">im Falle von natürlichen Personen: jede Person, die ihren Wohnsitz in einem Mitgliedstaat hat;</litera>
+          <litera buchstabe="b)">im Falle von juristischen Personen oder Personenvereinigungen: jede Person, die ihren eingetragenen Sitz, ihren Hauptsitz oder ihre ständige Niederlassung in einem Mitgliedstaat hat;</litera>
+        </nummer>
+        <nummer zahl="20.">„Registrier- und Identifizierungsnummer für Wirtschaftsbeteiligte“ (Economic Operators Registration and Identification number; EORI-Nummer) die Nummer, die die Zollbehörde bei Abschluss der Registrierung für Zollzwecke gemäß Artikel <verweis norm="Art. 9">9</verweis> der Verordnung (EU) Nr. 952/2013 vergeben hat;</nummer>
+        <nummer zahl="21.">„direkte Emissionen“ Emissionen aus den Herstellungsverfahren für Waren, einschließlich der Emissionen aus der Erzeugung von während der Warenherstellung verbrauchter Wärme und Kälte, unabhängig vom Ort der Wärme- oder Kälteerzeugung;</nummer>
+        <nummer zahl="22.">„graue Emissionen“ direkte Emissionen, die bei der Warenherstellung freigesetzt werden, und indirekte Emissionen aus der Erzeugung von während der Warenherstellung verbrauchtem Strom, die nach den in Anhang IV festgelegten und in den gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 7 erlassenen Durchführungsrechtsakten näher beschriebenen Verfahren berechnet werden;</nummer>
+        <nummer zahl="23.">„Tonne CO2e“ eine metrische Tonne CO2, oder eine Menge von jedem anderen in Anhang I aufgeführten Treibhausgas mit äquivalentem Erderwärmungspotenzial;</nummer>
+        <nummer zahl="24.">„CBAM-Zertifikat“ ein Zertifikat in elektronischem Format, das einer Tonne CO2e an mit einer Ware verbundenen grauen Emissionen entspricht;</nummer>
+        <nummer zahl="25.">„Abgabe“ die Verrechnung von CBAM-Zertifikaten mit den grauen Emissionen, die mit eingeführten Waren verbunden sind und angemeldet wurden bzw. hätten angemeldet werden müssen;</nummer>
+        <nummer zahl="26.">„Herstellungsverfahren“ die chemischen und physikalischen Verfahren, die zur Herstellung von Waren in einer Anlage durchgeführt werden;</nummer>
+        <nummer zahl="27.">„Standardwert“ einen Wert, der auf der Grundlage von Sekundärdaten berechnet oder abgeleitet wird, die den grauen Emissionen von Waren entsprechen;</nummer>
+        <nummer zahl="28.">„tatsächliche Emissionen“ die Emissionen, die auf der Grundlage von Primärdaten aus den Verfahren zur Warenherstellung berechnet werden, und die Emissionen aus der Erzeugung von während dieser Verfahren verbrauchtem Strom, die nach den in Anhang IV festgelegten Verfahren bestimmt werden;</nummer>
+        <nummer zahl="29.">„CO2-Preis“ den Geldbetrag, der in einem Drittland im Rahmen eines Systems zur Reduzierung von CO2-Emissionen in Form einer Steuer, Abgabe oder Gebühr oder in Form von Emissionszertifikaten im Rahmen eines Systems für den Handel mit Treibhausgasemissionszertifikaten gezahlt wird, berechnet auf der Grundlage von Treibhausgasen, die unter eine solche Maßnahme fallen und während der Warenherstellung freigesetzt werden;</nummer>
+        <nummer zahl="30.">„Anlage“ eine ortsfeste technische Einheit, in der ein Herstellungsverfahren durchgeführt wird;</nummer>
+        <nummer zahl="31.">„Betreiber“ eine Person, die eine Anlage in einem Drittland betreibt oder kontrolliert;</nummer>
+        <nummer zahl="32.">„nationale Akkreditierungsstelle“ eine nationale Akkreditierungsstelle, die von den einzelnen Mitgliedstaaten gemäß Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 der Verordnung (EG) Nr. 765/2008 benannt wird;</nummer>
+        <nummer zahl="33.">„EU-EHS-Zertifikat“ ein Zertifikat im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Buchstabe a der Richtlinie 2003/87/EG in Bezug auf die in Anhang I jener Richtlinie aufgelisteten Tätigkeiten, ausgenommen Luftverkehrstätigkeiten;</nummer>
+        <nummer zahl="34.">„indirekte Emissionen“ Emissionen aus der Erzeugung von während der Warenherstellung verbrauchtem Strom, unabhängig vom Ort der Stromerzeugung.</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Pflichten und Rechte der Zugelassenen Cbam-Anmelder</titel>
+    </gliederung>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Einfuhr von Waren</titel>
+      <text>Waren dürfen nur von einem zugelassenen CBAM-Anmelder in das Zollgebiet der Union eingeführt werden.</text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Antrag auf Zulassung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder in einem Mitgliedstaat niedergelassene Einführer beantragt vor der Einfuhr von Waren in das Zollgebiet der Union den Status eines zugelassenen CBAM-Anmelders (im Folgenden „Antrag auf Zulassung“).</satz>
+          <satz zahl="2">Benennt ein solcher Einführer einen indirekten Zollvertreter gemäß Artikel <verweis norm="Art. 18">18</verweis> der Verordnung (EU) Nr. 952/2013 und erklärt sich der indirekte Zollvertreter bereit, als zugelassener CBAM-Anmelder zu fungieren, so ist der Antrag auf Zulassung von diesem indirekten Zollvertreter zu stellen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ist der Einführer nicht in einem Mitgliedstaat niedergelassen, so stellt der indirekte Zollvertreter den Antrag auf Zulassung.</absatz>
+        <absatz zahl="(3)">Der Antrag auf Zulassung wird über das gemäß Artikel <verweis norm="Art. 14">14</verweis> eingerichtete CBAM-Register eingereicht.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Abweichend von Absatz 1 gilt im Falle der Vergabe der Übertragungskapazität für die Einfuhr von Strom im Wege der expliziten Kapazitätsvergabe die Person, an die die Kapazität für die Einfuhr vergeben wurde und die diese Einfuhrkapazität nominiert, für die Zwecke dieser Verordnung als zugelassener CBAM-Anmelder in dem Mitgliedstaat, in dem sie die Stromeinfuhr in der Zollanmeldung deklariert.</satz>
+            <satz zahl="2">Einfuhren müssen pro Grenze über Zeiträume von höchstens einer Stunde gemessen werden, und innerhalb desselben Zeitraums ist kein Abzug für Ausfuhr oder Transit möglich.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die zuständige Behörde des Mitgliedstaats, in dem die Zollanmeldung abgegeben wurde, registriert die Person im CBAM-Register.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Der Antrag auf Zulassung muss die folgenden Angaben zum Antragsteller enthalten:
+          <litera buchstabe="a)">Name, Anschrift und Kontaktangaben;</litera>
+          <litera buchstabe="b)">EORI-Nummer;</litera>
+          <litera buchstabe="c)">in der Union ausgeübte Hauptgeschäftstätigkeit;</litera>
+          <litera buchstabe="d)">Bescheinigung der Steuerbehörde in dem Mitgliedstaat, in dem der Antragsteller niedergelassen ist, darüber, dass gegen den Antragsteller keine Einziehungsanordnung wegen Steuerschulden in seinem Land anhängig ist;</litera>
+          <litera buchstabe="e)">ehrenwörtliche Erklärung darüber, dass der Antragsteller in den fünf Jahren vor dem Jahr der Antragstellung an keinen schwerwiegenden oder wiederholten Verstößen gegen die zoll- und steuerrechtlichen Vorschriften oder die Marktmissbrauchsregeln beteiligt war und keine schweren Straftaten im Rahmen seiner Geschäftstätigkeit begangen hat;</litera>
+          <litera buchstabe="f)">Angaben, die erforderlich sind, um die finanzielle und operative Leistungsfähigkeit des Antragstellers zur Erfüllung der Pflichten gemäß der vorliegenden Verordnung nachzuweisen, und, falls die zuständige Behörde nach Maßgabe einer Risikobewertung so entscheidet, Belege für diese Angaben wie z. B. die Gewinn- und Verlustrechnung und die Bilanz der — bis zu drei — letzten abgeschlossenen Rechnungsjahre;</litera>
+          <litera buchstabe="g)">geschätzter Geldwert und geschätztes Volumen der Wareneinfuhren in das Zollgebiet der Union nach Warenart im Kalenderjahr der Antragstellung und im darauffolgenden Kalenderjahr;</litera>
+          <litera buchstabe="h)">Namen und Kontaktangaben der Personen, in deren Namen der Antragsteller handelt, falls zutreffend.</litera>
+        </absatz>
+        <absatz zahl="(6)">Der Antragsteller kann seinen Antrag jederzeit zurückziehen.</absatz>
+        <absatz zahl="(7)">Der zugelassene CBAM-Anmelder unterrichtet die zuständige Behörde über das CBAM-Register unverzüglich über alle Änderungen an den gemäß Absatz 5 des vorliegenden Artikels gemachten Angaben, die aufgetreten sind, nachdem die Entscheidung, den Status des zugelassenen CBAM-Anmelders gemäß Artikel <verweis norm="Art. 17">17</verweis> zu gewähren, getroffen wurde, die diese Entscheidung oder den Inhalt der mit dieser Entscheidung erteilten Zulassung beeinflussen könnten.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Kommission ist befugt, Durchführungsrechtsakte in Bezug auf die Kommunikation zwischen dem Antragsteller, der zuständigen Behörde und der Kommission, das einheitliche Standardformat des Antrags auf eine Zulassung und die Verfahren zur Übermittlung eines derartigen Antrags über das CBAM-Register, auf die von den zuständigen Behörden bei der Bearbeitung von Zulassungsanträgen gemäß Absatz 1 des vorliegenden Artikels zu beachtenden Fristen und Verfahren sowie auf die Vorschriften über die Identifizierung der zugelassenen CBAM-Anmelder durch die zuständigen Behörden für die Einfuhr von Strom zu erlassen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden nach dem Prüfverfahren gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>CBAM-Erklärung</titel>
+      <text>
+        <absatz zahl="(1)">Jeder zugelassene CBAM-Anmelder nutzt das in Artikel <verweis norm="Art. 14">14</verweis> genannte CBAM-Register, um bis zum 31. Mai jeden Jahres, und zum ersten Mal im Jahr 2027 für das Jahr 2026, eine CBAM-Erklärung für das vorangegangene Kalenderjahr vorzulegen.</absatz>
+        <absatz zahl="(2)">Die CBAM-Erklärung muss folgende Angaben enthalten:
+          <litera buchstabe="a)">die Gesamtmenge jeder im vorangegangenen Kalenderjahr eingeführten Warenart in Megawattstunden bei Strom und in Tonnen bei anderen Waren;</litera>
+          <litera buchstabe="b)">gesamte graue Emissionen der in Buchstabe a des vorliegenden Absatzes genannten Waren in Tonnen CO2e-Emissionen pro Megawattstunde Strom oder, bei anderen Waren, in Tonnen CO2e-Emissionen pro Tonne jeder Warenart, berechnet gemäß Artikel <verweis norm="Art. 7">7</verweis> und überprüft gemäß Artikel <verweis norm="Art. 8">8</verweis>;</litera>
+          <litera buchstabe="c)">die Gesamtzahl der den grauen Gesamtemissionen gemäß Buchstabe b des vorliegenden Absatzes entsprechenden CBAM-Zertifikate, die abgegeben werden müssen, nach Minderung aufgrund des in einem Ursprungsland gezahlten CO2-Preises gemäß Artikel <verweis norm="Art. 9">9</verweis> und nach der Anpassung, die erforderlich ist, um dem Umfang, in dem EU-EHS-Zertifikate gemäß Artikel <verweis norm="Art. 31">31</verweis> kostenlos zugeteilt werden, Rechnung zu tragen;</litera>
+          <litera buchstabe="d)">Kopien der vom akkreditierten Prüfer im Einklang mit Artikel <verweis norm="Art. 8">8</verweis> und Anhang VI erstellten Prüfberichte.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Werden in einem Verfahren der aktiven Veredelung entstandene Veredelungserzeugnisse gemäß Artikel <verweis norm="Art. 256">256</verweis> der Verordnung (EU) Nr. 952/2013 eingeführt, gibt der zugelassene CBAM-Anmelder in der CBAM-Erklärung die grauen Emissionen der Erzeugnisse an, die in die aktive Veredelung überführt wurden und zu den eingeführten Veredelungserzeugnissen geführt haben, auch wenn es sich bei den Veredelungserzeugnisse nicht um in Anhang I der vorliegenden Verordnung aufgeführte Güter handelt.</satz>
+          <satz zahl="2">Dieser Absatz gilt auch, wenn es sich bei den in der aktiven Veredelung entstandenen Veredelungserzeugnissen um Rückwaren im Sinne des Artikels <verweis norm="Art. 205">205</verweis> der Verordnung (EU) Nr. 952/2013 handelt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Handelt es sich bei den in Anhang I der vorliegenden Verordnung aufgeführten eingeführten Waren um in einer passiven Veredelung entstandene Veredelungserzeugnisse gemäß Artikel <verweis norm="Art. 259">259</verweis> der Verordnung (EU) Nr. 952/2013, gibt der zugelassene CBAM-Anmelder in der CBAM-Erklärung nur die Emissionen des außerhalb des Zollgebiets der Union vorgenommenen Veredelungsvorgangs an.</absatz>
+        <absatz zahl="(5)">Handelt es sich bei den eingeführten Waren um Rückwaren gemäß Artikel <verweis norm="Art. 203">203</verweis> der Verordnung (EU) Nr. 952/2013, gibt der zugelassene CBAM-Anmelder in der CBAM-Erklärung separat „Null“ für die gesamten grauen Emissionen an, die diesen Waren entsprechen.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte in Bezug auf das Standardformat der CBAM-Erklärung, einschließlich detaillierter Angaben für jede Anlage und jedes Ursprungsland und zu meldende Warenart, mit der die Gesamtangaben gemäß Absatz 2 des vorliegenden Artikels insbesondere hinsichtlich der grauen Emissionen und des gezahlten CO2-Preises untermauert werden, in Bezug auf das Verfahren zur Einreichung der CBAM-Erklärung über das CBAM-Register sowie in Bezug auf die Modalitäten für die Abgabe der CBAM-Zertifikate, die in Absatz 2 Buchstabe c des vorliegenden Artikels genannt sind, gemäß Artikel <verweis norm="Art. 22">22</verweis> Absatz 1, insbesondere hinsichtlich des Verfahrens und der Auswahl der abzugebenden Zertifikate durch den zugelassenen CBAM-Anmelder, zu erlassen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden nach dem Prüfverfahren gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Berechnung der grauen Emissionen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Mit Waren verbundene graue Emissionen werden nach den Verfahren gemäß Anhang IV berechnet.</satz>
+          <satz zahl="2">Für die in Anhang II aufgeführten Waren werden nur die direkten Emissionen berechnet und berücksichtigt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die mit anderen Waren als Strom verbundenen grauen Emissionen werden auf der Grundlage der tatsächlichen Emissionen nach den Verfahren gemäß Anhang IV Nummern 2 und 3 ermittelt.</satz>
+          <satz zahl="2">Wenn die tatsächlichen Emissionen nicht hinlänglich ermittelt werden können, auch im Fall von indirekten Emissionen, werden die grauen Emissionen anhand von Standardwerten nach den Verfahren gemäß Anhang IV Nummer 4.1 ermittelt.</satz>
+        </absatz>
+        <absatz zahl="(3)">Mit eingeführtem Strom verbundene graue Emissionen werden anhand von Standardwerten nach dem Verfahren gemäß Anhang IV Nummer 4.2 ermittelt, es sei denn, der zugelassene CBAM-Anmelder weist nach, dass die in Anhang IV Nummer 5 aufgelisteten Kriterien für eine Ermittlung der grauen Emissionen auf der Grundlage der tatsächlichen Emissionen erfüllt sind.</absatz>
+        <absatz zahl="(4)">Graue indirekte Emissionen werden nach der in Anhang IV Nummer 4.3 beschriebenen und in den gemäß Absatz 7 des vorliegenden Artikels erlassenen Durchführungsrechtsakten weiter spezifizierten Methode berechnet, es sei denn, der zugelassene CBAM-Anmelder weist nach, dass die in Anhang IV Nummer 6 aufgeführten Kriterien die Ermittlung der grauen Emissionen auf der Grundlage der tatsächlichen Emissionen erfüllt sind.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der zugelassene CBAM-Anmelder führt im Einklang mit den Anforderungen gemäß Anhang V Aufzeichnungen über die zur Berechnung der grauen Emissionen erforderlichen Informationen.</satz>
+          <satz zahl="2">Diese Aufzeichnungen müssen ausreichend detailliert sein, damit gemäß Artikel <verweis norm="Art. 18">18</verweis> akkreditierte Prüfer die grauen Emissionen gemäß Artikel <verweis norm="Art. 8">8</verweis> und Anhang VI prüfen können und damit die Kommission und die zuständige Behörde die CBAM-Erklärung gemäß Artikel <verweis norm="Art. 19">19</verweis> Absatz 2 überprüfen kann.</satz>
+        </absatz>
+        <absatz zahl="(6)">Der zugelassene CBAM-Anmelder bewahrt die in Absatz 5 genannten Aufzeichnungen der Informationen, einschließlich des Berichts des Prüfers, bis zum Ende des vierten Jahres nach dem Jahr auf, in dem die CBAM-Erklärung vorgelegt wurde oder hätte vorgelegt werden müssen.</absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte zu erlassen, die Folgendes betreffen:
+            <litera buchstabe="a)">die Anwendung der Elemente der in Anhang IV beschriebenen Berechnungsverfahren zu erlassen, einschließlich der Festlegung von Systemgrenzen von Herstellungsverfahren und relevanten Vormaterialien (Vorläuferstoffen), Emissionsfaktoren, anlagenspezifischen Werten tatsächlicher Emissionen und Standardwerten sowie ihrer jeweiligen Anwendung auf einzelne Waren, sowie der Festlegung von Verfahren, durch die die Zuverlässigkeit der Daten gewährleistet wird, auf deren Grundlage die Standardwerte ermittelt werden, einschließlich des Detaillierungsgrads und der Datenüberprüfung und einschließlich einer genaueren Festlegung, welche Waren als „einfache Waren“ beziehungsweise „komplexe Waren“ im Sinne von Anhang IV Nummer 1 einzustufen sind; in diesen Durchführungsrechtsakten werden auch die Bedingungen festgelegt, unter denen davon ausgegangen wird, dass die tatsächlichen Emissionen nicht angemessen bestimmt werden können, sowie die Elemente des Nachweises, dass die in Anhang IV Nummern 5 und 6 aufgeführten Kriterien erfüllt sind, die erforderlich sind, um die Verwendung der tatsächlichen Emissionen für den bei der Herstellung von Waren verbrauchten Strom für die Zwecke von Absatz 2 zu rechtfertigen, und</litera>
+            <litera buchstabe="b)">die Anwendung der Elemente der Berechnungsverfahren gemäß Absatz 4 im Einklang mit Anhang IV Nummer 4.3.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Sofern objektiv gerechtfertigt, wird mit den in Unterabsatz 1 genannten Durchführungsrechtsakten die Möglichkeit vorgesehen, Standardwerte an bestimmte Gegenden, Gebiete und Länder anzupassen, um spezifischen objektiven Faktoren, die Auswirkungen auf die Emissionen haben, wie vorherrschende Energiequelle oder Industrieprozesse, Rechnung zu tragen.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte basieren auf geltenden Rechtsvorschriften über die Überwachung und Prüfung von Emissionen und Tätigkeitsdaten für unter die Richtlinie 2003/87/EG fallende Anlagen, insbesondere der Durchführungsverordnung (EU) 2018/2066 der Kommission, der Durchführungsverordnung (EU) 2018/2067 und der Delegierten Verordnung (EU) 2019/331 der Kommission.</satz>
+            <satz zahl="3">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 der vorliegenden Verordnung genannten Prüfverfahren erlassen.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Prüfung grauer Emissionen</titel>
+      <text>
+        <absatz zahl="(1)">Der zugelassene CBAM-Anmelder sorgt dafür, dass die in der vorgelegten CBAM-Erklärung gemäß Artikel <verweis norm="Art. 6">6</verweis> angegebenen gesamten grauen Emissionen von einem gemäß Artikel <verweis norm="Art. 18">18</verweis> akkreditierten Prüfer auf der Grundlage der in Anhang VI angegebenen Prüfungsgrundsätze geprüft werden.</absatz>
+        <absatz zahl="(2)">In Bezug auf graue Emissionen, die mit in gemäß Artikel <verweis norm="Art. 10">10</verweis> registrierten Anlagen in einem Drittland hergestellten Waren verbunden sind, steht es dem zugelassenen CBAM-Anmelder frei, geprüfte Informationen, die gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 7 an ihn weitergegeben wurden, heranzuziehen, um der Verpflichtung gemäß Absatz 1 des vorliegenden Artikels nachzukommen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte zur Anwendung der in Anhang VI festgelegten Prüfungsgrundsätze in Bezug auf Folgendes zu erlassen:
+            <litera buchstabe="a)">die Möglichkeit, den Prüfer, in hinreichend begründeten Fällen und ohne, dass eine zuverlässige Schätzung der grauen Emissionen gefährdet wird, von der Pflicht zum Besuch der Anlagen, in der einschlägige Waren hergestellt werden, auszunehmen;</litera>
+            <litera buchstabe="b)">die Bestimmung von Schwellenwerten für die Entscheidung, ob Falschangaben oder Verstöße wesentlich sind, und</litera>
+            <litera buchstabe="c)">die für den Prüfbericht erforderlichen unterstützenden Unterlagen, einschließlich des entsprechenden Formats.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Beim Erlass der Durchführungsrechtsakte gemäß Unterabsatz 1 bemüht sich die Kommission um Gleichwertigkeit und Kohärenz mit den in der Durchführungsverordnung (EU) 2018/2067 festgelegten Verfahren.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 der vorliegenden Verordnung genannten Prüfverfahren erlassen.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>In einem Drittland gezahlter CO2-Preis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein zugelassener CBAM-Anmelder kann in der CBAM-Erklärung eine Verringerung der Anzahl der abzugebenden CBAM-Zertifikate geltend machen, um dem im Ursprungsland für die angegebenen grauen Emissionen gezahlten CO2-Preis Rechnung zu tragen.</satz>
+          <satz zahl="2">Die Verringerung kann nur in Anspruch genommen werden, wenn der CO2-Preis im Ursprungsland tatsächlich gezahlt wurde.</satz>
+          <satz zahl="3">In diesem Fall wird jede Erstattung oder jede andere Form von Ausgleich in dem betreffenden Land berücksichtigt, der zu einer Verringerung des CO2-Preises geführt hätte.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der zugelassene CBAM-Anmelder bewahrt die Unterlagen auf, die zum Nachweis benötigt werden, dass die angegebenen grauen Emissionen im Ursprungsland der Waren einem CO2-Preis unterliegen und dieser tatsächlich wie in Absatz 1 genannt gezahlt wurde.</satz>
+          <satz zahl="2">Der zugelassene CBAM-Anmelder bewahrt insbesondere Nachweise über verfügbare Erstattungen oder jede andere verfügbare Form von Ausgleich auf, insbesondere Bezugnahmen auf die einschlägigen Rechtsvorschriften dieses Landes.</satz>
+          <satz zahl="3">Die in diesen Unterlagen enthaltenen Informationen werden von einer Person bescheinigt, die von dem zugelassenen CBAM-Anmelder und den Behörden des Ursprungslands unabhängig ist.</satz>
+          <satz zahl="4">Aus den Unterlagen gehen der Name und die Kontaktdaten dieser unabhängigen Person hervor.</satz>
+          <satz zahl="5">Der zugelassene CBAM-Anmelder bewahrt auch die Nachweise darüber auf, dass dieser CO2-Preis tatsächlich gezahlt wurde.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der zugelassene CBAM-Anmelder bewahrt die Aufzeichnungen nach Absatz 2 bis zum Ende des vierten Jahres nach dem Jahr auf, in dem die CBAM-Erklärung vorgelegt wurde oder hätte vorgelegt werden müssen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte in Bezug auf die Umwandlung des gemäß Absatz 1 tatsächlich gezahlten jährlichen durchschnittlichen CO2-Preises in eine entsprechende Verringerung der Anzahl der abzugebenden CBAM-Zertifikate, einschließlich der Umwandlung des in ausländischer Währung tatsächlich gezahlten CO2-Preises in Euro zum Jahresdurchschnittswechselkurs, in Bezug auf die erforderlichen Nachweise der tatsächlichen Zahlung des CO2-Preises, auf Beispiele relevanter Erstattungen oder anderer Formen von Ausgleich gemäß Absatz 1 des vorliegenden Artikels, auf Qualifikation der unabhängigen Person gemäß Absatz 2 des vorliegenden Artikels und die Bedingungen zur Sicherstellung der Unabhängigkeit dieser Person zu erlassen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden nach dem Prüfverfahren gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Registrierung von Betreibern und Anlagen in Drittländern</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission registriert auf Ersuchen eines Betreibers einer in einem Drittland befindlichen Anlage die Angaben zu diesem Betreiber und zu seiner Anlage in einem CBAM-Register gemäß Artikel <verweis norm="Art. 14">14</verweis>.</absatz>
+        <absatz zahl="(2)">Der Antrag auf Registrierung gemäß Absatz 1 muss die folgenden Angaben enthalten, die bei der Registrierung in das CBAM-Register aufgenommen werden:
+          <litera buchstabe="a)">Name, Anschrift und Kontaktdaten des Betreibers;</litera>
+          <litera buchstabe="b)">Standort jeder Anlage, einschließlich der vollständigen Anschrift und der geografischen Längen- und Breitengradkoordinaten mit sechs Dezimalstellen;</litera>
+          <litera buchstabe="c)">die Hauptgeschäftstätigkeit der Anlage.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Kommission übermittelt dem Betreiber eine Mitteilung über die Registrierung im CBAM-Register.</satz>
+          <satz zahl="2">Die Registrierung ist für die Dauer von fünf Jahren nach dem Datum der an den Betreiber der Anlage ergangenen Mitteilung über die Registrierung gültig.</satz>
+        </absatz>
+        <absatz zahl="(4)">Der Betreiber unterrichtet die Kommission unverzüglich über alle Änderungen der Angaben nach Absatz 2, die nach der Registrierung eintreten, und die Kommission aktualisiert die entsprechenden Angaben im CBAM-Register.</absatz>
+        <absatz zahl="(5)">Der Betreiber
+          <litera buchstabe="a)">ermittelt die nach den Verfahren in Anhang IV berechneten grauen Emissionen nach Art der Waren, die in der Anlage gemäß Absatz 1 des vorliegenden Artikels hergestellt werden;</litera>
+          <litera buchstabe="b)">trägt Sorge dafür, dass die grauen Emissionen gemäß Buchstabe a des vorliegenden Absatzes im Einklang mit den Prüfungsgrundsätzen gemäß Anhang VI von einem gemäß Artikel <verweis norm="Art. 18">18</verweis> akkreditierten Prüfer geprüft werden;</litera>
+          <litera buchstabe="c)">bewahrt eine Kopie des Prüfberichts sowie Aufzeichnungen der Informationen, die zur Berechnung der mit Waren verbundenen (grauen) Emissionen gemäß den in Anhang V festgelegten Anforderungen erforderlich sind, für einen Zeitraum von vier Jahren nach Durchführung der Prüfung auf.</litera>
+        </absatz>
+        <absatz zahl="(6)">Die Aufzeichnungen gemäß Absatz 5 Buchstabe c des vorliegenden Artikels müssen ausreichend detailliert sein, um die Prüfung der grauen Emissionen gemäß Artikel <verweis norm="Art. 8">8</verweis> und Anhang VI zu ermöglichen und eine Überprüfung der CBAM-Erklärung im Einklang mit Artikel <verweis norm="Art. 19">19</verweis> zu ermöglichen, die von einem zugelassenen CBAM-Anmelder abgegeben wurde, an den die einschlägigen Informationen gemäß Absatz 7 des vorliegenden Artikels weitergegeben wurden.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Ein Betreiber kann Informationen über die Prüfung von grauen Emissionen gemäß Absatz 5 des vorliegenden Artikels an einen zugelassenen CBAM-Anmelder weitergeben.</satz>
+          <satz zahl="2">Der zugelassene CBAM-Anmelder ist berechtigt, diese weitergegebenen Informationen zu nutzen, um seiner Verpflichtung gemäß Artikel <verweis norm="Art. 8">8</verweis> nachzukommen.</satz>
+        </absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Der Betreiber kann jederzeit die Streichung seiner Registrierung aus dem CBAM-Register beantragen.</satz>
+          <satz zahl="2">Die Kommission streicht auf einen solchen Antrag und nach Unterrichtung der zuständigen Behörden die Registrierung dieses Betreibers und seiner Anlage aus dem CBAM-Register, sofern die betreffenden Informationen nicht für die Überprüfung der eingereichten CBAM-Erklärungen erforderlich sind.</satz>
+          <satz zahl="3">Die Kommission kann, nachdem sie dem betreffenden Betreiber Gelegenheit gegeben hat, gehört zu werden, und nach Rücksprache mit den jeweils zuständigen Behörden auch die Informationen aus dem Register streichen, wenn die Kommission feststellt, dass die Angaben zu diesem Betreiber nicht mehr zutreffend sind.</satz>
+          <satz zahl="4">Die Kommission setzt die zuständigen Behörden über diese Streichungen in Kenntnis.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Zuständige Behörden</titel>
+    </gliederung>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Zuständige Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Jeder Mitgliedstaat benennt die für die Wahrnehmung der Aufgaben und Verantwortlichkeiten im Rahmen dieser Verordnung zuständige Behörde und unterrichtet die Kommission hierüber.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission stellt den Mitgliedstaaten ein Verzeichnis der zuständigen Behörden zur Verfügung und veröffentlicht diese Information im Amtsblatt der Europäischen Union und stellt diese Information im CBAM-Register zur Verfügung.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die zuständigen Behörden tauschen untereinander alle Informationen aus, die für die Wahrnehmung ihrer Aufgaben und Verantwortlichkeiten im Rahmen dieser Verordnung wesentlich oder von Belang sind.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Kommission</titel>
+      <text>Zusätzlich zu den übrigen im Rahmen dieser Verordnung von ihr wahrgenommenen Aufgaben unterstützt die Kommission die zuständigen Behörden bei der Wahrnehmung ihrer Aufgaben und Verantwortlichkeiten im Rahmen dieser Verordnung und koordiniert deren Tätigkeiten, indem sie den Austausch von sowie die Herausgabe von Leitlinien zu bewährten Verfahren innerhalb des Anwendungsbereichs dieser Verordnung unterstützt sowie einen angemessenen Informationsaustausch und eine angemessene Zusammenarbeit zwischen den zuständigen Behörden sowie zwischen den zuständigen Behörden und der Kommission fördert.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Geheimhaltungspflicht und Weitergabe von Informationen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Alle von der zuständigen Behörde oder der Kommission im Zuge der Wahrnehmung ihrer Aufgaben erhobenen Informationen, die ihrer Natur nach vertraulich sind oder auf vertraulicher Basis übermittelt werden, fallen unter die Geheimhaltungspflicht.</satz>
+          <satz zahl="2">Diese Informationen dürfen von der zuständigen Behörde oder der Kommission nicht ohne ausdrückliche vorherige Zustimmung der Person oder Behörde, die sie übermittelt hat, oder gemäß Unionsrecht oder nationalem Recht weitergegeben werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Abweichend von Absatz 1 können die zuständigen Behörden und die Kommission diese Informationen untereinander sowie an die Zollbehörden, die für verwaltungs- oder strafrechtliche Sanktionen verantwortlichen Behörden und die Europäische Staatsanwaltschaft weitergeben, wenn es darum geht, sicherzustellen, dass Personen ihre Verpflichtungen nach dieser Verordnung erfüllen und die Zollvorschriften zur Anwendung kommen.</satz>
+          <satz zahl="2">Die weitergegebenen Informationen fallen unter die Geheimhaltungspflicht und dürfen keiner anderen Person oder Behörde weitergegeben werden, es sei denn, dies geschieht aufgrund von Unionsrecht oder nationalem Recht.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>CBAM-Register</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission richtet ein CBAM-Register der zugelassenen CBAM-Anmelder in Form einer standardisierten elektronischen Datenbank ein, das die Daten zu den CBAM-Zertifikaten dieser zugelassenen CBAM-Anmelder enthält.</satz>
+          <satz zahl="2">Sie stellt die im CBAM-Register gespeicherten Daten den Zollbehörden und den zuständigen Behörden automatisch und in Echtzeit zur Verfügung.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das CBAM-Register gemäß Absatz 1 enthält Konten mit Angaben zu jedem zugelassenen CBAM-Anmelder, und zwar im Einzelnen:
+          <litera buchstabe="a)">Name, Anschrift und Kontaktdaten des zugelassenen CBAM-Anmelders;</litera>
+          <litera buchstabe="b)">EORI-Nummer des zugelassenen CBAM-Anmelders;</litera>
+          <litera buchstabe="c)">CBAM-Kontonummer;</litera>
+          <litera buchstabe="d)">Kennnummer, Verkaufspreis und Datum des Verkaufs sowie Datum der Abgabe, des Rückkaufs bzw. der Löschung der CBAM-Zertifikate für jeden zugelassenen CBAM-Anmelder.</litera>
+        </absatz>
+        <absatz zahl="(3)">Das CBAM-Register enthält in einem gesonderten Abschnitt des Registers die Angaben zu den Betreibern und den Anlagen in Drittländern, die gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 registriert sind.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Angaben im CBAM-Register gemäß den Absätzen 2 und 3 sind vertraulich, mit Ausnahme der Namen, Anschriften und Kontaktdaten der Betreiber sowie der Standorte von Anlagen in Drittländern.</satz>
+          <satz zahl="2">Ein Betreiber kann dafür optieren, dass sein Name, seine Anschrift und seine Kontaktdaten nicht der Öffentlichkeit zugänglich gemacht werden.</satz>
+          <satz zahl="3">Die öffentlich verfügbaren Angaben im CBAM-Register werden von der Kommission in einem interoperablen Format zugänglich gemacht.</satz>
+        </absatz>
+        <absatz zahl="(5)">Für jede der in Anhang I aufgeführten Waren veröffentlicht die Kommission jährlich die mit den eingeführten Waren verbundenen aggregierten grauen Emissionen.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte in Bezug auf die Infrastruktur und die spezifischen Prozesse und Verfahren des CBAM-Registers, einschließlich der in Artikel <verweis norm="Art. 15">15</verweis> genannten Risikoanalyse, der elektronischen Datenbanken, die die in den Absätzen 2 und 3 dieses Artikels genannten Informationen enthalten, der Angaben der Konten im in Artikel <verweis norm="Art. 16">16</verweis> genannten CBAM-Register, der in Artikel <verweis norm="Art. 20">20</verweis> genannten Übermittlung der Informationen zu Verkauf, Rückkauf und Löschung der CBAM-Zertifikate an das CBAM-Register und der in Artikel <verweis norm="Art. 25">25</verweis> Absatz 3 genannten abgeglichenen Informationen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Risikoanalyse</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission führt risikobasierte Kontrollen der im CBAM-Register gemäß Artikel <verweis norm="Art. 14">14</verweis> verzeichneten Daten und Transaktionen durch, um sicherzustellen, dass keine Unregelmäßigkeiten bezüglich Kauf, Besitz, Abgabe, Rückkauf und Löschung der CBAM-Zertifikate vorliegen.</absatz>
+        <absatz zahl="(2)">Stellt die Kommission bei den Kontrollen gemäß Absatz 1 Unregelmäßigkeiten fest, so unterrichtet sie die betreffenden zuständigen Behörden, damit weitere Untersuchungen durchgeführt werden, um die festgestellten Unregelmäßigkeiten zu beheben.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Konten im CBAM-Register</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission weist jedem zugelassenen CBAM-Anmelder eine eindeutige CBAM-Kontonummer zu.</absatz>
+        <absatz zahl="(2)">Jedem zugelassenen CBAM-Anmelder wird der Zugang zu seinem Konto im CBAM-Register gewährt.</absatz>
+        <absatz zahl="(3)">Die Kommission richtet das Konto ein, sobald die Zulassung gemäß Artikel <verweis norm="Art. 17">17</verweis> Absatz 1 erteilt wurde, und setzt den zugelassenen CBAM-Anmelder hiervon in Kenntnis.</absatz>
+        <absatz zahl="(4)">Wenn der zugelassene CBAM-Anmelder seine Geschäftstätigkeit eingestellt hat oder seine Zulassung widerrufen wurde, schließt die Kommission das Konto dieses zugelassenen CBAM-Anmelders, sofern der zugelassene CBAM-Anmelder all seinen Verpflichtungen gemäß dieser Verordnung nachgekommen ist.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Zulassung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Wird ein Antrag auf eine Zulassung gemäß Artikel <verweis norm="Art. 5">5</verweis> gestellt, so gewährt die zuständige Behörde in dem Mitgliedstaat, in dem der Antragsteller niedergelassen ist, den Status eines zugelassenen CBAM-Anmelders, sofern die in Absatz 2 des vorliegenden Artikels genannten Kriterien erfüllt sind.</satz>
+            <satz zahl="2">Der Status eines zugelassenen CBAM-Anmelders wird in allen Mitgliedstaaten anerkannt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bevor die zuständige Behörde den Status eines zugelassenen CBAM-Anmelders gewährt, führt sie über das CBAM-Register ein Konsultationsverfahren zu dem Zulassungsantrag durch.</satz>
+            <satz zahl="2">Die Dauer des Konsultationsverfahrens, an dem die zuständigen Behörden der übrigen Mitgliedstaaten und die Kommission beteiligt werden, darf 15 Arbeitstage nicht überschreiten.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Für die Gewährung des Status eines zugelassenen CBAM-Anmelders gelten die folgenden Kriterien:
+          <litera buchstabe="a)">Der Antragsteller war an keinen schwerwiegenden oder wiederholten Verstößen gegen die zoll- oder steuerrechtlichen Vorschriften, die Marktmissbrauchsregeln oder diese Verordnung bzw. im Rahmen dieser Verordnung erlassene delegierte Rechtsakte oder Durchführungsrechtsakte beteiligt und insbesondere hat er in den fünf Jahren vor der Antragstellung keine schweren Straftaten im Rahmen seiner Geschäftstätigkeit begangen;</litera>
+          <litera buchstabe="b)">der Antragsteller erbringt den Nachweis über seine finanzielle und operative Leistungsfähigkeit zur Erfüllung der Pflichten gemäß dieser Verordnung;</litera>
+          <litera buchstabe="c)">der Antragsteller ist in dem Mitgliedstaat niedergelassen, in dem der Antrag gestellt wird, und</litera>
+          <litera buchstabe="d)">dem Antragsteller wurde eine EORI-Nummer gemäß Artikel <verweis norm="Art. 9">9</verweis> der Verordnung (EU) Nr. 952/2013 zugewiesen.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wenn die zuständige Behörde feststellt, dass die in Absatz 2 des vorliegenden Artikels aufgeführten Kriterien nicht erfüllt sind, oder wenn der Anmelder die in Artikel <verweis norm="Art. 5">5</verweis> Absatz 5 aufgeführten Angaben nicht gemacht hat, wird die Gewährung des Status eines zugelassenen CBAM-Anmelders verweigert.</satz>
+          <satz zahl="2">In der entsprechenden Entscheidung über die Verweigerung des Status eines zugelassenen CBAM-Anmelders sind die Gründe für die Verweigerung anzuführen; die Entscheidung muss zudem Informationen über die Möglichkeit, einen Rechtsbehelf einzulegen, enthalten.</satz>
+        </absatz>
+        <absatz zahl="(4)">Eine Entscheidung der zuständigen Behörde über die Gewährung des Status eines zugelassenen CBAM-Anmelders ist im CBAM-Register zu registrieren und muss die folgenden Angaben enthalten:
+          <litera buchstabe="a)">Name, Anschrift und Kontaktdaten des zugelassenen CBAM-Anmelders;</litera>
+          <litera buchstabe="b)">EORI-Nummer des zugelassenen CBAM-Anmelders;</litera>
+          <litera buchstabe="c)">die CBAM-Kontonummer, die dem zugelassenen CBAM-Anmelder gemäß Artikel <verweis norm="Art. 16">16</verweis> Absatz 1 zugewiesen wurde;</litera>
+          <litera buchstabe="d)">die gemäß Absatz 5 des vorliegenden Artikels vorgeschriebene Sicherheit.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Damit die Erfüllung der Kriterien gemäß Absatz 2 Buchstabe b des vorliegenden Artikels gewährleistet ist, verlangt die zuständige Behörde die Leistung einer Sicherheit, wenn der Antragsteller nicht in den zwei Geschäftsjahren vor dem Jahr, in dem der Antrag gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 gestellt wurde, durchgängig niedergelassen war.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die zuständige Behörde legt die Höhe dieser Sicherheitsleistung auf den als aggregierten Wert der Anzahl der CBAM-Zertifikate berechneten Betrag fest, die der zugelassene CBAM-Anmelder gemäß Artikel <verweis norm="Art. 22">22</verweis> aufgrund der gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 5 Buchstabe g angegebenen Wareneinfuhren abgeben müsste.</satz>
+            <satz zahl="2">Die Sicherheitsleistung wird als auf erstes Anfordern zahlbare Bankbürgschaft von einem in der Union tätigen Finanzinstitut oder als andere Form der Bürgschaft gestellt, die dieselbe Gewähr bietet.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Stellt die zuständige Behörde fest, dass die geleistete Sicherheit die finanzielle und operative Kapazität des zugelassenen CBAM-Anmelders zur Erfüllung seiner Pflichten nach der vorliegenden Verordnung nicht oder nicht mehr gewährleistet, so verlangt sie vom zugelassenen CBAM-Anmelder, zu entscheiden, ob er gemäß Absatz 5 eine zusätzliche Sicherheit leistet oder die ursprüngliche Sicherheit durch eine neue Sicherheit ersetzt.</absatz>
+        <absatz zahl="(7)">Die zuständige Behörde gibt die Sicherheit unmittelbar nach dem 31. Mai des zweiten Jahres frei, in dem der zugelassene CBAM-Anmelder CBAM-Zertifikate gemäß Artikel <verweis norm="Art. 22">22</verweis> abgegeben hat.</absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Die zuständige Behörde widerruft den Status eines zugelassenen CBAM-Anmelders, wenn
+            <litera buchstabe="a)">der zugelassene CBAM-Anmelder einen Widerruf beantragt oder</litera>
+            <litera buchstabe="b)">der zugelassene CBAM-Anmelder die in Absatz 2 oder 6 dieses Artikels genannten Kriterien nicht mehr erfüllt oder an einem schwerwiegenden oder wiederholten Verstoß gegen die Verpflichtung zur Abgabe von CBAM-Zertifikaten gemäß Artikel <verweis norm="Art. 22">22</verweis> Absatz 1 oder gegen die Verpflichtung gemäß Artikel <verweis norm="Art. 22">22</verweis> Absatz 2, wonach sichergestellt werden muss, dass am Ende jedes Quartals eine ausreichende Anzahl an CBAM-Zertifikaten auf dem eigenen Konto im CBAM-Register zur Verfügung steht, beteiligt war.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bevor die zuständige Behörde den Status eines zugelassenen CBAM-Anmelders widerruft, räumt sie dem zugelassenen CBAM-Anmelder die Möglichkeit ein, angehört zu werden, und führt zu dem möglichen Widerruf dieses Status ein Konsultationsverfahren durch.</satz>
+            <satz zahl="2">Die Dauer des Konsultationsverfahrens, an dem die zuständigen Behörden der anderen Mitgliedstaaten und die Kommission beteiligt werden, darf 15 Arbeitstage nicht überschreiten.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Eine Entscheidung über den Widerruf umfasst die Gründe dafür und eine Rechtsmittelbelehrung.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">Die zuständige Behörde registriert im CBAM-Register Informationen über
+          <litera buchstabe="a)">die Antragsteller, deren Zulassungsantrag gemäß Absatz 3 abgelehnt wurde, und</litera>
+          <litera buchstabe="b)">die Personen, deren Status als zugelassener CBAM-Anmelder gemäß Absatz 8 widerrufen wurde.</litera>
+        </absatz>
+        <absatz zahl="(10)">
+          <unterabsatz zahl="[1]">Die Kommission legt im Wege von Durchführungsrechtsakten die Bedingungen für Folgendes fest:
+            <litera buchstabe="a)">die Anwendung der in Absatz 2 des vorliegenden Artikels genannten Kriterien, einschließlich des Kriteriums, nicht an einem schwerwiegenden oder wiederholten Verstoß gemäß Absatz 2 Buchstabe a beteiligt gewesen zu sein;</litera>
+            <litera buchstabe="b)">die Anwendung der in den Absätzen 5, 6 und 7 des vorliegenden Artikels genannten Sicherheit;</litera>
+            <litera buchstabe="c)">die Anwendung der in Absatz 8 des vorliegenden Artikels genannten Kriterien für einen schwerwiegenden oder wiederholten Verstoß;</litera>
+            <litera buchstabe="d)">die Folgen des in Absatz 8 des vorliegenden Artikels genannten Widerrufs des Status eines zugelassenen CBAM-Anmelders und</litera>
+            <litera buchstabe="e)">die spezifischen Fristen und das Format des in den Absätzen 1 und 8 des vorliegenden Artikels genannten Konsultationsverfahrens.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die in Unterabsatz 1 genannten Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 genannten Prüfverfahren erlassen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Akkreditierung der Prüfer</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jede gemäß der Durchführungsverordnung (EU) 2018/2067 für relevante Tätigkeiten akkreditierte Person ist für die Zwecke der vorliegenden Verordnung ein akkreditierter Prüfer.</satz>
+          <satz zahl="2">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte zu erlassen, um relevante Tätigkeiten zu ermitteln, indem sie eine Angleichung der Qualifikationen eines akkreditierten Prüfers vorsieht, die notwendig sind, um Prüfungen für die Zwecke dieser Verordnung durchzuführen, wobei die relevanten Tätigkeiten in Anhang I der Durchführungsverordnung (EU) 2018/2067 aufzuführen und im Akkreditierungszertifikat anzugeben sind.</satz>
+          <satz zahl="3">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 der vorliegenden Verordnung genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Eine nationale Akkreditierungsstelle kann auf Ersuchen eine Person als Prüfer für die Zwecke der vorliegenden Verordnung akkreditieren, wenn sie aufgrund der bei ihr eingereichten Unterlagen zu der Auffassung gelangt, dass diese Person befähigt ist, bei der Wahrnehmung der Aufgaben im Zusammenhang mit der Prüfung der grauen Emissionen gemäß den Artikeln <verweis norm="Art. 8">8</verweis> und <verweis norm="Art. 10">10</verweis> die Prüfungsgrundsätze gemäß Anhang VI anzuwenden.</absatz>
+        <absatz zahl="(3)">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 28">28</verweis> delegierte Rechtsakte zu erlassen, um diese Verordnung durch Festlegung der Bedingungen für die Gewährung der Akkreditierung gemäß Absatz 2 dieses Artikels, für die Kontrolle und Beaufsichtigung der akkreditierten Prüfer, für den Entzug einer Akkreditierung sowie für die gegenseitige Anerkennung und die Beurteilung unter Gleichrangigen der Akkreditierungsstellen zu ergänzen.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Überprüfung der CBAM-Erklärungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission nimmt bei der Überprüfung der CBAM-Erklärungen die Aufsichtsfunktion wahr.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Kommission kann die CBAM-Erklärungen gemäß einer Strategie für die Überprüfung, bei der Risikofaktoren berücksichtigt werden, innerhalb des Zeitraums, der mit dem vierten Jahr nach dem Jahr endet, in dem die CBAM-Erklärungen hätten vorgelegt werden müssen, überprüfen.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Überprüfung kann darin bestehen, die in der CBAM-Erklärung und in Prüfberichten enthaltenen Angaben auf der Grundlage der von den Zollbehörden gemäß Artikel <verweis norm="Art. 25">25</verweis> übermittelten Informationen und sonstiger einschlägiger Nachweise sowie auf der Grundlage von für notwendig erachteten Prüfungen, auch in den Räumlichkeiten des zugelassenen CBAM-Anmelders, zu prüfen.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission setzt die zuständige Behörde des Mitgliedstaats, in dem der CBAM-Anmelder niedergelassen ist, von der Einleitung und den Ergebnissen der Überprüfung über das CBAM-Register in Kenntnis.</unterabsatz>
+          <unterabsatz zahl="[4]">
+            <satz zahl="1">Die zuständige Behörde des Mitgliedstaats, in dem der zugelassene CBAM-Anmelder niedergelassen ist, kann eine CBAM-Erklärung innerhalb der in Unterabsatz 1 dieses Absatzes genannten Frist ebenfalls überprüfen.</satz>
+            <satz zahl="2">Die zuständige Behörde setzt die Kommission von der Einleitung und den Ergebnissen einer Überprüfung über das CBAM-Register in Kenntnis.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Kommission legt auf der Grundlage einer Risikoanalyse im Zusammenhang mit der Umsetzung des CBAM auf Unionsebene und unter Berücksichtigung der im CBAM-Register enthaltenen Informationen, der von den Zollbehörden übermittelten Daten und anderer einschlägiger Informationsquellen, einschließlich der gemäß Artikel <verweis norm="Art. 15">15</verweis> Absatz 2 und Artikel <verweis norm="Art. 25">25</verweis> durchgeführten Kontrollen und Überprüfungen, regelmäßig spezifische Risikofaktoren und besonders zu beachtende Punkte fest.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission erleichtert ferner den Informationsaustausch mit den zuständigen Behörden über betrügerische Aktivitäten und gemäß Artikel <verweis norm="Art. 26">26</verweis> verhängte Sanktionen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Legt ein zugelassener CBAM-Anmelder keine CBAM-Erklärung gemäß Artikel <verweis norm="Art. 6">6</verweis> vor oder gelangt die Kommission auf der Grundlage der Überprüfung gemäß Absatz 2 des vorliegenden Artikels zu der Auffassung, dass die angegebene Anzahl der CBAM-Zertifikate falsch ist, so bewertet die Kommission die Verpflichtungen gemäß dieser Verordnung dieses zugelassenen CBAM-Anmelders anhand der ihr vorliegenden Informationen. und die Kommission nimmt eine vorläufige Berechnung der Gesamtzahl der CBAM-Zertifikate vor, die spätestens bis zum 31. Dezember des Jahres hätten abgegeben werden müssen, das auf das Jahr folgt, in dem die CBAM-Erklärung hätte vorgelegt werden müssen, oder bis spätestens zum 31. Dezember des vierten Jahres, das auf das Jahr folgt, in dem die falsche CBAM-Erklärung abgegeben wurde.</satz>
+          <satz zahl="2">Die Kommission stellt diese vorläufige Berechnung den zuständigen Behörden zur Orientierung und unbeschadet der endgültigen Berechnung durch die zuständige Behörde des Mitgliedstaats, in dem der zugelassene CBAM-Anmelder niedergelassen ist, bereit.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Gelangt die zuständige Behörde zu dem Schluss, dass die angegebene Anzahl der abzugebenden CBAM-Zertifikate falsch ist oder dass keine CBAM-Erklärung gemäß Artikel <verweis norm="Art. 6">6</verweis> vorgelegt wurde, so legt sie die Anzahl der CBAM-Zertifikate fest, die vom zugelassenen CBAM-Anmelder hätten abgegeben werden müssen, wobei sie die von der Kommission übermittelten Informationen berücksichtigt.</unterabsatz>
+          <unterabsatz zahl="[2]">Die zuständige Behörde teilt dem zugelassenen CBAM-Anmelder ihre Entscheidung über die Festlegung der Anzahl der CBAM-Zertifikate mit und fordert ihn auf, die zusätzlichen CBAM-Zertifikate binnen eines Monats abzugeben.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Die Entscheidung der zuständigen Behörde umfasst die Gründe für die Entscheidung und eine Rechtsmittelbelehrung.</satz>
+            <satz zahl="2">Die Entscheidung wird auch über das CBAM-Register mitgeteilt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Beschließt die zuständige Behörde nach Erhalt der vorläufigen Berechnung der Kommission gemäß den Absätzen 2 und 4 des vorliegenden Artikels, keine Maßnahmen zu ergreifen, so unterrichtet sie die Kommission hierüber über das CBAM-Register.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Gelangt die zuständige Behörde zu dem Schluss, dass die Anzahl der abgegebenen CBAM-Zertifikate die Anzahl der CBAM-Zertifikate übersteigt, die hätten abgegeben werden müssen, so unterrichtet sie unverzüglich die Kommission.</satz>
+          <satz zahl="2">Die zu viel abgegebenen CBAM-Zertifikate werden gemäß Artikel <verweis norm="Art. 23">23</verweis> zurückgekauft.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Cbam-Zertifikate</titel>
+    </gliederung>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Verkauf von CBAM-Zertifikaten</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten verkaufen über eine zentrale gemeinsame Plattform CBAM-Zertifikate an zugelassene CBAM-Anmelder mit Sitz in dem jeweiligen Mitgliedstaat.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Kommission richtet im Anschluss an ein gemeinsames Vergabeverfahren der Kommission und der Mitgliedstaaten die zentrale gemeinsame Plattform ein und verwaltet sie.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission und die zuständigen Behörden haben Zugang zu den Informationen auf der zentralen gemeinsamen Plattform.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die Informationen über den Verkauf, den Rückkauf und die Löschung von CBAM-Zertifikaten auf der zentralen gemeinsamen Plattform werden am Ende jedes Arbeitstags an das CBAM-Register übermittelt.</absatz>
+        <absatz zahl="(4)">Die CBAM-Zertifikate werden an zugelassene CBAM-Anmelder zu dem gemäß Artikel <verweis norm="Art. 21">21</verweis> berechneten Preis verkauft.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Kommission stellt sicher, dass jedem CBAM-Zertifikat bei seiner Generierung eine eindeutige Kennnummer zugewiesen wird.</satz>
+          <satz zahl="2">Die Kommission registriert diese eindeutige Kennnummer sowie den Preis und das Verkaufsdatum des CBAM-Zertifikats im CBAM-Register unter dem Konto des zugelassenen CBAM-Anmelders, der dieses Zertifikat gekauft hat.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die Kommission erlässt delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 28">28</verweis> zur Ergänzung dieser Verordnung, in denen die Fristen, die Verwaltung und andere Aspekte im Zusammenhang mit der Abwicklung des Verkaufs und des Rückkaufs von CBAM-Zertifikaten genauer festgelegt werden, wobei Kohärenz mit den Verfahren der Verordnung (EU) Nr. 1031/2010 der Kommission anzustreben ist.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Preis von CBAM-Zertifikaten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Kommission berechnet den Preis der CBAM-Zertifikate nach den in der Verordnung (EU) Nr. 1031/2010 beschriebenen Verfahren als Durchschnitt der Schlusspreise der EU-EHS-Zertifikate auf der Auktionsplattform für jede Kalenderwoche.</unterabsatz>
+          <unterabsatz zahl="[2]">Für die Kalenderwochen, in denen keine Versteigerungen auf der Auktionsplattform angesetzt sind, entspricht der Preis der CBAM-Zertifikate dem Durchschnitt der Schlusspreise der EU-EHS-Zertifikate in der letzten Woche, in der Versteigerungen auf der Auktionsplattform stattfanden.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kommission veröffentlicht den gemäß Absatz 1 Unterabsatz 2 berechneten Durchschnittspreis am ersten Arbeitstag der folgenden Kalenderwoche auf ihrer Website oder auf eine andere geeignete Art und Weise.</satz>
+          <satz zahl="2">Dieser Preis gilt vom ersten auf den Tag seiner Veröffentlichung folgenden Arbeitstag bis zum ersten Arbeitstag der darauffolgenden Kalenderwoche.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte zur Anwendung der gemäß Absatz 1 des vorliegenden Artikels vorgesehenen Methodik zur Berechnung des Durchschnittspreises der CBAM-Zertifikate sowie zu den praktischen Modalitäten für die Veröffentlichung dieses Preises zu erlassen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden nach dem Prüfverfahren gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Abgabe von CBAM-Zertifikaten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der zugelassene CBAM-Anmelder gibt bis zum 31. Mai jeden Jahres, und zum ersten Mal im Jahr 2027 für das Jahr 2026, über das CBAM-Register eine Anzahl von CBAM-Zertifikaten ab, die den für das Kalenderjahr vor der Abgabe gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 2 Buchstabe c angegebenen und gemäß Artikel <verweis norm="Art. 8">8</verweis> geprüften grauen Emissionen entspricht.</satz>
+          <satz zahl="2">Die Kommission löscht abgegebene CBAM-Zertifikate aus dem CBAM-Register.</satz>
+          <satz zahl="3">Der zugelassene CBAM-Anmelder stellt sicher, dass die erforderliche Anzahl an CBAM-Zertifikaten auf seinem Konto im CBAM-Register verfügbar ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der zugelassene CBAM-Anmelder stellt sicher, dass die Anzahl an CBAM-Zertifikaten auf seinem Konto im CBAM-Register am Ende jedes Quartals mindestens 80 % der anhand von Standardwerten nach den in Anhang IV beschriebenen Verfahren ermittelten grauen Emissionen entspricht, die mit allen Waren verbunden sind, die er seit Beginn des Kalenderjahrs eingeführt hat.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Stellt die Kommission fest, dass die Anzahl an CBAM-Zertifikaten auf dem Konto eines zugelassenen CBAM-Anmelders nicht im Einklang mit der Verpflichtung gemäß Absatz 2 steht, setzt sie die zuständige Behörde des Mitgliedstaats, in dem der zugelassene CBAM-Anmelder niedergelassen ist, über das CBAM-Register davon in Kenntnis.</unterabsatz>
+          <unterabsatz zahl="[2]">Die zuständige Behörde teilt dem zugelassenen CBAM-Anmelder mit, dass er binnen eines Monats nach Zugang einer solchen Mitteilung dafür sorgen muss, dass eine ausreichende Anzahl an CBAM-Zertifikaten auf seinem Konto zur Verfügung steht.</unterabsatz>
+          <unterabsatz zahl="[3]">Die zuständige Behörde registriert die dem zugelassenen CBAM-Anmelder übermittelte Mitteilung und dessen Antwort im CBAM-Register.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Rückkauf von CBAM-Zertifikaten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Auf Ersuchen eines zugelassenen CBAM-Anmelders kauft der Mitgliedstaat, in dem der zugelassene CBAM-Anmelder niedergelassen ist, die überzähligen CBAM-Zertifikate zurück, die nach der Abgabe der Zertifikate gemäß Artikel <verweis norm="Art. 22">22</verweis> auf dem Konto des Anmelders im CBAM-Register verbleiben.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission kauft im Namen des Mitgliedstaats, in dem der zugelassene CBAM-Anmelder niedergelassen ist, die überzähligen CBAM-Zertifikate über die in Artikel <verweis norm="Art. 20">20</verweis> genannte zentrale gemeinsame Plattform zurück.</satz>
+            <satz zahl="2">Der zugelassene CBAM-Anmelder muss das Ersuchen um Rückkauf jeweils bis zum 30. Juni des Jahres, in dem die CBAM-Zertifikate abgegeben wurden, einreichen.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Anzahl der Zertifikate, die nach Maßgabe von Absatz 1 zurückgekauft werden können, ist auf ein Drittel der Gesamtzahl der CBAM-Zertifikate begrenzt, die der zugelassene CBAM-Anmelder im vorangegangenen Kalenderjahr gekauft hat.</absatz>
+        <absatz zahl="(3)">Der Rückkaufpreis eines CBAM-Zertifikats ist der vom zugelassenen CBAM-Anmelder beim Kauf für dieses Zertifikat gezahlte Preis.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Löschung von CBAM-Zertifikaten</titel>
+      <text>
+        <unterabsatz zahl="[1]">
+          <satz zahl="1">Die Kommission löscht am 1. Juli jedes Jahres alle CBAM-Zertifikate, die in dem Jahr vor dem vorangegangenen Kalenderjahr gekauft wurden und auf dem Konto eines zugelassenen CBAM-Anmelders im CBAM-Register verblieben sind.</satz>
+          <satz zahl="2">Diese CBAM-Zertifikate werden ohne Ausgleich gelöscht.</satz>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">
+          <satz zahl="1">Ist die Anzahl der abzugebenden CBAM-Zertifikate Gegenstand eines anhängigen Rechtsstreits in einem Mitgliedstaat, löscht die Kommission nur die über die strittige Anzahl hinausgehende Zahl an CBAM-Zertifikaten.</satz>
+          <satz zahl="2">Die zuständige Behörde des Mitgliedstaats, in dem der zugelassene CBAM-Anmelder niedergelassen ist, teilt der Kommission unverzüglich jegliche relevanten Informationen mit.</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Regeln für die Einfuhr von Waren</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Regeln für die Einfuhr von Waren</titel>
+      <text>
+        <absatz zahl="(1)">Die Zollbehörden gestatten die Einfuhr von Waren durch andere Personen als zugelassene CBAM-Anmelder nicht.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Zollbehörden übermitteln der Kommission regelmäßig und automatisch, insbesondere im Wege des gemäß Artikel <verweis norm="Art. 56">56</verweis> Absatz 5 der Verordnung (EU) Nr. 952/2013 eingerichteten Überwachungsmechanismus, spezifische Informationen zu den zur Einfuhr angemeldeten Waren.</satz>
+          <satz zahl="2">Diese Informationen umfassen die EORI-Nummer und die CBAM-Kontonummer des zugelassenen CBAM-Anmelders, den achtstelligen KN-Code der Waren, die Menge, das Ursprungsland, das das Datum der Zollanmeldung und das Zollverfahren.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission übermittelt die in Absatz 2 des vorliegenden Artikels genannten Informationen der zuständigen Behörde des Mitgliedstaats, in dem der zugelassene CBAM-Anmelder niedergelassen ist, und gleicht diese Informationen für jeden CBAM-Anmelder mit den gemäß Artikel <verweis norm="Art. 14">14</verweis> im CBAM-Register eingetragenen Daten ab.</absatz>
+        <absatz zahl="(4)">Die Zollbehörden dürfen gemäß Artikel <verweis norm="Art. 12">12</verweis> Absatz 1 der Verordnung (EU) Nr. 952/2013 vertrauliche Informationen, die sie im Zuge der Wahrnehmung ihrer Aufgaben erheben oder die ihnen auf vertraulicher Basis übermittelt werden, an die Kommission und die zuständige Behörde des Mitgliedstaats übermitteln, in dem der Status eines zugelassenen CBAM-Anmelders zuerkannt wurde.</absatz>
+        <absatz zahl="(5)">Die Verordnung (EG) Nr. 515/97 gilt sinngemäß für diese Verordnung.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte zum Umfang der Informationen sowie zur Häufigkeit, zum Zeitpunkt und zum Mittel der Übermittlung dieser Informationen gemäß Absatz 2 des vorliegenden Artikels zu erlassen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden nach dem Prüfverfahren gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Durchsetzung</titel>
+    </gliederung>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Einem zugelassenen CBAM-Anmelder, der nicht bis zum 31. Mai jedes Jahres die Anzahl an CBAM-Zertifikaten abgibt, die den grauen Emissionen entspricht, die mit den im vorausgegangenen Kalenderjahr eingeführten Waren verbunden sind, wird eine Sanktion auferlegt.</satz>
+          <satz zahl="2">Diese Sanktion entspricht der Sanktion wegen Emissionsüberschreitung gemäß Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 der Richtlinie 2003/87/EG, erhöht gemäß Artikel <verweis norm="Art. 16">16</verweis> Absatz 4 der genannten Richtlinie, für das Jahr der Einfuhr der Waren.</satz>
+          <satz zahl="3">Die Sanktion gilt für jedes CBAM-Zertifikat, das der zugelassene CBAM-Anmelder nicht abgegeben hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Verbringt eine andere Person als ein zugelassener CBAM-Anmelder Waren in das Zollgebiet der Union, ohne die Verpflichtungen gemäß der vorliegenden Verordnung zu erfüllen, wird dieser Person eine Sanktion auferlegt.</satz>
+          <satz zahl="2">Die Sanktion muss wirksam, verhältnismäßig und abschreckend sein und — in Abhängigkeit insbesondere von der Dauer, der Schwere, dem Umfang, der Vorsätzlichkeit und der Wiederholung des Verstoßes sowie vom Grad der Zusammenarbeit der Person mit der zuständigen Behörde — für jedes CBAM-Zertifikat, das die Person nicht abgegeben hat, das Drei- bis Fünffache der in Absatz 1 genannten Sanktion für das Jahr der Verbringung der Waren betragen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Zahlung der Sanktion entbindet den zugelassenen CBAM-Anmelder nicht von der Verpflichtung, die für ein bestimmtes Jahr ausstehende Anzahl an CBAM-Zertifikaten abzugeben.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Stellt die zuständige Behörde, auch angesichts der vorläufigen Berechnungen der Kommission gemäß Artikel <verweis norm="Art. 19">19</verweis>, fest, dass ein zugelassener CBAM-Anmelder seiner Verpflichtung zur Abgabe von CBAM-Zertifikaten nicht nachgekommen ist, wie in Absatz 1 dieses Artikels dargelegt, oder dass eine Person Waren in das Zollgebiet der Union verbracht hat, ohne die Verpflichtungen aus der vorliegenden Verordnung zu erfüllen, wie in Absatz 2 dieses Artikels dargelegt, verhängt sie die Sanktion gemäß Absatz 1 bzw. Absatz 2 dieses Artikels.</satz>
+          <satz zahl="2">Zu diesem Zweck teilt die zuständige Behörde dem zugelassenen CBAM-Anmelder oder — falls Absatz 2 dieses Artikels zutrifft — der betreffenden Person Folgendes mit:
+            <litera buchstabe="a)">dass sie zu dem Schluss gelangt ist, dass der zugelassene CBAM-Anmelder oder die betreffende Person gemäß Absatz 2 des vorliegenden Artikels seinen bzw. ihren Verpflichtungen aus der vorliegenden Verordnung nicht nachgekommen ist;</litera>
+            <litera buchstabe="b)">die Gründe für ihre Schlussfolgerung;</litera>
+            <litera buchstabe="c)">die Höhe der dem zugelassenen CBAM-Anmelder oder der betreffenden Person gemäß Absatz 2 des vorliegenden Artikels auferlegten Sanktion;</litera>
+            <litera buchstabe="d)">das Datum, ab dem die Sanktion fällig ist;</litera>
+            <litera buchstabe="e)">die Maßnahmen, die der zugelassene CBAM-Anmelder oder die betreffende Person gemäß Absatz 2 des vorliegenden Artikels zu ergreifen hat, um die Sanktion zu zahlen, und</litera>
+            <litera buchstabe="f)">dass der zugelassene CBAM-Anmelder oder die betreffende Person gemäß Absatz 2 des vorliegenden Artikels einen Rechtsbehelf einlegen kann.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(5)">Wird die Sanktion nicht bis zu dem in Absatz 4 Buchstabe d genannten Fälligkeitsdatum entrichtet, so sichert die zuständige Behörde die Zahlung der Sanktion mit allen Mitteln, die ihr nach dem nationalen Recht des betreffenden Mitgliedstaats zur Verfügung stehen.</absatz>
+        <absatz zahl="(6)">Die Mitgliedstaaten setzen die Kommission über die gemäß den Absätzen 1 und 2 beschlossenen Sanktionen in Kenntnis und tragen abschließende Zahlungen gemäß Absatz 5 in das CBAM-Register ein.</absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Umgehung</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission ergreift gemäß dem vorliegenden Artikel und auf der Grundlage einschlägiger und objektiver Daten Maßnahmen, um gegen Praktiken zur Umgehung der vorliegenden Verordnung vorzugehen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Unter Umgehungspraktiken sind Änderungen im Warenhandelsgefüge zu verstehen, die auf Verfahren, Prozesse oder Arbeitsschritte zurückzuführen sind, denen kein hinreichender triftiger Grund oder keine wirtschaftliche Rechtfertigung zugrunde liegt, außer dem bzw. der, sich irgendeiner der in der vorliegenden Verordnung festgelegten Verpflichtungen ganz oder teilweise zu entziehen.</satz>
+          <satz zahl="2">Diese Verfahren, Prozesse oder Arbeitsschritte umfassen unter anderem:
+            <litera buchstabe="a)">jegliche leichte Veränderung der betreffenden Waren, die darauf abzielt, dass diese Waren unter KN-Codes fallen, die nicht in Anhang I aufgeführt sind, sofern sich die wesentlichen Merkmale dieser Waren durch diese Veränderung nicht ändern;</litera>
+            <litera buchstabe="b)">die künstliche Aufteilung von Sendungen in Teilsendungen, deren Einzelwert den in Artikel <verweis norm="Art. 2">2</verweis> Absatz 3 genannten Schwellenwert nicht überschreitet.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission überwacht fortlaufend die Situation auf Unionsebene, um Umgehungspraktiken aufzudecken, auch im Wege der Marktüberwachung oder auf der Grundlage einschlägiger Informationsquellen, wie etwa Einreichungen und Berichte von Organisationen der Zivilgesellschaft.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ein Mitgliedstaat oder eine Partei, der bzw. die durch eine der in Absatz 2 genannten Situationen beeinträchtigt oder begünstigt wurde, kann die Kommission darüber in Kenntnis setzen, wenn er bzw. sie mit Umgehungspraktiken konfrontiert ist.</satz>
+          <satz zahl="2">Andere Beteiligte als die unmittelbar beeinträchtigten oder begünstigten Parteien, wie zum Beispiel Umweltschutzorganisationen und Nichtregierungsorganisationen, die über konkrete Beweise für Umgehungspraktiken verfügen, können ebenfalls die Kommission davon in Kenntnis setzen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">In der Mitteilung gemäß Absatz 4 müssen die ihr zugrunde liegenden Gründe angegeben werden und die einschlägigen Daten und Statistiken zur Untermauerung des Vorwurfs der Umgehung der vorliegenden Verordnung enthalten sein.</satz>
+          <satz zahl="2">Die Kommission leitet eine Untersuchung eines Vorwurfs der Umgehung ein, wenn sie von einem Mitgliedstaat oder einem beeinträchtigten, begünstigten oder sonstigen Beteiligten eine entsprechende Mitteilung erhält, die die in diesem Absatz genannten Anforderungen erfüllt, oder wenn sie selbst feststellt, dass eine solche Untersuchung erforderlich ist.</satz>
+          <satz zahl="3">Bei der Durchführung der Untersuchung kann die Kommission von den zuständigen Behörden und den Zollbehörden unterstützt werden.</satz>
+          <satz zahl="4">Die Kommission schließt die Untersuchung innerhalb von neun Monaten nach dem Zeitpunkt der Mitteilung ab.</satz>
+          <satz zahl="5">Wurde eine Untersuchung eingeleitet, so unterrichtet die Kommission alle zuständigen Behörden davon.</satz>
+        </absatz>
+        <absatz zahl="(6)">Wenn die Kommission in Anbetracht der einschlägigen Daten, Berichte und Statistiken, einschließlich solcher, die von Zollbehörden bereitgestellt werden, ausreichende Gründe zu der Annahme hat, dass die Umstände gemäß Absatz 2 Buchstabe a des vorliegenden Artikels in einem oder mehreren Mitgliedstaaten vorliegen und einem festen Muster folgen, ist sie befugt, delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 28">28</verweis> zu erlassen, um die Warenliste in Anhang I um die einschlägigen in Absatz 2 Buchstabe a des vorliegenden Artikels genannten leicht veränderten Erzeugnisse zu ergänzen und so einer Umgehung der Vorschriften vorzubeugen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>KAPITEL VII</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung und Ausschussverfahren</titel>
+    </gliederung>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel festgelegten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 2">2</verweis> Absätze 10 und 11, Artikel <verweis norm="Art. 18">18</verweis> Absatz 3, Artikel <verweis norm="Art. 20">20</verweis> Absatz 6 und Artikel <verweis norm="Art. 27">27</verweis> Absatz 6 wird der Kommission für einen Zeitraum von fünf Jahren ab dem 17. Mai 2023 übertragen.</satz>
+          <satz zahl="2">Die Kommission erstellt spätestens neun Monate vor Ablauf des Zeitraums von fünf Jahren einen Bericht über die Befugnisübertragung.</satz>
+          <satz zahl="3">Die Befugnisübertragung verlängert sich stillschweigend um Zeiträume gleicher Länge, es sei denn, das Europäische Parlament oder der Rat widerspricht einer solchen Verlängerung spätestens drei Monate vor Ablauf des jeweiligen Zeitraums.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 2">2</verweis> Absätze 10 und 11, Artikel <verweis norm="Art. 18">18</verweis> Absatz 3, Artikel <verweis norm="Art. 20">20</verweis> Absatz 6 und Artikel <verweis norm="Art. 27">27</verweis> Absatz 6 kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="2">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem im Beschluss über den Widerruf angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="3">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(5)">Vor dem Erlass eines delegierten Rechtsakts konsultiert die Kommission die von den einzelnen Mitgliedstaaten benannten Sachverständigen im Einklang mit den in der Interinstitutionellen Vereinbarung vom 13. April 2016 über bessere Rechtsetzung enthaltenen Grundsätzen.</absatz>
+        <absatz zahl="(6)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 2">2</verweis> Absätze 10 und 11, Artikel <verweis norm="Art. 18">18</verweis> Absatz 3, Artikel <verweis norm="Art. 20">20</verweis> Absatz 6 und Artikel <verweis norm="Art. 27">27</verweis> Absatz 6 erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von zwei Monaten nach Übermittlung dieses Rechtsakts an das Europäische Parlament und den Rat Einwände erhoben hat oder wenn vor Ablauf dieser Frist das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Ausschussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird durch den CBAM-Ausschuss unterstützt.</satz>
+          <satz zahl="2">Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>KAPITEL VIII</bezeichnung>
+      <titel>Berichterstattung und Überprüfung</titel>
+    </gliederung>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Überprüfung und Berichterstattung durch die Kommission</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission erhebt im Benehmen mit den einschlägigen Interessenträgern die erforderlichen Informationen in Vorbereitung der Ausweitung des Anwendungsbereichs der vorliegenden Verordnung gemäß Absatz 2 Buchstabe a und der Entwicklung von Verfahren zur Berechnung grauer Emissionen auf der Grundlage von Methoden zur Berechnung des Umweltfußabdrucks.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Vor Ende des in Artikel <verweis norm="Art. 32">32</verweis> genannten Übergangszeitraums legt die Kommission dem Europäischen Parlament und dem Rat einen Bericht über die Anwendung der vorliegenden Verordnung vor.</unterabsatz>
+          <unterabsatz zahl="[2]">Dieser Bericht umfasst eine Bewertung
+            <litera buchstabe="a)">der Möglichkeit einer Ausweitung des Anwendungsbereichs der Bestimmungen auf
+              <litera buchstabe="i)">indirekte graue Emissionen, die mit den in Anhang II aufgeführten Waren verbunden sind,</litera>
+              <litera buchstabe="ii)">graue Emissionen, die mit dem Transport der in Anhang I aufgeführten Waren und mit Transportdienstleistungen verbunden sind,</litera>
+              <litera buchstabe="iii)">andere als die in Anhang I aufgeführten Waren, bei denen ein Risiko der Verlagerung von CO2-Emissionen besteht, insbesondere organische chemische Erzeugnisse und Polymere,</litera>
+              <litera buchstabe="iv)">sonstige Vormaterialien (Vorläuferstoffe) der in Anhang I aufgeführten Waren;</litera>
+            </litera>
+            <litera buchstabe="b)">der Kriterien, die herangezogen werden sollen, um Waren zu identifizieren, die auf der Grundlage der Sektoren, bei denen gemäß Artikel <verweis norm="Art. 10b">10b</verweis> der Richtlinie 2003/87/EG ein Risiko der Verlagerung von CO2-Emissionen besteht, in die Liste in Anhang I der vorliegenden Verordnung aufgenommen werden sollen; dieser Bewertung ist ein bis ins Jahr 2030 reichender Zeitplan für die schrittweise Einbeziehung der Waren in den Anwendungsbereich der vorliegenden Verordnung beizufügen, wobei insbesondere die Höhe des jeweiligen Risikos einer Verlagerung von CO2-Emissionen zu berücksichtigen ist;</litera>
+            <litera buchstabe="c)">der technischen Anforderungen für die Berechnung grauer Emissionen für andere Waren, die in die Liste in Anhang I aufgenommen werden sollen;</litera>
+            <litera buchstabe="d)">des in internationalen Debatten über Klimaschutzmaßnahmen erzielten Fortschritts;</litera>
+            <litera buchstabe="e)">des Verwaltungssystems, einschließlich der Verwaltungskosten;</litera>
+            <litera buchstabe="f)">der Auswirkungen der vorliegenden Verordnung auf in Anhang I aufgeführte Waren, die aus Entwicklungsländern eingeführt werden, wobei besonderes Augenmerk auf die am wenigsten entwickelten Länder gemäß der Definition der Vereinten Nationen zu legen ist, sowie auf die Wirksamkeit der geleisteten technischen Unterstützung;</litera>
+            <litera buchstabe="g)">der Methode zur Berechnung indirekter Emissionen gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 7 und Anhang IV Ziffer 4.3.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Spätestens ein Jahr vor dem Ende des Übergangszeitraums legt die Kommission dem Europäischen Parlament und dem Rat einen Bericht vor, in dem Produkte genannt werden, die in der Wertschöpfungskette der in Anhang I aufgeführten Waren weiter unten angesiedelt sind und in dem empfohlen wird, die Aufnahme in den Anwendungsbereich der vorliegenden Verordnung in Betracht zu ziehen.</satz>
+          <satz zahl="2">Zu diesem Zweck erarbeitet die Kommission zeitnah eine Methodik, die auf der Relevanz in Bezug auf die kumulierten Treibhausgasemissionen und in Bezug auf das Risiko der Verlagerung von CO2-Emissionen basiert.</satz>
+        </absatz>
+        <absatz zahl="(4)">Den in den Absätzen 2 und 3 genannten Berichten ist bis zum Ende des Übergangszeitraums gegebenenfalls ein Gesetzgebungsvorschlag beizufügen, der insbesondere im Hinblick auf die Ausweitung des Anwendungsbereichs der vorliegenden Verordnung auf der Grundlage der in diesen Berichten gezogenen Schlussfolgerungen eine ausführliche Folgenabschätzung enthält.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ab dem Ende des Übergangszeitraums bewertet die Kommission alle zwei Jahre im Rahmen ihres Jahresberichts an das Europäische Parlament und den Rat gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 5 der Richtlinie 2003/87/EG die Wirksamkeit des CBAM bei der Bekämpfung des Risikos der Verlagerung von CO2-Emissionen bei in der Union zwecks Ausfuhr in Drittländer hergestellten Waren, wo weder das EU-EHS noch ein ähnliches CO2-Bepreisungssystem angewandt wird.</satz>
+          <satz zahl="2">In dem Bericht werden insbesondere die Entwicklung der Ausfuhren aus der Union in Wirtschaftszweigen, die unter das CBAM fallen, sowie die Entwicklungen bei den Handelsströmen und die grauen Emissionen dieser Waren auf dem Weltmarkt bewertet.</satz>
+          <satz zahl="3">Wird in dem Bericht der Schluss gezogen, dass bei zwecks Ausfuhr in Drittländer in der Union hergestellten Waren ein Risiko der Verlagerung von CO2-Emissionen in diese Drittländer besteht, die weder das EU-EHS noch ein ähnliches CO2-Bepreisungssystem anwenden, legt die Kommission gegebenenfalls einen Gesetzgebungsvorschlag vor, um dieses Risiko in einer Weise anzugehen, die dem Recht der Welthandelsorganisation entspricht und die der Dekarbonisierung von Anlagen in der Union Rechnung trägt.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Die Kommission überwacht die Funktionsweise des CBAM, um die Auswirkungen und möglichen Anpassungen seiner Anwendung zu bewerten.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bis zum 1. Januar 2028 und anschließend alle zwei Jahre legt die Kommission dem Europäischen Parlament und dem Rat einen Bericht über die Anwendung der vorliegenden Verordnung und die Funktionsweise des CBAM vor.</satz>
+            <satz zahl="2">Der Bericht enthält mindestens Folgendes:
+              <litera buchstabe="a)">Eine Bewertung der Auswirkungen des CBAM auf
+                <litera buchstabe="i)">die Verlagerung von CO2-Emissionen, auch im Zusammenhang mit Ausfuhren,</litera>
+                <litera buchstabe="ii)">die betroffenen Sektoren,</litera>
+                <litera buchstabe="iii)">den Binnenmarkt und die wirtschaftlichen und territorialen Auswirkungen in der gesamten Union,</litera>
+                <litera buchstabe="iv)">die Inflation und die Rohstoffpreise,</litera>
+                <litera buchstabe="v)">Wirtschaftszweige, die in Anhang I aufgeführte Waren verwenden,</litera>
+                <litera buchstabe="vi)">den internationalen Handel, einschließlich der Umverteilung von Ressourcen („Resource Shuffling“), und</litera>
+                <litera buchstabe="vii)">die am wenigsten entwickelten Länder;</litera>
+              </litera>
+              <litera buchstabe="b)">eine Bewertung
+                <litera buchstabe="i)">des Verwaltungssystems, einschließlich der Umsetzung und Verwaltung der Zulassung von CBAM-Anmeldern durch die Mitgliedstaaten,</litera>
+                <litera buchstabe="ii)">des Anwendungsbereichs der vorliegenden Verordnung,</litera>
+                <litera buchstabe="iii)">von Umgehungspraktiken,</litera>
+                <litera buchstabe="iv)">der Anwendung von Sanktionen in den Mitgliedstaaten;</litera>
+              </litera>
+              <litera buchstabe="c)">die Ergebnisse von Untersuchungen und verhängte Sanktionen;</litera>
+              <litera buchstabe="d)">aggregierte Informationen über die Emissionsintensität der einzelnen Herkunftsländer für die verschiedenen in Anhang I aufgeführten Waren.</litera>
+            </satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">Tritt ein unvorhersehbares, außergewöhnliches und unprovoziertes Ereignis ein, das sich der Kontrolle eines oder mehrerer Drittländer entzieht, die dem CBAM unterliegen, und das destruktive Folgen für die wirtschaftliche und industrielle Infrastruktur eines solchen betroffenen Landes oder solcher betroffenen Länder hat, so bewertet die Kommission die Lage und legt dem Europäischen Parlament und dem Rat einen Bericht, dem erforderlichenfalls ein Gesetzgebungsvorschlag zur Änderung der vorliegenden Verordnung beizufügen ist, vor, in dem die erforderlichen vorläufigen Maßnahmen zur Bewältigung dieser außergewöhnlichen Umstände festgelegt werden.</absatz>
+        <absatz zahl="(8)">Ab dem Ende des Übergangszeitraums gemäß Artikel <verweis norm="Art. 32">32</verweis> der vorliegenden Verordnung bewertet die Kommission im Rahmen der jährlichen Berichterstattung gemäß Artikel <verweis norm="Art. 41">41</verweis> der Verordnung (EU) 2021/947 des Europäischen Parlaments und des Rates, wie die Finanzierung im Rahmen der genannten Verordnung zur Dekarbonisierung der verarbeitenden Industrie in den am wenigsten entwickelten Ländern beigetragen hat, und erstattet darüber Bericht.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090">
+      <bezeichnung>KAPITEL IX</bezeichnung>
+      <titel>Koordinierung mit der Kostenlosen Zuteilung von Zertifikaten im Rahmen des Eu-Ehs</titel>
+    </gliederung>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Kostenlose Zuteilung von Zertifikaten im Rahmen des EU-EHS und Verpflichtung zur Abgabe von CBAM-Zertifikaten</titel>
+      <text>
+        <absatz zahl="(1)">Die gemäß Artikel <verweis norm="Art. 22">22</verweis> der vorliegenden Verordnung abzugebende Anzahl von CBAM-Zertifikaten wird entsprechend angepasst, um dem Umfang Rechnung zu tragen, in dem EU-EHS-Zertifikate nach Maßgabe von Artikel <verweis norm="Art. 10a">10a</verweis> der Richtlinie 2003/87/EG Anlagen kostenlos zugeteilt werden, die innerhalb der Union die in Anhang I der vorliegenden Verordnung aufgelisteten Waren herstellen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte mit den genauen Regeln für die Berechnung der Anpassung gemäß Absatz 1 des vorliegenden Artikels zu erlassen.</satz>
+          <satz zahl="2">Diese genauen Regeln werden unter Bezugnahme auf die im EU-EHS festgelegten Grundsätze für die Zuteilung kostenloser Zertifikate an Anlagen erarbeitet, die innerhalb der Union die in Anhang I aufgeführten Waren herstellen, wobei die verschiedenen, im EU-EHS für die kostenlose Zuteilung verwendeten Bezugswerte berücksichtigt werden, sodass diese Bezugswerte zu entsprechenden Werten für die betreffenden Waren zusammengeführt werden können, und die jeweiligen Vormaterialien (Vorläuferstoffe) berücksichtigt werden.</satz>
+          <satz zahl="3">Diese Durchführungsrechtsakte werden nach dem Prüfverfahren gemäß Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="100">
+      <bezeichnung>KAPITEL X</bezeichnung>
+      <titel>Übergangsbestimmungen</titel>
+    </gliederung>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <titel>Anwendungsbereich des Übergangszeitraums</titel>
+      <text>
+        <satz zahl="1">Während des Übergangszeitraums vom 1. Oktober 2023 bis zum 31. Dezember 2025 beschränken sich die nach der vorliegenden Verordnung geltenden Pflichten des Einführers auf die Berichtspflichten gemäß den Artikeln <verweis norm="Art. 33">33</verweis>, <verweis norm="Art. 34">34</verweis> und <verweis norm="Art. 35">35</verweis> der vorliegenden Verordnung.</satz>
+        <satz zahl="2">Ist der Einführer in einem Mitgliedstaat niedergelassen und benennt er einen indirekten Zollvertreter im Sinne des Artikels <verweis norm="Art. 18">18</verweis> der Verordnung (EU) Nr. 952/2013, so gelten die Berichtspflichten für diesen indirekten Zollvertreter, falls dieser hiermit einverstanden ist.</satz>
+        <satz zahl="3">Ist der Einführer nicht in einem Mitgliedstaat niedergelassen, so gelten die Berichtspflichten für den indirekten Zollvertreter.</satz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <titel>Einfuhr von Waren</titel>
+      <text>
+        <absatz zahl="(1)">Die Zollbehörden unterrichten den Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, den indirekten Zollverwalter, spätestens zum Zeitpunkt der Überführung der Waren in den zollrechtlich freien Verkehr über die Berichtspflicht gemäß Artikel <verweis norm="Art. 35">35</verweis>.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Zollbehörden übermitteln der Kommission insbesondere im Wege des gemäß Artikel <verweis norm="Art. 56">56</verweis> Absatz 5 der Verordnung (EU) Nr. 952/2013 eingerichteten Überwachungsmechanismus oder mithilfe von Methoden der elektronischen Datenübermittlung regelmäßig und automatisch Informationen über eingeführte Waren, einschließlich der im Verfahren der passiven Veredelung entstandenen Veredelungserzeugnisse.</satz>
+          <satz zahl="2">Diese Informationen beinhalten die EORI-Nummer des Zollanmelders und des Einführers, den achtstelligen KN-Code, die Menge, das Ursprungsland, das das Datum der Zollanmeldung und das Zollverfahren.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission übermittelt die Informationen gemäß Absatz 2 den zuständigen Behörden der Mitgliedstaaten, in denen der Zollanmelder und gegebenenfalls der Einführer niedergelassen sind.</absatz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>Artikel 34</bezeichnung>
+      <titel>Berichtspflicht für bestimmte Zollverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wenn im Verfahren der aktiven Veredelung entstandene Veredelungserzeugnisse gemäß Artikel <verweis norm="Art. 256">256</verweis> der Verordnung (EU) Nr. 952/2013 eingeführt werden, erstreckt sich die Berichtspflicht gemäß Artikel <verweis norm="Art. 35">35</verweis> der vorliegenden Verordnung auch auf Informationen über die Waren, die in die aktive Veredelung überführt wurden und zu den eingeführten Veredelungserzeugnissen geführt haben, auch wenn die Veredelungserzeugnisse nicht in Anhang I der vorliegenden Verordnung aufgelistet sind.</satz>
+          <satz zahl="2">Dieser Absatz gilt auch, wenn es sich bei den in der aktiven Veredelung entstandenen Veredelungserzeugnissen um Rückwaren im Sinne des Artikels <verweis norm="Art. 205">205</verweis> der Verordnung (EU) Nr. 952/2013 handelt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Berichtspflicht gemäß Artikel <verweis norm="Art. 35">35</verweis> der vorliegenden Verordnung gilt nicht für die Einfuhr von:
+          <litera buchstabe="a)">im Verfahren der passiven Veredelung entstandenen Veredelungserzeugnissen gemäß Artikel <verweis norm="Art. 259">259</verweis> der Verordnung (EU) Nr. 952/2013;</litera>
+          <litera buchstabe="b)">Waren, die als Rückwaren gemäß Artikel <verweis norm="Art. 203">203</verweis> der Verordnung (EU) Nr. 952/2013 gelten.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>Artikel 35</bezeichnung>
+      <titel>Berichtspflicht</titel>
+      <text>
+        <absatz zahl="(1)">Jeder Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, jeder indirekte Zollvertreter, der Waren in einem bestimmten Quartal eines Kalenderjahres eingeführt hat, übermittelt der Kommission für dieses Quartal spätestens einen Monat nach Quartalsende einen Bericht (im Folgenden „CBAM-Bericht“) mit Informationen zu den in diesem Quartal eingeführten Waren.</absatz>
+        <absatz zahl="(2)">Der CBAM-Bericht muss die folgenden Angaben enthalten:
+          <litera buchstabe="a)">Gesamtmenge jeder Warenart in Megawattstunden bei Strom und in Tonnen bei anderen Waren, aufgeschlüsselt nach den Anlagen, die die Waren im Ursprungsland herstellen;</litera>
+          <litera buchstabe="b)">tatsächliche gesamte graue Emissionen in Tonnen CO2e-Emissionen pro Megawattstunde Strom oder, bei anderen Waren, in Tonnen CO2e-Emissionen pro Tonne jeder Warenart, berechnet nach dem in Anhang IV beschriebenen Verfahren;</litera>
+          <litera buchstabe="c)">gesamte indirekte Emissionen, berechnet gemäß dem in Absatz 7 genannten Durchführungsrechtsakt;</litera>
+          <litera buchstabe="d)">CO2-Preis, der in einem Ursprungsland für die mit den eingeführten Waren verbundenen grauen Emissionen entrichtet werden muss, wobei jede verfügbare Ausfuhrerstattung oder andere Form von Ausgleich zu berücksichtigen ist.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Kommission übermittelt den jeweils zuständigen Behörden regelmäßig eine Liste dieser in dem Mitgliedstaat niedergelassenen Einführer oder indirekten Zollvertreter einschließlich der entsprechenden Begründungen, bei denen sie Grund zu der Annahme hat, dass sie der Verpflichtung zur Vorlage eines CBAM-Berichts gemäß Absatz 1 nicht nachgekommen sind.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ist die Kommission der Auffassung, dass ein CBAM-Bericht unvollständig oder unrichtig ist, so teilt sie der zuständigen Behörde des Mitgliedstaats, in dem der Einführer niedergelassen ist oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, der indirekte Zollvertreter niedergelassen ist, mit, welche zusätzlichen Informationen ihrer Ansicht nach erforderlich sind, um den Bericht zu ergänzen oder zu berichtigen.</satz>
+          <satz zahl="2">Diese Informationen sollten zur Orientierung und unbeschadet der endgültigen Beurteilung durch diese zuständige Behörde bereitgestellt werden.</satz>
+          <satz zahl="3">Diese zuständige Behörde leitet das Berichtigungsverfahren ein und teilt dem Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, dem indirekten Zollvertreter mit, welche zusätzlichen Informationen für die Berichtigung dieses Berichts erforderlich sind.</satz>
+          <satz zahl="4">Erforderlichenfalls legt dieser Einführer oder dieser indirekte Zollvertreter der betreffenden zuständigen Behörde und der Kommission einen berichtigten Bericht vor.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Leitet die zuständige Behörde des in Absatz 4 des vorliegenden Artikels genannten Mitgliedstaats auch unter Berücksichtigung der gemäß Absatz 4 des vorliegenden Artikels erhaltenen Informationen, ein Berichtigungsverfahren ein und stellt sie fest, dass der Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, der indirekte Zollvertreter nicht die erforderlichen Schritte zur Berichtigung des CBAM-Berichts unternommen hat, oder stellt die betreffende zuständige Behörde — auch unter Berücksichtigung der gemäß Absatz 3 des vorliegenden Artikels erhaltenen Informationen — fest, dass der Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, der indirekte Zollvertreter seiner Verpflichtung zur Vorlage eines CBAM-Berichts gemäß Absatz 1 des vorliegenden Artikels nicht nachgekommen ist, so verhängt diese zuständige Behörde eine wirksame, verhältnismäßige und abschreckende Sanktion gegen den Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, den indirekten Zollvertreter.</satz>
+          <satz zahl="2">Zu diesem Zweck teilt die zuständige Behörde dem Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, dem indirekten Zollvertreter Folgendes mit und setzt die Kommission entsprechend in Kenntnis:
+            <litera buchstabe="a)">die Schlussfolgerung, dass der Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, der indirekte Zollvertreter seiner Verpflichtung zur Vorlage eines Berichts für ein bestimmtes Quartal oder zur Ergreifung der erforderlichen Maßnahmen zur Berichtigung des Berichts nicht nachgekommen ist, und die ihr zugrundeliegenden Gründe;</litera>
+            <litera buchstabe="b)">die Höhe der dem Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, dem indirekten Zollvertreter auferlegten Sanktion;</litera>
+            <litera buchstabe="c)">das Datum, ab dem die Sanktion fällig ist;</litera>
+            <litera buchstabe="d)">die Maßnahmen, die der Einführer oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, der indirekte Zollvertreter zu ergreifen hat, um die Sanktion zu bezahlen, und</litera>
+            <litera buchstabe="e)">das Recht des Einführers oder, in den unter Artikel <verweis norm="Art. 32">32</verweis> fallenden Situationen, des indirekten Zollvertreters, einen Rechtsbehelf einzulegen.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(6)">Beschließt die zuständige Behörde, nachdem sie gemäß diesem Artikel Informationen von der Kommission erhalten hat, keine Maßnahmen zu ergreifen, so setzt sie die Kommission davon in Kenntnis.</absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">Der Kommission wird die Befugnis übertragen, Durchführungsrechtsakte zu erlassen, die Folgendes betreffen:
+            <litera buchstabe="a)">die zu meldenden Informationen, die Mittel und das Format dieser Meldung, einschließlich detaillierter Angaben zu den in Absatz 2 Buchstaben a, b und c genannten Gesamtwerten, aufgeschlüsselt nach Ursprungsland und Art der Waren, und Beispiele für etwaige relevante Ausfuhrerstattungen oder andere Formen des Ausgleichs gemäß Absatz 2 Buchstabe d;</litera>
+            <litera buchstabe="b)">die indikative Bandbreite der gemäß Absatz 5 zu verhängenden Sanktionen und die Kriterien, die bei der Festlegung des tatsächlichen Betrags zu berücksichtigen sind, darunter die Schwere und Dauer des Versäumnisses, Bericht zu erstatten;</litera>
+            <litera buchstabe="c)">detaillierte Vorschriften für die Umwandlung des in Absatz 2 Buchstabe d genannten und in ausländischer Währung ausgedrückten durchschnittlichen jährlichen CO2-Preises in Euro zum Jahresdurchschnittswechselkurs;</litera>
+            <litera buchstabe="d)">genaue Vorschriften über die Elemente der in Anhang IV beschriebenen Berechnungsverfahren, einschließlich der Festlegung von Systemgrenzen von Herstellungsverfahren, Emissionsfaktoren, anlagenspezifischen Werten tatsächlicher Emissionen sowie ihrer jeweiligen Anwendung auf einzelne Waren, und die Festlegung von Verfahren, durch die die Zuverlässigkeit der Daten gewährleistet wird, einschließlich des Detaillierungsgrads, und</litera>
+            <litera buchstabe="e)">Mittel und Format betreffend die Berichterstattungsauflagen hinsichtlich der mit eingeführten Waren verbundenen indirekten Emissionen; das Format umfasst die Strommenge, die zur Herstellung der in Anhang I aufgeführten Waren eingesetzt wird, sowie das Ursprungsland, die Erzeugungsquelle und die Emissionsfaktoren des verwendeten Stroms.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 29">29</verweis> Absatz 2 der vorliegenden Verordnung genannten Prüfverfahren erlassen.</satz>
+            <satz zahl="2">Sie gelten für während des Übergangszeitraums gemäß Artikel <verweis norm="Art. 32">32</verweis> der vorliegenden Verordnung eingeführte Waren und bauen auf bestehenden Rechtsvorschriften für Anlagen auf, die in den Anwendungsbereich der Richtlinie 2003/87/EG fallen.</satz>
+          </unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="110">
+      <bezeichnung>KAPITEL XI</bezeichnung>
+      <titel>Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="36">
+      <bezeichnung>Artikel 36</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung tritt am Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</absatz>
+        <absatz zahl="(2)">Sie gilt ab dem 1. Oktober 2023. Abweichend davon gilt:
+          <litera buchstabe="a)">Die Artikel <verweis norm="Art. 5">5</verweis>, <verweis norm="Art. 10">10</verweis>, <verweis norm="Art. 14">14</verweis>, <verweis norm="Art. 16">16</verweis> und <verweis norm="Art. 17">17</verweis> gelten ab dem 31. Dezember 2024;</litera>
+          <litera buchstabe="b)">Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 und die Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 6">6</verweis> bis <verweis norm="Art. 9">9</verweis>, <verweis norm="Art. 15">15</verweis> und <verweis norm="Art. 19">19</verweis>, Artikel <verweis norm="Art. 20">20</verweis> Absätze 1 und 3, 4 und 5 sowie die Artikel <verweis norm="Art. 21">21</verweis> bis <verweis norm="Art. 27">27</verweis> und <verweis norm="Art. 31">31</verweis> gelten ab dem 1. Januar 2026.</litera>
+        </absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

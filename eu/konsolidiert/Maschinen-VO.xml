@@ -1,0 +1,1193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung (EU) 2023/1230 des Europäischen Parlaments und des Rates vom 14. Juni 2023 über Maschinen und zur Aufhebung der Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates und der Richtlinie 73/361/EWG des Rates</langtitel>
+    <kurztitel>Maschinen-VO</kurztitel>
+    <fundstelle>ABl. L 165 vom 29.6.2023, S. 1</fundstelle>
+    <ausfertigung>2023-06-14</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2026-07-27"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02023R1230-20260727"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:49:56Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>KAPITEL I</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>
+        <satz zahl="1">In dieser Verordnung werden Sicherheits- und Gesundheitsschutzanforderungen an Konstruktion und Bau von Maschinen, dazugehörigen Produkten und unvollständigen Maschinen festgelegt, um deren Bereitstellung auf dem Markt oder Inbetriebnahme zu ermöglichen und gleichzeitig ein hohes Maß an Schutz der Sicherheit und Gesundheit von Personen, insbesondere von Verbrauchern und professionellen Nutzern, und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, der Umwelt zu gewährleisten.</satz>
+        <satz zahl="2">Außerdem werden darin Regeln für den freien Verkehr von in den Anwendungsbereich dieser Verordnung fallenden Produkten in der Union festgelegt.</satz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Diese Verordnung gilt für Maschinen und folgende dazugehörige Produkte:
+            <litera buchstabe="a)">auswechselbare Ausrüstungen;</litera>
+            <litera buchstabe="b)">Sicherheitsbauteile;</litera>
+            <litera buchstabe="c)">Lastaufnahmemittel;</litera>
+            <litera buchstabe="d)">Ketten, Seile und Gurte;</litera>
+            <litera buchstabe="e)">abnehmbare Gelenkwellen;</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Diese Verordnung gilt auch für unvollständige Maschinen.</unterabsatz>
+          <unterabsatz zahl="[3]">Für die Zwecke dieser Verordnung werden Maschinen, die in Unterabsatz 1 aufgeführten dazugehörigen Produkte und unvollständige Maschinen zusammen als „in den Anwendungsbereich dieser Verordnung fallende Produkte“ bzw. „Produkte, die in den Anwendungsbereich dieser Verordnung fallen“ bezeichnet.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Diese Verordnung gilt nicht für
+          <litera buchstabe="a)">Sicherheitsbauteile, die als Ersatzteile zur Ersetzung identischer Bauteile bestimmt sind und die vom Hersteller der ursprünglichen Maschine, des dazugehörigen Produkts oder der unvollständigen Maschine geliefert werden;</litera>
+          <litera buchstabe="b)">spezielle Einrichtungen für die Verwendung auf Jahrmärkten oder in Vergnügungsparks;</litera>
+          <litera buchstabe="c)">Maschinen und dazugehörige Produkte, die speziell für die Verwendung in einer kerntechnischen Anlage konstruiert sind oder dort verwendet werden und bei denen es zu einer Beeinträchtigung der kerntechnischen Sicherheit dieser Anlage käme, wenn sie den Bestimmungen dieser Verordnung entsprechen würden;</litera>
+          <litera buchstabe="d)">Waffen einschließlich Feuerwaffen;</litera>
+          <litera buchstabe="e)">Beförderungsmittel für die Beförderung in der Luft, auf dem Wasser und auf Schienennetzen mit Ausnahme der auf diesen Beförderungsmitteln angebrachten Maschinen;</litera>
+          <litera buchstabe="f)">luftfahrttechnische Produkte, Teile und Ausrüstungen, die in den Anwendungsbereich der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates und unter die Begriffsbestimmung von Maschinen gemäß dieser Verordnung fallen, sofern die Verordnung (EU) 2018/1139 die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen dieser Verordnung abdeckt;</litera>
+          <litera buchstabe="g)">Kraftfahrzeuge und Kraftfahrzeuganhänger sowie Systeme, Bauteile, selbstständige technische Einheiten, Teile und Ausrüstungen, die für solche Fahrzeuge konstruiert und gebaut wurden und in den Anwendungsbereich der Verordnung (EU) 2018/858 fallen, mit Ausnahme der auf diesen Fahrzeugen angebrachten Maschinen;</litera>
+          <litera buchstabe="h)">zwei- oder dreirädrige und vierrädrige Fahrzeuge sowie Systeme, Bauteile, selbstständige technische Einheiten, Teile und Ausrüstungen, die für solche Fahrzeuge konstruiert und gebaut wurden und in den Anwendungsbereich der Verordnung (EU) Nr. 168/2013 fallen, mit Ausnahme der auf diesen Fahrzeugen angebrachten Maschinen;</litera>
+          <litera buchstabe="i)">land- und forstwirtschaftliche Zugmaschinen sowie Systeme, Bauteile, selbstständige technische Einheiten, Teile und Ausrüstungen, die für solche Zugmaschinen konstruiert und gebaut wurden und in den Anwendungsbereich der Verordnung (EU) Nr. 167/2013 fallen, mit Ausnahme der auf diesen Zugmaschinen angebrachten Maschinen;</litera>
+          <litera buchstabe="j)">ausschließlich für sportliche Wettbewerbe bestimmte Kraftfahrzeuge;</litera>
+          <litera buchstabe="k)">Seeschiffe und bewegliche Offshore-Anlagen sowie Maschinen, die auf solchen Schiffen oder in solchen Anlagen installiert sind;</litera>
+          <litera buchstabe="l)">Maschinen oder dazugehörige Produkte, die speziell für militärische Zwecke oder zur Aufrechterhaltung der öffentlichen Ordnung konstruiert und gebaut wurden;</litera>
+          <litera buchstabe="m)">Maschinen oder dazugehörige Produkte, die speziell für Forschungszwecke konstruiert und gebaut wurden und zur vorübergehenden Verwendung in Laboratorien bestimmt sind;</litera>
+          <litera buchstabe="n)">Schachtförderanlagen;</litera>
+          <litera buchstabe="o)">Maschinen oder dazugehörige Produkte zur Beförderung von Darstellern während künstlerischer Vorführungen;</litera>
+          <litera buchstabe="p)">die folgenden elektrischen und elektronischen Produkte, soweit sie in den Anwendungsbereich der Richtlinie 2014/35/EU oder der Richtlinie 2014/53/EU fallen:
+            <litera buchstabe="i)">für den häuslichen Gebrauch bestimmte Haushaltsgeräte, bei denen es sich nicht um elektrisch betriebene Möbel handelt;</litera>
+            <litera buchstabe="ii)">Audio- und Videogeräte;</litera>
+            <litera buchstabe="iii)">informationstechnische Geräte;</litera>
+            <litera buchstabe="iv)">gewöhnliche Büromaschinen, ausgenommen Maschinen zur Herstellung dreidimensionaler Produkte mittels additiver Fertigung;</litera>
+            <litera buchstabe="v)">Niederspannungsschaltgeräte und -steuergeräte;</litera>
+            <litera buchstabe="vi)">Elektromotoren;</litera>
+          </litera>
+          <litera buchstabe="q)">die folgenden elektrischen Hochspannungsausrüstungen:
+            <litera buchstabe="i)">Schalt- und Steuergeräte;</litera>
+            <litera buchstabe="ii)">Transformatoren.</litera>
+          </litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Verordnung gelten folgende Begriffsbestimmungen:
+        <nummer zahl="1.">„Maschine“ bezeichnet
+          <litera buchstabe="a)">eine mit einem anderen Antriebssystem als der unmittelbar eingesetzten menschlichen oder tierischen Kraft ausgestattete oder dafür vorgesehene Gesamtheit miteinander verbundener Teile oder Vorrichtungen, von denen mindestens eines bzw. eine beweglich ist und die für eine bestimmte Anwendung zusammengefügt sind;</litera>
+          <litera buchstabe="b)">eine Gesamtheit im Sinne des Buchstabens a, der lediglich die Teile fehlen, die sie mit ihrem Einsatzort oder mit ihren Energie- und Antriebsquellen verbinden;</litera>
+          <litera buchstabe="c)">eine einbaufertige Gesamtheit im Sinne der Buchstaben a und b, die erst nach Anbringung auf einem Beförderungsmittel oder Installation in einem Gebäude oder Bauwerk funktionsfähig ist;</litera>
+          <litera buchstabe="d)">eine Gesamtheit von Maschinen im Sinne der Buchstaben a, b und c oder von unvollständigen Maschinen, die, damit sie zusammenwirken, so angeordnet sind und betätigt werden, dass sie als Gesamtheit funktionieren;</litera>
+          <litera buchstabe="e)">eine Gesamtheit miteinander verbundener Teile oder Vorrichtungen, von denen mindestens eines bzw. eine beweglich ist und die für Hebevorgänge zusammengefügt sind und deren einzige Antriebsquelle die unmittelbar eingesetzte menschliche Kraft ist;</litera>
+          <litera buchstabe="f)">eine Gesamtheit im Sinne der Buchstaben a bis e, bei der lediglich das Aufspielen einer für die vom Hersteller vorgesehene bestimmte Anwendung vorgesehenen Software fehlt;</litera>
+        </nummer>
+        <nummer zahl="2.">„auswechselbare Ausrüstung“ bezeichnet eine Vorrichtung, die der Bediener einer Maschine oder einer land- oder forstwirtschaftlichen Zugmaschine nach deren Inbetriebnahme an ihr anbringt, um ihre Funktion zu ändern oder zu erweitern, sofern diese Vorrichtung kein Werkzeug ist;</nummer>
+        <nummer zahl="3.">„Sicherheitsbauteil“ bezeichnet ein physisches oder digitales Bauteil, einschließlich Software, eines in den Anwendungsbereich dieser Verordnung fallenden Produkts, die zur Gewährleistung einer Sicherheitsfunktion konstruiert oder bestimmt ist, gesondert in Verkehr gebracht wird und dessen Ausfall oder Fehlfunktion die Sicherheit von Personen gefährdet, die aber für das Funktionieren dieses Produkts nicht erforderlich ist oder durch normale Bauteile ersetzt werden kann, um den Betrieb dieser Produkte zu gewährleisten;</nummer>
+        <nummer zahl="4.">„Sicherheitsfunktion“ bezeichnet eine Funktion, die als Schutzmaßnahme zur Beseitigung oder, falls dies nicht möglich ist, zur Reduzierung eines Risikos fungiert, wobei ein Ausfall dieser Funktion zu einer Erhöhung dieses Risikos führen könnte;</nummer>
+        <nummer zahl="5.">„Lastaufnahmemittel“ bezeichnet ein nicht zum Hebezeug gehörendes Bauteil oder Ausrüstungsteil, das das Ergreifen der Last ermöglicht und das zwischen Maschine und Last oder an der Last selbst angebracht wird oder das dazu bestimmt ist, ein integraler Bestandteil der Last zu werden, und das gesondert in Verkehr gebracht wird, einschließlich Anschlagmittel und ihrer Bestandteile;</nummer>
+        <nummer zahl="6.">„Ketten“ bezeichnet für Hebezwecke als Teil von Hebezeugen oder Lastaufnahmemitteln konstruierte und gebaute Ketten;</nummer>
+        <nummer zahl="7.">„Seile“ bezeichnet für Hebezwecke als Teil von Hebezeugen oder Lastaufnahmemitteln konstruierte und gebaute Seile;</nummer>
+        <nummer zahl="8.">„Gurte“ bezeichnet für Hebezwecke als Teil von Hebezeugen oder Lastaufnahmemitteln konstruierte und gebaute Gurte;</nummer>
+        <nummer zahl="9.">„abnehmbare Gelenkwelle“ bezeichnet ein abnehmbares Bauteil zur Kraftübertragung zwischen einer Antriebs- oder Zugmaschine und anderen Maschine oder dazugehörigen Produkten, das die ersten Festlager beider Maschinen verbindet, wobei für den Fall, dass die Vorrichtung zusammen mit einer Schutzeinrichtung in Verkehr gebracht, die Vorrichtung und die Schutzeinrichtung als ein einziges Erzeugnis anzusehen sind;</nummer>
+        <nummer zahl="10.">„unvollständige Maschine“ bezeichnet eine Gesamtheit, die noch keine Maschine darstellt, da sie als solche keine bestimmte Anwendung erfüllen kann, und die nur dazu bestimmt ist, in eine Maschine oder in eine andere unvollständige Maschine oder Ausrüstung eingebaut oder mit ihnen zusammengefügt zu werden und so eine Maschine zu bilden;</nummer>
+        <nummer zahl="11.">„Bereitstellung auf dem Markt“ jede entgeltliche oder unentgeltliche Abgabe eines Produkts, das in den Anwendungsbereich dieser Verordnung fällt, zum Vertrieb oder zur Verwendung auf dem Unionsmarkt im Rahmen einer Geschäftstätigkeit;</nummer>
+        <nummer zahl="12.">„Inverkehrbringen“ bezeichnet die erstmalige Bereitstellung eines Produkts, das in den Anwendungsbereich dieser Verordnung fällt, auf dem Unionsmarkt;</nummer>
+        <nummer zahl="13.">„Inbetriebnahme“ bezeichnet die erstmalige bestimmungsgemäße Verwendung einer Maschine oder eines dazugehörigen Produkts in der Union;</nummer>
+        <nummer zahl="14.">„grundlegende Sicherheits- und Gesundheitsschutzanforderungen“ bezeichnen die in Anhang III festgelegten verbindlichen Vorschriften für die Konstruktion und den Bau von in den Anwendungsbereich dieser Verordnung fallenden Produkten, um ein hohes Maß an Schutz der Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, der Umwelt zu gewährleisten;</nummer>
+        <nummer zahl="15.">„Harmonisierungsrechtsvorschriften der Union“ bezeichnet Rechtsvorschriften der Union zur Harmonisierung der Bedingungen für die Vermarktung von Produkten;</nummer>
+        <nummer zahl="16.">„wesentliche Veränderung“ bezeichnet eine vom Hersteller nicht vorgesehene oder geplante physische oder digitale Veränderung einer Maschine oder eines dazugehörigen Produkts nach deren bzw. dessen Inverkehrbringen oder Inbetriebnahme, die die Sicherheit der jeweiligen Maschine oder des dazugehörigen Produkts beeinträchtigt, indem eine neue Gefährdung entsteht oder sich ein bestehendes Risiko erhöht, wodurch es erforderlich wird,
+          <litera buchstabe="a)">die Maschine oder das dazugehörige Produkt um trennende oder nichttrennende Schutzeinrichtungen zu ergänzen, deren Einbindung eine Anpassung des bestehenden Sicherheitssteuerungssystems erforderlich macht, oder</litera>
+          <litera buchstabe="b)">zusätzliche Schutzmaßnahmen zur Gewährleistung der Stabilität oder der Festigkeit der jeweiligen Maschine oder des dazugehörigen Produkts zu ergreifen;</litera>
+        </nummer>
+        <nummer zahl="17.">„Betriebsanleitung“ bezeichnet die vom Hersteller beim Inverkehrbringen oder bei der Inbetriebnahme bereitgestellten Informationen zur Unterrichtung des Nutzers über die bestimmungsgemäße und ordnungsgemäße Verwendung der Maschine oder des dazugehörigen Produkts sowie Informationen über etwaige Vorsichtsmaßnahmen bei der Verwendung oder Installation der Maschine oder des dazugehörigen Produkts, einschließlich Informationen darüber, wie die Sicherheit der Maschine oder des dazugehörigen Produkts gewahrt wird und ihre bzw. seine Zwecktauglichkeit während ihrer bzw. seiner gesamten Lebensdauer sichergestellt wird;</nummer>
+        <nummer zahl="18.">„Hersteller“ bezeichnet jede natürliche oder juristische Person, die
+          <litera buchstabe="a)">Produkte, die in den Anwendungsbereich dieser Verordnung fallen, herstellt bzw. konstruieren oder herstellen lässt und diese Produkte unter ihrem Namen oder ihrer eigenen Handelsmarke vertreibt oder</litera>
+          <litera buchstabe="b)">Produkte, die in den Anwendungsbereich dieser Verordnung fallen, herstellt und diese Produkte für den Eigengebrauch in Betrieb nimmt;</litera>
+        </nummer>
+        <nummer zahl="19.">„Bevollmächtigter“ bezeichnet jede in der Union ansässige natürliche oder juristische Person, die von einem Hersteller schriftlich beauftragt wurde, in seinem Namen bestimmte Aufgaben wahrzunehmen;</nummer>
+        <nummer zahl="20.">„Einführer“ bezeichnet jede in der Union ansässige natürliche oder juristische Person, die ein in den Anwendungsbereich dieser Verordnung fallendes Produkt aus einem Drittstaat auf dem Markt der Union in Verkehr bringt;</nummer>
+        <nummer zahl="21.">„Händler“ bezeichnet jede natürliche oder juristische Person in der Lieferkette, die ein in den Anwendungsbereich dieser Verordnung fallendes Produkt auf dem Markt bereitstellt, mit Ausnahme des Herstellers oder des Einführers;</nummer>
+        <nummer zahl="22.">„Wirtschaftsakteur“ bezeichnet den Herstelle, Bevollmächtigten, Einführer oder Händler;</nummer>
+        <nummer zahl="23.">„technische Spezifikationen“ bezeichnet ein Dokument, in dem die technischen Anforderungen vorgeschrieben sind, denen ein Produkt, das in den Anwendungsbereich dieser Verordnung fällt, genügen muss;</nummer>
+        <nummer zahl="24.">„harmonisierte Norm“ bezeichnet eine harmonisierte Norm im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012;</nummer>
+        <nummer zahl="25.">„CE-Kennzeichnung“ bezeichnet eine Kennzeichnung, durch die der Hersteller erklärt, dass eine Maschine oder ein dazugehöriges Produkt den anwendbaren Anforderungen genügt, die in den Harmonisierungsrechtsvorschriften der Union über ihre bzw. seine Anbringung festgelegt sind;</nummer>
+        <nummer zahl="26.">„Akkreditierung“ bezeichnet die Akkreditierung im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 10 der Verordnung (EG) Nr. 765/2008;</nummer>
+        <nummer zahl="27.">„nationale Akkreditierungsstelle“ eine nationale Akkreditierungsstelle im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 11 der Verordnung (EG) Nr. 765/2008;</nummer>
+        <nummer zahl="28.">„Konformitätsbewertung“ bezeichnet ein Verfahren mit dem bewertet wird, ob die anwendbaren grundlegenden Sicherheits- und Gesundheitsschutzanforderungen dieser Verordnung an Maschinen oder dazugehörige Produkte erfüllt worden sind;</nummer>
+        <nummer zahl="29.">„Konformitätsbewertungsstelle“ bezeichnet eine Stelle, die Konformitätsbewertungstätigkeiten einschließlich Kalibrierungen, Prüfungen, Zertifizierungen und Inspektionen durchführt;</nummer>
+        <nummer zahl="30.">„notifizierte Stelle“ bezeichnet eine Konformitätsbewertungsstelle, die gemäß dieser Verordnung notifiziert wurde;</nummer>
+        <nummer zahl="31.">„Marktüberwachungsbehörde“ bezeichnet eine Marktüberwachungsbehörde gemäß der Begriffsbestimmung in Artikel <verweis norm="Art. 3">3</verweis> Nummer 4 der Verordnung (EU) 2019/1020;</nummer>
+        <nummer zahl="32.">„Rückruf“ bezeichnet jede Maßnahme, die auf Erwirkung der Rückgabe eines dem Nutzer bereits bereitgestellten Produkts, das in den Anwendungsbereich dieser Verordnung fällt, abzielt;</nummer>
+        <nummer zahl="33.">„Rücknahme vom Markt“ in Bezug auf ein Produkt jede Maßnahme, mit der verhindert werden soll, dass ein in der Lieferkette befindliches Produkt, das in den Anwendungsbereich dieser Verordnung fällt, auf dem Markt bereitgestellt wird;</nummer>
+        <nummer zahl="34.">„Lebensdauer“ bezeichnet den Zeitraum von dem Zeitpunkt des Inverkehrbringens oder der Inbetriebnahme der Maschine bzw. des dazugehörigen Produkts bis zu dem Zeitpunkt ihrer bzw. seiner Entsorgung, einschließlich der tatsächlichen Zeit, in der die Maschine bzw. das dazugehörige Produkt verwendet werden kann, sowie der Phasen des Transports, der Montage, der Demontage, der Außerbetriebsetzung, der Aussonderung oder anderer vom Hersteller vorgesehener physischer oder digitaler Veränderungen;</nummer>
+        <nummer zahl="35.">„Quellcode“ bezeichnet die derzeit installierte Version der Software eines in den Anwendungsbereich dieser Verordnung fallenden Produkts, die in einer Programmiersprache so geschrieben ist, dass sie für den Menschen eindeutig und verständlich ist;</nummer>
+        <nummer zahl="36.">„professioneller Nutzer“ bezeichnet eine natürliche Person, die eine Maschine bzw. ein dazugehöriges Produkt im Rahmen ihrer beruflichen Tätigkeit oder Arbeit verwendet oder bedient;</nummer>
+        <nummer zahl="37.">„krisenrelevante Waren“ bezeichnen krisenrelevante Waren im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Nummer 6 der Verordnung (EU) 2024/2747 des Europäischen Parlaments und des Rates;</nummer>
+        <nummer zahl="38.">„Notfallmodus für den Binnenmarkt“ bezeichnet den Notfallmodus für den Binnenmarkt im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Nummer 3 der Verordnung (EU) 2024/2747.</nummer>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Freier Verkehr</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten dürfen die Bereitstellung auf dem Markt von in den Anwendungsbereich dieser Verordnung fallenden Produkten oder die Inbetriebnahme von Maschinen oder dazugehörigen Produkten, die dieser Verordnung entsprechen, aus Gründen im Zusammenhang mit den von dieser Verordnung erfassten Aspekten nicht behindern.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten lassen zu, dass bei Messen, Ausstellungen und Vorführungen oder ähnlichen Veranstaltungen in den Anwendungsbereich dieser Verordnung fallende Produkte gezeigt werden, die der vorliegenden Verordnung nicht entsprechen, sofern ein sichtbares Schild deutlich darauf hinweist, dass sie der Verordnung nicht entsprechen und sie nicht auf dem Markt bereitgestellt werden, bevor ihre Konformität hergestellt wurde.</unterabsatz>
+          <unterabsatz zahl="[2]">Bei Vorführungen sind angemessene Sicherheitsmaßnahmen zu treffen, um den Schutz von Personen zu gewährleisten.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Schutz von Personen während der Installation oder Verwendung von Maschinen oder dazugehörigen Produkten</titel>
+      <text>Die Mitgliedstaaten können Anforderungen festlegen, um den Schutz von Personen, einschließlich Arbeitnehmern, bei der Installation oder Verwendung von Maschinen oder dazugehörigen Produkten zu gewährleisten, sofern diese Vorschriften keine Veränderungen an einer Maschine oder einem dazugehörigen Produkt in einer Weise zulassen, die mit dieser Verordnung nicht vereinbar ist.</text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Kategorien von Maschinen und dazugehörigen Produkten, die in Anhang I aufgeführt sind und den einschlägigen Konformitätsbewertungsverfahren unterliegen</titel>
+      <text>
+        <absatz zahl="(1)">Maschinen und dazugehörige Produkte, die unter die in Anhang I Teil A aufgeführten Kategorien fallen, unterliegen den in Artikel <verweis norm="Art. 25">25</verweis> Absatz 2 genannten spezifischen Konformitätsbewertungsverfahren, und Maschinen und dazugehörige Produkte, die unter die in Anhang I Teil B aufgeführten Kategorien fallen, unterliegen den in Artikel <verweis norm="Art. 25">25</verweis> Absatz 3 genannten spezifischen Konformitätsbewertungsverfahren.</absatz>
+        <absatz zahl="(2)">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 47">47</verweis> delegierte Rechtsakte zu erlassen, um Anhang I nach Konsultation der betroffenen Interessenträger angesichts des technischen Fortschritts, der Fortschritte beim Kenntnisstand oder neuer wissenschaftlicher Erkenntnisse anzupassen, indem sie gemäß den in den Absätzen 4, 5 und 7 dieses Artikels festgelegten Kriterien und Verfahren eine neue Kategorie von Maschinen oder dazugehörigen Produkten in die Liste der Kategorien von Maschinen und dazugehörigen Produkten in Anhang I aufnimmt, eine bestehende Kategorie von Maschinen oder dazugehörigen Produkten aus dieser Liste streicht oder eine Kategorie von Maschinen oder dazugehörigen Produkten aus einem Teil des Anhangs I in einen anderen Teil dieses Anhangs verschiebt.</absatz>
+        <absatz zahl="(3)">Vor dem Erlass eines delegierten Rechtsakts holt die Kommission gemäß Artikel <verweis norm="Art. 47">47</verweis> Absatz 4 die Stellungnahmen von Sachverständigen in der einschlägigen Sachverständigengruppe ein.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Kommission bewertet den Schweregrad des mit einer Kategorie von Maschinen oder dazugehörigen Produkten verbundenen inhärenten potenziellen Risikos, um zu entscheiden, ob diese Kategorie von Maschinen oder dazugehörigen Produkten in Anhang I aufgenommen oder diese Kategorie von Maschinen oder dazugehörigen Produkten aus Anhang I gestrichen werden soll.</satz>
+            <satz zahl="2">Diese Bewertung wird auf der Grundlage einer Kombination aus der Wahrscheinlichkeit des Eintretens eines Schadens und der Schwere dieses Schadens ermittelt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Bei der Ermittlung der Wahrscheinlichkeit und der Schwere des Schadens sind gegebenenfalls die folgenden Kriterien zu berücksichtigen:
+            <litera buchstabe="a)">die Art der mit der Funktion der Kategorie von Maschinen oder dazugehörigen Produktkategorie verbundenen inhärenten Gefährdung unter Berücksichtigung der bestimmungsgemäßen Verwendung und jeglicher vernünftigerweise vorhersehbarer Fehlanwendung;</litera>
+            <litera buchstabe="b)">die Schwere des Schadens, den eine Person erleiden würde, einschließlich des Grads der Umkehrbarkeit dieses Schadens;</litera>
+            <litera buchstabe="c)">die Anzahl der möglicherweise von dem Schaden betroffenen Personen;</litera>
+            <litera buchstabe="d)">die Häufigkeit und Dauer der Exposition gegenüber der Gefährdung, der eine Person bei der bestimmungsgemäßen Verwendung oder einer vernünftigerweise vorhersehbaren Fehlanwendung der Kategorie von Maschinen oder dazugehörigen Produkten ausgesetzt wäre;</litera>
+            <litera buchstabe="e)">die Möglichkeiten zur Verhinderung oder Begrenzung eines Schadens;</litera>
+            <litera buchstabe="f)">bei Sicherheitsbauteilen die Wahrscheinlichkeit schwerwiegender Folgen für die Sicherheit der Personen, die bei deren Ausfall zu Schaden kommen könnten.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Bei der Durchführung der in Absatz 4 genannten Bewertung berücksichtigt die Kommission die folgenden Elemente:
+            <litera buchstabe="a)">Hinweise auf Schäden, die in der Vergangenheit durch Maschinen oder dazugehörige Produkte verursacht wurden, die bestimmungsgemäß oder infolge einer vernünftigerweise vorhersehbaren Fehlanwendung verwendet wurden;</litera>
+            <litera buchstabe="b)">Informationen über Sicherheitsmängel, die im Zuge der Marktüberwachung festgestellt wurden, und Material, das möglicherweise in den von der Kommission verwalteten Informationssystemen verfügbar ist;</litera>
+            <litera buchstabe="c)">Informationen über bekannte Unfälle und schwerwiegende „Beinaheunfälle“, einschließlich der Besonderheiten dieser Unfälle oder „Beinaheunfälle“;</litera>
+            <litera buchstabe="d)">
+              <satz zahl="1">Daten über Unfälle oder Gesundheitsschäden, die durch die Maschine oder das dazugehörige Produkt zumindest in den vorangegangenen vier Jahren verursacht wurden.</satz>
+              <satz zahl="2">Insbesondere Informationen, die unter anderem aus dem Informations- und Kommunikationssystem für die Marktüberwachung (ICSMS), Schutzklauseln, dem Safety Gate Schnellwarnsystem (RAPEX), der Europäischen Verletzungsdatenbank (EU-IDB), der Europäischen Statistik über Arbeitsunfälle (ESAW) von Eurostat und der ADCO-Gruppe „Maschinen“ (AdCo) stammen.</satz>
+            </litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Zusätzlich zu den Buchstaben a bis d dieses Absatzes berücksichtigt die Kommission alle sonstigen verfügbaren Informationen, die für die Bewertung nach Absatz 4 relevant sind.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Die in Absatz 5 Buchstaben a bis d genannten Daten und Informationen werden von den Mitgliedstaaten gemäß Absatz 9 bereitgestellt.</absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">Eine Kategorie von Maschinen oder dazugehörigen Produkten wird in Anhang I Teil A aufgenommen, wenn sie gemäß der Bewertung nach Absatz 4 und unter Berücksichtigung der verfügbaren Informationen, einschließlich der in Absatz 5 genannten Daten, ein ernstes inhärentes potenzielles Risiko darstellt und eine oder mehrere der folgenden Bedingungen erfüllt sind:
+            <litera buchstabe="a)">es fehlen harmonisierte Normen oder gemeinsame Spezifikationen, die die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen abdecken;</litera>
+            <litera buchstabe="b)">es bestehen Restrisiken, einschließlich solcher, die nach Ansicht des Herstellers durch eine spezielle Ausbildung oder Einarbeitung oder persönliche Schutzausrüstung verringert werden könnten, und die in Absatz 5 genannten Daten und Informationen belegen, dass sich ähnliche schwere oder tödliche Unfälle oder Gesundheitsschäden im Zusammenhang mit diesen Restrisiken wiederholen;</litera>
+            <litera buchstabe="c)">es liegen Daten und Informationen vor, die nach Ansicht der Kommission eine wiederholte unrechtmäßige Anwendung der einschlägigen harmonisierten Normen oder gemeinsamen Spezifikationen belegen und bei denen die durchgeführten Marktüberwachungsaktivitäten nicht innerhalb eines angemessenen Zeitraums zu einer wesentlichen Verbesserung der Marktsituation geführt haben;</litera>
+            <litera buchstabe="d)">es besteht ein gewisses Maß an Ungewissheit bei den bestehenden Risikobeurteilungsmethoden in Bezug auf neue Kategorien von Maschinen oder Technologien.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Jede sonstige Kategorie von Maschinen oder dazugehörigen Produkten, die nach dieser Bewertung ein ernstes inhärentes potenzielles Risiko darstellt, aber nicht eine oder mehrere der unter den Buchstaben a bis d genannten Bedingungen erfüllt, wird in Anhang I Teil B aufgenommen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Ein Mitgliedstaat, der Bedenken gegen die Aufnahme oder Streichung einer Kategorie von Maschinen oder dazugehörigen Produkten in Anhang I hat, unterrichtet unverzüglich die Kommission über diese Bedenken und gibt hierfür eine Begründung an.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission führt die in Absatz 4 genannte Bewertung unverzüglich nach der Unterrichtung durch einen Mitgliedstaat durch.</unterabsatz>
+          <unterabsatz zahl="[3]">Nach der Durchführung dieser Bewertung kann die Kommission das in Absatz 2 vorgesehene Verfahren einleiten.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">Bis zum 20. Juli 2025 und danach alle fünf Jahre legen die Mitgliedstaaten die in Absatz 5 genannten Daten und Informationen vor, einschließlich Informationen darüber, dass keines der in Absatz 5 genannten Ereignisse eingetreten ist, und zwar für jede Kategorie von Maschinen oder dazugehörigen Produkten, die in Anhang I aufgeführt ist oder die nicht in Anhang I aufgeführt ist, wenn diese Nichteinbeziehung für den Mitgliedstaat Anlass zur Sorge gibt.</absatz>
+        <absatz zahl="(10)">
+          <unterabsatz zahl="[1]">Die Kommission erlässt Durchführungsrechtsakte, in denen eine Vorlage für die Erhebung der in Absatz 5 Buchstaben a bis d genannten Daten und Informationen durch die Mitgliedstaaten festgelegt und erforderlichenfalls angesichts der Technologie- und Marktentwicklung aktualisiert wird.</unterabsatz>
+          <unterabsatz zahl="[2]">Beim Erlass dieser Durchführungsrechtsakte gibt die Kommission den Mitgliedstaaten eine Anleitung für die Erhebung und Übermittlung vergleichbarer, hochwertiger Daten und Informationen heraus.</unterabsatz>
+          <unterabsatz zahl="[3]">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 3 genannten Prüfverfahren erlassen.</unterabsatz>
+          <unterabsatz zahl="[4]">Der erste entsprechende Durchführungsrechtsakt wird spätestens am 20. Juli 2024 erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(11)">Falls erforderlich, erlässt die Kommission nach dem Bericht der Kommission gemäß Artikel <verweis norm="Art. 53">53</verweis> Absatz 3 delegierte Rechtsakte gemäß Artikel <verweis norm="Art. 47">47</verweis>, um Absatz 5 des vorliegenden Artikels zu ergänzen, indem sie die Verpflichtungen der Mitgliedstaaten zur Bereitstellung der gemäß diesem Artikel erforderlichen Daten und Informationen durch die Festlegung einer gemeinsamen Methodik für die zu erhebenden Daten und Informationen, einschließlich der Methoden für ihre Erhebung und Zusammenstellung und der Verfahren für ihre Übermittlung sowie der einschlägigen Definitionen, festlegt, um sicherzustellen, dass der Kommission ausreichende und vergleichbare Daten für die Bewertung gemäß Absatz 4 zur Verfügung stehen.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Sicherheitsbauteile</titel>
+      <text>
+        <absatz zahl="(1)">Eine nicht erschöpfende Liste der Sicherheitsbauteile ist in Anhang II enthalten.</absatz>
+        <absatz zahl="(2)">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 47">47</verweis> delegierte Rechtsakte zu erlassen, um Anhang II unter Berücksichtigung des technischen Fortschritts und Kenntnisstands oder neuer wissenschaftlicher Erkenntnisse anzupassen, indem ein neues Sicherheitsbauteil in die nicht erschöpfende Liste der Sicherheitsbauteile aufgenommen oder ein vorhandenes Sicherheitsbauteil aus dieser Liste gestrichen wird.</absatz>
+        <absatz zahl="(3)">Ein Mitgliedstaat, der Bedenken gegen die Aufnahme eines Sicherheitsbauteils in die Liste in Anhang II oder gegen die Streichung eines Sicherheitsbauteils aus dieser Liste hat, unterrichtet unverzüglich die Kommission über seine Bedenken und gibt hierfür eine Begründung an.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Grundlegende Sicherheits- und Gesundheitsschutzanforderungen an Produkte, die in den Anwendungsbereich dieser Verordnung fallen</titel>
+      <text>
+        <unterabsatz zahl="[1]">Maschinen oder dazugehörige Produkte dürfen nur dann auf dem Markt bereitgestellt oder in Betrieb genommen werden, wenn sie bei ordnungsgemäßer Installation und Wartung und bei bestimmungsgemäßer oder vernünftigerweise vorhersehbarer Verwendung die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III erfüllen.</unterabsatz>
+        <unterabsatz zahl="[2]">Unvollständige Maschinen dürfen nur dann auf dem Markt bereitgestellt werden, wenn sie die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III erfüllen.</unterabsatz>
+        <unterabsatz zahl="[3]">
+          <satz zahl="1">Die Kommission erlässt gemäß Artikel <verweis norm="Art. 47">47</verweis> dieser Verordnung delegierte Rechtsakte zur Änderung des Anhangs III dieser Verordnung durch Hinzufügung von Sicherheits- und Gesundheitsschutzanforderungen in Bezug auf künstliche Intelligenz (KI)-Systeme, die gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 der Verordnung (EU) 2024/1689 als hochriskant eingestuft werden, weil sie ein Sicherheitsbauteil eines unter diese Verordnung fallenden Produkts oder selbst ein unter diese Verordnung fallendes Produkt sind.</satz>
+          <satz zahl="2">Diese Anforderungen müssen sicherstellen, dass den einschlägigen Anforderungen in Kapitel III Abschnitt 2 und den Artikeln <verweis norm="Art. 17">17</verweis>, <verweis norm="Art. 19">19</verweis>, <verweis norm="Art. 72">72</verweis> und <verweis norm="Art. 73">73</verweis> der Verordnung (EU) 2024/1689 des Europäischen Parlaments und des Rates Rechnung getragen wird.</satz>
+        </unterabsatz>
+        <unterabsatz zahl="[4]">
+          <satz zahl="1">Beim Erlass der in Absatz 3 genannten delegierten Rechtsakte berücksichtigt die Kommission die Ziele der Verordnung (EU) 2024/1689 und gewährleistet ein Schutzniveau, das mit der genannten Verordnung im Einklang steht.</satz>
+          <satz zahl="2">Diese delegierten Rechtsakte gelten ab dem 2. August 2028.</satz>
+        </unterabsatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Spezifische Harmonisierungsrechtsvorschriften der Union</titel>
+      <text>Werden bei einem bestimmten Produkt, das in den Anwendungsbereich dieser Verordnung fällt, die Risiken, die von den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen in Anhang III erfasst werden, ganz oder teilweise durch Harmonisierungsrechtsvorschriften der Union abgedeckt, die spezifischer sind als diese Verordnung, so gilt diese Verordnung nicht für dieses Produkt, soweit diese spezifischen Rechtsvorschriften der Union diese Risiken abdecken.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>KAPITEL II</bezeichnung>
+      <titel>Pflichten der Wirtschaftsakteure</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Pflichten der Hersteller von Maschinen und dazugehörigen Produkten</titel>
+      <text>
+        <absatz zahl="(1)">Die Hersteller gewährleisten, wenn sie eine Maschine oder ein dazugehöriges Produkt in Verkehr bringen oder in Betrieb nehmen, dass die Maschine oder das dazugehörige Produkt gemäß den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III konstruiert und gebaut wurde.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Vor dem Inverkehrbringen oder der Inbetriebnahme einer Maschine oder eines dazugehörigen Produkts erstellen die Hersteller die in Anhang IV Teil A aufgeführten technischen Unterlagen und führen das in Artikel <verweis norm="Art. 25">25</verweis> genannte einschlägige Konformitätsbewertungsverfahren durch oder lassen es durchführen.</unterabsatz>
+          <unterabsatz zahl="[2]">Wurde anhand dieses Konformitätsbewertungsverfahren nachgewiesen, dass die Maschine oder ein dazugehöriges Produkt den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III entspricht, stellen die Hersteller die EU-Konformitätserklärung gemäß Artikel <verweis norm="Art. 21">21</verweis> aus und bringen die CE-Kennzeichnung gemäß Artikel <verweis norm="Art. 24">24</verweis> an.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Hersteller bewahren die technischen Unterlagen und die EU-Konformitätserklärung nach dem Inverkehrbringen oder der Inbetriebnahme der Maschine oder des dazugehörigen Produkts mindestens zehn Jahre lang für die Marktüberwachungsbehörden auf.</satz>
+          <satz zahl="2">Gegebenenfalls wird der in den technischen Unterlagen enthaltene Quellcode oder die darin enthaltene Programmierlogik auf begründeten Antrag den zuständigen nationalen Behörden zur Verfügung gestellt, sofern der Quellcode oder die Programmierlogik erforderlich ist, damit sie die Einhaltung der in Anhang III aufgeführten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen überprüfen können.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Hersteller gewährleisten durch geeignete Verfahren, dass bei Maschinen oder dazugehörigen Produkten aus Serienherstellung stets Konformität mit dieser Verordnung sichergestellt ist.</satz>
+            <satz zahl="2">Änderungen am Herstellungsverfahren oder an der Konstruktion oder den Merkmalen der Maschine oder des dazugehörigen Produkts sowie Änderungen der harmonisierten Normen, anderer technischer Spezifikationen oder der in Artikel <verweis norm="Art. 20">20</verweis> genannten gemeinsamen Spezifikationen, die bei der Erklärung der Konformität der Maschine oder des dazugehörigen Produkts zugrunde gelegt wurden, werden angemessen berücksichtigt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Hersteller nehmen, falls dies angesichts der von Maschinen oder dazugehörigen Produkten ausgehenden Risiken als angemessen betrachtet wird, zum Schutz der Sicherheit und Gesundheit der Nutzer Stichprobenprüfungen von auf dem Markt bereitgestellten Maschinen oder dazugehörigen Produkten vor, und untersuchen deren Ergebnisse.</satz>
+            <satz zahl="2">Erforderlichenfalls führen die Hersteller ein Verzeichnis der Beschwerden, der nichtkonformen Maschinen oder dazugehörigen Produkte und der Rückrufe von Maschinen oder dazugehörigen Produkten und halten die Händler über diese Überwachungstätigkeiten auf dem Laufenden.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Hersteller stellen sicher, dass die von ihnen in Verkehr gebrachten oder in Betrieb genommenen Maschinen oder dazugehörigen Produkte zumindest die Bezeichnung des Modells der Maschine oder des dazugehörigen Produkts und der Baureihe oder des Typs, das Baujahr, d. h. das Jahr, in dem der Herstellungsprozess abgeschlossen wurde, sowie vorhandene Chargen- oder Seriennummer oder ein anderes vorhandenes Kennzeichen zu ihrer Identifikation tragen oder — falls das aufgrund der Größe oder Art der Maschine oder des dazugehörigen Produkts nicht möglich ist — die erforderlichen Informationen auf der Verpackung oder in den der Maschine oder dem dazugehörigen Produkt beigefügten Unterlagen angegeben werden.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Hersteller geben ihre(n) Namen, eingetragenen Handelsnamen oder eingetragene Handelsmarke sowie ihre Postanschrift und ihre Website, E-Mail-Adresse oder eine andere digitale Kontaktmöglichkeit, unter der sie zu erreichen sind, entweder auf der Maschine oder dem dazugehörigen Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in den der Maschine oder dem dazugehörigen Produkt beigefügten Unterlagen an.</satz>
+          <satz zahl="2">Als Anschrift ist eine einzige Anlaufstelle, an der der Hersteller kontaktiert werden kann, anzugeben.</satz>
+          <satz zahl="3">Die Kontaktangaben sind in einer Sprache zu machen, die von den Nutzern und den Marktüberwachungsbehörden leicht verstanden werden kann.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Hersteller gewährleisten, dass der Maschine oder dem dazugehörigen Produkt die Betriebsanleitung und die Informationen nach Anhang III beigefügt sind.</satz>
+            <satz zahl="2">Die Betriebsanleitung kann in digitaler Form bereitgestellt werden.</satz>
+            <satz zahl="3">In der Betriebsanleitung und den Informationen ist das Produktmodell, dem sie entsprechen, klar zu beschreiben.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Wenn die Betriebsanleitung in digitaler Form bereitgestellt wird, muss der Hersteller
+            <litera buchstabe="a)">auf der Maschine oder dem dazugehörigen Produkt oder, falls dies nicht möglich ist, auf ihrer Verpackung oder in einem Begleitdokument angeben, wie auf die digitalen Betriebsanleitungen zugegriffen werden kann;</litera>
+            <litera buchstabe="b)">diese in einem Format bereitstellen, das es dem Nutzer ermöglicht, die Betriebsanleitung auszudrucken, herunterzuladen und auf einem elektronischen Gerät zu speichern, sodass er jederzeit, insbesondere bei einem Ausfall der Maschine oder des dazugehörigen Produkts, darauf zugreifen kann; diese Anforderung gilt auch, wenn die Betriebsanleitung in die Software der Maschine oder des dazugehörigen Produkts eingebettet ist;</litera>
+            <litera buchstabe="c)">sie während der voraussichtlichen Lebensdauer der Maschine oder des dazugehörigen Produkts und mindestens zehn Jahre lang nach dem Inverkehrbringen der Maschine oder des dazugehörigen Produkts online zugänglich machen.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Auf Verlangen des Nutzers zum Zeitpunkt des Kaufs stellt der Hersteller die Betriebsanleitung jedoch innerhalb eines Monats kostenlos in Papierform bereit.</unterabsatz>
+          <unterabsatz zahl="[4]">Bei Maschinen bzw. dazugehörigen Produkten, die für nichtprofessionelle Nutzer bestimmt sind oder unter vernünftigerweise vorhersehbaren Umständen von nichtprofessionellen Nutzern verwendet werden können, auch wenn sie nicht für sie bestimmt sind, muss der Hersteller die Sicherheitsinformationen, die für die sichere Inbetriebnahme der Maschine bzw. des dazugehörigen Produkts und für deren bzw. dessen sichere Verwendung wesentlich sind, in Papierform bereitstellen.</unterabsatz>
+          <unterabsatz zahl="[5]">Die Betriebsanleitung, die Sicherheitsinformationen und die Informationen nach Anhang III werden in einer vom betreffenden Mitgliedstaat festgelegten, für die Nutzer leicht verständlichen Sprache abgefasst und müssen klar, verständlich und lesbar sein.</unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Die Hersteller gewährleisten, dass der Maschine bzw. dem dazugehörigen Produkt die EU-Konformitätserklärung nach Anhang V Teil A beiliegt, oder die Hersteller geben alternativ in der Betriebsanleitung und den Hinweisen nach Anhang III Abschnitt 1.7 die Internetadresse oder den maschinenlesbaren Code an, unter der bzw. dem auf diese EU-Konformitätserklärung zugegriffen werden kann.</unterabsatz>
+          <unterabsatz zahl="[2]">Digitale EU-Konformitätserklärungen sind für die erwartete Lebensdauer der Maschine bzw. des dazugehörigen Produkts und in jedem Fall für einen Zeitraum von mindestens zehn Jahren nach dem Inverkehrbringen oder der Inbetriebnahme der Maschine bzw. des dazugehörigen Produkts online zur Verfügung zu stellen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Hersteller, die der Auffassung sind oder Grund zu der Annahme haben, dass eine von ihnen in Verkehr gebrachte oder in Betrieb genommene Maschine bzw. ein dazugehöriges Produkt nicht dieser Verordnung entspricht, ergreifen unverzüglich die erforderlichen Korrekturmaßnahmen, um die Konformität dieser Maschine bzw. dieses Produkts herzustellen oder sie bzw. es gegebenenfalls vom Markt zu nehmen oder zurückzurufen.</satz>
+          <satz zahl="2">Außerdem unterrichten die Hersteller, wenn von der Maschine bzw. dem dazugehörigen Produkt Risiken für die Sicherheit oder Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, für die Umwelt ausgehen, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Maschine bzw. das dazugehörige Produkt auf dem Markt bereitgestellt oder in Betrieb genommen haben, darüber und machen dabei ausführliche Angaben, insbesondere über die fehlende Konformität und die ergriffenen Korrekturmaßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Die Hersteller stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der Maschine bzw. der dazugehörigen Produkte mit dieser Verordnung erforderlich sind, in Papierform oder in digitaler Form in einer Sprache zur Verfügung, die von dieser Behörde leicht verstanden werden kann.</satz>
+          <satz zahl="2">Sie kooperieren mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung der Risiken zusammen, die von den von ihnen in Verkehr gebrachten oder in Betrieb genommenen Maschinen bzw. dazugehörigen Produkten ausgehen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Pflichten der Hersteller von unvollständigen Maschinen</titel>
+      <text>
+        <absatz zahl="(1)">Die Hersteller gewährleisten, wenn sie eine unvollständige Maschine in Verkehr bringen, dass diese gemäß den einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III konstruiert und gebaut wurde.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Vor dem Inverkehrbringen unvollständiger Maschinen erstellen die Hersteller die in Anhang IV Teil B aufgeführten technischen Unterlagen.</unterabsatz>
+          <unterabsatz zahl="[2]">Wurde in den technischen Unterlagen gemäß Anhang IV Teil B nachgewiesen, dass eine unvollständige Maschine die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III erfüllt, so stellen die Hersteller die EU-Einbauerklärung gemäß Artikel <verweis norm="Art. 22">22</verweis> aus.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Hersteller bewahren die technischen Unterlagen und die EU-Einbauerklärung nach dem Inverkehrbringen der unvollständigen Maschine mindestens zehn Jahre lang für die Marktüberwachungsbehörden auf.</satz>
+          <satz zahl="2">Gegebenenfalls wird der in den technischen Unterlagen enthaltene Quellcode oder die darin enthaltene Programmierlogik auf begründeten Antrag den zuständigen nationalen Behörden zur Verfügung gestellt, sofern der Quellcode oder die Programmierlogik erforderlich ist, damit sie die Einhaltung der in Anhang III aufgeführten einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen überprüfen können.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Hersteller gewährleisten durch geeignete Verfahren, dass bei einer unvollständigen Maschine aus Serienherstellung stets die Konformität mit dieser Verordnung sichergestellt ist.</satz>
+          <satz zahl="2">Änderungen am Herstellungsverfahren oder an der Konstruktion oder den Merkmalen der unvollständigen Maschine sowie Änderungen der harmonisierten Normen oder anderer technischer Spezifikationen oder der in Artikel <verweis norm="Art. 20">20</verweis> genannten gemeinsamen Spezifikationen, die bei der Erklärung der Konformität der unvollständigen Maschine zugrunde gelegt oder bei der Überprüfung ihrer Konformität angewandt wurden, sind angemessen zu berücksichtigen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Hersteller gewährleisten, dass die unvollständige Maschine, die sie in Verkehr bringen, mindestens die Bezeichnung der unvollständigen Maschine, das Baujahr, d. h. das Jahr, in dem der Herstellungsprozess abgeschlossen wurde, das Modell und die Serie oder den Typ sowie vorhandene Chargen- oder Seriennummer oder ein anderes vorhandenes Kennzeichen zu ihrer Identifizierung trägt, oder, falls die Größe oder Art der unvollständigen Maschine dies nicht zulässt, dass die erforderlichen Informationen auf der Verpackung oder in den der unvollständigen Maschine beigefügten Unterlagen angegeben werden.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und Website sowie ihre E-Mail-Adresse oder eine andere digitale Kontaktmöglichkeit, unter der sie zu erreichen sind, entweder auf der unvollständigen Maschine selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in den der unvollständigen Maschine beigefügten Unterlagen an.</satz>
+          <satz zahl="2">Als Anschrift ist eine einzige Anlaufstelle, an der der Hersteller kontaktiert werden kann, anzugeben.</satz>
+          <satz zahl="3">Die Kontaktangaben sind in einer Sprache zu machen, die von der Person, die die unvollständige Maschine in eine Maschine einbaut, und den Marktüberwachungsbehörden leicht verstanden werden kann.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <unterabsatz zahl="[1]">Die Hersteller gewährleisten, dass der unvollständigen Maschine die Montageanleitung nach Anhang XI beigefügt ist.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Montageanleitung kann vom Hersteller in digitaler Form zur Verfügung gestellt werden.</unterabsatz>
+          <unterabsatz zahl="[3]">Wenn die Montageanleitung in digitaler Form bereitgestellt wird, muss der Hersteller
+            <litera buchstabe="a)">auf der unvollständigen Maschine oder, falls dies nicht möglich ist, auf ihrer Verpackung oder in einem Begleitdokument angeben, wie auf die digitale Montageanleitung zugegriffen werden kann;</litera>
+            <litera buchstabe="b)">diese in einem Format bereitstellen, das es der Person, die die unvollständige Maschine einbaut, ermöglicht, die Montageanleitung auszudrucken, herunterzuladen und auf einem elektronischen Gerät zu speichern, sodass sie jederzeit, insbesondere bei einem Ausfall der unvollständigen Maschine, darauf zugreifen kann; diese Anforderung gilt auch dann, wenn die Montageanleitung in die Software der unvollständigen Maschine eingebettet ist;</litera>
+            <litera buchstabe="c)">sie für einen Zeitraum von mindestens zehn Jahren nach dem Inverkehrbringen der unvollständigen Maschine online zur Verfügung stellen.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">Auf Verlangen der Person, die die unvollständige Maschine einbaut, zum Zeitpunkt des Kaufs stellt der Hersteller die Montageanleitung jedoch innerhalb eines Monats kostenlos in Papierform zur Verfügung.</unterabsatz>
+          <unterabsatz zahl="[5]">Die Montageanleitung ist in einer vom betreffenden Mitgliedstaat festgelegten, für die Person, die die unvollständige Maschine einbaut, leicht verständlichen Sprache abzufassen und muss klar, verständlich und lesbar sein.</unterabsatz>
+        </absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Die Hersteller gewährleisten, dass der unvollständigen Maschine die in Anhang V Teil B aufgeführte EU-Einbauerklärung beiliegt, oder alternativ dazu geben die Hersteller in der Montageanleitung nach Anhang XI die Internetadresse oder den maschinenlesbaren Code an, unter der bzw. unter dem auf diese EU-Einbauerklärung zugegriffen werden kann.</unterabsatz>
+          <unterabsatz zahl="[2]">Digitale EU-Einbauerklärungen sind für einen Zeitraum von mindestens zehn Jahren nach dem Inverkehrbringen der unvollständigen Maschine online zur Verfügung zu stellen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Hersteller, die der Auffassung sind oder Grund zu der Annahme haben, dass eine von ihnen in Verkehr gebrachte unvollständige Maschine nicht dieser Verordnung entspricht, ergreifen unverzüglich die erforderlichen Korrekturmaßnahmen, um die Konformität dieser unvollständigen Maschine herzustellen oder sie gegebenenfalls vom Markt zu nehmen oder zurückzurufen.</satz>
+          <satz zahl="2">Außerdem unterrichten die Hersteller, wenn von der unvollständigen Maschine Risiken im Hinblick auf die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen ausgehen, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die unvollständige Maschine auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die fehlende Konformität und die ergriffenen Korrekturmaßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Die Hersteller stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der unvollständigen Maschine mit dieser Verordnung erforderlich sind, in Papierform oder in digitaler Form in einer Sprache zur Verfügung, die von dieser Behörde leicht verstanden werden kann.</satz>
+          <satz zahl="2">Sie kooperieren mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung der Risiken in Bezug auf die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen, die von der unvollständigen Maschine ausgehen, die sie in Verkehr gebracht haben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Bevollmächtigte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Ein Hersteller eines in den Anwendungsbereich dieser Verordnung fallenden Produkts kann schriftlich einen Bevollmächtigten benennen.</unterabsatz>
+          <unterabsatz zahl="[2]">Die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 und Artikel <verweis norm="Art. 11">11</verweis> Absatz 1 festgelegten Pflichten und die in Anhang IV festgelegte Pflicht zur Erstellung der technischen Unterlagen sind nicht Teil des Mandats des Bevollmächtigten.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ein Bevollmächtigter nimmt die Aufgaben wahr, die im Auftrag des Herstellers festgelegt sind.</satz>
+          <satz zahl="2">Der Auftrag muss dem Bevollmächtigten ermöglichen, mindestens folgende Aufgaben wahrzunehmen:
+            <litera buchstabe="a)">Bereithaltung der technischen Unterlagen und der EU-Konformitätserklärung der Maschine und der dazugehörigen Produkte oder der EU-Einbauerklärung der unvollständigen Maschine für die nationalen Marktüberwachungsbehörden mindestens zehn Jahre lang ab dem Inverkehrbringen des Produkts;</litera>
+            <litera buchstabe="b)">auf begründetes Verlangen einer zuständigen nationalen Behörde Aushändigung aller zum Nachweis der Konformität des in den Anwendungsbereich dieser Verordnung fallenden Produkts erforderlichen Informationen und Unterlagen an diese Behörde in Papierform oder in digitaler Form;</litera>
+            <litera buchstabe="c)">auf Verlangen der zuständigen nationalen Behörden Kooperation bei allen Maßnahmen zur Abwendung der Risiken, die von in den Anwendungsbereich dieser Verordnung fallenden Produkten ausgehen, die zum Aufgabenbereich des Bevollmächtigten gehören.</litera>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Pflichten der Einführer von Maschinen und dazugehörigen Produkten</titel>
+      <text>
+        <absatz zahl="(1)">Die Einführer bringen nur konforme Maschinen bzw. dazugehörige Produkte in Verkehr.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Bevor sie eine Maschine oder ein dazugehöriges Produkt in Verkehr bringen, gewährleisten die Einführer, dass die geeigneten Konformitätsbewertungsverfahren nach Artikel <verweis norm="Art. 25">25</verweis> vom Hersteller durchgeführt wurden.</satz>
+            <satz zahl="2">Sie gewährleisten, dass der Hersteller die technischen Unterlagen nach Anhang IV Teil A erstellt hat, dass die Maschine bzw. das dazugehörige Produkt mit der in Artikel <verweis norm="Art. 23">23</verweis> genannten CE-Kennzeichnung versehen ist und ihm die erforderlichen Unterlagen beigefügt sind und dass der Hersteller die Anforderungen des Artikels <verweis norm="Art. 10">10</verweis> Absätze 5, 6 und 8 erfüllt hat.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Ist ein Einführer der Auffassung oder hat er Grund zu der Annahme, dass eine Maschine bzw. ein dazugehöriges Produkt dieser Verordnung nicht entspricht, so darf er diese Maschine bzw. dieses Produkt nicht in Verkehr bringen, bevor die Konformität der Maschine bzw. des dazugehörigen Produkts hergestellt ist.</satz>
+            <satz zahl="2">Stellt die Maschine bzw. das dazugehörige Produkt ein Risiko für die Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, für die Umwelt dar, so unterrichtet der Einführer den Hersteller und die Marktüberwachungsbehörden davon.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Einführer geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift und ihre Website, ihre E-Mail-Adresse oder eine anderweitige digitale Kontaktmöglichkeit, unter der sie zu erreichen sind, entweder auf der Maschine bzw. dem dazugehörigen Produkt selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in einem der Maschine bzw. dem dazugehörigen Produkt beigefügten Dokument an.</satz>
+          <satz zahl="2">Die Kontaktangaben sind in einer Sprache zu machen, die von den Nutzern und den Marktüberwachungsbehörden leicht verstanden werden kann.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Einführer gewährleisten, dass der Maschine bzw. dem dazugehörigen Produkt die Betriebsanleitung und die Informationen nach Artikel <verweis norm="Art. 10">10</verweis> Absatz 7 beigefügt sind.</absatz>
+        <absatz zahl="(5)">Solange sich eine Maschine oder ein dazugehöriges Produkt in ihrer Verantwortung befindet, gewährleisten die Einführer, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung mit den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III nicht beeinträchtigen.</absatz>
+        <absatz zahl="(6)">Die Einführer nehmen, falls dies angesichts der von der Maschine bzw. den dazugehörigen Produkten ausgehenden Risiken für die Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, für die Umwelt als angemessen betrachtet wird, Stichprobenprüfungen von auf dem Markt bereitgestellten oder in Betrieb genommenen Maschinen bzw. dazugehörigen Produkten vor, untersuchen Beschwerden und führen erforderlichenfalls ein Verzeichnis der Beschwerden, der nichtkonformen Maschinen bzw. dazugehörigen Produkte und der Rückrufe von Maschinen bzw. dazugehörigen Produkten und halten die Händler über diese Überwachungstätigkeiten auf dem Laufenden.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Einführer, die der Auffassung sind oder Grund zu der Annahme haben, dass eine von ihnen in Verkehr gebrachte Maschine oder ein dazugehöriges Produkt nicht dieser Verordnung entspricht, ergreifen unverzüglich die erforderlichen Korrekturmaßnahmen, um die Konformität dieser Maschine bzw. dieses dazugehörigen Produkts herzustellen oder sie bzw. es gegebenenfalls vom Markt zu nehmen oder zurückzurufen.</satz>
+          <satz zahl="2">Außerdem unterrichten die Einführer, wenn von der Maschine bzw. dem dazugehörigen Produkt ein Risiko für die Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, für die Umwelt ausgeht, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Maschine bzw. das dazugehörige Produkt auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die fehlende Konformität und die ergriffenen Korrekturmaßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Die Einführer halten nach dem Inverkehrbringen der Maschine bzw. des dazugehörigen Produkts mindestens zehn Jahre lang ein Exemplar der EU-Konformitätserklärung für die Marktüberwachungsbehörden bereit und sorgen dafür, dass sie diesen die technischen Unterlagen gemäß Anhang IV Teil A auf Verlangen vorlegen können.</unterabsatz>
+          <unterabsatz zahl="[2]">Gegebenenfalls wird der in den technischen Unterlagen enthaltene Quellcode oder die darin enthaltene Programmierlogik auf begründeten Antrag den zuständigen nationalen Behörden zur Verfügung gestellt, sofern der Quellcode oder die Programmierlogik erforderlich ist, damit sie die Einhaltung der in Anhang III aufgeführten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen überprüfen können.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die Einführer stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der Maschine bzw. der dazugehörigen Produkte mit dieser Verordnung erforderlich sind, in Papierform oder in digitaler Form in einer Sprache zur Verfügung, die von dieser Behörde leicht verstanden werden kann.</satz>
+          <satz zahl="2">Die Einführer arbeiten mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken für die Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, für die Umwelt zusammen, die von einer Maschine bzw. einem dazugehörigen Produkt ausgehen, die bzw. das sie in Verkehr gebracht haben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Pflichten der Einführer unvollständiger Maschinen</titel>
+      <text>
+        <absatz zahl="(1)">Die Einführer bringen nur konforme unvollständige Maschinen in Verkehr.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Bevor die Einführer unvollständige Maschinen in Verkehr bringen, gewährleisten sie, dass der Hersteller die technischen Unterlagen gemäß Anhang IV Teil B erstellt hat, dass der unvollständigen Maschine die erforderlichen Unterlagen beiliegen und dass der Hersteller die Anforderungen des Artikels <verweis norm="Art. 11">11</verweis> Absätze 5, 6 und 8 erfüllt hat.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Ist ein Einführer der Auffassung oder hat er Grund zu der Annahme, dass eine unvollständige Maschine nicht dieser Verordnung entspricht, so darf der Einführer sie nicht in Verkehr bringen, bevor ihre Konformität hergestellt ist.</satz>
+            <satz zahl="2">Stellt die unvollständige Maschine ein Risiko im Hinblick auf die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen dar, so unterrichtet der Einführer den Hersteller und die Marktüberwachungsbehörden davon.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Einführer geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke, ihre Postanschrift, ihre Website und ihre E-Mail-Adresse oder eine anderweitige digitale Kontaktmöglichkeit, unter der sie zu erreichen sind, entweder auf der unvollständigen Maschine selbst oder, wenn dies nicht möglich ist, auf der Verpackung oder in den der unvollständigen Maschine beigefügten Unterlagen an.</satz>
+          <satz zahl="2">Die Kontaktangaben sind in einer Sprache zu machen, die von der Person, die die unvollständige Maschine einbaut, und von den Marktüberwachungsbehörden leicht verstanden werden kann.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Einführer gewährleisten, dass der unvollständigen Maschine die Montageanleitung gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 7 beiliegt.</absatz>
+        <absatz zahl="(5)">Solange sich die unvollständige Maschine in ihrer Verantwortung befindet, gewährleisten die Einführer, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung mit den einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III nicht beeinträchtigen.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Einführer, die der Auffassung sind oder Grund zu der Annahme haben, dass eine von ihnen in Verkehr gebrachte unvollständige Maschine nicht dieser Verordnung entspricht, ergreifen umgehend die erforderlichen Korrekturmaßnahmen, um die Konformität dieser unvollständigen Maschine herzustellen oder sie gegebenenfalls vom Markt zu nehmen oder zurückzurufen.</satz>
+          <satz zahl="2">Außerdem unterrichten die Einführer, wenn mit der unvollständigen Maschine Risiken im Hinblick auf die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die unvollständige Maschine auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die fehlende Konformität und die ergriffenen Korrekturmaßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(7)">Die Einführer halten ab dem Inverkehrbringen der unvollständigen Maschine mindestens zehn Jahre lang ein Exemplar der EU-Einbauerklärung für die Marktüberwachungsbehörden bereit und sorgen dafür, dass sie diesen Behörden die technischen Unterlagen gemäß Anhang IV Teil B auf Verlangen vorlegen können.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Einführer stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der unvollständigen Maschine mit dieser Verordnung erforderlich sind, in Papierform oder in digitaler Form in einer Sprache zur Verfügung, die von dieser Behörde leicht verstanden werden kann.</satz>
+          <satz zahl="2">Die Einführer arbeiten mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken im Hinblick auf die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen, die mit einer unvollständigen Maschine verbunden sind, die sie in Verkehr gebracht haben, zusammen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Pflichten der Händler für Maschinen und dazugehörige Produkte</titel>
+      <text>
+        <absatz zahl="(1)">Die Händler berücksichtigen die Vorschriften dieser Verordnung mit der gebührenden Sorgfalt, wenn sie eine Maschine oder ein dazugehöriges Produkt auf dem Markt bereitstellen.</absatz>
+        <absatz zahl="(2)">Bevor sie eine Maschine oder ein dazugehöriges Produkt auf dem Markt bereitstellen, überprüfen die Händler, ob
+          <litera buchstabe="a)">die Maschine bzw. das dazugehörige Produkt mit der CE-Kennzeichnung versehen ist;</litera>
+          <litera buchstabe="b)">der Maschine bzw. dem dazugehörigen Produkt die EU-Konformitätserklärung entsprechend Artikel <verweis norm="Art. 10">10</verweis> Absatz 8 beiliegt;</litera>
+          <litera buchstabe="c)">der Maschine bzw. dem dazugehörigen Produkt die Betriebsanleitung und die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 7 genannten Informationen beiliegen, und zwar in einer für die Nutzer leicht verständlichen Sprache, die von dem Mitgliedstaat, in dem die Maschine bzw. das dazugehörige Produkt auf dem Markt bereitgestellt werden soll, festgelegt wird;</litera>
+          <litera buchstabe="d)">der Hersteller und der Einführer die in Artikel <verweis norm="Art. 10">10</verweis> Absätze 5 und 6 bzw. Artikel <verweis norm="Art. 13">13</verweis> Absatz 3 genannten Anforderungen erfüllt haben.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass eine Maschine oder ein dazugehöriges Produkt nicht dieser Verordnung entspricht, so darf der Händler die Maschine bzw. das dazugehörige Produkt nicht auf dem Markt bereitstellen, bevor die Konformität der Maschine bzw. des Produkts hergestellt ist.</satz>
+          <satz zahl="2">Stellt die Maschine bzw. das dazugehörige Produkt ein Risiko für die Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, für die Umwelt dar, so unterrichtet der Händler den Hersteller oder den Einführer sowie die Marktüberwachungsbehörden davon.</satz>
+        </absatz>
+        <absatz zahl="(4)">Solange sich eine Maschine oder ein dazugehöriges Produkt in ihrer Verantwortung befindet, gewährleisten die Händler, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung mit den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III nicht beeinträchtigen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Händler, die der Auffassung sind oder Grund zu der Annahme haben, dass eine Maschine oder ein dazugehöriges Produkt, das sie auf dem Markt bereitgestellt haben, nicht dieser Verordnung entspricht, stellen sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Konformität dieser Maschine bzw. dieses dazugehörigen Produkts herzustellen oder sie bzw. es gegebenenfalls vom Markt zu nehmen oder zurückzurufen.</satz>
+          <satz zahl="2">Außerdem unterrichten die Händler, wenn die Maschine bzw. das dazugehörige Produkt ein Risiko für die Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, für die Umwelt darstellt, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die Maschine bzw. das dazugehörige Produkt auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die fehlende Konformität und die ergriffenen Korrekturmaßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Händler stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der Maschine bzw. des dazugehörigen Produkts mit dieser Verordnung erforderlich sind, in Papierform oder in digitaler Form in einer Sprache zur Verfügung, die von dieser Behörde leicht verstanden werden kann.</satz>
+          <satz zahl="2">Sie arbeiten mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken für die Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren und Sachen sowie, soweit anwendbar, für die Umwelt zusammen, die von einer Maschine oder einem dazugehörigen Produkt ausgehen, die bzw. das sie auf dem Markt bereitgestellt haben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Pflichten der Händler für unvollständige Maschinen</titel>
+      <text>
+        <absatz zahl="(1)">Die Händler berücksichtigen die Vorschriften dieser Verordnung mit der gebührenden Sorgfalt, wenn sie eine unvollständige Maschine auf dem Markt bereitstellen.</absatz>
+        <absatz zahl="(2)">Bevor sie eine unvollständige Maschine auf dem Markt bereitstellen, überprüfen die Händler, ob
+          <litera buchstabe="a)">der unvollständigen Maschine die EU-Einbauerklärung gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 8 beiliegt;</litera>
+          <litera buchstabe="b)">der unvollständigen Maschine die Montageanleitung gemäß Artikel <verweis norm="Art. 11">11</verweis> Absatz 7 beiliegt, und zwar in einer für die Person, die die unvollständige Maschine einbaut, leicht verständlichen Sprache, die von dem Mitgliedstaat, in dem die unvollständige Maschine auf dem Markt bereitgestellt werden soll, festgelegt wird;</litera>
+          <litera buchstabe="c)">der Hersteller und der Einführer die Anforderungen nach Artikel <verweis norm="Art. 11">11</verweis> Absätze 5 und 6 bzw. Artikel <verweis norm="Art. 14">14</verweis> Absatz 3 erfüllt haben.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass eine unvollständige Maschine nicht dieser Verordnung entspricht, so darf der Händler die unvollständige Maschine nicht auf dem Markt bereitstellen, bevor ihre Konformität hergestellt ist.</satz>
+          <satz zahl="2">Stellt die unvollständige Maschine ein Risiko im Hinblick auf die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen dar, so unterrichtet der Händler den Hersteller oder den Einführer sowie die Marktüberwachungsbehörden davon.</satz>
+        </absatz>
+        <absatz zahl="(4)">Solange sich eine unvollständige Maschine in ihrer Verantwortung befindet, gewährleisten die Händler, dass die Lagerungs- oder Transportbedingungen die Übereinstimmung mit den einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III nicht beeinträchtigen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Händler, die der Auffassung sind oder Grund zu der Annahme haben, dass eine von ihnen auf dem Markt bereitgestellte unvollständige Maschine nicht dieser Verordnung entspricht, stellen sicher, dass die erforderlichen Korrekturmaßnahmen ergriffen werden, um die Konformität dieser unvollständigen Maschine herzustellen oder sie gegebenenfalls vom Markt zu nehmen oder zurückzurufen.</satz>
+          <satz zahl="2">Außerdem unterrichten die Händler, wenn mit der unvollständigen Maschine Risiken im Hinblick auf die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten, in denen sie die unvollständige Maschine auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die fehlende Konformität und die ergriffenen Korrekturmaßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Händler stellen der zuständigen nationalen Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität der unvollständigen Maschine mit dieser Verordnung erforderlich sind, in Papierform oder in digitaler Form zur Verfügung.</satz>
+          <satz zahl="2">Sie arbeiten mit dieser Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung der Gefahren im Hinblick auf die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen zusammen, die von der von ihnen auf dem Markt bereitgestellten unvollständigen Maschine ausgehen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Umstände, unter denen die Pflichten des Herstellers auch für Einführer und Händler gelten</titel>
+      <text>Ein Einführer oder Händler gilt für die Zwecke dieser Verordnung als Hersteller und unterliegt den in den Artikeln <verweis norm="Art. 10">10</verweis> und <verweis norm="Art. 11">11</verweis> genannten Pflichten des Herstellers, wenn dieser Einführer oder Händler ein in den Anwendungsbereich dieser Verordnung fallendes Produkt unter seinem eigenen Namen oder seiner eigenen Marke in Verkehr bringt oder ein bereits in Verkehr gebrachtes Produkt so verändert, dass sich dies auf die Konformität mit den geltenden Anforderungen auswirken kann.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Sonstige Fälle, in denen die Pflichten des Herstellers gelten</titel>
+      <text>
+        <unterabsatz zahl="[1]">Eine natürliche oder juristische Person, die eine wesentliche Veränderung an einer Maschine oder einem dazugehörigen Produkt vornimmt, gilt für die Zwecke dieser Verordnung als Hersteller und unterliegt den in Artikel <verweis norm="Art. 10">10</verweis> genannten Pflichten des Herstellers für diese Maschine bzw. dieses dazugehörige Produkt oder, wenn sich die wesentliche Veränderung wie in der Risikobeurteilung gezeigt nur auf die Sicherheit einer Maschine oder eines dazugehörigen Produkts, das Teil einer Gesamtheit von Maschinen ist, auswirkt, für die betroffene Maschine bzw. das betroffene dazugehörige Produkt.</unterabsatz>
+        <unterabsatz zahl="[2]">Die Person, die die wesentliche Veränderung vornimmt, muss insbesondere, jedoch unbeschadet anderer Verpflichtungen nach Artikel <verweis norm="Art. 10">10</verweis>, sicherstellen und auf ihre alleinige Verantwortung erklären, dass die betroffene Maschine bzw. das betroffene dazugehörige Produkt den geltenden Anforderungen dieser Verordnung entspricht, und muss das einschlägige Konformitätsbewertungsverfahren nach Artikel <verweis norm="Art. 25">25</verweis> Absätze 2, 3 und 4 dieser Verordnung anwenden.</unterabsatz>
+        <unterabsatz zahl="[3]">Ein nichtprofessioneller Nutzer, der eine wesentliche Veränderung an seiner Maschine oder seinem dazugehörigen Produkt für den Eigengebrauch vornimmt, gilt für die Zwecke dieser Verordnung nicht als Hersteller und unterliegt nicht den Pflichten des Herstellers nach Artikel <verweis norm="Art. 10">10</verweis>.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Identifizierung der Wirtschaftsakteure</titel>
+      <text>
+        <absatz zahl="(1)">Die Wirtschaftsakteure benennen den Marktüberwachungsbehörden auf Verlangen Folgendes:
+          <litera buchstabe="a)">Wirtschaftsakteure, von denen sie ein in den Anwendungsbereich dieser Verordnung fallendes Produkt bezogen haben,</litera>
+          <litera buchstabe="b)">Wirtschaftsakteure, an die sie ein in den Anwendungsbereich dieser Verordnung fallendes Produkt abgegeben haben.</litera>
+        </absatz>
+        <absatz zahl="(2)">Um der Verpflichtung nach Absatz 1 nachkommen zu können, bewahren die Wirtschaftsakteure die in Absatz 1 genannten Informationen nach der Lieferung bzw. dem Bezug der in den Anwendungsbereich dieser Verordnung fallenden Produkte mindestens zehn Jahre lang auf.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>KAPITEL III</bezeichnung>
+      <titel>Konformität der in den Anwendungsbereich Dieser Verordnung Fallenden Produkte</titel>
+    </gliederung>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Vermutung der Konformität von in den Anwendungsbereich dieser Verordnung fallenden Produkten</titel>
+      <text>
+        <absatz zahl="(1)">Bei in den Anwendungsbereich dieser Verordnung fallenden Produkten, die mit harmonisierten Normen oder Teilen davon übereinstimmen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, wird eine Konformität mit den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen in Anhang III vermutet, die von den betreffenden Normen oder Teilen davon abgedeckt sind.</absatz>
+        <absatz zahl="(2)">Die Kommission fordert gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 der Verordnung (EU) Nr. 1025/2012 eine oder mehrere europäische Normungsorganisationen auf, harmonisierte Normen für die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen gemäß Anhang III zu erarbeiten.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Kommission kann Durchführungsrechtsakte zur Festlegung gemeinsamer Spezifikationen, die die technischen Anforderungen abdecken, erlassen, die ein Mittel zur Erfüllung der grundlegenden Sicherheits- und Gesundheitsschutzanforderungen gemäß Anhang III für in den Anwendungsbereich dieser Verordnung fallende Produkte bieten.</unterabsatz>
+          <unterabsatz zahl="[2]">Diese Durchführungsrechtsakte werden nur erlassen, wenn die folgenden Bedingungen erfüllt sind:
+            <litera buchstabe="a)">Die Kommission hat gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 der Verordnung (EU) Nr. 1025/2012 eine oder mehrere europäische Normungsorganisationen aufgefordert, harmonisierte Normen für die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen gemäß Anhang III zu erarbeiten, und
+              <litera buchstabe="i)">der Antrag wurde nicht angenommen, oder</litera>
+              <litera buchstabe="ii)">die Dokumente der harmonisierten Normen, die Gegenstand dieses Auftrags sind, werden nicht innerhalb der gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 der Verordnung (EU) Nr. 1025/2012 festgelegten Frist erarbeitet oder</litera>
+              <litera buchstabe="iii)">die Dokumente der harmonisierten Normen entsprechen nicht dem Auftrag; und</litera>
+            </litera>
+            <litera buchstabe="b)">im Amtsblatt der Europäischen Union ist im Einklang mit der Verordnung (EU) Nr. 1025/2012 kein Verweis auf harmonisierte Normen veröffentlicht worden, die die einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III abdecken, und es ist nicht zu erwarten, dass ein solcher Verweis innerhalb einer angemessenen Frist veröffentlicht wird.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 3 genannten Prüfverfahren erlassen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Vor der Ausarbeitung eines Entwurfs des in Absatz 3 genannten Durchführungsrechtsakts teilt die Kommission dem in Artikel <verweis norm="Art. 22">22</verweis> der Verordnung (EU) Nr. 1025/2012 genannten Ausschuss mit, dass sie die Bedingungen nach Absatz 3 als erfüllt erachtet.</absatz>
+        <absatz zahl="(5)">Bei der Ausarbeitung eines Entwurfs des in Absatz 3 genannten Durchführungsrechtsakts berücksichtigt die Kommission die Standpunkte der relevanten Gremien oder der Sachverständigengruppe und konsultiert alle relevanten Interessenträger ordnungsgemäß.</absatz>
+        <absatz zahl="(6)">Bei in den Anwendungsbereich dieser Verordnung fallenden Produkten, die mit den durch die in Absatz 3 genannten Durchführungsrechtsakte festgelegten gemeinsamen Spezifikationen oder Teilen davon übereinstimmen, wird eine Konformität mit den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen in Anhang III vermutet, die von diesen gemeinsamen Spezifikationen oder Teilen davon abgedeckt sind.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Wird eine harmonisierte Norm von einer europäischen Normungsorganisation angenommen und der Kommission vorgeschlagen, deren Referenz im Amtsblatt der Europäischen Union zu veröffentlichen, so bewertet die Kommission die harmonisierte Norm gemäß der Verordnung (EU) Nr. 1025/2012.</satz>
+          <satz zahl="2">Wenn die Referenz einer harmonisierten Norm im Amtsblatt der Europäischen Union veröffentlicht wird, hebt die Kommission die in Absatz 3 genannten Durchführungsrechtsakte oder die Teile davon auf, die dieselben grundlegenden Sicherheits- und Gesundheitsschutzanforderungen abdecken wie jene, die von dieser harmonisierten Norm erfasst werden.</satz>
+        </absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Ist ein Mitgliedstaat der Auffassung, dass eine gemeinsame Spezifikation den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III nicht vollständig entspricht, so setzt er die Kommission mittels einer ausführlichen Erläuterung davon in Kenntnis.</satz>
+          <satz zahl="2">Die Kommission beurteilt diese ausführliche Erläuterung und kann gegebenenfalls den Durchführungsrechtsakt, durch den die betreffende gemeinsame Spezifikation festgelegt wurde, ändern.</satz>
+        </absatz>
+        <absatz zahl="(9)">Bei Maschinen und dazugehörigen Produkten, die im Rahmen eines gemäß der Verordnung (EU) 2019/881 angenommenen Schemas für die Cybersicherheitszertifizierung, dessen Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, zertifiziert wurden oder für die eine Konformitätserklärung erteilt wurde, wird davon ausgegangen, dass sie den in Anhang III Abschnitte 1.1.9 und 1.2.1 aufgeführten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen in Bezug auf den Schutz vor Korrumpierung und die Sicherheit und Zuverlässigkeit von Steuerungssystemen entsprechen, soweit diese Anforderungen durch das Cybersicherheitszertifikat oder die Konformitätsbescheinigung oder -erklärung oder Teile davon abgedeckt sind.</absatz>
+        <absatz zahl="(10)">Bis in Bezug auf Hochrisiko-KI-Systeme harmonisierte Normen oder gemeinsame Spezifikationen herangezogen oder gemäß diesem Artikel angenommen werden, wird bei in den Anwendungsbereich dieser Verordnung fallenden Hochrisiko-KI-Systemen, die den einschlägigen herangezogenen harmonisierten Normen oder den angenommenen gemeinsamen Spezifikationen gemäß Artikel <verweis norm="Art. 40">40</verweis> bzw. Artikel <verweis norm="Art. 41">41</verweis> der Verordnung (EU) 2024/1689 entsprechen, eine Konformität mit den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III dieser Verordnung in Bezug auf Hochrisiko-KI-Systeme vermutet.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>EU-Konformitätserklärung für Maschinen und dazugehörige Produkte</titel>
+      <text>
+        <absatz zahl="(1)">Aus der EU-Konformitätserklärung muss hervorgehen, dass die Erfüllung der anwendbaren grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III nachgewiesen wurde.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die EU-Konformitätserklärung muss in ihrem Aufbau dem Muster in Anhang V Teil A entsprechen und die in den einschlägigen Modulen der Anhänge VI, VIII, IX und X aufgeführten Elemente enthalten.</satz>
+          <satz zahl="2">Sie ist stets auf dem neuesten Stand zu halten und in die Sprachen zu übersetzen, die von dem Mitgliedstaat vorgeschrieben werden, in dem die Maschine bzw. das dazugehörige Produkt in Verkehr gebracht, auf dem Markt bereitgestellt oder in Betrieb genommen wird.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Unterliegt eine Maschine oder ein dazugehöriges Produkt mehreren Rechtsakten der Union, in denen jeweils eine EU-Konformitätserklärung vorgeschrieben ist, ist nur eine einzige EU-Konformitätserklärung für sämtliche dieser Rechtsakte auszustellen.</satz>
+          <satz zahl="2">In dieser Erklärung sind die betreffenden Rechtsakte der Union samt ihren Fundstellen im Amtsblatt anzugeben.</satz>
+        </absatz>
+        <absatz zahl="(4)">Mit der Ausstellung der EU-Konformitätserklärung übernimmt der Hersteller die Verantwortung dafür, dass die Maschine bzw. das dazugehörige Produkt den Anforderungen dieser Verordnung genügt.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>EU-Erklärung über den Einbau einer unvollständigen Maschine</titel>
+      <text>
+        <absatz zahl="(1)">Aus der EU-Einbauerklärung muss hervorgehen, dass die Erfüllung der einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III nachgewiesen wurde.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die EU-Einbauerklärung entspricht in ihrem Aufbau dem Muster in Anhang V Teil B.</satz>
+          <satz zahl="2">Sie wird stets auf dem neuesten Stand gehalten und in die Sprachen zu übersetzt, die von demjenigen Mitgliedstaat vorgeschrieben werden, in dem die unvollständige Maschine in Verkehr gebracht oder auf dem Markt bereitgestellt wird.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Unterliegt eine unvollständige Maschine mehreren Rechtsakten der Union, in denen jeweils eine EU-Konformitätserklärung vorgeschrieben ist, muss die EU-Einbauerklärung einen Satz enthalten, in dem die Konformität mit diesen Rechtsakten erklärt wird.</satz>
+          <satz zahl="2">In dieser Erklärung sind die betreffenden Rechtsakte der Union samt ihren Fundstellen im Amtsblatt anzugeben.</satz>
+        </absatz>
+        <absatz zahl="(4)">Mit der Ausstellung der EU-Einbauerklärung übernimmt der Hersteller die Verantwortung dafür, dass die unvollständige Maschine den Anforderungen dieser Verordnung genügt.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Allgemeine Grundsätze der CE-Kennzeichnung</titel>
+      <text>Für die CE-Kennzeichnung gelten die allgemeinen Grundsätze gemäß Artikel <verweis norm="Art. 30">30</verweis> der Verordnung (EG) Nr. 765/2008.</text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Vorschriften für die Anbringung der CE-Kennzeichnung an Maschinen und dazugehörigen Produkten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die CE-Kennzeichnung ist gut sichtbar, leserlich und dauerhaft auf der Maschine bzw. dem dazugehörigen Produkt anzubringen.</satz>
+          <satz zahl="2">Falls die Art der Maschine bzw. des dazugehörigen Produkts dies nicht zulässt oder nicht rechtfertigt, wird die CE-Kennzeichnung auf der Verpackung und den der Maschine bzw. dem dazugehörigen Produkt beigefügten Unterlagen angebracht.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die CE-Kennzeichnung wird angebracht, bevor die Maschine bzw. das dazugehörige Produkt in Verkehr gebracht oder in Betrieb genommen wird.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Wird die Konformität einer Maschine oder eines dazugehörigen Produkts im Einklang mit der Konformitätsbewertungsverfahren gemäß Artikel <verweis norm="Art. 25">25</verweis> Absatz 2 Buchstaben a, b und c und Artikel <verweis norm="Art. 25">25</verweis> Absatz 3 Buchstaben b, c und d bewertet, steht hinter der CE-Kennzeichnung die Kennnummer der notifizierten Stelle, die an diesem Verfahren beteiligt war.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kennnummer dieser notifizierten Stelle ist entweder von der Stelle selbst oder nach ihren Anweisungen durch den Hersteller oder den Bevollmächtigten des Herstellers anzubringen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Hinter der CE-Kennzeichnung und gegebenenfalls der Kennnummer der notifizierten Stelle kann ein Piktogramm oder ein beliebiges sonstiges Zeichen stehen, die auf ein besonderes Risiko oder eine besondere Verwendung hinweist.</absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten bauen auf bestehenden Mechanismen auf, um eine ordnungsgemäße Durchführung des Systems der CE-Kennzeichnung sicherzustellen, und leiten im Fall einer missbräuchlichen Verwendung dieser Kennzeichnung angemessene Schritte ein.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>KAPITEL IV</bezeichnung>
+      <titel>Konformitätsbewertung</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Konformitätsbewertungsverfahren für Maschinen und dazugehörige Produkte</titel>
+      <text>
+        <absatz zahl="(1)">Der Hersteller oder die in Artikel <verweis norm="Art. 18">18</verweis> genannte natürliche oder juristische Person wendet eines der in den Absätzen 2, 3 und 4 beschriebenen Konformitätsbewertungsverfahren an.</absatz>
+        <absatz zahl="(2)">Ist die Kategorie von Maschinen oder dazugehörigen Produkten in Anhang I Teil A aufgeführt, so wendet der Hersteller oder die in Artikel <verweis norm="Art. 18">18</verweis> genannte natürliche oder juristische Person eines der folgenden Verfahren an:
+          <litera buchstabe="a)">EU-Baumusterprüfung (Modul B) gemäß Anhang VII, gefolgt von der Konformität mit dem Baumuster auf der Grundlage einer internen Fertigungskontrolle (Modul C) gemäß Anhang VIII;</litera>
+          <litera buchstabe="b)">Konformität auf der Grundlage einer umfassenden Qualitätssicherung (Modul H) gemäß Anhang IX;</litera>
+          <litera buchstabe="c)">Konformität auf der Grundlage einer Einzelprüfung (Modul G) gemäß Anhang X.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Ist die Maschine oder das dazugehörige Produkt in Anhang I Teil B aufgeführt, so wendet der Hersteller oder die in Artikel <verweis norm="Art. 18">18</verweis> genannte natürliche oder juristische Person eines der folgenden Verfahren an:
+            <litera buchstabe="a)">interne Fertigungskontrolle (Modul A) gemäß Anhang VI;</litera>
+            <litera buchstabe="b)">EU-Baumusterprüfung (Modul B) gemäß Anhang VII, gefolgt von der Konformität mit dem Baumuster auf der Grundlage einer internen Fertigungskontrolle (Modul C) gemäß Anhang VIII;</litera>
+            <litera buchstabe="c)">Konformität auf der Grundlage einer umfassenden Qualitätssicherung (Modul H) gemäß Anhang IX;</litera>
+            <litera buchstabe="d)">Konformität auf der Grundlage einer Einzelprüfung (Modul G) gemäß Anhang X.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Wendet ein Hersteller das Verfahren der internen Fertigungskontrolle nach Buchstabe a an, so muss er die Maschine oder das dazugehörige Produkt in Übereinstimmung mit den für diese Kategorie von Maschinen oder dazugehörigen Produkten geltenden harmonisierten Normen oder gemeinsamen Spezifikationen, die alle einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen abdecken, konstruieren und bauen.</unterabsatz>
+          <unterabsatz zahl="[3]">Ist die Kategorie von Maschinen oder das dazugehörige Produkt in Anhang I Teil B aufgeführt und die Maschine oder das dazugehörige Produkt wurde nicht in Übereinstimmung mit den harmonisierten Normen oder gemeinsamen Spezifikationen, die alle einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen für diese Kategorie von Maschinen oder dazugehörigen Produkten abdecken, konstruiert und gebaut, so wendet der Hersteller — einschließlich einer natürlichen oder juristischen Person nach Artikel <verweis norm="Art. 18">18</verweis> — eines der in Buchstaben b, c oder d genannten Verfahren an.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Ist die Kategorie von Maschinen oder dazugehörigen Produkten nicht in Anhang I aufgeführt, so wendet der Hersteller — einschließlich einer in Artikel <verweis norm="Art. 18">18</verweis> genannten natürliche oder juristische Person — das in Anhang VI beschriebene Verfahren der internen Fertigungskontrolle (Modul A) an.</absatz>
+        <absatz zahl="(5)">Die notifizierten Stellen berücksichtigen bei der Festsetzung der Gebühren für die Konformitätsbewertung die spezifischen Interessen und Bedürfnisse kleiner und mittlerer Unternehmen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>KAPITEL IVa</bezeichnung>
+      <titel>Notfallverfahren</titel>
+    </gliederung>
+    <norm id="25a">
+      <bezeichnung>Artikel 25a</bezeichnung>
+      <titel>Anwendung der Notfallverfahren</titel>
+      <text>
+        <absatz zahl="(1)">Die Artikel <verweis norm="Art. 25b">25b</verweis> bis <verweis norm="Art. 25e">25e</verweis> der vorliegenden Verordnung gelten nur, wenn die Kommission einen Durchführungsrechtsakt gemäß Artikel <verweis norm="Art. 28">28</verweis> der Verordnung (EU) 2024/2747 in Bezug auf unter die vorliegende Verordnung fallende Maschinen und dazugehörige Produkte erlassen hat.</absatz>
+        <absatz zahl="(2)">Die Artikel <verweis norm="Art. 25b">25b</verweis> bis <verweis norm="Art. 25e">25e</verweis> der vorliegenden Verordnung gelten ausschließlich für Maschinen und dazugehörige Produkte, die gemäß Artikel <verweis norm="Art. 18">18</verweis> Absatz 4 der Verordnung (EU) 2024/2747 als krisenrelevante Waren eingestuft wurden.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Die Artikel <verweis norm="Art. 25b">25b</verweis> bis <verweis norm="Art. 25e">25e</verweis> der vorliegenden Verordnung gelten ausschließlich während des Notfallmodus für den Binnenmarkt, der gemäß Artikel <verweis norm="Art. 18">18</verweis> der Verordnung (EU) 2024/2747 aktiviert wurde.</unterabsatz>
+          <unterabsatz zahl="[2]">Artikel <verweis norm="Art. 25c">25c</verweis> Absatz 7 der vorliegenden Verordnung gilt jedoch während des Notfallmodus für den Binnenmarkt sowie nach seinem Auslaufen oder seiner Deaktivierung.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission kann Durchführungsrechtsakte in Bezug auf die zu ergreifenden Korrekturmaßnahmen oder restriktiven Maßnahmen, die zu befolgenden Verfahren und die spezifischen Anforderungen an die Kennzeichnung und Rückverfolgbarkeit in Bezug auf Maschinen und dazugehörige Produkte erlassen, die gemäß den Artikeln <verweis norm="Art. 25c">25c</verweis> und <verweis norm="Art. 25d">25d</verweis> in Verkehr gebracht oder in Betrieb genommen werden.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 3 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="25b">
+      <bezeichnung>Artikel 25b</bezeichnung>
+      <titel>Priorisierung der Konformitätsbewertung von als krisenrelevante Waren eingestuften Maschinen und dazugehörigen Produkten</titel>
+      <text>
+        <absatz zahl="(1)">Dieser Artikel gilt für alle Arten von Maschinen und dazugehörigen Produkten, die in dem in Artikel <verweis norm="Art. 25a">25a</verweis> Absatz 1 genannten Durchführungsrechtsakt aufgeführt sind und die den Konformitätsbewertungsverfahren gemäß Artikel <verweis norm="Art. 25">25</verweis> unterliegen, die die verbindliche Einschaltung einer notifizierten Stelle erfordern.</absatz>
+        <absatz zahl="(2)">Die notifizierten Stellen bemühen sich nach besten Kräften darum, alle Anträge auf Konformitätsbewertung der in Absatz 1 des vorliegenden Artikels genannten Maschinen und dazugehörigen Produkte vorrangig zu bearbeiten, unabhängig davon, ob diese Anträge vor oder nach der Aktivierung der Notfallverfahren gemäß Artikel <verweis norm="Art. 25a">25a</verweis> gestellt wurden.</absatz>
+        <absatz zahl="(3)">Die Priorisierung von Anträgen auf Konformitätsbewertung von Maschinen und dazugehörigen Produkten gemäß Absatz 2 dürfen für die antragstellenden Hersteller zu keinen zusätzlichen unverhältnismäßigen Kosten führen.</absatz>
+        <absatz zahl="(4)">Die notifizierten Stellen unternehmen zumutbare Anstrengungen, um ihre Prüfkapazitäten für die in Absatz 1 genannten Maschinen und dazugehörigen Produkte, für die sie notifiziert wurden, zu erhöhen.</absatz>
+      </text>
+    </norm>
+    <norm id="25c">
+      <bezeichnung>Artikel 25c</bezeichnung>
+      <titel>Abweichung von den Konformitätsbewertungsverfahren, bei denen die Einschaltung einer notifizierten Stelle vorgeschrieben ist</titel>
+      <text>
+        <absatz zahl="(1)">Abweichend von Artikel <verweis norm="Art. 25">25</verweis> kann ein Mitgliedstaat auf hinreichend begründeten Antrag eines Wirtschaftsakteurs das Inverkehrbringen oder die Inbetriebnahme von bestimmten Maschinen oder dazugehörigen Produkten, die in dem in Artikel <verweis norm="Art. 25a">25a</verweis> Absatz 1 genannten Durchführungsrechtsakt aufgeführt sind und für die die in Artikel <verweis norm="Art. 25">25</verweis> genannten Konformitätsbewertungsverfahren, bei denen die Einschaltung einer notifizierten Stelle vorgeschrieben ist, nicht durchgeführt wurden, wenn die Erfüllung aller in Anhang III festgelegten geltenden wesentlichen Sicherheits- und Gesundheitsschutzanforderungen im Einklang mit den in der betreffenden Genehmigung genannten Verfahren nachgewiesen wurde, im Hoheitsgebiet des betreffenden Mitgliedstaats genehmigen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Der Mitgliedstaat unterrichtet die Kommission und die anderen Mitgliedstaaten sofort über jede gemäß Absatz 1 des vorliegenden Artikels erteilte Genehmigung.</satz>
+            <satz zahl="2">Sofern durch die in der Genehmigung festgelegten Anforderungen sichergestellt wird, dass die in Anhang III festgelegten geltenden grundlegenden Sicherheits- und Gesundheitsschutzanforderungen eingehalten werden, erlässt die Kommission unverzüglich einen Durchführungsrechtsakt, mit dem die Gültigkeit der von einem Mitgliedstaat gemäß Absatz 1 des vorliegenden Artikels erteilten Genehmigung für einen begrenzten Zeitraum auf das Gebiet der gesamten Union ausgedehnt wird und legt die Bedingungen fest, unter denen die betreffende Maschine oder das dazugehörige Produkt in Verkehr gebracht oder in Betrieb genommen werden darf.</satz>
+            <satz zahl="3">Bei der Ausarbeitung des Entwurfs des Durchführungsrechtsakts kann die Kommission die nationalen Marktüberwachungsbehörden auffordern, zu der technischen Bewertung, die der in Absatz 1 des vorliegenden Artikels genannten Genehmigung zugrunde lag, sachdienliche Informationen bereitzustellen oder Stellung zu nehmen.</satz>
+            <satz zahl="4">Der Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 3 genannten Prüfverfahren erlassen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Auf Maschinen oder dazugehörigen Produkten, auf die die in Unterabsatz 1 genannte Ausweitung der Genehmigung Anwendung findet, muss der Hinweis angebracht werden, dass sie als „krisenrelevante Ware“ in Verkehr gebracht oder in Betrieb genommen werden.</satz>
+            <satz zahl="2">In dem in Unterabsatz 1 genannten Durchführungsrechtsakt werden der Inhalt und die Aufmachung dieses Hinweises festgelegt.</satz>
+            <satz zahl="3">Dieser Hinweis sowie sämtliche Kennzeichnungen müssen klar, verständlich und leserlich sowie, falls erforderlich, in einer für die Verbraucher und sonstigen Endnutzer leicht verständlichen, vom betreffenden Mitgliedstaat zu bestimmenden Sprache abgefasst sein.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">In hinreichend begründeten Fällen äußerster Dringlichkeit im Zusammenhang mit der Notwendigkeit, die Gesundheit und Sicherheit von Menschen zu schützen, erlässt die Kommission gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 4 genannten Verfahren unmittelbar geltende Durchführungsrechtsakte.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Solange kein in Absatz 2 oder 3 genannter Durchführungsrechtsakt erlassen wurde, ist die von einer zuständigen nationalen Behörde in einem Mitgliedstaat erteilte Genehmigung nur im Hoheitsgebiet dieses Mitgliedstaats sowie im Hoheitsgebiet jedes anderen Mitgliedstaats gültig, dessen zuständige nationale Behörde die Gültigkeit der betreffenden Genehmigung vor dem Erlass eines solchen Durchführungsrechtsakts anerkannt hat.</satz>
+          <satz zahl="2">Die Mitgliedstaaten unterrichten die Kommission und die anderen Mitgliedstaaten über jeden Beschluss, die Gültigkeit einer solchen Genehmigung anzuerkennen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Hersteller von Maschinen oder dazugehörigen Produkten, die dem in Absatz 1 genannten Genehmigungsverfahren unterliegen, erklären auf eigene Verantwortung, dass die Maschinen oder die dazugehörigen Produkte alle einschlägigen in Anhang III festgelegten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen erfüllen, und ist für die Durchführung aller von der zuständigen nationalen Behörde vorgegebenen Konformitätsbewertungsverfahren verantwortlich.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Jede gemäß Absatz 1 erteilte Genehmigung enthält die Bedingungen und Anforderungen, unter denen die Maschinen oder die dazugehörigen Produkte in Verkehr gebracht oder in Betrieb genommen werden dürfen.</satz>
+          <satz zahl="2">Diese Genehmigungen enthalten mindestens Folgendes:
+            <litera buchstabe="a)">eine Beschreibung der Verfahren, mit denen die Einhaltung der einschlägigen grundlegenden Sicherheits- und Gesundheitsschutzanforderungen gemäß Anhang III der vorliegenden Verordnung erfolgreich nachgewiesen wurde;</litera>
+            <litera buchstabe="b)">etwaige besondere Anforderungen in Bezug auf die Rückverfolgbarkeit der betreffenden Maschinen und der betreffenden dazugehörigen Produkte;</litera>
+            <litera buchstabe="c)">ein Enddatum für die Gültigkeit der Genehmigung, das nicht über den letzten Tag des Zeitraums hinausgehen darf, für den der Notfallmodus für den Binnenmarkt gemäß Artikel <verweis norm="Art. 18">18</verweis> der Verordnung (EU) 2024/2747 aktiviert wurde;</litera>
+            <litera buchstabe="d)">etwaige besondere Anforderungen in Bezug auf die Notwendigkeit, die fortlaufende Konformitätsbewertung für die betreffenden Maschinen und die betreffenden dazugehörigen Produkte sicherzustellen;</litera>
+            <litera buchstabe="e)">Maßnahmen, die bei Auslaufen oder Deaktivierung des Notfallmodus für den Binnenmarkt in Bezug auf die einschlägigen Maschinen oder die dazugehörigen Produkte, die in Verkehr gebracht oder in Betrieb genommen wurden, zu ergreifen sind.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(7)">Abweichend von den Artikeln <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 23">23</verweis> und <verweis norm="Art. 24">24</verweis> dürfen Maschinen oder dazugehörige Produkte, für die eine Genehmigung gemäß Absatz 1 des vorliegenden Artikels erteilt wurde, nicht mit der CE-Kennzeichnung versehen werden, und Artikel <verweis norm="Art. 4">4</verweis> findet keine Anwendung.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Marktüberwachungsbehörden eines Mitgliedstaats, in dem eine Genehmigung gemäß den Absätzen 1, 2 und 4 des vorliegenden Artikels gültig ist, sind in Bezug auf solche Maschinen und dazugehörige Produkte befugt, auf nationaler Ebene alle in der Verordnung (EU) 2019/1020 und in der vorliegenden Verordnung vorgesehenen Abhilfemaßnahmen und beschränkenden Maßnahmen zu ergreifen.</satz>
+          <satz zahl="2">Sie unterrichten die Kommission und die Marktüberwachungsbehörden aller anderen Mitgliedstaaten sofort über diese Maßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(9)">Der Rückgriff auf das in den Absätzen 1 bis 4 des vorliegenden Artikels festgelegte Genehmigungsverfahren lässt die Anwendung der in Artikel <verweis norm="Art. 25">25</verweis> festgelegten einschlägigen Konformitätsbewertungsverfahren im Hoheitsgebiet des betreffenden Mitgliedstaats unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="25d">
+      <bezeichnung>Artikel 25d</bezeichnung>
+      <titel>Konformitätsvermutung auf der Grundlage von Normen und gemeinsamen Spezifikationen</titel>
+      <text>
+        <absatz zahl="(1)">In Bezug auf Maschinen oder dazugehörige Produkte, die als krisenrelevante Waren eingestuft wurden, wird der Kommission in folgenden Fällen die Befugnis übertragen, Durchführungsrechtsakte zu erlassen, in denen für solche Maschinen oder dazugehörige Produkte geeignete Normen aufgeführt oder gemeinsame Spezifikationen festgelegt werden, die die in Anhang III dieser Verordnung festgelegten wesentlichen Sicherheits- und Gesundheitsschutzanforderungen abdecken:
+          <litera buchstabe="a)">Im Amtsblatt der Europäischen Union wurde kein Verweis auf geltende harmonisierte Normen im Einklang mit der Verordnung (EU) Nr. 1025/2012 veröffentlicht, die die einschlägigen, in Anhang III der vorliegenden Verordnung festgelegten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen abdecken, und es ist nicht zu erwarten, dass ein solcher Verweis innerhalb eines angemessenen Zeitraums veröffentlicht wird, oder</litera>
+          <litera buchstabe="b)">die Möglichkeiten der Hersteller zur Nutzung der harmonisierten Normen, die die einschlägigen in Anhang III der vorliegenden Verordnung festgelegten geltenden grundlegenden Sicherheits- und Gesundheitsschutzanforderungen abdecken und deren Fundstellen bereits im Einklang mit der Verordnung (EU) Nr. 1025/2012 im Amtsblatt der Europäischen Union veröffentlicht wurden, werden durch schwerwiegende Störungen des Funktionierens des Binnenmarkts, die zur Aktivierung des Notfallmodus für den Binnenmarkt gemäß Artikel <verweis norm="Art. 18">18</verweis> der Verordnung (EU) 2024/2747 geführt haben, erheblich eingeschränkt.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In den in Absatz 1 genannten Durchführungsrechtsakten wird die am besten geeignete alternative technische Lösung für die Zwecke der Begründung einer Konformitätsvermutung gemäß Absatz 5 festgelegt.</satz>
+          <satz zahl="2">Zu diesem Zweck können in diesen Durchführungsrechtsakten Verweise auf europäische Normen oder Verweise auf einschlägige geltende nationale oder internationale Normen veröffentlicht werden oder, falls es keine europäische Norm oder keine einschlägige geltende nationale oder internationale Norm gibt, mit diesen Durchführungsrechtsakten gemeinsame Spezifikationen festgelegt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die in Absatz 1 des vorliegenden Artikels genannten Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 3 genannten Prüfverfahren erlassen und gelten bis zum letzten Tag des Zeitraums, in dem der Notfallmodus für den Binnenmarkt aktiviert ist, es sei denn, die betreffenden Durchführungsrechtsakte werden gemäß Absatz 7 des vorliegenden Artikels geändert oder aufgehoben.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Vor der Ausarbeitung des Entwurfs eines in Absatz 1 des vorliegenden Artikels genannten Durchführungsrechtsakts teilt die Kommission dem in Artikel <verweis norm="Art. 22">22</verweis> der Verordnung (EU) Nr. 1025/2012 genannten Ausschuss mit, dass die in Absatz 1 des vorliegenden Artikels vorgesehenen Bedingungen ihres Erachtens erfüllt sind.</satz>
+          <satz zahl="2">Bei der Ausarbeitung dieses Entwurfs eines Durchführungsrechtsakts berücksichtigt die Kommission die Standpunkte der einschlägigen Gremien oder Sachverständigengruppen, die im Rahmen der vorliegenden Verordnung eingerichtet wurden, und konsultiert alle einschlägigen Interessenträger ordnungsgemäß.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Unbeschadet des Artikels <verweis norm="Art. 20">20</verweis> wird bei Maschinen und dazugehörigen Produkten, die mit den in Absatz 1 des vorliegenden Artikels genannten Normen oder gemeinsamen Spezifikationen oder Teilen davon übereinstimmen, eine Konformität mit den in Anhang III festgelegten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen vermutet, die von den betreffenden Normen, gemeinsamen Spezifikationen oder Teilen davon abgedeckt sind.</satz>
+          <satz zahl="2">Ab dem Tag, der auf das Auslaufen oder die Deaktivierung des Notfallmodus für den Binnenmarkt folgt, können sich Hersteller nicht mehr auf die Konformitätsvermutung berufen, die durch die Normen oder gemeinsamen Spezifikationen gemäß den in Absatz 1 dieses Artikels genannten Durchführungsrechtsakten begründet wird.</satz>
+        </absatz>
+        <absatz zahl="(6)">Sofern kein hinreichender Grund zu der Annahme besteht, dass die Maschinen und die dazugehörigen Produkte, die unter die in Absatz 1 des vorliegenden Artikels genannten Normen oder gemeinsamen Spezifikationen fallen, eine Gefahr für die Gesundheit oder Sicherheit von Personen darstellen, gelten abweichend von Artikel <verweis norm="Art. 25a">25a</verweis> Absatz 3 Unterabsatz 1 in Verkehr gebrachte oder in Betrieb genommene Maschinen und die dazugehörigen Produkte, die mit den betreffenden Normen oder gemeinsamen Spezifikationen übereinstimmen, auch nach dem Außerkrafttreten oder der Aufhebung eines gemäß Absatz 3 dieses Artikels erlassenen Durchführungsrechtsakts und dem Auslaufen oder der Deaktivierung des Notfallmodus für den Binnenmarkt als mit den einschlägigen in Anhang III festgelegten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen konform.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Ist ein Mitgliedstaat der Auffassung, dass eine in Absatz 1 genannte Norm oder gemeinsame Spezifikation den in Anhang III festgelegten grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nicht in vollem Umfang entspricht, so setzt er die Kommission davon unter Beifügung einer ausführlichen Begründung in Kenntnis.</satz>
+          <satz zahl="2">Die Kommission prüft die ausführliche Begründung und ändert, sofern angezeigt, den Durchführungsrechtsakt, in dem die betreffende Norm aufgeführt bzw. die betreffende gemeinsame Spezifikation festgelegt wird, oder hebt ihn auf.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="25e">
+      <bezeichnung>Artikel 25e</bezeichnung>
+      <titel>Priorisierung von Marktüberwachungstätigkeiten und gegenseitige Unterstützung der Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten räumen den Marktüberwachungstätigkeiten für Maschinen und dazugehörige Produkte, die in dem in Artikel <verweis norm="Art. 25a">25a</verweis> Absatz 1 der vorliegenden Verordnung genannten Durchführungsrechtsakt aufgeführt sind, Vorrang ein.</satz>
+          <satz zahl="2">Die Kommission unterstützt die Koordinierung dieser Priorisierungsbemühungen über das gemäß Artikel <verweis norm="Art. 29">29</verweis> der Verordnung (EU) 2019/1020 eingerichtete Unionsnetzwerk für Produktkonformität.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Marktüberwachungsbehörden der Mitgliedstaaten sorgen dafür, dass alle erdenklichen Anstrengungen unternommen werden, um andere Marktüberwachungsbehörden während eines Notfallmodus für den Binnenmarkt zu unterstützen, unter anderem durch die Mobilisierung und Entsendung von Expertenteams zur vorübergehenden Verstärkung des Personals der um Unterstützung ersuchenden Marktüberwachungsbehörden oder durch logistische Unterstützung, z. B. durch Ausbau der Prüfkapazitäten für Maschinen und die dazugehörigen Produkte, die in dem in Artikel <verweis norm="Art. 25a">25a</verweis> Absatz 1 genannten Durchführungsrechtsakt aufgeführt sind.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>KAPITEL V</bezeichnung>
+      <titel>Notifizierung von Konformitätsbewertungsstellen</titel>
+    </gliederung>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Notifizierung</titel>
+      <text>Die Mitgliedstaaten notifizieren der Kommission und den übrigen Mitgliedstaaten die Stellen, die befugt sind, als unabhängige Dritte Konformitätsbewertungsaufgaben gemäß dieser Verordnung wahrzunehmen.</text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Notifizierende Behörden</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten benennen eine notifizierende Behörde, die für die Einrichtung und Durchführung der erforderlichen Verfahren für die Bewertung und Notifizierung von Konformitätsbewertungsstellen und für die Überwachung der notifizierten Stellen, einschließlich der Einhaltung des Artikels <verweis norm="Art. 32">32</verweis>, zuständig ist.</absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können entscheiden, dass die Bewertung und Überwachung nach Absatz 1 von einer nationalen Akkreditierungsstelle im Sinne von und im Einklang mit der Verordnung (EG) Nr. 765/2008 erfolgt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Falls die notifizierende Behörde die in Absatz 1 genannte Bewertung, Notifizierung oder Überwachung an eine nicht hoheitliche Stelle delegiert oder ihr auf andere Weise überträgt, so muss diese Stelle eine juristische Person sein und den Anforderungen des Artikels <verweis norm="Art. 28">28</verweis> entsprechend genügen.</satz>
+          <satz zahl="2">Außerdem muss diese Stelle Vorkehrungen zur Deckung von aus ihrer Tätigkeit entstehenden Haftungsansprüchen getroffen haben.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die notifizierende Behörde trägt die volle Verantwortung für die Tätigkeiten, die von der in Absatz 3 genannten Stelle durchgeführt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>Artikel 28</bezeichnung>
+      <titel>Anforderungen an notifizierende Behörden</titel>
+      <text>
+        <absatz zahl="(1)">Die notifizierenden Behörden werden so eingerichtet, dass es zu keinerlei Interessenkonflikt mit den Konformitätsbewertungsstellen kommt.</absatz>
+        <absatz zahl="(2)">Die notifizierenden Behörden gewährleisten durch ihre Organisation und Arbeitsweise, dass bei der Ausübung ihrer Tätigkeit Objektivität und Unparteilichkeit gewahrt sind.</absatz>
+        <absatz zahl="(3)">Die notifizierenden Behörden werden so strukturiert, dass jede Entscheidung über die Notifizierung einer Konformitätsbewertungsstelle von kompetenten Personen getroffen wird, die nicht mit den Personen identisch sind, welche die Bewertung durchgeführt haben.</absatz>
+        <absatz zahl="(4)">Die notifizierenden Behörden dürfen weder Tätigkeiten, die Konformitätsbewertungsstellen durchführen, noch Beratungsleistungen auf einer gewerblichen oder wettbewerblichen Basis anbieten oder erbringen.</absatz>
+        <absatz zahl="(5)">Die notifizierenden Behörden stellen die Vertraulichkeit der von ihnen erlangten Informationen sicher.</absatz>
+        <absatz zahl="(6)">Einer notifizierenden Behörde stehen kompetente Mitarbeiter in ausreichender Zahl zur Verfügung, sodass sie ihre Aufgaben ordnungsgemäß wahrnehmen kann.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>Artikel 29</bezeichnung>
+      <titel>Informationspflichten der notifizierenden Behörden</titel>
+      <text>
+        <unterabsatz zahl="[1]">Jeder Mitgliedstaat unterrichtet die Kommission über seine Verfahren zur Bewertung und Notifizierung von Konformitätsbewertungsstellen und zur Überwachung notifizierter Stellen sowie über diesbezügliche Änderungen.</unterabsatz>
+        <unterabsatz zahl="[2]">Die Kommission macht diese Information der Öffentlichkeit zugänglich.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>Artikel 30</bezeichnung>
+      <titel>Anforderungen an notifizierte Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Die Konformitätsbewertungsstellen erfüllen für die Zwecke der Notifizierung die Anforderungen der Absätze 2 bis 11.</absatz>
+        <absatz zahl="(2)">Die Konformitätsbewertungsstellen werden nach dem nationalen Recht eines Mitgliedstaats gegründet und müssen mit Rechtspersönlichkeit ausgestattet sein.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Bei einer Konformitätsbewertungsstelle muss es sich um einen unabhängigen Dritten handeln, der mit der Einrichtung oder der Maschine oder dem dazugehörigen Produkt, die bzw. das er bewertet, in keinerlei Verbindung steht.</unterabsatz>
+          <unterabsatz zahl="[2]">Eine Stelle, die einem Wirtschaftsverband oder einem Fachverband angehört und die Maschinen oder dazugehörige Produkte von Unternehmen bewertet, die an deren Konstruktion, Herstellung, Bereitstellung, Montage, Verwendung oder Wartung beteiligt sind und die von diesem Verband vertreten werden, kann als solche Konformitätsbewertungsstelle gelten, unter der Bedingung, dass ihre Unabhängigkeit sowie das Nichtbestehen jedweder Interessenkonflikte nachgewiesen sind.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Konformitätsbewertungsstellen, ihre oberste Leitungsebene und die für die Wahrnehmung der Konformitätsbewertungsaufgaben zuständigen Mitarbeiter dürfen nicht Konstrukteur, Hersteller, Lieferant, Einführer, Händler, Installateur, Käufer, Eigentümer, Nutzer oder Instandhalter einer zu bewertenden Maschine oder zu bewertender dazugehöriger Produkte sein, eine dieser Funktionen im Zusammenhang mit einer unvollständigen Maschine, die in das bewertete Produkt eingebaut wurde, ausüben oder Vertreter einer dieser Parteien sein.</satz>
+            <satz zahl="2">Dies schließt nicht die Verwendung von bewerteten Maschinen oder dazugehörigen Produkten, die für die Tätigkeit der Konformitätsbewertungsstelle nötig sind, oder die Verwendung von Maschinen oder dazugehörigen Produkten zum persönlichen Gebrauch aus.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Konformitätsbewertungsstellen, ihre oberste Leitungsebene und die für die Wahrnehmung der Konformitätsbewertungsaufgaben zuständigen Mitarbeiter dürfen weder direkt an Konstruktion, Einfuhr, Vertrieb, Herstellung, Vermarktung, Installation, Verwendung oder Wartung der Maschinen oder dazugehörigen Produkte beteiligt sein noch die an diesen Tätigkeiten beteiligten Parteien vertreten.</satz>
+            <satz zahl="2">Sie dürfen keine Tätigkeiten ausüben, die ihre Unabhängigkeit bei der Beurteilung oder ihre Integrität im Zusammenhang mit den Konformitätsbewertungstätigkeiten, für die sie notifiziert sind, beeinträchtigen können.</satz>
+            <satz zahl="3">Dies gilt besonders für Beratungsdienstleistungen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Konformitätsbewertungsstellen gewährleisten, dass die Tätigkeiten ihrer Zweigstellen oder Unterauftragnehmer die Vertraulichkeit, Objektivität und Unparteilichkeit ihrer Konformitätsbewertungstätigkeiten nicht beeinträchtigen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Konformitätsbewertungsstellen und ihre Mitarbeiter führen die Konformitätsbewertungstätigkeiten mit der größtmöglichen Professionalität und der erforderlichen fachlichen Kompetenz in dem betreffenden Bereich durch; sie dürfen keinerlei Einflussnahme, insbesondere finanzieller Art, ausgesetzt sein, die sich auf ihre Beurteilung oder die Ergebnisse ihrer Konformitätsbewertungstätigkeit auswirken könnte und speziell von Personen oder Personengruppen ausgeht, die ein Interesse am Ergebnis dieser Tätigkeiten haben.</absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Die Konformitätsbewertungsstellen sind in der Lage, alle ihnen in den Anhängen VII, IX und X übertragenen Konformitätsbewertungsaufgaben, für die sie notifiziert wurden, auszuführen, gleichgültig, ob diese Aufgaben von der Stelle selbst oder in ihrem Auftrag und unter ihrer Verantwortung ausgeführt werden.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Konformitätsbewertungsstellen verfügen jederzeit, für jedes Konformitätsbewertungsverfahren und für jede Art von Maschine oder dazugehörigen Produkten, für die sie notifiziert wurden, über die erforderlichen
+            <litera buchstabe="a)">Mitarbeiter mit Fachkenntnis und ausreichender einschlägiger Erfahrung, um die Konformitätsbewertungsaufgaben auszuführen;</litera>
+            <litera buchstabe="b)">Beschreibungen von Verfahren, nach denen die Konformitätsbewertung durchgeführt wird, um die Transparenz und die Wiederholbarkeit dieser Verfahren sicherzustellen;</litera>
+            <litera buchstabe="c)">angemessenen Instrumente und geeigneten Verfahren, um zwischen den Aufgaben, die sie als notifizierte Stellen wahrnehmen, und anderen Tätigkeiten zu unterscheiden;</litera>
+            <litera buchstabe="d)">Verfahren zur Durchführung von Konformitätsbewertungstätigkeiten unter gebührender Berücksichtigung der Größe eines Unternehmens, der Branche, in der es tätig ist, seiner Struktur, des Grades an Komplexität der jeweiligen Technologie der Maschine oder des dazugehörigen Produkts und des Massenfertigungs- oder Seriencharakters des Produktionsverfahrens.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Konformitätsbewertungsstellen müssen über die erforderlichen Mittel zur angemessenen Erledigung der technischen und administrativen Aufgaben verfügen, die mit der Konformitätsbewertung verbunden sind, und Zugang zu allen benötigten Ausrüstungen oder Einrichtungen haben.</unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">Die Mitarbeiter, die für die Wahrnehmung der Konformitätsbewertungsaufgaben zuständig sind, besitzen:
+          <litera buchstabe="a)">eine solide Fach- und Berufsausbildung, die alle Tätigkeiten für die Konformitätsbewertung umfasst, für die die Konformitätsbewertungsstelle notifiziert wurde;</litera>
+          <litera buchstabe="b)">eine ausreichende Kenntnis der Anforderungen, die mit den durchzuführenden Bewertungen verbunden sind, und die entsprechende Befugnis, solche Bewertungen durchzuführen;</litera>
+          <litera buchstabe="c)">angemessene Kenntnisse und ein angemessenes Verständnis der grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III, der anwendbaren harmonisierten Normen und gemeinsamen Spezifikationen gemäß Artikel <verweis norm="Art. 20">20</verweis> sowie der betreffenden Bestimmungen der Harmonisierungsrechtsvorschriften der Union und der nationalen Rechtsvorschriften;</litera>
+          <litera buchstabe="d)">die Fähigkeit zur Erstellung von Bescheinigungen, Protokollen und Berichten als Nachweis für durchgeführte Konformitätsbewertungen.</litera>
+        </absatz>
+        <absatz zahl="(8)">
+          <unterabsatz zahl="[1]">Die Unparteilichkeit einer Konformitätsbewertungsstelle, ihrer obersten Leitungsebene und des für die Wahrnehmung der Konformitätsbewertungsaufgaben zuständigen Personals wird garantiert.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Entlohnung der obersten Leitungsebene und des für die Wahrnehmung der Konformitätsbewertungsaufgaben zuständigen Personals darf sich nicht nach der Anzahl der durchgeführten Konformitätsbewertungen oder deren Ergebnissen richten.</unterabsatz>
+        </absatz>
+        <absatz zahl="(9)">Die Konformitätsbewertungsstelle schließt eine Haftpflichtversicherung ab, sofern die Haftpflicht nicht aufgrund der nationalen Rechtsvorschriften vom Mitgliedstaat übernommen wird oder der Mitgliedstaat selbst unmittelbar für die Konformitätsbewertung verantwortlich ist.</absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Informationen, welche die Mitarbeiter einer Konformitätsbewertungsstelle bei der Durchführung ihrer Konformitätsbewertungsaufgaben gemäß den Anhängen VII, IX und X erhalten, fallen unter die berufliche Schweigepflicht außer gegenüber den zuständigen Behörden des Mitgliedstaats, in dem die Stelle ihre Aufgaben ausübt.</satz>
+          <satz zahl="2">Eigentumsrechte, Rechte des geistigen Eigentums und Geschäftsgeheimnisse sind zu schützen.</satz>
+        </absatz>
+        <absatz zahl="(11)">Die Konformitätsbewertungsstellen wirken an den einschlägigen Normungsaktivitäten und den Aktivitäten der gemäß Artikel <verweis norm="Art. 42">42</verweis> eingesetzten Koordinierungsgruppe notifizierter Stellen mit bzw. sorgen dafür, dass ihre für die Wahrnehmung der Konformitätsbewertungsaufgaben zuständigen Mitarbeiter darüber informiert werden, und wenden die von dieser Gruppe erarbeiteten Verwaltungsentscheidungen und Dokumente als allgemeine Leitlinien an.</absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>Artikel 31</bezeichnung>
+      <titel>Vermutung der Konformität von notifizierten Stellen</titel>
+      <text>Weist eine Konformitätsbewertungsstelle nach, dass sie die Kriterien der einschlägigen harmonisierten Normen, deren Fundstellen im Amtsblatt der Europäischen Union veröffentlicht worden sind, oder von Teilen davon erfüllt, so wird vermutet, dass sie die Anforderungen des Artikels <verweis norm="Art. 30">30</verweis> erfüllt, soweit die anwendbaren harmonisierten Normen diese Anforderungen abdecken.</text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>Artikel 32</bezeichnung>
+      <titel>Einsatz von Unterauftragnehmern und Zweigunternehmen durch die notifizierten Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Vergibt die notifizierte Stelle bestimmte mit der Konformitätsbewertung verbundene Aufgaben an Unterauftragnehmer oder überträgt sie diese einem Zweigunternehmen, so stellt sie sicher, dass der Unterauftragnehmer oder das Zweigunternehmen die Anforderungen von Artikel <verweis norm="Art. 30">30</verweis> erfüllt, und unterrichtet die notifizierende Behörde entsprechend.</absatz>
+        <absatz zahl="(2)">Die notifizierte Stelle trägt die volle Verantwortung für die Arbeiten, die von Unterauftragnehmern oder einem Zweigunternehmen ausgeführt werden, unabhängig davon, wo diese ansässig sind.</absatz>
+        <absatz zahl="(3)">Arbeiten dürfen nur dann an einen Unterauftragnehmer vergeben oder einem Zweigunternehmen übertragen werden, wenn der Kunde dem zustimmt.</absatz>
+        <absatz zahl="(4)">Die notifizierte Stelle hält die einschlägigen Unterlagen über die Begutachtung der Qualifikation des Unterauftragnehmers oder des Zweigunternehmens und die von ihnen gemäß den Anhängen VII, IX und X ausgeführten Arbeiten für die notifizierende Behörde bereit.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>Artikel 33</bezeichnung>
+      <titel>Antrag auf Notifizierung</titel>
+      <text>
+        <absatz zahl="(1)">Die Konformitätsbewertungsstellen beantragen ihre Notifizierung bei der notifizierenden Behörde des Mitgliedstaats, in dem sie ansässig sind.</absatz>
+        <absatz zahl="(2)">Dem Antrag auf Notifizierung legen sie eine Beschreibung der Konformitätsbewertungstätigkeiten, der in den Anhängen VII, IX und X genannten Konformitätsbewertungsverfahren und der Arten oder Kategorien der Maschinen oder dazugehörigen Produkte, für die die Konformitätsbewertungsstelle Kompetenz beansprucht, sowie gegebenenfalls eine Akkreditierungsurkunde bei, die von einer nationalen Akkreditierungsstelle ausgestellt wurde und in der diese bescheinigt, dass die Konformitätsbewertungsstelle die in Artikel <verweis norm="Art. 30">30</verweis> festgelegten Anforderungen erfüllt.</absatz>
+        <absatz zahl="(3)">Kann die betreffende Konformitätsbewertungsstelle keine Akkreditierungsurkunde gemäß Absatz 2 vorweisen, so legt sie der notifizierenden Behörde als Nachweis alle Unterlagen vor, die erforderlich sind, um zu überprüfen, festzustellen und regelmäßig zu überwachen, ob sie die Anforderungen des Artikels <verweis norm="Art. 30">30</verweis> erfüllt.</absatz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>Artikel 34</bezeichnung>
+      <titel>Notifizierungsverfahren</titel>
+      <text>
+        <absatz zahl="(1)">Eine notifizierende Behörde notifiziert nur Konformitätsbewertungsstellen, die den in Artikel <verweis norm="Art. 30">30</verweis> festgelegten Anforderungen genügen.</absatz>
+        <absatz zahl="(2)">Die notifizierende Behörde übermittelt der Kommission und den anderen Mitgliedstaaten eine Notifizierung mithilfe des von der Kommission entwickelten und verwalteten elektronischen Notifizierungsinstruments.</absatz>
+        <absatz zahl="(3)">Die Notifizierung nach Absatz 2 enthält die folgenden Elemente:
+          <litera buchstabe="a)">vollständige Angaben zu den durchzuführenden Konformitätsbewertungstätigkeiten;</litera>
+          <litera buchstabe="b)">eine Angabe des Konformitätsbewertungsmoduls bzw. der Konformitätsbewertungsmodule und der Arten oder Kategorien von betroffenen Maschinen oder dazugehörigen Produkte;</litera>
+          <litera buchstabe="c)">die entsprechende Bestätigung der Kompetenz.</litera>
+        </absatz>
+        <absatz zahl="(4)">Beruht eine Notifizierung nicht auf einer Akkreditierungsurkunde gemäß Artikel <verweis norm="Art. 33">33</verweis> Absatz 2, so legt die notifizierende Behörde der Kommission und den übrigen Mitgliedstaaten die Unterlagen als Nachweis, durch den die Kompetenz der Konformitätsbewertungsstelle bestätigt wird, sowie die Vereinbarungen vor, die getroffen wurden, um sicherzustellen, dass die Stelle regelmäßig überwacht wird und weiter stets den Anforderungen nach Artikel <verweis norm="Art. 30">30</verweis> genügt.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Die betreffende Konformitätsbewertungsstelle darf die Aufgaben einer notifizierten Stelle nur dann wahrnehmen, wenn weder die Kommission noch die anderen Mitgliedstaaten innerhalb von zwei Wochen nach der Validierung der Notifizierung, wenn eine Akkreditierungsurkunde gemäß Artikel <verweis norm="Art. 33">33</verweis> Absatz 2 vorgelegt wird, oder innerhalb von zwei Monaten nach der Notifizierung, wenn Belege gemäß Absatz 4 des vorliegenden Artikels vorgelegt werden, Einwände erhoben haben.</unterabsatz>
+          <unterabsatz zahl="[2]">Nur eine solche Stelle gilt für die Zwecke dieser Verordnung als notifizierte Stelle.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Die notifizierende Behörde informiert die Kommission und die anderen Mitgliedstaaten über jede später eintretende relevante Änderung der in Absatz 2 genannten Notifizierung.</absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>Artikel 35</bezeichnung>
+      <titel>Kennnummern und Verzeichnisse notifizierter Stellen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Kommission weist einer notifizierten Stelle eine Kennnummer zu.</unterabsatz>
+          <unterabsatz zahl="[2]">Selbst wenn eine Stelle gemäß mehrerer Rechtsakte der Union notifiziert ist, erhält sie nur eine einzige solche Nummer.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Kommission veröffentlicht das Verzeichnis der gemäß dieser Verordnung notifizierten Stellen samt den ihnen zugewiesenen Kennnummern und den Konformitätsbewertungstätigkeiten, für die sie notifiziert wurden.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission trägt dafür Sorge, dass das Verzeichnis stets auf dem neuesten Stand gehalten wird.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>Artikel 36</bezeichnung>
+      <titel>Änderungen der Notifizierungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Falls eine notifizierende Behörde feststellt oder darüber unterrichtet wird, dass eine notifizierte Stelle die Anforderungen des Artikels <verweis norm="Art. 30">30</verweis> nicht mehr erfüllt oder dass sie ihren Verpflichtungen gemäß Artikel <verweis norm="Art. 38">38</verweis> nicht nachkommt, schränkt sie die Notifizierung ein, setzt sie aus oder hebt sie auf sie — je nach Bedarf —, wobei sie das Ausmaß berücksichtigt, in dem diesen Anforderungen nicht genügt oder diesen Verpflichtungen nicht nachgekommen wurde.</satz>
+          <satz zahl="2">Sie unterrichtet unverzüglich die Kommission und die übrigen Mitgliedstaaten darüber.</satz>
+        </absatz>
+        <absatz zahl="(2)">Bei Einschränkung, Aussetzung oder Aufhebung der Notifizierung oder wenn die notifizierte Stelle ihre Tätigkeit einstellt, ergreift die notifizierende Behörde geeignete Maßnahmen, um zu gewährleisten, dass die Akten dieser Stelle entweder von einer anderen notifizierten Stelle weiter bearbeitet oder für die zuständigen notifizierenden Behörden und Marktüberwachungsbehörden auf deren Verlangen bereitgehalten werden.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>Artikel 37</bezeichnung>
+      <titel>Anfechtung der Kompetenz von notifizierten Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Die Kommission untersucht alle Fälle, in denen sie die Kompetenz einer notifizierten Stelle oder die dauerhafte Erfüllung der für die Stelle geltenden Anforderungen und Pflichten durch eine notifizierte Stelle anzweifelt oder ihr Zweifel daran zur Kenntnis gebracht werden.</absatz>
+        <absatz zahl="(2)">Der notifizierende Mitgliedstaat erteilt der Kommission auf Verlangen sämtliche Auskünfte über die Grundlage für die Notifizierung oder die Erhaltung der Kompetenz der notifizierten Stelle.</absatz>
+        <absatz zahl="(3)">Die Kommission stellt sicher, dass alle im Verlauf ihrer Untersuchungen erlangten sensiblen Informationen vertraulich behandelt werden.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Stellt die Kommission fest, dass eine notifizierte Stelle die Voraussetzungen für ihre Notifizierung nicht oder nicht mehr erfüllt, erlässt sie einen Durchführungsrechtsakt, in dem sie den notifizierenden Mitgliedstaat auffordert, die erforderlichen Korrekturmaßnahmen zu treffen, einschließlich einer Aufhebung der Notifizierung, sofern dies nötig ist.</unterabsatz>
+          <unterabsatz zahl="[2]">Dieser Durchführungsrechtsakt wird gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 2 genannten Beratungsverfahren erlassen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>Artikel 38</bezeichnung>
+      <titel>Pflichten der notifizierten Stellen in Bezug auf ihre Arbeit</titel>
+      <text>
+        <absatz zahl="(1)">Eine notifizierte Stelle führt Konformitätsbewertungen im Einklang mit den Konformitätsbewertungsverfahren gemäß den Anhängen VII, IX und X durch.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Eine notifizierte Stelle übt ihre Tätigkeiten unter Wahrung der Verhältnismäßigkeit aus, wobei unnötige Belastungen der Wirtschaftsakteure vermieden werden, sowie unter gebührender Berücksichtigung der Größe eines Unternehmens, der Branche, in der es tätig ist, seiner Struktur sowie des Komplexitätsgrads der betreffenden Technologie und des Massenfertigungs- oder Seriencharakters des Fertigungsprozesses.</unterabsatz>
+          <unterabsatz zahl="[2]">Hierbei geht die notifizierte Stelle jedoch so streng vor und hält ein solches Schutzniveau ein, wie es für die Konformität der Maschine oder des dazugehörigen Produkts mit den Anforderungen dieser Verordnung erforderlich ist.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Stellt eine notifizierte Stelle fest, dass ein Hersteller die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen nach Anhang III oder die in Artikel <verweis norm="Art. 20">20</verweis> genannten entsprechenden harmonisierten Normen oder gemeinsamen Spezifikationen nicht erfüllt hat, so fordert sie den Hersteller auf, angemessene Korrekturmaßnahmen zu ergreifen, und stellt keine EU-Baumusterprüfbescheinigung aus, erteilt keine Zulassung des Qualitätssicherungssystemsund stellt keine Bescheinigung der Einzelprüfung aus.</absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Stellt eine notifizierte Stelle im Rahmen der Überwachung der Konformität, nachdem eine Zulassung im Einklang mit Anhang IX erteilt wurde, fest, dass eine Maschine oder ein dazugehöriges Produkt die Anforderungen nicht länger erfüllt, so fordert sie den Hersteller auf, angemessene Korrekturmaßnahmen zu ergreifen, und setzt die Zulassung gegebenenfalls aus oder hebt sie auf.</unterabsatz>
+          <unterabsatz zahl="[2]">Werden keine Korrekturmaßnahmen ergriffen oder zeigen sie nicht die nötige Wirkung, so beschränkt die notifizierte Stelle gegebenenfalls alle Zulassungen, setzt sie aus oder hebt sie auf.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>Artikel 39</bezeichnung>
+      <titel>Einspruch gegen Entscheidungen notifizierter Stellen</titel>
+      <text>Die notifizierten Stellen stellen sicher, dass ein transparentes und zugängliches Verfahren für Einsprüche gegen ihre Entscheidungen vorgesehen ist.</text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>Artikel 40</bezeichnung>
+      <titel>Meldepflichten der notifizierten Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Eine notifizierte Stelle meldet der notifizierenden Behörde
+          <litera buchstabe="a)">jede Versagung, Einschränkung, Aussetzung oder Aufhebung einer EU-Baumusterprüfbescheinigung, einer Zulassung des Qualitätssicherungssystems oder einer Bescheinigung der Einzelprüfung,</litera>
+          <litera buchstabe="b)">alle Umstände, die Folgen für den Geltungsbereich und die Bedingungen ihrer Notifizierung haben,</litera>
+          <litera buchstabe="c)">jedes Auskunftsersuchen über ihre Konformitätsbewertungstätigkeiten, das sie von Marktüberwachungsbehörden erhalten hat,</litera>
+          <litera buchstabe="d)">auf Verlangen alle Konformitätsbewertungstätigkeiten, denen sie im Geltungsbereich ihrer Notifizierung nachgegangen ist, und welche anderen Tätigkeiten, einschließlich grenzübergreifender Tätigkeiten und Vergabe von Unteraufträgen, sie ausgeführt hat.</litera>
+        </absatz>
+        <absatz zahl="(2)">Eine notifizierte Stelle übermittelt den übrigen notifizierten Stellen, die im Rahmen dieser Verordnung notifiziert werden, ähnlichen Konformitätsbewertungstätigkeiten für die gleichen Arten von Maschinen oder dazugehörigen Produkten nachgehen, ihre einschlägigen Informationen über negative und auf Verlangen auch über positive Ergebnisse von Konformitätsbewertungen.</absatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>Artikel 41</bezeichnung>
+      <titel>Erfahrungsaustausch</titel>
+      <text>Die Kommission sorgt für die Organisation des Erfahrungsaustauschs zwischen den nationalen Behörden der Mitgliedstaaten, die für die Notifizierungspolitik zuständig sind.</text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>Artikel 42</bezeichnung>
+      <titel>Koordinierung der notifizierten Stellen</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Kommission sorgt für die Schaffung und gute Funktionsweise einer zweckmäßigen Koordinierung und Kooperation zwischen im Rahmen dieser Verordnung notifizierten Stellen in Form einer sektoralen Gruppe notifizierter Stellen.</unterabsatz>
+        <unterabsatz zahl="[2]">Die notifizierten Stellen beteiligen sich direkt oder über benannte Vertreter an der Arbeit dieser Gruppe.</unterabsatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>KAPITEL VI</bezeichnung>
+      <titel>Überwachung des Unionsmarkts und Schutzklauselverfahren der Union</titel>
+    </gliederung>
+    <norm id="43">
+      <bezeichnung>Artikel 43</bezeichnung>
+      <titel>Verfahren auf nationaler Ebene für den Umgang mit in den Anwendungsbereich dieser Verordnung fallenden Produkten, die mit einem Risiko verbunden sind</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Haben die Marktüberwachungsbehörden eines Mitgliedstaats hinreichenden Grund zu der Annahme, dass ein in den Anwendungsbereich dieser Verordnung fallendes Produkt ein Risiko für die Gesundheit oder Sicherheit von Personen und gegebenenfalls von Haustieren oder Sachen sowie, soweit anwendbar, für die Umwelt darstellt, so beurteilen sie, ob das betreffende Produkt alle in dieser Verordnung festgelegten einschlägigen Anforderungen erfüllt.</satz>
+            <satz zahl="2">Die betreffenden Wirtschaftsakteure arbeiten zu diesem Zweck im erforderlichen Umfang mit den Marktüberwachungsbehörden zusammen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Gelangen die Marktüberwachungsbehörden im Verlauf der Beurteilung nach Unterabsatz 1 zu dem Ergebnis, dass das in den Anwendungsbereich dieser Verordnung fallende Produkt die Anforderungen dieser Verordnung nicht erfüllt, so fordern sie unverzüglich den betreffenden Wirtschaftsakteur dazu auf, innerhalb einer vertretbaren Frist, die der Art des in Unterabsatz 1 genannten Risikos angemessen ist, geeignete und verhältnismäßige, in Artikel <verweis norm="Art. 16">16</verweis> Absatz 3 der Verordnung (EU) 2019/1020 vorgesehene Korrekturmaßnahmen zu ergreifen, um die Nichtkonformität zu beenden oder die Gefährdung zu beseitigen oder, falls das nicht möglich ist, das von der Marktüberwachungsbehörde angegebene Risiko zu minimieren.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Marktüberwachungsbehörden unterrichten die zuständige notifizierte Stelle entsprechend.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Sind die Marktüberwachungsbehörden der Auffassung, dass sich die Nichtkonformität nicht auf das Hoheitsgebiet des Mitgliedstaats beschränkt, unterrichten sie die Kommission und die übrigen Mitgliedstaaten über die Ergebnisse der Beurteilung und die Maßnahmen, zu denen sie den Wirtschaftsakteur aufgefordert haben.</absatz>
+        <absatz zahl="(3)">Der Wirtschaftsakteur gewährleistet, dass für betreffende in den Anwendungsbereich dieser Verordnung fallende Produkte, die er auf dem Markt bereitgestellt hat, unionsweit alle geeigneten Korrekturmaßnahmen ergriffen werden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ergreift der betreffende Wirtschaftsakteur innerhalb der festgelegten Frist nicht die in Absatz 1 Unterabsatz 2 genannten Korrekturmaßnahmen oder besteht die in Absatz 1 Unterabsatz 2 genannte Nichtkonformität oder das in Absatz 1 Unterabsatz 1 genannte Risiko fort, so stellen die Marktüberwachungsbehörden sicher, dass das betreffende Produkt zurückgenommen oder zurückgerufen wird oder dass seine Bereitstellung auf dem Markt untersagt oder eingeschränkt wird.</satz>
+          <satz zahl="2">In solchen Fällen stellen die Marktüberwachungsbehörden sicher, dass die Öffentlichkeit, die Kommission und die übrigen Mitgliedstaaten unverzüglich entsprechend informiert werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Aus den in Absatz 4 genannten Informationen gehen alle verfügbaren Angaben hervor, insbesondere die Daten, die für die Identifizierung des nichtkonformen, in den Anwendungsbereich dieser Verordnung fallenden Produkts erforderlich sind, die Herkunft dieses Produkts, die Art der behaupteten Nichtkonformität und des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen und die Argumente des relevanten Wirtschaftsakteurs.</satz>
+          <satz zahl="2">Die Marktüberwachungsbehörden geben insbesondere an, ob die Nichtkonformität auf eine der folgenden Ursachen zurückzuführen ist:
+            <litera buchstabe="a)">Nichterfüllung der Anforderungen im Zusammenhang mit den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen gemäß Anhang III durch das Produkt;</litera>
+            <litera buchstabe="b)">Mängel der in Artikel <verweis norm="Art. 20">20</verweis> Absatz 1 genannten harmonisierten Normen;</litera>
+            <litera buchstabe="c)">Mängel der in Artikel <verweis norm="Art. 20">20</verweis> Absatz 6 genannten gemeinsamen Spezifikationen.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(6)">Die Mitgliedstaaten außer jenem, der das Verfahren nach diesem Artikel eingeleitet hat, unterrichten die Kommission und die übrigen Mitgliedstaaten unverzüglich über alle erlassenen Maßnahmen und jede weitere ihnen vorliegende Information über die Nichtkonformität des betreffenden in den Anwendungsbereich dieser Verordnung fallenden Produkts sowie, falls sie der erlassenen nationalen Maßnahme nicht zustimmen, über ihre Einwände.</absatz>
+        <absatz zahl="(7)">Erhebt weder ein Mitgliedstaat noch die Kommission innerhalb von drei Monaten nach Erhalt der in Absatz 4 genannten Informationen einen Einwand gegen eine vorläufige Maßnahme eines Mitgliedstaats, so gilt diese Maßnahme als gerechtfertigt.</absatz>
+        <absatz zahl="(8)">Die Mitgliedstaaten gewährleisten, dass hinsichtlich des betreffenden in den Anwendungsbereich dieser Verordnung fallenden Produkts unverzüglich geeignete restriktive Maßnahmen, wie etwa die Rücknahme des Produkts vom Markt, getroffen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>Artikel 44</bezeichnung>
+      <titel>Schutzklauselverfahren der Union</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Wurden nach Abschluss des Verfahrens des Artikels <verweis norm="Art. 43">43</verweis> Absätze 4, 6 und 7 Einwände gegen eine Maßnahme eines Mitgliedstaats erhoben oder ist die Kommission der Auffassung, dass eine nationale Maßnahme nicht mit den Rechtsakten der Union vereinbar ist, so konsultiert die Kommission unverzüglich die Mitgliedstaaten und den betreffenden Wirtschaftsakteur oder die betreffenden Wirtschaftsakteure und nimmt eine Beurteilung der nationalen Maßnahme vor.</unterabsatz>
+          <unterabsatz zahl="[2]">Anhand der Ergebnisse dieser Beurteilung erlässt die Kommission einen Durchführungsrechtsakt in Form eines Beschlusses, in dem sie festlegt, ob die nationale Maßnahme gerechtfertigt ist.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission richtet ihren Beschluss an alle Mitgliedstaaten und teilt ihn diesen und den betreffenden Wirtschaftsakteuren unverzüglich mit.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Wird die nationale Maßnahme für gerechtfertigt erachtet, stellen alle Mitgliedstaaten sicher, dass hinsichtlich des in den Anwendungsbereich dieser Verordnung fallenden nichtkonformen Produkts geeignete beschränkende Maßnahmen, wie eine Rücknahme vom Markt, ergriffen werden, und unterrichten die Kommission darüber.</unterabsatz>
+          <unterabsatz zahl="[2]">Wird die nationale Maßnahme als nicht gerechtfertigt erachtet, so muss der betreffende Mitgliedstaat sie aufheben.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Wird die nationale Maßnahme für gerechtfertigt erachtet und wird die Nichtkonformität des in den Anwendungsbereich dieser Verordnung fallenden Produkts Mängeln der harmonisierten Normen gemäß Artikel <verweis norm="Art. 43">43</verweis> Absatz 5 Buchstabe b der vorliegenden Verordnung oder der gemeinsamen Spezifikationen gemäß Artikel <verweis norm="Art. 43">43</verweis> Absatz 5 Buchstabe c der vorliegenden Verordnung zugerechnet, so wendet die Kommission das Verfahren nach Artikel <verweis norm="Art. 11">11</verweis> der Verordnung (EU) Nr. 1025/2012 bzw. nach Artikel <verweis norm="Art. 20">20</verweis> Absatz 8 der vorliegenden Verordnung an.</absatz>
+      </text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>Artikel 45</bezeichnung>
+      <titel>Konforme, in den Anwendungsbereich dieser Verordnung fallende Produkte, die mit einem Risiko verbunden sind</titel>
+      <text>
+        <absatz zahl="(1)">Stellt ein Mitgliedstaat nach einer Beurteilung gemäß Artikel <verweis norm="Art. 43">43</verweis> Absatz 1 fest, dass ein in den Anwendungsbereich dieser Verordnung fallendes Produkt zwar die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen gemäß Anhang III erfüllt, aber ein Risiko für die Sicherheit und Gesundheit von Personen und gegebenenfalls von Haustieren oder Sachen sowie, soweit anwendbar, für die Umwelt darstellt, so fordert er den betreffenden Wirtschaftsakteur auf, alle geeigneten Maßnahmen zu ergreifen, um sicherzustellen, dass das betreffende Produkt dieses Risiko beim Inverkehrbringen nicht mehr aufweist, das Produkt vom Markt zu nehmen oder es innerhalb einer der Art des Risikos angemessenen Frist zurückzurufen.</absatz>
+        <absatz zahl="(2)">Der Wirtschaftsakteur gewährleistet, dass für alle betreffenden in den Anwendungsbereich dieser Verordnung fallenden Produkte, die er auf dem Markt bereitgestellt hat, unionsweit alle geeigneten Korrekturmaßnahmen ergriffen werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Mitgliedstaat unterrichtet die Kommission und die übrigen Mitgliedstaaten unverzüglich über das Produkt, das ein Risiko gemäß Absatz 1 darstellt.</satz>
+          <satz zahl="2">Aus diesen Informationen gehen alle verfügbaren Angaben hervor, insbesondere die für die Identifizierung des betreffenden Produkts erforderlichen Daten, seine Herkunft, seine Lieferkette, die Art des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die Kommission konsultiert unverzüglich die Mitgliedstaaten und den betreffenden Wirtschaftsakteur oder die betreffenden Wirtschaftsakteure und nimmt eine Beurteilung der ergriffenen nationalen Maßnahme vor.</unterabsatz>
+          <unterabsatz zahl="[2]">Anhand der Ergebnisse dieser Beurteilung erlässt die Kommission einen Durchführungsrechtsakt in Form eines Beschlusses, in dem sie festlegt, ob die nationale Maßnahme gerechtfertigt ist, und schreibt, falls erforderlich, geeignete Maßnahmen vor.</unterabsatz>
+          <unterabsatz zahl="[3]">Dieser Durchführungsrechtsakt wird nach dem Prüfverfahren gemäß Artikel <verweis norm="Art. 48">48</verweis> Absatz 3 erlassen.</unterabsatz>
+          <unterabsatz zahl="[4]">In hinreichend begründeten Fällen äußerster Dringlichkeit im Zusammenhang mit dem Schutz der Sicherheit und Gesundheit von Personen erlässt die Kommission gemäß dem in Artikel <verweis norm="Art. 48">48</verweis> Absatz 5 genannten Verfahren einen sofort geltenden Durchführungsrechtsakt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Kommission richtet ihren Beschluss an alle Mitgliedstaaten und teilt ihn diesen und dem betreffenden Wirtschaftsakteur oder den betreffenden Wirtschaftsakteuren unverzüglich mit.</absatz>
+      </text>
+    </norm>
+    <norm id="46">
+      <bezeichnung>Artikel 46</bezeichnung>
+      <titel>Formale Nichtkonformität</titel>
+      <text>
+        <absatz zahl="(1)">Unbeschadet des Artikels <verweis norm="Art. 43">43</verweis> fordert ein Mitgliedstaat den betreffenden Wirtschaftsakteur auf, die betreffende Nichtkonformität zu beseitigen, falls der Mitgliedstaat einen der folgenden Fälle in Bezug auf eine Maschine oder ein dazugehöriges Produkt feststellt:
+          <litera buchstabe="a)">Die CE-Kennzeichnung wurde unter Verstoß gegen Artikel <verweis norm="Art. 30">30</verweis> der Verordnung (EG) Nr. 765/2008 oder gegen Artikel <verweis norm="Art. 24">24</verweis> der vorliegenden Verordnung angebracht;</litera>
+          <litera buchstabe="b)">die CE-Kennzeichnung wurde nicht angebracht;</litera>
+          <litera buchstabe="c)">die Kennnummer der notifizierten Stelle, die in der Phase der Fertigungskontrolle tätig war, wurde unter Verstoß gegen Artikel <verweis norm="Art. 24">24</verweis> Absatz 3 angebracht oder wurde nicht angebracht;</litera>
+          <litera buchstabe="d)">die EU-Konformitätserklärung wurde nicht oder nicht ordnungsgemäß ausgestellt;</litera>
+          <litera buchstabe="e)">die technischen Unterlagen sind entweder nicht verfügbar oder nicht vollständig;</litera>
+          <litera buchstabe="f)">die in Artikel <verweis norm="Art. 10">10</verweis> Absatz 6 bzw. Artikel <verweis norm="Art. 13">13</verweis> Absatz 3 genannten Angaben fehlen, sind falsch oder unvollständig;</litera>
+          <litera buchstabe="g)">eine andere Verwaltungsanforderung nach Artikel <verweis norm="Art. 10">10</verweis> oder Artikel <verweis norm="Art. 13">13</verweis> ist nicht erfüllt.</litera>
+        </absatz>
+        <absatz zahl="(2)">Unbeschadet des Artikels <verweis norm="Art. 43">43</verweis> fordert ein Mitgliedstaat den betreffenden Wirtschaftsakteur auf, die betreffende Nichtkonformität zu beseitigen, falls der Mitgliedstaat einen der folgenden Fälle in Bezug auf eine unvollständige Maschine feststellt:
+          <litera buchstabe="a)">die EU-Einbauerklärung wurde nicht oder nicht ordnungsgemäß erstellt;</litera>
+          <litera buchstabe="b)">die technischen Unterlagen sind entweder nicht verfügbar oder nicht vollständig;</litera>
+          <litera buchstabe="c)">die in Artikel <verweis norm="Art. 11">11</verweis> Absatz 5 bzw. Artikel <verweis norm="Art. 14">14</verweis> Absatz 3 genannten Angaben fehlen, sind falsch oder unvollständig;</litera>
+          <litera buchstabe="d)">eine andere Verwaltungsanforderung nach Artikel <verweis norm="Art. 11">11</verweis> oder Artikel <verweis norm="Art. 14">14</verweis> ist nicht erfüllt.</litera>
+        </absatz>
+        <absatz zahl="(3)">Besteht die Nichtkonformität gemäß Absatz 1 und Absatz 2 weiter, trifft der betroffene Mitgliedstaat alle geeigneten Maßnahmen, um die Bereitstellung des betreffenden in den Anwendungsbereich dieser Verordnung fallenden Produkts auf dem Markt zu beschränken oder zu untersagen oder um dafür zu sorgen, dass es zurückgerufen oder vom Markt genommen wird.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>KAPITEL VII</bezeichnung>
+      <titel>Übertragene Befugnisse und Ausschussverfahren</titel>
+    </gliederung>
+    <norm id="47">
+      <bezeichnung>Artikel 47</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel festgelegten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 2 und 11 und Artikel <verweis norm="Art. 7">7</verweis> Absatz 2 wird der Kommission für einen Zeitraum von fünf Jahren ab dem 19. Juli 2023 übertragen.</satz>
+          <satz zahl="2">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 8">8</verweis> Absatz 3 wird der Kommission für einen Zeitraum von fünf Jahren ab dem 27. Juli 2026 übertragen.</satz>
+          <satz zahl="3">Die Kommission erstellt spätestens neun Monate vor Ablauf des Zeitraums von fünf Jahren einen Bericht über die Befugnisübertragung.</satz>
+          <satz zahl="4">Die Befugnisübertragung verlängert sich stillschweigend um Zeiträume gleicher Länge, es sei denn, das Europäische Parlament oder der Rat widersprechen einer solchen Verlängerung spätestens drei Monate vor Ablauf des jeweiligen Zeitraums.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 2 und 11, Artikel <verweis norm="Art. 7">7</verweis> Absatz 2 und Artikel <verweis norm="Art. 8">8</verweis> Absatz 3 kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="3">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem im Beschluss über den Widerruf angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="4">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Vor dem Erlass eines delegierten Rechtsakts konsultiert die Kommission die von den einzelnen Mitgliedstaaten benannten Sachverständigen im Einklang mit den in der Interinstitutionellen Vereinbarung vom 13. April 2016 über bessere Rechtsetzung enthaltenen Grundsätzen.</absatz>
+        <absatz zahl="(5)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 6">6</verweis> Absätze 2 und 11, Artikel <verweis norm="Art. 7">7</verweis> Absatz 2 oder Artikel <verweis norm="Art. 8">8</verweis> Absatz 3 erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von zwei Monaten nach Übermittlung dieses Rechtsakts an das Europäische Parlament und den Rat Einwände erhoben haben oder wenn vor Ablauf dieser Frist das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>Artikel 48</bezeichnung>
+      <titel>Ausschussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird von einem Ausschuss unterstützt.</satz>
+          <satz zahl="2">Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 4">4</verweis> der Verordnung (EU) Nr. 182/2011.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</unterabsatz>
+          <unterabsatz zahl="[2]">Gibt der Ausschuss keine Stellungnahme in Bezug auf den Entwurf eines in Artikel <verweis norm="Art. 20">20</verweis> Absatz 3 genannten Durchführungsrechtsakts ab, so findet Artikel <verweis norm="Art. 5">5</verweis> Absatz 4 Unterabsatz 3 der Verordnung (EU) Nr. 182/2011 Anwendung.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 8">8</verweis> der Verordnung (EU) Nr. 182/2011 in Verbindung mit deren Artikel <verweis norm="Art. 5">5</verweis>.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Der Ausschuss wird von der Kommission zu allen Angelegenheiten konsultiert, für die die Konsultation von Experten des jeweiligen Sektors gemäß der Verordnung (EU) Nr. 1025/2012 oder einem anderen Rechtsakt der Union vorgeschrieben ist.</unterabsatz>
+          <unterabsatz zahl="[2]">Der Ausschuss kann darüber hinaus im Einklang mit seiner Geschäftsordnung jede andere Angelegenheit im Zusammenhang mit der Anwendung dieser Verordnung untersuchen, die entweder von seinem Vorsitz oder von einem Vertreter eines Mitgliedstaats vorgelegt wird.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090">
+      <bezeichnung>KAPITEL VIII</bezeichnung>
+      <titel>Vertraulichkeit und Sanktionen</titel>
+    </gliederung>
+    <norm id="49">
+      <bezeichnung>Artikel 49</bezeichnung>
+      <titel>Vertraulichkeit</titel>
+      <text>
+        <absatz zahl="(1)">Alle Beteiligten wahren die Vertraulichkeit der folgenden Informationen und Daten, die sie bei der Wahrnehmung ihrer Tätigkeiten im Einklang mit dieser Verordnung erhalten:
+          <litera buchstabe="a)">personenbezogene Daten;</litera>
+          <litera buchstabe="b)">Betriebs- und Geschäftsgeheimnisse einer natürlichen oder juristischen Person, einschließlich der Rechte des geistigen Eigentums, sofern die Offenlegung nicht im öffentlichen Interesse liegt.</litera>
+        </absatz>
+        <absatz zahl="(2)">Unbeschadet des Absatzes 1 werden die Informationen, die die zuständigen nationalen Behörden auf vertraulicher Basis untereinander oder mit der Kommission ausgetauscht haben, nicht ohne die vorherige Zustimmung der zuständigen nationalen Behörde, von der die Informationen ursprünglich zur Verfügung gestellt wurden, weitergegeben.</absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 berühren weder die Rechte und Pflichten der Kommission, der Mitgliedstaaten und der notifizierten Stellen im Zusammenhang mit dem Austausch von Informationen und der Verbreitung von Warnungen noch die im Strafrecht verankerten Informationspflichten der betreffenden Personen.</absatz>
+        <absatz zahl="(4)">Die Kommission und die Mitgliedstaaten können vertrauliche Informationen mit Regulierungsbehörden von Drittländern austauschen, mit denen bilaterale oder multilaterale Vertraulichkeitsübereinkommen und -vereinbarungen bestehen, sofern durch diese Übereinkommen und Vereinbarungen sichergestellt wird, dass der Informationsaustausch im Einklang mit dem geltenden Unionsrecht steht.</absatz>
+      </text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>Artikel 50</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten erlassen Vorschriften über Sanktionen, die bei Verstößen der Wirtschaftsakteure gegen diese Verordnung zu verhängen sind, und treffen alle für die Anwendung der Vorschriften erforderlichen Maßnahmen.</satz>
+          <satz zahl="2">Die vorgesehenen Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein und können bei schweren Verstößen strafrechtliche Sanktionen vorsehen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission diese Vorschriften und Maßnahmen bis zum 20. Oktober 2026 mit und melden ihr unverzüglich alle späteren diesbezüglichen Änderungen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="100">
+      <bezeichnung>KAPITEL IX</bezeichnung>
+      <titel>Übergangs- und Schlussbestimmungen</titel>
+    </gliederung>
+    <norm id="51">
+      <bezeichnung>Artikel 51</bezeichnung>
+      <titel>Aufgehobene Rechtsvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Richtlinie 73/361/EWG wird aufgehoben.</unterabsatz>
+          <unterabsatz zahl="[2]">Bezugnahmen auf die aufgehobene Richtlinie 73/361/EWG gelten als Bezugnahmen auf die vorliegende Verordnung.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Richtlinie 2006/42/EG wird mit Wirkung vom 20. Januar 2027 aufgehoben.</unterabsatz>
+          <unterabsatz zahl="[2]">Bezugnahmen auf die aufgehobene Richtlinie 2006/42/EG gelten als Bezugnahmen auf die vorliegende Verordnung und sind nach Maßgabe der Entsprechungstabelle in Anhang XII zu lesen.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>Artikel 52</bezeichnung>
+      <titel>Übergangsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten dürfen die Bereitstellung von Produkten auf dem Markt nicht behindern, die entsprechend der Richtlinie 2006/42/EG vor dem 20. Januar 2027 in Verkehr gebracht wurden.</satz>
+          <satz zahl="2">Kapitel VI dieser Verordnung gilt jedoch ab dem 19. Juli 2023 entsprechend für solche Produkte anstelle von Artikel <verweis norm="Art. 11">11</verweis> der genannten Richtlinie, auch für Produkte, für die bereits ein Verfahren nach Artikel <verweis norm="Art. 11">11</verweis> der Richtlinie 2006/42/EG eingeleitet wurde.</satz>
+        </absatz>
+        <absatz zahl="(2)">EG-Baumusterprüfbescheinigungen und Zulassungen, die gemäß Artikel <verweis norm="Art. 12">12</verweis> der Richtlinie 2006/42/EG ausgestellt bzw. erteilt wurden, bleiben bis zu ihrem Ablauf gültig.</absatz>
+      </text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>Artikel 53</bezeichnung>
+      <titel>Bewertung und Überprüfung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bis zum 20. Juli 2028 und danach alle vier Jahre legt die Kommission dem Europäischen Parlament und dem Rat einen Bericht über die Bewertung und Überprüfung dieser Verordnung vor.</satz>
+          <satz zahl="2">Die Berichte werden veröffentlicht.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Unter Berücksichtigung des technischen Fortschritts und der in den Mitgliedstaaten gewonnenen praktischen Erfahrungen gemäß Artikel <verweis norm="Art. 6">6</verweis> nimmt die Kommission in ihren Bericht eine Bewertung folgender Aspekte dieser Verordnung auf:
+            <litera buchstabe="a)">die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen gemäß Anhang III,</litera>
+            <litera buchstabe="b)">die Konformitätsbewertungsverfahren, die für Maschinen oder dazugehörige Produkte gemäß Anhang I gelten.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Dem Bericht wird gegebenenfalls ein Legislativvorschlag zur Änderung der einschlägigen Bestimmungen dieser Verordnung beigefügt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Bis zum 20. Juli 2026 und danach alle fünf Jahre legt die Kommission dem Europäischen Parlament und dem Rat einen spezifischen Bericht über die Bewertung von Artikel <verweis norm="Art. 6">6</verweis> Absätze 4 und 5 dieser Verordnung vor.</satz>
+            <satz zahl="2">Die Berichte werden veröffentlicht.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission nimmt in ihre Berichte Folgendes auf:
+            <litera buchstabe="a)">eine Zusammenfassung der Daten und Informationen, die von den Mitgliedstaaten gemäß Artikel <verweis norm="Art. 6">6</verweis> Absatz 5 während des Berichtszeitraums übermittelt wurden;</litera>
+            <litera buchstabe="b)">eine Bewertung der Liste der Kategorien von Maschinen oder dazugehörigen Produkten in Anhang I im Hinblick auf die in Artikel <verweis norm="Art. 6">6</verweis> Absatz 4 genannten Kriterien.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">In den Berichten bewertet die Kommission die Angemessenheit und Verfügbarkeit der von den Mitgliedstaaten übermittelten Daten und Informationen, die erforderlich sind, um die wirksame Anwendung und Durchsetzung von Artikel <verweis norm="Art. 6">6</verweis> sicherzustellen, einschließlich ob sie für die Durchführung von Vergleichen ausreichend und geeignet sind, wobei sie etwaige Unzulänglichkeiten ermittelt.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>Artikel 54</bezeichnung>
+      <titel>Inkrafttreten und Anwendung</titel>
+      <text>
+        <unterabsatz zahl="[1]">Diese Verordnung tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</unterabsatz>
+        <unterabsatz zahl="[2]">Sie gilt ab dem 20. Januar 2027.</unterabsatz>
+        <unterabsatz zahl="[3]">Die folgenden Artikel gelten jedoch ab folgenden Zeitpunkten:
+          <litera buchstabe="a)">Artikel <verweis norm="Art. 26">26</verweis> bis <verweis norm="Art. 42">42</verweis> ab dem 20. Januar 2024;</litera>
+          <litera buchstabe="b)">Artikel <verweis norm="Art. 50">50</verweis> Absatz 1 ab dem 20. Oktober 2026;</litera>
+          <litera buchstabe="c)">Artikel <verweis norm="Art. 6">6</verweis> Absatz 7, Artikel <verweis norm="Art. 48">48</verweis> und Artikel <verweis norm="Art. 52">52</verweis> ab dem 19. Juli 2023;</litera>
+          <litera buchstabe="d)">Artikel <verweis norm="Art. 6">6</verweis> Absätze 2 bis 6, 8 und 11 sowie Artikel <verweis norm="Art. 47">47</verweis> und Artikel <verweis norm="Art. 53">53</verweis> Absatz 3 ab dem 20. Juli 2024.</litera>
+        </unterabsatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

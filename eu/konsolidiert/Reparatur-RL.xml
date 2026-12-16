@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie (EU) 2024/1799 des Europäischen Parlaments und des Rates vom 13. Juni 2024 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828</langtitel>
+    <kurztitel>Reparatur-RL</kurztitel>
+    <fundstelle>ABl. L, 2024/1799</fundstelle>
+    <ausfertigung>2024-06-13</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2026-07-31"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02024L1799-20260731"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:50:35Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand, Zweck und Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Mit dieser Richtlinie werden gemeinsame Vorschriften zur Stärkung der Bestimmungen in Bezug auf die Reparatur von Waren festgelegt, um zum reibungslosen Funktionieren des Binnenmarkts beizutragen und gleichzeitig ein hohes Verbraucher- und Umweltschutzniveau zu gewährleisten.</absatz>
+        <absatz zahl="(2)">Diese Richtlinie gilt für die Reparatur von Waren, die von Verbrauchern erworben wurden, im Falle eines Mangels der Waren, der außerhalb der Haftung des Verkäufers gemäß Artikel <verweis norm="Art. 10">10</verweis> der Richtlinie (EU) 2019/771 eintritt oder offenbar wird.</absatz>
+        <absatz zahl="(3)">Die Artikel <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> gelten ausschließlich für Waren, für die in den in Anhang II aufgeführten Rechtsakten der Union Anforderungen an die Reparierbarkeit festgelegt sind, in dem in diesen Rechtsakten festgelegten Umfang.</absatz>
+        <absatz zahl="(4)">Die Richtlinie (EU) 2018/958 bleibt von der vorliegenden Richtlinie unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>Für die Zwecke dieser Richtlinie bezeichnet der Ausdruck
+        <nummer zahl="1.">„Verbraucher“ einen Verbraucher im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 2 der Richtlinie (EU) 2019/771;</nummer>
+        <nummer zahl="2.">„Reparaturbetrieb“ jede natürliche oder juristische Person, die im Zusammenhang mit ihrer gewerblichen, geschäftlichen, handwerklichen oder beruflichen Tätigkeit eine Reparaturdienstleistung erbringt, einschließlich Hersteller und Verkäufer, die Reparaturdienstleistungen erbringen, sowie Reparaturdienstleister, unabhängig davon, ob sie unabhängig oder mit diesen Herstellern oder Verkäufern verbunden sind;</nummer>
+        <nummer zahl="3.">„Reparatur“ eine Reparatur im Sinne des Artikels <verweis norm="Art. 2">2</verweis> Nummer 20 der Verordnung (EU) 2024/1781;</nummer>
+        <nummer zahl="4.">„Verkäufer“ einen Verkäufer im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 3 der Richtlinie (EU) 2019/771;</nummer>
+        <nummer zahl="5.">„Hersteller“ einen Hersteller im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 42 der Verordnung (EU) 2024/1781;</nummer>
+        <nummer zahl="6.">„Bevollmächtigter“ einen Bevollmächtigten im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 43 der Verordnung (EU) 2024/1781;</nummer>
+        <nummer zahl="7.">„Importeur“ einen Importeur im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 44 der Verordnung (EU) 2024/1781;</nummer>
+        <nummer zahl="8.">„Vertreiber“ einen Vertreiber im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 45 der Verordnung (EU) 2024/1781;</nummer>
+        <nummer zahl="9.">„Waren“ Waren im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 5 der Richtlinie (EU) 2019/771 mit Ausnahme von Wasser, Gas und Strom;</nummer>
+        <nummer zahl="10.">„Überholung“ die Überholung im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 18 der Verordnung (EU) 2024/1781;</nummer>
+        <nummer zahl="11.">„Anforderungen an die Reparierbarkeit“ die in den in Anhang II aufgeführten Rechtsakten der Union festgelegten Anforderungen, die die Reparatur einer Ware ermöglichen, einschließlich der Anforderungen zur Erleichterung der Demontage, sowie der Anforderungen in Bezug auf den Zugang zu Ersatzteilen, reparaturbezogenen Informationen und Werkzeugen, die für Waren oder spezifische Bestandteile von Waren gelten;</nummer>
+        <nummer zahl="12.">„dauerhafter Datenträger“ einen dauerhaften Datenträger im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 11 der Richtlinie (EU) 2019/771.</nummer>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Grad der Harmonisierung</titel>
+      <text>Die Mitgliedstaaten dürfen keine von dieser Richtlinie abweichenden innerstaatlichen Rechtsvorschriften beibehalten oder einführen.</text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Europäisches Formular für Reparaturinformationen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Reparaturbetriebe können dem Verbraucher das Europäische Formular für Reparaturinformationen nach Anhang I zur Verfügung stellen.</satz>
+          <satz zahl="2">Das Europäische Formular für Reparaturinformationen ist auf einem dauerhaften Datenträger und innerhalb einer angemessenen Frist nach der Anfrage und bevor der Verbraucher durch einen Vertrag über die Erbringung von Reparaturdienstleistungen gebunden ist zur Verfügung zu stellen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Europäische Formular für Reparaturinformationen ist kostenlos zur Verfügung zu stellen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Abweichend von Absatz 2 kann der Reparaturbetrieb, wenn eine Diagnosedienstleistung, einschließlich einer Überprüfung vor Ort oder einer Fernüberprüfung, erforderlich ist, um die Art des Mangels und die Art der Reparatur zu bestimmen und die Kosten für die Reparatur zu schätzen, vom Verbraucher verlangen, dass dieser die erforderlichen Kosten für diese Dienstleistung trägt.</unterabsatz>
+          <unterabsatz zahl="[2]">Unbeschadet der Richtlinie 2011/83/EU informiert der Reparaturbetrieb den Verbraucher über die Kosten der Diagnosedienstleistung.</unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Im Europäischen Formular für Reparaturinformationen sind die folgenden Bedingungen für die Reparatur klar und verständlich anzugeben:
+          <litera buchstabe="a)">die Identität des Reparaturbetriebs;</litera>
+          <litera buchstabe="b)">die Anschrift, an der der Reparaturbetrieb niedergelassen ist, sowie seine Telefonnummer und E-Mail-Adresse und gegebenenfalls andere Online-Kommunikationsmittel, die es dem Verbraucher ermöglichen, schnell, effizient und auf zugängliche Weise mit dem Reparaturbetrieb Kontakt aufzunehmen und mit ihm zu kommunizieren;</litera>
+          <litera buchstabe="c)">die zu reparierende Ware;</litera>
+          <litera buchstabe="d)">die Art des Mangels und die Art der vorgeschlagenen Reparatur;</litera>
+          <litera buchstabe="e)">der Preis oder, falls der Preis vernünftigerweise nicht im Voraus berechnet werden kann, die Art und Weise, wie der Preis berechnet wird, und der Höchstpreis für die Reparatur;</litera>
+          <litera buchstabe="f)">die Dauer der Reparatur;</litera>
+          <litera buchstabe="g)">die Verfügbarkeit vorübergehender Ersatzwaren während der Reparatur und gegebenenfalls die Kosten des vorübergehenden Ersatzes für den Verbraucher;</litera>
+          <litera buchstabe="h)">der Ort, an dem der Verbraucher die Ware zur Reparatur übergibt;</litera>
+          <litera buchstabe="i)">gegebenenfalls die Verfügbarkeit der vom Reparaturbetrieb angebotenen Nebenleistungen, wie Entfernung, Montage und Transport, und gegebenenfalls die Aufstellung der Kosten dieser Dienstleistungen für den Verbraucher;</litera>
+          <litera buchstabe="j)">die Gültigkeitsdauer des Europäischen Formulars für Reparaturinformationen;</litera>
+          <litera buchstabe="k)">gegebenenfalls zusätzliche Informationen.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der Reparaturbetrieb darf die im Europäischen Formular für Reparaturinformationen angegebenen Bedingungen für die Reparatur während eines Zeitraums von 30 Kalendertagen ab dem Tag, an dem das Formular einem Verbraucher zur Verfügung gestellt wurde, nicht ändern.</satz>
+          <satz zahl="2">Der Reparaturbetrieb und der Verbraucher können eine längere Gültigkeitsdauer für das Europäische Formular für Reparaturinformationen vereinbaren.</satz>
+          <satz zahl="3">Wenn der Verbraucher innerhalb der Gültigkeitsdauer die Bedingungen, die in dem Europäischen Formular für Reparaturinformationen festgelegt sind, akzeptiert, ist der Reparaturbetrieb verpflichtet, die Reparaturdienstleistung zu diesen Bedingungen zu erbringen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Hat der Reparaturbetrieb dem Verbraucher ein vollständiges und korrektes Europäisches Formular für Reparaturinformationen zur Verfügung gestellt, so gelten folgende Anforderungen als erfüllt:
+          <litera buchstabe="a)">Informationspflichten in Bezug auf die wesentlichen Merkmale der Reparaturdienstleistung gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 Buchstabe a und Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 Buchstabe a der Richtlinie 2011/83/EU und Artikel <verweis norm="Art. 22">22</verweis> Absatz 1 Buchstabe j der Richtlinie 2006/123/EG des Europäischen Parlaments und des Rates;</litera>
+          <litera buchstabe="b)">Informationspflichten in Bezug auf die Identität des Reparaturbetriebs und die Kontaktdaten gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 Buchstabe b und Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 Buchstaben b und c der Richtlinie 2011/83/EU, Artikel <verweis norm="Art. 22">22</verweis> Absatz 1 Buchstabe a der Richtlinie 2006/123/EG und Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 Buchstaben a, b und c der Richtlinie 2000/31/EG des Europäischen Parlaments und des Rates;</litera>
+          <litera buchstabe="c)">Informationspflichten in Bezug auf den Preis gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 Buchstabe c und Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 Buchstabe e der Richtlinie 2011/83/EU sowie Artikel <verweis norm="Art. 22">22</verweis> Absatz 1 Buchstabe i und Absatz 3 Buchstabe a der Richtlinie 2006/123/EG;</litera>
+          <litera buchstabe="d)">Informationspflichten in Bezug auf die Modalitäten der Leistung und den Zeitpunkt der Erbringung der Reparaturdienstleistung gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 Buchstabe d und Artikel <verweis norm="Art. 6">6</verweis> Absatz 1 Buchstabe g der Richtlinie 2011/83/EU.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Reparaturverpflichtung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten stellen sicher, dass der Hersteller auf Verlangen eines Verbrauchers Waren, für die in den in Anhang II aufgeführten Rechtsakten der Union Anforderungen an die Reparierbarkeit festgelegt sind, in dem in diesen Rechtsakten festgelegten Umfang repariert.</satz>
+          <satz zahl="2">Der Hersteller ist nicht verpflichtet, solche Waren zu reparieren, wenn eine Reparatur unmöglich ist.</satz>
+          <satz zahl="3">Der Hersteller kann Reparaturen untervergeben, um seiner Reparaturverpflichtung nachzukommen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Reparatur nach Absatz 1 erfolgt gemäß den folgenden Bedingungen:
+          <litera buchstabe="a)">Sie erfolgt entweder unentgeltlich oder zu einem angemessenen Preis;</litera>
+          <litera buchstabe="b)">sie erfolgt innerhalb eines angemessenen Zeitraums ab dem Zeitpunkt, ab dem der Hersteller die Ware physisch in Besitz hat, die Ware erhalten hat oder vom Verbraucher Zugang zu der Ware erhalten hat;</litera>
+          <litera buchstabe="c)">der Hersteller kann dem Verbraucher für die Dauer der Reparatur unentgeltlich oder gegen eine angemessene Gebühr eine Ersatzware als Leihgabe zur Verfügung stellen, und</litera>
+          <litera buchstabe="d)">in Fällen, in denen die Reparatur unmöglich ist, kann der Hersteller dem Verbraucher eine überholte Ware anbieten.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Hat der gemäß Absatz 1 zur Reparatur verpflichtete Hersteller seinen Sitz außerhalb der Union, so erfüllt sein Bevollmächtigter in der Union die Verpflichtung des Herstellers.</satz>
+          <satz zahl="2">Hat der Hersteller in der Union keinen Bevollmächtigten, so erfüllt der Importeur der betreffenden Ware die Verpflichtung des Herstellers.</satz>
+          <satz zahl="3">Gibt es keinen Importeur, so erfüllt der Vertreiber der betreffenden Ware die Verpflichtung des Herstellers.</satz>
+          <satz zahl="4">Der Bevollmächtigte, der Importeur und der Vertreiber können Reparaturen untervergeben, um ihrer Reparaturverpflichtung nachzukommen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Hersteller, die Ersatzteile und Werkzeuge für Waren bereitstellen, die unter die in Anhang II aufgeführten Rechtsakte der Union fallen, bieten diese Ersatzteile und Werkzeuge zu einem angemessenen Preis an, der nicht von der Reparatur abschreckt.</absatz>
+        <absatz zahl="(5)">Hersteller oder gegebenenfalls Bevollmächtigte, Importeure oder Vertreiber, für die gemäß diesem Artikel eine Reparaturverpflichtung besteht, stellen sicher, dass die Verbraucher über eine frei zugängliche Website auf Informationen über die Richtpreise zugreifen können, die für die typische Reparatur von Waren berechnet werden, die unter die in Anhang II aufgeführten Rechtsakte der Union fallen.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Hersteller verwenden keine Vertragsklauseln und setzen keine Hardware- oder Softwaretechniken ein, die die Reparatur von Waren, die unter die in Anhang II aufgeführten Rechtsakte der Union fallen, behindern, es sei denn, dies ist durch legitime und objektive Faktoren wie den Schutz der Rechte des geistigen Eigentums nach Unionsrecht und nationalem Recht gerechtfertigt.</satz>
+          <satz zahl="2">Die Hersteller behindern insbesondere die Verwendung von Originalersatzteilen, gebrauchten Ersatzteilen, kompatiblen Ersatzteilen oder Ersatzteilen, die mittels 3D-Druck hergestellt wurden, durch unabhängige Reparaturbetriebe nicht, wenn diese Ersatzteile den Anforderungen des Unionsrechts bzw. des nationalen Rechts, beispielsweise den Anforderungen an die Produktsicherheit oder in Bezug auf das geistige Eigentum, entsprechen.</satz>
+          <satz zahl="3">Dieser Absatz gilt unbeschadet der besonderen Anforderungen der in Anhang II aufgeführten Rechtsakte der Union und unbeschadet des Unionsrechts und des nationalen Rechts zum Schutz der Rechte des geistigen Eigentums.</satz>
+        </absatz>
+        <absatz zahl="(7)">Der Hersteller darf die Reparatur von Waren, die unter die in Anhang II aufgeführten Rechtsakte der Union fallen, nicht allein deshalb ablehnen, weil eine frühere Reparatur von anderen Reparaturbetrieben oder anderen Personen vorgenommen wurde.</absatz>
+        <absatz zahl="(8)">Unbeschadet der Reparaturverpflichtung nach diesem Artikel können sich Verbraucher für Reparaturen an jeden Reparaturbetrieb ihrer Wahl wenden.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die Kommission erlässt gemäß Artikel <verweis norm="Art. 20">20</verweis> delegierte Rechtsakte zur Änderung von Anhang II, indem die Liste der Rechtsakte der Union, in denen Anforderungen an die Reparierbarkeit festgelegt sind, vor dem Hintergrund der regulatorischen Entwicklungen aktualisiert wird.</satz>
+          <satz zahl="2">Die Kommission erlässt diese delegierten Rechtsakte unverzüglich nach der Veröffentlichung des betreffenden Rechtsakts der Union, und spätestens zwölf Monate nach dieser Veröffentlichung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Information über die Reparaturverpflichtung</titel>
+      <text>Die Mitgliedstaaten stellen sicher, dass der Hersteller oder gegebenenfalls der Bevollmächtigte, der Importeur oder der Vertreiber mindestens für die gesamte Dauer ihrer Reparaturverpflichtung nach Artikel <verweis norm="Art. 5">5</verweis> Informationen über ihre Reparaturdienstleistungen in leicht zugänglicher, klarer und verständlicher Weise kostenlos bereitstellen.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Europäische Online-Plattform für Reparaturen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Eine Europäische Online-Plattform für Reparaturen (im Folgenden „Europäische Online-Plattform“) wird eingerichtet, um es Verbrauchern zu ermöglichen, Reparaturbetriebe sowie gegebenenfalls Verkäufer überholter Waren, Käufer fehlerhafter Waren zur Überholung oder von der lokalen Gemeinschaft getragene Reparaturinitiativen zu finden.</satz>
+          <satz zahl="2">Die Europäische Online-Plattform besteht aus den nationalen Sektionen, die die gemeinsame Online-Schnittstelle nutzen, und enthält Links zur den nationalen Online-Plattformen für Reparaturen (im Folgenden „nationale Online-Plattformen“) nach Absatz 3.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bis zum 31. Juli 2027 entwickelt die Kommission die gemeinsame Online-Schnittstelle für die Europäische Online-Plattform.</satz>
+          <satz zahl="2">Diese gemeinsame Online-Schnittstelle entspricht den Anforderungen nach Absatz 6 und ist in allen Amtssprachen der Union verfügbar.</satz>
+          <satz zahl="3">Die Kommission sorgt danach für die technische Wartung der gemeinsamen Online-Schnittstelle.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Mitgliedstaaten nutzen die gemeinsame Online-Schnittstelle nach Absatz 2 für ihre nationalen Sektionen.</satz>
+          <satz zahl="2">Mitgliedstaaten, die über mindestens eine — öffentliche oder private — nationale Online-Plattform verfügen, die ihr gesamtes Hoheitsgebiet abdeckt und den Bestimmungen nach Absatz 6 entspricht, sind jedoch nicht verpflichtet, eine nationale Sektion auf der europäischen Online-Plattform einzurichten.</satz>
+          <satz zahl="3">Stattdessen enthält die Europäische Online-Plattform Links zu derartigen nationalen Online-Plattformen.</satz>
+          <satz zahl="4">Die Mitgliedstaaten stellen sicher, dass ihre nationalen Online-Plattformen bis zum 31. Juli 2027 betriebsbereit sind.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten können den Nutzungsbereich ihrer nationalen Sektion auf der Europäischen Online-Plattform oder gegebenenfalls ihrer nationalen Online-Plattform erweitern, um nicht nur Reparaturbetriebe, sondern auch Verkäufer von überholten Waren, Käufer fehlerhafter Waren zur Überholung oder von der lokalen Gemeinschaft getragene Reparaturinitiativen zu erfassen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Nutzung der nationalen Sektionen und der nationalen Online-Plattformen im Rahmen der Europäischen Online-Plattform ist für die Verbraucher kostenlos.</satz>
+          <satz zahl="2">Die Registrierung erfolgt für Reparaturbetriebe und gegebenenfalls für Verkäufer von überholten Waren, Käufer fehlerhafter Waren zur Überholung oder von der lokalen Gemeinschaft getragene Reparaturinitiativen freiwillig.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die nationalen Sektionen, die die gemeinsame Online-Schnittstelle nutzen, und die nationalen Online-Plattformenmüssen:
+          <litera buchstabe="a)">Suchfunktionen betreffend die Waren, den Standort der Reparaturdienstleistungen, einschließlich einer kartengestützten Funktion, die grenzüberschreitende Erbringung von Dienstleistungen, die Reparaturbedingungen, einschließlich der Dauer der Reparatur, der Verfügbarkeit vorübergehender Ersatzwaren und des Ortes der Übergabe der Waren zur Reparatur, die Verfügbarkeit und die Bedingungen von Nebenleistungen, darunter Entfernung, Montage und Transport, die von Reparaturbetrieben angeboten werden, sowie geltende europäische oder nationale Qualitätsstandards für Reparaturen umfassen;</litera>
+          <litera buchstabe="b)">gegebenenfalls eine Suchfunktion umfassen, mit der Verkäufer von überholten Waren, Käufer fehlerhafter Waren zur Überholung oder von der lokalen Gemeinschaft getragene Reparaturinitiativen gefunden werden können;</litera>
+          <litera buchstabe="c)">Verbrauchern ermöglichen, das Europäische Formular für Reparaturinformationen von Reparaturbetrieben, die dieses anbieten, anzufordern;</litera>
+          <litera buchstabe="d)">regelmäßige Aktualisierungen von Kontaktinformationen und -diensten durch Reparaturbetriebe ermöglichen;</litera>
+          <litera buchstabe="e)">Reparaturbetrieben ermöglichen anzugeben, ob sie geltende Unions- oder nationale Qualitätsstandards einhalten;</litera>
+          <litera buchstabe="f)">Zugänglichkeit über nationale Websites ermöglichen, die mit dem durch die Verordnung (EU) 2018/1724 des Europäischen Parlaments und des Rates eingerichteten einheitlichen digitalen Zugangstor verbunden sind;</litera>
+          <litera buchstabe="g)">barrierefreie Zugänglichkeit für Personen mit Behinderungen sicherstellen und</litera>
+          <litera buchstabe="h)">Kontaktformulare für Nutzer zum Melden technischer Probleme im Zusammenhang mit der Funktionsfähigkeit der Europäischen Online-Plattform sowie von Unstimmigkeiten betreffend die von Reparaturbetrieben und gegebenenfalls Verkäufern von überholten Waren, Käufern fehlerhafter Waren zur Überholung oder von der lokalen Gemeinschaft getragenen Reparaturinitiativen bereitgestellten Informationen zur Verfügung stellen.</litera>
+        </absatz>
+        <absatz zahl="(7)">Die Europäische Online-Plattform ermöglicht die Erhebung nicht personenbezogener Daten in Bezug auf die Funktionstüchtigkeit der nationalen Sektionen.</absatz>
+        <absatz zahl="(8)">Die Mitgliedstaaten und die Kommission ergreifen geeignete Maßnahmen, um Verbraucher, relevante Wirtschaftsakteure und Verkäufer über die Verfügbarkeit der Europäischen Online-Plattform zu informieren.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Expertengruppe</titel>
+      <text>
+        <satz zahl="1">Die Kommission richtet eine sich aus Vertretern aller Mitgliedstaaten zusammensetzende Expertengruppe ein und unterstellt sie dem Vorsitz eines Vertreters der Kommission.</satz>
+        <satz zahl="2">Die Aufgabe der Expertengruppe besteht darin, die Kommission in Bezug auf die Gestaltung und die Funktionsfähigkeit der Europäischen Online-Plattform und ihrer nationalen Sektionen zu beraten.</satz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Nationale Kontaktstellen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten teilen der Kommission bis zum 31. Juli 2026 Folgendes mit:
+          <litera buchstabe="a)">die nationale Kontaktstelle, die sie für die Europäische Online-Plattform benannt haben, oder</litera>
+          <litera buchstabe="b)">die nationalen Online-Plattformen, die sie nach Artikel <verweis norm="Art. 7">7</verweis> Absatz 3 eingerichtet haben oder einrichten werden.</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bis zum 31. Juli 2026 können die Mitgliedstaaten, die die nationalen Sektionen der Europäischen Online-Plattform nutzen, im Einklang mit dem Unionsrecht Bedingungen für den Zugang zu ihren nationalen Sektionen für die Registrierung für Reparaturbetriebe und gegebenenfalls Verkäufer von überholten Waren, Käufer fehlerhafter Waren zur Überholung und von der örtlichen Bevölkerung getragene Reparaturinitiativen festlegen.</satz>
+          <satz zahl="2">Mit solchen Bedingungen können insbesondere eine vorherige Genehmigung der Registrierung in der nationalen Sektion durch die nationale Kontaktstelle oder Anforderungen an die beruflichen Qualifikationen vorgeschrieben werden.</satz>
+          <satz zahl="3">Diese Mitgliedstaaten unterrichten die Kommission bis zu diesem Datum über alle angenommenen Zugangsbedingungen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten, die die nationalen Sektionen der Europäischen Online-Plattform nutzen und die Bedingungen nach Absatz 2 dieses Artikels anwenden, sorgen dafür, dass ihre nationalen Sektionen binnen sechs Monaten ab dem Tag, an dem die Kommission die gemeinsame Online-Schnittstelle nach Artikel <verweis norm="Art. 7">7</verweis> Absatz 2 bereitstellt, betriebsbereit sind.</absatz>
+        <absatz zahl="(4)">Die nationalen Kontaktstellen sind verantwortlich für folgende Aufgaben:
+          <litera buchstabe="a)">Bereitstellung des Zugangs zu ihrer nationalen Sektion für die Registrierung für Reparaturbetriebe und gegebenenfalls für Verkäufer von überholten Waren, Käufer fehlerhafter Waren zur Überholung und von der lokalen Gemeinschaft getragene Reparaturinitiativen;</litera>
+          <litera buchstabe="b)">Gewährleistung der Einhaltung aller von den Mitgliedstaaten nach Absatz 2 festgelegten Zugangsbedingungen; und</litera>
+          <litera buchstabe="c)">Unterstützung der Kommission beim Betrieb der nationalen Sektionen der Europäischen Online-Plattform.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Maßnahmen für Kleinstunternehmen, kleine und mittlere Unternehmen</titel>
+      <text>Die Kommission erlässt gegebenenfalls Leitlinien, um insbesondere Kleinstunternehmen sowie kleine und mittlere Unternehmen bei der Einhaltung der in dieser Richtlinie festgelegten Anforderungen und Verpflichtungen zu unterstützen.</text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Durchsetzung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten sorgen dafür, dass angemessene und wirksame Mittel vorhanden sind, mit denen die Einhaltung dieser Richtlinie sichergestellt wird.</absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannten Mittel schließen Vorschriften ein, nach denen eine oder mehrere der folgenden nach den nationalen Rechtsvorschriften bestimmten Einrichtungen die Gerichte oder die zuständigen Verwaltungsbehörden des jeweiligen Mitgliedstaats nach Maßgabe des jeweiligen nationalen Rechts anrufen kann oder können, um die Anwendung der nationalen Vorschriften zur Umsetzung dieser Richtlinie sicherzustellen:
+          <litera buchstabe="a)">staatliche Stellen oder ihre Vertreter;</litera>
+          <litera buchstabe="b)">Organisationen, die ein berechtigtes Interesse am Schutz der Verbraucher oder der Umwelt haben;</litera>
+          <litera buchstabe="c)">Berufsverbände, die ein berechtigtes Interesse daran haben, tätig zu werden.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Verbraucherinformationen</titel>
+      <text>Die Mitgliedstaaten ergreifen geeignete Maßnahmen, um sicherzustellen, dass den Verbrauchern Informationen über die Verbraucherrechte gemäß dieser Richtlinie und über die Mittel zur Durchsetzung dieser Rechte zur Verfügung stehen, auch auf nationalen Websites, die mit dem durch die Verordnung (EU) 2018/1724 eingerichteten einheitlichen digitalen Zugangstor verbunden sind.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Maßnahmen der Mitgliedstaaten zur Förderung der Reparatur</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten ergreifen mindestens eine Maßnahme zur Förderung der Reparatur.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitgliedstaaten teilen der Kommission bis zum 31. Juli 2029 eine oder mehrere nach Absatz 1 getroffene Maßnahmen mit.</satz>
+          <satz zahl="2">Die Kommission macht Informationen über die von den Mitgliedstaaten mitgeteilten Maßnahmen öffentlich zugänglich.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Zwingender Charakter</titel>
+      <text>
+        <absatz zahl="(1)">Sofern diese Richtlinie nichts anderes bestimmt, ist jede vertragliche Vereinbarung, die die Anwendung nationaler Maßnahmen zur Umsetzung dieser Richtlinie zum Nachteil des Verbrauchers ausschließt, davon abweicht oder deren Wirkungen abändert, für den Verbraucher nicht verbindlich.</absatz>
+        <absatz zahl="(2)">Diese Richtlinie hindert den Reparaturbetrieb nicht daran, den Verbrauchern Vertragsbedingungen anzubieten, die über den in dieser Richtlinie vorgesehenen Schutz hinausgehen.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten erlassen Vorschriften über Sanktionen, die bei Verstößen gegen die gemäß Artikel <verweis norm="Art. 4">4</verweis>, <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> erlassenen nationalen Vorschriften zu verhängen sind, und treffen alle für die Anwendung der Sanktionen erforderlichen Maßnahmen.</satz>
+        <satz zahl="2">Die vorgesehenen Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.</satz>
+        <satz zahl="3">Die Mitgliedstaaten teilen der Kommission diese Vorschriften und Maßnahmen bis zum 31. Juli 2026 mit und melden ihr unverzüglich alle diesbezüglichen Änderungen.</satz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Änderung der Richtlinie (EU) 2019/771</titel>
+      <text>Die Richtlinie (EU) 2019/771 wird wie folgt geändert:
+        <nummer zahl="1.">Artikel <verweis norm="Art. 7">7</verweis> Absatz 1 Buchstabe d erhält folgende Fassung:
+          <litera buchstabe="„d)">hinsichtlich ihrer Menge, Qualität und sonstigen Merkmale — einschließlich ihrer Haltbarkeit, Reparierbarkeit, Funktionalität, Kompatibilität und Sicherheit — dem entsprechen, was bei Waren der gleichen Art üblich ist und was der Verbraucher in Anbetracht der Art der Waren und unter Berücksichtigung öffentlicher Erklärungen, die von dem Verkäufer oder im Auftrag des Verkäufers oder einer anderen Person in vorhergehenden Gliedern der Vertragskette einschließlich des Herstellers, insbesondere in der Werbung oder auf dem Etikett, abgegeben wurden, vernünftigerweise erwarten kann.“</litera>
+        </nummer>
+        <nummer zahl="2.">Artikel <verweis norm="Art. 10">10</verweis> wird wie folgt geändert:
+          <litera buchstabe="a)">Folgender Absatz wird eingefügt: „(2a) Erfolgt gemäß Artikel <verweis norm="Art. 13">13</verweis> Absatz 2 eine Nachbesserung als Abhilfe, um den vertragsgemäßen Zustand der Waren herzustellen, so wird der Haftungszeitraum einmal um zwölf Monate verlängert.“</litera>
+          <litera buchstabe="b)">Absatz 3 erhält folgende Fassung: „(3) Die Mitgliedstaaten können längere Fristen beibehalten oder einführen als in den Absätzen 1, 2 und 2a vorgesehen.“</litera>
+          <litera buchstabe="c)">Folgender Absatz wird eingefügt: „(5a) Die Mitgliedstaaten, die entweder keine festen Fristen für die Haftung des Verkäufers nach Absatz 3 festlegen oder lediglich eine Verjährungsfrist für die Abhilfen nach Absatz 5 vorsehen, können von Absatz 2a unter der Voraussetzung abweichen, dass sie gewährleisten, dass die Haftung des Verkäufers oder die Verjährungsfrist für die Abhilfen im Falle einer Nachbesserung mindestens drei Jahre beträgt.“</litera>
+        </nummer>
+        <nummer zahl="3.">In Artikel <verweis norm="Art. 13">13</verweis> wird folgender Absatz eingefügt: „(2a) Bevor der Verkäufer die Abhilfe erbringt, um den vertragsgemäßen Zustand der Ware herzustellen, informiert er den Verbraucher über das Recht des Verbrauchers, zwischen Nachbesserung und Ersatzlieferung zu wählen, sowie über die mögliche Verlängerung des Haftungszeitraums nach Artikel <verweis norm="Art. 10">10</verweis> Absatz 2a.“</nummer>
+        <nummer zahl="4.">Artikel <verweis norm="Art. 14">14</verweis> Absatz 1 erhält folgende Fassung: „(1) Eine Nachbesserung oder die Ersatzlieferung wird wie folgt vorgenommen:
+          <litera buchstabe="a)">unentgeltlich;</litera>
+          <litera buchstabe="b)">innerhalb einer angemessenen Frist ab dem Zeitpunkt, zu dem der Verbraucher den Verkäufer über die Vertragswidrigkeit unterrichtet hat;</litera>
+          <litera buchstabe="c)">ohne erhebliche Unannehmlichkeiten für den Verbraucher, wobei die Art der Waren sowie der Zweck, für den der Verbraucher die Waren benötigt, zu berücksichtigen sind.</litera>
+          <zeilenumbruch/>Während der Nachbesserung kann der Verkäufer, abhängig von den besonderen Eigenschaften der entsprechenden Warenkategorie, insbesondere dem Bedarf des Verbrauchers, solche Waren ständig verfügbar zu haben, dem Verbraucher unentgeltlich eine Ersatzware, auch eine überholte Ware, als Leihgabe zur Verfügung stellen.<zeilenumbruch/>Der Verkäufer kann, auf ausdrücklichen Wunsch des Verbrauchers, zur Erfüllung seiner Verpflichtung, die Ware zu ersetzen, eine überholte Ware bereitstellen.“
+        </nummer>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Änderung der Richtlinie (EU) 2020/1828</titel>
+      <text>In Anhang I der Richtlinie (EU) 2020/1828 wird folgende Nummer angefügt: „70.Richtlinie (EU) 2024/1799 des Europäischen Parlaments und des Rates vom 13. Juni 2024 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828 (ABl. L, 2024/1799, 10.7.2024, ELI: http://data.europa.eu/eli/dir/2024/1799/oj).“</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Änderung der Verordnung (EU) 2017/2394</titel>
+      <text>Im Anhang der Verordnung (EU) 2017/2394 wird folgende Nummer angefügt: „30.Richtlinie (EU) 2024/1799 des Europäischen Parlaments und des Rates vom 13. Juni 2024 über gemeinsame Vorschriften zur Förderung der Reparatur von Waren und zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinien (EU) 2019/771 und (EU) 2020/1828 (ABl. L, 2024/1799, 10.7.2024, ELI: http://data.europa.eu/eli/dir/2024/1799/oj).“</text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Berichterstattung durch die Kommission und Überprüfung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bis zum 31. Juli 2031 legt die Kommission einen Bericht über die Anwendung dieser Richtlinie vor.</satz>
+          <satz zahl="2">In dem Bericht werden der Beitrag dieser Richtlinie, und insbesondere von Artikel <verweis norm="Art. 5">5</verweis> und Artikel <verweis norm="Art. 16">16</verweis>, zur Förderung der Reparatur im Binnenmarkt, unter anderem der Reparatur von Waren, für die Anforderungen an die Reparierbarkeit außerhalb der gesetzlichen Garantie bestehen, sowie zur Entscheidung der Verbraucher für eine Reparatur im Rahmen der gesetzlichen Garantie bewertet und die Auswirkungen dieser Richtlinie auf Unternehmen und Verbraucher geprüft.</satz>
+        </absatz>
+        <absatz zahl="(2)">In dem Bericht wird ferner die Wirksamkeit von Anreizen für eine Entscheidung für eine Reparatur, einschließlich einer Verlängerung der gesetzlichen Garantie, bewertet, sowie geprüft, ob es erforderlich ist, gewerbliche Garantien auf Reparaturdienstleistungen zu fördern und Vorschriften zur Haftung des Reparaturbetriebs für die Reparatur zu erlassen.</absatz>
+        <absatz zahl="(3)">In Bezug auf Artikel <verweis norm="Art. 7">7</verweis> wird in dem Bericht die Wirksamkeit der Europäischen Online-Plattform auf der Grundlage von Informationen über die Anzahl der aktiven Reparaturdienstleister und über die Anzahl der Verbraucher, die auf die Europäische Online-Plattform zugegriffen haben, bewertet.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Kommission übermittelt den Bericht dem Europäischen Parlament, dem Rat, dem Europäischen Wirtschafts- und Sozialausschuss und dem Ausschuss der Regionen.</satz>
+          <satz zahl="2">Die Mitgliedstaaten übermitteln der Kommission die zur Ausarbeitung dieses Berichts erforderlichen Informationen.</satz>
+          <satz zahl="3">Diesem Bericht wird gegebenenfalls ein Gesetzgebungsvorschlag beigefügt.</satz>
+        </absatz>
+        <absatz zahl="(5)">Der erforderliche Grad der Harmonisierung, der benötigt wird, um gleiche Wettbewerbsbedingungen für Unternehmen im Binnenmarkt zu gewährleisten, unter anderen die Konvergenz und die Divergenz der nationalen Rechtsvorschriften der Mitgliedstaaten, insbesondere bei den Haftungszeiträumen, sind im Zusammenhang mit der Überprüfung nach Artikel <verweis norm="Art. 25">25</verweis> der Richtlinie (EU) 2019/771 zu bewerten.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel festgelegten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Befugnis zum Erlass der in Artikel <verweis norm="Art. 5">5</verweis> Absatz 9 genannten delegierten Rechtsakte wird der Kommission für einen Zeitraum von sechs Jahren ab dem 31. August 2024 übertragen.</satz>
+          <satz zahl="2">Die Kommission erstellt spätestens neun Monate vor Ablauf des Zeitraums von sechs Jahren einen Bericht über die Befugnisübertragung.</satz>
+          <satz zahl="3">Die Befugnisübertragung verlängert sich stillschweigend um Zeiträume gleicher Länge, es sei denn, das Europäische Parlament oder der Rat widersprechen einer solchen Verlängerung spätestens drei Monate vor Ablauf des jeweiligen Zeitraums.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 9 kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="3">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem im Beschluss über den Widerruf angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="4">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Vor dem Erlass eines delegierten Rechtsakts konsultiert die Kommission die von den einzelnen Mitgliedstaaten benannten Sachverständigen im Einklang mit den in der Interinstitutionellen Vereinbarung vom 13. April 2016 über bessere Rechtsetzung niedergelegten Grundsätzen.</absatz>
+        <absatz zahl="(5)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 9 erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von zwei Monaten nach Übermittlung dieses Rechtsakts an das Europäische Parlament und den Rat Einwände erhoben haben oder wenn vor Ablauf dieser Frist das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Übergangsbestimmungen</titel>
+      <text>Artikel <verweis norm="Art. 16">16</verweis> dieser Richtlinie gilt nicht für Kaufverträge, die vor dem 31. Juli 2026 geschlossen wurden.</text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten setzen die erforderlichen Rechts- und Verwaltungsvorschriften in Kraft, die erforderlich sind, um dieser Richtlinie spätestens bis zum 31. Juli 2026 nachzukommen.</satz>
+            <satz zahl="2">Sie setzen die Kommission unverzüglich davon in Kenntnis.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bei Erlass dieser Vorschriften nehmen die Mitgliedstaaten in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+            <satz zahl="2">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Die Mitgliedstaaten wenden diese Vorschriften ab dem 31. Juli 2026 an.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten nationalen Vorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

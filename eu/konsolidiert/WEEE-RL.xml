@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Richtlinie 2012/19/EU des Europäischen Parlaments und des Rates vom 4. Juli 2012 über Elektro- und Elektronik-Altgeräte (Neufassung)</langtitel>
+    <kurztitel>WEEE-RL</kurztitel>
+    <fundstelle>ABl. L 197 vom 24.7.2012, S. 38</fundstelle>
+    <ausfertigung>2012-07-04</ausfertigung>
+    <fassung art="konsolidiert" stichtag="2024-04-08"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02012L0019-20240408"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:51:15Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>Artikel 1</bezeichnung>
+      <titel>Gegenstand</titel>
+      <text>Mit dieser Richtlinie werden Maßnahmen zum Schutz der Umwelt und der menschlichen Gesundheit festgelegt, mit denen in Übereinstimmung mit den Artikeln <verweis norm="Art. 1">1</verweis> und <verweis norm="Art. 4">4</verweis> der Richtlinie 2008/98/EG die schädlichen Auswirkungen der Entstehung und Bewirtschaftung von Elektro- und Elektronik-Altgeräten vermieden oder verringert, die Gesamtauswirkungen der Ressourcennutzung reduziert und die Effizienz der Ressourcennutzung verbessert werden sollen, wodurch zur nachhaltigen Entwicklung beigetragen wird.</text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Artikel 2</bezeichnung>
+      <titel>Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Diese Richtlinie gilt wie folgt für Elektro- und Elektronikgeräte:
+          <litera buchstabe="a)">
+            <satz zahl="1">ab dem 13. August 2012 bis zum 14. August 2018 (Übergangsfrist) vorbehaltlich Absatz 3 für Elektro- und Elektronikgeräte, die unter die Gerätekategorien des Anhangs I fallen.</satz>
+            <satz zahl="2">Anhang II enthält eine nicht abschließende Liste mit Elektro- und Elektronikgeräten, die unter die Gerätekategorien des Anhangs I fallen;</satz>
+          </litera>
+          <litera buchstabe="b)">
+            <satz zahl="1">ab dem 15. August 2018 vorbehaltlich der Absätze 3 und 4 für sämtliche Elektro- und Elektronikgeräte.</satz>
+            <satz zahl="2">Sämtliche Elektro- und Elektronikgeräte sind in die Gerätekategorien des Anhangs III einzustufen.</satz>
+            <satz zahl="3">Anhang IV enthält eine nicht abschließende Liste mit Elektro- und Elektronikgeräten, die unter die Gerätekategorien des Anhangs III fallen (offener Anwendungsbereich).</satz>
+          </litera>
+        </absatz>
+        <absatz zahl="(2)">Diese Richtlinie gilt unbeschadet der Rechtsvorschriften der Union in Bezug auf Sicherheit, Gesundheitsschutz und chemische Stoffe, insbesondere der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Chemikalienagentur, und unbeschadet einschlägiger Rechtsvorschriften der Union über Abfallbewirtschaftung oder über Produktkonzeption.</absatz>
+        <absatz zahl="(3)">Diese Richtlinie gilt nicht für folgende Elektro- und Elektronikgeräte:
+          <litera buchstabe="a)">Geräte, die für den Schutz der wesentlichen Sicherheitsinteressen der Mitgliedstaaten erforderlich sind, einschließlich Waffen, Munition und Kriegsmaterial, die eigens für militärische Zwecke bestimmt sind;</litera>
+          <litera buchstabe="b)">Geräte, die speziell als Teil eines anderen Gerätetyps, der vom Geltungsbereich dieser Richtlinie ausgenommen ist oder nicht in den Geltungsbereich dieser Richtlinie fällt, konzipiert und darin eingebaut sind und ihre Funktion nur als Teil dieses anderen Geräts erfüllen können;</litera>
+          <litera buchstabe="c)">Glühbirnen.</litera>
+        </absatz>
+        <absatz zahl="(4)">Zusätzlich zu den in Absatz 3 genannten Geräten gilt diese Richtlinie ab dem 15. August 2018 nicht für die folgenden Elektro- und Elektronikgeräte:
+          <litera buchstabe="a)">Ausrüstungsgegenstände für einen Einsatz im Weltraum;</litera>
+          <litera buchstabe="b)">ortsfeste industrielle Großwerkzeuge;</litera>
+          <litera buchstabe="c)">ortsfeste Großanlagen, ausgenommen Geräte, die nicht speziell als Teil dieser Anlagen konzipiert und darin eingebaut sind;</litera>
+          <litera buchstabe="d)">Verkehrsmittel zur Personen- oder Güterbeförderung mit Ausnahme von elektrischen Zweirad-Fahrzeugen, die nicht typgenehmigt sind;</litera>
+          <litera buchstabe="e)">bewegliche Maschinen, die nicht für den Straßenverkehr bestimmt sind und ausschließlich zur professionellen Nutzung zur Verfügung gestellt werden;</litera>
+          <litera buchstabe="f)">Geräte, die ausschließlich zu Zwecken der Forschung und Entwicklung speziell entworfen wurden und nur auf zwischenbetrieblicher Ebene bereitgestellt werden;</litera>
+          <litera buchstabe="g)">medizinische Geräte und In-vitro-Diagnostika, wenn zu erwarten ist, dass diese vor Ablauf ihrer Lebensdauer infektiös werden, und aktive implantierbare medizinische Geräte.</litera>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Kommission überprüft spätestens bis zum 14. August 2015 den Geltungsbereich dieser Richtlinie gemäß Absatz 1 Buchstabe b, einschließlich der Kriterien für die Unterscheidung zwischen Großgeräten und Kleingeräten in Anhang III, und legt dem Europäischen Parlament und dem Rat einen diesbezüglichen Bericht vor.</satz>
+          <satz zahl="2">Dem Bericht wird gegebenenfalls ein Gesetzgebungsvorschlag beifügt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Artikel 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Im Sinne dieser Richtlinie bezeichnet der Ausdruck
+          <litera buchstabe="a)">„Elektro- und Elektronikgeräte“ Geräte, die zu ihrem ordnungsgemäßen Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängig sind, und Geräte zur Erzeugung, Übertragung und Messung solcher Ströme und Felder, die für den Betrieb mit Wechselstrom von höchstens 1000 Volt bzw. Gleichstrom von höchstens 1500 Volt ausgelegt sind;</litera>
+          <litera buchstabe="b)">„ortsfeste industrielle Großwerkzeuge“ eine groß angelegte Anordnung von Maschinen, Geräten und/oder Bauteilen, die für eine bestimmte Anwendung gemeinsam eine Funktion erfüllen, die von Fachpersonal dauerhaft an einem bestimmten Ort installiert und abgebaut werden und die von Fachpersonal in einer industriellen Fertigungsanlage oder einer Forschungs- und Entwicklungsanlage eingesetzt und instand gehalten werden;</litera>
+          <litera buchstabe="c)">„ortsfeste Großanlage“ eine groß angelegte Kombination von Geräten unterschiedlicher Art und gegebenenfalls weiteren Einrichtungen, die
+            <litera buchstabe="i)">von Fachpersonal montiert, installiert und abgebaut werden,</litera>
+            <litera buchstabe="ii)">dazu bestimmt sind, auf Dauer als Teil eines Gebäudes oder Bauwerks an einem vorbestimmten und eigens dafür vorgesehenen Standort betrieben zu werden, und</litera>
+            <litera buchstabe="iii)">nur durch die gleichen speziell konstruierten Geräte ersetzt werden können;</litera>
+          </litera>
+          <litera buchstabe="d)">„mobile Maschinen“ Maschinen mit eigener Energieversorgung, die beim Betrieb entweder beweglich sein müssen oder kontinuierlich oder halbkontinuierlich zu verschiedenen festen Betriebsorten bewegt werden müssen;</litera>
+          <litera buchstabe="e)">„Elektro- und Elektronik-Altgeräte“ Elektro- und Elektronikgeräte, die im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Absatz 1 der Richtlinie 2008/98/EG als Abfall gelten, einschließlich aller Bauteile, Unterbaugruppen und Verbrauchsmaterialien, die zum Zeitpunkt der Entledigung Teil des Produkts sind;</litera>
+          <litera buchstabe="f)">„Hersteller“ jede natürliche oder juristische Person, die, unabhängig von der Verkaufsmethode, einschließlich der Fernkommunikationstechnik im Sinne der Richtlinie 97/7/EG des Europäischen Parlaments und des Rates vom 20. Mai 1997 über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz,
+            <litera buchstabe="i)">in einem Mitgliedstaat niedergelassen ist und Elektro- und Elektronikgeräte unter ihrem eigenen Namen oder Warenzeichen herstellt oder Elektro- und Elektronikgeräte konzipieren oder herstellen lässt und sie unter ihrem Namen oder Warenzeichen innerhalb des Hoheitsgebiets dieses Mitgliedstaats vermarktet,</litera>
+            <litera buchstabe="ii)">in einem Mitgliedstaat niedergelassen ist und im Hoheitsgebiet dieses Mitgliedstaats Geräte anderer Anbieter unter ihrem eigenen Namen oder Warenzeichen weiterverkauft, wobei der Weiterverkäufer nicht als „Hersteller“ anzusehen ist, sofern der Markenname des Herstellers gemäß Ziffer i auf dem Gerät erscheint,</litera>
+            <litera buchstabe="iii)">in einem Mitgliedstaat niedergelassen ist und auf dem Markt dieses Mitgliedstaats Elektro- oder Elektronikgeräte aus einem Drittland oder aus einem anderen Mitgliedstaat gewerblich in Verkehr bringt oder</litera>
+            <litera buchstabe="iv)">in einem Mitgliedstaat Elektro- oder Elektronikgeräte mit Hilfe der Fernkommunikationstechnik direkt an private Haushalte oder andere Nutzer als private Haushalte vertreibt und in einem anderen Mitgliedstaat oder in einem Drittland niedergelassen ist.</litera>
+            <zeilenumbruch/>Wer ausschließlich aufgrund oder im Rahmen einer Finanzierungsvereinbarung Mittel bereitstellt, gilt nicht als „Hersteller“, sofern er nicht auch als Hersteller im Sinne der Ziffern i bis iv auftritt;
+          </litera>
+          <litera buchstabe="g)">
+            <satz zahl="1">„Vertreiber“ jede natürliche oder juristische Person in der Lieferkette, die Elektro- und Elektronikgeräte auf dem Markt bereitstellt.</satz>
+            <satz zahl="2">Diese Begriffsbestimmung schließt nicht aus, dass ein Vertreiber gleichzeitig ein Hersteller im Sinne des Buchstaben f sein kann;</satz>
+          </litera>
+          <litera buchstabe="h)">
+            <satz zahl="1">„Elektro- und Elektronik-Altgeräte aus privaten Haushalten“ Elektro- und Elektronik-Altgeräte, die aus privaten Haushalten stammen, und Elektro- und Elektronik-Altgeräte, die aus Gewerbe, Industrie, Verwaltung und sonstigen Bereichen stammen und die aufgrund ihrer Beschaffenheit und Menge mit denen aus privaten Haushalten vergleichbar sind.</satz>
+            <satz zahl="2">Abfälle von Elektro- und Elektronikgeräten, die potenziell sowohl von privaten Haushalten als auch anderen Nutzern als privaten Haushalten genutzt werden, gelten in jedem Fall als Elektro- und Elektronik-Altgeräte aus privaten Haushalten;</satz>
+          </litera>
+          <litera buchstabe="i)">„Finanzierungsvereinbarung“ einen Kredit-, Leasing-, Miet- oder Ratenkaufvertrag oder eine derartige Vereinbarung über ein Gerät, unabhängig davon, ob die Bedingungen dieses Vertrags oder dieser Vereinbarung oder eines Zusatzvertrags oder einer Zusatzvereinbarung vorsehen, dass eine Übertragung des Eigentums an diesem Gerät stattfindet oder stattfinden kann;</litera>
+          <litera buchstabe="j)">„Bereitstellung auf dem Markt“ jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, Verbrauch oder zur Verwendung auf dem Markt eines Mitgliedstaats im Rahmen einer gewerblichen Tätigkeit;</litera>
+          <litera buchstabe="k)">„Inverkehrbringen“ die erstmalige Bereitstellung eines Produkts auf dem Markt innerhalb des Hoheitsgebiets eines Mitgliedstaats auf gewerblicher Grundlage;</litera>
+          <litera buchstabe="l)">
+            <satz zahl="1">„Entfernen“ die manuelle, mechanische, chemische oder metallurgische Bearbeitung, in deren Folge im Laufe des Behandlungsverfahrens gefährliche Stoffe, Gemische oder Bestandteile in einem unterscheidbaren Strom erhalten werden oder einen unterscheidbaren Teil eines Stromes bilden.</satz>
+            <satz zahl="2">Stoffe, Gemische oder Bestandteile gelten dann als unterscheidbar, wenn sie überwacht werden können, um ihre umweltgerechte Behandlung zu überprüfen;</satz>
+          </litera>
+          <litera buchstabe="m)">„medizinisches Gerät“ ein Medizinprodukt oder ein Zubehör im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe a bzw. Buchstabe b der Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, das ein Elektro- oder Elektronikgerät ist;</litera>
+          <litera buchstabe="n)">„In-vitro-Diagnostikum“ ein In-vitro-Diagnostikum oder ein Zubehör im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe b bzw. Buchstabe c der Richtlinie 98/79/EG des Europäischen Parlaments und des Rates vom 27. Oktober 1998 über In-vitro-Diagnostika, das ein Elektro- oder Elektronikgerät ist;</litera>
+          <litera buchstabe="o)">„aktives implantierbares medizinisches Gerät“ ein aktives implantierbares medizinisches Gerät im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Absatz 2 Buchstabe c der Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, das ein Elektro- oder Elektronikgerät ist.</litera>
+        </absatz>
+        <absatz zahl="(2)">Zusätzlich gelten die Begriffsbestimmungen für „gefährlicher Abfall“, „Sammlung“, „getrennte Sammlung“, „Vermeidung“, „Wiederverwendung“, „Behandlung“, „Verwertung“, „Vorbereitung zur Wiederverwendung“, „Recycling“ und „Beseitigung“ gemäß Artikel <verweis norm="Art. 3">3</verweis> der Richtlinie 2008/98/EG.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Artikel 4</bezeichnung>
+      <titel>Produktkonzeption</titel>
+      <text>
+        <satz zahl="1">Unbeschadet der Anforderungen der Rechtsvorschriften der Union über das ordnungsgemäße Funktionieren des Binnenmarkts und die Produktkonzeption, einschließlich der Richtlinie 2009/125/EG, unterstützen die Mitgliedstaaten die Zusammenarbeit zwischen Herstellern und Betreibern von Recycling-Betrieben sowie Maßnahmen zur Förderung der Konzeption und Produktion von Elektro- und Elektronikgeräten, um insbesondere die Wiederverwendung, Demontage und Verwertung von Elektro- und Elektronik-Altgeräten, ihren Bauteilen und Werkstoffen zu erleichtern.</satz>
+        <satz zahl="2">In diesem Zusammenhang ergreifen die Mitgliedstaaten geeignete Maßnahmen, damit die im Rahmen der Richtlinie 2009/125/EG festgelegten Anforderungen an die umweltgerechte Gestaltung zur Erleichterung der Wiederverwendung und Behandlung von Elektro- und Elektronik-Altgeräten angewandt werden und die Hersteller die Wiederverwendung von Elektro- und Elektronik-Altgeräten nicht durch besondere Konstruktionsmerkmale oder Herstellungsprozesse verhindern, es sei denn, dass die Vorteile dieser besonderen Konstruktionsmerkmale oder Herstellungsprozesse überwiegen, beispielsweise im Hinblick auf den Umweltschutz und/oder Sicherheitsvorschriften.</satz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>Artikel 5</bezeichnung>
+      <titel>Getrennte Sammlung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten erlassen geeignete Maßnahmen, um die Entsorgung von Elektro- und Elektronik-Altgeräten in der Form von unsortiertem Siedlungsabfall möglichst gering zu halten, die ordnungsgemäße Behandlung sämtlicher gesammelter Elektro- und Elektronik-Altgeräte sicherzustellen und eine hohe Quote getrennt gesammelter Elektro- und Elektronik-Altgeräte, besonders und in erster Linie Wärmeüberträger, die Ozon abbauende Stoffe und fluorierte Treibhausgase enthalten, Leuchtstofflampen, die Quecksilber enthalten, Photovoltaikmodule und kleine Geräte im Sinne der Kategorien 5 und 6 des Anhangs III, zu erreichen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Bei Elektro- und Elektronik-Altgeräten aus privaten Haushalten stellen die Mitgliedstaaten sicher, dass
+            <litera buchstabe="a)">
+              <satz zahl="1">Systeme eingerichtet sind, die es den Endnutzern und den Vertreibern ermöglichen, diese Altgeräte zumindest kostenlos zurückzugeben.</satz>
+              <satz zahl="2">Die Mitgliedstaaten stellen sicher, dass die insbesondere unter Berücksichtigung der jeweiligen Bevölkerungsdichte nötigen Rücknahmestellen zur Verfügung stehen und zugänglich sind;</satz>
+            </litera>
+            <litera buchstabe="b)">
+              <satz zahl="1">die Vertreiber bei der Abgabe eines neuen Produkts dafür verantwortlich sind, sicherzustellen, dass die Altgeräte Zug um Zug an den Vertreiber zumindest kostenlos zurückgegeben werden können, sofern das zurückgegebene Gerät gleichwertiger Art ist und dieselben Funktionen wie das abgegebene Gerät erfüllt hat.</satz>
+              <satz zahl="2">Die Mitgliedstaaten können von dieser Bestimmung abweichen, sofern sie sicherstellen, dass die Rückgabe der Elektro- und Elektronik-Altgeräte für den Endnutzer hierdurch nicht erschwert wird, und dass sie für den Endnutzer weiterhin kostenlos ist.</satz>
+              <satz zahl="3">Die Mitgliedstaaten, die von dieser Abweichung Gebrauch machen, unterrichten hiervon die Kommission;</satz>
+            </litera>
+            <litera buchstabe="c)">
+              <satz zahl="1">die Vertreiber in Einzelhandelsgeschäften mit Verkaufsflächen für Elektro- und Elektronikgeräte von mindestens 400 m2 oder in deren unmittelbarer Nähe für Endnutzer Einrichtungen zur Sammlung von sehr kleinen Elektro- und Elektronik-Altgeräten (keine äußere Abmessung über 25 cm) kostenlos und ohne Verpflichtung zum Kauf eines Elektro- oder Elektronikgeräts gleicher Art bereitstellen, sofern sich nicht aus einer Bewertung ergibt, dass bestehende alternative Sammelsysteme voraussichtlich mindestens ebenso wirksam sind.</satz>
+              <satz zahl="2">Solche Bewertungen sind der Öffentlichkeit zugänglich zu machen.</satz>
+              <satz zahl="3">Die gesammelten Elektro- und Elektronik-Altgeräte sind in Übereinstimmung mit Artikel <verweis norm="Art. 8">8</verweis> ordnungsgemäß zu behandeln;</satz>
+            </litera>
+            <litera buchstabe="d)">unbeschadet der Buchstaben a, b und c den Herstellern gestattet wird, individuelle und/oder kollektive Rücknahmesysteme für Elektro- und Elektronik-Altgeräte aus privaten Haushalten einzurichten und zu betreiben, sofern diese im Einklang mit den Zielen dieser Richtlinie stehen;</litera>
+            <litera buchstabe="e)">
+              <satz zahl="1">im Einklang mit nationalen Gesundheits- und Sicherheitsnormen und Gesundheits- und Sicherheitsnormen der Union bei Elektro- und Elektronik-Altgeräten, die aufgrund einer Verunreinigung ein Risiko für die Gesundheit und Sicherheit der Mitarbeiter darstellen, die Rücknahme gemäß den Buchstaben a, b und c abgelehnt werden kann.</satz>
+              <satz zahl="2">Die Mitgliedstaaten treffen besondere Vorkehrungen für solche Elektro- und Elektronik-Altgeräte.</satz>
+            </litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten können für Fälle, in denen die Geräte ihre wesentlichen Bauteile nicht mehr enthalten oder andere Abfälle als Elektro- und Elektronik-Altgeräte enthalten, besondere Vorkehrungen für die Rückgabe von Elektro- und Elektronik-Altgeräten gemäß den Buchstaben a, b und c vorsehen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten können im Hinblick auf Absatz 2 die Akteure benennen, die befugt sind, Elektro- und Elektronik-Altgeräte aus Haushalten zurückzunehmen.</absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten können vorschreiben, dass die bei Rücknahmestellen nach den Absätzen 2 und 3 zurückgegebenen Elektro- und Elektronik-Altgeräte den Herstellern oder in ihrem Namen handelnden Dritten ausgehändigt werden oder — für die Zwecke der Vorbereitung zur Wiederverwendung — an dafür benannte Anlagen oder Betriebe übergeben werden.</absatz>
+        <absatz zahl="(5)">Bei nicht aus privaten Haushalten stammenden Elektro- und Elektronik-Altgeräten stellen die Mitgliedstaaten unbeschadet des Artikels <verweis norm="Art. 13">13</verweis> sicher, dass die Hersteller oder in ihrem Namen tätige Dritte für die Sammlung dieser Altgeräte sorgen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Artikel 6</bezeichnung>
+      <titel>Beseitigung und Beförderung von gesammelten Elektro- und Elektronik-Altgeräten</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten verbieten die Beseitigung von getrennt gesammelten Elektro- und Elektronik-Altgeräten, die noch nicht der in Artikel <verweis norm="Art. 8">8</verweis> vorgesehenen Behandlung unterzogen worden sind.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten stellen sicher, dass die Sammlung und Beförderung von getrennt gesammelten Elektro- und Elektronik-Altgeräten so ausgeführt werden, dass die Vorbereitung zur Wiederverwendung, das Recycling und die Rückhaltung gefährlicher Stoffe unter optimalen Bedingungen erfolgen können.</unterabsatz>
+          <unterabsatz zahl="[2]">Im Interesse einer möglichst weitgehenden Vorbereitung zur Wiederverwendung fördern die Mitgliedstaaten, dass Sammelsysteme bzw. Rücknahmestellen gegebenenfalls so ausgestaltet werden, dass vor jedem weiteren Transport an den Rücknahmepunkten diejenigen Elektro- und Elektronik-Altgeräte, die zur Wiederverwendung vorbereitet werden sollen, von den anderen getrennt gesammelten Elektro- und Elektronik-Altgeräten separiert werden, insbesondere indem Mitarbeitern von Wiederverwendungsstellen Zugang gewährt wird.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Artikel 7</bezeichnung>
+      <titel>Sammelquote</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Unbeschadet des Artikels <verweis norm="Art. 5">5</verweis> Absatz 1 stellt jeder Mitgliedstaat die Umsetzung des Grundsatzes der Herstellerverantwortung sicher und stellt auf dieser Grundlage sicher, dass jährlich eine Mindestsammelquote erreicht wird.</satz>
+            <satz zahl="2">Die Mindestsammelquote muss ab 2016 45 % betragen und wird anhand des Gesamtgewichts der Elektro- und Elektronik-Altgeräte, die in einem gegebenen Jahr gemäß Artikel <verweis norm="Art. 5">5</verweis> und <verweis norm="Art. 6">6</verweis> in dem Mitgliedstaat gesammelt wurden, berechnet und als Prozentsatz des Durchschnittsgewichts der Elektro- und Elektronikgeräte, die in den drei Vorjahren in dem Mitgliedstaat in Verkehr gebracht wurden, ausgedrückt.</satz>
+            <satz zahl="3">Die Mitgliedstaaten stellen sicher, dass die Menge der gesammelten Elektro- und Elektronik-Altgeräte von 2016 bis 2019 schrittweise steigt, soweit die in Unterabsatz 2 genannte Sammelquote nicht bereits erreicht ist.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Ab 2019 beträgt die jährlich zu erreichende Mindestsammelquote 65 % des Durchschnittsgewichts der Elektro- und Elektronikgeräte, die in den drei Vorjahren im betreffenden Mitgliedstaat in Verkehr gebracht wurden, oder alternativ dazu 85 % der auf dem Hoheitsgebiet dieses Mitgliedstaats anfallenden Elektro- und Elektronik-Altgeräten.</unterabsatz>
+          <unterabsatz zahl="[3]">Bis zum 31. Dezember 2015 gilt weiterhin eine Quote für die getrennte Sammlung von durchschnittlich mindestens vier Kilogramm pro Einwohner pro Jahr von Elektro- und Elektronik-Altgeräten aus privaten Haushalten oder die gleiche Menge an Elektro- und Elektronik-Altgeräten nach Gewicht, wie in dem Mitgliedstaat durchschnittlich in den drei Vorjahren gesammelt wurde, je nachdem, welcher Wert der höhere ist.</unterabsatz>
+          <unterabsatz zahl="[4]">Die Mitgliedstaaten können ambitioniertere Quoten für die getrennte Sammlung von Elektro- und Elektronik-Altgeräten festlegen und melden dies in diesem Fall der Kommission.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Um festzustellen, ob die Mindestsammelquote erreicht wurde, stellen die Mitgliedstaaten sicher, dass ihnen Angaben zu den gemäß Artikel <verweis norm="Art. 5">5</verweis> getrennt gesammelten Elektro- und Elektronik-Altgeräten kostenfrei übermittelt werden, einschließlich mindestens Angaben über Elektro- und Elektronik-Altgeräte, die
+          <litera buchstabe="a)">von Rücknahmestellen und Behandlungsanlagen entgegengenommen wurden,</litera>
+          <litera buchstabe="b)">von Vertreibern entgegengenommen wurden,</litera>
+          <litera buchstabe="c)">von Herstellern oder in ihrem Namen tätigen Dritten getrennt gesammelt wurden.</litera>
+        </absatz>
+        <absatz zahl="(3)">Abweichend von Absatz 1 können Bulgarien, die Tschechische Republik, Lettland, Litauen, Ungarn, Malta, Polen, Rumänien, Slowenien und die Slowakei aufgrund des Fehlens erforderlicher Infrastrukturen und aufgrund ihrer geringen Absatzmenge von Elektro- und Elektronikgeräten beschließen,
+          <litera buchstabe="a)">spätestens ab dem 14. August 2016 eine Sammelquote zu erreichen, die geringer als 45 %, aber höher als 40 % des Durchschnittsgewichts der Elektro- und Elektronikgeräte, die in den drei vorangegangenen Jahren in Verkehr gebracht wurden, ist und</litera>
+          <litera buchstabe="b)">die Erreichung der in Absatz 1 Unterabsatz 2 genannten Sammelquote bis zu einem Zeitpunkt ihrer Wahl, jedoch spätestens bis zum 14. August 2021 zu verschieben.</litera>
+        </absatz>
+        <absatz zahl="(4)">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 20">20</verweis> delegierte Rechtsakte zur Festlegung der erforderlichen zeitweiligen Anpassungen zu erlassen, um Schwierigkeiten von Mitgliedstaaten bei der Einhaltung der Anforderungen des Absatzes 1 zu begegnen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Um einheitliche Bedingungen für die Durchführung dieses Artikels sicherzustellen, erlässt die Kommission bis zum 14. August 2015 Durchführungsrechtsakte, die eine gemeinsame Methode für die Berechnung des Gewichts der auf dem nationalen Markt in Verkehr gebrachten Elektro- und Elektronikgeräte und eine gemeinsame Methode für die Berechnung der Menge der in den einzelnen Mitgliedstaaten anfallenden Elektro- und Elektronik-Altgeräte nach Gewicht festlegen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 21">21</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Kommission unterbreitet bis zum 14. August 2015 dem Europäischen Parlament und dem Rat einen Bericht über die Überprüfung der Fristen in Bezug auf die Sammelquoten gemäß Absatz 1 und über die mögliche Festlegung gesonderter Sammelziele für eine oder mehrere der in Anhang III aufgeführten Kategorien, insbesondere für Wärmeüberträger, Photovoltaikmodule, Kleingeräte, kleine IT- und Telekommunikationsgeräte und quecksilberhaltige Lampen.</satz>
+          <satz zahl="2">Dem Bericht wird gegebenenfalls ein Legislativvorschlag beigefügt.</satz>
+        </absatz>
+        <absatz zahl="(7)">Gelangt die Kommission auf Grundlage einer Wirkungsanalyse zu der Auffassung, dass die auf den anfallenden Elektro- und Elektronik-Altgeräten beruhende Sammelquote überprüft werden muss, legt sie dem Europäischen Parlament und dem Rat einen Legislativvorschlag vor.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Artikel 8</bezeichnung>
+      <titel>Ordnungsgemäße Behandlung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass alle getrennt gesammelten Elektro- und Elektronik-Altgeräte ordnungsgemäß behandelt werden.</absatz>
+        <absatz zahl="(2)">Die ordnungsgemäße Behandlung, abgesehen von der Vorbereitung zur Wiederverwendung, und Verwertungs- oder Recyclingmaßnahmen umfassen mindestens die Entfernung aller Flüssigkeiten und eine selektive Behandlung gemäß Anhang VII.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Mitgliedstaaten stellen sicher, dass die Hersteller oder in ihrem Namen tätige Dritte Systeme für die Verwertung von Elektro- und Elektronik-Altgeräten einrichten und hierbei die besten verfügbaren Techniken einsetzen.</satz>
+          <satz zahl="2">Die Systeme können von den Herstellern individuell oder kollektiv eingerichtet werden.</satz>
+          <satz zahl="3">Die Mitgliedstaaten stellen sicher, dass Anlagen oder Betriebe, die Elektro- und Elektronik-Altgeräte sammeln oder behandeln, dabei die technischen Anforderungen des Anhangs VIII beachten.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 20">20</verweis> hinsichtlich der Änderung des Anhangs VII delegierte Rechtsakte zu erlassen, um andere Behandlungstechniken aufzunehmen, die mindestens das gleiche Maß an Schutz für die menschliche Gesundheit und die Umwelt sicherstellen.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Kommission prüft vorrangig, ob die Einträge für Leiterplatten von Mobiltelefonen und Flüssigkristallanzeigen geändert werden müssen.</satz>
+            <satz zahl="2">Die Kommission ist aufgefordert zu prüfen, ob im Hinblick auf in Elektro- und Elektronikgeräten enthaltene Nanomaterialien Änderungen des Anhangs VII erforderlich sind.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">Im Interesse des Umweltschutzes können die Mitgliedstaaten Mindestqualitätsnormen für die Behandlung von gesammelten Elektro- und Elektronik-Altgeräten festlegen.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten, die sich für solche Qualitätsnormen entscheiden, teilen diese der Kommission mit, die diese Normen veröffentlicht.</unterabsatz>
+          <unterabsatz zahl="[3]">
+            <satz zahl="1">Die Kommission beauftragt bis zum 14. Februar 2013 die europäischen Normungsorganisationen, europäische Normen für die Behandlung — einschließlich Verwertung, Recycling und Vorbereitung zur Wiederverwendung — von Elektro- und Elektronik-Altgeräten auszuarbeiten.</satz>
+            <satz zahl="2">Diese Normen müssen dem Stand der Technik entsprechen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[4]">
+            <satz zahl="1">Um einheitliche Bedingungen für die Durchführung dieses Artikels sicherzustellen, kann die Kommission Durchführungsrechtsakte erlassen, mit denen Mindestqualitätsnormen festgelegt werden, die insbesondere auf den von den europäischen Normungsorganisationen ausgearbeiteten Normen beruhen.</satz>
+            <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 21">21</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[5]">Es ist ein Verweis auf die von der Kommission angenommenen Normen zu veröffentlichen.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">Die Mitgliedstaaten bestärken Anlagen oder Betriebe, die Behandlungstätigkeiten durchführen, zertifizierte Umweltmanagementsysteme gemäß der Verordnung (EG) Nr. 1221/2009 des Europäischen Parlaments und des Rates vom 25. November 2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung einzuführen.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Artikel 9</bezeichnung>
+      <titel>Genehmigungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass alle Anlagen oder Betriebe, die Behandlungstätigkeiten durchführen, in Übereinstimmung mit Artikel <verweis norm="Art. 23">23</verweis> der Richtlinie 2008/98/EG von den zuständigen Behörden eine Genehmigung einholen.</absatz>
+        <absatz zahl="(2)">Ausnahmen von der Genehmigungspflicht, Bedingungen für Ausnahmen und Registrierung müssen in Übereinstimmung mit den Artikeln <verweis norm="Art. 24">24</verweis>, <verweis norm="Art. 25">25</verweis> und <verweis norm="Art. 26">26</verweis> der Richtlinie 2008/98/EG erfolgen.</absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten stellen sicher, dass die Genehmigung oder Registrierung gemäß den Absätzen 1 und 2 alle Bedingungen enthält, die zur Einhaltung der Anforderungen von Artikel <verweis norm="Art. 8">8</verweis> Absätze 2, 3 und 5 und zur Erreichung der in Artikel <verweis norm="Art. 11">11</verweis> vorgesehenen Zielvorgaben für die Verwertung erforderlich sind.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>Artikel 10</bezeichnung>
+      <titel>Verbringung von Elektro- und Elektronik-Altgeräten</titel>
+      <text>
+        <absatz zahl="(1)">Die Behandlung kann auch außerhalb des betreffenden Mitgliedstaats oder außerhalb der Union durchgeführt werden, sofern die Verbringung von Elektro- und Elektronik-Altgeräten im Einklang mit der Verordnung (EG) Nr. 1013/2006 und der Verordnung (EG) Nr. 1418/2007 der Kommission vom 29. November 2007 über die Ausfuhr von bestimmten in Anhang III oder IIIA der Verordnung (EG) Nr. 1013/2006 des Europäischen Parlaments und des Rates aufgeführten Abfällen, die zur Verwertung bestimmt sind, in bestimmte Staaten, für die der OECD-Beschluss über die Kontrolle der grenzüberschreitenden Verbringung von Abfällen nicht gilt, erfolgt.</absatz>
+        <absatz zahl="(2)">Elektro- und Elektronik-Altgeräte, die aus der Union ausgeführt werden, werden nur dann für die Erfüllung der Verpflichtungen bzw. Zielvorgaben gemäß Artikel <verweis norm="Art. 11">11</verweis> dieser Richtlinie berücksichtigt, wenn der Exporteur im Einklang mit den Verordnungen (EG) Nr. 1013/2006 und (EG) Nr. 1418/2007 beweisen kann, dass die Behandlung unter Bedingungen erfolgt ist, die den Anforderungen dieser Richtlinie gleichwertig sind.</absatz>
+        <absatz zahl="(3)">Die Kommission erlässt bis spätestens 14. Februar 2014 gemäß Artikel <verweis norm="Art. 20">20</verweis> delegierte Rechtsakte, mit denen nähere Bestimmungen zur Ergänzung des Absatzes 2 des vorliegenden Artikels festgelegt werden; dabei handelt es sich insbesondere um Kriterien zur Beurteilung der Frage, ob die entsprechenden Bedingungen den Anforderungen dieser Richtlinie gleichwertig sind.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Artikel 11</bezeichnung>
+      <titel>Zielvorgaben für die Verwertung</titel>
+      <text>
+        <absatz zahl="(1)">In Bezug auf alle gemäß Artikel <verweis norm="Art. 5">5</verweis> getrennt gesammelten und gemäß den Artikeln <verweis norm="Art. 8">8</verweis>, <verweis norm="Art. 9">9</verweis> und <verweis norm="Art. 10">10</verweis> der Behandlung zugeführten Elektro- und Elektronik-Altgeräte stellen die Mitgliedstaaten sicher, dass die Hersteller mindestens die in Anhang V genannten Zielvorgaben erfüllen.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Die Erfüllung der Zielvorgaben wird berechnet, indem für jede Gerätekategorie das Gewicht der Elektro- und Elektronik-Altgeräte, die nach ordnungsgemäßer Behandlung im Hinblick auf Verwertung oder Recycling in Einklang mit Artikel <verweis norm="Art. 8">8</verweis> Absatz 2 der Verwertungs- oder Recyclinganlage/Anlage zur Vorbereitung zur Wiederverwendung zugeführt werden, durch das Gewicht aller getrennt gesammelten Elektro- und Elektronik-Altgeräte dieser Gerätekategorie geteilt wird, ausgedrückt als prozentualer Anteil.</unterabsatz>
+          <unterabsatz zahl="[2]">Vorbereitende Maßnahmen einschließlich Sortierung und Lagerung vor der Verwertung bleiben im Hinblick auf die Erreichung dieser Zielvorgaben unberücksichtigt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Um einheitliche Bedingungen für die Durchführung dieses Artikels sicherzustellen, kann die Kommission Durchführungsrechtsakte erlassen, mit denen zusätzliche Vorschriften für die Berechnungsmethoden für die Anwendung der Mindestziele festgelegt werden.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 21">21</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten stellen sicher, dass die Hersteller oder in ihrem Namen tätige Dritte im Hinblick auf die Berechnung dieser Zielvorgaben Aufzeichnungen über das Gewicht der Elektro- und Elektronik-Altgeräte, ihrer Bauteile, Werkstoffe und Stoffe führen, wenn diese die Rücknahmestelle verlassen (Output), Behandlungsanlagen zugeführt werden (Input) und diese verlassen (Output) und der Verwertungs- oder Recyclinganlage/Anlage zur Vorbereitung zur Wiederverwendung zugeführt werden (Input).</unterabsatz>
+          <unterabsatz zahl="[2]">Die Mitgliedstaaten stellen zudem sicher, dass für die Zwecke des Absatzes 6 Aufzeichnungen über das Gewicht der Erzeugnisse und Werkstoffe geführt werden, wenn diese die Verwertungs- oder Recyclinganlage/Anlage zur Vorbereitung zur Wiederverwertung verlassen (Output).</unterabsatz>
+        </absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten fördern die Entwicklung neuer Verwertungs-, Recycling- und Behandlungstechnologien.</absatz>
+        <absatz zahl="(6)">Auf der Grundlage eines Berichts der Kommission, dem gegebenenfalls ein Gesetzgebungsvorschlag beigefügt ist, überprüfen das Europäische Parlament und der Rat bis zum 14. August 2016 die Zielvorgaben für die Verwertung gemäß Anhang V Teil 3, prüfen die Möglichkeit der Festlegung separater Ziele für die Vorbereitung von Elektro- und Elektronik-Altgeräten zur Wiederverwendung und überprüfen die Berechnungsmethode gemäß Absatz 2 im Hinblick auf die Möglichkeit der Festlegung der Zielvorgaben unter Zugrundelegung der Produkte und Werkstoffe, die im Rahmen der Prozesse zur Verwertung, zum Recycling und zur Vorbereitung zur Wiederverwendung entstehen (Output).</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Artikel 12</bezeichnung>
+      <titel>Finanzierung in Bezug auf Elektro- und Elektronik-Altgeräte aus privaten Haushalten</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitgliedstaaten stellen sicher, dass die Hersteller mindestens die Sammlung, Behandlung, Verwertung und umweltgerechte Beseitigung von bei gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 eingerichteten Rücknahmestellen abgegebenen Elektro- und Elektronik-Altgeräten aus privaten Haushalten wie folgt finanzieren:
+          <litera buchstabe="a)">für Altgeräte von in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe a genannten Elektro- und Elektronikgeräten mit Ausnahme von Photovoltaikmodulen, wenn diese Elektro- und Elektronikgeräte nach dem 13. August 2005 in Verkehr gebracht wurden,</litera>
+          <litera buchstabe="b)">für Altgeräte von Photovoltaikmodulen, wenn diese Photovoltaikmodule ab dem 13. August 2012 in Verkehr gebracht wurden, und</litera>
+          <litera buchstabe="c)">für Altgeräte von in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe b genannten Elektro- und Elektronikgeräten, die nicht in den Geltungsbereich von Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe a fallen, wenn diese Elektro- und Elektronikgeräte ab dem 15. August 2018 in Verkehr gebracht wurden.</litera>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten können die Hersteller gegebenenfalls auffordern, auch die Kosten zu tragen, die durch die Sammlung von Elektro- und Elektronik-Altgeräten aus privaten Haushalten bei den Rücknahmestellen entstehen.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Jeder Hersteller ist für die Finanzierung der in Absatz 1 genannten Tätigkeiten in Bezug auf den durch seine eigenen Produkte anfallenden Abfall verantwortlich.</satz>
+            <satz zahl="2">Der Hersteller kann diese Verpflichtung wahlweise individuell oder durch die Beteiligung an einem kollektiven System erfüllen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Die Mitgliedstaaten stellen sicher, dass jeder Hersteller beim Inverkehrbringen eines Produkts eine Garantie stellt, aus der sich ergibt, dass die Finanzierung der Entsorgung aller Elektro- und Elektronik-Altgeräte gewährleistet ist, und stellen sicher, dass die Hersteller ihre Produkte gemäß Artikel <verweis norm="Art. 15">15</verweis> Absatz 2 deutlich kennzeichnen.</satz>
+            <satz zahl="2">Diese Garantie stellt sicher, dass die Tätigkeiten nach Absatz 1 in Bezug auf dieses Produkt finanziert werden.</satz>
+            <satz zahl="3">Die Garantie kann in Form einer Teilnahme des Herstellers an geeigneten Systemen für die Finanzierung der Entsorgung von Elektro- und Elektronik-Altgeräten, einer Recycling-Versicherung oder eines gesperrten Bankkontos gestellt werden.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(4)">Die Verantwortung für die Finanzierung der Kosten der Entsorgung von Elektro- und Elektronik-Altgeräten aus in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe a genannten Produkten (ausgenommen Photovoltaikmodule), die am oder vor dem 13. August 2005 in Verkehr gebracht wurden („historische Altgeräte“), wird von einem oder mehreren Systemen getragen, zu dem bzw. denen alle Hersteller, die sich zum Zeitpunkt der Kostenentstehung am Markt befinden, anteilsmäßig beitragen, z. B. im Verhältnis zu ihrem jeweiligen Marktanteil für den betreffenden Gerätetyp.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Mitgliedstaaten treffen die notwendigen Maßnahmen, damit geeignete Mechanismen oder Erstattungsverfahren entwickelt werden, mit deren Hilfe Beiträge an die Hersteller rückerstattet werden können, wenn Elektro- und Elektronikgeräte exportiert werden, um sie außerhalb des Hoheitsgebiets des betreffenden Mitgliedstaats in Verkehr zu bringen.</satz>
+          <satz zahl="2">Diese Mechanismen oder Verfahren können von Herstellern oder in ihrem Namen tätigen Dritten entwickelt werden.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die Kommission ist aufgefordert, bis zum 14. August 2015 Bericht über die Möglichkeit der Ausarbeitung von Kriterien, durch die die tatsächlichen Kosten am Ende der Nutzungsdauer in die Finanzierung von Elektro- und Elektronik-Altgeräten durch die Hersteller internalisiert werden, zu erstatten, und gegebenenfalls dem Europäischen Parlament und dem Rat einen Legislativvorschlag vorzulegen.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>Artikel 13</bezeichnung>
+      <titel>Finanzierung in Bezug auf Elektro- und Elektronik-Altgeräte anderer Nutzer als privater Haushalte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten stellen sicher, dass die Kosten der Sammlung, Behandlung, Verwertung und umweltgerechten Beseitigung von Elektro- und Elektronik-Altgeräten anderer Nutzer als privater Haushalte von den Herstellern wie folgt finanziert werden:
+            <litera buchstabe="a)">für Altgeräte von in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe a genannten Elektro- und Elektronikgeräten mit Ausnahme von Photovoltaikmodulen, wenn diese Elektro- und Elektronikgeräte nach dem 13. August 2005 in Verkehr gebracht wurden,</litera>
+            <litera buchstabe="b)">für Altgeräte von Photovoltaikmodulen, wenn diese Photovoltaikmodule ab dem 13. August 2012 in Verkehr gebracht wurden, und</litera>
+            <litera buchstabe="c)">für Altgeräte von in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe b genannten Elektro- und Elektronikgeräten, die nicht in den Geltungsbereich von Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe a fallen, wenn diese Elektro- und Elektronikgeräte ab dem 15. August 2018 in Verkehr gebracht wurden.</litera>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Bei historischen Altgeräten von in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe a genannten Elektro- und Elektronikgeräten mit Ausnahme von Photovoltaikmodulen, wenn diese historischen Altgeräte durch neue gleichwertige Produkte oder durch neue Produkte ersetzt werden, die dieselben Funktionen erfüllen, werden die Kosten von den Herstellern dieser Produkte zum Zeitpunkt ihrer Lieferung finanziert.</satz>
+            <satz zahl="2">Als Alternative können die Mitgliedstaaten vorsehen, dass auch andere Nutzer als private Haushalte teilweise oder vollständig zur Finanzierung dieser Kosten herangezogen werden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Bei anderen historischen Altgeräten von in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe a genannten Elektro- und Elektronikgeräten mit Ausnahme von Photovoltaikmodulen werden die Kosten von den Nutzern finanziert, sofern es sich nicht um private Haushalte handelt.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Hersteller sowie andere Nutzer als private Haushalte können unbeschadet dieser Richtlinie Vereinbarungen mit anderen Finanzierungsmodalitäten treffen.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Artikel 14</bezeichnung>
+      <titel>Informationen für die Nutzer</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitgliedstaaten können verlangen, dass die Hersteller beim Verkauf neuer Produkte gegenüber den Käufern die Kosten der Sammlung, Behandlung und umweltgerechten Beseitigung ausweisen.</satz>
+          <satz zahl="2">Die ausgewiesenen Kosten dürfen den bestmöglichen Schätzwert der tatsächlichen Kosten nicht überschreiten.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten stellen sicher, dass die Nutzer von Elektro- und Elektronikgeräten in privaten Haushalten die nötigen Informationen erhalten über
+          <litera buchstabe="a)">die Verpflichtung, Elektro- und Elektronik-Altgeräte nicht als unsortierten Siedlungsabfall zu beseitigen und diese Altgeräte getrennt zu sammeln;</litera>
+          <litera buchstabe="b)">die ihnen zur Verfügung stehenden Rückgabe- und Sammelsysteme, bei gleichzeitiger Förderung der Abstimmung der Informationen über die verfügbaren Rücknahmepunkte, unabhängig davon, welche Hersteller oder sonstige Beteiligte sie eingerichtet haben;</litera>
+          <litera buchstabe="c)">ihren Beitrag zur Wiederverwendung, zum Recycling und zu anderen Formen der Verwertung von Elektro- und Elektronik-Altgeräten;</litera>
+          <litera buchstabe="d)">die potenziellen Auswirkungen auf die Umwelt und die menschliche Gesundheit, die durch das Vorhandensein von gefährlichen Stoffen in Elektro- und Elektronikgeräten bedingt sind;</litera>
+          <litera buchstabe="e)">die Bedeutung des Symbols nach Anhang IX.</litera>
+        </absatz>
+        <absatz zahl="(3)">Die Mitgliedstaaten erlassen angemessene Maßnahmen, damit sich die Verbraucher an der Sammlung von Elektro- und Elektronik-Altgeräten beteiligen, und um sie darin zu bestärken, den Prozess der Wiederverwendung, Behandlung und Verwertung zu erleichtern.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Um die Beseitigung von Elektro- und Elektronik-Altgeräten als unsortierten Siedlungsabfall möglichst gering zu halten und um ihre getrennte Sammlung zu erleichtern, stellen die Mitgliedstaaten sicher, dass die Hersteller in Verkehr gebrachte Elektro- und Elektronikgeräte vorzugsweise im Einklang mit der europäischen Norm EN 50419:2022 mit dem Symbol nach Anhang IX angemessen kennzeichnen.</satz>
+          <satz zahl="2">Sofern dies aufgrund der Größe oder der Funktion des Produkts erforderlich ist, ist das Symbol in Ausnahmefällen auf die Verpackung, die Gebrauchsanweisung und den Garantieschein für das Elektro- oder Elektronikgerät aufzudrucken.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Mitgliedstaaten können verlangen, dass einige oder alle Informationen gemäß den Absätzen 2, 3 und 4 von den Herstellern und/oder Vertreibern, z. B. in der Gebrauchsanweisung, am Verkaufsort und im Rahmen von Sensibilisierungskampagnen, gegeben werden.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>Artikel 15</bezeichnung>
+      <titel>Informationen für Behandlungsanlagen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Um die Vorbereitung zur Wiederverwendung sowie die korrekte und umweltgerechte Behandlung von Elektro- und Elektronik-Altgeräten — einschließlich Wartung, Nachrüstung, Umrüstung und Recycling — zu erleichtern, treffen die Mitgliedstaaten die erforderlichen Maßnahmen, um sicherzustellen, dass die Hersteller Informationen über die Vorbereitung zur Wiederverwendung und die Behandlung für jeden Typ neuer Elektro- und Elektronikgeräte, die erstmals in der Union in Verkehr gebracht werden, innerhalb eines Jahres nach Inverkehrbringen des jeweiligen Geräts kostenlos bereitstellen.</satz>
+          <satz zahl="2">Aus diesen Informationen ergibt sich — soweit dies für die Einrichtungen zur Vorbereitung zur Wiederverwendung und die Behandlungs- und Recyclinganlagen erforderlich ist, damit sie dieser Richtlinie nachkommen können —, welche verschiedenen Bauteile und Werkstoffe die Elektro- und Elektronikgeräte enthalten und an welcher Stelle sich in den Elektro- und Elektronikgeräten gefährliche Stoffe und Gemische befinden.</satz>
+          <satz zahl="3">Sie werden den Einrichtungen zur Vorbereitung zur Wiederverwendung und den Behandlungs- und Recyclinganlagen von den Herstellern von Elektro- und Elektronikgeräten in Form von Handbüchern oder in elektronischer Form (z. B. CD-ROM, Online-Dienste) zur Verfügung gestellt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Damit der Zeitpunkt, zu dem das Elektro- oder Elektronikgerät in Verkehr gebracht wurde, eindeutig festgestellt werden kann, stellen die Mitgliedstaaten sicher, dass ein Hinweis auf dem Elektro- oder Elektronikgerät angebracht wird, in dem angegeben wird, dass das Gerät nach dem 13. August 2005 in Verkehr gebracht wurde.</satz>
+            <satz zahl="2">Für diesen Zweck ist vorzugsweise die europäische Norm EN 50419:2022 anzuwenden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">In Bezug auf Photovoltaikmodule gilt die in Unterabsatz 1 genannte Verpflichtung nur für ab dem 13. August 2012 in Verkehr gebrachte Photovoltaikmodule.</unterabsatz>
+          <unterabsatz zahl="[3]">In Bezug auf in Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe b genannte Elektro- und Elektronikgeräte, die nicht in den Geltungsbereich von Artikel <verweis norm="Art. 2">2</verweis> Absatz 1 Buchstabe a fallen, gilt die in Unterabsatz 1 des vorliegenden Absatzes genannte Verpflichtung nur für ab dem 15. August 2018 in Verkehr gebrachte Elektro- und Elektronikgeräte.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>Artikel 16</bezeichnung>
+      <titel>Registrierungs-, Informations- und Berichtspflicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten erstellen gemäß Absatz 2 ein Herstellerregister, in dem auch Hersteller, die Elektro- und Elektronikgeräte mit Hilfe der Fernkommunikationstechnik vertreiben, erfasst sind.</satz>
+            <satz zahl="2">Anhand dieses Registers wird geprüft, ob die Anforderungen dieser Richtlinie eingehalten werden.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Hersteller im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe f Ziffer iv, die Elektro- und Elektronikgeräte mit Hilfe der Fernkommunikationstechnik vertreiben, müssen in dem Mitgliedstaat registriert sein, in den sie liefern.</satz>
+            <satz zahl="2">Sofern solche Hersteller in dem Mitgliedstaat, in den sie liefern, nicht bereits registriert sind, müssen sie über ihren Bevollmächtigten im Sinne des Artikels <verweis norm="Art. 17">17</verweis> Absatz 2 registriert werden.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten stellen sicher, dass
+          <litera buchstabe="a)">jeder Hersteller bzw. jeder gemäß Artikel <verweis norm="Art. 17">17</verweis> benannte Bevollmächtigte vorschriftsgemäß registriert ist und die Möglichkeit hat, alle sachdienlichen Angaben zu den Tätigkeiten des Herstellers in dem betreffenden Mitgliedstaat online in das nationale Herstellerregister einzutragen;</litera>
+          <litera buchstabe="b)">jeder Hersteller oder jeder gemäß Artikel <verweis norm="Art. 17">17</verweis> benannte Bevollmächtigte bei der Registrierung die in Anhang X Teil A genannten Angaben macht und sich verpflichtet, sie gegebenenfalls zu aktualisieren;</litera>
+          <litera buchstabe="c)">jeder Hersteller oder jeder gemäß Artikel <verweis norm="Art. 17">17</verweis> benannte Bevollmächtigte die in Anhang X Teil B genannten Angaben macht;</litera>
+          <litera buchstabe="d)">die nationalen Register auf ihrer Website Verknüpfungen mit anderen nationalen Registern vorsehen, um in allen Mitgliedstaaten die Registrierung von Herstellern oder gemäß Artikel <verweis norm="Art. 17">17</verweis> benannten Bevollmächtigten zu erleichtern.</litera>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Um einheitliche Bedingungen für die Durchführung dieses Artikels sicherzustellen, erlässt die Kommission Durchführungsrechtsakte, mit denen das Format der Registrierung und Berichterstattung und die Häufigkeit der Berichterstattung an das Register festgelegt werden.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 21">21</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Mitgliedstaaten erheben auf Jahresbasis Informationen, einschließlich fundierter Schätzungen, über die Mengen und Kategorien von Elektro- und Elektronikgeräten, die auf ihren Märkten in Verkehr gebracht und in dem Mitgliedstaat über alle vorhandenen Wege gesammelt, zur Wiederverwendung vorbereitet, dem Recycling zugeführt und verwertet wurden, sowie über die ausgeführten getrennt gesammelten Elektro- und Elektronik-Altgeräte unter Angabe des Gewichts.</absatz>
+        <absatz zahl="(5)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten übermitteln der Kommission alle drei Jahre einen Bericht über die Durchführung dieser Richtlinie und über die Angaben gemäß Absatz 4. Der Durchführungsbericht ist anhand des Fragebogens in der Entscheidung 2004/249/EG der Kommission und der Entscheidung 2005/369/EG der Kommission zu erstellen.</satz>
+            <satz zahl="2">Der Bericht ist der Kommission innerhalb von neun Monaten nach Ablauf des von ihm erfassten Dreijahreszeitraums vorzulegen.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">Der erste Bericht erfasst den Zeitraum vom 14. Februar 2014 bis zum 31. Dezember 2015.</unterabsatz>
+          <unterabsatz zahl="[3]">Die Kommission veröffentlicht innerhalb von neun Monaten nach Eingang der Berichte der Mitgliedstaaten einen Bericht über die Durchführung dieser Richtlinie.</unterabsatz>
+        </absatz>
+        <absatz zahl="(6)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten übermitteln der Kommission für jedes Kalenderjahr die Daten über die Durchführung von Absatz 4.</unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Sie übermitteln die Daten auf elektronischem Wege binnen 18 Monaten nach Ende des Berichtsjahres, für das die Daten erhoben werden.</satz>
+            <satz zahl="2">Die Daten werden in dem von der Kommission vorgegebenen Format gemäß Absatz 9 übermittelt.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[3]">Der erste Berichtszeitraum beginnt im ersten vollen Kalenderjahr nach Erlass des Durchführungsrechtsakts, mit dem gemäß Absatz 9 das Format des Datenberichts festgelegt wird und umfasst die Daten für den betreffenden Berichtszeitraum.</unterabsatz>
+        </absatz>
+        <absatz zahl="(7)">Den von den Mitgliedstaaten gemäß Absatz 6 übermittelten Daten liegt ein Qualitätskontrollbericht bei.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Kommission überprüft die gemäß Absatz 6 übermittelten Daten und veröffentlicht einen Bericht über die Ergebnisse ihrer Prüfung.</satz>
+          <satz zahl="2">In dem Bericht werden die Organisation der Datenerhebung, die in den Mitgliedstaaten verwendeten Datenquellen und Methoden sowie die Vollständigkeit, Zuverlässigkeit, Aktualität und Kohärenz der Daten bewertet.</satz>
+          <satz zahl="3">Die Bewertung kann auch spezifische Empfehlungen für Verbesserungen enthalten.</satz>
+          <satz zahl="4">Der Bericht wird nach dem ersten Datenbericht der Mitgliedstaaten und danach alle vier Jahre erstellt.</satz>
+        </absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die Kommission erlässt Durchführungsrechtsakte zur Festlegung des Formats für die Datenübermittlung nach Absatz 6 dieses Artikels.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 21">21</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16a">
+      <bezeichnung>Artikel 16a</bezeichnung>
+      <titel>Anreize zur Anwendung der Abfallhierarchie</titel>
+      <text>Als Beitrag zur Erreichung der Ziele dieser Richtlinie können die Mitgliedstaaten auf wirtschaftliche Instrumente und sonstige Maßnahmen zurückgreifen, um Anreize für die Anwendung der Abfallhierarchie zu schaffen, wie etwa die in Anhang IVa der Richtlinie 2008/98/EG aufgeführten Maßnahmen oder sonstige geeignete Instrumente und Maßnahmen.</text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>Artikel 17</bezeichnung>
+      <titel>Bevollmächtigter</titel>
+      <text>
+        <absatz zahl="(1)">Jeder Mitgliedstaaten stellt sicher, dass ein Hersteller im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe f Ziffern i bis iii, der in einem anderen Mitgliedstaat niedergelassen ist, abweichend von Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe f Ziffern i bis iii eine in seinem Hoheitsgebiet niedergelassene natürliche oder juristische Person als Bevollmächtigten benennen darf, der für die Erfüllung der Pflichten des Herstellers nach dieser Richtlinie in seinem Hoheitsgebiet verantwortlich ist.</absatz>
+        <absatz zahl="(2)">Jeder Mitgliedstaat stellt sicher, dass ein Hersteller im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe f Ziffer iv, der in seinem Hoheitsgebiet niedergelassen ist und in einem anderen Mitgliedstaat, in dem er nicht niedergelassen ist, Elektro- und Elektronikgeräte vertreibt, einen Bevollmächtigten in dem anderen Mitgliedstaat als die Person benennt, die für die Erfüllung der Pflichten des Herstellers nach dieser Richtlinie im Hoheitsgebiet des anderen Mitgliedstaats verantwortlich ist.</absatz>
+        <absatz zahl="(3)">Die Benennung eines Bevollmächtigten muss durch schriftlichen Auftrag erfolgen.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>Artikel 18</bezeichnung>
+      <titel>Verwaltungszusammenarbeit und Informationsaustausch</titel>
+      <text>
+        <unterabsatz zahl="[1]">
+          <satz zahl="1">Die Mitgliedstaaten stellen sicher, dass die für die Anwendung dieser Richtlinie zuständigen Behörden zusammenarbeiten, insbesondere um einen geeigneten Informationsfluss herzustellen, um die Einhaltung dieser Richtlinie durch Hersteller sicherzustellen, und sich gegenseitig sowie der Kommission gegebenenfalls Informationen übermitteln, um die ordnungsgemäße Anwendung dieser Richtlinie zu unterstützen.</satz>
+          <satz zahl="2">Für die Verwaltungszusammenarbeit und den Informationsaustausch, insbesondere zwischen den nationalen Registern, sind auch elektronische Kommunikationsmittel zu nutzen.</satz>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Die Zusammenarbeit schließt unter anderem die Gewährung des Zugangs zu den einschlägigen Unterlagen und Informationen über die Ergebnisse von Inspektionen ein, wobei die datenschutzrechtlichen Vorschriften gelten, die in dem Mitgliedstaat der um Zusammenarbeit ersuchten Behörde in Kraft sind.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>Artikel 19</bezeichnung>
+      <titel>Anpassung an den wissenschaftlichen und technischen Fortschritt</titel>
+      <text>
+        <unterabsatz zahl="[1]">
+          <satz zahl="1">Der Kommission wird die Befugnis übertragen, gemäß Artikel <verweis norm="Art. 20">20</verweis> dieser Richtlinie delegierte Rechtsakte zu erlassen, um Änderungen vorzunehmen, die zur Anpassung der Anhänge IV, VII, VIII und IX an den wissenschaftlichen und technischen Fortschritt erforderlich sind.</satz>
+          <satz zahl="2">Die Kommission erlässt jeweils einen eigenen delegierten Rechtsakt für jeden zu ändernden Anhang.</satz>
+          <satz zahl="3">Bei Änderungen von Anhang VII dieser Richtlinie sind die in der Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vorgesehenen Ausnahmen zu berücksichtigen.</satz>
+        </unterabsatz>
+        <unterabsatz zahl="[2]">Vor der Änderung der Anhänge konsultiert die Kommission unter anderem Hersteller von Elektro- und Elektronikgeräten, Betreiber von Recycling-Betrieben und Betreiber von Behandlungsanlagen, Umweltorganisationen sowie Arbeitnehmer- und Verbraucherverbände.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>Artikel 20</bezeichnung>
+      <titel>Ausübung der Befugnisübertragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Befugnis zum Erlass delegierter Rechtsakte wird der Kommission unter den in diesem Artikel genannten Bedingungen übertragen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Befugnis zum Erlass delegierter Rechtsakte gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 4, Artikel <verweis norm="Art. 8">8</verweis> Absatz 4, Artikel <verweis norm="Art. 10">10</verweis> Absatz 3 und Artikel <verweis norm="Art. 19">19</verweis> wird der Kommission für einen Zeitraum von fünf Jahren ab dem 13. August 2012 übertragen.</satz>
+          <satz zahl="2">Die Kommission erstellt spätestens neun Monate vor Ablauf des Zeitraums von fünf Jahren einen Bericht über die Befugnisübertragung.</satz>
+          <satz zahl="3">Die Befugnisübertragung verlängert sich stillschweigend um Zeiträume gleicher Länge, es sei denn, das Europäische Parlament oder der Rat widersprechen einer solchen Verlängerung spätestens drei Monate vor Ablauf des jeweiligen Zeitraums.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Befugnisübertragung gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 4, Artikel <verweis norm="Art. 8">8</verweis> Absatz 4, Artikel <verweis norm="Art. 10">10</verweis> Absatz 3 und Artikel <verweis norm="Art. 19">19</verweis> kann vom Europäischen Parlament oder vom Rat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Der Beschluss über den Widerruf beendet die Übertragung der in diesem Beschluss angegebenen Befugnis.</satz>
+          <satz zahl="3">Er wird am Tag nach seiner Veröffentlichung im Amtsblatt der Europäischen Union oder zu einem darin angegebenen späteren Zeitpunkt wirksam.</satz>
+          <satz zahl="4">Die Gültigkeit von delegierten Rechtsakten, die bereits in Kraft sind, wird von dem Beschluss über den Widerruf nicht berührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Sobald die Kommission einen delegierten Rechtsakt erlässt, übermittelt sie ihn gleichzeitig dem Europäischen Parlament und dem Rat.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein delegierter Rechtsakt, der gemäß Artikel <verweis norm="Art. 7">7</verweis> Absatz 4, Artikel <verweis norm="Art. 8">8</verweis> Absatz 4, Artikel <verweis norm="Art. 10">10</verweis> Absatz 3 und Artikel <verweis norm="Art. 19">19</verweis> erlassen wurde, tritt nur in Kraft, wenn weder das Europäische Parlament noch der Rat innerhalb einer Frist von zwei Monaten nach Übermittlung dieses Rechtsakts an das Europäische Parlament und den Rat Einwände erhoben haben oder wenn vor Ablauf dieser Frist das Europäische Parlament und der Rat beide der Kommission mitgeteilt haben, dass sie keine Einwände erheben werden.</satz>
+          <satz zahl="2">Auf Initiative des Europäischen Parlaments oder des Rates wird diese Frist um zwei Monate verlängert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>Artikel 21</bezeichnung>
+      <titel>Ausschussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kommission wird von dem Ausschuss, der durch Artikel <verweis norm="Art. 39">39</verweis> der Richtlinie 2008/98/EG eingerichtet wurde, unterstützt.</satz>
+          <satz zahl="2">Dieser Ausschuss ist ein Ausschuss im Sinne der Verordnung (EU) Nr. 182/2011.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011.</unterabsatz>
+          <unterabsatz zahl="[2]">Gibt der Ausschuss keine Stellungnahme ab, so erlässt die Kommission den Durchführungsrechtsakt nicht und Artikel <verweis norm="Art. 5">5</verweis> Absatz 4 Unterabsatz 3 der Verordnung (EU) Nr. 182/2011 findet Anwendung.</unterabsatz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>Artikel 22</bezeichnung>
+      <titel>Sanktionen</titel>
+      <text>
+        <satz zahl="1">Die Mitgliedstaaten legen die Sanktionen fest, die bei einem Verstoß gegen die innerstaatlichen Vorschriften zur Umsetzung dieser Richtlinie zu verhängen sind, und treffen die zu deren Durchsetzung erforderlichen Maßnahmen.</satz>
+        <satz zahl="2">Die Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.</satz>
+        <satz zahl="3">Die Mitgliedstaaten teilen der Kommission die von ihnen festgelegten Sanktionen bis spätestens 14. Februar 2014 mit und melden ihr spätere Änderungen unverzüglich.</satz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>Artikel 23</bezeichnung>
+      <titel>Inspektion und Überwachung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">Die Mitgliedstaaten führen angemessene Inspektions- und Überwachungsmaßnahmen durch, um die ordnungsgemäße Durchführung dieser Richtlinie zu überprüfen.</unterabsatz>
+          <unterabsatz zahl="[2]">Diese Inspektionen umfassen mindestens:
+            <litera buchstabe="a)">im Rahmen des Herstellerregisters gemeldete Informationen,</litera>
+            <litera buchstabe="b)">die Verbringung, insbesondere Ausfuhren von Elektro- und Elektronik-Altgeräten aus der Union gemäß der Verordnung (EG) Nr. 1013/2006 und der Verordnung (EG) Nr. 1418/2007, und</litera>
+            <litera buchstabe="c)">die Verfahren in Behandlungsanlagen gemäß der Richtlinie 2008/98/EG sowie Anhang VII der vorliegenden Richtlinie.</litera>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten sorgen dafür, dass die Verbringung von gebrauchten Elektro- und Elektronikgeräten, bei denen es sich vermutlich um Elektro- und Elektronik-Altgeräte handelt, unter Beachtung der Mindestanforderungen in Anhang VI erfolgt, und überwachen derartige Verbringungen entsprechend.</absatz>
+        <absatz zahl="(3)">Die Kosten angemessener Analysen und Kontrollen — einschließlich der Lagerungskosten — von gebrauchten Elektro- und Elektronikgeräten, bei denen es sich vermutlich um Elektro- und Elektronik-Altgeräte handelt, können den Herstellern, den in ihrem Namen handelnden Dritten oder anderen Personen auferlegt werden, die die Verbringung von gebrauchten Elektro- und Elektronikgeräten, bei denen es sich vermutlich um Elektro- und Elektronik-Altgeräte handelt, veranlassen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Um einheitliche Bedingungen für die Durchführung dieses Artikels und des Anhangs VI sicherzustellen, kann die Kommission Durchführungsrechtsakte erlassen, die zusätzliche Inspektions- und Überwachungsvorschriften und insbesondere einheitliche Bedingungen für die Durchführung des Anhangs VI Nummer 2 festlegen.</satz>
+          <satz zahl="2">Diese Durchführungsrechtsakte werden gemäß dem in Artikel <verweis norm="Art. 21">21</verweis> Absatz 2 genannten Prüfverfahren erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>Artikel 24</bezeichnung>
+      <titel>Umsetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <unterabsatz zahl="[1]">
+            <satz zahl="1">Die Mitgliedstaaten setzen die erforderlichen Rechts- und Verwaltungsvorschriften in Kraft, um dieser Richtlinie bis zum 14. Februar 2014 nachzukommen.</satz>
+            <satz zahl="2">Sie teilen der Kommission umgehend den Wortlaut dieser Vorschriften mit.</satz>
+          </unterabsatz>
+          <unterabsatz zahl="[2]">
+            <satz zahl="1">Wenn die Mitgliedstaaten diese Vorschriften erlassen, nehmen sie in den Vorschriften selbst oder durch einen Hinweis bei der amtlichen Veröffentlichung auf diese Richtlinie Bezug.</satz>
+            <satz zahl="2">In diese Vorschriften fügen sie die Erklärung ein, dass Bezugnahmen in den geltenden Rechts- und Verwaltungsvorschriften auf die durch die vorliegende Richtlinie aufgehobenen Richtlinien als Bezugnahmen auf die vorliegende Richtlinie gelten.</satz>
+            <satz zahl="3">Die Mitgliedstaaten regeln die Einzelheiten dieser Bezugnahme und die Formulierung dieser Erklärung.</satz>
+          </unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Mitgliedstaaten teilen der Kommission den Wortlaut der wichtigsten innerstaatlichen Rechtsvorschriften mit, die sie auf dem unter diese Richtlinie fallenden Gebiet erlassen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Sofern die mit dieser Richtlinie angestrebten Ziele erreicht werden, können die Mitgliedstaaten Artikel <verweis norm="Art. 8">8</verweis> Absatz 6, Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 und Artikel <verweis norm="Art. 15">15</verweis> durch Vereinbarungen zwischen den zuständigen Behörden und den betroffenen Wirtschaftszweigen umsetzen.</satz>
+          <satz zahl="2">Diese Vereinbarungen müssen den folgenden Anforderungen entsprechen:
+            <litera buchstabe="a)">Die Vereinbarungen müssen durchsetzbar sein;</litera>
+            <litera buchstabe="b)">in den Vereinbarungen müssen Ziele und die entsprechenden Fristen für ihre Verwirklichung benannt werden;</litera>
+            <litera buchstabe="c)">die Vereinbarungen müssen im Veröffentlichungsblatt des betreffenden Mitgliedstaats oder in einer der Öffentlichkeit gleichermaßen zugänglichen offiziellen Quelle veröffentlicht und der Kommission übermittelt werden;</litera>
+            <litera buchstabe="d)">die erzielten Ergebnisse sind regelmäßig zu überwachen, den zuständigen Behörden und der Kommission mitzuteilen und der Öffentlichkeit unter den in der Vereinbarung festgelegten Bedingungen zugänglich zu machen;</litera>
+            <litera buchstabe="e)">die zuständigen Behörden sorgen für die Überprüfung der im Rahmen der Vereinbarung erzielten Fortschritte;</litera>
+            <litera buchstabe="f)">im Falle der Nichterfüllung der Vereinbarung müssen die Mitgliedstaaten die entsprechenden Bestimmungen dieser Richtlinie durch den Erlass von Rechts- oder Verwaltungsvorschriften umsetzen.</litera>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24a">
+      <bezeichnung>Artikel 24a</bezeichnung>
+      <titel>Überprüfung</titel>
+      <text>
+        <absatz zahl="(1)">Spätestens am 31. Dezember 2026 legt die Kommission eine Bewertung vor, ob eine Überarbeitung dieser Richtlinie erforderlich ist, sowie gegebenenfalls einen entsprechenden Gesetzgebungsvorschlag, dem eine gründliche Abschätzung der sozioökonomischen Folgen und eine Umweltverträglichkeitsprüfung beigefügt sind.</absatz>
+        <absatz zahl="(2)">In der in Absatz 1 genannten Folgenabschätzung berücksichtigt die Kommission insbesondere die Notwendigkeit für:
+          <litera buchstabe="a)">Bestimmungen, mit denen ausdrücklich sichergestellt wird, dass der Grundsatz der Rechtssicherheit gewahrt wird und keine ungerechtfertigte Rückwirkung in einem Mitgliedstaat besteht,</litera>
+          <litera buchstabe="b)">Bestimmungen, mit denen die Umsetzung der in Artikel <verweis norm="Art. 4">4</verweis> der Richtlinie 2008/98/EG niedergelegten Abfallhierarchie sichergestellt wird,</litera>
+          <litera buchstabe="c)">Bestimmungen, mit denen im Einklang mit dem Verursacherprinzip sichergestellt wird, dass Bürger und Verbraucher nicht in unverhältnismäßigem Maße mit Kosten belastet werden,</litera>
+          <litera buchstabe="d)">Bestimmungen, mit denen insbesondere im Hinblick auf angemessene Sammelziele sowie die Verhinderung des illegalen Handels mit Elektro- und Elektronik-Altgeräten die vollständige Umsetzung und Durchsetzung dieser Richtlinie sichergestellt wird,</litera>
+          <litera buchstabe="e)">die Schaffung einer neuen Kategorie von Elektro- und Elektronikgeräten mit der Benennung „Photovoltaikmodule“ im Zuge dieser Richtlinie mit dem Ziel, Photovoltaikmodule aus der bestehenden, in den Anhängen III und IV aufgeführten Kategorie 4 von Elektro- und Elektronikgeräten („Großgeräte“) herauszunehmen, und die Berechnung der Sammelziele auf der Grundlage der für die Sammlung verfügbaren Abfälle aus Photovoltaikmodulen auf der Grundlage ihrer erwarteten Lebensdauer und nicht anhand der Menge der in Verkehr gebrachten Produkte,</litera>
+          <litera buchstabe="f)">die Einrichtung einer Regelung, mit der sichergestellt wird, dass im Fall eines Konkurses oder einer Liquidation des Herstellers die künftigen Kosten der Sammlung, Behandlung, Verwertung und umweltgerechten Beseitigung von Abfällen aus Photovoltaikmodulen sowohl von privaten Haushalten als auch von anderen Nutzern als privaten Haushalten gedeckt werden.</litera>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>Artikel 25</bezeichnung>
+      <titel>Aufhebung</titel>
+      <text>
+        <unterabsatz zahl="[1]">Die Richtlinie 2002/96/EG in der Fassung der in Anhang XI Teil A aufgeführten Richtlinien wird unbeschadet der Verpflichtungen der Mitgliedstaaten hinsichtlich der in Anhang XI Teil B genannten Fristen für die Umsetzung der dort genannten Richtlinien in innerstaatliches Recht und für deren Anwendung mit Wirkung vom 15. Februar 2014 aufgehoben.</unterabsatz>
+        <unterabsatz zahl="[2]">Bezugnahmen auf die aufgehobenen Richtlinien gelten als Bezugnahmen auf die vorliegende Richtlinie und sind nach Maßgabe der Entsprechungstabelle in Anhang XII zu lesen.</unterabsatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>Artikel 26</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Richtlinie tritt am zwanzigsten Tag nach dem Tag ihrer Veröffentlichung im Amtsblatt der Europäischen Union in Kraft.</text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>Artikel 27</bezeichnung>
+      <titel>Adressaten</titel>
+      <text>Diese Richtlinie ist an die Mitgliedstaaten gerichtet.</text>
+    </norm>
+  </inhalt>
+</gesetz>

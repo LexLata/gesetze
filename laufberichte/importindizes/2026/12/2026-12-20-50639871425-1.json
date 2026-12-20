@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "basiscommit": "0d9c45fa1f1f2c07d7634df4cea8f4eefe81d10b",
+  "release": "v0.1.3",
+  "laufkennung": "50639871425",
+  "versuch": "1",
+  "beginn": "2026-12-20T14:51:23.676Z",
+  "ende": "2026-12-20T14:52:07.218Z",
+  "dauerMs": 43542,
+  "normgeber": {
+    "de-bund": {
+      "dauerMs": 21271,
+      "herkunft": {
+        "datenquelle": "quantlaw",
+        "status": "quellenfehler",
+        "fehler": {
+          "art": "zeit",
+          "beschreibung": "Archivierungsbeginn nicht bestätigt: Archivstand ist älter als 72 Stunden."
+        }
+      },
+      "importindizes": {
+        "soll": 1,
+        "erfolg": 0,
+        "aenderungen": 0,
+        "ergebnisse": {
+          "fehler": 1
+        }
+      }
+    },
+    "de-bw": {
+      "status": "nicht-vorgesehen",
+      "grund": "landesrecht-deaktiviert"
+    },
+    "eu": {
+      "dauerMs": 36671,
+      "importindizes": {
+        "soll": 1,
+        "erfolg": 1,
+        "aenderungen": 1,
+        "ergebnisse": {
+          "geaendert": 1
+        }
+      }
+    }
+  },
+  "publikation": {
+    "status": "in-diesem-commit",
+    "erstfreigabe": false,
+    "zurueckgehalten": 0,
+    "basiscommit": "0d9c45fa1f1f2c07d7634df4cea8f4eefe81d10b",
+    "pruefstatus": "kein-pruefbranch"
+  },
+  "ergebnisse": [
+    {
+      "art": "fehler",
+      "normgeber": "de-bund",
+      "publikation": "altstand-beibehalten",
+      "letztesBestaetigtesQ": null,
+      "fehler": {
+        "kategorie": "quelle",
+        "meldung": "Die Bundesquelle konnte nicht geöffnet oder bestätigt werden."
+      }
+    },
+    {
+      "art": "geaendert",
+      "normgeber": "eu",
+      "alt": {
+        "quellabrufzeit": "2026-12-16T14:10:00.000Z",
+        "letzteNeuerung": "2026-12-16T14:10:00.000Z"
+      },
+      "neu": {
+        "quellabrufzeit": "2026-12-20T14:51:35.000Z",
+        "letzteNeuerung": "2026-12-20T14:51:35.000Z"
+      },
+      "publikation": "in-diesem-commit",
+      "letztesBestaetigtesQ": "2026-12-20T14:51:35.000Z",
+      "plausibilitaet": {
+        "anzahlAlt": 17725,
+        "anzahlNeu": 17739,
+        "gleicheEintraege": 17721,
+        "gruende": []
+      }
+    }
+  ]
+}

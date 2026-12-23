@@ -5,9 +5,9 @@
     <kurztitel>BattVO</kurztitel>
     <fundstelle>ABl. L 191 vom 28.7.2023, S. 1</fundstelle>
     <ausfertigung>2023-07-12</ausfertigung>
-    <fassung art="konsolidiert" stichtag="2026-08-13" erwaegungsgruendeErgaenzt="true"/>
-    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02023R1542-20260813"/>
-    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:47:47Z</letzteNeuerung>
+    <fassung art="konsolidiert" stichtag="2026-11-11" erwaegungsgruendeErgaenzt="true"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02023R1542-20261111"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2026-12-23T08:46:08Z</letzteNeuerung>
   </infos>
   <inhalt>
     <gliederung gliederungskennzahl="000">
@@ -1427,11 +1427,20 @@
           <unterabsatz zahl="[4]">Im Zusammenhang mit der Entfernbarkeit und der Austauschbarkeit von Batterien durch Endnutzer geltende besondere Bestimmungen zum besseren Schutz der Umwelt und der menschlichen Gesundheit, die in Rechtsvorschriften der Union für Elektro- und Elektronikgeräte im Sinne von Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 Buchstabe a der Richtlinie 2012/19/EU festgelegt sind, bleiben von diesem Absatz unberührt.</unterabsatz>
         </absatz>
         <absatz zahl="(2)">
-          <unterabsatz zahl="[1]">Abweichend von Absatz 1 können die folgenden Produkte, in die Gerätebatterien eingebaut sind, so ausgelegt sein, dass die Batterie nur von unabhängigen Fachleuten entfernt und ausgetauscht werden kann:
-            <litera buchstabe="a)">abwaschbare oder abspülbare Geräte, die speziell für den Betrieb in einer Umgebung ausgelegt sind, in der regelmäßig Spritzwasser-, Strahlwasser- oder Unter-Wasser-Bedingungen herrschen;</litera>
-            <litera buchstabe="b)">professionelle medizinische Bildgebungs- und Strahlentherapiegeräte im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 1 der Verordnung (EU) 2017/745 und In-vitro-Diagnostika im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 der Verordnung (EU) 2017/746.</litera>
-          </unterabsatz>
-          <unterabsatz zahl="[2]">Die Ausnahme gemäß Buchstabe a gilt nur, wenn eine solche Ausnahme im Interesse der Sicherheit des Nutzers und des Geräts erforderlich ist.</unterabsatz>
+          <satz zahl="1">Abweichend von Absatz 1 können die folgenden Produkte, in die Gerätebatterien eingebaut sind, so ausgelegt sein, dass die Batterie nur von unabhängigen Fachleuten entfernt und ausgetauscht werden kann:
+            <litera buchstabe="a)">abwaschbare oder abspülbare Geräte, einschließlich am Körper tragbarer Geräte, die speziell für den Betrieb in einer Umgebung ausgelegt sind, in der regelmäßig Spritzwasser-, Strahlwasser- oder Unter-Wasser-Bedingungen herrschen;</litera>
+            <litera buchstabe="b)">professionelle medizinische Bildgebungs- und Strahlentherapiegeräte im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 1 der Verordnung (EU) 2017/745 und In-vitro-Diagnostika im Sinne von Artikel <verweis norm="Art. 2">2</verweis> Nummer 2 der Verordnung (EU) 2017/746;</litera>
+            <litera buchstabe="c)">am Körper tragbare Geräte, deren Sicherheit, Haltbarkeit oder Wasserbeständigkeit durch den Zugang der Nutzer zur Batterie beeinträchtigt werden kann und die
+              <litera buchstabe="i)">aufgrund ihrer Art, Größe oder Form als zu klein angesehen werden, als dass die Endnutzer einen Batterieaustausch ordnungsgemäß und sicher vornehmen könnten, oder</litera>
+              <litera buchstabe="ii)">auf ein kompaktes, abgedichtetes Gehäuse angewiesen sind, um ihre funktionale Integrität, einschließlich des Schutzes vor Staub und Stößen, zu wahren;</litera>
+            </litera>
+            <litera buchstabe="d)">bis zum 31. Juli 2030 elektrisches Spielzeug, das wiederaufladbare Batterien enthält, wenn die Ausnahme aufgrund der Art oder Größe des Spielzeugs erforderlich ist, um gemäß Artikel <verweis norm="Art. 10">10</verweis> Absatz 2 der Richtlinie 2009/48/EG bei Verwendung des Spielzeugs dessen Sicherheit zu gewährleisten;</litera>
+            <litera buchstabe="e)">drahtlose Temperaturfühler, die speziell dafür ausgelegt sind, bei der Zubereitung von Lebensmitteln mit Lebensmitteln in Kontakt zu kommen;</litera>
+            <litera buchstabe="f)">Produkte, die in den Anwendungsbereich von Artikel <verweis norm="Art. 1">1</verweis> der Richtlinie 2014/34/EU fallen;</litera>
+            <litera buchstabe="g)">Am Körper getragene Verabreichungssysteme (On-body delivery systems, OBDS), die speziell für die subkutane Verabreichung von Arzneimitteln ausgelegt sind;</litera>
+            <litera buchstabe="h)">Telematikgeräte zur Installation auf dem Dach landwirtschaftlicher Maschinen und von Baumaschinen, die für den bestimmungsgemäßen Betrieb bei starken Vibrationen, Staub und Nässe ausgelegt sind.</litera>
+          </satz>
+          <satz zahl="2">Die Ausnahmen gemäß den Buchstaben a, c, d, e, f, g und h gelten nur, wenn eine solche Ausnahme im Interesse der Sicherheit des Nutzers und des Geräts erforderlich ist.</satz>
         </absatz>
         <absatz zahl="(3)">Die Vorgaben gemäß Absatz 1 gelten nicht, wenn die Kontinuität der Stromversorgung gewahrt werden muss und eine dauerhafte Verbindung zwischen dem Produkt und der betreffenden Gerätebatterie aus Gründen der Sicherheit des Nutzers und des Geräts oder — bei Produkten, deren Hauptfunktion darin besteht, Daten zu sammeln und zu liefern — aus Gründen der Datenintegrität erforderlich ist.</absatz>
         <absatz zahl="(4)">

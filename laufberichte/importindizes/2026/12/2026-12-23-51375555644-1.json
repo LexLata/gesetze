@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "basiscommit": "6aa807563b9be2243f0ba5a2913b85f2a4dff3f6",
+  "release": "v0.1.3",
+  "laufkennung": "51375555644",
+  "versuch": "1",
+  "beginn": "2026-12-23T15:59:29.913Z",
+  "ende": "2026-12-23T15:59:55.201Z",
+  "dauerMs": 25288,
+  "normgeber": {
+    "de-bund": {
+      "dauerMs": 18224,
+      "herkunft": {
+        "datenquelle": "quantlaw",
+        "status": "quellenfehler",
+        "fehler": {
+          "art": "zeit",
+          "beschreibung": "Archivierungsbeginn nicht bestätigt: Archivstand ist älter als 72 Stunden."
+        }
+      },
+      "importindizes": {
+        "soll": 1,
+        "erfolg": 0,
+        "aenderungen": 0,
+        "ergebnisse": {
+          "fehler": 1
+        }
+      }
+    },
+    "de-bw": {
+      "status": "nicht-vorgesehen",
+      "grund": "landesrecht-deaktiviert"
+    },
+    "eu": {
+      "dauerMs": null,
+      "importindizes": {
+        "soll": 1,
+        "erfolg": 0,
+        "aenderungen": 0,
+        "ergebnisse": {
+          "nicht-versucht": 1
+        }
+      }
+    }
+  },
+  "publikation": {
+    "status": "nur-bericht",
+    "erstfreigabe": false,
+    "zurueckgehalten": 0,
+    "basiscommit": "6aa807563b9be2243f0ba5a2913b85f2a4dff3f6",
+    "pruefstatus": "kein-pruefbranch"
+  },
+  "ergebnisse": [
+    {
+      "art": "fehler",
+      "normgeber": "de-bund",
+      "publikation": "altstand-beibehalten",
+      "letztesBestaetigtesQ": null,
+      "fehler": {
+        "kategorie": "quelle",
+        "meldung": "Die Bundesquelle konnte nicht geöffnet oder bestätigt werden."
+      }
+    },
+    {
+      "normgeber": "eu",
+      "art": "nicht-versucht",
+      "publikation": "nicht-vorgesehen",
+      "letztesBestaetigtesQ": "2026-12-20T14:51:35.000Z"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "basiscommit": "0d148340aabe5236565d497659f367b629f74d2b",
+  "release": "v0.1.3",
+  "laufkennung": "53002160327",
+  "versuch": "1",
+  "beginn": "2026-12-31T16:45:40.626Z",
+  "ende": "2026-12-31T16:46:09.582Z",
+  "dauerMs": 28956,
+  "normgeber": {
+    "de-bund": {
+      "dauerMs": 23185,
+      "herkunft": {
+        "datenquelle": "quantlaw",
+        "status": "bestaetigt",
+        "archiv": {
+          "commit": "c20f28adfb4e974f2b498ff8c1015ad025aabfba",
+          "archivierungsbeginn": "2026-12-31T04:01:12Z"
+        }
+      },
+      "importindizes": {
+        "soll": 1,
+        "erfolg": 0,
+        "aenderungen": 0,
+        "ergebnisse": {
+          "fehler": 1
+        }
+      }
+    },
+    "de-bw": {
+      "status": "nicht-vorgesehen",
+      "grund": "landesrecht-deaktiviert"
+    },
+    "eu": {
+      "dauerMs": null,
+      "importindizes": {
+        "soll": 1,
+        "erfolg": 0,
+        "aenderungen": 0,
+        "ergebnisse": {
+          "nicht-versucht": 1
+        }
+      }
+    }
+  },
+  "publikation": {
+    "status": "nur-bericht",
+    "erstfreigabe": false,
+    "zurueckgehalten": 0,
+    "basiscommit": "0d148340aabe5236565d497659f367b629f74d2b",
+    "pruefstatus": "kein-pruefbranch"
+  },
+  "ergebnisse": [
+    {
+      "art": "fehler",
+      "normgeber": "de-bund",
+      "publikation": "altstand-beibehalten",
+      "letztesBestaetigtesQ": null,
+      "fehler": {
+        "kategorie": "metadaten",
+        "meldung": "Kurztitel konnten nicht aus den Originalen bestimmt werden.",
+        "zuordnungen": [
+          {
+            "abrufkennung": "seeumwv",
+            "langtitel": "Verordnung zur Verhütung der Umweltverschmutzung durch die Seeschifffahrt 1",
+            "anlass": "neu",
+            "fehlerart": "identitaet"
+          }
+        ]
+      }
+    },
+    {
+      "normgeber": "eu",
+      "art": "nicht-versucht",
+      "publikation": "nicht-vorgesehen",
+      "letztesBestaetigtesQ": "2026-12-27T15:40:03.000Z"
+    }
+  ]
+}

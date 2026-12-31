@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung über das Vermögensverzeichnis</langtitel>
+    <kurztitel>VermVV</kurztitel>
+    <fundstelle>BGBl I 2012, 1663</fundstelle>
+    <ausfertigung>2012-07-26</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Geändert durch Art. 7 G v. 15.7.2024 I Nr. 237</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="Eingangsformel">
+      <bezeichnung>Eingangsformel</bezeichnung>
+      <text>Auf Grund des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802k">802k</verweis> Absatz 4 der Zivilprozessordnung, der durch Artikel <verweis norm="Art. 3">3</verweis> Nummer 4 Buchstabe b des Gesetzes vom 22. Dezember 2011 (BGBl. I S. 3044) geändert worden ist, verordnet das Bundesministerium der Justiz:</text>
+    </norm>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <satz zahl="1">Diese Verordnung gilt für Vermögensverzeichnisse, die nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802f">802f</verweis> Absatz 8 der Zivilprozessordnung oder nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 7 Satz 4 der Abgabenordnung zu hinterlegen sind.</satz>
+        <satz zahl="2">Sie gilt ferner für Vermögensverzeichnisse, die aufgrund einer bundes- oder landesgesetzlichen Regelung errichtet worden sind, die § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 1 bis 7 der Abgabenordnung gleichwertig ist, soweit diese die Hinterlegung anordnet.</satz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Vermögensverzeichnisregister</titel>
+      <text>Die Vermögensverzeichnisse werden in jedem Land von einem zentralen Vollstreckungsgericht in elektronischer Form in einem Vermögensverzeichnisregister verwaltet.</text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Errichtung und Form der Vermögensverzeichnisse</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Gerichtsvollzieher oder die Behörde, die zur Errichtung eines Vermögensverzeichnisses befugt ist, errichtet das Vermögensverzeichnis als elektronisches Dokument mit den nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802c">802c</verweis> der Zivilprozessordnung oder den nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 7 Satz 1 und Absatz 2 der Abgabenordnung erforderlichen Angaben.</satz>
+          <satz zahl="2">Anlagen, die vom Schuldner zur Ergänzung der Vermögensauskunft übergeben werden, sind dem Vermögensverzeichnis elektronisch nach § <verweis norm="§ 4">4</verweis> Absatz 1 Satz 3 beizufügen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Im Vermögensverzeichnis wird auch dokumentiert,
+          <nummer zahl="1.">dass die Anforderungen des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802f">802f</verweis> Absatz 7 Satz 2 und 3 der Zivilprozessordnung oder des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 7 Satz 2 und 3 der Abgabenordnung oder der bundes- oder landesgesetzlichen Regelung, die § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 7 Satz 2 und 3 der Abgabenordnung gleichwertig ist, erfüllt sind,</nummer>
+          <nummer zahl="2.">wann die Versicherung an Eides statt nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802c">802c</verweis> Absatz 3 der Zivilprozessordnung oder nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 3 der Abgabenordnung oder nach der bundes- oder landesgesetzlichen Regelung, die § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 3 der Abgabenordnung gleichwertig ist, erfolgt ist sowie</nummer>
+          <nummer zahl="3.">an welchem Tag die Versicherung an Eides statt für das Vermögensverzeichnis erstmals erfolgt ist, wenn die Vermögensauskunft ergänzt oder nachgebessert worden ist.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Elektronische Übermittlung der Vermögensverzeichnisse</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Gerichtsvollzieher oder die Behörde, die zur Errichtung eines Vermögensverzeichnisses befugt ist, übermittelt das Vermögensverzeichnis dem zuständigen zentralen Vollstreckungsgericht.</satz>
+          <satz zahl="2">Dies setzt eine Registrierung nach § <verweis norm="§ 8">8</verweis> Absatz 1 voraus.</satz>
+          <satz zahl="3">Die Übermittlung der Daten erfolgt elektronisch und bundesweit einheitlich durch ein geeignetes Transportprotokoll sowie in einheitlich strukturierten Datensätzen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei der Übermittlung der Daten an das zentrale Vollstreckungsgericht und bei der Weitergabe an eine andere Stelle im Sinne des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802k">802k</verweis> Absatz 3 Satz 3 der Zivilprozessordnung sind geeignete technische und organisatorische Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen, die insbesondere gewährleisten, dass
+            <nummer zahl="1.">nur Befugte personenbezogene Daten zur Kenntnis nehmen können (Vertraulichkeit),</nummer>
+            <nummer zahl="2.">personenbezogene Daten während der Verarbeitung unversehrt, vollständig und aktuell bleiben (Integrität),</nummer>
+            <nummer zahl="3.">personenbezogene Daten zeitgerecht zur Verfügung stehen und ordnungsgemäß verarbeitet werden können (Verfügbarkeit),</nummer>
+            <nummer zahl="4.">personenbezogene Daten jederzeit ihrem Ursprung zugeordnet werden können (Authentizität),</nummer>
+            <nummer zahl="5.">festgestellt werden kann, wer wann welche personenbezogenen Daten in welcher Weise verarbeitet hat (Revisionsfähigkeit), und</nummer>
+            <nummer zahl="6.">die Verfahrensweisen bei der Verarbeitung personenbezogener Daten vollständig, aktuell und in einer Weise dokumentiert sind, dass sie in zumutbarer Zeit nachvollzogen werden können (Transparenz).</nummer>
+          </satz>
+          <satz zahl="2">Werden zur Übermittlung der Daten öffentliche Telekommunikationsnetze genutzt, ist ein geeignetes Verschlüsselungsverfahren zu verwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Hinterlegung der Vermögensverzeichnisse</titel>
+      <text>
+        <absatz zahl="(1)">Das zentrale Vollstreckungsgericht prüft, ob die elektronische Übermittlung der Vermögensverzeichnisse die Anforderungen des § <verweis norm="§ 4">4</verweis> erfüllt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Erfüllt die elektronische Übermittlung die Anforderungen des § <verweis norm="§ 4">4</verweis>, ist das Vermögensverzeichnis in das Vermögensverzeichnisregister einzutragen.</satz>
+          <satz zahl="2">Mit der Eintragung in das Vermögensverzeichnisregister ist das Vermögensverzeichnis hinterlegt im Sinne des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802f">802f</verweis> Absatz 8 der Zivilprozessordnung oder des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 7 Satz 4 der Abgabenordnung oder der bundes- oder landesgesetzlichen Regelung, die § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 7 Satz 4 der Abgabenordnung gleichwertig ist.</satz>
+          <satz zahl="3">Das zentrale Vollstreckungsgericht informiert den Einsender nach § <verweis norm="§ 4">4</verweis> Absatz 1 Satz 1 unverzüglich über die Eintragung.</satz>
+          <satz zahl="4">Das vom Einsender errichtete elektronische Dokument nach § <verweis norm="§ 3">3</verweis> ist drei Monate nach dem Eingang der Eintragungsinformation zu löschen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Erfüllt die elektronische Übermittlung die Anforderungen des § <verweis norm="§ 4">4</verweis> nicht, teilt das zentrale Vollstreckungsgericht dem Einsender dies unter Angabe der Gründe mit.</satz>
+          <satz zahl="2">Der Einsender veranlasst eine erneute elektronische Übermittlung des Vermögensverzeichnisses, die eine Eintragung der Daten nach Absatz 2 erlaubt.</satz>
+          <satz zahl="3">Mit Eingang der Information über die Eintragung des erneut elektronisch übermittelten Vermögensverzeichnisses ist das zuerst übermittelte elektronische Dokument beim Einsender zu löschen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Einsender leitet dem Gläubiger nach der Hinterlegung unverzüglich einen Ausdruck des Vermögensverzeichnisses zu.</satz>
+          <satz zahl="2">Der Ausdruck muss den Vermerk, dass er mit dem Inhalt des Vermögensverzeichnisses übereinstimmt, und den Hinweis nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802d">802d</verweis> Absatz 1 Satz 3 der Zivilprozessordnung enthalten.</satz>
+          <satz zahl="3">Anstelle der Zuleitung eines Ausdrucks kann dem Gläubiger auf Antrag das Vermögensverzeichnis als elektronisches Dokument übermittelt werden, wenn dieses mit einer qualifizierten elektronischen Signatur versehen ist. § <verweis norm="§ 4">4</verweis> Absatz 2 gilt entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Löschung der Vermögensverzeichnisse</titel>
+      <text>
+        <absatz zahl="(1)">Das zentrale Vollstreckungsgericht löscht das hinterlegte Vermögensverzeichnis im Vermögensverzeichnisregister nach Ablauf von zwei Jahren ab Abgabe der Auskunft oder wenn ein neues Vermögensverzeichnis desselben Schuldners hinterlegt wird.</absatz>
+        <absatz zahl="(2)">Im Fall des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802d">802d</verweis> Absatz 1 Satz 1 der Zivilprozessordnung oder des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 4 der Abgabenordnung oder der bundes- oder landesgesetzlichen Regelung, die § <verweis gesetz="AO" normgeber="de-bund" norm="§ 284">284</verweis> Absatz 4 der Abgabenordnung gleichwertig ist, teilt der Einsender bei der Übermittlung nach § <verweis norm="§ 4">4</verweis> Absatz 1 dem zuständigen zentralen Vollstreckungsgericht zugleich mit, dass es sich um eine erneute Vermögensauskunft nach diesen Vorschriften handelt.</absatz>
+        <absatz zahl="(3)">Sobald ein neues Vermögensverzeichnis hinterlegt ist, benachrichtigt das zentrale Vollstreckungsgericht das zentrale Vollstreckungsgericht, bei dem ein älteres Vermögensverzeichnis verwaltet wird.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Einsichtnahme in das Vermögensverzeichnis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Einsichtnahme in das Vermögensverzeichnis erfolgt über eine zentrale und länderübergreifende Abfrage im Internet.</satz>
+          <satz zahl="2">Sie setzt eine Registrierung der Einsichtsberechtigten nach § <verweis norm="§ 8">8</verweis> Absatz 2 voraus.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Daten aus der Einsichtnahme in das Vermögensverzeichnis dürfen nur zu dem Zweck verwendet werden, für den sie übermittelt werden.</satz>
+          <satz zahl="2">Die Zweckbestimmung richtet sich nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802k">802k</verweis> Absatz 2 der Zivilprozessordnung.</satz>
+          <satz zahl="3">Die Verantwortung für die Zulässigkeit der einzelnen Einsichtnahme trägt die abfragende Stelle.</satz>
+          <satz zahl="4">Das zentrale Vollstreckungsgericht prüft die Zulässigkeit der Einsichtnahme nur in Stichproben oder wenn dazu Anlass besteht.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Übermittlung der Daten bei der Einsichtnahme in das Vermögensverzeichnis erfolgt elektronisch und bundesweit einheitlich durch ein geeignetes Transportprotokoll sowie in einheitlich strukturierten Datensätzen. § <verweis norm="§ 4">4</verweis> Absatz 2 gilt entsprechend.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Bei jeder Einsichtnahme ist der Abrufvorgang so zu protokollieren, dass feststellbar ist, ob das Datenverarbeitungssystem befugt genutzt worden ist.</satz>
+          <satz zahl="2">Zu protokollieren sind:
+            <nummer zahl="1.">das Datum und die Uhrzeit der Einsichtnahme,</nummer>
+            <nummer zahl="2.">die abfragende Stelle,</nummer>
+            <nummer zahl="3.">der Verwendungszweck der Abfrage mit Akten- oder Registerzeichen,</nummer>
+            <nummer zahl="4.">welches hinterlegte Vermögensverzeichnis betroffen ist.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die protokollierten Daten nach Absatz 4 dürfen nur zum Zweck der Datenschutzkontrolle, für gerichtliche Verfahren oder Strafverfahren verwendet werden.</satz>
+          <satz zahl="2">Die gespeicherten Abrufprotokolle werden nach sechs Monaten gelöscht.</satz>
+          <satz zahl="3">Gespeicherte Daten, die in einem eingeleiteten Verfahren zur Datenschutzkontrolle, einem gerichtlichen Verfahren oder Strafverfahren benötigt werden, sind nach dem endgültigen Abschluss dieser Verfahren zu löschen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Registrierung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registrierung der Errichtungsberechtigten für die Übermittlung der Vermögensverzeichnisse (§ <verweis norm="§ 1">1</verweis> in Verbindung mit § <verweis norm="§ 3">3</verweis> Absatz 1) dient deren Identifikation.</satz>
+          <satz zahl="2">Sie erfolgt in einem geeigneten Registrierungsverfahren durch das für den Sitz des Errichtungsberechtigten zuständige zentrale Vollstreckungsgericht oder über die nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802k">802k</verweis> Absatz 3 Satz 3 der Zivilprozessordnung beauftragte Stelle.</satz>
+          <satz zahl="3">Die Registrierung von Behörden ist im Weiteren so auszugestalten, dass feststellbar ist, welche natürliche Person gehandelt hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Absatz 1 gilt entsprechend für die Registrierung von Einsichtsberechtigten (§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802k">802k</verweis> Absatz 2 der Zivilprozessordnung) für die zentrale und länderübergreifende Abfrage im Internet (§ <verweis norm="§ 7">7</verweis> Absatz 1 Satz 1).</satz>
+          <satz zahl="2">Für die Übermittlung von Daten vom zentralen Vollstreckungsgericht an registrierte Einsichtsberechtigte gilt § <verweis norm="§ 4">4</verweis> Absatz 2 entsprechend.</satz>
+          <satz zahl="3">Es ist sicherzustellen, dass das Registrierungsverfahren die Protokollierung der Abrufvorgänge nach § <verweis norm="§ 7">7</verweis> Absatz 4 in einem bundeseinheitlichen Verfahren ermöglicht.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Für die Rücknahme und den Widerruf der Registrierung gelten § <verweis norm="§ 48">48</verweis> Absatz 1 und 3 und § <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 49">49</verweis> Absatz 2 und 5 des Verwaltungsverfahrensgesetzes entsprechend.</satz>
+          <satz zahl="2">Zuständig ist das zentrale Vollstreckungsgericht, das die Registrierung vorgenommen hat.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Ende der Nutzungsberechtigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Errichtungsberechtigung für Vermögensverzeichnisse endet, wenn dem Errichtungsberechtigten diese Aufgabe gesetzlich nicht mehr obliegt, insbesondere wenn ein Gerichtsvollzieher aus dem Gerichtsvollzieherdienst ausscheidet oder ihm die Dienstausübung einstweilen oder endgültig untersagt wird.</satz>
+          <satz zahl="2">Das Ende der Errichtungsberechtigung führt grundsätzlich auch zum Ende der Einsichtsberechtigung.</satz>
+        </absatz>
+        <absatz zahl="(2)">Sobald ein Errichtungsberechtigter nicht mehr errichtungsberechtigt ist,
+          <nummer zahl="1.">hat er das zentrale Vollstreckungsgericht oder die nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802k">802k</verweis> Absatz 3 Satz 3 der Zivilprozessordnung beauftragte Stelle unverzüglich darüber zu informieren,</nummer>
+          <nummer zahl="2.">ist der Dienstherr oder die für den Errichtungsberechtigten zuständige Dienstaufsichtsbehörde berechtigt, das zentrale Vollstreckungsgericht oder Stellen nach Nummer 1 darüber zu informieren.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Nach dem Ende der Errichtungsberechtigung nach Absatz 1 hebt das zentrale Vollstreckungsgericht die Registrierung nach § <verweis norm="§ 8">8</verweis> Absatz 3 auf und sperrt den Zugang für die elektronische Übermittlung der Daten.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Einsichtsberechtigung in das Vermögensverzeichnis (§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802k">802k</verweis> Absatz 2 der Zivilprozessordnung) endet, wenn die dem Einsichtsberechtigten obliegenden Aufgaben keine Einsichtnahme mehr erfordern.</satz>
+          <satz zahl="2">Die Absätze 1 bis 3 gelten entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Diese Verordnung tritt am 1. Januar 2013 in Kraft.</text>
+    </norm>
+    <norm id="Schlussformel">
+      <bezeichnung>Schlussformel</bezeichnung>
+      <text>Der Bundesrat hat zugestimmt.</text>
+    </norm>
+  </inhalt>
+</gesetz>

@@ -1,0 +1,1187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Wertpapiererwerbs- und Übernahmegesetz</langtitel>
+    <kurztitel>WpÜG</kurztitel>
+    <fundstelle>BGBl I 2001, 3822</fundstelle>
+    <ausfertigung>2001-12-20</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 13 G v. 4.2.2026 I Nr. 33</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Allgemeine Vorschriften</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Dieses Gesetz ist anzuwenden auf Angebote zum Erwerb von Wertpapieren, die von einer Zielgesellschaft ausgegeben wurden und zum Handel an einem organisierten Markt zugelassen sind.</absatz>
+        <absatz zahl="(2)">Auf Übernahme- und Pflichtangebote zum Erwerb von Aktien einer Zielgesellschaft im Sinne des § <verweis norm="§ 2">2</verweis> Abs. 3 Nr. 1, deren stimmberechtigte Aktien nicht im Inland, jedoch in einem anderen Staat des Europäischen Wirtschaftsraums zum Handel an einem organisierten Markt zugelassen sind, ist dieses Gesetz nur anzuwenden, soweit es die Kontrolle, die Verpflichtung zur Abgabe eines Angebots und hiervon abweichende Regelungen, die Unterrichtung der Arbeitnehmer der Zielgesellschaft oder des Bieters, Handlungen des Vorstands der Zielgesellschaft, durch die der Erfolg eines Angebots verhindert werden könnte, oder andere gesellschaftsrechtliche Fragen regelt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Auf Angebote zum Erwerb von Wertpapieren einer Zielgesellschaft im Sinne des § <verweis norm="§ 2">2</verweis> Abs. 3 Nr. 2 ist dieses Gesetz vorbehaltlich § <verweis norm="§ 11a">11a</verweis> nur unter folgenden Voraussetzungen anzuwenden:
+            <nummer zahl="1.">es handelt sich um ein europäisches Angebot zum Erwerb stimmberechtigter Wertpapiere, und</nummer>
+            <nummer zahl="2.">
+              <litera buchstabe="a)">die stimmberechtigten Wertpapiere sind nur im Inland zum Handel an einem organisierten Markt zugelassen, oder</litera>
+              <litera buchstabe="b)">die stimmberechtigten Wertpapiere sind sowohl im Inland als auch in einem anderen Staat des Europäischen Wirtschaftsraums, jedoch nicht in dem Staat, in dem die Zielgesellschaft ihren Sitz hat, zum Handel an einem organisierten Markt zugelassen, und
+                <litera buchstabe="aa)">die Zulassung erfolgte zuerst zum Handel an einem organisierten Markt im Inland, oder</litera>
+                <litera buchstabe="bb)">die Zulassungen erfolgten gleichzeitig, und die Zielgesellschaft hat sich für die Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) als zuständige Aufsichtsbehörde entschieden.</litera>
+              </litera>
+            </nummer>
+          </satz>
+          <satz zahl="2">Liegen die in Satz 1 genannten Voraussetzungen vor, ist dieses Gesetz nur anzuwenden, soweit es Fragen der Gegenleistung, des Inhalts der Angebotsunterlage und des Angebotsverfahrens regelt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen darüber, in welchem Umfang Vorschriften dieses Gesetzes in den Fällen des Absatzes 2 und des Absatzes 3 anwendbar sind, zu erlassen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Eine Zielgesellschaft im Sinne des § <verweis norm="§ 2">2</verweis> Abs. 3 Nr. 2, deren stimmberechtigte Wertpapiere gleichzeitig im Inland und in einem anderen Staat des Europäischen Wirtschaftsraums, jedoch nicht in dem Staat, in dem sie ihren Sitz hat, zum Handel an einem organisierten Markt zugelassen worden sind, hat zu entscheiden, welche der betroffenen Aufsichtsstellen für die Beaufsichtigung eines europäischen Angebots zum Erwerb stimmberechtigter Wertpapiere zuständig sein soll.</satz>
+          <satz zahl="2">Sie hat ihre Entscheidung zu veröffentlichen und der Bundesanstalt die Veröffentlichung zu übermitteln.</satz>
+          <satz zahl="3">Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über den Zeitpunkt sowie Inhalt und Form der Mitteilung und der Veröffentlichung nach Satz 2 zu erlassen.</satz>
+          <satz zahl="4">Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Angebote sind freiwillige oder auf Grund einer Verpflichtung nach diesem Gesetz erfolgende öffentliche Kauf- oder Tauschangebote zum Erwerb von Wertpapieren einer Zielgesellschaft.</absatz>
+        <absatz zahl="(1a)">Europäische Angebote sind Angebote zum Erwerb von Wertpapieren einer Zielgesellschaft im Sinne des Absatzes 3 Nr. 2, die nach dem Recht des Staates des Europäischen Wirtschaftsraums, in dem die Zielgesellschaft ihren Sitz hat, als Angebote im Sinne des Artikels <verweis gesetz="Übernahme-RL" normgeber="eu" norm="Art. 2">2</verweis> Abs. 1 Buchstabe a der Richtlinie 2004/25/EG des Europäischen Parlaments und des Rates vom 21. April 2004 betreffend Übernahmeangebote (ABl. EU Nr. L 142 S. 12) gelten.</absatz>
+        <absatz zahl="(2)">Wertpapiere sind, auch wenn für sie keine Urkunden ausgestellt sind,
+          <nummer zahl="1.">Aktien, mit diesen vergleichbare Wertpapiere und Zertifikate, die Aktien vertreten,</nummer>
+          <nummer zahl="2.">andere Wertpapiere, die den Erwerb von Aktien, mit diesen vergleichbaren Wertpapieren oder Zertifikaten, die Aktien vertreten, zum Gegenstand haben.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Zielgesellschaften sind
+          <nummer zahl="1.">Aktiengesellschaften oder Kommanditgesellschaften auf Aktien mit Sitz im Inland und</nummer>
+          <nummer zahl="2.">Gesellschaften mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Bieter sind natürliche oder juristische Personen oder rechtsfähige Personengesellschaften, die allein oder gemeinsam mit anderen Personen ein Angebot abgeben, ein solches beabsichtigen oder zur Abgabe verpflichtet sind.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Gemeinsam handelnde Personen sind natürliche oder juristische Personen, die ihr Verhalten im Hinblick auf ihren Erwerb von Wertpapieren der Zielgesellschaft oder ihre Ausübung von Stimmrechten aus Aktien der Zielgesellschaft mit dem Bieter auf Grund einer Vereinbarung oder in sonstiger Weise abstimmen.</satz>
+          <satz zahl="2">Mit der Zielgesellschaft gemeinsam handelnde Personen sind natürliche oder juristische Personen, die Handlungen zur Verhinderung eines Übernahme- oder Pflichtangebots mit der Zielgesellschaft auf Grund einer Vereinbarung oder in sonstiger Weise abstimmen.</satz>
+          <satz zahl="3">Tochterunternehmen gelten mit der sie kontrollierenden Person und untereinander als gemeinsam handelnde Personen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Tochterunternehmen sind Unternehmen, die als Tochterunternehmen im Sinne des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 290">290</verweis> des Handelsgesetzbuchs gelten oder auf die ein beherrschender Einfluss ausgeübt werden kann, ohne dass es auf die Rechtsform oder den Sitz ankommt.</absatz>
+        <absatz zahl="(7)">Organisierter Markt sind der regulierte Markt an einer Börse im Inland und der geregelte Markt im Sinne des Artikels <verweis norm="Art. 4">4</verweis> Abs. 1 Nr. 14 der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über Märkte für Finanzinstrumente, zur Änderung der Richtlinien 85/611/EWG und 93/6/EWG des Rates und der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 93/22/EWG des Rates (ABl. EU Nr. L 145 S. 1) in einem anderen Staat des Europäischen Wirtschaftsraums.</absatz>
+        <absatz zahl="(8)">Der Europäische Wirtschaftsraum umfasst die Staaten der Europäischen Gemeinschaften sowie die Staaten des Abkommens über den Europäischen Wirtschaftsraum.</absatz>
+        <absatz zahl="(9)">Arbeitstage sind alle Kalendertage mit Ausnahme von Samstagen, Sonntagen und gesetzlichen Feiertagen.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Allgemeine Grundsätze</titel>
+      <text>
+        <absatz zahl="(1)">Inhaber von Wertpapieren der Zielgesellschaft, die derselben Gattung angehören, sind gleich zu behandeln.</absatz>
+        <absatz zahl="(2)">Inhaber von Wertpapieren der Zielgesellschaft müssen über genügend Zeit und ausreichende Informationen verfügen, um in Kenntnis der Sachlage über das Angebot entscheiden zu können.</absatz>
+        <absatz zahl="(3)">Vorstand und Aufsichtsrat der Zielgesellschaft müssen im Interesse der Zielgesellschaft handeln.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Bieter und die Zielgesellschaft haben das Verfahren rasch durchzuführen.</satz>
+          <satz zahl="2">Die Zielgesellschaft darf nicht über einen angemessenen Zeitraum hinaus in ihrer Geschäftstätigkeit behindert werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">Beim Handel mit Wertpapieren der Zielgesellschaft, der Bietergesellschaft oder anderer durch das Angebot betroffener Gesellschaften dürfen keine Marktverzerrungen geschaffen werden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Zuständigkeit der Bundesanstalt für
+Finanzdienstleistungsaufsicht</titel>
+    </gliederung>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Aufgaben und Befugnisse</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesanstalt übt die Aufsicht bei Angeboten nach den Vorschriften dieses Gesetzes aus.</satz>
+          <satz zahl="2">Sie hat im Rahmen der ihr zugewiesenen Aufgaben Missständen entgegenzuwirken, welche die ordnungsmäßige Durchführung des Verfahrens beeinträchtigen oder erhebliche Nachteile für den Wertpapiermarkt bewirken können.</satz>
+          <satz zahl="3">Die Bundesanstalt kann Anordnungen treffen, die geeignet und erforderlich sind, diese Missstände zu beseitigen oder zu verhindern.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Bundesanstalt nimmt die ihr nach diesem Gesetz zugewiesenen Aufgaben und Befugnisse nur im öffentlichen Interesse wahr.</absatz>
+      </text>
+    </norm>
+    <norm id="5" status="weggefallen">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="6" status="weggefallen">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Zusammenarbeit mit Aufsichtsbehörden im Inland</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundeskartellamt und die Bundesanstalt haben einander die für die Erfüllung ihrer Aufgaben erforderlichen Informationen mitzuteilen.</satz>
+          <satz zahl="2">Die Bundesanstalt übermittelt dem Bundesministerium für Wirtschaft und Energie die ihr nach § <verweis norm="§ 10">10</verweis> Abs. 2 Satz 1 Nr. 3 und § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 4 mitgeteilten Informationen und auf Ersuchen dieser Behörde die ihr nach § <verweis norm="§ 14">14</verweis> Abs. 1 Satz 1 oder § <verweis norm="§ 35">35</verweis> Abs. 2 Satz 1 übermittelte Angebotsunterlage.</satz>
+          <satz zahl="3">Bei der Übermittlung personenbezogener Daten ist § <verweis gesetz="BDSG" normgeber="de-bund" norm="§ 25">25</verweis> Absatz 1 und 3 des Bundesdatenschutzgesetzes anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Bundesanstalt kann sich bei der Durchführung ihrer Aufgaben nach diesem Gesetz privater Personen und Einrichtungen bedienen.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Zusammenarbeit mit zuständigen Stellen im Ausland</titel>
+      <text>
+        <absatz zahl="(1)">Der Bundesanstalt obliegt die Zusammenarbeit mit den für die Überwachung von Angeboten zum Erwerb von Wertpapieren, Börsen oder anderen Wertpapier- oder Derivatemärkten sowie den Handel in Wertpapieren und Derivaten zuständigen Stellen anderer Staaten.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im Rahmen der Zusammenarbeit nach Absatz 1 darf die Bundesanstalt Tatsachen übermitteln, die für die Überwachung von Angeboten zum Erwerb von Wertpapieren oder damit zusammenhängender Verwaltungs oder Gerichtsverfahren erforderlich sind; hierbei kann sie von ihren Befugnissen nach § <verweis norm="§ 40">40</verweis> Abs. 1 und 2 Gebrauch machen.</satz>
+          <satz zahl="2">Bei der Übermittlung personenbezogener Daten hat die Bundesanstalt den Zweck zu bestimmen, für den diese verarbeitet werden dürfen.</satz>
+          <satz zahl="3">Der Empfänger ist darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dessen Erfüllung sie übermittelt wurden.</satz>
+          <satz zahl="4">Eine Übermittlung unterbleibt, soweit Grund zu der Annahme besteht, dass durch sie gegen den Zweck eines deutschen Gesetzes verstoßen wird.</satz>
+          <satz zahl="5">Die Übermittlung unterbleibt außerdem, wenn durch sie schutzwürdige Interessen der betroffenen Person beeinträchtigt würden, insbesondere wenn im Empfängerland ein angemessener Datenschutzstandard nicht gewährleistet wäre.</satz>
+          <satz zahl="6">Die Übermittlung personenbezogener Daten an Drittländer und internationale Organisationen muss im Einklang mit Kapitel V der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung und mit den sonstigen allgemeinen datenschutzrechtlichen Vorschriften stehen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Werden der Bundesanstalt von einer Stelle eines anderen Staates personenbezogene Daten mitgeteilt, so dürfen diese nur unter Beachtung der Zweckbestimmung durch diese Stelle verarbeitet werden.</satz>
+          <satz zahl="2">Die Bundesanstalt darf die Daten unter Beachtung der Zweckbestimmung den Börsenaufsichtsbehörden und den Handelsüberwachungsstellen der Börsen mitteilen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Regelungen über die internationale Rechtshilfe in Strafsachen bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Verschwiegenheitspflicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die bei der Bundesanstalt und bei Einrichtungen nach § <verweis norm="§ 7">7</verweis> Abs. 2 Beschäftigten und die Personen, derer sich die Bundesanstalt nach § <verweis norm="§ 7">7</verweis> Abs. 2 bedient, dürfen ihnen bei ihrer Tätigkeit bekannt gewordene Tatsachen, deren Geheimhaltung im Interesse eines nach diesem Gesetz Verpflichteten, der zuständigen Behörden oder eines Dritten liegt, insbesondere Geschäfts- und Betriebsgeheimnisse, sowie personenbezogene Daten auch nach Beendigung ihres Dienstverhältnisses oder ihrer Tätigkeit nicht unbefugt offenbaren oder verwerten.</satz>
+          <satz zahl="2">Dies gilt auch für andere Personen, die durch dienstliche Berichterstattung Kenntnis von den in Satz 1 bezeichneten Tatsachen erhalten.</satz>
+          <satz zahl="3">Ein unbefugtes Offenbaren oder Verwerten im Sinne des Satzes 1 liegt insbesondere nicht vor, wenn Tatsachen weitergegeben werden an
+            <nummer zahl="1.">Strafverfolgungsbehörden oder für Straf und Buß-geldsachen zuständige Gerichte,</nummer>
+            <nummer zahl="2.">Stellen, die kraft Gesetzes oder im öffentlichen Auftrag mit der Bekämpfung von Wettbewerbsbeschränkungen, der Überwachung von Angeboten zum Erwerb von Wertpapieren oder der Überwachung von Börsen oder anderen Wertpapier- oder Derivatemärkten, des Wertpapier- oder Derivatehandels, von Kreditinstituten, Finanzdienstleistungsinstituten, Wertpapierinstituten, Investmentgesellschaften, Finanzunternehmen oder Versicherungsunternehmen betraut sind, sowie von solchen Stellen beauftragte Personen,</nummer>
+            <nummer zahl="3.">das Bundesministerium für Wirtschaft und Energie,</nummer>
+soweit die Tatsachen für die Erfüllung der Aufgaben dieser Stellen oder Personen erforderlich sind.
+          </satz>
+          <satz zahl="4">Für die bei den in Satz 3 genannten Stellen beschäftigten oder von ihnen beauftragten Personen gilt die Verschwiegenheitspflicht nach den Sätzen 1 bis 3 entsprechend.</satz>
+          <satz zahl="5">An eine ausländische Stelle dürfen die Tatsachen nur weitergegeben werden, wenn diese Stelle und die von ihr beauftragten Personen einer den Sätzen 1 bis 3 entsprechenden Verschwiegenheitspflicht unterliegen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die §§ <verweis norm="§ 93">93</verweis>, <verweis norm="§ 97">97</verweis> und <verweis norm="§ 105">105</verweis> Absatz 1, § <verweis norm="§ 111">111</verweis> Absatz 5 in Verbindung mit § <verweis norm="§ 105">105</verweis> Absatz 1 sowie § <verweis gesetz="AO" normgeber="de-bund" norm="§ 116">116</verweis> Absatz 1 der Abgabenordnung gelten für die in Absatz 1 Satz 1 und 2 bezeichneten Personen nur, soweit die Finanzbehörden die Kenntnisse für die Durchführung eines Verfahrens wegen einer Steuerstraftat oder eines Besteuerungsverfahrens benötigen, es sei denn, der Weitergabe der Informationen stehen andere Vorschriften entgegen.</satz>
+          <satz zahl="2">Die in Satz 1 genannten Vorschriften sind jedoch nicht anzuwenden, soweit Tatsachen betroffen sind,
+            <nummer zahl="1.">die den in Absatz 1 Satz 1 oder Satz 2 bezeichneten Personen durch eine Stelle eines anderen Staates im Sinne von Absatz 1 Satz 3 Nummer 2 oder durch von dieser Stelle beauftragte Personen mitgeteilt worden sind oder</nummer>
+            <nummer zahl="2.">von denen bei der Bundesanstalt beschäftigte Personen dadurch Kenntnis erlangen, dass sie an der Aufsicht über direkt von der Europäischen Zentralbank beaufsichtigte Institute mitwirken, insbesondere in gemeinsamen Aufsichtsteams nach Artikel <verweis norm="Art. 2">2</verweis> Nummer 6 der Verordnung (EU) Nr. 468/2014 der Europäischen Zentralbank vom 16. April 2014 zur Einrichtung eines Rahmenwerks für die Zusammenarbeit zwischen der Europäischen Zentralbank und den nationalen zuständigen Behörden und den nationalen benannten Behörden innerhalb des einheitlichen Aufsichtsmechanismus (SSM-Rahmenverordnung) (EZB/2014/17) (ABl. L 141 vom 14.5.2014, S. 1), und die nach den Regeln der Europäischen Zentralbank geheim sind.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Angebote zum Erwerb von Wertpapieren</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Veröffentlichung der Entscheidung zur Abgabe eines Angebots</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bieter hat seine Entscheidung zur Abgabe eines Angebots unverzüglich gemäß Absatz 3 Satz 1 zu veröffentlichen.</satz>
+          <satz zahl="2">Die Verpflichtung nach Satz 1 besteht auch, wenn für die Entscheidung nach Satz 1 der Beschluss der Gesellschafterversammlung des Bieters erforderlich ist und ein solcher Beschluss noch nicht erfolgt ist.</satz>
+          <satz zahl="3">Die Bundesanstalt kann dem Bieter auf Antrag abweichend von Satz 2 gestatten, eine Veröffentlichung erst nach dem Beschluss der Gesellschafterversammlung vorzunehmen, wenn der Bieter durch geeignete Vorkehrungen sicherstellt, dass dadurch Marktverzerrungen nicht zu befürchten sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Bieter hat die Entscheidung nach Absatz 1 Satz 1 vor der Veröffentlichung
+            <nummer zahl="1.">den Geschäftsführungen der Börsen, an denen Wertpapiere des Bieters, der Zielgesellschaft und anderer durch das Angebot unmittelbar betroffener Gesellschaften zum Handel zugelassen sind, und</nummer>
+            <nummer zahl="2.">den Geschäftsführungen der Börsen, an denen Derivate im Sinne des § <verweis norm="§ 2">2</verweis> Absatz 3 des Wertpapierhandelsgesetzes gehandelt werden, sofern die Wertpapiere Gegenstand der Derivate sind,</nummer>
+            <nummer zahl="3.">(weggefallen)</nummer>
+mitzuteilen.
+          </satz>
+          <satz zahl="2">Die Geschäftsführungen dürfen die ihnen nach Satz 1 mitgeteilten Entscheidungen vor der Veröffentlichung nur zum Zwecke der Entscheidung verwenden, ob die Feststellung des Börsenpreises auszusetzen oder einzustellen ist.</satz>
+          <satz zahl="3">Die Bundesanstalt kann gestatten, dass Bieter mit Wohnort oder Sitz im Ausland die Mitteilung nach Satz 1 gleichzeitig mit der Veröffentlichung vornehmen, wenn dadurch die Entscheidungen der Geschäftsführungen über die Aussetzung oder Einstellung der Feststellung des Börsenpreises nicht beeinträchtigt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Veröffentlichung der Entscheidung nach Absatz 1 Satz 1 ist
+            <nummer zahl="1.">durch Bekanntgabe im Internet und</nummer>
+            <nummer zahl="2.">über ein elektronisch betriebenes Informationsverbreitungssystem, das bei Kreditinstituten, Finanzdienstleistungsinstituten, Wertpapierinstituten, nach § <verweis gesetz="KWG" normgeber="de-bund" norm="§ 53">53</verweis> Abs. 1 des Gesetzes über das Kreditwesen tätigen Unternehmen, anderen Unternehmen, die ihren Sitz im Inland haben und an einer inländischen Börse zur Teilnahme am Handel zugelassen sind, und Versicherungsunternehmen weit verbreitet ist,</nummer>
+in deutscher Sprache vorzunehmen.
+          </satz>
+          <satz zahl="2">Dabei hat der Bieter auch die Adresse anzugeben, unter der die Veröffentlichung der Angebotsunterlage im Internet nach § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 1 Nr. 1 erfolgen wird.</satz>
+          <satz zahl="3">Eine Veröffentlichung in anderer Weise darf nicht vor der Veröffentlichung nach Satz 1 vorgenommen werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Bieter hat die Veröffentlichung nach Absatz 3 Satz 1 unverzüglich den Geschäftsführungen der in Absatz 2 Satz 1 Nr. 1 und 2 erfassten Börsen und der Bundesanstalt zu übersenden.</satz>
+          <satz zahl="2">Dies gilt im Hinblick auf die Geschäftsführungen der in Absatz 2 Satz 1 Nummer 1 und 2 erfassten Börsen nicht, soweit die Bundesanstalt nach Absatz 2 Satz 3 gestattet hat, die Mitteilung nach Absatz 2 Satz 1 gleichzeitig mit der Veröffentlichung vorzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der Bieter hat dem Vorstand der Zielgesellschaft unverzüglich nach der Veröffentlichung nach Absatz 3 Satz 1 die Entscheidung zur Abgabe eines Angebots schriftlich mitzuteilen.</satz>
+          <satz zahl="2">Der Vorstand der Zielgesellschaft unterrichtet den zuständigen Betriebsrat oder, sofern ein solcher nicht besteht, unmittelbar die Arbeitnehmer, unverzüglich über die Mitteilung nach Satz 1. Der Bieter hat die Entscheidung zur Abgabe eines Angebots ebenso seinem zuständigen Betriebsrat oder, sofern ein solcher nicht besteht, unmittelbar den Arbeitnehmern unverzüglich nach der Veröffentlichung nach Absatz 3 Satz 1 mitzuteilen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Artikel <verweis gesetz="MAR" normgeber="eu" norm="Art. 17">17</verweis> der Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1) in der jeweils geltenden Fassung gilt nicht für Entscheidungen zur Abgabe eines Angebots, soweit letztere unter Beachtung des Artikels <verweis norm="Art. 2">2</verweis> Absatz 1 der Durchführungsverordnung (EU) 2016/1055 der Kommission vom 29. Juni 2016 zur Festlegung technischer Durchführungsstandards hinsichtlich der technischen Mittel für die angemessene Bekanntgabe von Insiderinformationen und für den Aufschub der Bekanntgabe von Insiderinformationen gemäß Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates (ABl. L 173 vom 30.6.2016, S. 47) in der jeweils geltenden Fassung und des § <verweis norm="§ 3a">3a</verweis> der Wertpapierhandelsanzeigeverordnung veröffentlicht wurden.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Angebotsunterlage</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bieter hat eine Unterlage über das Angebot (Angebotsunterlage) zu erstellen und zu veröffentlichen.</satz>
+          <satz zahl="2">Die Angebotsunterlage muss die Angaben enthalten, die notwendig sind, um in Kenntnis der Sachlage über das Angebot entscheiden zu können.</satz>
+          <satz zahl="3">Die Angaben müssen richtig und vollständig sein.</satz>
+          <satz zahl="4">Die Angebotsunterlage ist in deutscher Sprache und in einer Form abzufassen, die ihr Verständnis und ihre Auswertung erleichtert.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Angebotsunterlage hat den Inhalt des Angebots und ergänzende Angaben zu enthalten.</satz>
+          <satz zahl="2">Angaben über den Inhalt des Angebots sind
+            <nummer zahl="1.">Name oder Firma und Anschrift oder Sitz sowie, wenn es sich um eine Gesellschaft handelt, die Rechtsform des Bieters,</nummer>
+            <nummer zahl="2.">Firma, Sitz und Rechtsform der Zielgesellschaft,</nummer>
+            <nummer zahl="3.">die Wertpapiere, die Gegenstand des Angebots sind,</nummer>
+            <nummer zahl="4.">Art und Höhe der für die Wertpapiere der Zielgesellschaft gebotenen Gegenleistung,</nummer>
+            <nummer zahl="4a.">die Höhe der für den Entzug von Rechten gebotenen Entschädigung nach § <verweis norm="§ 33b">33b</verweis> Abs. 4,</nummer>
+            <nummer zahl="5.">die Bedingungen, von denen die Wirksamkeit des Angebots abhängt,</nummer>
+            <nummer zahl="6.">der Beginn und das Ende der Annahmefrist.</nummer>
+          </satz>
+          <satz zahl="3">Ergänzende Angaben sind
+            <nummer zahl="1.">Angaben zu den notwendigen Maßnahmen, die sicherstellen, dass dem Bieter die zur vollständigen Erfüllung des Angebots notwendigen Mittel zur Verfügung stehen, und zu den erwarteten Auswirkungen eines erfolgreichen Angebots auf die Vermögens-, Finanz- und Ertragslage des Bieters,</nummer>
+            <nummer zahl="2.">Angaben über die Absichten des Bieters im Hinblick auf die künftige Geschäftstätigkeit der Zielgesellschaft sowie, soweit von dem Angebot betroffen, des Bieters, insbesondere den Sitz und den Standort wesentlicher Unternehmensteile, die Verwendung des Vermögens, künftige Verpflichtungen, die Arbeitnehmer und deren Vertretungen, die Mitglieder der Geschäftsführungsorgane und wesentliche Änderungen der Beschäftigungsbedingungen einschließlich der insoweit vorgesehenen Maßnahmen,</nummer>
+            <nummer zahl="3.">Angaben über Geldleistungen oder andere geldwerte Vorteile, die Vorstands- oder Aufsichtsratsmitgliedern der Zielgesellschaft gewährt oder in Aussicht gestellt werden,</nummer>
+            <nummer zahl="4.">die Bestätigung nach § <verweis norm="§ 13">13</verweis> Abs. 1 Satz 2 unter Angabe von Firma, Sitz und Rechtsform des Wertpapierdienstleistungsunternehmens.</nummer>
+          </satz>
+          <satz zahl="4">(3) Die Angebotsunterlage muss Namen und Anschrift, bei juristischen Personen oder Gesellschaften Firma, Sitz und Rechtsform, der Personen oder Gesellschaften aufführen, die für den Inhalt der Angebotsunterlage die Verantwortung übernehmen; sie muss eine Erklärung dieser Personen oder Gesellschaften enthalten, dass ihres Wissens die Angaben richtig und keine wesentlichen Umstände ausgelassen sind.</satz>
+        </absatz>
+        <absatz zahl="(4)">Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
+          <nummer zahl="1.">nähere Bestimmungen über die Gestaltung und die in die Angebotsunterlage aufzunehmenden Angaben erlassen und</nummer>
+          <nummer zahl="2.">weitere ergänzende Angaben vorschreiben, soweit dies notwendig ist, um den Empfängern des Angebots ein zutreffendes und vollständiges Urteil über den Bieter, die mit ihm gemeinsam handelnden Personen und das Angebot zu ermöglichen.</nummer>
+        </absatz>
+        <absatz zahl="(5)">Das Bundesministerium der Finanzen kann die Ermächtigung nach Absatz 4 durch Rechtsverordnung auf die Bundesanstalt übertragen.</absatz>
+      </text>
+    </norm>
+    <norm id="11a">
+      <bezeichnung>§ 11a</bezeichnung>
+      <titel>Europäischer Pass</titel>
+      <text>Die von der zuständigen Aufsichtsstelle eines anderen Staates des Europäischen Wirtschaftsraums gebilligte Angebotsunterlage über ein europäisches Angebot zum Erwerb von Wertpapieren einer Zielgesellschaft im Sinne des § <verweis norm="§ 2">2</verweis> Abs. 3 Nr. 2, deren Wertpapiere auch im Inland zum Handel an einem organisierten Markt zugelassen sind, wird im Inland ohne zusätzliches Billigungsverfahren anerkannt.</text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Haftung für die Angebotsunterlage</titel>
+      <text>
+        <absatz zahl="(1)">Sind für die Beurteilung des Angebots wesentliche Angaben der Angebotsunterlage unrichtig oder unvollständig, so kann derjenige, der das Angebot angenommen hat oder dessen Aktien dem Bieter nach § <verweis norm="§ 39a">39a</verweis> übertragen worden sind,
+          <nummer zahl="1.">von denjenigen, die für die Angebotsunterlage die Verantwortung übernommen haben, und</nummer>
+          <nummer zahl="2.">von denjenigen, von denen der Erlass der Angebotsunterlage ausgeht,</nummer>
+als Gesamtschuldnern den Ersatz des ihm aus der Annahme des Angebots oder Übertragung der Aktien entstandenen Schadens verlangen.
+        </absatz>
+        <absatz zahl="(2)">Nach Absatz 1 kann nicht in Anspruch genommen werden, wer nachweist, dass er die Unrichtigkeit oder Unvollständigkeit der Angaben der Angebotsunterlage nicht gekannt hat und die Unkenntnis nicht auf grober Fahrlässigkeit beruht.</absatz>
+        <absatz zahl="(3)">Der Anspruch nach Absatz 1 besteht nicht, sofern
+          <nummer zahl="1.">die Annahme des Angebots nicht auf Grund der Angebotsunterlage erfolgt ist,</nummer>
+          <nummer zahl="2.">derjenige, der das Angebot angenommen hat, die Unrichtigkeit oder Unvollständigkeit der Angaben der Angebotsunterlage bei der Abgabe der Annahmeerklärung kannte oder</nummer>
+          <nummer zahl="3.">vor der Annahme des Angebots in einer Veröffentlichung nach Artikel <verweis norm="Art. 17">17</verweis> der Verordnung (EU) Nr. 596/2014 oder einer vergleichbaren Bekanntmachung eine deutlich gestaltete Berichtigung der unrichtigen oder unvollständigen Angaben im Inland veröffentlicht wurde.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Der Anspruch nach Absatz 1 verjährt in einem Jahr seit dem Zeitpunkt, zu dem derjenige, der das Angebot angenommen hat oder dessen Aktien dem Bieter nach § <verweis norm="§ 39a">39a</verweis> übertragen worden sind, von der Unrichtigkeit oder Unvollständigkeit der Angaben der Angebotsunterlage Kenntnis erlangt hat, spätestens jedoch in drei Jahren seit der Veröffentlichung der Angebotsunterlage.</absatz>
+        <absatz zahl="(5)">Eine Vereinbarung, durch die der Anspruch nach Absatz 1 im Voraus ermäßigt oder erlassen wird, ist unwirksam.</absatz>
+        <absatz zahl="(6)">Weitergehende Ansprüche, die nach den Vorschriften des bürgerlichen Rechts auf Grund von Verträgen oder vorsätzlichen unerlaubten Handlungen erhoben werden können, bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Finanzierung des Angebots</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bieter hat vor der Veröffentlichung der Angebotsunterlage die notwendigen Maßnahmen zu treffen, um sicherzustellen, dass ihm die zur vollständigen Erfüllung des Angebots notwendigen Mittel zum Zeitpunkt der Fälligkeit des Anspruchs auf die Gegenleistung zur Verfügung stehen.</satz>
+          <satz zahl="2">Für den Fall, dass das Angebot als Gegenleistung die Zahlung einer Geldleistung vorsieht, ist durch ein vom Bieter unabhängiges Wertpapierdienstleistungsunternehmen schriftlich zu bestätigen, dass der Bieter die notwendigen Maßnahmen getroffen hat, um sicherzustellen, dass die zur vollständigen Erfüllung des Angebots notwendigen Mittel zum Zeitpunkt der Fälligkeit des Anspruchs auf die Geldleistung zur Verfügung stehen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Hat der Bieter die nach Absatz 1 Satz 2 notwendigen Maßnahmen nicht getroffen und stehen ihm zum Zeitpunkt der Fälligkeit des Anspruchs auf die Geldleistung aus diesem Grunde die notwendigen Mittel nicht zur Verfügung, so kann derjenige, der das Angebot angenommen hat, von dem Wertpapierdienstleistungsunternehmen, das die schriftliche Bestätigung erteilt hat, den Ersatz des ihm aus der nicht vollständigen Erfüllung entstandenen Schadens verlangen.</absatz>
+        <absatz zahl="(3)">§ <verweis norm="§ 12">12</verweis> Abs. 2 bis 6 gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Übermittlung und Veröffentlichung der Angebotsunterlage</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bieter hat die Angebotsunterlage innerhalb von vier Wochen nach der Veröffentlichung der Entscheidung zur Abgabe eines Angebots der Bundesanstalt zu übermitteln.</satz>
+          <satz zahl="2">Die Bundesanstalt bestätigt dem Bieter den Tag des Eingangs der Angebotsunterlage.</satz>
+          <satz zahl="3">Die Bundesanstalt kann die Frist nach Satz 1 auf Antrag um bis zu vier Wochen verlängern, wenn dem Bieter die Einhaltung der Frist nach Satz 1 auf Grund eines grenzüberschreitenden Angebots oder erforderlicher Kapitalmaßnahmen nicht möglich ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Angebotsunterlage ist unverzüglich nach den Maßgaben des Absatzes 3 Satz 1 zu veröffentlichen, wenn
+          <nummer zahl="1.">die Bundesanstalt die Veröffentlichung gestattet hat oder</nummer>
+          <nummer zahl="2.">seit dem Eingang der Angebotsunterlage zehn Arbeitstage verstrichen sind, ohne dass die Bundesanstalt das Angebot untersagt hat.</nummer>
+        </absatz>
+        <absatz zahl="(2a)">
+          <satz zahl="1">Vor der Veröffentlichung der Angebotsunterlage darf diese nicht bekannt gegeben werden.</satz>
+          <satz zahl="2">Die Bundesanstalt kann vor einer Untersagung des Angebots die Frist nach Absatz 2 Nummer 2 um bis zu fünf Arbeitstage verlängern, wenn die Angebotsunterlage nicht vollständig ist oder sonst den Vorschriften dieses Gesetzes oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung nicht entspricht.</satz>
+          <satz zahl="3">Die Frist nach Absatz 2 Nummer 2 verlängert sich, auch nach einer Verlängerung nach Satz 2, um fünf Kalendertage, nachdem die Bundesanstalt eine Untersagung nach § <verweis norm="§ 4f">4f</verweis> des Finanzdienstleistungsaufsichtsgesetzes elektronisch oder nach § <verweis norm="§ 4g">4g</verweis> des Finanzdienstleistungsaufsichtsgesetzes als elektronisches Dokument zum Abruf über das Melde- und Veröffentlichungssystem der Bundesanstalt bereitgestellt, öffentlich bekannt gemacht oder zur Post aufgegeben hat.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Angebotsunterlage ist zu veröffentlichen durch
+            <nummer zahl="1.">Bekanntgabe im Internet und</nummer>
+            <nummer zahl="2.">Bekanntgabe im Bundesanzeiger oder durch Bereithalten zur kostenlosen Ausgabe bei einer geeigneten Stelle im Inland; im letzteren Fall ist im Bundesanzeiger bekannt zu machen, bei welcher Stelle die Angebotsunterlage bereit gehalten wird und unter welcher Adresse die Veröffentlichung der Angebotsunterlage im Internet nach Nummer 1 erfolgt ist.</nummer>
+          </satz>
+          <satz zahl="2">Der Bieter hat der Bundesanstalt die Veröffentlichung nach Satz 1 Nummer 2 unverzüglich unter Übermittlung der veröffentlichten Angebotsunterlage mitzuteilen.</satz>
+          <satz zahl="3">Die Verpflichtung des Bieters besteht auch im Fall einer Veröffentlichung oder Bekanntmachung im Sinne des § <verweis norm="§ 12">12</verweis> Absatz 3 Nummer 3.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Bieter hat die Angebotsunterlage dem Vorstand der Zielgesellschaft unverzüglich nach der Veröffentlichung nach Absatz 3 Satz 1 zu übermitteln.</satz>
+          <satz zahl="2">Der Vorstand der Zielgesellschaft hat die Angebotsunterlage unverzüglich dem zuständigen Betriebsrat oder, sofern ein solcher nicht besteht, unmittelbar den Arbeitnehmern zu übermitteln.</satz>
+          <satz zahl="3">Der Bieter hat die Angebotsunterlage ebenso seinem zuständigen Betriebsrat oder, sofern ein solcher nicht besteht, unmittelbar den Arbeitnehmern unverzüglich nach der Veröffentlichung nach Absatz 3 Satz 1 zu übermitteln.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Untersagung des Angebots</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesanstalt untersagt das Angebot, wenn
+          <nummer zahl="1.">die Angebotsunterlage nicht die Angaben enthält, die nach § <verweis norm="§ 11">11</verweis> Abs. 2 oder einer auf Grund des § <verweis norm="§ 11">11</verweis> Abs. 4 erlassenen Rechtsverordnung erforderlich sind,</nummer>
+          <nummer zahl="2.">die in der Angebotsunterlage enthaltenen Angaben offensichtlich gegen Vorschriften dieses Gesetzes oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung verstoßen,</nummer>
+          <nummer zahl="3.">der Bieter entgegen § <verweis norm="§ 14">14</verweis> Abs. 1 Satz 1 der Bundesanstalt keine Angebotsunterlage übermittelt,</nummer>
+          <nummer zahl="4.">der Bieter entgegen § <verweis norm="§ 14">14</verweis> Abs. 2 Satz 1 die Angebotsunterlage nicht veröffentlicht hat oder</nummer>
+          <nummer zahl="5.">die Veröffentlichung der Angebotsunterlage gegen die Sperrfristen nach § <verweis norm="§ 26">26</verweis> Absatz 1 oder 2 verstößt oder der Bieter entgegen § <verweis norm="§ 26">26</verweis> Absatz 1 oder 2 die Entscheidung zur Veröffentlichung eines Angebots nach § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 veröffentlicht hat.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Bundesanstalt kann das Angebot untersagen, wenn der Bieter die Veröffentlichung nicht in der in § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 1 vorgeschriebenen Form vornimmt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist das Angebot nach Absatz 1 oder 2 untersagt worden, so ist die Veröffentlichung der Angebotsunterlage verboten.</satz>
+          <satz zahl="2">Ein Rechtsgeschäft auf Grund eines nach Absatz 1 oder 2 untersagten Angebots ist nichtig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Annahmefristen; Einberufung der Hauptversammlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Frist für die Annahme des Angebots (Annahmefrist) darf nicht weniger als vier Wochen und unbeschadet der Vorschriften des § <verweis norm="§ 21">21</verweis> Abs. 5 und § <verweis norm="§ 22">22</verweis> Abs. 2 nicht mehr als zehn Wochen betragen.</satz>
+          <satz zahl="2">Die Annahmefrist beginnt mit der Veröffentlichung der Angebotsunterlage gemäß § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 1.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei einem Übernahmeangebot können die Aktionäre der Zielgesellschaft, die das Angebot nicht angenommen haben, das Angebot innerhalb von zwei Wochen nach der in § <verweis norm="§ 23">23</verweis> Abs. 1 Satz 1 Nr. 2 genannten Veröffentlichung (weitere Annahmefrist) annehmen.</satz>
+          <satz zahl="2">Satz 1 gilt nicht, wenn der Bieter das Angebot von dem Erwerb eines Mindestanteils der Aktien abhängig gemacht hat und dieser Mindestanteil nach Ablauf der Annahmefrist nicht erreicht wurde.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wird im Zusammenhang mit dem Angebot nach der Veröffentlichung der Angebotsunterlage eine Hauptversammlung der Zielgesellschaft einberufen, beträgt die Annahmefrist unbeschadet der Vorschriften des § <verweis norm="§ 21">21</verweis> Abs. 5 und § <verweis norm="§ 22">22</verweis> Abs. 2 zehn Wochen ab der Veröffentlichung der Angebotsunterlage.</satz>
+          <satz zahl="2">Der Vorstand der Zielgesellschaft hat die Einberufung der Hauptversammlung der Zielgesellschaft unverzüglich dem Bieter und der Bundesanstalt mitzuteilen.</satz>
+          <satz zahl="3">Der Bieter hat die Mitteilung nach Satz 2 unter Angabe des Ablaufs der Annahmefrist unverzüglich im Bundesanzeiger zu veröffentlichen.</satz>
+          <satz zahl="4">Er hat der Bundesanstalt unverzüglich die Veröffentlichung mitzuteilen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Hauptversammlung nach Absatz 3 ist mindestens 14 Tage vor der Versammlung einzuberufen.</satz>
+          <satz zahl="2">Der Tag der Einberufung ist nicht mitzurechnen. § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 121">121</verweis> Abs. 7 des Aktiengesetzes gilt entsprechend.</satz>
+          <satz zahl="3">Abweichend von § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 121">121</verweis> Absatz 5 Satz 1 und 2 des Aktiengesetzes und etwaigen Bestimmungen der Satzung ist die Gesellschaft bei der Wahl des Versammlungsortes frei.</satz>
+          <satz zahl="4">Wird die Frist des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 123">123</verweis> Abs. 1 des Aktiengesetzes unterschritten, so müssen zwischen Anmeldung und Versammlung mindestens vier Tage liegen und sind Mitteilungen nach § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 125">125</verweis> Abs. 1 Satz 1 des Aktiengesetzes unverzüglich zu machen; § <verweis norm="§ 121">121</verweis> Abs. 7, § <verweis norm="§ 123">123</verweis> Abs. 2 Satz 4 und § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 125">125</verweis> Abs. 1 Satz 2 des Aktiengesetzes gelten entsprechend.</satz>
+          <satz zahl="5">Die Gesellschaft hat den Aktionären die Erteilung von Stimmrechtsvollmachten soweit nach Gesetz und Satzung möglich zu erleichtern.</satz>
+          <satz zahl="6">Mitteilungen an die Aktionäre, ein Bericht nach § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 186">186</verweis> Abs. 4 Satz 2 des Aktiengesetzes und fristgerecht eingereichte Anträge von Aktionären sind allen Aktionären zugänglich und in Kurzfassung bekannt zu machen.</satz>
+          <satz zahl="7">Die Zusendung von Mitteilungen kann unterbleiben, wenn zur Überzeugung des Vorstands mit Zustimmung des Aufsichtsrats der rechtzeitige Eingang bei den Aktionären nicht wahrscheinlich ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Unzulässigkeit der öffentlichen Aufforderung zur Abgabe von Angeboten</titel>
+      <text>Eine öffentliche auf den Erwerb von Wertpapieren der Zielgesellschaft gerichtete Aufforderung des Bieters zur Abgabe von Angeboten durch die Inhaber der Wertpapiere ist unzulässig.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Bedingungen; Unzulässigkeit des Vorbehalts des Rücktritts und des
+Widerrufs</titel>
+      <text>
+        <absatz zahl="(1)">Ein Angebot darf vorbehaltlich § <verweis norm="§ 25">25</verweis> nicht von Bedingungen abhängig gemacht werden, deren Eintritt der Bieter, mit ihm gemeinsam handelnde Personen oder deren Tochterunternehmen oder im Zusammenhang mit dem Angebot für diese Personen oder Unternehmen tätige Berater ausschließlich selbst herbeiführen können.</absatz>
+        <absatz zahl="(2)">Ein Angebot, das unter dem Vorbehalt des Widerrufs oder des Rücktritts abgegeben wird, ist unzulässig.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Zuteilung bei einem Teilangebot</titel>
+      <text>Ist bei einem Angebot, das auf den Erwerb nur eines bestimmten Anteils oder einer bestimmten Anzahl der Wertpapiere gerichtet ist, der Anteil oder die Anzahl der Wertpapiere, die der Bieter erwerben kann, höher als der Anteil oder die Anzahl der Wertpapiere, die der Bieter zu erwerben sich verpflichtet hat, so sind die Annahmeerklärungen grundsätzlich verhältnismäßig zu berücksichtigen.</text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Handelsbestand</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesanstalt lässt auf Antrag des Bieters zu, dass Wertpapiere der Zielgesellschaft bei den ergänzenden Angaben nach § <verweis norm="§ 11">11</verweis> Abs. 4 Nr. 2, den Veröffentlichungspflichten nach § <verweis norm="§ 23">23</verweis>, der Berechnung des Stimmrechtsanteils nach § <verweis norm="§ 29">29</verweis> Abs. 2 und der Bestimmung der Gegenleistung nach § <verweis norm="§ 31">31</verweis> Abs. 1, 3 und 4 und der Geldleistung nach § <verweis norm="§ 31">31</verweis> Abs. 5 unberücksichtigt bleiben.</absatz>
+        <absatz zahl="(2)">Ein Befreiungsantrag nach Absatz 1 kann gestellt werden, wenn der Bieter, die mit ihm gemeinsam handelnden Personen oder deren Tochterunternehmen
+          <nummer zahl="1.">die betreffenden Wertpapiere halten oder zu halten beabsichtigen, um bestehende oder erwartete Unterschiede zwischen dem Erwerbspreis und dem Veräußerungspreis kurzfristig zu nutzen und</nummer>
+          <nummer zahl="2.">darlegen, dass mit dem Erwerb der Wertpapiere, soweit es sich um stimmberechtigte Aktien handelt, nicht beabsichtigt ist, auf die Geschäftsführung der Gesellschaft Einfluss zu nehmen.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Stimmrechte aus Aktien, die auf Grund einer Befreiung nach Absatz 1 unberücksichtigt bleiben, können nicht ausgeübt werden, wenn im Falle ihrer Berücksichtigung ein Angebot als Übernahmeangebot abzugeben wäre oder eine Verpflichtung nach § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 1 und Abs. 2 Satz 1 bestünde.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Beabsichtigt der Bieter Wertpapiere, für die eine Befreiung nach Absatz 1 erteilt worden ist, nicht mehr zu den in Absatz 1 Nr. 1 genannten Zwecken zu halten oder auf die Geschäftsführung der Gesellschaft Einfluss zu nehmen, ist dies der Bundesanstalt unverzüglich mitzuteilen.</satz>
+          <satz zahl="2">Die Bundesanstalt kann die Befreiung nach Absatz 1 außer nach den Vorschriften des Verwaltungsverfahrensgesetzes widerrufen, wenn die Verpflichtung nach Satz 1 nicht erfüllt worden ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Änderung des Angebots</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bieter kann bis zu einem Arbeitstag vor Ablauf der Annahmefrist
+            <nummer zahl="1.">die Gegenleistung erhöhen,</nummer>
+            <nummer zahl="2.">wahlweise eine andere Gegenleistung anbieten,</nummer>
+            <nummer zahl="3.">den Mindestanteil oder die Mindestzahl der Wertpapiere oder den Mindestanteil der Stimmrechte, von dessen Erwerb der Bieter die Wirksamkeit seines Angebots abhängig gemacht hat, verringern oder</nummer>
+            <nummer zahl="4.">auf Bedingungen verzichten.</nummer>
+          </satz>
+          <satz zahl="2">Für die Wahrung der Frist nach Satz 1 ist auf die Veröffentlichung der Änderung nach Absatz 2 abzustellen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Bieter hat die Änderung des Angebots unter Hinweis auf das Rücktrittsrecht nach Absatz 4 unverzüglich nach Maßgabe des § <verweis norm="§ 14">14</verweis> Absatz 3 Satz 1 zu veröffentlichen.</satz>
+          <satz zahl="2">Der Bieter hat der Bundesanstalt die Veröffentlichung nach § <verweis norm="§ 14">14</verweis> Absatz 3 Satz 1 Nummer 2 unverzüglich unter Übermittlung der veröffentlichten Änderung des Angebots mitzuteilen. § <verweis norm="§ 14">14</verweis> Absatz 4 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">§ <verweis norm="§ 11">11</verweis> Abs. 1 Satz 2 bis <verweis norm="§ 5">5</verweis>, Abs. 3, §§ <verweis norm="§ 12">12</verweis>, <verweis norm="§ 13">13</verweis> und <verweis norm="§ 15">15</verweis> Abs.1 Nr. 2 gelten entsprechend.</absatz>
+        <absatz zahl="(4)">Im Falle einer Änderung des Angebots können die Inhaber von Wertpapieren der Zielgesellschaft, die das Angebot vor Veröffentlichung der Änderung nach Absatz 2 angenommen haben, von dem Vertrag bis zum Ablauf der Annahmefrist zurücktreten.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Im Falle einer Änderung des Angebots verlängert sich die Annahmefrist um zwei Wochen, sofern die Veröffentlichung der Änderung innerhalb der letzten zwei Wochen vor Ablauf der Angebotsfrist erfolgt.</satz>
+          <satz zahl="2">Dies gilt auch, falls das geänderte Angebot gegen Rechtsvorschriften verstößt.</satz>
+        </absatz>
+        <absatz zahl="(6)">Eine erneute Änderung des Angebots innerhalb der in Absatz 5 genannten Frist von zwei Wochen ist unzulässig.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Konkurrierende Angebote</titel>
+      <text>
+        <absatz zahl="(1)">Konkurrierende Angebote sind Angebote, die während der Annahmefrist eines Angebots von einem Dritten abgegeben werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Läuft im Falle konkurrierender Angebote die Annahmefrist für das Angebot vor Ablauf der Annahmefrist für das konkurrierende Angebot ab, bestimmt sich der Ablauf der Annahmefrist für das Angebot nach dem Ablauf der Annahmefrist für das konkurrierende Angebot.</satz>
+          <satz zahl="2">Dies gilt auch, falls das konkurrierende Angebot geändert oder untersagt wird oder gegen Rechtsvorschriften verstößt.</satz>
+        </absatz>
+        <absatz zahl="(3)">Inhaber von Wertpapieren der Zielgesellschaft, die das Angebot angenommen haben, können bis zum Ablauf der Annahmefrist vom Vertrag zurücktreten, sofern der Vertragsschluss vor Veröffentlichung der Angebotsunterlage des konkurrierenden Angebots erfolgte.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Veröffentlichungspflichten des Bieters nach Abgabe des Angebots</titel>
+      <text>
+        <absatz zahl="(1)">Der Bieter ist verpflichtet, die Anzahl sämtlicher ihm, den mit ihm gemeinsam handelnden Personen und deren Tochterunternehmen zustehenden Wertpapiere der Zielgesellschaft einschließlich der Höhe der jeweiligen Anteile und der ihm zustehenden und nach § <verweis norm="§ 30">30</verweis> zuzurechnenden Stimmrechtsanteile und die Höhe der nach den §§ <verweis norm="§ 38">38</verweis> und <verweis norm="§ 39">39</verweis> des Wertpapierhandelsgesetzes mitzuteilenden Stimmrechtsanteile sowie die sich aus den ihm zugegangenen Annahmeerklärungen ergebende Anzahl der Wertpapiere, die Gegenstand des Angebots sind, einschließlich der Höhe der Wertpapier- und Stimmrechtsanteile
+          <nummer zahl="1.">nach Veröffentlichung der Angebotsunterlage wöchentlich sowie in der letzten Woche vor Ablauf der Annahmefrist täglich,</nummer>
+          <nummer zahl="2.">unverzüglich nach Ablauf der Annahmefrist,</nummer>
+          <nummer zahl="3.">unverzüglich nach Ablauf der weiteren Annahmefrist und</nummer>
+          <nummer zahl="4.">unverzüglich nach Erreichen der für einen Ausschluss nach § <verweis norm="§ 39a">39a</verweis> Abs. 1 und 2 erforderlichen Beteiligungshöhe</nummer>
+gemäß § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 1 zu veröffentlichen und der Bundesanstalt mitzuteilen. § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 2 und § <verweis norm="§ 31">31</verweis> Abs. 6 gelten entsprechend.
+        </absatz>
+        <absatz zahl="(2)">Erwerben bei Übernahmeangeboten, bei denen der Bieter die Kontrolle über die Zielgesellschaft erlangt hat, und bei Pflichtangeboten der Bieter, mit ihm gemeinsam handelnde Personen oder deren Tochterunternehmen nach der Veröffentlichung der Angebotsunterlage und vor Ablauf eines Jahres nach der Veröffentlichung gemäß Absatz 1 Nr. 2 außerhalb des Angebotsverfahrens Aktien der Zielgesellschaft, so hat der Bieter die Höhe der erworbenen Aktien- und Stimmrechtsanteile unter Angabe der Art und Höhe der für jeden Anteil gewährten Gegenleistung unverzüglich gemäß § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 1 zu veröffentlichen und der Bundesanstalt mitzuteilen. § <verweis norm="§ 14">14</verweis> Absatz 3 Satz 2 und § <verweis norm="§ 31">31</verweis> Absatz 6 gelten entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Grenzüberschreitende Angebote</titel>
+      <text>Hat der Bieter bei grenzüberschreitenden Angeboten zugleich die Vorschriften eines anderen Staates außerhalb des Europäischen Wirtschaftsraums einzuhalten und ist dem Bieter deshalb ein Angebot an alle Inhaber von Wertpapieren unzumutbar, kann die Bundesanstalt dem Bieter auf Antrag gestatten, bestimmte Inhaber von Wertpapieren mit Wohnsitz, Sitz oder gewöhnlichem Aufenthalt in dem Staat von dem Angebot auszunehmen.</text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Beschluss der Gesellschafterversammlung des Bieters</titel>
+      <text>Hat der Bieter das Angebot unter der Bedingung eines Beschlusses seiner Gesellschafterversammlung abgegeben, hat er den Beschluss unverzüglich, spätestens bis zum fünften Arbeitstag vor Ablauf der Annahmefrist, herbeizuführen.</text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Sperrfrist</titel>
+      <text>
+        <absatz zahl="(1)">Ist ein Angebot nach § <verweis norm="§ 15">15</verweis> Absatz 1 oder 2 untersagt worden, ist ein weiteres Angebot an die Aktionäre der Zielgesellschaft sowie die Veröffentlichung einer Entscheidung zur Abgabe eines solchen Angebots gemäß § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 vor Ablauf eines Jahres durch folgende Personen unzulässig:
+          <nummer zahl="1.">den Bieter (des untersagten Angebots),</nummer>
+          <nummer zahl="2.">eine zum Zeitpunkt der Untersagung mit dem Bieter gemeinsam handelnde Person oder</nummer>
+          <nummer zahl="3.">eine Person, die zum Zeitpunkt der Veröffentlichung nach § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 gemeinsam mit dem Bieter oder einer Person nach Nummer 2 gemeinsam handelt.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Hat der Bieter ein Angebot von dem Erwerb eines Mindestanteils der Wertpapiere abhängig gemacht und scheitert dieses Angebot, weil dieser Mindestanteil nach Ablauf der Annahmefrist nicht erreicht wurde, ist ein weiteres Angebot an die Aktionäre der Zielgesellschaft sowie die Veröffentlichung einer Entscheidung zur Abgabe eines solchen Angebots gemäß § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 vor Ablauf eines Jahres durch folgende Personen unzulässig:
+          <nummer zahl="1.">den Bieter (des gescheiterten Angebots),</nummer>
+          <nummer zahl="2.">eine Person, die zwischen der Veröffentlichung des gescheiterten Angebots nach § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 und dem Ablauf der Annahmefrist mit dem Bieter gemeinsam handelte, oder</nummer>
+          <nummer zahl="3.">eine Person, die zum Zeitpunkt der Veröffentlichung nach § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 gemeinsam mit dem Bieter oder einer Person nach Nummer 2 gemeinsam handelt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Jahresfrist nach Absatz 1 beginnt mit dem Tag der Bekanntgabe des Untersagungsbescheides.</satz>
+          <satz zahl="2">Die Jahresfrist nach Absatz 2 beginnt mit dem Tag nach Ablauf der Annahmefrist des gescheiterten Angebots.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Absätze 1 und 2 gelten nicht, wenn der jeweilige Bieter zur Veröffentlichung nach § <verweis norm="§ 35">35</verweis> Absatz 1 Satz 1 und zur Abgabe eines Angebots nach § <verweis norm="§ 35">35</verweis> Absatz 2 Satz 1 verpflichtet ist.</absatz>
+        <absatz zahl="(5)">Die Bundesanstalt kann den jeweiligen Bieter auf Antrag von dem Verbot nach den Absätzen 1 oder 2 befreien, wenn die Zielgesellschaft der Befreiung zustimmt.</absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Stellungnahme des Vorstands und Aufsichtsrats der Zielgesellschaft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Vorstand und der Aufsichtsrat der Zielgesellschaft haben eine begründete Stellungnahme zu dem Angebot sowie zu jeder seiner Änderungen abzugeben.</satz>
+          <satz zahl="2">Die Stellungnahme muss insbesondere eingehen auf
+            <nummer zahl="1.">die Art und Höhe der angebotenen Gegenleistung,</nummer>
+            <nummer zahl="2.">die voraussichtlichen Folgen eines erfolgreichen Angebots für die Zielgesellschaft, die Arbeitnehmer und ihre Vertretungen, die Beschäftigungsbedingungen und die Standorte der Zielgesellschaft,</nummer>
+            <nummer zahl="3.">die vom Bieter mit dem Angebot verfolgten Ziele,</nummer>
+            <nummer zahl="4.">die Absicht der Mitglieder des Vorstands und des Aufsichtsrats, soweit sie Inhaber von Wertpapieren der Zielgesellschaft sind, das Angebot anzunehmen.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Übermitteln der zuständige Betriebsrat oder, sofern ein solcher nicht besteht, unmittelbar die Arbeitnehmer der Zielgesellschaft dem Vorstand eine Stellungnahme zu dem Angebot, hat der Vorstand unbeschadet seiner Verpflichtung nach Absatz 3 Satz 1 diese seiner Stellungnahme beizufügen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Vorstand und der Aufsichtsrat der Zielgesellschaft haben die Stellungnahme unverzüglich nach Übermittlung der Angebotsunterlage und deren Änderungen durch den Bieter gemäß § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 1 zu veröffentlichen.</satz>
+          <satz zahl="2">Sie haben die Stellungnahme gleichzeitig dem zuständigen Betriebsrat oder, sofern ein solcher nicht besteht, unmittelbar den Arbeitnehmern zu übermitteln.</satz>
+          <satz zahl="3">Der Vorstand und der Aufsichtsrat der Zielgesellschaft haben der Bundesanstalt die Veröffentlichung nach § <verweis norm="§ 14">14</verweis> Absatz 3 Satz 1 Nummer 2 unverzüglich unter Übermittlung der veröffentlichten Stellungnahme mitzuteilen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Werbung</titel>
+      <text>Um Missständen bei der Werbung im Zusammenhang mit Angeboten zum Erwerb von Wertpapieren zu begegnen, kann die Bundesanstalt bestimmte Arten der Werbung untersagen.</text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Abschnitt 4</bezeichnung>
+      <titel>Übernahmeangebote</titel>
+    </gliederung>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Übernahmeangebote sind Angebote, die auf den Erwerb der Kontrolle gerichtet sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Kontrolle ist das Halten von mindestens 30 Prozent der Stimmrechte an der Zielgesellschaft aus dem Bieter gehörenden Aktien der Zielgesellschaft oder dem Bieter nach § <verweis norm="§ 30">30</verweis> zugerechneten Stimmrechten an der Zielgesellschaft.</satz>
+          <satz zahl="2">Stimmrechte aus Aktien, die zu einem von einer Kapitalverwaltungsgesellschaft verwalteten Sondervermögen gehören, das kein Spezialsondervermögen ist und dessen Vermögensgegenstände im Miteigentum der Anleger stehen, gelten für die Anwendung von Satz 1 als Stimmrechte der Kapitalverwaltungsgesellschaft.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Zurechnung von Stimmrechten; Verordnungsermächtigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Stimmrechten des Bieters stehen Stimmrechte aus Aktien der Zielgesellschaft gleich,
+            <nummer zahl="1.">die einem Tochterunternehmen des Bieters gehören,</nummer>
+            <nummer zahl="2.">die einem Dritten gehören und von ihm für Rechnung des Bieters gehalten werden,</nummer>
+            <nummer zahl="3.">die der Bieter einem Dritten als Sicherheit übertragen hat, es sei denn, der Dritte ist zur Ausübung der Stimmrechte aus diesen Aktien befugt und bekundet die Absicht, die Stimmrechte unabhängig von den Weisungen des Bieters auszuüben,</nummer>
+            <nummer zahl="4.">an denen zugunsten des Bieters ein Nießbrauch bestellt ist,</nummer>
+            <nummer zahl="5.">die der Bieter durch eine Willenserklärung erwerben kann,</nummer>
+            <nummer zahl="6.">die dem Bieter anvertraut sind oder aus denen er die Stimmrechte als Bevollmächtigter ausüben kann, sofern er die Stimmrechte aus diesen Aktien nach eigenem Ermessen ausüben kann, wenn keine besonderen Weisungen des Aktionärs vorliegen,</nummer>
+            <nummer zahl="7.">aus denen der Bieter die Stimmrechte auf Grund einer Vereinbarung, die eine zeitweilige Übertragung der Stimmrechte ohne die damit verbundenen Aktien gegen Gegenleistung vorsieht, ausüben kann,</nummer>
+            <nummer zahl="8.">die bei dem Bieter als Sicherheit verwahrt werden, sofern dieser die Stimmrechte hält und die Absicht bekundet, sie auszuüben.</nummer>
+          </satz>
+          <satz zahl="2">Für die Zurechnung nach Satz 1 Nummer 2 bis 8 stehen dem Bieter Tochterunternehmen des Bieters gleich.</satz>
+          <satz zahl="3">Stimmrechte des Tochterunternehmens werden dem Bieter in voller Höhe zugerechnet.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Dem Bieter werden auch Stimmrechte eines Dritten aus Aktien der Zielgesellschaft in voller Höhe zugerechnet, mit dem der Bieter oder sein Tochterunternehmen sein Verhalten in Bezug auf die Zielgesellschaft auf Grund einer Vereinbarung oder in sonstiger Weise abstimmt; ausgenommen sind Vereinbarungen in Einzelfällen.</satz>
+          <satz zahl="2">Ein abgestimmtes Verhalten setzt voraus, dass der Bieter oder sein Tochterunternehmen und der Dritte sich über die Ausübung von Stimmrechten verständigen oder mit dem Ziel einer dauerhaften und erheblichen Änderung der unternehmerischen Ausrichtung der Zielgesellschaft in sonstiger Weise zusammenwirken.</satz>
+          <satz zahl="3">Für die Berechnung des Stimmrechtsanteils des Dritten gilt Absatz 1 entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">Für die Zurechnung nach dieser Vorschrift gilt ein Wertpapierdienstleistungsunternehmen hinsichtlich der Beteiligungen, die von ihm im Rahmen einer Wertpapierdienstleistung nach § <verweis norm="§ 2">2</verweis> Absatz 8 Satz 1 Nummer 7 des Wertpapierhandelsgesetzes verwaltet werden, unter den folgenden Voraussetzungen nicht als Tochterunternehmen im Sinne des § <verweis norm="§ 2">2</verweis> Absatz 6:
+          <nummer zahl="1.">das Wertpapierdienstleistungsunternehmen übt die Stimmrechte, die mit den betreffenden Aktien verbunden sind, unabhängig vom Bieter aus,</nummer>
+          <nummer zahl="2.">das Wertpapierdienstleistungsunternehmen
+            <litera buchstabe="a)">darf die Stimmrechte nur aufgrund von in schriftlicher Form oder über elektronische Hilfsmittel erteilten Weisungen ausüben oder</litera>
+            <litera buchstabe="b)">stellt durch geeignete Vorkehrungen sicher, dass die Finanzportfolioverwaltung unabhängig von anderen Dienstleistungen und unter Bedingungen erfolgt, die gleichwertig sind denen der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32) in der jeweils geltenden Fassung,</litera>
+          </nummer>
+          <nummer zahl="3.">der Bieter teilt der Bundesanstalt den Namen des Wertpapierdienstleistungsunternehmens und die für dessen Überwachung zuständige Behörde oder das Fehlen einer solchen Behörde mit und</nummer>
+          <nummer zahl="4.">der Bieter erklärt gegenüber der Bundesanstalt, dass die Voraussetzungen der Nummer 1 erfüllt sind.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Für die Zurechnung nach dieser Vorschrift gelten Kapitalverwaltungsgesellschaften im Sinne des § <verweis gesetz="KAGB" normgeber="de-bund" norm="§ 17">17</verweis> Absatz 1 des Kapitalanlagegesetzbuchs und EU-Verwaltungsgesellschaften im Sinne des § <verweis gesetz="KAGB" normgeber="de-bund" norm="§ 1">1</verweis> Absatz 17 des Kapitalanlagegesetzbuchs hinsichtlich der Beteiligungen, die zu den von ihnen verwalteten Investmentvermögen gehören, unter den folgenden Voraussetzungen nicht als Tochterunternehmen im Sinne des § <verweis norm="§ 2">2</verweis> Absatz 6:
+          <nummer zahl="1.">die Verwaltungsgesellschaft übt ihre Stimmrechte unabhängig vom Bieter aus,</nummer>
+          <nummer zahl="2.">die zum verwalteten Investmentvermögen gehörenden Beteiligungen im Sinne der §§ <verweis norm="§ 29">29</verweis> und <verweis norm="§ 30">30</verweis> werden nach Maßgabe der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32), die zuletzt durch die Richtlinie 2014/91/EU (ABl. L 257 vom 28.8.2014, S. 186) geändert worden ist, verwaltet,</nummer>
+          <nummer zahl="3.">das Mutterunternehmen teilt der Bundesanstalt den Namen dieser Verwaltungsgesellschaft und die für deren Überwachung zuständige Behörde oder das Fehlen einer solchen mit und</nummer>
+          <nummer zahl="4.">das Mutterunternehmen erklärt gegenüber der Bundesanstalt, dass die Voraussetzungen der Nummer 1 erfüllt sind.</nummer>
+        </absatz>
+        <absatz zahl="(5)">Ein Unternehmen mit Sitz in einem Drittstaat, das nach § <verweis norm="§ 32">32</verweis> Absatz 1 Satz 1 in Verbindung mit § <verweis gesetz="KWG" normgeber="de-bund" norm="§ 1">1</verweis> Absatz 1a Satz 2 Nummer 3 des Kreditwesengesetzes einer Zulassung für die Finanzportfolioverwaltung oder einer Erlaubnis nach § <verweis norm="§ 20">20</verweis> oder § <verweis gesetz="KAGB" normgeber="de-bund" norm="§ 113">113</verweis> des Kapitalanlagegesetzbuchs bedürfte, wenn es seinen Sitz oder seine Hauptverwaltung im Inland hätte, gilt nicht als Tochterunternehmen im Sinne dieses Abschnitts, wenn
+          <nummer zahl="1.">das Unternehmen bezüglich seiner Unabhängigkeit Anforderungen genügt, die denen nach Absatz 3 oder Absatz 4, auch in Verbindung mit einer Rechtsverordnung nach Absatz 7, jeweils gleichwertig sind,</nummer>
+          <nummer zahl="2.">der Bieter der Bundesanstalt den Namen dieses Unternehmens und die für dessen Überwachung zuständige Behörde oder das Fehlen einer solchen Behörde mitteilt und</nummer>
+          <nummer zahl="3.">der Bieter gegenüber der Bundesanstalt erklärt, dass die Voraussetzungen der Nummer 1 erfüllt sind.</nummer>
+        </absatz>
+        <absatz zahl="(6)">Abweichend von den Absätzen 3 bis 5 gelten Wertpapierdienstleistungsunternehmen und Verwaltungsgesellschaften jedoch dann als Tochterunternehmen im Sinne des § <verweis norm="§ 2">2</verweis> Absatz 6, wenn
+          <nummer zahl="1.">der Bieter oder ein anderes Tochterunternehmen des Bieters seinerseits Anteile an der von dem Unternehmen verwalteten Beteiligung hält und</nummer>
+          <nummer zahl="2.">das Unternehmen die Stimmrechte, die mit diesen Beteiligungen verbunden sind, nicht nach freiem Ermessen, sondern nur auf Grund unmittelbarer oder mittelbarer Weisungen ausüben kann, die ihm vom Bieter oder von einem anderen Tochterunternehmen des Bieters erteilt werden.</nummer>
+        </absatz>
+        <absatz zahl="(7)">Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen erlassen über die Umstände, unter denen in den Fällen der Absätze 3 bis 6 eine Unabhängigkeit des Unternehmens vom Bieter gegeben ist.</absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Gegenleistung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bieter hat den Aktionären der Zielgesellschaft eine angemessene Gegenleistung anzubieten.</satz>
+          <satz zahl="2">Bei der Bestimmung der angemessenen Gegenleistung sind grundsätzlich der durchschnittliche Börsenkurs der Aktien der Zielgesellschaft und Erwerbe von Aktien der Zielgesellschaft durch den Bieter, mit ihm gemeinsam handelnder Personen oder deren Tochterunternehmen zu berücksichtigen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Gegenleistung hat in einer Geldleistung in Euro oder in liquiden Aktien zu bestehen, die zum Handel an einem organisierten Markt zugelassen sind.</satz>
+          <satz zahl="2">Werden Inhabern stimmberechtigter Aktien als Gegenleistung Aktien angeboten, müssen diese Aktien ebenfalls ein Stimmrecht gewähren.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Bieter hat den Aktionären der Zielgesellschaft eine Geldleistung in Euro anzubieten, wenn er, mit ihm gemeinsam handelnde Personen oder deren Tochterunternehmen in den sechs Monaten vor der Veröffentlichung gemäß § <verweis norm="§ 10">10</verweis> Abs. 3 Satz 1 bis zum Ablauf der Annahmefrist insgesamt mindestens 5 Prozent der Aktien oder Stimmrechte an der Zielgesellschaft gegen Zahlung einer Geldleistung erworben haben.</absatz>
+        <absatz zahl="(4)">Erwerben der Bieter, mit ihm gemeinsam handelnde Personen oder deren Tochterunternehmen nach Veröffentlichung der Angebotsunterlage und vor der Veröffentlichung gemäß § <verweis norm="§ 23">23</verweis> Abs. 1 Satz 1 Nr. 2 Aktien der Zielgesellschaft und wird hierfür wertmäßig eine höhere als die im Angebot genannte Gegenleistung gewährt oder vereinbart, erhöht sich die den Angebotsempfängern der jeweiligen Aktiengattung geschuldete Gegenleistung wertmäßig um den Unterschiedsbetrag.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Erwerben der Bieter, mit ihm gemeinsam handelnde Personen oder deren Tochterunternehmen innerhalb eines Jahres nach der Veröffentlichung gemäß § <verweis norm="§ 23">23</verweis> Abs. 1 Satz 1 Nr. 2 außerhalb der Börse Aktien der Zielgesellschaft und wird hierfür wertmäßig eine höhere als die im Angebot genannte Gegenleistung gewährt oder vereinbart, ist der Bieter gegenüber den Inhabern der Aktien, die das Angebot angenommen haben, zur Zahlung einer Geldleistung in Euro in Höhe des Unterschiedsbetrages verpflichtet.</satz>
+          <satz zahl="2">Satz 1 gilt nicht für den Erwerb von Aktien im Zusammenhang mit einer gesetzlichen Verpflichtung zur Gewährung einer Abfindung an Aktionäre der Zielgesellschaft und für den Erwerb des Vermögens oder von Teilen des Vermögens der Zielgesellschaft durch Verschmelzung, Spaltung oder Vermögensübertragung.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Dem Erwerb im Sinne der Absätze 3 bis 5 gleichgestellt sind Vereinbarungen, auf Grund derer die Übereignung von Aktien verlangt werden kann.</satz>
+          <satz zahl="2">Als Erwerb gilt nicht die Ausübung eines gesetzlichen Bezugsrechts auf Grund einer Erhöhung des Grundkapitals der Zielgesellschaft.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über die Angemessenheit der Gegenleistung nach Absatz 1, insbesondere die Berücksichtigung des durchschnittlichen Börsenkurses der Aktien der Zielgesellschaft und der Erwerbe von Aktien der Zielgesellschaft durch den Bieter, mit ihm gemeinsam handelnder Personen oder deren Tochterunternehmen und die hierbei maßgeblichen Zeiträume sowie über Ausnahmen von dem in Absatz 1 Satz 2 genannten Grundsatz und die Ermittlung des Unterschiedsbetrages nach den Absätzen 4 und 5 erlassen.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Unzulässigkeit von Teilangeboten</titel>
+      <text>Ein Übernahmeangebot, das sich nur auf einen Teil der Aktien der Zielgesellschaft erstreckt, ist unbeschadet der Vorschrift des § <verweis norm="§ 24">24</verweis> unzulässig.</text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Handlungen des Vorstands der Zielgesellschaft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Nach Veröffentlichung der Entscheidung zur Abgabe eines Angebots bis zur Veröffentlichung des Ergebnisses nach § <verweis norm="§ 23">23</verweis> Abs. 1 Satz 1 Nr. 2 darf der Vorstand der Zielgesellschaft keine Handlungen vornehmen, durch die der Erfolg des Angebots verhindert werden könnte.</satz>
+          <satz zahl="2">Dies gilt nicht für Handlungen, die auch ein ordentlicher und gewissenhafter Geschäftsleiter einer Gesellschaft, die nicht von einem Übernahmeangebot betroffen ist, vorgenommen hätte, für die Suche nach einem konkurrierenden Angebot sowie für Handlungen, denen der Aufsichtsrat der Zielgesellschaft zugestimmt hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ermächtigt die Hauptversammlung den Vorstand vor dem in Absatz 1 Satz 1 genannten Zeitraum zur Vornahme von Handlungen, die in die Zuständigkeit der Hauptversammlung fallen, um den Erfolg von Übernahmeangeboten zu verhindern, sind diese Handlungen in der Ermächtigung der Art nach zu bestimmen.</satz>
+          <satz zahl="2">Die Ermächtigung kann für höchstens 18 Monate erteilt werden.</satz>
+          <satz zahl="3">Der Beschluss der Hauptversammlung bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlussfassung vertretenen Grundkapitals umfasst; die Satzung kann eine größere Kapitalmehrheit und weitere Erfordernisse bestimmen.</satz>
+          <satz zahl="4">Handlungen des Vorstands auf Grund einer Ermächtigung nach Satz 1 bedürfen der Zustimmung des Aufsichtsrats.</satz>
+        </absatz>
+        <absatz zahl="(3)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="33a">
+      <bezeichnung>§ 33a</bezeichnung>
+      <titel>Europäisches Verhinderungsverbot</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Satzung einer Zielgesellschaft kann vorsehen, dass § <verweis norm="§ 33">33</verweis> keine Anwendung findet.</satz>
+          <satz zahl="2">In diesem Fall gelten die Bestimmungen des Absatzes 2.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Nach Veröffentlichung der Entscheidung zur Abgabe eines Angebots bis zur Veröffentlichung des Ergebnisses nach § <verweis norm="§ 23">23</verweis> Abs. 1 Satz 1 Nr. 2 dürfen Vorstand und Aufsichtsrat der Zielgesellschaft keine Handlungen vornehmen, durch die der Erfolg des Angebots verhindert werden könnte.</satz>
+          <satz zahl="2">Dies gilt nicht für
+            <nummer zahl="1.">Handlungen, zu denen die Hauptversammlung den Vorstand oder Aufsichtsrat nach Veröffentlichung der Entscheidung zur Abgabe eines Angebots ermächtigt hat,</nummer>
+            <nummer zahl="2.">Handlungen innerhalb des normalen Geschäftsbetriebs,</nummer>
+            <nummer zahl="3.">Handlungen außerhalb des normalen Geschäftsbetriebs, sofern sie der Umsetzung von Entscheidungen dienen, die vor der Veröffentlichung der Entscheidung zur Abgabe eines Angebots gefasst und teilweise umgesetzt wurden, und</nummer>
+            <nummer zahl="4.">die Suche nach einem konkurrierenden Angebot.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">Der Vorstand der Zielgesellschaft hat die Bundesanstalt sowie die Aufsichtsstellen der Staaten des Europäischen Wirtschaftsraums, in denen Wertpapiere der Gesellschaft zum Handel an einem organisierten Markt zugelassen sind, unverzüglich davon zu unterrichten, dass die Zielgesellschaft eine Satzungsbestimmung nach Absatz 1 Satz 1 beschlossen hat.</absatz>
+      </text>
+    </norm>
+    <norm id="33b">
+      <bezeichnung>§ 33b</bezeichnung>
+      <titel>Europäische Durchbrechungsregel</titel>
+      <text>
+        <absatz zahl="(1)">Die Satzung einer Zielgesellschaft kann vorsehen, dass Absatz 2 Anwendung findet.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Nach Veröffentlichung der Angebotsunterlage nach § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 1 gelten die folgenden Bestimmungen:
+            <nummer zahl="1.">während der Annahmefrist eines Übernahmeangebots gelten satzungsmäßige, zwischen der Zielgesellschaft und Aktionären oder zwischen Aktionären vereinbarte Übertragungsbeschränkungen von Aktien nicht gegenüber dem Bieter,</nummer>
+            <nummer zahl="2.">während der Annahmefrist eines Übernahmeangebots entfalten in einer Hauptversammlung, die über Abwehrmaßnahmen beschließt, Stimmbindungsverträge keine Wirkung und Mehrstimmrechtsaktien berechtigen zu nur einer Stimme und</nummer>
+            <nummer zahl="3.">in der ersten Hauptversammlung, die auf Verlangen des Bieters einberufen wird, um die Satzung zu ändern oder über die Besetzung der Leitungsorgane der Gesellschaft zu entscheiden, entfalten, sofern der Bieter nach dem Angebot über mindestens 75 Prozent der Stimmrechte der Zielgesellschaft verfügt, Stimmbindungsverträge sowie Entsendungsrechte keine Wirkung und Mehrstimmrechtsaktien berechtigen zu nur einer Stimme.</nummer>
+          </satz>
+          <satz zahl="2">Satz 1 gilt nicht für Vorzugsaktien ohne Stimmrecht sowie für vor dem 22. April 2004 zwischen der Zielgesellschaft und Aktionären oder zwischen Aktionären vereinbarten Übertragungsbeschränkungen und Stimmbindungen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Vorstand der Zielgesellschaft hat die Bundesanstalt sowie die Aufsichtsstellen der Staaten des Europäischen Wirtschaftsraums, in denen Wertpapiere der Gesellschaft zum Handel an einem organisierten Markt zugelassen sind, unverzüglich davon zu unterrichten, dass die Zielgesellschaft eine Satzungsbestimmung nach Absatz 1 beschlossen hat.</absatz>
+        <absatz zahl="(4)">Für die Einberufung und Durchführung der Hauptversammlung im Sinne des Absatzes 2 Satz 1 Nr. 3 gilt § <verweis norm="§ 16">16</verweis> Abs. 4 entsprechend.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Werden Rechte auf der Grundlage des Absatzes 1 entzogen, ist der Bieter zu einer angemessenen Entschädigung in Geld verpflichtet, soweit diese Rechte vor der Veröffentlichung der Entscheidung zur Abgabe des Angebots nach § <verweis norm="§ 10">10</verweis> Abs. 1 Satz 1 begründet wurden und der Zielgesellschaft bekannt sind.</satz>
+          <satz zahl="2">Der Anspruch auf Entschädigung nach Satz 1 kann nur bis zum Ablauf von zwei Monaten seit dem Entzug der Rechte gerichtlich geltend gemacht werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="33c">
+      <bezeichnung>§ 33c</bezeichnung>
+      <titel>Vorbehalt der Gegenseitigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Hauptversammlung einer Zielgesellschaft, deren Satzung die Anwendbarkeit des § <verweis norm="§ 33">33</verweis> ausschließt, kann beschließen, dass § <verweis norm="§ 33">33</verweis> gilt, wenn der Bieter oder ein ihn beherrschendes Unternehmen einer dem § <verweis norm="§ 33a">33a</verweis> Abs. 2 entsprechenden Regelung nicht unterliegt.</absatz>
+        <absatz zahl="(2)">Die Hauptversammlung einer Zielgesellschaft, deren Satzung eine Bestimmung nach § <verweis norm="§ 33b">33b</verweis> Abs. 1 enthält, kann beschließen, dass diese Bestimmung keine Anwendung findet, wenn der Bieter oder ein ihn beherrschendes Unternehmen einer dieser Bestimmung entsprechenden Regelung nicht unterliegt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Vorbehalt der Gegenseitigkeit gemäß den Absätzen 1 und 2 kann in einem Beschluss gefasst werden.</satz>
+          <satz zahl="2">Der Beschluss der Hauptversammlung gilt für höchstens 18 Monate.</satz>
+          <satz zahl="3">Der Vorstand der Zielgesellschaft hat die Bundesanstalt und die Aufsichtsstellen der Staaten des Europäischen Wirtschaftsraums, in denen stimmberechtigte Aktien der Gesellschaft zum Handel an einem organisierten Markt zugelassen sind, unverzüglich von der Ermächtigung zu unterrichten.</satz>
+          <satz zahl="4">Die Ermächtigung ist unverzüglich auf der Internetseite der Zielgesellschaft zu veröffentlichen. § <verweis norm="§ 14">14</verweis> Absatz 3 Satz 2 gilt entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="33d">
+      <bezeichnung>§ 33d</bezeichnung>
+      <titel>Verbot der Gewährung ungerechtfertigter Leistungen</titel>
+      <text>Dem Bieter und mit ihm gemeinsam handelnden Personen ist es verboten, Vorstands- oder Aufsichtsratsmitgliedern der Zielgesellschaft im Zusammenhang mit dem Angebot ungerechtfertigte Geldleistungen oder andere ungerechtfertigte geldwerte Vorteile zu gewähren oder in Aussicht zu stellen.</text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Anwendung der Vorschriften des Abschnitts 3</titel>
+      <text>Für Übernahmeangebote gelten die Vorschriften des Abschnitts 3, soweit sich aus den vorstehenden Vorschriften nichts anderes ergibt.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Abschnitt 5</bezeichnung>
+      <titel>Pflichtangebote</titel>
+    </gliederung>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Verpflichtung zur Veröffentlichung und zur Abgabe eines Angebots</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wer unmittelbar oder mittelbar die Kontrolle über eine Zielgesellschaft erlangt, hat dies unter Angabe der Höhe seines Stimmrechtsanteils unverzüglich, spätestens innerhalb von sieben Arbeitstagen, gemäß § <verweis norm="§ 10">10</verweis> Abs. 3 Satz 1 und 2 zu veröffentlichen.</satz>
+          <satz zahl="2">Die Frist beginnt mit dem Zeitpunkt, zu dem der Bieter Kenntnis davon hat oder nach den Umständen haben musste, dass er die Kontrolle über die Zielgesellschaft erlangt hat.</satz>
+          <satz zahl="3">In der Veröffentlichung sind die nach § <verweis norm="§ 30">30</verweis> zuzurechnenden Stimmrechte für jeden Zurechnungstatbestand getrennt anzugeben. § <verweis norm="§ 10">10</verweis> Abs. 2, 3 Satz 3 und Abs. 4 bis 6 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Bieter hat innerhalb von vier Wochen nach der Veröffentlichung der Erlangung der Kontrolle über eine Zielgesellschaft der Bundesanstalt eine Angebotsunterlage zu übermitteln und nach § <verweis norm="§ 14">14</verweis> Abs. 2 Satz 1 ein Angebot zu veröffentlichen. § <verweis norm="§ 14">14</verweis> Absatz 2 Satz 2 bis 4, Abs. 3 und 4 gilt entsprechend.</satz>
+          <satz zahl="2">Ausgenommen von der Verpflichtung nach Satz 1 sind eigene Aktien der Zielgesellschaft, Aktien der Zielgesellschaft, die einem abhängigen oder im Mehrheitsbesitz stehenden Unternehmen der Zielgesellschaft gehören, und Aktien der Zielgesellschaft, die einem Dritten gehören, jedoch für Rechnung der Zielgesellschaft, eines abhängigen oder eines im Mehrheitsbesitz stehenden Unternehmens der Zielgesellschaft gehalten werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Wird die Kontrolle über die Zielgesellschaft auf Grund eines Übernahmeangebots erworben, besteht keine Verpflichtung nach Absatz 1 Satz 1 und Absatz 2 Satz 1.</absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Nichtberücksichtigung von Stimmrechten</titel>
+      <text>Die Bundesanstalt lässt auf Antrag zu, dass Stimmrechte aus Aktien der Zielgesellschaft bei der Berechnung des Stimmrechtsanteils unberücksichtigt bleiben, wenn die Aktien erlangt wurden durch
+        <nummer zahl="1.">Erbgang, Erbauseinandersetzung oder unentgeltliche Zuwendung unter Ehegatten, Lebenspartnern oder Verwandten in gerader Linie und bis zum dritten Grade oder durch Vermögensauseinandersetzung aus Anlass der Auflösung einer Ehe oder Lebenspartnerschaft,</nummer>
+        <nummer zahl="2.">Rechtsformwechsel oder</nummer>
+        <nummer zahl="3.">Umstrukturierungen innerhalb eines Konzerns.</nummer>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Befreiung von der Verpflichtung zur Veröffentlichung und zur Abgabe eines Angebots</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesanstalt kann auf Antrag den Bieter von den Verpflichtungen nach § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 1 und Abs. 2 Satz 1 befreien, sofern dies im Hinblick auf die Art der Erlangung, die mit der Erlangung der Kontrolle beabsichtigte Zielsetzung, ein nach der Erlangung der Kontrolle erfolgendes Unterschreiten der Kontrollschwelle, die Beteiligungsverhältnisse an der Zielgesellschaft oder die tatsächliche Möglichkeit zur Ausübung der Kontrolle unter Berücksichtigung der Interessen des Antragstellers und der Inhaber der Aktien der Zielgesellschaft gerechtfertigt erscheint.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über die Befreiung von den Verpflichtungen nach § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 1, Abs. 2 Satz 1 erlassen.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>Anspruch auf Zinsen</titel>
+      <text>Der Bieter ist den Aktionären der Zielgesellschaft für die Dauer des Verstoßes zur Zahlung von Zinsen auf die Gegenleistung in Höhe von fünf Prozentpunkten auf das Jahr über dem jeweiligen Basiszinssatz nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 247">247</verweis> des Bürgerlichen Gesetzbuchs verpflichtet, wenn
+        <nummer zahl="1.">er entgegen § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 1 keine Veröffentlichung gemäß § <verweis norm="§ 10">10</verweis> Abs. 3 Satz 1 vornimmt,</nummer>
+        <nummer zahl="2.">er entgegen § <verweis norm="§ 35">35</verweis> Abs. 2 Satz 1 kein Angebot gemäß § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 1 abgibt oder</nummer>
+        <nummer zahl="3.">ihm ein Angebot im Sinne des § <verweis norm="§ 35">35</verweis> Abs. 2 Satz 1 nach § <verweis norm="§ 15">15</verweis> Abs. 1 Nr. 1, 2 oder 3 untersagt worden ist.</nummer>
+      </text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Anwendung der Vorschriften des Abschnitts 3 und 4</titel>
+      <text>Für Angebote nach § <verweis norm="§ 35">35</verweis> Abs. 2 Satz 1 gelten mit Ausnahme von § <verweis norm="§ 10">10</verweis> Abs. 1 Satz 1, § <verweis norm="§ 14">14</verweis> Abs. 1 Satz 1, § <verweis norm="§ 16">16</verweis> Abs. 2, § <verweis norm="§ 18">18</verweis> Abs. 1, §§ <verweis norm="§ 19">19</verweis>, <verweis norm="§ 25">25</verweis>, <verweis norm="§ 26">26</verweis> und <verweis norm="§ 34">34</verweis> die Vorschriften der Abschnitte 3 und 4 sinngemäß.</text>
+    </norm>
+    <gliederung gliederungskennzahl="051">
+      <bezeichnung>Abschnitt 5a</bezeichnung>
+      <titel>Ausschluss, Andienungsrecht</titel>
+    </gliederung>
+    <norm id="39a">
+      <bezeichnung>§ 39a</bezeichnung>
+      <titel>Ausschluss der übrigen Aktionäre</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Nach einem Übernahme- oder Pflichtangebot sind dem Bieter, dem Aktien der Zielgesellschaft in Höhe von mindestens 95 Prozent des stimmberechtigten Grundkapitals gehören, auf seinen Antrag die übrigen stimmberechtigten Aktien gegen Gewährung einer angemessenen Abfindung durch Gerichtsbeschluss zu übertragen.</satz>
+          <satz zahl="2">Gehören dem Bieter zugleich Aktien in Höhe von 95 Prozent des Grundkapitals der Zielgesellschaft, sind ihm auf Antrag auch die übrigen Vorzugsaktien ohne Stimmrecht zu übertragen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für die Feststellung der erforderlichen Beteiligungshöhe nach Absatz 1 gilt § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 16">16</verweis> Abs. 2 und 4 des Aktiengesetzes entsprechend.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Art der Abfindung hat der Gegenleistung des Übernahme- oder Pflichtangebots zu entsprechen.</satz>
+          <satz zahl="2">Eine Geldleistung ist stets wahlweise anzubieten.</satz>
+          <satz zahl="3">Die im Rahmen des Übernahme- oder Pflichtangebots gewährte Gegenleistung ist als angemessene Abfindung anzusehen, wenn der Bieter auf Grund des Angebots Aktien in Höhe von mindestens 90 Prozent des vom Angebot betroffenen Grundkapitals erworben hat.</satz>
+          <satz zahl="4">Die Annahmequote ist für stimmberechtigte Aktien und stimmrechtslose Aktien getrennt zu ermitteln.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ein Antrag auf Übertragung der Aktien nach Absatz 1 muss innerhalb von drei Monaten nach Ablauf der Annahmefrist gestellt werden.</satz>
+          <satz zahl="2">Der Bieter kann den Antrag stellen, wenn das Übernahme- oder Pflichtangebot in einem Umfang angenommen worden ist, dass ihm beim späteren Vollzug des Angebots Aktien in Höhe des zum Ausschluss mindestens erforderlichen Anteils am stimmberechtigten oder am gesamten Grundkapital der Zielgesellschaft gehören werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">Über den Antrag entscheidet ausschließlich das Landgericht Frankfurt am Main.</absatz>
+        <absatz zahl="(6)">Die §§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 327a">327a</verweis> bis <verweis gesetz="AktG" normgeber="de-bund" norm="§ 327f">327f</verweis> des Aktiengesetzes finden nach Stellung eines Antrags bis zum rechtskräftigen Abschluss des Ausschlussverfahrens keine Anwendung.</absatz>
+      </text>
+    </norm>
+    <norm id="39b">
+      <bezeichnung>§ 39b</bezeichnung>
+      <titel>Ausschlussverfahren</titel>
+      <text>
+        <absatz zahl="(1)">Auf das Verfahren für den Ausschluss nach § <verweis norm="§ 39a">39a</verweis> ist das Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit anzuwenden, soweit in den nachfolgenden Absätzen nichts anderes bestimmt ist.</absatz>
+        <absatz zahl="(2)">Das Landgericht hat den Antrag auf Ausschluss nach § <verweis norm="§ 39a">39a</verweis> in den Gesellschaftsblättern bekannt zu machen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Landgericht entscheidet durch einen mit Gründen versehenen Beschluss.</satz>
+          <satz zahl="2">Der Beschluss darf frühestens einen Monat seit Bekanntmachung der Antragstellung im Bundesanzeiger und erst dann ergehen, wenn der Bieter glaubhaft gemacht hat, dass ihm Aktien in Höhe des zum Ausschluss mindestens erforderlichen Anteils am stimmberechtigten oder am gesamten Grundkapital der Zielgesellschaft gehören.</satz>
+          <satz zahl="3">Gegen die Entscheidung des Landgerichts findet die Beschwerde statt; sie hat aufschiebende Wirkung.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Das Landgericht hat seine Entscheidung dem Antragsteller und der Zielgesellschaft sowie den übrigen Aktionären der Gesellschaft, sofern diese im Beschlussverfahren angehört wurden, zuzustellen.</satz>
+          <satz zahl="2">Es hat die Entscheidung ferner ohne Gründe in den Gesellschaftsblättern bekannt zu geben.</satz>
+          <satz zahl="3">Die Beschwerde steht dem Antragsteller und den übrigen Aktionären der Zielgesellschaft zu.</satz>
+          <satz zahl="4">Die Beschwerdefrist beginnt mit der Bekanntmachung im Bundesanzeiger, für den Antragsteller und für die übrigen Aktionäre, denen die Entscheidung zugestellt wurde, jedoch nicht vor Zustellung der Entscheidung.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Entscheidung ist erst mit Rechtskraft wirksam.</satz>
+          <satz zahl="2">Sie wirkt für und gegen alle Aktionäre.</satz>
+          <satz zahl="3">Mit rechtskräftiger Entscheidung gehen alle Aktien der übrigen Aktionäre auf den zum Ausschluss berechtigten Aktionär über.</satz>
+          <satz zahl="4">Sind über diese Aktien Aktienurkunden ausgegeben, so verbriefen sie bis zu ihrer Aushändigung nur den Anspruch auf eine angemessene Abfindung.</satz>
+          <satz zahl="5">Der Vorstand der Zielgesellschaft hat die rechtskräftige Entscheidung unverzüglich zum Handelsregister einzureichen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Das Gericht ordnet an, dass die Kosten der Antragsgegner, die zur zweckentsprechenden Erledigung der Angelegenheit notwendig waren, ganz oder zum Teil vom Antragsteller zu erstatten sind, wenn dies der Billigkeit entspricht.</satz>
+          <satz zahl="2">Gerichtskosten für das Verfahren erster Instanz können dem Antragsgegner nicht auferlegt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="39c">
+      <bezeichnung>§ 39c</bezeichnung>
+      <titel>Andienungsrecht</titel>
+      <text>
+        <satz zahl="1">Nach einem Übernahme- oder Pflichtangebot können die Aktionäre einer Zielgesellschaft, die das Angebot nicht angenommen haben, das Angebot innerhalb von drei Monaten nach Ablauf der Annahmefrist annehmen, sofern der Bieter berechtigt ist, einen Antrag nach § <verweis norm="§ 39a">39a</verweis> zu stellen.</satz>
+        <satz zahl="2">Erfüllt der Bieter seine Verpflichtungen nach § <verweis norm="§ 23">23</verweis> Abs. 1 Satz 1 Nr. 4 oder Satz 2 nicht, beginnt die in Satz 1 genannte Dreimonatsfrist erst mit der Erfüllung der Verpflichtungen zu laufen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Abschnitt 6</bezeichnung>
+      <titel>Verfahren</titel>
+    </gliederung>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Ermittlungsbefugnisse der Bundesanstalt</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesanstalt kann von jedermann Auskünfte, die Vorlage von Unterlagen und die Überlassung von Kopien verlangen sowie Personen laden und vernehmen, soweit dies auf Grund von Anhaltspunkten für die Überwachung der Einhaltung eines Gebots oder Verbots dieses Gesetzes erforderlich ist.</satz>
+          <satz zahl="2">Sie kann insbesondere die Angabe von Bestandsveränderungen in Finanzinstrumenten sowie Auskünfte über die Identität weiterer Personen, insbesondere der Auftraggeber und der aus Geschäften berechtigten oder verpflichteten Personen, verlangen.</satz>
+          <satz zahl="3">Die Bundesanstalt kann verlangen, dass ihr die Auskünfte, Unterlagen und Kopien nach den Sätzen 1 und 2 in einer von ihr bestimmten Form übermittelt werden.</satz>
+          <satz zahl="4">Gesetzliche Auskunfts- oder Aussageverweigerungsrechte sowie gesetzliche Verschwiegenheitspflichten bleiben unberührt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Während der üblichen Arbeitszeit ist Bediensteten der Bundesanstalt und den von ihr beauftragten Personen, soweit dies zur Wahrnehmung ihrer Aufgaben nach diesem Gesetz erforderlich ist, das Betreten der Grundstücke und Geschäftsräume der nach Absatz 1 auskunftspflichtigen Personen zu gestatten.</satz>
+          <satz zahl="2">Das Betreten außerhalb dieser Zeit oder das Betreten von Geschäftsräumen, die sich in einer Wohnung befinden, ist ohne Einverständnis nur zulässig und insoweit zu dulden, wie dies zur Verhütung von dringenden Gefahren für die öffentliche Sicherheit und Ordnung erforderlich ist und bei der auskunftspflichtigen Person Anhaltspunkte für einen Verstoß gegen ein Verbot oder Gebot dieses Gesetzes vorliegen.</satz>
+          <satz zahl="3">Das Grundrecht des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 13">13</verweis> des Grundgesetzes wird insoweit eingeschränkt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der zur Erteilung einer Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 383">383</verweis> Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.</satz>
+          <satz zahl="2">Der Verpflichtete ist über sein Recht zur Verweigerung der Auskunft zu belehren.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Widerspruchsverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Vor Einlegung der Beschwerde sind Rechtmäßigkeit und Zweckmäßigkeit der Verfügungen der Bundesanstalt in einem Widerspruchsverfahren nachzuprüfen.</satz>
+          <satz zahl="2">Einer solchen Nachprüfung bedarf es nicht, wenn der Abhilfebescheid oder der Widerspruchsbescheid erstmalig eine Beschwer enthält.</satz>
+          <satz zahl="3">Für das Widerspruchsverfahren gelten die §§ <verweis gesetz="VwGO" normgeber="de-bund" norm="§ 68">68</verweis> bis <verweis gesetz="VwGO" normgeber="de-bund" norm="§ 73">73</verweis> der Verwaltungsgerichtsordnung, soweit in diesem Gesetz nichts Abweichendes geregelt ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Bundesanstalt trifft ihre Entscheidung innerhalb einer Frist von zwei Wochen ab Eingang des Widerspruchs.</satz>
+          <satz zahl="2">Bei besonderen tatsächlichen oder rechtlichen Schwierigkeiten oder bei einer Vielzahl von Widerspruchsverfahren kann die Bundesanstalt die Frist durch unanfechtbaren Beschluss verlängern.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Beteiligten haben an der Aufklärung des Sachverhaltes mitzuwirken, wie es einem auf Förderung und raschen Abschluss des Verfahrens bedachten Vorgehen entspricht.</satz>
+          <satz zahl="2">Den Beteiligten können Fristen gesetzt werden, nach deren Ablauf weiterer Vortrag unbeachtet bleibt.</satz>
+        </absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>Sofortige Vollziehbarkeit</titel>
+      <text>Der Widerspruch gegen Maßnahmen der Bundesanstalt nach § <verweis norm="§ 4">4</verweis> Abs. 1 Satz 3, § <verweis norm="§ 15">15</verweis> Abs. 1 oder 2, § <verweis norm="§ 28">28</verweis> Abs. 1 oder § <verweis norm="§ 40">40</verweis> Abs. 1 und 2 hat keine aufschiebende Wirkung.</text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>Bekanntgabe und Zustellung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Verfügungen, die gegenüber einer Person mit Wohnsitz oder einem Unternehmen mit Sitz außerhalb des Geltungsbereichs dieses Gesetzes ergehen, gibt die Bundesanstalt der Person bekannt, die als Bevollmächtigte benannt wurde.</satz>
+          <satz zahl="2">Ist kein Bevollmächtigter benannt, so erfolgt die Bekanntgabe durch öffentliche Bekanntmachung im Bundesanzeiger.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist die Verfügung zuzustellen, so erfolgt die Zustellung bei Personen mit Wohnsitz oder Unternehmen mit Sitz außerhalb des Geltungsbereichs dieses Gesetzes an die Person, die als Bevollmächtigte benannt wurde.</satz>
+          <satz zahl="2">Ist kein Bevollmächtigter benannt, so erfolgt die Zustellung durch öffentliche Bekanntmachung im Bundesanzeiger.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Veröffentlichungsrecht der Bundesanstalt</titel>
+      <text>Die Bundesanstalt kann ihre Verfügungen nach § <verweis norm="§ 4">4</verweis> Absatz 1 Satz 3, § <verweis norm="§ 10">10</verweis> Absatz 2 Satz 3, § <verweis norm="§ 15">15</verweis> Absatz 1 und 2, § <verweis norm="§ 20">20</verweis> Absatz 1, § <verweis norm="§ 28">28</verweis>, § <verweis norm="§ 36">36</verweis> oder § <verweis norm="§ 37">37</verweis> Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 2, auf ihrer Internetseite veröffentlichen.</text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>§ 45</bezeichnung>
+      <titel>Mitteilungen an die Bundesanstalt</titel>
+      <text>Anträge sowie nach diesem Gesetz oder nach einer auf Grundlage dieses Gesetzes erlassenen Rechtsverordnung erforderliche Mitteilungen, Erklärungen, Unterrichtungen oder Übermittlungen an die Bundesanstalt haben ausschließlich elektronisch über das Melde- und Veröffentlichungssystem der Bundesanstalt zu erfolgen.</text>
+    </norm>
+    <norm id="46">
+      <bezeichnung>§ 46</bezeichnung>
+      <titel>Zwangsmittel</titel>
+      <text>
+        <satz zahl="1">Die Bundesanstalt kann Verfügungen, die nach diesem Gesetz ergehen, mit Zwangsmitteln nach den Bestimmungen des Verwaltungs-Vollstreckungsgesetzes durchsetzen.</satz>
+        <satz zahl="2">Sie kann auch Zwangsmittel gegen juristische Personen des öffentlichen Rechts anwenden.</satz>
+        <satz zahl="3">Widerspruch und Beschwerde gegen die Androhung und Festsetzung der Zwangsmittel nach den §§ <verweis gesetz="VwVG" normgeber="de-bund" norm="§ 13">13</verweis> und <verweis gesetz="VwVG" normgeber="de-bund" norm="§ 14">14</verweis> des Verwaltungs-Vollstreckungsgesetzes haben keine aufschiebende Wirkung.</satz>
+        <satz zahl="4">Die Höhe des Zwangsgeldes beträgt abweichend von § <verweis gesetz="VwVG" normgeber="de-bund" norm="§ 11">11</verweis> des Verwaltungs-Vollstreckungsgesetzes bis zu 500.000 Euro.</satz>
+      </text>
+    </norm>
+    <norm id="47" status="weggefallen">
+      <bezeichnung>§ 47</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Abschnitt 7</bezeichnung>
+      <titel>Rechtsmittel</titel>
+    </gliederung>
+    <norm id="48">
+      <bezeichnung>§ 48</bezeichnung>
+      <titel>Statthaftigkeit, Zuständigkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Gegen Verfügungen der Bundesanstalt ist die Beschwerde statthaft.</satz>
+          <satz zahl="2">Sie kann auch auf neue Tatsachen und Beweismittel gestützt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Beschwerde steht den am Verfahren vor der Bundesanstalt Beteiligten zu.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Beschwerde ist auch gegen die Unterlassung einer beantragten Verfügung der Bundesanstalt statthaft, auf deren Vornahme der Antragsteller ein Recht zu haben behauptet.</satz>
+          <satz zahl="2">Als Unterlassung gilt es auch, wenn die Bundesanstalt den Antrag auf Vornahme der Verfügung ohne zureichenden Grund in angemessener Frist nicht beschieden hat.</satz>
+          <satz zahl="3">Die Unterlassung ist dann einer Ablehnung gleich zu erachten.</satz>
+        </absatz>
+        <absatz zahl="(4)">Über die Beschwerde entscheidet ausschließlich das für den Sitz der Bundesanstalt in Frankfurt am Main zuständige Oberlandesgericht.</absatz>
+      </text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>§ 49</bezeichnung>
+      <titel>Aufschiebende Wirkung</titel>
+      <text>Die Beschwerde hat aufschiebende Wirkung, soweit durch die angefochtene Verfügung eine Befreiung nach § <verweis norm="§ 10">10</verweis> Abs. 1 Satz 3 oder § <verweis norm="§ 37">37</verweis> Abs. 1, auch in Verbindung mit einer Rechtsverordnung nach Abs. 2, oder eine Nichtberücksichtigung von Stimmrechtsanteilen nach § <verweis norm="§ 36">36</verweis> widerrufen wird.</text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>§ 50</bezeichnung>
+      <titel>Anordnung der sofortigen Vollziehung</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesanstalt kann in den Fällen des § <verweis norm="§ 49">49</verweis> die sofortige Vollziehung der Verfügung anordnen, wenn dies im öffentlichen Interesse oder im überwiegenden Interesse eines Beteiligten geboten ist.</absatz>
+        <absatz zahl="(2)">Die Anordnung nach Absatz 1 kann bereits vor der Einreichung der Beschwerde getroffen werden.</absatz>
+        <absatz zahl="(3)">Auf Antrag kann das Beschwerdegericht die aufschiebende Wirkung von Widerspruch oder Beschwerde ganz oder teilweise anordnen oder wiederherstellen, wenn
+          <nummer zahl="1.">die Voraussetzungen für die Anordnung nach Absatz 1 nicht vorgelegen haben oder nicht mehr vorliegen,</nummer>
+          <nummer zahl="2.">ernstliche Zweifel an der Rechtmäßigkeit der angefochtenen Verfügung bestehen oder</nummer>
+          <nummer zahl="3.">die Vollziehung für den Betroffenen eine unbillige, nicht durch überwiegende öffentliche Interessen gebotene Härte zur Folge hätte.</nummer>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Antrag nach Absatz 3 ist schon vor Einreichung der Beschwerde zulässig.</satz>
+          <satz zahl="2">Die Tatsachen, auf die der Antrag gestützt wird, sind vom Antragsteller glaubhaft zu machen.</satz>
+          <satz zahl="3">Ist die Verfügung im Zeitpunkt der Entscheidung schon vollzogen, kann das Gericht auch die Aufhebung der Vollziehung anordnen.</satz>
+          <satz zahl="4">Die Anordnung der aufschiebenden Wirkung kann von der Leistung einer Sicherheit oder von anderen Auflagen abhängig gemacht werden.</satz>
+          <satz zahl="5">Sie kann auch befristet werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Beschlüsse über Anträge nach Absatz 3 können jederzeit geändert oder aufgehoben werden.</satz>
+          <satz zahl="2">Soweit durch sie den Anträgen entsprochen ist, sind sie unanfechtbar.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>§ 51</bezeichnung>
+      <titel>Frist und Form</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Beschwerde ist binnen einer Notfrist von einem Monat bei dem Beschwerdegericht schriftlich einzureichen.</satz>
+          <satz zahl="2">Die Frist beginnt mit der Bekanntgabe oder der Zustellung des Widerspruchsbescheides der Bundesanstalt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ergeht auf einen Antrag keine Verfügung, so ist die Beschwerde an keine Frist gebunden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Beschwerde ist zu begründen.</satz>
+          <satz zahl="2">Die Frist für die Beschwerdebegründung beträgt einen Monat; sie beginnt mit der Einlegung der Beschwerde und kann auf Antrag von dem Vorsitzenden des Beschwerdegerichts verlängert werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Beschwerdebegründung muss enthalten
+          <nummer zahl="1.">die Erklärung, inwieweit die Verfügung angefochten und ihre Abänderung oder Aufhebung beantragt wird, und</nummer>
+          <nummer zahl="2.">die Angabe der Tatsachen und Beweismittel, auf die sich die Beschwerde stützt.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>§ 52</bezeichnung>
+      <titel>Beteiligte am Beschwerdeverfahren</titel>
+      <text>An dem Verfahren vor dem Beschwerdegericht sind der Beschwerdeführer und die Bundesanstalt beteiligt.</text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>§ 53</bezeichnung>
+      <titel>Anwaltszwang</titel>
+      <text>
+        <satz zahl="1">Vor dem Beschwerdegericht müssen die Beteiligten sich durch einen Rechtsanwalt oder Rechtslehrer an einer deutschen Hochschule im Sinne des Hochschulrahmengesetzes mit Befähigung zum Richteramt als Bevollmächtigten vertreten lassen.</satz>
+        <satz zahl="2">Die Bundesanstalt kann sich durch einen Beamten auf Lebenszeit mit Befähigung zum Richteramt vertreten lassen.</satz>
+      </text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>§ 54</bezeichnung>
+      <titel>Mündliche Verhandlung</titel>
+      <text>
+        <absatz zahl="(1)">Das Beschwerdegericht entscheidet über die Beschwerde auf Grund mündlicher Verhandlung; mit Einverständnis der Beteiligten kann ohne mündliche Verhandlung entschieden werden.</absatz>
+        <absatz zahl="(2)">Sind die Beteiligten in dem Verhandlungstermin trotz rechtzeitiger Benachrichtigung nicht erschienen oder gehörig vertreten, so kann gleichwohl in der Sache verhandelt und entschieden werden.</absatz>
+      </text>
+    </norm>
+    <norm id="55">
+      <bezeichnung>§ 55</bezeichnung>
+      <titel>Untersuchungsgrundsatz</titel>
+      <text>
+        <absatz zahl="(1)">Das Beschwerdegericht erforscht den Sachverhalt von Amts wegen.</absatz>
+        <absatz zahl="(2)">Das Gericht hat darauf hinzuwirken, dass Formfehler beseitigt, unklare Anträge erläutert, sachdienliche Anträge gestellt, ungenügende tatsächliche Angaben ergänzt, ferner alle für die Feststellung und Beurteilung des Sachverhalts wesentlichen Erklärungen abgegeben werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Beschwerdegericht kann den Beteiligten aufgeben, sich innerhalb einer zu bestimmenden Frist über aufklärungsbedürftige Punkte zu äußern, Beweismittel zu bezeichnen und in ihren Händen befindliche Urkunden sowie andere Beweismittel vorzulegen.</satz>
+          <satz zahl="2">Bei Versäumung der Frist kann nach Lage der Sache ohne Berücksichtigung der nicht beigebrachten Beweismittel entschieden werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="56">
+      <bezeichnung>§ 56</bezeichnung>
+      <titel>Beschwerdeentscheidung; Vorlagepflicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Beschwerdegericht entscheidet durch Beschluss nach seiner freien, aus dem Gesamtergebnis des Verfahrens gewonnenen Überzeugung.</satz>
+          <satz zahl="2">Der Beschluss darf nur auf Tatsachen und Beweismittel gestützt werden, zu denen die Beteiligten sich äußern konnten.</satz>
+          <satz zahl="3">Das Beschwerdegericht kann hiervon abweichen, soweit Beigeladenen aus berechtigten Interessen der Beteiligten oder dritter Personen Akteneinsicht nicht gewährt und der Akteninhalt aus diesen Gründen auch nicht vorgetragen worden ist.</satz>
+          <satz zahl="4">Dies gilt nicht für solche Beigeladene, die an dem streitigen Rechtsverhältnis derart beteiligt sind, dass die Entscheidung auch ihnen gegenüber nur einheitlich ergehen kann.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Hält das Beschwerdegericht die Verfügung der Bundesanstalt für unzulässig oder unbegründet, so hebt es die Verfügung auf.</satz>
+          <satz zahl="2">Hat sich die Verfügung vorher durch Zurücknahme oder auf andere Weise erledigt, so spricht das Beschwerdegericht auf Antrag aus, dass die Verfügung der Bundesanstalt unzulässig oder unbegründet gewesen ist, wenn der Beschwerdeführer ein berechtigtes Interesse an dieser Feststellung hat.</satz>
+        </absatz>
+        <absatz zahl="(3)">Hält das Beschwerdegericht die Ablehnung oder Unterlassung der Verfügung für unzulässig oder unbegründet, so spricht es die Verpflichtung der Bundesanstalt aus, die beantragte Verfügung vorzunehmen.</absatz>
+        <absatz zahl="(4)">Die Verfügung ist auch dann unzulässig oder unbegründet, wenn die Bundesanstalt von ihrem Ermessen fehlerhaft Gebrauch gemacht hat, insbesondere wenn sie die gesetzlichen Grenzen des Ermessens überschritten oder durch die Ermessensentscheidung Sinn und Zweck dieses Gesetzes verletzt hat.</absatz>
+        <absatz zahl="(5)">Der Beschluss ist zu begründen und den Beteiligten zuzustellen.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Will das Beschwerdegericht von einer Entscheidung eines Oberlandesgerichts oder des Bundesgerichtshofs abweichen, so legt es die Sache dem Bundesgerichtshof vor.</satz>
+          <satz zahl="2">Der Bundesgerichtshof entscheidet anstelle des Oberlandesgerichts.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="57">
+      <bezeichnung>§ 57</bezeichnung>
+      <titel>Akteneinsicht</titel>
+      <text>
+        <absatz zahl="(1)">Die in § <verweis norm="§ 52">52</verweis> bezeichneten Beteiligten können die Akten des Beschwerdegerichts einsehen und sich durch die Geschäftsstelle auf ihre Kosten Ausfertigungen, Auszüge und Abschriften erteilen lassen. § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 299">299</verweis> Abs. 3 der Zivilprozessordnung gilt entsprechend.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Einsicht in Vorakten, Beiakten, Gutachten und Unterlagen über Auskünfte ist nur mit Zustimmung der Stellen zulässig, denen die Akten gehören oder die die Äußerung eingeholt haben.</satz>
+          <satz zahl="2">Die Bundesanstalt hat die Zustimmung zur Einsicht in die ihr gehörigen Unterlagen zu versagen, soweit dies aus wichtigen Gründen, insbesondere zur Wahrung von berechtigten Interessen Beteiligter oder dritter Personen, geboten ist.</satz>
+          <satz zahl="3">Wird die Einsicht abgelehnt oder ist sie unzulässig, dürfen diese Unterlagen der Entscheidung nur insoweit zugrunde gelegt werden, als ihr Inhalt vorgetragen worden ist.</satz>
+          <satz zahl="4">Das Beschwerdegericht kann die Offenlegung von Tatsachen oder Beweismitteln, deren Geheimhaltung aus wichtigen Gründen, insbesondere zur Wahrung von berechtigten Interessen Beteiligter oder Dritter verlangt wird, nach Anhörung des von der Offenlegung Betroffenen durch Beschluss anordnen, soweit es für die Entscheidung auf diese Tatsachen oder Beweismittel ankommt, andere Möglichkeiten der Sachaufklärung nicht bestehen und nach Abwägung aller Umstände des Einzelfalles die Bedeutung der Sache für die Sicherung eines ordnungsgemäßen Verfahrens das Interesse des Betroffenen an der Geheimhaltung überwiegt.</satz>
+          <satz zahl="5">Der Beschluss ist zu begründen.</satz>
+          <satz zahl="6">In dem Verfahren nach Satz 4 muss sich der Betroffene nicht anwaltlich vertreten lassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="58">
+      <bezeichnung>§ 58</bezeichnung>
+      <titel>Geltung von Vorschriften des Gerichtsverfassungsgesetzes und der
+Zivilprozessordnung</titel>
+      <text>Im Verfahren vor dem Beschwerdegericht gelten, soweit nichts anderes bestimmt ist, entsprechend
+        <nummer zahl="1.">die Vorschriften der §§ <verweis gesetz="GVG" normgeber="de-bund" norm="§ 169">169</verweis> bis <verweis gesetz="GVG" normgeber="de-bund" norm="§ 197">197</verweis> des Gerichtsverfassungsgesetzes über Öffentlichkeit, Sitzungspolizei, Gerichtssprache, Beratung und Abstimmung und</nummer>
+        <nummer zahl="2.">die Vorschriften der Zivilprozessordnung über Ausschließung und Ablehnung eines Richters, über Prozessbevollmächtigte und Beistände, über die Zustellung von Amts wegen, über Ladungen, Termine und Fristen, über die Anordnung des persönlichen Erscheinens der Parteien, über die Verbindung mehrerer Prozesse, über die Erledigung des Zeugen- und Sachverständigenbeweises sowie über die sonstigen Arten des Beweisverfahrens, über die Wiedereinsetzung in den vorigen Stand gegen die Versäumung einer Frist.</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>Abschnitt 8</bezeichnung>
+      <titel>Sanktionen</titel>
+    </gliederung>
+    <norm id="59">
+      <bezeichnung>§ 59</bezeichnung>
+      <titel>Rechtsverlust</titel>
+      <text>
+        <satz zahl="1">Rechte aus Aktien, die dem Bieter, mit ihm gemeinsam handelnden Personen oder deren Tochterunternehmen gehören oder aus denen ihm, mit ihm gemeinsam handelnden Personen oder deren Tochterunternehmen Stimmrechte gemäß § <verweis norm="§ 30">30</verweis> Absatz 1 und 2 zugerechnet werden, bestehen nicht für die Zeit, für welche die Pflichten nach § <verweis norm="§ 35">35</verweis> Abs. 1 oder 2 nicht erfüllt werden.</satz>
+        <satz zahl="2">Dies gilt nicht für Ansprüche nach § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 58">58</verweis> Abs. 4 des Aktiengesetzes und § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 271">271</verweis> des Aktiengesetzes, wenn die Veröffentlichung oder das Angebot nach § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 1 oder Abs. 2 Satz 1 nicht vorsätzlich unterlassen wurde und nachgeholt worden ist.</satz>
+      </text>
+    </norm>
+    <norm id="60">
+      <bezeichnung>§ 60</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Ordnungswidrig handelt, wer vorsätzlich oder leichtfertig
+          <nummer zahl="1.">entgegen
+            <litera buchstabe="a)">§ <verweis norm="§ 10">10</verweis> Abs. 1 Satz 1, § <verweis norm="§ 14">14</verweis> Abs. 2 Satz 1 oder § <verweis norm="§ 35">35</verweis> Abs.1 Satz 1 oder Abs. 2 Satz 1,</litera>
+            <litera buchstabe="b)">§ <verweis norm="§ 21">21</verweis> Abs. 2 Satz 1, § <verweis norm="§ 23">23</verweis> Abs. 1 Satz 1 oder Abs. 2 Satz 1 oder § <verweis norm="§ 27">27</verweis> Abs. 3 Satz 1 oder</litera>
+            <litera buchstabe="c)">§ <verweis norm="§ 1">1</verweis> Abs. 5 Satz 2 in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 1">1</verweis> Abs. 5 Satz 3</litera>
+            <zeilenumbruch/>eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
+          </nummer>
+          <nummer zahl="2.">entgegen
+            <litera buchstabe="a)">§ <verweis norm="§ 10">10</verweis> Abs. 2 Satz 1, auch in Verbindung mit § <verweis norm="§ 35">35</verweis> Abs.1 Satz 4, § <verweis norm="§ 14">14</verweis> Abs. 1 Satz 1 oder § <verweis norm="§ 35">35</verweis> Abs. 2 Satz 1,</litera>
+            <litera buchstabe="b)">§ <verweis norm="§ 10">10</verweis> Abs. 5, auch in Verbindung mit § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 4, oder § <verweis norm="§ 14">14</verweis> Abs. 4, auch in Verbindung mit § <verweis norm="§ 21">21</verweis> Abs. 2 Satz 2 oder § <verweis norm="§ 35">35</verweis> Abs. 2 Satz 2, oder</litera>
+            <litera buchstabe="c)">§ <verweis norm="§ 27">27</verweis> Abs. 3 Satz 2</litera>
+            <zeilenumbruch/>eine Mitteilung, Unterrichtung oder Übermittlung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
+          </nummer>
+          <nummer zahl="3.">entgegen § <verweis norm="§ 10">10</verweis> Abs. 3 Satz 3, auch in Verbindung mit § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 4, oder § <verweis norm="§ 14">14</verweis> Abs. 2 Satz 2, auch in Verbindung mit § <verweis norm="§ 35">35</verweis> Abs. 2 Satz 2, eine Veröffentlichung vornimmt oder eine Angebotsunterlage bekannt gibt,</nummer>
+          <nummer zahl="4.">entgegen § <verweis norm="§ 10">10</verweis> Abs. 4 Satz 1, auch in Verbindung mit § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 4, eine Veröffentlichung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übersendet,</nummer>
+          <nummer zahl="5.">entgegen § <verweis norm="§ 14">14</verweis> Abs. 3 Satz 2, auch in Verbindung mit § <verweis norm="§ 14">14</verweis> Absatz 3 Satz 3, § <verweis norm="§ 21">21</verweis> Abs. 2 Satz 2, § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 2 oder Absatz 2 Satz 2, § <verweis norm="§ 33c">33c</verweis> Absatz 3 Satz 5 oder § <verweis norm="§ 35">35</verweis> Abs. 2 Satz 2, oder entgegen § <verweis norm="§ 27">27</verweis> Abs. 3 Satz 3 eine Mitteilung nicht, nicht richtig oder nicht rechtzeitig macht,</nummer>
+          <nummer zahl="6.">entgegen § <verweis norm="§ 15">15</verweis> Abs. 3 eine Veröffentlichung vornimmt,</nummer>
+          <nummer zahl="7.">entgegen § <verweis norm="§ 26">26</verweis> Absatz 1 oder 2 ein Angebot abgibt,</nummer>
+          <nummer zahl="7a.">entgegen § <verweis norm="§ 26">26</verweis> Absatz 1 oder 2 seine Absicht, ein Angebot abzugeben, gemäß § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 veröffentlicht,</nummer>
+          <nummer zahl="8.">entgegen § <verweis norm="§ 33">33</verweis> Abs. 1 Satz 1 oder § <verweis norm="§ 33a">33a</verweis> Abs. 2 Satz 1 eine dort genannte Handlung vornimmt,</nummer>
+          <nummer zahl="9.">entgegen § <verweis norm="§ 33a">33a</verweis> Abs. 3, § <verweis norm="§ 33b">33b</verweis> Abs. 3 oder § <verweis norm="§ 33c">33c</verweis> Abs. 3 Satz 3 eine Unterrichtung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt oder</nummer>
+          <nummer zahl="10.">entgegen § <verweis norm="§ 33c">33c</verweis> Abs. 3 Satz 4 eine Veröffentlichung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+          <nummer zahl="1.">einer vollziehbaren Anordnung nach § <verweis norm="§ 28">28</verweis> Abs. 1 oder § <verweis norm="§ 40">40</verweis> Abs. 1 Satz 1 zuwiderhandelt oder</nummer>
+          <nummer zahl="2.">entgegen § <verweis norm="§ 40">40</verweis> Abs. 2 Satz 1 oder 2 ein Betreten nicht gestattet oder nicht duldet.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 Buchstabe a, Nummer 3, 6 bis 8 mit einer Geldbuße bis zu fünf Millionen Euro, in den Fällen des Absatzes 1 Nummer 1 Buchstabe b, Nummer 2 Buchstabe a und Nummer 4 mit einer Geldbuße bis zu zweieinhalb Millionen Euro und in den übrigen Fällen mit einer Geldbuße bis zu einer Million Euro geahndet werden.</absatz>
+        <absatz zahl="(4)">Gegenüber einer juristischen Person oder Personenvereinigung kann über Absatz 3 hinaus eine höhere Geldbuße verhängt werden; diese darf
+          <nummer zahl="1.">in den Fällen des Absatzes 1 Nummer 1 Buchstabe a, Nummer 3, 6 bis 8 den höheren der Beträge von zehn Millionen Euro und 5 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorausgegangenen Geschäftsjahr erzielt hat,</nummer>
+          <nummer zahl="2.">in den Fällen des Absatzes 1 Nummer 1 Buchstabe b, Nummer 2 Buchstabe a und Nummer 4 den höheren der Beträge von fünf Millionen Euro und 2 Prozent des Gesamtumsatzes, den die juristische Person oder Personenvereinigung im der Behördenentscheidung vorangegangenen Geschäftsjahr erzielt hat, und</nummer>
+          <nummer zahl="3.">in den übrigen Fällen zwei Millionen Euro</nummer>
+nicht überschreiten.
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Über die in den Absätzen 3 und 4 genannten Beträge hinaus kann die Ordnungswidrigkeit mit einer Geldbuße bis zum Zweifachen des aus dem Verstoß gezogenen wirtschaftlichen Vorteils geahndet werden.</satz>
+          <satz zahl="2">Der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden.</satz>
+        </absatz>
+        <absatz zahl="(6)">Gesamtumsatz im Sinne des Absatzes 4 ist
+          <nummer zahl="1.">im Falle von Kreditinstituten, Zahlungsinstituten, Wertpapierinstituten und Finanzdienstleistungsinstituten im Sinne des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 340">340</verweis> des Handelsgesetzbuchs der Gesamtbetrag, der sich aus dem auf das Institut anwendbaren nationalen Recht im Einklang mit Artikel <verweis norm="Art. 27">27</verweis> Nummer 1, 3, 4, 6 und 7 oder Artikel <verweis norm="Art. 28">28</verweis> Nummer B1, B2, B3, B4 und B7 der Richtlinie 86/635/EWG des Rates vom 8. Dezember 1986 über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten (ABl. L 372 vom 31.12.1986, S. 1; L 316 vom 23.11.1988, S. 51), die zuletzt durch die Richtlinie 2006/46/EG (ABl. L 224 vom 16.8.2006, S. 1) geändert worden ist, ergibt, abzüglich der Umsatzsteuer und sonstiger direkt auf diese Erträge erhobener Steuern,</nummer>
+          <nummer zahl="2.">im Falle von Versicherungsunternehmen der Gesamtbetrag, der sich aus dem auf das Versicherungsunternehmen anwendbaren nationalen Recht im Einklang mit Artikel <verweis norm="Art. 63">63</verweis> der Richtlinie 91/674/EWG des Rates vom 19. Dezember 1991 über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen (ABl. L 374 vom 31.12.1991, S. 7), die zuletzt durch die Richtlinie 2006/46/EG (ABl. L 224 vom 16.8.2006, S. 1) geändert worden ist, ergibt, abzüglich der Umsatzsteuer und sonstiger direkt auf diese Erträge erhobener Steuern,</nummer>
+          <nummer zahl="3.">im Übrigen der Betrag der Nettoumsatzerlöse nach Maßgabe des auf das Unternehmen anwendbaren nationalen Rechts im Einklang mit Artikel <verweis gesetz="Bilanz-RL" normgeber="eu" norm="Art. 2">2</verweis> Nummer 5 der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19; L 369 vom 24.12.2014, S. 79), die zuletzt durch die Richtlinie 2014/102/EU (ABl. L 334 vom 21.11.2014, S. 86) geändert worden ist.</nummer>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Handelt es sich bei der juristischen Person oder Personenvereinigung nach Absatz 4 um ein Mutterunternehmen oder um eine Tochtergesellschaft, so ist anstelle des Gesamtumsatzes der juristischen Person oder Personenvereinigung der jeweilige Gesamtbetrag in dem Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird.</satz>
+          <satz zahl="2">Wird der Konzernabschluss für den größten Kreis von Unternehmen nicht nach den in Absatz 6 genannten Vorschriften aufgestellt, ist der Gesamtumsatz nach Maßgabe der den in Absatz 6 Nummer 1 bis 3 vergleichbaren Posten des Konzernabschlusses zu ermitteln.</satz>
+          <satz zahl="3">Ist ein Jahresabschluss oder Konzernabschluss für das maßgebliche Geschäftsjahr nicht verfügbar, ist der Jahres- oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr maßgeblich; ist auch dieser nicht verfügbar, kann der Gesamtumsatz geschätzt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="61">
+      <bezeichnung>§ 61</bezeichnung>
+      <titel>Zuständige Verwaltungsbehörde</titel>
+      <text>Verwaltungsbehörde im Sinne des § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 36">36</verweis> Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist die Bundesanstalt.</text>
+    </norm>
+    <norm id="62">
+      <bezeichnung>§ 62</bezeichnung>
+      <titel>Zuständigkeit des Oberlandesgerichts im gerichtlichen Verfahren</titel>
+      <text>
+        <absatz zahl="(1)">Im gerichtlichen Verfahren wegen einer Ordnungswidrigkeit nach § <verweis norm="§ 60">60</verweis> entscheidet das für den Sitz der Bundesanstalt in Frankfurt am Main zuständige Oberlandesgericht; es entscheidet auch über einen Antrag auf gerichtliche Entscheidung (§ <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 62">62</verweis> des Gesetzes über Ordnungswidrigkeiten) in den Fällen des § <verweis norm="§ 52">52</verweis> Abs. 2 Satz 3 und des § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 69">69</verweis> Abs. 1 Satz 2 des Gesetzes über Ordnungswidrigkeiten. § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 140">140</verweis> Abs. 1 Nr. 1 der Strafprozessordnung in Verbindung mit § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 46">46</verweis> Abs. 1 des Gesetzes über Ordnungswidrigkeiten findet keine Anwendung.</absatz>
+        <absatz zahl="(2)">Das Oberlandesgericht entscheidet in der Besetzung von drei Mitgliedern mit Einschluss des vorsitzenden Mitglieds.</absatz>
+      </text>
+    </norm>
+    <norm id="63">
+      <bezeichnung>§ 63</bezeichnung>
+      <titel>Rechtsbeschwerde zum Bundesgerichtshof</titel>
+      <text>
+        <satz zahl="1">Über die Rechtsbeschwerde (§ <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 79">79</verweis> des Gesetzes über Ordnungswidrigkeiten) entscheidet der Bundesgerichtshof.</satz>
+        <satz zahl="2">Hebt er die angefochtene Entscheidung auf, ohne in der Sache selbst zu entscheiden, so verweist er die Sache an das Oberlandesgericht, dessen Entscheidung aufgehoben wird, zurück.</satz>
+      </text>
+    </norm>
+    <norm id="64">
+      <bezeichnung>§ 64</bezeichnung>
+      <titel>Wiederaufnahme gegen Bußgeldbescheid</titel>
+      <text>Im Wiederaufnahmeverfahren gegen den Bußgeldbescheid der Bundesanstalt (§ <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 85">85</verweis> Abs. 4 des Gesetzes über Ordnungswidrigkeiten) entscheidet das nach § <verweis norm="§ 62">62</verweis> Abs. 1 zuständige Gericht.</text>
+    </norm>
+    <norm id="65">
+      <bezeichnung>§ 65</bezeichnung>
+      <titel>Gerichtliche Entscheidung bei der Vollstreckung</titel>
+      <text>Die bei der Vollstreckung notwendig werdenden gerichtlichen Entscheidungen (§ <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 104">104</verweis> des Gesetzes über Ordnungswidrigkeiten) werden von dem nach § <verweis norm="§ 62">62</verweis> Abs. 1 zuständigen Gericht erlassen.</text>
+    </norm>
+    <gliederung gliederungskennzahl="090">
+      <bezeichnung>Abschnitt 9</bezeichnung>
+      <titel>Gerichtliche Zuständigkeit;
+Übergangsregelungen</titel>
+    </gliederung>
+    <norm id="66">
+      <bezeichnung>§ 66</bezeichnung>
+      <titel>Gerichte für Wertpapiererwerbs und Übernahmesachen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für bürgerliche Rechtsstreitigkeiten, die sich aus diesem Gesetz ergeben, sind ohne Rücksicht auf den Wert des Streitgegenstandes die Landgerichte ausschließlich zuständig.</satz>
+          <satz zahl="2">Satz 1 gilt auch für die in § <verweis norm="§ 12">12</verweis> Abs. 6 genannten Ansprüche und für den Fall, dass die Entscheidung eines Rechtsstreits ganz oder teilweise von einer Entscheidung abhängt, die nach diesem Gesetz zu treffen ist.</satz>
+          <satz zahl="3">Für Klagen, die auf Grund dieses Gesetzes oder wegen der in § <verweis norm="§ 12">12</verweis> Abs. 6 genannten Ansprüche erhoben werden, ist auch das Landgericht zuständig, in dessen Bezirk die Zielgesellschaft ihren Sitz hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Rechtsstreitigkeiten sind Handelssachen im Sinne der §§ <verweis gesetz="GVG" normgeber="de-bund" norm="§ 93">93</verweis> bis <verweis gesetz="GVG" normgeber="de-bund" norm="§ 114">114</verweis> des Gerichtsverfassungsgesetzes.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Landesregierungen werden ermächtigt, durch Rechtsverordnung bürgerliche Rechtsstreitigkeiten, für die nach Absatz 1 ausschließlich die Landgerichte zuständig sind, einem Landgericht für die Bezirke mehrerer Landgerichte zuzuweisen, wenn eine solche Zusammenfassung der Rechtspflege in Wertpapiererwerbs- und Übernahmesachen dienlich ist.</satz>
+          <satz zahl="2">Sie werden ferner ermächtigt, die Entscheidungen über Berufungen und Beschwerden gegen Entscheidungen der nach Absatz 1 zuständigen Landgerichte in bürgerlichen Rechtsstreitigkeiten einem oder einigen der Oberlandesgerichte zuzuweisen, wenn in einem Land mehrere Oberlandesgerichte errichtet sind.</satz>
+          <satz zahl="3">Die Landesregierungen können die Ermächtigungen auf die Landesjustizverwaltungen übertragen.</satz>
+          <satz zahl="4">Durch Staatsverträge zwischen den Ländern kann die Zuständigkeit eines Landgerichts für einzelne Bezirke oder das gesamte Gebiet mehrerer Länder begründet werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="67">
+      <bezeichnung>§ 67</bezeichnung>
+      <titel>Senat für Wertpapiererwerbs- und Übernahmesachen beim
+Oberlandesgericht</titel>
+      <text>In den ihm nach § <verweis norm="§ 48">48</verweis> Abs. 4, § <verweis norm="§ 62">62</verweis> Abs. 1, §§ <verweis norm="§ 64">64</verweis> und <verweis norm="§ 65">65</verweis> zugewiesenen Rechtssachen entscheidet das Oberlandesgericht durch einen Wertpapiererwerbs- und Übernahmesenat.</text>
+    </norm>
+    <norm id="68">
+      <bezeichnung>§ 68</bezeichnung>
+      <titel>Übergangsregelungen</titel>
+      <text>
+        <absatz zahl="(1)">Auf Angebote, die vor dem 14. Juli 2006 veröffentlicht worden sind, findet dieses Gesetz in der vor dem 14. Juli 2006 geltenden Fassung Anwendung.</absatz>
+        <absatz zahl="(2)">Für Zielgesellschaften im Sinne des § <verweis norm="§ 2">2</verweis> Abs. 3 Nr. 2, deren stimmberechtigte Wertpapiere am 20. Mai 2006 zum Handel an einem organisierten Markt zugelassen waren, ist § <verweis norm="§ 1">1</verweis> Abs. 3 mit der Maßgabe anzuwenden, dass in Nummer 2 Buchstabe b Doppelbuchstabe bb an die Stelle der Entscheidung der Zielgesellschaft die Entscheidung der betroffenen Aufsichtsstellen tritt.</absatz>
+        <absatz zahl="(3)">Wird die Kontrolle über die Zielgesellschaft dadurch erlangt, dass ein vor dem 19. August 2008 abgestimmtes Verhalten auf Grund der Neufassung des § <verweis norm="§ 30">30</verweis> Abs. 2 ab dem 19. August 2008 zu einer Zurechnung von Stimmrechten führt, besteht keine Verpflichtung nach § <verweis norm="§ 35">35</verweis> Abs. 1 Satz 1 und Abs. 2 Satz 1.</absatz>
+        <absatz zahl="(4)">Auf Angebote, die vor dem 19. August 2008 nach § <verweis norm="§ 14">14</verweis> Abs. 2 Satz 1 veröffentlicht worden sind, findet dieses Gesetz in der vor dem 19. August 2008 geltenden Fassung Anwendung.</absatz>
+        <absatz zahl="(5)">§ <verweis norm="§ 16">16</verweis> Abs. 4 in der Fassung des Gesetzes zur Umsetzung der Aktionärsrechterichtlinie vom 30. Juli 2009 (BGBl. I S. 2479) ist nicht auf Hauptversammlungen anzuwenden, zu denen vor dem 1. September 2009 einberufen wurde.</absatz>
+        <absatz zahl="(6)">Auf Widersprüche, die vor dem 11. Juni 2021 eingelegt wurden, finden dieses Gesetz sowie die WpÜG-Widerspruchsausschuss-Verordnung in der vor dem 11. Juni 2021 geltenden Fassung Anwendung.</absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

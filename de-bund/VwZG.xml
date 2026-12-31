@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verwaltungszustellungsgesetz</langtitel>
+    <kurztitel>VwZG</kurztitel>
+    <fundstelle>BGBl I 2005, 2354</fundstelle>
+    <ausfertigung>2005-08-12</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 15 Abs. 3 G v. 3.7.2026 I Nr. 199</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften dieses Gesetzes gelten für das Zustellungsverfahren der Bundesbehörden, der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts und der Landesfinanzbehörden.</absatz>
+        <absatz zahl="(2)">Zugestellt wird, soweit dies durch Rechtsvorschrift oder behördliche Anordnung bestimmt ist.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Allgemeines</titel>
+      <text>
+        <absatz zahl="(1)">Zustellung ist die Bekanntgabe eines schriftlichen oder elektronischen Dokuments in der in diesem Gesetz bestimmten Form.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Zustellung wird durch einen Erbringer von Postdienstleistungen (Post), oder durch die Behörde ausgeführt.</satz>
+          <satz zahl="2">Daneben gelten die in den §§ <verweis norm="§ 9">9</verweis> und <verweis norm="§ 10">10</verweis> geregelten Sonderarten der Zustellung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Behörde hat die Wahl zwischen den einzelnen Zustellungsarten. § <verweis norm="§ 5">5</verweis> Absatz 5 Satz 2 bleibt unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Zustellung durch die Post mit Zustellungsurkunde</titel>
+      <text>
+        <absatz zahl="(1)">Soll durch die Post mit Zustellungsurkunde zugestellt werden, übergibt die Behörde der Post den Zustellungsauftrag, das zuzustellende Dokument in einem verschlossenen Umschlag und einen vorbereiteten Vordruck einer Zustellungsurkunde.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Ausführung der Zustellung gelten die §§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 177">177</verweis> bis <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 182">182</verweis> der Zivilprozessordnung entsprechend.</satz>
+          <satz zahl="2">Im Fall des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 181">181</verweis> Abs. 1 der Zivilprozessordnung kann das zuzustellende Dokument bei einer von der Post dafür bestimmten Stelle am Ort der Zustellung oder am Ort des Amtsgerichts, in dessen Bezirk der Ort der Zustellung liegt, niedergelegt werden oder bei der Behörde, die den Zustellungsauftrag erteilt hat, wenn sie ihren Sitz an einem der vorbezeichneten Orte hat.</satz>
+          <satz zahl="3">Für die Zustellungsurkunde, den Zustellungsauftrag, den verschlossenen Umschlag nach Absatz 1 und die schriftliche Mitteilung nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 181">181</verweis> Abs. 1 Satz 3 der Zivilprozessordnung sind die Vordrucke nach der Zustellungsvordruckverordnung zu verwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Zustellung durch die Post mittels Einschreiben</titel>
+      <text>
+        <absatz zahl="(1)">Ein Dokument kann durch die Post mittels Einschreiben durch Übergabe oder mittels Einschreiben mit Rückschein zugestellt werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zum Nachweis der Zustellung genügt der Rückschein.</satz>
+          <satz zahl="2">Im Übrigen gilt das Dokument am vierten Tag nach der Aufgabe zur Post als zugestellt, es sei denn, dass es nicht oder zu einem späteren Zeitpunkt zugegangen ist.</satz>
+          <satz zahl="3">Im Zweifel hat die Behörde den Zugang und dessen Zeitpunkt nachzuweisen.</satz>
+          <satz zahl="4">Der Tag der Aufgabe zur Post ist in den Akten zu vermerken.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Zustellung durch die Behörde gegen Empfangsbekenntnis; elektronische Zustellung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei der Zustellung durch die Behörde händigt der zustellende Bedienstete das Dokument dem Empfänger in einem verschlossenen Umschlag aus.</satz>
+          <satz zahl="2">Das Dokument kann auch offen ausgehändigt werden, wenn keine schutzwürdigen Interessen des Empfängers entgegenstehen.</satz>
+          <satz zahl="3">Der Empfänger hat ein mit dem Datum der Aushändigung versehenes Empfangsbekenntnis zu unterschreiben.</satz>
+          <satz zahl="4">Der Bedienstete vermerkt das Datum der Zustellung auf dem Umschlag des auszuhändigenden Dokuments oder bei offener Aushändigung auf dem Dokument selbst.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die §§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 177">177</verweis> bis <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 181">181</verweis> der Zivilprozessordnung sind anzuwenden.</satz>
+          <satz zahl="2">Zum Nachweis der Zustellung ist in den Akten zu vermerken:
+            <nummer zahl="1.">im Fall der Ersatzzustellung in der Wohnung, in Geschäftsräumen und Einrichtungen nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 178">178</verweis> der Zivilprozessordnung der Grund, der diese Art der Zustellung rechtfertigt,</nummer>
+            <nummer zahl="2.">im Fall der Zustellung bei verweigerter Annahme nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 179">179</verweis> der Zivilprozessordnung, wer die Annahme verweigert hat und dass das Dokument am Ort der Zustellung zurückgelassen oder an den Absender zurückgesandt wurde sowie der Zeitpunkt und der Ort der verweigerten Annahme,</nummer>
+            <nummer zahl="3.">in den Fällen der Ersatzzustellung nach den §§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 180">180</verweis> und <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 181">181</verweis> der Zivilprozessordnung der Grund der Ersatzzustellung sowie wann und wo das Dokument in einen Briefkasten eingelegt oder sonst niedergelegt und in welcher Weise die Niederlegung schriftlich mitgeteilt wurde.</nummer>
+          </satz>
+          <satz zahl="3">Im Fall des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 181">181</verweis> Abs. 1 der Zivilprozessordnung kann das zuzustellende Dokument bei der Behörde, die den Zustellungsauftrag erteilt hat, niedergelegt werden, wenn diese Behörde ihren Sitz am Ort der Zustellung oder am Ort des Amtsgerichts hat, in dessen Bezirk der Ort der Zustellung liegt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Zur Nachtzeit, an Sonntagen und allgemeinen Feiertagen darf nach den Absätzen 1 und 2 im Inland nur mit schriftlicher oder elektronischer Erlaubnis des Behördenleiters zugestellt werden.</satz>
+          <satz zahl="2">Die Nachtzeit umfasst die Stunden von 21 bis 6 Uhr.</satz>
+          <satz zahl="3">Die Erlaubnis ist bei der Zustellung abschriftlich mitzuteilen.</satz>
+          <satz zahl="4">Eine Zustellung, bei der diese Vorschriften nicht beachtet sind, ist wirksam, wenn die Annahme nicht verweigert wird.</satz>
+        </absatz>
+        <absatz zahl="(4)">Das Dokument kann an Behörden, Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts, an Rechtsanwälte, Patentanwälte, Notare, Steuerberater, Steuerbevollmächtigte, Wirtschaftsprüfer, vereidigte Buchprüfer, Berufsausübungsgesellschaften im Sinne der Bundesrechtsanwaltsordnung, der Patentanwaltsordnung und des Steuerberatungsgesetzes, Wirtschaftsprüfungsgesellschaften und Buchprüfungsgesellschaften auch auf andere Weise, auch elektronisch, gegen Empfangsbekenntnis zugestellt werden.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein elektronisches Dokument kann im Übrigen unbeschadet des Absatzes 4 elektronisch zugestellt werden, soweit der Empfänger hierfür einen Zugang eröffnet.</satz>
+          <satz zahl="2">Es ist elektronisch zuzustellen, wenn auf Grund einer Rechtsvorschrift ein Verfahren auf Verlangen des Empfängers in elektronischer Form abgewickelt wird.</satz>
+          <satz zahl="3">Für die Übermittlung ist das Dokument mit einer qualifizierten elektronischen Signatur zu versehen und gegen unbefugte Kenntnisnahme Dritter zu schützen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Bei der elektronischen Zustellung ist die Übermittlung mit dem Hinweis „Zustellung gegen Empfangsbekenntnis“ einzuleiten.</satz>
+          <satz zahl="2">Die Übermittlung muss die absendende Behörde, den Namen und die Anschrift des Zustellungsadressaten sowie den Namen des Bediensteten erkennen lassen, der das Dokument zur Übermittlung aufgegeben hat.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Zum Nachweis der Zustellung nach den Absätzen 4 und 5 genügt das mit Datum und Unterschrift versehene Empfangsbekenntnis, das an die Behörde durch die Post oder elektronisch zurückzusenden ist.</satz>
+          <satz zahl="2">Ein elektronisches Dokument gilt in den Fällen des Absatzes 5 Satz 2 am vierten Tag nach der Absendung an den vom Empfänger hierfür eröffneten Zugang als zugestellt, wenn der Behörde nicht spätestens an diesem Tag ein Empfangsbekenntnis nach Satz 1 zugeht.</satz>
+          <satz zahl="3">Satz 2 gilt nicht, wenn der Empfänger nachweist, dass das Dokument nicht oder zu einem späteren Zeitpunkt zugegangen ist.</satz>
+          <satz zahl="4">Der Empfänger ist in den Fällen des Absatzes 5 Satz 2 vor der Übermittlung über die Rechtsfolgen nach den Sätzen 2 und 3 zu belehren.</satz>
+          <satz zahl="5">Zum Nachweis der Zustellung ist von der absendenden Behörde in den Akten zu vermerken, zu welchem Zeitpunkt und an welchen Zugang das Dokument gesendet wurde.</satz>
+          <satz zahl="6">Der Empfänger ist über den Eintritt der Zustellungsfiktion nach Satz 2 zu benachrichtigen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Zustellung an gesetzliche Vertreter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei Geschäftsunfähigen oder beschränkt Geschäftsfähigen ist an ihre gesetzlichen Vertreter zuzustellen.</satz>
+          <satz zahl="2">Gleiches gilt bei Personen, für die ein Betreuer bestellt ist, soweit der Aufgabenkreis des Betreuers reicht.</satz>
+          <satz zahl="3">Das zugestellte Dokument ist der betreuten Person nach Wahl der Behörde abschriftlich mitzuteilen oder elektronisch zu übermitteln.</satz>
+        </absatz>
+        <absatz zahl="(2)">Bei Behörden wird an den Behördenleiter, bei juristischen Personen, nicht rechtsfähigen Personenvereinigungen und Zweckvermögen an ihre gesetzlichen Vertreter zugestellt. § <verweis gesetz="AO" normgeber="de-bund" norm="§ 34">34</verweis> Abs. 2 der Abgabenordnung bleibt unberührt.</absatz>
+        <absatz zahl="(3)">Bei mehreren gesetzlichen Vertretern oder Behördenleitern genügt die Zustellung an einen von ihnen.</absatz>
+        <absatz zahl="(4)">Der zustellende Bedienstete braucht nicht zu prüfen, ob die Anschrift den Vorschriften der Absätze 1 bis 3 entspricht.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Zustellung an Bevollmächtigte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zustellungen können an den allgemeinen oder für bestimmte Angelegenheiten bestellten Bevollmächtigten gerichtet werden.</satz>
+          <satz zahl="2">Sie sind an ihn zu richten, wenn er schriftliche Vollmacht vorgelegt hat.</satz>
+          <satz zahl="3">Ist ein Bevollmächtigter für mehrere Beteiligte bestellt, so genügt die Zustellung eines Dokuments an ihn für alle Beteiligten.</satz>
+        </absatz>
+        <absatz zahl="(2)">Einem Zustellungsbevollmächtigten mehrerer Beteiligter sind so viele Ausfertigungen oder Abschriften zuzustellen, als Beteiligte vorhanden sind.</absatz>
+        <absatz zahl="(3)">Auf § <verweis gesetz="AO" normgeber="de-bund" norm="§ 180">180</verweis> Abs. 2 der Abgabenordnung beruhende Regelungen und die §§ <verweis gesetz="AO" normgeber="de-bund" norm="§ 183">183</verweis> und <verweis gesetz="AO" normgeber="de-bund" norm="§ 183a">183a</verweis> der Abgabenordnung bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Heilung von Zustellungsmängeln</titel>
+      <text>Lässt sich die formgerechte Zustellung eines Dokuments nicht nachweisen oder ist es unter Verletzung zwingender Zustellungsvorschriften zugegangen, gilt es als in dem Zeitpunkt zugestellt, in dem es dem Empfangsberechtigten tatsächlich zugegangen ist, im Fall des § <verweis norm="§ 5">5</verweis> Abs. 5 in dem Zeitpunkt, in dem der Empfänger das Empfangsbekenntnis zurückgesendet hat.</text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Zustellung im Ausland</titel>
+      <text>
+        <absatz zahl="(1)">Eine Zustellung im Ausland erfolgt
+          <nummer zahl="1.">durch Einschreiben mit Rückschein, soweit die Zustellung von Dokumenten unmittelbar durch die Post völkerrechtlich zulässig ist,</nummer>
+          <nummer zahl="2.">auf Ersuchen der Behörde durch die Behörden des fremden Staates oder durch die zuständige diplomatische oder konsularische Vertretung der Bundesrepublik Deutschland,</nummer>
+          <nummer zahl="3.">auf Ersuchen der Behörde durch das Auswärtige Amt an eine Person, die das Recht der Immunität genießt und zu einer Vertretung der Bundesrepublik Deutschland im Ausland gehört, sowie an Familienangehörige einer solchen Person, wenn diese das Recht der Immunität genießen, oder</nummer>
+          <nummer zahl="4.">durch Übermittlung elektronischer Dokumente, soweit dies völkerrechtlich zulässig ist.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zum Nachweis der Zustellung nach Absatz 1 Nr. 1 genügt der Rückschein.</satz>
+          <satz zahl="2">Die Zustellung nach Absatz 1 Nr. 2 und 3 wird durch das Zeugnis der ersuchten Behörde nachgewiesen.</satz>
+          <satz zahl="3">Der Nachweis der Zustellung gemäß Absatz 1 Nr. 4 richtet sich nach § <verweis norm="§ 5">5</verweis> Abs. 7 Satz 1 bis 3 und 5.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Behörde kann bei der Zustellung nach Absatz 1 Nr. 2 und 3 anordnen, dass die Person, an die zugestellt werden soll, innerhalb einer angemessenen Frist einen Zustellungsbevollmächtigten benennt, der im Inland wohnt oder dort einen Geschäftsraum hat.</satz>
+          <satz zahl="2">Wird kein Zustellungsbevollmächtigter benannt, können spätere Zustellungen bis zur nachträglichen Benennung dadurch bewirkt werden, dass das Dokument unter der Anschrift der Person, an die zugestellt werden soll, zur Post gegeben wird.</satz>
+          <satz zahl="3">Das Dokument gilt am siebenten Tag nach Aufgabe zur Post als zugestellt, wenn nicht feststeht, dass es den Empfänger nicht oder zu einem späteren Zeitpunkt erreicht hat.</satz>
+          <satz zahl="4">Die Behörde kann eine längere Frist bestimmen.</satz>
+          <satz zahl="5">In der Anordnung nach Satz 1 ist auf diese Rechtsfolgen hinzuweisen.</satz>
+          <satz zahl="6">Zum Nachweis der Zustellung ist in den Akten zu vermerken, zu welcher Zeit und unter welcher Anschrift das Dokument zur Post gegeben wurde.</satz>
+          <satz zahl="7">Ist durch Rechtsvorschrift angeordnet, dass ein Verwaltungsverfahren über eine einheitliche Stelle nach den Vorschriften des Verwaltungsverfahrensgesetzes abgewickelt werden kann, finden die Sätze 1 bis 6 keine Anwendung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Öffentliche Zustellung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Zustellung kann durch öffentliche Bekanntmachung erfolgen, wenn
+            <nummer zahl="1.">der Aufenthaltsort des Empfängers unbekannt ist und eine Zustellung an einen Vertreter oder Zustellungsbevollmächtigten nicht möglich ist,</nummer>
+            <nummer zahl="2.">bei juristischen Personen, die zur Anmeldung einer inländischen Geschäftsanschrift zum Handelsregister verpflichtet sind, eine Zustellung weder unter der eingetragenen Anschrift noch unter einer im Handelsregister eingetragenen Anschrift einer für Zustellungen empfangsberechtigten Person oder einer ohne Ermittlungen bekannten anderen inländischen Anschrift möglich ist,</nummer>
+            <nummer zahl="3.">bei eingetragenen Personengesellschaften eine Zustellung weder unter der eingetragenen Anschrift noch unter einer im Handels- oder Gesellschaftsregister eingetragenen Anschrift einer für Zustellungen empfangsberechtigten Person oder einer ohne Ermittlungen bekannten anderen Anschrift innerhalb eines Mitgliedstaates der Europäischen Union möglich ist oder</nummer>
+            <nummer zahl="4.">sie im Fall des § <verweis norm="§ 9">9</verweis> nicht möglich ist oder keinen Erfolg verspricht.</nummer>
+          </satz>
+          <satz zahl="2">Die Anordnung über die öffentliche Zustellung trifft ein zeichnungsberechtigter Bediensteter.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die öffentliche Zustellung erfolgt durch Bekanntmachung einer Benachrichtigung an der Stelle, die von der Behörde hierfür allgemein bestimmt ist, oder durch Veröffentlichung einer Benachrichtigung im Bundesanzeiger.</satz>
+          <satz zahl="2">Die Benachrichtigung muss
+            <nummer zahl="1.">die Behörde, für die zugestellt wird,</nummer>
+            <nummer zahl="2.">den Namen und die letzte bekannte Anschrift des Zustellungsadressaten,</nummer>
+            <nummer zahl="3.">das Datum und das Aktenzeichen des Dokuments sowie</nummer>
+            <nummer zahl="4.">die Stelle, wo das Dokument eingesehen werden kann,</nummer>
+erkennen lassen.
+          </satz>
+          <satz zahl="3">Die Benachrichtigung muss den Hinweis enthalten, dass das Dokument öffentlich zugestellt wird und Fristen in Gang gesetzt werden können, nach deren Ablauf Rechtsverluste drohen können.</satz>
+          <satz zahl="4">Bei der Zustellung einer Ladung muss die Benachrichtigung den Hinweis enthalten, dass das Dokument eine Ladung zu einem Termin enthält, dessen Versäumung Rechtsnachteile zur Folge haben kann.</satz>
+          <satz zahl="5">In den Akten ist zu vermerken, wann und wie die Benachrichtigung bekannt gemacht wurde.</satz>
+          <satz zahl="6">Das Dokument gilt als zugestellt, wenn seit dem Tag der Bekanntmachung der Benachrichtigung zwei Wochen vergangen sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

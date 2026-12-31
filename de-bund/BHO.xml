@@ -1,0 +1,1706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Bundeshaushaltsordnung</langtitel>
+    <kurztitel>BHO</kurztitel>
+    <fundstelle>BGBl I 1969, 1284</fundstelle>
+    <ausfertigung>1969-08-19</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 5 G v. 21.12.2026 I Nr. 393</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Teil I</bezeichnung>
+      <titel>Allgemeine Vorschriften zum Haushaltsplan</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Feststellung des Haushaltsplans</titel>
+      <text>
+        <satz zahl="1">Der Haushaltsplan wird für ein oder zwei Rechnungsjahre, nach Jahren getrennt, vor Beginn des ersten Rechnungsjahres durch das Haushaltsgesetz festgestellt.</satz>
+        <satz zahl="2">Mit dem Haushaltsgesetz wird nur der Gesamtplan (§ <verweis norm="§ 13">13</verweis> Abs. 4) verkündet.</satz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Bedeutung des Haushaltsplans</titel>
+      <text>
+        <satz zahl="1">Der Haushaltsplan dient der Feststellung und Deckung des Finanzbedarfs, der zur Erfüllung der Aufgaben des Bundes im Bewilligungszeitraum voraussichtlich notwendig ist.</satz>
+        <satz zahl="2">Der Haushaltsplan ist Grundlage für die Haushalts- und Wirtschaftsführung.</satz>
+        <satz zahl="3">Bei seiner Aufstellung und Ausführung ist den Erfordernissen des gesamtwirtschaftlichen Gleichgewichts Rechnung zu tragen.</satz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Wirkungen des Haushaltsplans</titel>
+      <text>
+        <absatz zahl="(1)">Der Haushaltsplan ermächtigt die Verwaltung, Ausgaben zu leisten und Verpflichtungen einzugehen.</absatz>
+        <absatz zahl="(2)">Durch den Haushaltsplan werden Ansprüche oder Verbindlichkeiten weder begründet noch aufgehoben.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Haushaltsjahr</titel>
+      <text>
+        <satz zahl="1">Rechnungsjahr (Haushaltsjahr) ist das Kalenderjahr.</satz>
+        <satz zahl="2">Das Bundesministerium der Finanzen kann für einzelne Bereiche etwas anderes bestimmen.</satz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Allgemeine Verwaltungsvorschriften, vorläufige und endgültige
+Haushalts- und Wirtschaftsführung</titel>
+      <text>Die allgemeinen Verwaltungsvorschriften zu diesem Gesetz sowie zur vorläufigen und endgültigen Haushalts- und Wirtschaftsführung erläßt das Bundesministerium der Finanzen.</text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Notwendigkeit der Ausgaben und Verpflichtungsermächtigungen</titel>
+      <text>Bei Aufstellung und Ausführung des Haushaltsplans sind nur die Ausgaben und die Ermächtigungen zum Eingehen von Verpflichtungen zur Leistung von Ausgaben in künftigen Jahren (Verpflichtungsermächtigungen) zu berücksichtigen, die zur Erfüllung der Aufgaben des Bundes notwendig sind.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Wirtschaftlichkeit und Sparsamkeit, Kosten- und Leistungsrechnung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei Aufstellung und Ausführung des Haushaltsplans sind die Grundsätze der Wirtschaftlichkeit und Sparsamkeit zu beachten.</satz>
+          <satz zahl="2">Diese Grundsätze verpflichten zur Prüfung, inwieweit staatliche Aufgaben oder öffentlichen Zwecken dienende wirtschaftliche Tätigkeiten durch Ausgliederung und Entstaatlichung oder Privatisierung erfüllt werden können.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für alle finanzwirksamen Maßnahmen sind angemessene Wirtschaftlichkeitsuntersuchungen durchzuführen.</satz>
+          <satz zahl="2">Dabei ist auch die mit den Maßnahmen verbundene Risikoverteilung zu berücksichtigen.</satz>
+          <satz zahl="3">In geeigneten Fällen ist privaten Anbietern die Möglichkeit zu geben darzulegen, ob und inwieweit sie staatliche Aufgaben oder öffentlichen Zwecken dienende wirtschaftliche Tätigkeiten nicht ebenso gut oder besser erbringen können (Interessenbekundungsverfahren).</satz>
+        </absatz>
+        <absatz zahl="(3)">In geeigneten Bereichen ist eine Kosten- und Leistungsrechnung einzuführen.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Grundsatz der Gesamtdeckung</titel>
+      <text>
+        <satz zahl="1">Alle Einnahmen dienen als Deckungsmittel für alle Ausgaben.</satz>
+        <satz zahl="2">Auf die Verwendung für bestimmte Zwecke dürfen Einnahmen beschränkt werden, soweit dies durch Gesetz vorgeschrieben oder im Haushaltsplan zugelassen ist.</satz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Beauftragter für den Haushalt</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei jeder Dienststelle, die Einnahmen oder Ausgaben bewirtschaftet, ist ein Beauftragter für den Haushalt zu bestellen, soweit der Leiter der Dienststelle diese Aufgabe nicht selbst wahrnimmt.</satz>
+          <satz zahl="2">Der Beauftragte soll dem Leiter der Dienststelle unmittelbar unterstellt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Dem Beauftragten obliegen die Aufstellung der Unterlagen für die Finanzplanung und der Unterlagen für den Entwurf des Haushaltsplans (Voranschläge) sowie die Ausführung des Haushaltsplans.</satz>
+          <satz zahl="2">Im übrigen ist der Beauftragte bei allen Maßnahmen von finanzieller Bedeutung zu beteiligen.</satz>
+          <satz zahl="3">Er kann Aufgaben bei der Ausführung des Haushaltsplans übertragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Unterrichtung des Bundestages und des Bundesrates</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesregierung fügt ihren Gesetzesvorlagen einschließlich der nach Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 59">59</verweis> Abs. 2 des Grundgesetzes vorzulegenden Verträge sowie den Verordnungs- und Richtlinienentwürfen der Europäischen Gemeinschaften einen Überblick über die Auswirkungen auf den Haushaltsplan und die Finanzplanung des Bundes, der Länder und der Gemeinden (Gemeindeverbände) bei.</satz>
+          <satz zahl="2">Außerdem soll angegeben werden, auf welche Weise für die vorgesehenen Mehrausgaben des Bundes ein Ausgleich gefunden werden kann.</satz>
+          <satz zahl="3">Die Sätze 1 und 2 gelten auch für Vorlagen des Bundesrates.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Bundesregierung unterrichtet den Bundestag und den Bundesrat über erhebliche Änderungen der Haushaltsentwicklung und deren Auswirkung auf die Finanzplanung.</absatz>
+        <absatz zahl="(3)">Die Bundesregierung leistet den Mitgliedern des Bundestages, die einen einnahmemindernden oder ausgabeerhöhenden Antrag zu stellen beabsichtigen, Hilfe bei der Ermittlung der finanziellen Auswirkungen.</absatz>
+      </text>
+    </norm>
+    <norm id="10a">
+      <bezeichnung>§ 10a</bezeichnung>
+      <titel>Geheimhaltungsbedürftige Angelegenheiten</titel>
+      <text>
+        <absatz zahl="(1)">Bei Ausgaben, deren Verwendung geheimzuhalten ist, kann der Haushaltsplan bestimmen, daß die Prüfung durch den Bundesrechnungshof nach § <verweis norm="§ 19">19</verweis> Satz 1 Nr. 1 oder Nr. 2 des Bundesrechnungshofgesetzes vorgenommen wird.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Aus zwingenden Gründen des Geheimschutzes kann der Bundestag in Ausnahmefällen die Bewilligung von Ausgaben, die nach geheimzuhaltenden Wirtschaftsplänen bewirtschaftet werden sollen, im Haushaltsgesetzgebungsverfahren von der Billigung der Wirtschaftspläne durch ein Gremium von Mitgliedern des Haushaltsausschusses (Vertrauensgremium) abhängig machen, das vom Bundestag in entsprechender Anwendung von § <verweis gesetz="PKGrG" normgeber="de-bund" norm="§ 2">2</verweis> des Gesetzes über die parlamentarische Kontrolle nachrichtendienstlicher Tätigkeit des Bundes vom 29. Juli 2009 (BGBl. I S. 2346) für die Dauer der Wahlperiode gewählt wird.</satz>
+          <satz zahl="2">Soweit sein Recht auf Kontrolle reicht, verfügt das Vertrauensgremium über die gleichen Rechte wie das Parlamentarische Kontrollgremium; §§ <verweis gesetz="PKGrG" normgeber="de-bund" norm="§ 5">5</verweis>, <verweis gesetz="PKGrG" normgeber="de-bund" norm="§ 6">6</verweis>, <verweis gesetz="PKGrG" normgeber="de-bund" norm="§ 7">7</verweis>, <verweis gesetz="PKGrG" normgeber="de-bund" norm="§ 8">8</verweis>, <verweis gesetz="PKGrG" normgeber="de-bund" norm="§ 12">12</verweis> und <verweis gesetz="PKGrG" normgeber="de-bund" norm="§ 13">13</verweis> des Gesetzes über die parlamentarische Kontrolle nachrichtendienstlicher Tätigkeit des Bundes vom 29. Juli 2009 (BGBl. I S. 2346) gelten entsprechend.</satz>
+          <satz zahl="3">Sofern der Bundestag nichts anderes beschließt, sind die Wirtschaftspläne für die Nachrichtendienste vom Bundesministerium der Finanzen dem Vertrauensgremium zur Billigung vorzulegen.</satz>
+          <satz zahl="4">Das Vertrauensgremium teilt die Abschlußbeträge der Wirtschaftspläne rechtzeitig dem Haushaltsausschuß mit.</satz>
+          <satz zahl="5">Die Mitglieder des Vertrauensgremiums sind zur Geheimhaltung aller Angelegenheiten verpflichtet, die ihnen bei ihrer Tätigkeit bekanntgeworden sind.</satz>
+          <satz zahl="6">Der Vorsitzende des Parlamentarischen Kontrollgremiums, sein Stellvertreter und ein beauftragtes Mitglied können an den Sitzungen des Vertrauensgremiums mitberatend teilnehmen.</satz>
+          <satz zahl="7">Bei den Sitzungen zur Beratung der Wirtschaftspläne der Dienste und deren Vollzug gilt dies auch für die Mitglieder des Parlamentarischen Kontrollgremiums.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Bundesrechnungshof prüft in den Fällen des Absatzes 2 nach § <verweis norm="§ 19">19</verweis> Satz 1 Nr. 1 Bundesrechnungshofgesetz und unterrichtet das Vertrauensgremium, das Parlamentarische Kontrollgremium sowie die zuständige oberste Bundesbehörde und das Bundesministerium der Finanzen über das Ergebnis seiner Prüfung der Jahresrechnung sowie der Haushalts- und Wirtschaftsführung.</satz>
+          <satz zahl="2">Der Präsident des Bundesrates ist auf Verlangen durch die zuständige oberste Bundesbehörde zu unterrichten. § <verweis norm="§ 97">97</verweis> Abs. 4 bleibt unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Teil II</bezeichnung>
+      <titel>Aufstellung des Haushaltsplans</titel>
+    </gliederung>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Vollständigkeit und Einheit, Fälligkeitsprinzip</titel>
+      <text>
+        <absatz zahl="(1)">Für jedes Haushaltsjahr ist ein Haushaltsplan aufzustellen.</absatz>
+        <absatz zahl="(2)">Der Haushaltsplan enthält alle im Haushaltsjahr
+          <nummer zahl="1.">zu erwartenden Einnahmen,</nummer>
+          <nummer zahl="2.">voraussichtlich zu leistenden Ausgaben und</nummer>
+          <nummer zahl="3.">voraussichtlich benötigten Verpflichtungsermächtigungen.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bei Verkauf und Kauf von Bundeswertpapieren sind die gesamten Zinskosten periodengerecht über die Laufzeit des jeweiligen Wertpapiers anteilig jeweils auf die Periode von Zahlungstermin zu Zahlungstermin aufzuteilen.</satz>
+          <satz zahl="2">Der Saldo aus Zinsausgaben und Krediteinnahme muss stets der Kassenwirkung der Zahlungen entsprechen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Geltungsdauer der Haushaltspläne</titel>
+      <text>
+        <absatz zahl="(1)">Der Haushaltsplan kann für zwei Haushaltsjahre, nach Jahren getrennt, aufgestellt werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Haushaltsplan kann in einen Verwaltungshaushalt und in einen Finanzhaushalt gegliedert werden; beide können jeweils für zwei Haushaltsjahre, nach Jahren getrennt, aufgestellt werden.</satz>
+          <satz zahl="2">Die Bewilligungszeiträume für beide Haushalte können in aufeinanderfolgenden Haushaltsjahren beginnen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Wird der Haushaltsplan in einen Verwaltungshaushalt und in einen Finanzhaushalt gegliedert, enthält der Verwaltungshaushalt
+          <nummer zahl="1.">die zu erwartenden Verwaltungseinnahmen,</nummer>
+          <nummer zahl="2.">die voraussichtlich zu leistenden Verwaltungsausgaben (Personalausgaben und sächliche Verwaltungsausgaben),</nummer>
+          <nummer zahl="3.">die voraussichtlich benötigten Verpflichtungsermächtigungen zur Leistung von Verwaltungsausgaben.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Einzelpläne, Gesamtplan, Gruppierungsplan</titel>
+      <text>
+        <absatz zahl="(1)">Der Haushaltsplan besteht aus den Einzelplänen und dem Gesamtplan.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Einzelpläne enthalten die Einnahmen, Ausgaben und Verpflichtungsermächtigungen eines einzelnen Verwaltungszweigs oder bestimmte Gruppen von Einnahmen, Ausgaben und Verpflichtungsermächtigungen.</satz>
+          <satz zahl="2">Die Einzelpläne sind in Kapitel und Titel einzuteilen.</satz>
+          <satz zahl="3">Die Einteilung in Titel richtet sich nach Verwaltungsvorschriften über die Gruppierung der Einnahmen und Ausgaben des Haushaltsplans nach Arten (Gruppierungsplan).</satz>
+        </absatz>
+        <absatz zahl="(3)">In dem Gruppierungsplan sind mindestens gesondert darzustellen
+          <nummer zahl="1.">bei den Einnahmen: Steuern, Verwaltungseinnahmen, Einnahmen aus Vermögensveräußerungen, Darlehensrückflüsse, Zuweisungen und Zuschüsse, Einnahmen aus Krediten, wozu nicht Kredite zur Aufrechterhaltung einer ordnungsmäßigen Kassenwirtschaft (Kassenverstärkungskredite) zählen, Entnahmen aus Rücklagen, Münzeinnahmen;</nummer>
+          <nummer zahl="2.">bei den Ausgaben: Personalausgaben, sächliche Verwaltungsausgaben, Zinsausgaben, Zuweisungen an Gebietskörperschaften, Zuschüsse an Unternehmen, Tilgungsausgaben, Schuldendiensthilfen, Zuführungen an Rücklagen, Ausgaben für Investitionen. Ausgaben für Investitionen sind die Ausgaben für
+            <litera buchstabe="a)">Baumaßnahmen, soweit sie nicht militärische Anlagen betreffen,</litera>
+            <litera buchstabe="b)">den Erwerb von beweglichen Sachen, soweit sie nicht als sächliche Verwaltungsausgaben veranschlagt werden oder soweit es sich nicht um Ausgaben für militärische Beschaffungen handelt,</litera>
+            <litera buchstabe="c)">den Erwerb von unbeweglichen Sachen,</litera>
+            <litera buchstabe="d)">den Erwerb von Beteiligungen und sonstigem Kapitalvermögen, von Forderungen und Anteilsrechten an Unternehmen, von Wertpapieren sowie für die Heraufsetzung des Kapitals von Unternehmen,</litera>
+            <litera buchstabe="e)">Darlehen,</litera>
+            <litera buchstabe="f)">die Inanspruchnahme aus Gewährleistungen,</litera>
+            <litera buchstabe="g)">Zuweisungen und Zuschüsse zur Finanzierung von Ausgaben für die in den Buchstaben a bis f genannten Zwecke.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(4)">Der Gesamtplan enthält
+          <nummer zahl="1.">eine Zusammenfassung der Einnahmen, Ausgaben und Verpflichtungsermächtigungen der Einzelpläne (Haushaltsübersicht),</nummer>
+          <nummer zahl="2.">eine Übersicht der Ausgaben der Bereichsausnahme nach § <verweis gesetz="G 115" normgeber="de-bund" norm="§ 1a">1a</verweis> Absatz 1 des Gesetzes zur Ausführung von Artikel 115 des Grundgesetzes vom 10. August 2009 (BGBl. I S. 2702, 2704) in der jeweils geltenden Fassung sowie eine Berechnung der nach dem Artikel <verweis norm="Art. 115">115</verweis>-Gesetz zulässigen Kreditaufnahme,</nummer>
+          <nummer zahl="3.">
+            <satz zahl="1">eine Berechnung des Finanzierungssaldos (Finanzierungsübersicht).</satz>
+            <satz zahl="2">Der Finanzierungssaldo ergibt sich aus einer Gegenüberstellung der Einnahmen mit Ausnahme der Einnahmen aus Krediten vom Kreditmarkt, der Entnahmen aus Rücklagen, der Einnahmen aus kassenmäßigen Überschüssen sowie der Münzeinnahmen einerseits und der Ausgaben mit Ausnahme der Ausgaben zur Schuldentilgung am Kreditmarkt, der Zuführungen an Rücklagen und der Ausgaben zur Deckung eines kassenmäßigen Fehlbetrags andererseits,</satz>
+          </nummer>
+          <nummer zahl="4.">eine Darstellung der Einnahmen aus Krediten und der Tilgungsausgaben (Kreditfinanzierungsplan).</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Übersichten zum Haushaltsplan, Funktionenplan</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Haushaltsplan hat folgende Anlagen:
+            <nummer zahl="1.">Darstellungen der Einnahmen und Ausgaben
+              <litera buchstabe="a)">in einer Gruppierung nach bestimmten Arten (Gruppierungsübersicht),</litera>
+              <litera buchstabe="b)">in einer Gliederung nach bestimmten Aufgabengebieten (Funktionenübersicht),</litera>
+              <litera buchstabe="c)">in einer Zusammenfassung nach Buchstabe a und Buchstabe b (Haushaltsquerschnitt);</litera>
+            </nummer>
+            <nummer zahl="2.">eine aggregierte Darstellung des Anteils der für das jeweilige Haushaltsjahr insgesamt veranschlagten Ausgaben für Investitionen an den veranschlagten Ausgaben im Bundeshaushalt; dabei werden die veranschlagten Ausgaben für Investitionen um ausgabenseitige finanzielle Transaktionen bereinigt; darüber hinaus werden von den veranschlagten Ausgaben im Bundeshaushalt die Ausgaben der Bereichsausnahme nicht berücksichtigt, soweit sie 1 Prozent des nominalen Bruttoinlandprodukts übersteigen sowie ausgabenseitige finanzielle Transaktionen abgezogen,</nummer>
+            <nummer zahl="3.">eine Übersicht über die den Haushalt in Einnahmen und Ausgaben durchlaufenden Posten;</nummer>
+            <nummer zahl="4.">eine Übersicht über die Planstellen der Beamten und die Stellen der Angestellten und Arbeiter.</nummer>
+          </satz>
+          <satz zahl="2">Die Anlagen sind dem Entwurf des Haushaltsplans beizufügen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Funktionenübersicht richtet sich nach Verwaltungsvorschriften über die Gliederung der Einnahmen und Ausgaben des Haushaltsplans nach Aufgabengebieten (Funktionenplan).</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Bruttoveranschlagung, Selbstbewirtschaftungsmittel</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Einnahmen und Ausgaben sind in voller Höhe und getrennt voneinander zu veranschlagen.</satz>
+          <satz zahl="2">Dies gilt nicht für die Veranschlagung der Einnahmen aus Krediten vom Kreditmarkt und der hiermit zusammenhängenden Tilgungsausgaben.</satz>
+          <satz zahl="3">Darüber hinaus können Ausnahmen von Satz 1 im Haushaltsplan zugelassen werden, insbesondere für Nebenkosten und Nebenerlöse bei Erwerbs- oder Veräußerungsgeschäften.</satz>
+          <satz zahl="4">In den Fällen des Satzes 3 ist die Berechnung des veranschlagten Betrages dem Haushaltsplan als Anlage beizufügen oder in die Erläuterungen aufzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ausgaben können zur Selbstbewirtschaftung veranschlagt werden, wenn hierdurch eine sparsame Bewirtschaftung gefördert wird.</satz>
+          <satz zahl="2">Selbstbewirtschaftungsmittel stehen über das laufende Haushaltsjahr hinaus zur Verfügung.</satz>
+          <satz zahl="3">Bei der Bewirtschaftung aufkommende Einnahmen fließen den Selbstbewirtschaftungsmitteln zu.</satz>
+          <satz zahl="4">Bei der Rechnungslegung ist nur die Zuweisung der Mittel an die beteiligten Stellen als Ausgabe nachzuweisen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Verpflichtungsermächtigungen</titel>
+      <text>
+        <satz zahl="1">Die Verpflichtungsermächtigungen sind bei den jeweiligen Ausgaben gesondert zu veranschlagen.</satz>
+        <satz zahl="2">Wenn Verpflichtungen zu Lasten mehrerer Haushaltsjahre eingegangen werden können, sollen die Jahresbeträge im Haushaltsplan angegeben werden.</satz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Einzelveranschlagung, Erläuterungen, Planstellen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Einnahmen sind nach dem Entstehungsgrund, die Ausgaben und die Verpflichtungsermächtigungen nach Zwecken getrennt zu veranschlagen und, soweit erforderlich, zu erläutern.</satz>
+          <satz zahl="2">Erläuterungen können für verbindlich erklärt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ausgaben der Bereichsausnahme nach § <verweis norm="§ 1a">1a</verweis> Absatz 1 des Artikel <verweis norm="Art. 115">115</verweis>-Gesetzes sind getrennt von Ausgaben außerhalb der Bereichsausnahme zu veranschlagen.</satz>
+          <satz zahl="2">Sie sind kenntlich zu machen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Bei Ausgaben für eine sich auf mehrere Jahre erstreckende Maßnahme sind bei der ersten Veranschlagung im Haushaltsplan die voraussichtlichen Gesamtkosten und bei jeder folgenden Veranschlagung außerdem die finanzielle Abwicklung darzulegen.</absatz>
+        <absatz zahl="(4)">Zweckgebundene Einnahmen und die dazugehörigen Ausgaben sind kenntlich zu machen.</absatz>
+        <absatz zahl="(5)">Für denselben Zweck sollen Ausgaben und Verpflichtungsermächtigungen nicht bei verschiedenen Titeln veranschlagt werden.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Planstellen sind nach Besoldungsgruppen und Amtsbezeichnungen im Haushaltsplan auszubringen.</satz>
+          <satz zahl="2">Sie dürfen nur für Aufgaben eingerichtet werden, zu deren Wahrnehmung die Begründung eines Beamtenverhältnisses zulässig ist und die in der Regel Daueraufgaben sind.</satz>
+        </absatz>
+        <absatz zahl="(7)">Andere Stellen als Planstellen sind in den Erläuterungen auszuweisen.</absatz>
+      </text>
+    </norm>
+    <norm id="17a">
+      <bezeichnung>§ 17a</bezeichnung>
+      <titel>Obergrenzen für Beförderungsämter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Anteile der Beförderungsämter dürfen nach Maßgabe sachgerechter Bewertung nach § <verweis gesetz="BBesG" normgeber="de-bund" norm="§ 18">18</verweis> des Bundesbesoldungsgesetzes folgende Obergrenzen nicht überschreiten:
+            <nummer zahl="1."/>
+            <nummer zahl="2.">im mittleren Polizeivollzugsdienst in der Bundespolizei
+              <litera buchstabe="a)"/>
+              <litera buchstabe="b)"/>
+              <zeilenumbruch/>die Obergrenzen nach den Buchstaben a und b gelten nur für Planstellen, die Funktionen zugeordnet sind, in denen Polizeivollzugsbeamte in der Bundespolizei bis zum Eintritt in den Ruhestand verwendet werden können;
+            </nummer>
+            <nummer zahl="3.">im mittleren Zolldienst des Bundes
+              <litera buchstabe="a)"/>
+              <litera buchstabe="b)"/>
+            </nummer>
+            <nummer zahl="4.">im mittleren Dienst in allen übrigen Laufbahnen
+              <litera buchstabe="a)"/>
+              <litera buchstabe="b)"/>
+              <litera buchstabe="c)"/>
+            </nummer>
+            <nummer zahl="5.">im gehobenen Dienst
+              <litera buchstabe="a)"/>
+              <litera buchstabe="b)"/>
+            </nummer>
+            <nummer zahl="6.">im höheren Dienst
+              <litera buchstabe="a)"/>
+              <litera buchstabe="b)"/>
+            </nummer>
+Die Prozentsätze nach Satz 1 beziehen sich auf die Gesamtzahl aller Planstellen bei einem Dienstherrn in der jeweiligen Laufbahngruppe, im höheren Dienst auf die Gesamtzahl der Planstellen in den Besoldungsgruppen A 13 bis A 16 und B 2. Die für dauernd beschäftigte Arbeitnehmer ausgebrachten gleichwertigen Stellen können mit der Maßgabe in die Berechnungsgrundlage einbezogen werden, dass eine entsprechende Anrechnung auf die jeweiligen Stellen für Beförderungsämter erfolgt.
+          </satz>
+          <satz zahl="2">Soweit der Anteil an Beförderungsämtern nach der bis zum 31. Dezember 2015 geltenden Rechtslage über den in Satz 1 genannten Obergrenzen liegt, gilt dieser Anteil unverändert fort.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt nicht
+          <nummer zahl="1.">für die obersten Bundesbehörden,</nummer>
+          <nummer zahl="2.">für die Hauptverwaltung des Bundeseisenbahnvermögens und die zum Fernstraßen-Bundesamt versetzten Beamten, die spätestens mit Wirkung zum 1. Januar 2021 der „Die Autobahn GmbH des Bundes“ zur Dienstleistung zugewiesen sind,</nummer>
+          <nummer zahl="3.">für Lehrkräfte an verwaltungsinternen Hochschulen,</nummer>
+          <nummer zahl="4.">für Laufbahnen, in denen auf Grund des § <verweis gesetz="BBesG" normgeber="de-bund" norm="§ 24">24</verweis> Absatz 1 des Bundesbesoldungsgesetzes das Eingangsamt einer höheren Besoldungsgruppe zugewiesen worden ist,</nummer>
+          <nummer zahl="5.">für die dem Bundesrechnungshof unmittelbar nachgeordneten Prüfungsämter, soweit dies wegen der mit bestimmten Funktionen verbundenen Anforderungen erforderlich ist.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Für die nachstehend bezeichneten Besoldungsgruppen gelten folgende weitere Obergrenzen:
+            <nummer zahl="1.">die Ausstattung von Funktionen mit einer Amtszulage nach Fußnote 1 zur Besoldungsgruppe A 9 ist auf 30 Prozent der ausgebrachten Planstellen begrenzt,</nummer>
+            <nummer zahl="2.">die Gesamtzahl der Planstellen für Stabsfeldwebel, Stabsbootsmänner, Oberstabsfeldwebel und Oberstabsbootsmänner ist auf 50 Prozent der in den Besoldungsgruppen A 8 und A 9 insgesamt für Unteroffiziere ausgebrachten Planstellen begrenzt,</nummer>
+            <nummer zahl="3.">die Ausstattung von Funktionen mit einer Amtszulage nach Fußnote 1 zur Besoldungsgruppe A 13 ist auf 20 Prozent der ausgebrachten Planstellen begrenzt,</nummer>
+            <nummer zahl="4.">die Zahl der Planstellen für Funktionen in der Laufbahn der Offiziere des militärfachlichen Dienstes in der Besoldungsgruppe A 13 ist auf 6 Prozent der insgesamt für Offiziere in dieser Laufbahn ausgebrachten Planstellen begrenzt,</nummer>
+            <nummer zahl="5.">beim Deutschen Patent- und Markenamt ist die Zahl der in der Besoldungsgruppe A 15 ausgebrachten Planstellen für Prüfer auf 90 Prozent der insgesamt ausgebrachten Planstellen für Prüfer, die keine Gruppenleiter sind, begrenzt,</nummer>
+            <nummer zahl="6.">beim Bundessortenamt ist die Zahl der in der Besoldungsgruppe A 15 ausgebrachten Planstellen für Prüfer auf 90 Prozent der insgesamt für Prüfer ausgebrachten Planstellen begrenzt,</nummer>
+            <nummer zahl="7.">in obersten Bundesbehörden und beim Bundeseisenbahnvermögen ist die Zahl der Planstellen in der Besoldungsgruppe B 3 auf 75 Prozent der Gesamtzahl der für Ministerialräte, Vortragende Legationsräte Erster Klasse sowie Oberste, Kapitäne zur See, Oberstapotheker, Flottenapotheker, Oberstärzte, Flottenärzte und Oberstveterinäre ausgebrachten Planstellen begrenzt.</nummer>
+          </satz>
+          <satz zahl="2">Außerhalb der obersten Bundesbehörden dürfen für die in Satz 1 Nummer 7 genannten Dienstgrade bis zu 21 Prozent der Gesamtzahl der im Geschäftsbereich der obersten Bundesbehörden ausgebrachten Planstellen in der Besoldungsgruppe B 3 ausgebracht werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Mit Zustimmung der obersten Bundesbehörde, des Bundesministeriums des Innern, für Bau und Heimat und des Bundesministeriums der Finanzen können die im jeweiligen Einzelplan ausgewiesenen Beförderungsämter die in den Absätzen 1 und 3 genannten Obergrenzen überschreiten, soweit dies wegen der mit den Aufgaben der Behörde verbundenen Anforderungen nach Maßgabe sachgerechter Bewertung erforderlich ist und ein erhebliches öffentliches Interesse besteht.</satz>
+          <satz zahl="2">Dies gilt insbesondere bei der Neueinrichtung, der Umstrukturierung oder bei Personalüberhängen von Behörden.</satz>
+        </absatz>
+        <absatz zahl="(5)">Werden in Verwaltungsbereichen bei einer Verminderung oder Verlagerung von Planstellen infolge von Rationalisierungsmaßnahmen nach sachgerechter Bewertung der Beförderungsämter die Obergrenzen nach den Absätzen 1 bis 4 überschritten, so kann aus personalwirtschaftlichen Gründen die Umwandlung der die Obergrenzen überschreitenden Planstellen für einen Zeitraum von längstens fünf Jahren ausgesetzt und danach auf jede dritte freiwerdende Planstelle beschränkt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Kreditermächtigungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Einnahmen aus Krediten zur Deckung von Ausgaben dürfen bis zur Höhe der nach dem Artikel <verweis norm="Art. 115">115</verweis>-Gesetz zulässigen Kreditaufnahme in den Haushaltsplan eingestellt werden.</satz>
+          <satz zahl="2">Die Kreditaufnahme, die in den Haushaltsplan eingestellt werden darf, erhöht sich um den Betrag, um den die im Haushaltsplan veranschlagten Ausgaben der Bereichsausnahme nach § <verweis norm="§ 1a">1a</verweis> Absatz 1 des Artikel <verweis norm="Art. 115">115</verweis>-Gesetzes 1 Prozent im Verhältnis zum nominalen Bruttoinlandsprodukt übersteigen.</satz>
+          <satz zahl="3">Maßgeblich ist dasjenige nominale Bruttoinlandsprodukt des der Aufstellung des Haushalts vorangegangenen Jahres, das durch das Statistische Bundesamt ermittelt wird.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Haushaltsgesetz bestimmt, bis zu welcher Höhe das Bundesministerium der Finanzen Kredite aufnehmen darf
+          <nummer zahl="1.">zur Deckung von Ausgaben,</nummer>
+          <nummer zahl="2.">
+            <satz zahl="1">zur Aufrechterhaltung einer ordnungsmäßigen Kassenwirtschaft (Kassenverstärkungskredite).</satz>
+            <satz zahl="2">Soweit diese Kredite zurückgezahlt sind, kann die Ermächtigung wiederholt in Anspruch genommen werden.</satz>
+            <satz zahl="3">Kassenverstärkungskredite dürfen nicht später als sechs Monate nach Ablauf des Haushaltsjahres, für das sie aufgenommen worden sind, fällig werden.</satz>
+          </nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Ermächtigungen nach Absatz 2 Nr. 1 gelten bis zum Ende des nächsten Haushaltsjahres und, wenn das Haushaltsgesetz für das zweitnächste Haushaltsjahr nicht rechtzeitig verkündet wird, bis zur Verkündung dieses Haushaltsgesetzes.</satz>
+          <satz zahl="2">Die Ermächtigungen nach Absatz 2 Nr. 2 gelten bis zum Ende des laufenden Haushaltsjahres und, wenn das Haushaltsgesetz für das nächste Haushaltsjahr nicht rechtzeitig verkündet wird, bis zur Verkündung dieses Haushaltsgesetzes.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Ermächtigungen nach Absatz 2 Nummer 1 umfassen unbeschadet der Höhe der Einnahmen aus Krediten die Verpflichtung zur endfälligen Tilgung der durch den Verkauf von Bundeswertpapieren aufgenommenen Kredite in Höhe der Nennwerte.</satz>
+          <satz zahl="2">Das Haushaltsgesetz konkretisiert die Art der Anrechnung auf die Kreditermächtigung entsprechend § <verweis norm="§ 11">11</verweis> Absatz 3.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ist bis zum Schluss eines Rechnungsjahres der Haushaltsplan für das folgende Jahr nicht durch Gesetz festgestellt, so umfasst die Kreditermächtigung nach Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 111">111</verweis> Absatz 2 des Grundgesetzes sowie die Ermächtigung nach Absatz 3 Satz 1 auch das Recht, die Verpflichtung zur endfälligen Tilgung in Höhe des Nennwerts einzugehen.</satz>
+          <satz zahl="2">Die Höhe des maximal zulässigen Verpflichtungsvolumens ist identisch mit der Höhe dieser Kreditermächtigungen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Übertragbarkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ausgaben für Investitionen und Ausgaben aus zweckgebundenen Einnahmen sind übertragbar.</satz>
+          <satz zahl="2">Andere Ausgaben können im Haushaltsplan für übertragbar erklärt werden, wenn dies ihre wirtschaftliche und sparsame Verwendung fördert.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zur Deckung der Ausgaben, die übertragen werden sollen (Ausgabereste), sind Ausgabemittel zu veranschlagen.</satz>
+          <satz zahl="2">Die Ausgabemittel sollen so bemessen werden, daß sie zur Deckung der Ausgabereste ausreichen, deren Verausgabung im nächsten Haushaltsjahr erforderlich ist; nicht zu berücksichtigen sind Ausgabereste, für die Mittel aus kassenmäßigen Minderausgaben im nächsten Haushaltsjahr voraussichtlich bereitgestellt werden können.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Deckungsfähigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Deckungsfähig sind innerhalb desselben Kapitels
+          <nummer zahl="1.">gegenseitig<zeilenumbruch/>die Ausgaben für Vergütungen der Angestellten und Löhne der Arbeiter,</nummer>
+          <nummer zahl="2.">einseitig
+            <litera buchstabe="a)">die Ausgaben für Bezüge der Beamten zugunsten der Ausgaben für Vergütungen der Angestellten und Löhne der Arbeiter,</litera>
+            <litera buchstabe="b)">die Ausgaben für Unterstützungen zugunsten der Ausgaben für Beihilfen.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(2)">Im Haushaltsplan können Ausgaben und Verpflichtungsermächtigungen jeweils für gegenseitig oder einseitig deckungsfähig erklärt werden, wenn ein verwaltungsmäßiger oder sachlicher Zusammenhang besteht oder eine wirtschaftliche und sparsame Verwendung gefördert wird.</absatz>
+        <absatz zahl="(3)">Ausgaben und Verpflichtungsermächtigungen, die ohne nähere Angabe des Verwendungszwecks veranschlagt sind, dürfen nicht für deckungsfähig erklärt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Wegfall- und Umwandlungsvermerke</titel>
+      <text>
+        <absatz zahl="(1)">Ausgaben und Planstellen sind als künftig wegfallend zu bezeichnen, soweit sie in den folgenden Haushaltsjahren voraussichtlich nicht mehr benötigt werden.</absatz>
+        <absatz zahl="(2)">Planstellen sind als künftig umzuwandeln zu bezeichnen, soweit sie in den folgenden Haushaltsjahren voraussichtlich in Planstellen einer niedrigeren Besoldungsgruppe oder in Stellen für Angestellte oder Arbeiter umgewandelt werden können.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Sperrvermerk</titel>
+      <text>
+        <satz zahl="1">Ausgaben, die aus besonderen Gründen zunächst noch nicht geleistet oder zu deren Lasten noch keine Verpflichtungen eingegangen werden sollen, sind im Haushaltsplan als gesperrt zu bezeichnen.</satz>
+        <satz zahl="2">Entsprechendes gilt für Verpflichtungsermächtigungen.</satz>
+        <satz zahl="3">In Ausnahmefällen kann durch Sperrvermerk bestimmt werden, daß die Leistung von Ausgaben oder die Inanspruchnahme von Verpflichtungsermächtigungen der Einwilligung des Bundestages bedarf.</satz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Zuwendungen</titel>
+      <text>
+        <satz zahl="1">Ausgaben und Verpflichtungsermächtigungen für Leistungen an Stellen außerhalb der Bundesverwaltung zur Erfüllung bestimmter Zwecke (Zuwendungen) dürfen nur veranschlagt werden, wenn der Bund an der Erfüllung durch solche Stellen ein erhebliches Interesse hat, das ohne die Zuwendungen nicht oder nicht im notwendigen Umfang befriedigt werden kann.</satz>
+        <satz zahl="2">Zuwendungen auf Grundlage von Beschlüssen des Bundestages erfüllen grundsätzlich die in Satz 1 genannten Voraussetzungen.</satz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Baumaßnahmen, größere Beschaffungen, größere
+Entwicklungsvorhaben</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ausgaben und Verpflichtungsermächtigungen für Baumaßnahmen dürfen erst veranschlagt werden, wenn Pläne, Kostenermittlungen und Erläuterungen vorliegen, aus denen die Art der Ausführung, die Kosten der Baumaßnahme, des Grunderwerbs und der Einrichtungen sowie die vorgesehene Finanzierung und ein Zeitplan ersichtlich sind.</satz>
+          <satz zahl="2">Den Unterlagen ist eine Schätzung der nach Fertigstellung der Maßnahme entstehenden jährlichen Haushaltsbelastungen beizufügen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ausgaben und Verpflichtungsermächtigungen für größere Beschaffungen und größere Entwicklungsvorhaben dürfen erst veranschlagt werden, wenn Planungen und Schätzungen der Kosten und Kostenbeteiligungen vorliegen.</satz>
+          <satz zahl="2">Absatz 1 Satz 2 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ausnahmen von den Absätzen 1 und 2 sind nur zulässig, wenn es im Einzelfall nicht möglich ist, die Unterlagen rechtzeitig fertigzustellen, und aus einer späteren Veranschlagung dem Bund ein Nachteil erwachsen würde.</satz>
+          <satz zahl="2">Die Notwendigkeit einer Ausnahme ist in den Erläuterungen zu begründen.</satz>
+          <satz zahl="3">Die Ausgaben und Verpflichtungsermächtigungen für Maßnahmen, für welche die Unterlagen noch nicht vorliegen, sind gesperrt.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Auf einzeln veranschlagte Ausgaben und Verpflichtungsermächtigungen für Zuwendungen sind die Absätze 1 bis 3 entsprechend anzuwenden, wenn insgesamt mehr als 50 vom Hundert der Kosten durch Zuwendungen von Bund, Ländern und Gemeinden gedeckt werden.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann Ausnahmen zulassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Überschuß, Fehlbetrag</titel>
+      <text>
+        <absatz zahl="(1)">Der Überschuß oder der Fehlbetrag ist der Unterschied zwischen den tatsächlich eingegangenen Einnahmen (Ist-Einnahmen) und den tatsächlich geleisteten Ausgaben (Ist-Ausgaben).</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ein Überschuß ist insbesondere zur Verminderung des Kreditbedarfs oder zur Tilgung von Schulden zu verwenden oder der Konjunkturausgleichsrücklage zuzuführen.</satz>
+          <satz zahl="2">Wird der Überschuß zur Schuldentilgung verwendet oder der Konjunkturausgleichsrücklage zugeführt, ist er in den nächsten festzustellenden Haushaltsplan einzustellen. § <verweis gesetz="StabG" normgeber="de-bund" norm="§ 6">6</verweis> Abs. 1 Satz 3 des Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft vom 8. Juni 1967 (Bundesgesetzbl. I S. 582) bleibt unberührt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ein Fehlbetrag ist spätestens in den Haushaltsplan für das zweitnächste Haushaltsjahr einzustellen.</satz>
+          <satz zahl="2">Er darf durch Einnahmen aus Krediten nur gedeckt werden, soweit die Möglichkeiten einer Kreditaufnahme nicht ausgeschöpft sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Bundesbetriebe, Sondervermögen, Zuwendungsempfänger</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bundesbetriebe haben einen Wirtschaftsplan aufzustellen, wenn ein Wirtschaften nach Einnahmen und Ausgaben des Haushaltsplans nicht zweckmäßig ist.</satz>
+          <satz zahl="2">Der Wirtschaftsplan oder eine Übersicht über den Wirtschaftsplan ist dem Haushaltsplan als Anlage beizufügen oder in die Erläuterungen aufzunehmen.</satz>
+          <satz zahl="3">Im Haushaltsplan sind nur die Zuführungen oder die Ablieferungen zu veranschlagen.</satz>
+          <satz zahl="4">Planstellen sind nach Besoldungsgruppen und Amtsbezeichnungen im Haushaltsplan auszubringen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei Sondervermögen sind nur die Zuführungen oder die Ablieferungen im Haushaltsplan zu veranschlagen.</satz>
+          <satz zahl="2">Über die Einnahmen, Ausgaben und Verpflichtungsermächtigungen der Sondervermögen sind Übersichten dem Haushaltsplan als Anlagen beizufügen oder in die Erläuterungen aufzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Über die Einnahmen und Ausgaben von
+            <nummer zahl="1.">juristischen Personen des öffentlichen Rechts, die vom Bund ganz oder zum Teil zu unterhalten sind, und</nummer>
+            <nummer zahl="2.">Stellen außerhalb der Bundesverwaltung, die vom Bund Zuwendungen zur Deckung der gesamten Ausgaben oder eines nicht abgegrenzten Teils der Ausgaben erhalten,</nummer>
+sind Übersichten dem Haushaltsplan als Anlagen beizufügen oder in die Erläuterungen aufzunehmen.
+          </satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann Ausnahmen zulassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Voranschläge</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Voranschläge sind von der für den Einzelplan zuständigen Stelle dem Bundesministerium der Finanzen zu dem von ihm zu bestimmenden Zeitpunkt zu übersenden.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann verlangen, daß den Voranschlägen Organisations- und Stellenpläne beigefügt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die für den Einzelplan zuständige Stelle übersendet die Voranschläge auch dem Bundesrechnungshof.</satz>
+          <satz zahl="2">Er kann hierzu Stellung nehmen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Aufstellung des Entwurfs des Haushaltsplans</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesministerium der Finanzen prüft die Voranschläge und stellt den Entwurf des Haushaltsplans auf.</satz>
+          <satz zahl="2">Es kann die Voranschläge nach Benehmen mit den beteiligten Stellen ändern.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Über Angelegenheiten von grundsätzlicher oder erheblicher finanzieller Bedeutung kann die zuständige Bundesministerin oder der zuständige Bundesminister die Entscheidung der Bundesregierung einholen.</satz>
+          <satz zahl="2">Entscheidet die Bundesregierung gegen oder ohne die Stimme der Bundesministerin oder des Bundesministers der Finanzen, so steht ihr oder ihm ein Widerspruchsrecht zu.</satz>
+          <satz zahl="3">Das Nähere regelt die Geschäftsordnung der Bundesregierung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Abweichungen von den Voranschlägen der Bundespräsidentin oder des Bundespräsidenten, des Deutschen Bundestages, des Bundesrates, des Bundesverfassungsgerichts, des Bundesrechnungshofes oder der oder des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit sind vom Bundesministerium der Finanzen der Bundesregierung mitzuteilen, soweit den Änderungen nicht zugestimmt worden ist.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Beschluß über den Entwurf des Haushaltsplans</titel>
+      <text>
+        <absatz zahl="(1)">Der Entwurf des Haushaltsgesetzes wird mit dem Entwurf des Haushaltsplans von der Bundesregierung beschlossen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Einnahmen, Ausgaben, Verpflichtungsermächtigungen und Vermerke, die das Bundesministerium der Finanzen in den Entwurf des Haushaltsplans nicht aufgenommen hat, unterliegen auf Antrag des zuständigen Bundesministers der Beschlußfassung der Bundesregierung, wenn es sich um Angelegenheiten von grundsätzlicher oder erheblicher finanzieller Bedeutung handelt.</satz>
+          <satz zahl="2">Dasselbe gilt für Vorschriften des Entwurfs des Haushaltsgesetzes.</satz>
+          <satz zahl="3">Auf die Beschlußfassung der Bundesregierung ist § <verweis norm="§ 28">28</verweis> Abs. 2 Satz 2 entsprechend anzuwenden.</satz>
+          <satz zahl="4">Das Nähere regelt die Geschäftsordnung der Bundesregierung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Weicht der Entwurf des Haushaltsplans von den Voranschlägen der Bundespräsidentin oder des Bundespräsidenten, des Deutschen Bundestages, des Bundesrates, des Bundesverfassungsgerichts, des Bundesrechnungshofes oder der oder des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit ab und ist der Änderung nicht zugestimmt worden, so sind die Teile, über die kein Einvernehmen erzielt worden ist, unverändert dem Entwurf des Haushaltsplans beizufügen.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Vorlagefrist</titel>
+      <text>Der Entwurf des Haushaltsgesetzes ist mit dem Entwurf des Haushaltsplans vor Beginn des Haushaltsjahres dem Bundesrat zuzuleiten und beim Bundestag einzubringen, in der Regel spätestens in der ersten Sitzungswoche des Bundestages nach dem 1. September.</text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Finanzbericht</titel>
+      <text>Zum Entwurf des Haushaltsgesetzes und des Haushaltsplans hat das Bundesministerium der Finanzen einen Bericht über den Stand und die voraussichtliche Entwicklung der Finanzwirtschaft auch im Zusammenhang mit der gesamtwirtschaftlichen Entwicklung zu erstatten.</text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Ergänzungen zum Entwurf des Haushaltsplans</titel>
+      <text>Auf Ergänzungen zum Entwurf des Haushaltsgesetzes und des Haushaltsplans sind die Teile I und II entsprechend anzuwenden.</text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Nachtragshaushaltsgesetze</titel>
+      <text>
+        <satz zahl="1">Auf Nachträge zum Haushaltsgesetz und zum Haushaltsplan sind die Teile I und II entsprechend anzuwenden.</satz>
+        <satz zahl="2">Der Entwurf ist bis zum Ende des Haushaltsjahres einzubringen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Teil III</bezeichnung>
+      <titel>Ausführung des Haushaltsplans</titel>
+    </gliederung>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Erhebung der Einnahmen, Bewirtschaftung der Ausgaben</titel>
+      <text>
+        <absatz zahl="(1)">Einnahmen sind rechtzeitig und vollständig zu erheben.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ausgaben dürfen nur soweit und nicht eher geleistet werden, als sie zur wirtschaftlichen und sparsamen Verwaltung erforderlich sind.</satz>
+          <satz zahl="2">Die Ausgabemittel sind so zu bewirtschaften, daß sie zur Deckung aller Ausgaben ausreichen, die unter die einzelne Zweckbestimmung fallen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Absatz 2 gilt für die Inanspruchnahme von Verpflichtungsermächtigungen entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Bruttonachweis, Einzelnachweis</titel>
+      <text>
+        <absatz zahl="(1)">Alle Einnahmen und Ausgaben sind mit ihrem vollen Betrag bei dem hierfür vorgesehenen Titel zu buchen, soweit sich aus § <verweis norm="§ 15">15</verweis> Abs. 1 Satz 2 und 3 nichts anderes ergibt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für denselben Zweck dürfen Ausgaben aus verschiedenen Titeln nur geleistet werden, soweit der Haushaltsplan dies zuläßt.</satz>
+          <satz zahl="2">Entsprechendes gilt für die Inanspruchnahme von Verpflichtungsermächtigungen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Aufhebung der Sperre</titel>
+      <text>
+        <satz zahl="1">Nur mit vorheriger Zustimmung (Einwilligung) des Bundesministeriums der Finanzen dürfen Ausgaben, die durch Gesetz oder im Haushaltsplan als gesperrt bezeichnet sind, geleistet sowie Verpflichtungen zur Leistung solcher Ausgaben eingegangen werden.</satz>
+        <satz zahl="2">In den Fällen des § <verweis norm="§ 22">22</verweis> Satz 3 hat das Bundesministerium der Finanzen die Einwilligung des Bundestages einzuholen.</satz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Über- und außerplanmäßige Ausgaben</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Überplanmäßige und außerplanmäßige Ausgaben bedürfen der Einwilligung des Bundesministeriums der Finanzen.</satz>
+          <satz zahl="2">Sie darf nur im Falle eines unvorhergesehenen und unabweisbaren Bedarfs erteilt werden.</satz>
+          <satz zahl="3">Als unabweisbar ist ein Bedarf insbesondere nicht anzusehen, wenn nach Lage des Einzelfalles ein Nachtragshaushaltsgesetz rechtzeitig herbeigeführt oder die Ausgabe bis zum nächsten Haushaltsgesetz zurückgestellt werden kann.</satz>
+          <satz zahl="4">Eines Nachtragshaushaltsgesetzes bedarf es nicht, wenn die Mehrausgabe im Einzelfall einen im Haushaltsgesetz festzulegenden Betrag nicht überschreitet oder wenn Rechtsverpflichtungen zu erfüllen sind. § <verweis gesetz="StabG" normgeber="de-bund" norm="§ 8">8</verweis> des Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft bleibt unberührt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt auch für Maßnahmen, durch die für den Bund Verpflichtungen entstehen können, für die Ausgaben im Haushaltsplan nicht veranschlagt sind.</absatz>
+        <absatz zahl="(3)">Über- und außerplanmäßige Ausgaben sollen durch Einsparungen bei anderen Ausgaben in demselben Einzelplan ausgeglichen werden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Über- und außerplanmäßige Ausgaben sind dem Bundestag und dem Bundesrat vierteljährlich, in Fällen von grundsätzlicher oder erheblicher finanzieller Bedeutung unverzüglich mitzuteilen.</satz>
+          <satz zahl="2">Über- und außerplanmäßige Ausgaben über 100 Millionen Euro bedürfen der Einwilligung des Haushaltsausschusses des Deutschen Bundestages, sofern keine Rechtsverpflichtungen zu erfüllen sind.</satz>
+          <satz zahl="3">Die Einwilligung nach Satz 2 ist nicht erforderlich, sofern aus zwingenden Gründen eine unerlässliche Ausnahme geboten ist.</satz>
+          <satz zahl="4">In Fällen des Satzes 3 ist der Haushaltsausschuss des Deutschen Bundestages nach der Entscheidung unverzüglich zu unterrichten.</satz>
+        </absatz>
+        <absatz zahl="(5)">Ausgaben, die ohne nähere Angabe des Verwendungszwecks veranschlagt sind, dürfen nicht überschritten werden.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Mehrausgaben bei übertragbaren Ausgaben (Vorgriffe) sind unter den Voraussetzungen des Absatzes 1 Satz 1 und 2 auf die nächstjährige Bewilligung für den gleichen Zweck anzurechnen.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann Ausnahmen zulassen.</satz>
+        </absatz>
+      </text>
+      <fussnoten>(+++ § 37 Abs. 4: Zur entsprechenden Anwendung vgl. § 4 Abs. 2 Satz 6 HG 2014, § 4 Abs. 2 Satz 6 HG 2015, § 4 Abs. 2 Satz 6 HG 2016, § 4 Abs. 2 Satz 6 HG 2017, § 4 Abs. 2 Satz 6 HG 2018 u. § 4 Abs. 2 Satz 6 HG 2019 +++)</fussnoten>
+    </norm>
+    <norm id="38">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>Verpflichtungsermächtigungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Maßnahmen, die den Bund zur Leistung von Ausgaben in künftigen Haushaltsjahren verpflichten können, sind nur zulässig, wenn der Haushaltsplan dazu ermächtigt.</satz>
+          <satz zahl="2">Im Falle eines unvorhergesehenen und unabweisbaren Bedarfs kann das Bundesministerium der Finanzen Ausnahmen zulassen; § <verweis norm="§ 37">37</verweis> Abs. 1 Satz 3 ist entsprechend anzuwenden.</satz>
+          <satz zahl="3">Eines Nachtragshaushaltsgesetzes bedarf es nicht, wenn im Einzelfall der Gesamtbetrag der überplanmäßigen oder außerplanmäßigen Verpflichtungsermächtigung einen im Haushaltsgesetz festzulegenden Betrag nicht überschreitet oder wenn Rechtsverpflichtungen zu erfüllen sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Inanspruchnahme von Verpflichtungsermächtigungen bedarf der Einwilligung des Bundesministeriums der Finanzen, wenn
+            <nummer zahl="1.">von den in § <verweis norm="§ 16">16</verweis> bezeichneten Angaben erheblich abgewichen werden soll oder</nummer>
+            <nummer zahl="2.">in den Fällen des § <verweis norm="§ 16">16</verweis> Satz 2 Jahresbeträge nicht angegeben sind.</nummer>
+          </satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann auf seine Befugnisse verzichten.</satz>
+        </absatz>
+        <absatz zahl="(3)">Das Bundesministerium der Finanzen ist bei Maßnahmen nach Absatz 1 von grundsätzlicher oder erheblicher finanzieller Bedeutung über den Beginn und Verlauf von Verhandlungen zu unterrichten.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Verpflichtungen für laufende Geschäfte dürfen eingegangen werden, ohne daß die Voraussetzungen der Absätze 1 und 2 vorliegen.</satz>
+          <satz zahl="2">Einer Verpflichtungsermächtigung bedarf es auch dann nicht, wenn zu Lasten übertragbarer Ausgaben Verpflichtungen eingegangen werden, die im folgenden Haushaltsjahr zu Ausgaben führen.</satz>
+          <satz zahl="3">Das Nähere regelt das Bundesministerium der Finanzen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Absätze 1 bis 4 sind auf Verträge im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 59">59</verweis> Abs. 2 Satz 1 des Grundgesetzes nicht anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Gewährleistungen, Kreditzusagen</titel>
+      <text>
+        <absatz zahl="(1)">Die Übernahme von Bürgschaften, Garantien oder sonstigen Gewährleistungen, die zu Ausgaben in künftigen Haushaltsjahren führen können, bedarf einer Ermächtigung durch Bundesgesetz, die der Höhe nach bestimmt ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Kreditzusagen sowie die Übernahme von Bürgschaften, Garantien oder sonstigen Gewährleistungen bedürfen der Einwilligung des Bundesministeriums der Finanzen.</satz>
+          <satz zahl="2">Es ist an den Verhandlungen zu beteiligen.</satz>
+          <satz zahl="3">Es kann auf seine Befugnisse verzichten.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bei Maßnahmen nach Absatz 2 haben die zuständigen Dienststellen auszubedingen, daß sie oder ihre Beauftragten bei den Beteiligten jederzeit prüfen können,
+            <nummer zahl="1.">ob die Voraussetzungen für die Kreditzusage oder ihre Erfüllung vorliegen oder vorgelegen haben,</nummer>
+            <nummer zahl="2.">ob im Falle der Übernahme einer Gewährleistung eine Inanspruchnahme des Bundes in Betracht kommen kann oder die Voraussetzungen für eine solche vorliegen oder vorgelegen haben.</nummer>
+          </satz>
+          <satz zahl="2">Von der Ausbedingung eines Prüfungsrechts kann ausnahmsweise mit Einwilligung des Bundesministeriums der Finanzen abgesehen werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Andere Maßnahmen von finanzieller Bedeutung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Erlaß von Rechtsverordnungen und Verwaltungsvorschriften, der Abschluß von Tarifverträgen und die Gewährung von über- oder außertariflichen Leistungen sowie die Festsetzung oder Änderung von Entgelten für Verwaltungsleistungen bedürfen der Einwilligung des Bundesministeriums der Finanzen, wenn diese Regelungen zu Einnahmeminderungen oder zu zusätzlichen Ausgaben im laufenden Haushaltsjahr oder in künftigen Haushaltsjahren führen können.</satz>
+          <satz zahl="2">Satz 1 ist auf sonstige Maßnahmen von grundsätzlicher oder erheblicher finanzieller Bedeutung anzuwenden, wenn sie zu Einnahmeminderungen im laufenden Haushaltsjahr oder in künftigen Haushaltsjahren führen können.</satz>
+        </absatz>
+        <absatz zahl="(2)">Auf die Mitwirkung des Bundes an Maßnahmen überstaatlicher oder zwischenstaatlicher Einrichtungen ist Absatz 1 Satz 1 entsprechend anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Haushaltswirtschaftliche Sperre</titel>
+      <text>Wenn die Entwicklung der Einnahmen oder Ausgaben es erfordert, kann das Bundesministerium der Finanzen nach Benehmen mit dem zuständigen Bundesministerium es von seiner Einwilligung abhängig machen, ob Verpflichtungen eingegangen oder Ausgaben geleistet werden.</text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>Konjunkturpolitisch bedingte zusätzliche Ausgaben</titel>
+      <text>Bei Vorlagen, die dem Bundestag und dem Bundesrat nach § <verweis gesetz="StabG" normgeber="de-bund" norm="§ 8">8</verweis> Abs. 1 des Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft zugeleitet werden, kann der Bundestag die Ausgaben kürzen.</text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>Kassenmittel, Betriebsmittel</titel>
+      <text>
+        <absatz zahl="(1)">Das Bundesministerium der Finanzen ermächtigt im Rahmen der zur Verfügung stehenden Kassenmittel die zuständigen Behörden, in ihrem Geschäftsbereich innerhalb eines bestimmten Zeitraums die notwendigen Auszahlungen bis zur Höhe eines bestimmten Betrages leisten zu lassen (Betriebsmittel).</absatz>
+        <absatz zahl="(2)">Das Bundesministerium der Finanzen soll nicht sofort benötigte Kassenmittel so anlegen, daß über sie bei Bedarf verfügt werden kann.</absatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Zuwendungen, Verwaltung von Mitteln oder Vermögensgegenständen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zuwendungen dürfen nur unter den Voraussetzungen des § <verweis norm="§ 23">23</verweis> gewährt werden.</satz>
+          <satz zahl="2">Dabei ist zu bestimmen, wie die zweckentsprechende Verwendung der Zuwendungen nachzuweisen ist.</satz>
+          <satz zahl="3">Außerdem ist ein Prüfungsrecht der zuständigen Dienststelle oder ihrer Beauftragten festzulegen.</satz>
+          <satz zahl="4">Verwaltungsvorschriften, welche die Regelung des Verwendungsnachweises und die Prüfung durch den Bundesrechnungshof (§ <verweis norm="§ 91">91</verweis>) betreffen, werden im Einvernehmen mit dem Bundesrechnungshof erlassen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zuwendungen an Kommunen (Gemeinden und Landkreise) sollen bis zur Höhe von 6 Millionen Euro grundsätzlich als Festbetragsförderung gewährt werden.</satz>
+          <satz zahl="2">Der Verwendungsnachweis für Festbetragsförderungen nach Satz 1 erfolgt grundsätzlich im vereinfachten Verfahren.</satz>
+          <satz zahl="3">Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrats, jedoch mit Zustimmung des Haushaltsausschusses des Deutschen Bundestages, Regelungen über den Verwendungsnachweis für Festbetragsförderungen im Sinne des Satzes 1 zu erlassen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Sollen Bundesmittel oder Vermögensgegenstände des Bundes von Stellen außerhalb der Bundesverwaltung verwaltet werden, ist Absatz 1 entsprechend anzuwenden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Juristischen Personen des privaten Rechts kann mit ihrem Einverständnis die Befugnis verliehen werden, Verwaltungsaufgaben auf dem Gebiet der Zuwendungen im eigenen Namen und in den Handlungsformen des öffentlichen Rechts wahrzunehmen, wenn sie die Gewähr für eine sachgerechte Erfüllung der ihnen übertragenen Aufgaben bieten und die Beleihung im öffentlichen Interesse liegt.</satz>
+          <satz zahl="2">Die Verleihung und die Entziehung der Befugnis obliegen dem zuständigen Bundesministerium; im Falle der Verleihung ist das Bundesministerium der Finanzen zu unterrichten.</satz>
+          <satz zahl="3">Die Beliehene unterliegt der Aufsicht des zuständigen Bundesministeriums; dieses kann die Aufsicht auf nachgeordnete Behörden übertragen.</satz>
+          <satz zahl="4">Im Falle der Staatshaftung wegen Ansprüchen Dritter kann der Bund gegenüber einer beliehenen juristischen Person des Privatrechts bei Vorliegen von Vorsatz oder grober Fahrlässigkeit Rückgriff nehmen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="44a">
+      <bezeichnung>§ 44a</bezeichnung>
+      <text>-</text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>§ 45</bezeichnung>
+      <titel>Sachliche und zeitliche Bindung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ausgaben und Verpflichtungsermächtigungen dürfen nur zu dem im Haushaltsplan bezeichneten Zweck, soweit und solange er fortdauert, und nur bis zum Ende des Haushaltsjahres geleistet oder in Anspruch genommen werden.</satz>
+          <satz zahl="2">Nicht in Anspruch genommene Verpflichtungsermächtigungen gelten, wenn das Haushaltsgesetz für das nächste Haushaltsjahr nicht rechtzeitig verkündet wird, bis zur Verkündung dieses Haushaltsgesetzes.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei übertragbaren Ausgaben können Ausgabereste gebildet werden, die für die jeweilige Zweckbestimmung über das Haushaltsjahr hinaus bis zum Ende des auf die Bewilligung folgenden zweitnächsten Haushaltsjahres verfügbar bleiben.</satz>
+          <satz zahl="2">Bei Bauten tritt an die Stelle des Haushaltsjahres der Bewilligung das Haushaltsjahr, in dem der Bau in seinen wesentlichen Teilen in Gebrauch genommen ist.</satz>
+          <satz zahl="3">Das Bundesministerium der Finanzen kann im Einzelfall Ausnahmen zulassen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Inanspruchnahme von Ausgaberesten bedarf der Einwilligung des Bundesministeriums der Finanzen; die Einwilligung darf nur erteilt werden, wenn in demselben oder einem anderen Einzelplan Ausgaben in gleicher Höhe bis zum Ende des laufenden Haushaltsjahres nicht geleistet werden oder wenn Ausgabemittel zur Deckung der Ausgabereste veranschlagt worden sind (§ <verweis norm="§ 19">19</verweis> Abs. 2).</absatz>
+        <absatz zahl="(4)">Das Bundesministerium der Finanzen kann in besonders begründeten Einzelfällen die Übertragbarkeit von Ausgaben zulassen, soweit Ausgaben für bereits bewilligte Maßnahmen noch im nächsten Haushaltsjahr zu leisten sind.</absatz>
+      </text>
+    </norm>
+    <norm id="46">
+      <bezeichnung>§ 46</bezeichnung>
+      <titel>Deckungsfähigkeit</titel>
+      <text>Deckungsfähige Ausgaben dürfen, solange sie verfügbar sind, nach Maßgabe des § <verweis norm="§ 20">20</verweis> Abs. 1 oder des Deckungsvermerks zugunsten einer anderen Ausgabe verwendet werden.</text>
+    </norm>
+    <norm id="47">
+      <bezeichnung>§ 47</bezeichnung>
+      <titel>Wegfall- und Umwandlungsvermerke</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Über Ausgaben, die der Haushaltsplan als künftig wegfallend bezeichnet, darf von dem Zeitpunkt an, mit dem die im Haushaltsplan bezeichnete Voraussetzung für den Wegfall erfüllt ist, nicht mehr verfügt werden.</satz>
+          <satz zahl="2">Entsprechendes gilt für Planstellen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ist eine Planstelle ohne nähere Angabe als künftig wegfallend bezeichnet, darf die nächste freiwerdende Planstelle derselben Besoldungsgruppe für Beamte derselben Fachrichtung nicht wieder besetzt werden.</absatz>
+        <absatz zahl="(3)">Ist eine Planstelle ohne Bestimmung der Voraussetzungen als künftig umzuwandeln bezeichnet, gilt die nächste freiwerdende Planstelle derselben Besoldungsgruppe für Beamte derselben Fachrichtung im Zeitpunkt ihres Freiwerdens als in die Stelle umgewandelt, die in dem Umwandlungsvermerk angegeben ist.</absatz>
+        <absatz zahl="(4)">Die Absätze 1 bis 3 gelten für Stellen der Angestellten und Arbeiter entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>§ 48</bezeichnung>
+      <titel>Höchstaltersgrenze bei der Berufung in ein Beamten- oder Soldatenverhältnis oder Versetzung von Beamtinnen und Beamten in den Bundesdienst</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Berufungen in ein Beamtenverhältnis oder Versetzungen in den Bundesdienst dürfen nur erfolgen, wenn
+            <nummer zahl="1.">die Bewerberin oder der Bewerber das 50. Lebensjahr noch nicht vollendet hat oder</nummer>
+            <nummer zahl="2.">ein außerordentlicher Mangel an gleich geeigneten jüngeren Bewerberinnen und Bewerbern besteht und die Berufung oder Versetzung einen erheblichen Vorteil für den Bund bedeutet.</nummer>
+          </satz>
+          <satz zahl="2">An die Stelle des 50. Lebensjahres tritt
+            <nummer zahl="1.">das 55. Lebensjahr, wenn die zukünftigen Versorgungslasten nach dem Versorgungslastenteilungs-Staatsvertrag, nach § <verweis norm="§ 107b">107b</verweis> des Beamtenversorgungsgesetzes, nach § <verweis norm="§ 110">110</verweis> des Soldatenversorgungsgesetzes oder dem Militärseelsorgevertrag vom 22. Februar 1957 (BGBl. 1957 II S. 702) mit dem abgebenden Dienstherrn geteilt werden, oder</nummer>
+            <nummer zahl="2.">das 62. Lebensjahr, wenn bereits Ansprüche auf Versorgung nach beamten- oder soldatenrechtlichen Vorschriften oder Grundsätzen zu Lasten des Bundes erworben wurden und das vorgesehene Amt höchstens der Besoldungsgruppe zugeordnet ist, aus der zuletzt Dienstbezüge gezahlt wurden.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Berufung oder Versetzung in den Polizeivollzugsdienst des Bundes gilt Absatz 1 Satz 1 mit der Maßgabe, dass bei einer Verwendung im Bundesministerium des Innern, für Bau und Heimat, im Bundeskriminalamt oder im Polizeivollzugsdienst beim Deutschen Bundestag an die Stelle des 50. Lebensjahres das 45. Lebensjahr und bei einer Verwendung in anderen Bereichen an die Stelle des 50. Lebensjahres das 40. Lebensjahr tritt.</satz>
+          <satz zahl="2">Außerdem gilt in diesen Fällen Absatz 1 Satz 2 Nummer 2 mit der Maßgabe, dass an die Stelle des 62. Lebensjahres das 52. Lebensjahr tritt.</satz>
+          <satz zahl="3">Absatz 1 Satz 2 Nummer 1 findet keine Anwendung.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Für die Berufung in ein Soldatenverhältnis oder die Umwandlung des Dienstverhältnisses eines Soldaten auf Zeit in das Dienstverhältnis eines Berufssoldaten gilt Absatz 1 Satz 1 mit der Maßgabe, dass an die Stelle des 50. Lebensjahres das 40. Lebensjahr tritt.</satz>
+          <satz zahl="2">Außerdem gilt in diesen Fällen Absatz 1 Satz 2 Nummer 2 mit der Maßgabe, dass an die Stelle des 62. Lebensjahres eine Diensterwartung von mehr als drei Jahren tritt.</satz>
+          <satz zahl="3">Absatz 1 Satz 2 Nummer 1 findet keine Anwendung.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Entscheidung über Berufungen in ein Beamtenverhältnis oder über Versetzungen in den Bundesdienst trifft die jeweils zuständige oberste Bundesbehörde für ihren Geschäftsbereich.</absatz>
+      </text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>§ 49</bezeichnung>
+      <titel>Einweisung in eine Planstelle</titel>
+      <text>
+        <absatz zahl="(1)">Ein Amt darf nur zusammen mit der Einweisung in eine besetzbare Planstelle verliehen werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wer als Beamter befördert wird, kann mit Wirkung vom Ersten des Monats, in dem seine Ernennung wirksam geworden ist, in die entsprechende, zu diesem Zeitpunkt besetzbare Planstelle eingewiesen werden.</satz>
+          <satz zahl="2">Er kann mit Rückwirkung von höchstens drei Monaten, zum Ersten eines Monats, in eine besetzbare Planstelle eingewiesen werden, wenn er während dieser Zeit die Obliegenheiten dieses oder eines gleichwertigen Amtes wahrgenommen und die beamtenrechtlichen Voraussetzungen für die Beförderung erfüllt hat.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>§ 50</bezeichnung>
+      <titel>Umsetzung von Mitteln und Planstellen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesregierung kann Mittel und Planstellen umsetzen, wenn Aufgaben von einer Verwaltung auf eine andere Verwaltung übergehen.</satz>
+          <satz zahl="2">Eines Beschlusses der Bundesregierung bedarf es nicht, wenn die beteiligten Bundesministerien und das Bundesministerium der Finanzen über die Umsetzung einig sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eine Planstelle darf mit Einwilligung des Bundesministeriums der Finanzen in eine andere Verwaltung umgesetzt werden, wenn dort ein unvorhergesehener und unabweisbarer vordringlicher Personalbedarf besteht.</satz>
+          <satz zahl="2">Über den weiteren Verbleib der Planstelle ist im nächsten Haushaltsplan zu bestimmen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Bei Abordnungen können mit Einwilligung des Bundesministeriums der Finanzen die Personalausgaben für abgeordnete Beamte von der abordnenden Verwaltung bis zur Verkündung des nächsten Haushaltsgesetzes weitergezahlt werden.</absatz>
+        <absatz zahl="(4)">Die Absätze 1 bis 3 gelten für Mittel und für Stellen der Angestellten und Arbeiter entsprechend.</absatz>
+        <absatz zahl="(5)">Für Beamte, die bei einer Vertretung des Bundes im Ausland verwendet werden, kann das Bundesministerium der Finanzen in besonders begründeten Ausnahmefällen für die Dauer von höchstens sechs Monaten eine Leerstelle schaffen.</absatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>§ 51</bezeichnung>
+      <titel>Besondere Personalausgaben</titel>
+      <text>Personalausgaben, die nicht auf Gesetz oder Tarifvertrag beruhen, dürfen nur geleistet werden, wenn dafür Ausgabemittel besonders zur Verfügung gestellt sind.</text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>§ 52</bezeichnung>
+      <titel>Nutzungen und Sachbezüge</titel>
+      <text>
+        <satz zahl="1">Nutzungen und Sachbezüge dürfen Angehörigen des öffentlichen Dienstes nur gegen angemessenes Entgelt gewährt werden, soweit nicht durch Gesetz oder Tarifvertrag oder im Haushaltsplan etwas anderes bestimmt ist.</satz>
+        <satz zahl="2">Die Bundesregierung kann für die Benutzung von Dienstfahrzeugen Ausnahmen zulassen.</satz>
+        <satz zahl="3">Das Nähere für die Zuweisung, Nutzung, Verwaltung und Festsetzung des Nutzungswertes von Dienstwohnungen regelt das Bundesministerium der Finanzen.</satz>
+        <satz zahl="4">Die Dienstwohnungen mit Ausnahme der Dienstwohnungen für Angestellte und Arbeiter sind im Haushaltsplan auszubringen.</satz>
+      </text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>§ 53</bezeichnung>
+      <titel>Billigkeitsleistungen</titel>
+      <text>Leistungen aus Gründen der Billigkeit dürfen nur gewährt werden, wenn dafür Ausgabemittel besonders zur Verfügung gestellt sind.</text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>§ 54</bezeichnung>
+      <titel>Baumaßnahmen, größere Beschaffungen, größere Entwicklungsvorhaben</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Baumaßnahmen dürfen nur begonnen werden, wenn ausführliche Entwurfszeichnungen und Kostenberechnungen vorliegen, es sei denn, daß es sich um kleine Maßnahmen handelt.</satz>
+          <satz zahl="2">In den Zeichnungen und Berechnungen darf von den in § <verweis norm="§ 24">24</verweis> bezeichneten Unterlagen nur insoweit abgewichen werden, als die Änderung nicht erheblich ist; weitergehende Ausnahmen bedürfen der Einwilligung des Bundesministeriums der Finanzen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Größeren Beschaffungen und größeren Entwicklungsvorhaben sind ausreichende Unterlagen zugrunde zu legen.</satz>
+          <satz zahl="2">Absatz 1 Satz 2 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Verträge über Beschaffungsmaßnahmen und Entwicklungsvorhaben sowie Betreiberverträge, die im Geschäftsbereich des Bundesministeriums der Verteidigung geschlossen werden sollen und die ein Finanzvolumen von 25 Millionen Euro überschreiten, sind dem Haushaltsausschuss des Deutschen Bundestages zur Billigung vorzulegen.</satz>
+          <satz zahl="2">Bis zur Billigung des Haushaltsausschusses des Deutschen Bundestages sind Verträge zu der entsprechenden Maßnahme schwebend unwirksam.</satz>
+          <satz zahl="3">Die Sätze 1 und 2 finden auf Verträge im Rahmen von Regierungsverkäufen an Partnerstaaten keine Anwendung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="55">
+      <bezeichnung>§ 55</bezeichnung>
+      <titel>Öffentliche Aufträge</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Dem Abschluss von Verträgen über Lieferungen und Leistungen muss eine Öffentliche Ausschreibung, eine Beschränkte Ausschreibung mit Teilnahmewettbewerb, eine Verhandlungsvergabe oder eine freihändige Vergabe jeweils mit Teilnahmewettbewerb oder Bekanntmachung vorausgehen, sofern nicht die Natur des Geschäfts oder besondere Umstände eine Ausnahme rechtfertigen.</satz>
+          <satz zahl="2">Teilnahmewettbewerb ist ein Verfahren, bei dem der öffentliche Auftraggeber nach vorheriger öffentlicher Aufforderung zur Teilnahme eine beschränkte Anzahl von geeigneten Unternehmen nach objektiven, transparenten und nichtdiskriminierenden Kriterien auswählt und zur Abgabe von Angeboten auffordert.</satz>
+          <satz zahl="3">Bekanntmachung ist eine öffentliche Aufforderung zur Abgabe von Angeboten.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Leistungen bis zu einem voraussichtlichen Auftragswert von 50 000 Euro ohne Umsatzsteuer können unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit ohne die Durchführung eines Vergabeverfahrens nach Absatz 1 beschafft werden (Direktauftrag), sofern nicht die Natur des Geschäfts oder besondere Umstände eine höhere Wertgrenze rechtfertigen.</satz>
+          <satz zahl="2">Der Auftraggeber soll zwischen den beauftragen Unternehmen wechseln.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="56">
+      <bezeichnung>§ 56</bezeichnung>
+      <titel>Vorleistungen</titel>
+      <text>
+        <absatz zahl="(1)">Vor Empfang der Gegenleistung dürfen Leistungen des Bundes nur vereinbart oder bewirkt werden, wenn dies allgemein üblich oder durch besondere Umstände gerechtfertigt ist.</absatz>
+        <absatz zahl="(2)">Werden Zahlungen vor Fälligkeit an den Bund entrichtet, kann nach Richtlinien des Bundesministeriums der Finanzen ein angemessener Abzug gewährt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="57">
+      <bezeichnung>§ 57</bezeichnung>
+      <titel>Verträge mit Angehörigen des öffentlichen Dienstes</titel>
+      <text>
+        <satz zahl="1">Zwischen Angehörigen des öffentlichen Dienstes und ihrer Dienststelle dürfen Verträge nur mit Einwilligung des zuständigen Bundesministeriums abgeschlossen werden.</satz>
+        <satz zahl="2">Dieses kann seine Befugnis auf nachgeordnete Dienststellen übertragen.</satz>
+        <satz zahl="3">Satz 1 gilt nicht bei öffentlichen Ausschreibungen und Versteigerungen sowie in Fällen, für die allgemein Entgelte festgesetzt sind.</satz>
+      </text>
+    </norm>
+    <norm id="58">
+      <bezeichnung>§ 58</bezeichnung>
+      <titel>Änderung von Verträgen, Vergleiche</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das zuständige Bundesministerium darf
+            <nummer zahl="1.">Verträge zum Nachteil des Bundes nur in besonders begründeten Ausnahmefällen aufheben oder ändern,</nummer>
+            <nummer zahl="2.">einen Vergleich nur abschließen, wenn dies für den Bund zweckmäßig und wirtschaftlich ist.</nummer>
+          </satz>
+          <satz zahl="2">Das zuständige Bundesministerium kann seine Befugnisse übertragen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Maßnahmen nach Absatz 1 bedürfen der Einwilligung des Bundesministeriums der Finanzen, soweit es nicht darauf verzichtet.</absatz>
+      </text>
+    </norm>
+    <norm id="59">
+      <bezeichnung>§ 59</bezeichnung>
+      <titel>Veränderung von Ansprüchen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das zuständige Bundesministerium darf Ansprüche nur
+            <nummer zahl="1.">
+              <satz zahl="1">stunden, wenn die sofortige Einziehung mit erheblichen Härten für den Anspruchsgegner verbunden wäre und der Anspruch durch die Stundung nicht gefährdet wird.</satz>
+              <satz zahl="2">Die Stundung soll gegen angemessene Verzinsung und in der Regel nur gegen Sicherheitsleistung gewährt werden,</satz>
+            </nummer>
+            <nummer zahl="2.">niederschlagen, wenn feststeht, daß die Einziehung keinen Erfolg haben wird, oder wenn die Kosten der Einziehung außer Verhältnis zur Höhe des Anspruchs stehen,</nummer>
+            <nummer zahl="3.">
+              <satz zahl="1">erlassen, wenn die Einziehung nach Lage des einzelnen Falles für den Anspruchsgegner eine besondere Härte bedeuten würde.</satz>
+              <satz zahl="2">Das gleiche gilt für die Erstattung oder Anrechnung von geleisteten Beträgen und für die Freigabe von Sicherheiten.</satz>
+            </nummer>
+          </satz>
+          <satz zahl="2">Das zuständige Bundesministerium kann seine Befugnisse übertragen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Maßnahmen nach Absatz 1 bedürfen der Einwilligung des Bundesministeriums der Finanzen, soweit es nicht darauf verzichtet.</absatz>
+        <absatz zahl="(3)">Andere Regelungen in Rechtsvorschriften bleiben unberührt.</absatz>
+      </text>
+      <fussnoten>(+++ § 59 Abs. 1: Zur entsprechenden Anwendung vgl. § 36 Abs. 1 Satz 1 FFG 2017 +++) &quot;(+++ § 59 Abs. 1 Satz 1 Nr. 1: Zur Anwendung im Haushaltsjahr 2020 vgl. Art. 3  G v. 27.3.2020 I 556 (HNtragsG 2020) +++) (+++ § 59 Abs. 2: Zur entsprechenden Anwendung vgl. § 36 Abs. 1 Satz 2 FFG 2017  +++)</fussnoten>
+    </norm>
+    <norm id="60">
+      <bezeichnung>§ 60</bezeichnung>
+      <titel>Vorschüsse, Verwahrungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Als Vorschuß darf eine Ausgabe nur gebucht werden, wenn die Verpflichtung zur Leistung zwar feststeht, die Ausgabe aber noch nicht endgültig gebucht werden kann.</satz>
+          <satz zahl="2">Ein Vorschuß ist bis zum Ende des zweiten auf seine Entstehung folgenden Haushaltsjahres endgültig zu buchen; Ausnahmen bedürfen der Einwilligung des Bundesministeriums der Finanzen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In Verwahrung darf eine Einzahlung nur genommen werden, solange sie nicht endgültig gebucht werden kann.</satz>
+          <satz zahl="2">Aus den Verwahrgeldern dürfen nur die mit ihnen im Zusammenhang stehenden Auszahlungen geleistet werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Kassenverstärkungskredite sind wie Verwahrungen zu behandeln.</absatz>
+      </text>
+    </norm>
+    <norm id="61">
+      <bezeichnung>§ 61</bezeichnung>
+      <titel>Interne Verrechnungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Innerhalb der Bundesverwaltung dürfen Vermögensgegenstände für andere Zwecke als die, für die sie beschafft wurden, nur gegen Erstattung ihres vollen Wertes abgegeben werden, soweit sich aus dem Haushaltsplan nichts anderes ergibt.</satz>
+          <satz zahl="2">Aufwendungen einer Dienststelle für eine andere sind zu erstatten; andere Regelungen in Rechtsvorschriften bleiben unberührt.</satz>
+          <satz zahl="3">Ein Schadenausgleich zwischen Dienststellen unterbleibt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt nicht, wenn der Wert der abzugebenden Vermögensgegenstände oder die zu erstattenden Aufwendungen einen bestimmten, vom Bundesministerium der Finanzen festzusetzenden Betrag nicht überschreiten oder das Bundesministerium der Finanzen weitere Ausnahmen zuläßt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Wert der abgegebenen Vermögensgegenstände und die Aufwendungen sind stets zu erstatten, wenn Bundesbetriebe oder Sondervermögen des Bundes beteiligt sind.</satz>
+          <satz zahl="2">Entsprechendes gilt für den Ausgleich von Schäden.</satz>
+          <satz zahl="3">Im Wege der Verwaltungsvereinbarung können andere Regelungen getroffen werden, soweit sie aus Gründen der Verwaltungsvereinfachung dringend geboten sind.</satz>
+        </absatz>
+        <absatz zahl="(4)">Für die Nutzung von Vermögensgegenständen gelten die Absätze 1 bis 3 entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="62">
+      <bezeichnung>§ 62</bezeichnung>
+      <titel>Kassenverstärkungsrücklage</titel>
+      <text>Zur Aufrechterhaltung einer ordnungsmäßigen Kassenwirtschaft ohne Inanspruchnahme von Kreditermächtigungen (§ <verweis norm="§ 18">18</verweis> Abs. 2 Nr. 2) soll durch möglichst regelmäßige Zuführung von Haushaltsmitteln eine Kassenverstärkungsrücklage bei der Deutschen Bundesbank angesammelt werden.</text>
+    </norm>
+    <norm id="63">
+      <bezeichnung>§ 63</bezeichnung>
+      <titel>Erwerb und Veräußerung von Vermögensgegenständen</titel>
+      <text>
+        <absatz zahl="(1)">Vermögensgegenstände sollen nur erworben werden, soweit sie zur Erfüllung der Aufgaben des Bundes in absehbarer Zeit erforderlich sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Vermögensgegenstände dürfen nur veräußert werden, wenn sie zur Erfüllung der Aufgaben des Bundes in absehbarer Zeit nicht benötigt werden.</satz>
+          <satz zahl="2">Unbewegliche Vermögensgegenstände, die zur Erfüllung der Aufgaben des Bundes weiterhin benötigt werden, dürfen zur langfristigen Eigennutzung veräußert werden, wenn auf diese Weise die Aufgaben des Bundes nachweislich wirtschaftlicher erfüllt werden können.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Vermögensgegenstände dürfen nur zu ihrem vollen Wert veräußert werden.</satz>
+          <satz zahl="2">Ausnahmen können im Haushaltsplan zugelassen werden.</satz>
+          <satz zahl="3">Ist der Wert gering oder besteht ein dringendes Bundesinteresse, so kann das Bundesministerium der Finanzen Ausnahmen zulassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Für die Überlassung der Nutzung eines Vermögensgegenstandes gelten die Absätze 2 und 3 entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="64">
+      <bezeichnung>§ 64</bezeichnung>
+      <titel>Grundstücke</titel>
+      <text>
+        <absatz zahl="(1)">Bundeseigene Grundstücke dürfen nur mit Einwilligung des Bundesministeriums der Finanzen und des für das Bundesvermögen zuständigen Bundesministeriums veräußert werden; die Bundesministerien können auf ihre Mitwirkung verzichten.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Haben Grundstücke erheblichen Wert oder besondere Bedeutung und ist ihre Veräußerung im Haushaltsplan nicht vorgesehen, so dürfen sie nur mit Einwilligung des Bundestages und des Bundesrates veräußert werden, soweit nicht aus zwingenden Gründen eine Ausnahme hiervon geboten ist.</satz>
+          <satz zahl="2">Ist die Zustimmung nicht eingeholt worden, so sind der Bundestag und der Bundesrat alsbald von der Veräußerung zu unterrichten.</satz>
+        </absatz>
+        <absatz zahl="(3)">Für zu erwerbende oder zu veräußernde Grundstücke ist eine Wertermittlung aufzustellen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Dingliche Rechte dürfen an bundeseigenen Grundstücken nur gegen angemessenes Entgelt bestellt werden.</satz>
+          <satz zahl="2">Die Bestellung bedarf der Einwilligung des Bundesministeriums der Finanzen und des für das Bundesvermögen zuständigen Bundesministeriums; die Bundesministerien können auf ihre Mitwirkung verzichten.</satz>
+        </absatz>
+        <absatz zahl="(5)">Beim Erwerb von Grundstücken können Hypotheken, Grund- und Rentenschulden unter Anrechnung auf den Kaufpreis ohne die Voraussetzungen des § <verweis norm="§ 38">38</verweis> Abs. 1 übernommen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="65">
+      <bezeichnung>§ 65</bezeichnung>
+      <titel>Beteiligung an privatrechtlichen Unternehmen</titel>
+      <text>
+        <absatz zahl="(1)">Der Bund soll sich, außer in den Fällen des Absatzes 5, an der Gründung eines Unternehmens in einer Rechtsform des privaten Rechts oder an einem bestehenden Unternehmen in einer solchen Rechtsform nur beteiligen, wenn
+          <nummer zahl="1.">ein wichtiges Interesse des Bundes vorliegt und sich der vom Bund angestrebte Zweck nicht besser und wirtschaftlicher auf andere Weise erreichen läßt,</nummer>
+          <nummer zahl="2.">die Einzahlungsverpflichtung des Bundes auf einen bestimmten Betrag begrenzt ist,</nummer>
+          <nummer zahl="3.">der Bund einen angemessenen Einfluß, insbesondere im Aufsichtsrat oder in einem entsprechenden Überwachungsorgan erhält,</nummer>
+          <nummer zahl="4.">gewährleistet ist, daß der Jahresabschluß und der Lagebericht, soweit nicht weitergehende gesetzliche Vorschriften gelten oder andere gesetzliche Vorschriften entgegenstehen, in entsprechender Anwendung der Vorschriften des Dritten Buchs des Handelsgesetzbuchs für große Kapitalgesellschaften aufgestellt und geprüft werden.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das zuständige Bundesministerium hat die Einwilligung des Bundesministeriums der Finanzen einzuholen und das für das Bundesvermögen zuständigen Bundesministerium zu beteiligen, bevor der Bund Anteile an einem Unternehmen erwirbt, seine Beteiligung erhöht oder sie ganz oder zum Teil veräußert.</satz>
+          <satz zahl="2">Entsprechendes gilt bei einer Änderung des Nennkapitals oder des Gegenstandes des Unternehmens oder bei einer Änderung des Einflusses des Bundes.</satz>
+          <satz zahl="3">Das Bundesministerium der Finanzen ist an den Verhandlungen zu beteiligen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das zuständige Bundesministerium soll darauf hinwirken, daß ein Unternehmen, an dem der Bund unmittelbar oder mittelbar mit Mehrheit beteiligt ist, nur mit seiner Zustimmung eine Beteiligung von mehr als dem vierten Teil der Anteile eines anderen Unternehmens erwirbt, eine solche Beteiligung erhöht oder sie ganz oder zum Teil veräußert.</satz>
+          <satz zahl="2">Es hat vor Erteilung seiner Zustimmung die Einwilligung des Bundesministeriums der Finanzen einzuholen und das für das Bundesvermögen zuständige Bundesministerium zu beteiligen.</satz>
+          <satz zahl="3">Die Grundsätze des Absatzes 1 Nr. 3 und 4 sowie des Absatzes 2 Satz 2 gelten entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(4)">Das Bundesministerium der Finanzen und das für das Bundesvermögen zuständige Bundesministerium können auf die Ausübung der Befugnisse nach den Absätzen 2 und 3 verzichten.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">An einer Genossenschaft soll sich der Bund nur beteiligen, wenn die Haftpflicht der Mitglieder für die Verbindlichkeiten der Genossenschaft dieser gegenüber im voraus auf eine bestimmte Summe beschränkt ist.</satz>
+          <satz zahl="2">Die Beteiligung des Bundes an einer Genossenschaft bedarf der Einwilligung des Bundesministeriums der Finanzen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Das zuständige Bundesministerium soll darauf hinwirken, daß die auf Veranlassung des Bundes gewählten oder entsandten Mitglieder der Aufsichtsorgane der Unternehmen bei ihrer Tätigkeit auch die besonderen Interessen des Bundes berücksichtigen.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Haben Anteile an Unternehmen besondere Bedeutung und ist deren Veräußerung im Haushaltsplan nicht vorgesehen, so dürfen sie nur mit Einwilligung des Bundestages und des Bundesrates veräußert werden, soweit nicht aus zwingenden Gründen eine Ausnahme geboten ist.</satz>
+          <satz zahl="2">Ist die Zustimmung nicht eingeholt worden, so sind der Bundestag und der Bundesrat alsbald von der Veräußerung zu unterrichten.</satz>
+        </absatz>
+      </text>
+      <fussnoten>(+++ § 65: Zur Nichtanwendung vgl. § 61 Abs. 2 Satz 3 SAG +++) (+++ § 65 Abs. 1: Zur Anwendung für den Deutschen Wetterdienst vgl. § 5 Abs. 2 DWDG F ab 1996-05-02 +++)</fussnoten>
+    </norm>
+    <norm id="66">
+      <bezeichnung>§ 66</bezeichnung>
+      <titel>Unterrichtung des Bundesrechnungshofes</titel>
+      <text>Besteht eine Mehrheitsbeteiligung im Sinne des § <verweis norm="§ 53">53</verweis> des Haushaltsgrundsätzegesetzes, so hat das zuständige Bundesministerium darauf hinzuwirken, daß dem Bundesrechnungshof die in § <verweis norm="§ 54">54</verweis> des Haushaltsgrundsätzegesetzes bestimmten Befugnisse eingeräumt werden.</text>
+      <fussnoten>(+++ § 66: Zur Nichtanwendung vgl. § 61 Abs. 2 Satz 3 SAG +++)</fussnoten>
+    </norm>
+    <norm id="67">
+      <bezeichnung>§ 67</bezeichnung>
+      <titel>Prüfungsrecht durch Vereinbarung</titel>
+      <text>
+        <satz zahl="1">Besteht keine Mehrheitsbeteiligung im Sinne des § <verweis norm="§ 53">53</verweis> des Haushaltsgrundsätzegesetzes, so soll das zuständige Bundesministerium, soweit das Interesse des Bundes dies erfordert, bei Unternehmen, die nicht Aktiengesellschaften, Kommanditgesellschaften auf Aktien oder Genossenschaften sind, darauf hinwirken, daß dem Bund in der Satzung oder im Gesellschaftsvertrag die Befugnisse nach den §§ <verweis norm="§ 53">53</verweis> und <verweis norm="§ 54">54</verweis> des Haushaltsgrundsätzegesetzes eingeräumt werden.</satz>
+        <satz zahl="2">Bei mittelbaren Beteiligungen gilt dies nur, wenn die Beteiligung den vierten Teil der Anteile übersteigt und einem Unternehmen zusteht, an dem der Bund allein oder zusammen mit anderen Gebietskörperschaften mit Mehrheit im Sinne des § <verweis norm="§ 53">53</verweis> des Haushaltgrundsätzegesetzes beteiligt ist.</satz>
+      </text>
+      <fussnoten>(+++ § 67: Zur Nichtanwendung vgl. § 61 Abs. 2 Satz 3 SAG +++)</fussnoten>
+    </norm>
+    <norm id="68">
+      <bezeichnung>§ 68</bezeichnung>
+      <titel>Zuständigkeitsregelungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Rechte nach § <verweis norm="§ 53">53</verweis> Abs. 1 des Haushaltsgrundsätzegesetzes übt das für die Beteiligung zuständige Bundesministerium aus.</satz>
+          <satz zahl="2">Bei der Wahl oder Bestellung der Prüfer nach § <verweis norm="§ 53">53</verweis> Abs. 1 Nr. 1 des Haushaltsgrundsätzegesetzes übt das zuständige Bundesministerium die Rechte des Bundes im Einvernehmen mit dem Bundesrechnungshof aus.</satz>
+        </absatz>
+        <absatz zahl="(2)">Einen Verzicht auf die Ausübung der Rechte des § <verweis norm="§ 53">53</verweis> Abs. 1 des Haushaltsgrundsätzegesetzes erklärt das zuständige Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen, dem für das Bundesvermögen zuständigen Bundesministerium und dem Präsidenten des Bundesrechnungshofes.</absatz>
+      </text>
+      <fussnoten>(+++ § 68: Zur Nichtanwendung vgl. § 61 Abs. 2 Satz 3 SAG +++)</fussnoten>
+    </norm>
+    <norm id="69">
+      <bezeichnung>§ 69</bezeichnung>
+      <titel>Unterrichtung des Bundesrechnungshofes</titel>
+      <text>
+        <satz zahl="1">Das zuständige Bundesministerium übersendet dem Bundesrechnungshof innerhalb von drei Monaten nach der Haupt- oder Gesellschafterversammlung, die den Jahresabschluß für das abgelaufene Geschäftsjahr entgegennimmt oder festzustellen hat,
+          <nummer zahl="1.">die Unterlagen, die dem Bund als Aktionär oder Gesellschafter zugänglich sind,</nummer>
+          <nummer zahl="2.">die Berichte, welche die auf seine Veranlassung gewählten oder entsandten Mitglieder des Überwachungsorgans unter Beifügung aller ihnen über das Unternehmen zur Verfügung stehenden Unterlagen zu erstatten haben,</nummer>
+          <nummer zahl="3.">die ihm nach § <verweis norm="§ 53">53</verweis> des Haushaltsgrundsätzegesetzes und nach § <verweis norm="§ 67">67</verweis> zu übersendenden Prüfungsberichte.</nummer>
+        </satz>
+        <satz zahl="2">Es teilt dabei das Ergebnis seiner Prüfung mit.</satz>
+      </text>
+      <fussnoten>(+++ § 69: Zur Nichtanwendung vgl. § 61 Abs. 2 Satz 3 SAG +++)</fussnoten>
+    </norm>
+    <norm id="69a">
+      <bezeichnung>§ 69a</bezeichnung>
+      <titel>Parlamentarische Kontrolle von Bundesbeteiligungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesregierung unterrichtet den Deutschen Bundestag über alle grundsätzlichen und wesentlichen Fragen der Beteiligungen des Bundes an privatrechtlichen Unternehmen sowie der Beteiligungsverwaltung durch die Bundesregierung.</satz>
+          <satz zahl="2">Die Unterrichtung umfasst auch die Beteiligungen des Bundes nach § <verweis norm="§ 112">112</verweis> Absatz 2.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Unterrichtung nach Absatz 1 erfolgt regelmäßig gegenüber dem Gremium nach § <verweis gesetz="BSchuWG" normgeber="de-bund" norm="§ 3">3</verweis> des Gesetzes zur Regelung des Schuldenwesens des Bundes. § <verweis gesetz="BSchuWG" normgeber="de-bund" norm="§ 3">3</verweis> Absatz 2 Satz 2 und 3 und Absatz 3 des Gesetzes zur Regelung des Schuldenwesens des Bundes gelten entsprechend.</satz>
+          <satz zahl="2">Auf Beschluss des Gremiums ist der Haushaltsausschuss mit der Unterrichtung zu befassen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Sofern grundsätzliche und wesentliche Fragen gemäß Absatz 1 die Gründung, den Erwerb, die Veräußerung von Unternehmen oder Änderung an bestehenden Beteiligungen durch den Bund sowie Übertragungen wesentlicher Vermögenspositionen berühren, soll das Gremium nach Absatz 2 zeitnah unterrichtet werden.</satz>
+          <satz zahl="2">Die Vorschriften des § <verweis norm="§ 65">65</verweis> Absatz 7 bleiben davon unberührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Rechte des Deutschen Bundestages und seiner Ausschüsse bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Teil IV</bezeichnung>
+      <titel>Zahlungen, Buchführung und Rechnungslegung</titel>
+    </gliederung>
+    <norm id="70">
+      <bezeichnung>§ 70</bezeichnung>
+      <titel>Zahlungen</titel>
+      <text>
+        <satz zahl="1">Zahlungen dürfen nur von Kassen und Zahlstellen angenommen oder geleistet werden.</satz>
+        <satz zahl="2">Die Anordnung der Zahlung muß durch das zuständige Ministerium oder die von ihm ermächtigte Dienststelle schriftlich oder auf elektronischem Wege erteilt werden.</satz>
+        <satz zahl="3">Das Bundesministerium der Finanzen kann Ausnahmen zulassen.</satz>
+      </text>
+    </norm>
+    <norm id="71">
+      <bezeichnung>§ 71</bezeichnung>
+      <titel>Buchführung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Über Zahlungen ist nach der im Haushaltsplan oder sonst vorgesehenen Ordnung in zeitlicher Folge Buch zu führen.</satz>
+          <satz zahl="2">Über eingegangene Verpflichtungen sowie über Geldforderungen des Bundes, die von Bundesbehörden verwaltet werden, ist nach Richtlinien des Bundesministeriums der Finanzen Buch zu führen.</satz>
+          <satz zahl="3">Für andere Bewirtschaftungsvorgänge kann das Bundesministerium der Finanzen die Buchführung anordnen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Einnahmen und Ausgaben auf Einnahme- und Ausgabereste (Haushaltsreste) aus Vorjahren,
+          <nummer zahl="1.">für die im Haushaltsplan des laufenden Haushaltsjahres wiederum ein Titel vorgesehen ist, sind bei diesem zu buchen,</nummer>
+          <nummer zahl="2.">für die im Haushaltsplan des laufenden Haushaltsjahres kein Titel vorgesehen ist, sind an der Stelle zu buchen, an der sie im Falle der Veranschlagung im Haushaltsplan vorzusehen gewesen wären.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Absatz 2 Nr. 2 gilt entsprechend für außerplanmäßige Einnahmen und Ausgaben.</absatz>
+        <absatz zahl="(4)">Abweichend von Absatz 1 wird der periodengerechte Anteil der Differenz zwischen Nennwert und Verkaufserlös, der beim Verkauf und Kauf von Bundeswertpapieren entsteht, ohne Zahlung im Bundeshaushalt gebucht.</absatz>
+      </text>
+    </norm>
+    <norm id="72">
+      <bezeichnung>§ 72</bezeichnung>
+      <titel>Buchung nach Haushaltsjahren</titel>
+      <text>
+        <absatz zahl="(1)">Zahlungen, eingegangene Verpflichtungen, Geldforderungen sowie andere Bewirtschaftungsvorgänge, für die nach § <verweis norm="§ 71">71</verweis> Abs. 1 Satz 3 die Buchführung angeordnet ist, sind nach Haushaltsjahren getrennt zu buchen.</absatz>
+        <absatz zahl="(2)">Alle Zahlungen mit Ausnahme der Fälle nach den Absätzen 3 und 4 sind für das Haushaltsjahr zu buchen, in dem sie eingegangen oder geleistet worden sind.</absatz>
+        <absatz zahl="(3)">Zahlungen, die im abgelaufenen Haushaltsjahr fällig waren, jedoch erst später eingehen oder geleistet werden, sind in den Büchern des abgelaufenen Haushaltsjahres zu buchen, solange die Bücher nicht abgeschlossen sind.</absatz>
+        <absatz zahl="(4)">Für das neue Haushaltsjahr sind zu buchen:
+          <nummer zahl="1.">Einnahmen, die im neuen Haushaltsjahr fällig werden, jedoch vorher eingehen;</nummer>
+          <nummer zahl="2.">Ausgaben, die im neuen Haushaltsjahr fällig werden, jedoch wegen des fristgerechten Eingangs beim Empfänger vorher gezahlt werden müssen;</nummer>
+          <nummer zahl="3.">im voraus zu zahlende Dienst-, Versorgungs- und entsprechende Bezüge sowie Renten für den ersten Monat des neuen Haushaltsjahres.</nummer>
+        </absatz>
+        <absatz zahl="(5)">Die Absätze 3 und 4 Nr. 1 gelten nicht für Steuern, Gebühren, andere Abgaben, Geldstrafen, Geldbußen sowie damit zusammenhängende Kosten.</absatz>
+        <absatz zahl="(6)">Ausnahmen von den Absätzen 2 bis 4 können im Haushaltsplan zugelassen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="73">
+      <bezeichnung>§ 73</bezeichnung>
+      <titel>Vermögensbuchführung, integrierte Buchführung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Über das Vermögen und die Schulden ist Buch zu führen oder ein anderer Nachweis zu erbringen.</satz>
+          <satz zahl="2">Das Nähere regelt das Bundesministerium der Finanzen im Einvernehmen mit dem Bundesrechnungshof.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Buchführung über das Vermögen und die Schulden ist mit der Buchführung über die Einnahmen und Ausgaben zu verbinden.</absatz>
+      </text>
+    </norm>
+    <norm id="74">
+      <bezeichnung>§ 74</bezeichnung>
+      <titel>Buchführung bei Bundesbetrieben</titel>
+      <text>
+        <absatz zahl="(1)">Bundesbetriebe, die nach § <verweis norm="§ 26">26</verweis> Abs. 1 Satz 1 einen Wirtschaftsplan aufstellen und bei denen eine Buchführung nach den §§ <verweis norm="§ 71">71</verweis> bis <verweis norm="§ 79">79</verweis> nicht zweckmäßig ist, haben nach den Regeln der kaufmännischen doppelten Buchführung zu buchen.</absatz>
+        <absatz zahl="(2)">Das zuständige Bundesministerium kann im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesrechnungshof anordnen, daß bei Bundesbetrieben zusätzlich eine Betriebsbuchführung eingerichtet wird, wenn dies aus betriebswirtschaftlichen Gründen zweckmäßig ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Geschäftsjahr ist das Haushaltsjahr.</satz>
+          <satz zahl="2">Ausnahmen kann das zuständige Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen zulassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="75">
+      <bezeichnung>§ 75</bezeichnung>
+      <titel>Belegpflicht</titel>
+      <text>Alle Buchungen sind zu belegen.</text>
+    </norm>
+    <norm id="76">
+      <bezeichnung>§ 76</bezeichnung>
+      <titel>Abschluß der Bücher</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bücher sind jährlich abzuschließen.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen bestimmt den Zeitpunkt des Abschlusses.</satz>
+        </absatz>
+        <absatz zahl="(2)">Nach dem Abschluß der Bücher dürfen Einnahmen oder Ausgaben nicht mehr für den abgelaufenen Zeitraum gebucht werden.</absatz>
+      </text>
+    </norm>
+    <norm id="77">
+      <bezeichnung>§ 77</bezeichnung>
+      <titel>Kassensicherheit</titel>
+      <text>
+        <satz zahl="1">Wer Anordnungen im Sinne des § <verweis norm="§ 70">70</verweis> erteilt oder an ihnen verantwortlich mitwirkt, darf an Zahlungen oder Buchungen nicht beteiligt sein.</satz>
+        <satz zahl="2">Das Bundesministerium der Finanzen kann zulassen, daß die Kassensicherheit auf andere Weise gewährleistet wird.</satz>
+      </text>
+    </norm>
+    <norm id="78">
+      <bezeichnung>§ 78</bezeichnung>
+      <titel>Unvermutete Prüfungen</titel>
+      <text>
+        <satz zahl="1">Für Zahlungen oder Buchungen zuständige Stellen sind mindestens jährlich, für die Verwaltung von Vorräten zuständige Stellen mindestens alle zwei Jahre unvermutet zu prüfen.</satz>
+        <satz zahl="2">Das Bundesministerium der Finanzen kann Ausnahmen zulassen.</satz>
+      </text>
+    </norm>
+    <norm id="79">
+      <bezeichnung>§ 79</bezeichnung>
+      <titel>Bundeskassen, Verwaltungsvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Die Aufgaben der Kassen bei der Annahme und der Leistung von Zahlungen für den Bund werden für alle Stellen innerhalb und außerhalb der Bundesverwaltung von den Bundeskassen wahrgenommen, soweit es sich nicht um die Erhebung von Steuern handelt, die von den Landesfinanzbehörden verwaltet werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Zentralkasse besteht beim Bundesministerium der Finanzen.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann bestimmen, dass die Zentralkasse bei einer Bundesbehörde seines Geschäftsbereichs eingerichtet wird.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Bundeskassen sind bei der Generalzolldirektion zu errichten.</absatz>
+        <absatz zahl="(4)">Das Bundesministerium der Finanzen regelt das Nähere
+          <nummer zahl="1.">über die Einrichtung, den Zuständigkeitsbereich und das Verwaltungsverfahren der für Zahlungen und Buchungen zuständigen Stellen des Bundes im Benehmen mit dem zuständigen Bundesministerium,</nummer>
+          <nummer zahl="2.">über die Einrichtung der Bücher und Belege im Einvernehmen mit dem Bundesrechnungshof.</nummer>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Das Bundesministerium der Finanzen kann im Einvernehmen mit dem Bundesrechnungshof Vereinfachungen für die Buchführung und die Belegung der Buchungen allgemein anordnen.</satz>
+          <satz zahl="2">Der Bundesrechnungshof kann im Einvernehmen mit dem zuständigen Bundesministerium im Einzelfall Vereinfachungen zulassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="80">
+      <bezeichnung>§ 80</bezeichnung>
+      <titel>Rechnungslegung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die zuständigen Stellen haben für jedes Haushaltsjahr auf der Grundlage der abgeschlossenen Bücher Rechnung zu legen.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann im Einvernehmen mit dem Bundesrechnungshof bestimmen, daß für einen anderen Zeitraum Rechnung zu legen ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">(weggefallen)</absatz>
+        <absatz zahl="(3)">Auf der Grundlage der abgeschlossenen Bücher stellt das Bundesministerium der Finanzen für jedes Haushaltsjahr die Haushaltsrechnung und die Vermögensrechnung auf.</absatz>
+      </text>
+    </norm>
+    <norm id="81">
+      <bezeichnung>§ 81</bezeichnung>
+      <titel>Gliederung der Haushaltsrechnung</titel>
+      <text>
+        <absatz zahl="(1)">In der Haushaltsrechnung sind die Einnahmen und Ausgaben nach der in § <verweis norm="§ 71">71</verweis> bezeichneten Ordnung den Ansätzen des Haushaltsplans unter Berücksichtigung der Haushaltsreste und der Vorgriffe gegenüberzustellen.</absatz>
+        <absatz zahl="(2)">Bei den einzelnen Titeln und entsprechend bei den Schlußsummen sind besonders anzugeben:
+          <nummer zahl="1.">bei den Einnahmen:
+            <litera buchstabe="a)">die Ist-Einnahmen,</litera>
+            <litera buchstabe="b)">die zu übertragenden Einnahmereste,</litera>
+            <litera buchstabe="c)">die Summe der Ist-Einnahmen und der zu übertragenden Einnahmereste,</litera>
+            <litera buchstabe="d)">die vermögenswirksamen Beträge der Ist-Einnahmen, soweit eine Vermögensbuchführung besteht,</litera>
+            <litera buchstabe="e)">die veranschlagten Einnahmen,</litera>
+            <litera buchstabe="f)">die aus dem Vorjahr übertragenen Einnahmereste,</litera>
+            <litera buchstabe="g)">die Summe der veranschlagten Einnahmen und der übertragenen Einnahmereste,</litera>
+            <litera buchstabe="h)">der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g;</litera>
+          </nummer>
+          <nummer zahl="2.">bei den Ausgaben:
+            <litera buchstabe="a)">die Ist-Ausgaben,</litera>
+            <litera buchstabe="b)">die zu übertragenden Ausgabereste oder die Vorgriffe,</litera>
+            <litera buchstabe="c)">die Summe der Ist-Ausgaben und der zu übertragenden Ausgabereste oder der Vorgriffe,</litera>
+            <litera buchstabe="d)">die vermögenswirksamen Beträge der Ist-Ausgaben, soweit eine Vermögensbuchführung besteht,</litera>
+            <litera buchstabe="e)">die veranschlagten Ausgaben,</litera>
+            <litera buchstabe="f)">die aus dem Vorjahr übertragenen Ausgabereste oder die Vorgriffe,</litera>
+            <litera buchstabe="g)">die Summe der veranschlagten Ausgaben und der übertragenen Ausgabereste oder der Vorgriffe,</litera>
+            <litera buchstabe="h)">der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g,</litera>
+            <litera buchstabe="i)">der Betrag der über- oder außerplanmäßigen Ausgaben sowie der Vorgriffe.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(3)">Für die jeweiligen Titel und entsprechend für die Schlußsummen ist die Höhe der eingegangenen Verpflichtungen und der Geldforderungen im Sinne des § <verweis norm="§ 71">71</verweis> Abs. 1 Satz 2 besonders anzugeben.</absatz>
+        <absatz zahl="(4)">In den Fällen des § <verweis norm="§ 25">25</verweis> Abs. 2 ist die Verminderung des Kreditbedarfs zugleich mit dem Nachweis des Überschusses darzustellen.</absatz>
+      </text>
+    </norm>
+    <norm id="82">
+      <bezeichnung>§ 82</bezeichnung>
+      <titel>Kassenmäßiger Abschluß</titel>
+      <text>In dem kassenmäßigen Abschluß sind nachzuweisen:
+        <nummer zahl="1.">
+          <litera buchstabe="a)">die Summe der Ist-Einnahmen,</litera>
+          <litera buchstabe="b)">die Summe der Ist-Ausgaben,</litera>
+          <litera buchstabe="c)">der Unterschied aus Buchstabe a und Buchstabe b (kassenmäßiges Jahresergebnis),</litera>
+          <litera buchstabe="d)">die haushaltsmäßig noch nicht abgewickelten kassenmäßigen Jahresergebnisse früherer Jahre,</litera>
+          <litera buchstabe="e)">das kassenmäßige Gesamtergebnis aus Buchstabe c und Buchstabe d;</litera>
+        </nummer>
+        <nummer zahl="2.">
+          <litera buchstabe="a)">die Summe der Ist-Einnahmen mit Ausnahme der Einnahmen aus Krediten vom Kreditmarkt, der Entnahmen aus Rücklagen, der Einnahmen aus kassenmäßigen Überschüssen und der Münzeinnahmen,</litera>
+          <litera buchstabe="b)">die Summe der Ist-Ausgaben mit Ausnahme der Ausgaben zur Schuldentilgung am Kreditmarkt, der Zuführungen an Rücklagen und der Ausgaben zur Deckung eines kassenmäßigen Fehlbetrags,</litera>
+          <litera buchstabe="c)">der Finanzierungssaldo aus Buchstabe a und Buchstabe b.</litera>
+        </nummer>
+      </text>
+    </norm>
+    <norm id="83">
+      <bezeichnung>§ 83</bezeichnung>
+      <titel>Haushaltsabschluß</titel>
+      <text>In dem Haushaltsabschluß sind nachzuweisen:
+        <nummer zahl="1.">
+          <litera buchstabe="a)">das kassenmäßige Jahresergebnis nach § <verweis norm="§ 82">82</verweis> Nr. 1 Buchstabe c,</litera>
+          <litera buchstabe="b)">das kassenmäßige Gesamtergebnis nach § <verweis norm="§ 82">82</verweis> Nr. 1 Buchstabe e;</litera>
+        </nummer>
+        <nummer zahl="2.">
+          <litera buchstabe="a)">die aus dem Vorjahr übertragenen Einnahmereste und Ausgabereste,</litera>
+          <litera buchstabe="b)">die in das folgende Haushaltsjahr zu übertragenden Einnahmereste und Ausgabereste,</litera>
+          <litera buchstabe="c)">der Unterschied aus Buchstabe a und Buchstabe b,</litera>
+          <litera buchstabe="d)">das rechnungsmäßige Jahresergebnis aus Nummer 1 Buchstabe a und Nummer 2 Buchstabe c,</litera>
+          <litera buchstabe="e)">das rechnungsmäßige Gesamtergebnis aus Nummer 1 Buchstabe b und Nummer 2 Buchstabe b;</litera>
+        </nummer>
+        <nummer zahl="3.">die Höhe der eingegangenen Verpflichtungen und der Geldforderungen im Sinne des § <verweis norm="§ 71">71</verweis> Abs. 1 Satz 2.</nummer>
+      </text>
+    </norm>
+    <norm id="84">
+      <bezeichnung>§ 84</bezeichnung>
+      <titel>Abschlußbericht</titel>
+      <text>Der kassenmäßige Abschluß und der Haushaltsabschluß sind in einem Bericht zu erläutern.</text>
+    </norm>
+    <norm id="85">
+      <bezeichnung>§ 85</bezeichnung>
+      <titel>Übersichten zur Haushaltsrechnung</titel>
+      <text>Der Haushaltsrechnung sind Übersichten beizufügen über
+        <nummer zahl="1.">die über- und außerplanmäßigen Ausgaben einschließlich der Vorgriffe und ihre Begründung,</nummer>
+        <nummer zahl="2.">die Einnahmen und Ausgaben sowie den Bestand an Sondervermögen und Rücklagen,</nummer>
+        <nummer zahl="3.">den Jahresabschluß bei Bundesbetrieben,</nummer>
+        <nummer zahl="4.">die Gesamtbeträge der nach § <verweis norm="§ 59">59</verweis> erlassenen Ansprüche nach Geschäftsbereichen,</nummer>
+        <nummer zahl="5.">die nicht veranschlagten Einnahmen aus der Veräußerung von Vermögensgegenständen.</nummer>
+      </text>
+    </norm>
+    <norm id="86">
+      <bezeichnung>§ 86</bezeichnung>
+      <titel>Vermögensrechnung</titel>
+      <text>In der Vermögensrechnung sind der Bestand des Vermögens und der Schulden zu Beginn des Haushaltsjahres, die Veränderungen während des Haushaltsjahres und der Bestand zum Ende des Haushaltsjahres nachzuweisen.</text>
+    </norm>
+    <norm id="87">
+      <bezeichnung>§ 87</bezeichnung>
+      <titel>Rechnungslegung der Bundesbetriebe</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bundesbetriebe, die nach den Regeln der kaufmännischen doppelten Buchführung buchen, stellen einen Jahresabschluß sowie einen Lagebericht in entsprechender Anwendung der Vorschrift des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 264">264</verweis> Abs. 1 Satz 1 des Handelsgesetzbuchs auf.</satz>
+          <satz zahl="2">Das zuständige Bundesministerium kann im Einvernehmen mit dem Bundesministerium der Finanzen auf die Aufstellung des Lageberichts verzichten.</satz>
+          <satz zahl="3">Die §§ <verweis norm="§ 80">80</verweis> bis <verweis norm="§ 85">85</verweis> sollen angewandt werden, soweit sie mit den Regeln der kaufmännischen doppelten Buchführung zu vereinbaren sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ist eine Betriebsbuchführung eingerichtet, so ist die Betriebsergebnisabrechnung dem Bundesministerium der Finanzen und dem Bundesrechnungshof zu übersenden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Teil V</bezeichnung>
+      <titel>Rechnungsprüfung</titel>
+    </gliederung>
+    <norm id="88">
+      <bezeichnung>§ 88</bezeichnung>
+      <titel>Aufgaben des Bundesrechnungshofes</titel>
+      <text>
+        <absatz zahl="(1)">Die gesamte Haushalts- und Wirtschaftsführung des Bundes einschließlich seiner Sondervermögen und Betriebe wird von dem Bundesrechnungshof nach Maßgabe der folgenden Bestimmungen geprüft.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Bundesrechnungshof kann auf Grund von Prüfungserfahrungen den Bundestag, den Bundesrat, die Bundesregierung und einzelne Bundesministerien beraten.</satz>
+          <satz zahl="2">Soweit der Bundesrechnungshof den Bundestag oder den Bundesrat berät, unterrichtet er gleichzeitig die Bundesregierung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="89">
+      <bezeichnung>§ 89</bezeichnung>
+      <titel>Prüfung</titel>
+      <text>
+        <absatz zahl="(1)">Der Bundesrechnungshof prüft
+          <nummer zahl="1.">die Einnahmen, Ausgaben, Verpflichtungen zur Leistung von Ausgaben, das Vermögen und die Schulden,</nummer>
+          <nummer zahl="2.">Maßnahmen, die sich finanziell auswirken können,</nummer>
+          <nummer zahl="3.">Verwahrungen und Vorschüsse,</nummer>
+          <nummer zahl="4.">die Verwendung der Mittel, die zur Selbstbewirtschaftung zugewiesen sind.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Der Bundesrechnungshof kann nach seinem Ermessen die Prüfung beschränken und Rechnungen ungeprüft lassen.</absatz>
+      </text>
+      <fussnoten>(+++ § 89: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="90">
+      <bezeichnung>§ 90</bezeichnung>
+      <titel>Inhalt der Prüfung</titel>
+      <text>Die Prüfung erstreckt sich auf die Einhaltung der für die Haushalts- und Wirtschaftsführung geltenden Vorschriften und Grundsätze, insbesondere darauf, ob
+        <nummer zahl="1.">das Haushaltsgesetz und der Haushaltsplan eingehalten worden sind,</nummer>
+        <nummer zahl="2.">die Einnahmen und Ausgaben begründet und belegt sind und die Haushaltsrechnung und die Vermögensrechnung ordnungsgemäß aufgestellt sind,</nummer>
+        <nummer zahl="3.">wirtschaftlich und sparsam verfahren wird,</nummer>
+        <nummer zahl="4.">die Aufgabe mit geringerem Personal- oder Sachaufwand oder auf andere Weise wirksamer erfüllt werden kann.</nummer>
+      </text>
+      <fussnoten>(+++ § 90: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="91">
+      <bezeichnung>§ 91</bezeichnung>
+      <titel>Prüfung bei Stellen außerhalb der Bundesverwaltung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bundesrechnungshof ist vorbehaltlich anderer gesetzlicher Regelung berechtigt, bei Stellen außerhalb der Bundesverwaltung zu prüfen, wenn sie
+            <nummer zahl="1.">Teile des Bundeshaushaltsplans ausführen oder vom Bund Ersatz von Aufwendungen erhalten,</nummer>
+            <nummer zahl="2.">Bundesmittel oder Vermögensgegenstände des Bundes verwalten,</nummer>
+            <nummer zahl="3.">vom Bund Zuwendungen erhalten,</nummer>
+            <nummer zahl="4.">als juristische Personen des privaten Rechts, an denen der Bund einschließlich seiner Sondervermögen unmittelbar oder mittelbar mit Mehrheit beteiligt ist, nicht im Wettbewerb stehen, bestimmungsgemäß ganz oder überwiegend öffentliche Aufgaben erfüllen oder diesem Zweck dienen und hierfür Haushaltsmittel oder Gewährleistungen des Bundes oder eines seiner Sondervermögen erhalten oder</nummer>
+            <nummer zahl="5.">Finanzierungsmittel bewirtschaften, die der Bund den Ländern zweckgebunden zur Erfüllung von Länderaufgaben zugewiesen hat.</nummer>
+          </satz>
+          <satz zahl="2">Leiten diese Stellen die Mittel an Dritte weiter, so kann der Bundesrechnungshof auch bei diesen prüfen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Prüfung erstreckt sich auf die bestimmungsmäßige und wirtschaftliche Verwaltung und Verwendung.</satz>
+          <satz zahl="2">Bei Zuwendungen kann sie sich auch auf die sonstige Haushalts- und Wirtschaftsführung des Empfängers erstrecken, soweit es der Bundesrechnungshof für seine Prüfung für notwendig hält.</satz>
+        </absatz>
+        <absatz zahl="(3)">Bei der Gewährung von Krediten aus Haushaltsmitteln sowie bei der Übernahme von Bürgschaften, Garantien oder sonstigen Gewährleistungen durch den Bund kann der Bundesrechnungshof bei den Beteiligten prüfen, ob sie ausreichende Vorkehrungen gegen Nachteile für den Bund getroffen oder ob die Voraussetzungen für eine Inanspruchnahme des Bundes vorgelegen haben.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Bei den juristischen Personen im Sinne des Absatzes 1 Satz 1 Nr. 4 erstreckt sich die Prüfung auf die gesamte Haushalts- und Wirtschaftsführung.</satz>
+          <satz zahl="2">Handelt es sich bei der juristischen Person des privaten Rechts im Sinne des Absatzes 1 Satz 1 Nr. 4 um ein Unternehmen, erfolgt die Prüfung unter Beachtung kaufmännischer Grundsätze.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="92">
+      <bezeichnung>§ 92</bezeichnung>
+      <titel>Prüfung staatlicher Betätigung bei privatrechtlichen Unternehmen</titel>
+      <text>
+        <absatz zahl="(1)">Der Bundesrechnungshof prüft die Betätigung des Bundes bei Unternehmen in einer Rechtsform des privaten Rechts, an denen der Bund unmittelbar oder mittelbar beteiligt ist, unter Beachtung kaufmännischer Grundsätze.</absatz>
+        <absatz zahl="(2)">Absatz 1 gilt entsprechend bei Genossenschaften, in denen der Bund Mitglied ist.</absatz>
+      </text>
+      <fussnoten>(+++ § 92: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="93">
+      <bezeichnung>§ 93</bezeichnung>
+      <titel>Gemeinsame Prüfung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist für die Prüfung sowohl der Bundesrechnungshof als auch ein Landesrechnungshof zuständig, so soll gemeinsam geprüft werden.</satz>
+          <satz zahl="2">Soweit nicht Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 114">114</verweis> Abs. 2 Satz 1 des Grundgesetzes die Prüfung durch den Bundesrechnungshof vorschreibt, kann der Bundesrechnungshof durch Vereinbarung Prüfungsaufgaben auf die Landesrechnungshöfe übertragen.</satz>
+          <satz zahl="3">Der Bundesrechnungshof kann durch Vereinbarung auch Prüfungsaufgaben von den Landesrechnungshöfen übernehmen.</satz>
+        </absatz>
+        <absatz zahl="(1a)">In den in § <verweis norm="§ 91">91</verweis> Absatz 1 Satz 1 Nummer 5 genannten Fällen hat der Bundesrechnungshof seine Prüfungen im Benehmen mit den jeweils zuständigen Landesrechnungshöfen durchzuführen.</absatz>
+        <absatz zahl="(2)">Der Bundesrechnungshof kann durch Vereinbarung mit ausländischen oder über- oder zwischenstaatlichen Prüfungsbehörden die Durchführung einzelner Prüfungen übertragen oder übernehmen, sowie Prüfungsaufgaben für über- oder zwischenstaatliche Einrichtungen übernehmen, wenn er durch völkerrechtliche Verträge oder Verwaltungsabkommen oder durch die Bundesregierung dazu ermächtigt wird.</absatz>
+      </text>
+      <fussnoten>(+++ § 93: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="94">
+      <bezeichnung>§ 94</bezeichnung>
+      <titel>Zeit und Art der Prüfung</titel>
+      <text>
+        <absatz zahl="(1)">Der Bundesrechnungshof bestimmt Zeit und Art der Prüfung und läßt erforderliche örtliche Erhebungen durch Beauftragte vornehmen.</absatz>
+        <absatz zahl="(2)">Der Bundesrechnungshof kann Sachverständige hinzuziehen.</absatz>
+      </text>
+      <fussnoten>(+++ § 94: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="95">
+      <bezeichnung>§ 95</bezeichnung>
+      <titel>Auskunftspflicht</titel>
+      <text>
+        <absatz zahl="(1)">Unterlagen, die der Bundesrechnungshof zur Erfüllung seiner Aufgaben für erforderlich hält, sind ihm auf Verlangen innerhalb einer bestimmten Frist zu übersenden oder seinen Beauftragten vorzulegen.</absatz>
+        <absatz zahl="(2)">Dem Bundesrechnungshof und seinen Beauftragten sind die erbetenen Auskünfte zu erteilen.</absatz>
+        <absatz zahl="(3)">Die Vorlage- und Auskunftspflicht nach den Absätzen 1 und 2 umfasst auch elektronisch gespeicherte Daten sowie deren automatisierten Abruf.</absatz>
+      </text>
+      <fussnoten>(+++ § 95: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="95a">
+      <bezeichnung>§ 95a</bezeichnung>
+      <titel>Prüfungsanordnung und Entfall der aufschiebenden Wirkung</titel>
+      <text>Erlässt der Bundesrechnungshof zur Durchsetzung seiner Rechte nach § <verweis norm="§ 94">94</verweis> Absatz 1 und § <verweis norm="§ 95">95</verweis> Anordnungen, so hat die Anfechtungsklage hiergegen keine aufschiebende Wirkung.</text>
+    </norm>
+    <norm id="96">
+      <bezeichnung>§ 96</bezeichnung>
+      <titel>Prüfungsergebnis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bundesrechnungshof teilt das Prüfungsergebnis den zuständigen Dienststellen zur Äußerung innerhalb einer von ihm zu bestimmenden Frist mit.</satz>
+          <satz zahl="2">Er kann es auch anderen Dienststellen und dem Haushaltsausschuß des Deutschen Bundestages mitteilen, soweit er dies aus besonderen Gründen für erforderlich hält.</satz>
+        </absatz>
+        <absatz zahl="(2)">Prüfungsergebnisse von grundsätzlicher oder erheblicher finanzieller Bedeutung teilt der Bundesrechnungshof dem Bundesministerium der Finanzen mit.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Bundesrechnungshof ist zu hören, wenn die Verwaltung Ansprüche des Bundes, die in Prüfungsmitteilungen erörtert worden sind, nicht verfolgen will.</satz>
+          <satz zahl="2">Er kann auf die Anhörung verzichten.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Bundesrechnungshof kann Dritten durch Auskunft, Akteneinsicht oder in sonstiger Weise Zugang zu dem Prüfungsergebnis gewähren, wenn dieses abschließend festgestellt wurde.</satz>
+          <satz zahl="2">Gleiches gilt für Berichte, wenn diese abschließend vom Parlament beraten wurden.</satz>
+          <satz zahl="3">Zum Schutz des Prüfungs- und Beratungsverfahrens wird Zugang zu den zur Prüfungs- und Beratungstätigkeit geführten Akten nicht gewährt.</satz>
+          <satz zahl="4">Satz 3 gilt auch für die entsprechenden Akten bei den geprüften Stellen.</satz>
+        </absatz>
+      </text>
+      <fussnoten>(+++ § 96: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="97">
+      <bezeichnung>§ 97</bezeichnung>
+      <titel>Bemerkungen</titel>
+      <text>
+        <absatz zahl="(1)">Der Bundesrechnungshof faßt das Ergebnis seiner Prüfung, soweit es für die Entlastung der Bundesregierung wegen der Haushaltsrechnung und der Vermögensrechnung von Bedeutung sein kann, jährlich für den Bundestag und den Bundesrat in Bemerkungen zusammen, die er dem Bundestag, dem Bundesrat und der Bundesregierung zuleitet.</absatz>
+        <absatz zahl="(2)">In den Bemerkungen ist insbesondere mitzuteilen,
+          <nummer zahl="1.">ob die in der Haushaltsrechnung und der Vermögensrechnung und die in den Büchern aufgeführten Beträge übereinstimmen und die geprüften Einnahmen und Ausgaben ordnungsgemäß belegt sind,</nummer>
+          <nummer zahl="2.">in welchen Fällen von Bedeutung die für die Haushalts- und Wirtschaftsführung geltenden Vorschriften und Grundsätze nicht beachtet worden sind,</nummer>
+          <nummer zahl="3.">welche wesentlichen Beanstandungen sich aus der Prüfung der Betätigung bei Unternehmen mit eigener Rechtspersönlichkeit ergeben haben,</nummer>
+          <nummer zahl="4.">welche Maßnahmen für die Zukunft empfohlen werden.</nummer>
+        </absatz>
+        <absatz zahl="(3)">In die Bemerkungen können Feststellungen auch über spätere oder frühere Haushaltsjahre aufgenommen werden.</absatz>
+        <absatz zahl="(4)">Bemerkungen zu geheimzuhaltenden Angelegenheiten werden den Präsidenten des Bundestages und des Bundesrates sowie dem Bundeskanzler und dem Bundesministerium der Finanzen mitgeteilt.</absatz>
+        <absatz zahl="(5)">Der Bundesrechnungshof veröffentlicht seine Bemerkungen außer in den Fällen des Absatzes 4 unverzüglich nach Zuleitung im Internet.</absatz>
+      </text>
+      <fussnoten>(+++ § 97: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="98">
+      <bezeichnung>§ 98</bezeichnung>
+      <titel>Aufforderung zum Schadenausgleich</titel>
+      <text>Der Bundesrechnungshof macht der zuständigen Stelle unverzüglich Mitteilung, wenn nach seiner Auffassung ein Schadenersatzanspruch geltend zu machen ist.</text>
+      <fussnoten>(+++ § 98: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="99">
+      <bezeichnung>§ 99</bezeichnung>
+      <titel>Angelegenheiten von besonderer Bedeutung</titel>
+      <text>
+        <satz zahl="1">Über Angelegenheiten von besonderer Bedeutung kann der Bundesrechnungshof den Bundestag, den Bundesrat und die Bundesregierung jederzeit unterrichten.</satz>
+        <satz zahl="2">Berichtet er dem Bundestag und dem Bundesrat, so unterrichtet er gleichzeitig die Bundesregierung.</satz>
+        <satz zahl="3">Der Bundesrechnungshof veröffentlicht seine Berichte zu Angelegenheiten von besonderer Bedeutung unverzüglich nach Zuleitung im Internet.</satz>
+      </text>
+      <fussnoten>(+++ § 99: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="100">
+      <bezeichnung>§ 100</bezeichnung>
+      <titel>Prüfungsämter</titel>
+      <text>
+        <satz zahl="1">Der Bundesrechnungshof kann zur Vorbereitung, Unterstützung und Ergänzung seiner Prüfungstätigkeit Prüfungsaufgaben durch Prüfungsämter, die seiner Dienst- und Fachaufsicht unterstellt sind, wahrnehmen lassen.</satz>
+        <satz zahl="2">Diese führen die Prüfungsaufgaben in entsprechender Anwendung der für den Bundesrechnungshof geltenden Bestimmungen nach den Weisungen des Bundesrechnungshofes durch.</satz>
+      </text>
+      <fussnoten>(+++ § 100: Zur Anwendung vgl. § 55 Abs. 1 Satz 2 EinSiG +++)</fussnoten>
+    </norm>
+    <norm id="101">
+      <bezeichnung>§ 101</bezeichnung>
+      <titel>Rechnung des Bundesrechnungshofes</titel>
+      <text>Die Rechnung des Bundesrechnungshofes wird von dem Bundestag und dem Bundesrat geprüft, die auch die Entlastung erteilen.</text>
+    </norm>
+    <norm id="102">
+      <bezeichnung>§ 102</bezeichnung>
+      <titel>Unterrichtung des Bundesrechnungshofes</titel>
+      <text>
+        <absatz zahl="(1)">Der Bundesrechnungshof ist unverzüglich zu unterrichten, wenn
+          <nummer zahl="1.">oberste Bundesbehörden allgemeine Vorschriften erlassen oder erläutern, welche die Bewirtschaftung der Haushaltsmittel des Bundes betreffen oder sich auf dessen Einnahmen und Ausgaben auswirken,</nummer>
+          <nummer zahl="2.">den Bundeshaushalt berührende Verwaltungseinrichtungen oder Bundesbetriebe geschaffen, wesentlich geändert oder aufgelöst werden,</nummer>
+          <nummer zahl="3.">unmittelbare Beteiligungen des Bundes oder mittelbare Beteiligungen im Sinne des § <verweis norm="§ 65">65</verweis> Abs. 3 an Unternehmen begründet, wesentlich geändert oder aufgegeben werden,</nummer>
+          <nummer zahl="4.">Vereinbarungen zwischen dem Bund und einer Stelle außerhalb der Bundesverwaltung oder zwischen obersten Bundesbehörden über die Bewirtschaftung von Haushaltsmitteln des Bundes getroffen werden,</nummer>
+          <nummer zahl="5.">von den obersten Bundesbehörden organisatorische oder sonstige Maßnahmen von erheblicher finanzieller Tragweite getroffen werden.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Dem Bundesrechnungshof sind auf Anforderung Vorschriften oder Erläuterungen der in Absatz 1 Nr. 1 genannten Art auch dann mitzuteilen, wenn andere Stellen des Bundes sie erlassen.</absatz>
+        <absatz zahl="(3)">Der Bundesrechnungshof kann sich jederzeit zu den in den Absätzen 1 und 2 genannten Maßnahmen äußern.</absatz>
+      </text>
+    </norm>
+    <norm id="103">
+      <bezeichnung>§ 103</bezeichnung>
+      <titel>Anhörung des Bundesrechnungshofes</titel>
+      <text>
+        <absatz zahl="(1)">Der Bundesrechnungshof ist vor dem Erlaß von Verwaltungsvorschriften zur Durchführung der Bundeshaushaltsordnung zu hören.</absatz>
+        <absatz zahl="(2)">Zu den Verwaltungsvorschriften im Sinne des Absatzes 1 gehören auch allgemeine Dienstanweisungen über die Verwaltung der Kassen und Zahlstellen, über die Buchführung und den Nachweis des Vermögens.</absatz>
+        <absatz zahl="(3)">Vor der Beschlußfassung über den Erlaß oder die Änderung von Vorschriften über das Haushaltswesen einschließlich der Rechnungsprüfung bei über- oder zwischenstaatlichen Einrichtungen, deren Mitglied die Bundesrepublik Deutschland ist, soll das zuständige Bundesministerium den Bundesrechnungshof hören.</absatz>
+      </text>
+    </norm>
+    <norm id="104">
+      <bezeichnung>§ 104</bezeichnung>
+      <titel>Prüfung der juristischen Personen des privaten Rechts</titel>
+      <text>
+        <absatz zahl="(1)">Der Bundesrechnungshof prüft die Haushalts- und Wirtschaftsführung der juristischen Personen des privaten Rechts, wenn
+          <nummer zahl="1.">sie auf Grund eines Gesetzes vom Bund Zuschüsse erhalten oder eine Garantieverpflichtung des Bundes gesetzlich begründet ist oder</nummer>
+          <nummer zahl="2.">sie vom Bund oder einer vom Bund bestellten Person allein oder überwiegend verwaltet werden oder</nummer>
+          <nummer zahl="3.">mit dem Bundesrechnungshof eine Prüfung durch ihn vereinbart ist oder</nummer>
+          <nummer zahl="4.">sie nicht Unternehmen sind und in ihrer Satzung mit Zustimmung des Bundesrechnungshofes eine Prüfung durch ihn vorgesehen ist.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 ist auf die vom Bund verwalteten Treuhandvermögen anzuwenden.</absatz>
+        <absatz zahl="(3)">Steht dem Bund vom Gewinn eines Unternehmens, an dem er nicht beteiligt ist, mehr als der vierte Teil zu, so prüft der Bundesrechnungshof den Abschluß und die Geschäftsführung daraufhin, ob die Interessen des Bundes nach den bestehenden Bestimmungen gewahrt worden sind.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Teil VI</bezeichnung>
+      <titel>Bundesunmittelbare juristische Personen
+des öffentlichen Rechts</titel>
+    </gliederung>
+    <norm id="105">
+      <bezeichnung>§ 105</bezeichnung>
+      <titel>Grundsatz</titel>
+      <text>
+        <absatz zahl="(1)">Für bundesunmittelbare juristische Personen des öffentlichen Rechts gelten
+          <nummer zahl="1.">die §§ <verweis norm="§ 106">106</verweis> bis <verweis norm="§ 110">110</verweis>,</nummer>
+          <nummer zahl="2.">die §§ <verweis norm="§ 1">1</verweis> bis <verweis norm="§ 87">87</verweis> entsprechend,</nummer>
+soweit nicht durch Gesetz oder auf Grund eines Gesetzes etwas anderes bestimmt ist.
+        </absatz>
+        <absatz zahl="(2)">Für bundesunmittelbare juristische Personen des öffentlichen Rechts kann das zuständige Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesrechnungshof Ausnahmen von den in Absatz 1 bezeichneten Vorschriften zulassen, soweit kein erhebliches finanzielles Interesse des Bundes besteht.</absatz>
+      </text>
+    </norm>
+    <norm id="106">
+      <bezeichnung>§ 106</bezeichnung>
+      <titel>Haushaltsplan</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das zur Geschäftsführung berufene Organ einer bundesunmittelbaren juristischen Person des öffentlichen Rechts hat vor Beginn jedes Haushaltsjahres einen Haushaltsplan festzustellen.</satz>
+          <satz zahl="2">Er muß alle im Haushaltsjahr zu erwartenden Einnahmen, voraussichtlich zu leistenden Ausgaben und voraussichtlich benötigten Verpflichtungsermächtigungen enthalten und ist in Einnahme und Ausgabe auszugleichen.</satz>
+          <satz zahl="3">In den Haushaltsplan dürfen nur die Ausgaben und Verpflichtungsermächtigungen eingestellt werden, die zur Erfüllung der Aufgaben der juristischen Person notwendig sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Hat die juristische Person neben dem zur Geschäftsführung berufenen Organ ein besonderes Beschlußorgan, das in wichtigen Verwaltungsangelegenheiten zu entscheiden oder zuzustimmen oder die Geschäftsführung zu überwachen hat, so hat dieses den Haushaltsplan festzustellen.</satz>
+          <satz zahl="2">Das zur Geschäftsführung berufene Organ hat den Entwurf dem Beschlußorgan vorzulegen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="107">
+      <bezeichnung>§ 107</bezeichnung>
+      <titel>Umlagen, Beiträge</titel>
+      <text>Ist die bundesunmittelbare juristische Person des öffentlichen Rechts berechtigt, von ihren Mitgliedern Umlagen oder Beiträge zu erheben, so ist die Höhe der Umlagen oder der Beiträge für das neue Haushaltsjahr gleichzeitig mit der Feststellung des Haushaltsplans festzusetzen.</text>
+    </norm>
+    <norm id="108">
+      <bezeichnung>§ 108</bezeichnung>
+      <titel>Genehmigung des Haushaltsplans</titel>
+      <text>
+        <satz zahl="1">Der Haushaltsplan und die Festsetzung der Umlagen oder der Beiträge bedürfen bei bundesunmittelbaren juristischen Personen des öffentlichen Rechts der Genehmigung des zuständigen Bundesministeriums.</satz>
+        <satz zahl="2">Die Festsetzung der Umlagen oder der Beiträge bedarf außerdem der Genehmigung des Bundesministeriums der Finanzen.</satz>
+        <satz zahl="3">Der Haushaltsplan und der Beschluß über die Festsetzung der Umlagen oder der Beiträge sind dem zuständigen Bundesministerium spätestens einen Monat vor Beginn des Haushaltsjahres vorzulegen.</satz>
+        <satz zahl="4">Der Haushaltsplan und der Beschluß können nur gleichzeitig in Kraft treten.</satz>
+      </text>
+    </norm>
+    <norm id="109">
+      <bezeichnung>§ 109</bezeichnung>
+      <titel>Rechnungslegung, Prüfung, Entlastung</titel>
+      <text>
+        <absatz zahl="(1)">Nach Ende des Haushaltsjahres hat das zur Geschäftsführung berufene Organ der bundesunmittelbaren juristischen Person des öffentlichen Rechts eine Rechnung aufzustellen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Rechnung und die Haushalts- und Wirtschaftsführung der bundesunmittelbaren juristischen Person des öffentlichen Rechts sind, unbeschadet einer Prüfung durch den Bundesrechnungshof nach § <verweis norm="§ 111">111</verweis>, von durch Gesetz oder Satzung bestimmten Stellen zu prüfen.</satz>
+          <satz zahl="2">Die Satzungsvorschrift über die Durchführung der Prüfung bedarf der Zustimmung des zuständigen Bundesministeriums im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesrechnungshof.</satz>
+          <satz zahl="3">Die Ergebnisse der Prüfung sind dem Bundesrechnungshof vorzulegen.</satz>
+          <satz zahl="4">Er kann zulassen, daß die Prüfung beschränkt wird.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Entlastung erteilt das zuständige Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen.</satz>
+          <satz zahl="2">Ist ein besonderes Beschlußorgan vorhanden, obliegt ihm die Entlastung; die Entlastung bedarf dann der Genehmigung des zuständigen Bundesministeriums und des Bundesministeriums der Finanzen.</satz>
+        </absatz>
+      </text>
+      <fussnoten>(+++ § 109 Abs. 2: Zur Nichtanwendung vgl. § 37 Abs. 4 Satz 3 FFG 2017 +++) (+++ § 109 Abs. 3: Zur Nichtanwendung vgl. § 8 Abs. 2 Satz 2 FFG 2017 +++)</fussnoten>
+    </norm>
+    <norm id="110">
+      <bezeichnung>§ 110</bezeichnung>
+      <titel>Wirtschaftsplan</titel>
+      <text>
+        <satz zahl="1">Bundesunmittelbare juristische Personen des öffentlichen Rechts, bei denen ein Wirtschaften nach Einnahmen und Ausgaben des Haushaltsplans nicht zweckmäßig ist, haben einen Wirtschaftsplan aufzustellen.</satz>
+        <satz zahl="2">Buchen sie nach den Regeln der kaufmännischen doppelten Buchführung, stellen sie einen Jahresabschluß sowie einen Lagebericht in entsprechender Anwendung der Vorschrift des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 264">264</verweis> Abs. 1 Satz 1 des Handelsgesetzbuchs auf.</satz>
+      </text>
+    </norm>
+    <norm id="111">
+      <bezeichnung>§ 111</bezeichnung>
+      <titel>Prüfung durch den Bundesrechnungshof</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Bundesrechnungshof prüft die Haushalts- und Wirtschaftsführung der bundesunmittelbaren juristischen Personen des öffentlichen Rechts.</satz>
+          <satz zahl="2">Die §§ <verweis norm="§ 89">89</verweis> bis <verweis norm="§ 100">100</verweis>, <verweis norm="§ 102">102</verweis> und <verweis norm="§ 103">103</verweis> sind entsprechend anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für bundesunmittelbare juristische Personen des öffentlichen Rechts kann das zuständige Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesrechnungshof Ausnahmen von Absatz 1 zulassen, soweit kein erhebliches finanzielles Interesse des Bundes besteht.</satz>
+          <satz zahl="2">Die nach bisherigem Recht zugelassenen Ausnahmen bleiben unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="112">
+      <bezeichnung>§ 112</bezeichnung>
+      <titel>Sonderregelungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Auf die bundesunmittelbaren Träger der gesetzlichen Krankenversicherung, der sozialen Pflegeversicherung, der gesetzlichen Unfallversicherung und der gesetzlichen Rentenversicherung einschließlich der Alterssicherung der Landwirte sind nur die §§ <verweis norm="§ 17a">17a</verweis> und <verweis norm="§ 111">111</verweis> anzuwenden, und zwar nur dann, wenn sie auf Grund eines Bundesgesetzes vom Bund Zuschüsse erhalten oder eine Garantieverpflichtung des Bundes gesetzlich begründet ist.</satz>
+          <satz zahl="2">Auf die Verbände und Arbeitsgemeinschaften der in Satz 1 genannten Sozialversicherungsträger ist unabhängig von ihrer Rechtsform § <verweis norm="§ 111">111</verweis> anzuwenden, wenn Mitglieder dieser Verbände und Arbeitsgemeinschaften der Prüfung durch den Bundesrechnungshof unterliegen.</satz>
+          <satz zahl="3">Auf sonstige Vereinigungen auf dem Gebiet der Sozialversicherung finden die Vorschriften dieses Gesetzes keine Anwendung.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Auf Unternehmen in der Rechtsform einer bundesunmittelbaren juristischen Person des öffentlichen Rechts sind unabhängig von der Höhe der Beteiligung des Bundes § <verweis norm="§ 65">65</verweis> Abs. 1 Nr. 3 und 4 und Abs. 2, 3 und 4, § <verweis norm="§ 68">68</verweis> Abs. 1 und § <verweis norm="§ 69">69</verweis> entsprechend, § <verweis norm="§ 111">111</verweis> unmittelbar anzuwenden.</satz>
+          <satz zahl="2">Für Unternehmen in der Rechtsform einer juristischen Person des privaten Rechts, an denen die in Satz 1 genannten Unternehmen unmittelbar oder mittelbar mit Mehrheit beteiligt sind, gelten die §§ <verweis norm="§ 53">53</verweis> und <verweis norm="§ 54">54</verweis> des Haushaltsgrundsätzegesetzes und die §§ <verweis norm="§ 65">65</verweis> bis <verweis norm="§ 69">69</verweis> entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Teil VII</bezeichnung>
+      <titel>Sondervermögen</titel>
+    </gliederung>
+    <norm id="113">
+      <bezeichnung>§ 113</bezeichnung>
+      <titel>Grundsatz</titel>
+      <text>
+        <satz zahl="1">Auf Sondervermögen des Bundes sind die Teile I bis IV, VIII und IX dieses Gesetzes entsprechend anzuwenden, soweit nicht durch Gesetz oder auf Grund eines Gesetzes etwas anderes bestimmt ist.</satz>
+        <satz zahl="2">Der Bundesrechnungshof prüft die Haushalts- und Wirtschaftsführung der Sondervermögen, Teil V dieses Gesetzes ist entsprechend anzuwenden.</satz>
+      </text>
+      <fussnoten>(+++ § 113: Zur Anwendung vgl. § 5 Abs. 1 Satz 3 KInvFErrG +++)</fussnoten>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>Teil VIII</bezeichnung>
+      <titel>Entlastung</titel>
+    </gliederung>
+    <norm id="114">
+      <bezeichnung>§ 114</bezeichnung>
+      <titel>Entlastung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesministerium der Finanzen hat dem Bundestag und dem Bundesrat über alle Einnahmen und Ausgaben sowie über das Vermögen und die Schulden im Laufe des nächsten Rechnungsjahres zur Entlastung der Bundesregierung Rechnung zu legen (Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 114">114</verweis> Abs. 1 des Grundgesetzes).</satz>
+          <satz zahl="2">Der Bundesrechnungshof berichtet unmittelbar dem Bundestag, dem Bundesrat und der Bundesregierung.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Bundestag stellt unter Berücksichtigung der Stellungnahme des Bundesrates die wesentlichen Sachverhalte fest und beschließt über einzuleitende Maßnahmen.</absatz>
+        <absatz zahl="(3)">An den Bundesrechnungshof können einzelne Sachverhalte zur weiteren Aufklärung zurückverwiesen werden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Bundestag bestimmt einen Termin, zu dem die Bundesregierung über die eingeleiteten Maßnahmen dem Bundestag und dem Bundesrat zu berichten hat.</satz>
+          <satz zahl="2">Soweit Maßnahmen nicht zu dem beabsichtigten Erfolg geführt haben, können Bundestag oder Bundesrat die Sachverhalte wieder aufgreifen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Der Bundestag oder der Bundesrat kann bestimmte Sachverhalte ausdrücklich mißbilligen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090">
+      <bezeichnung>Teil IX</bezeichnung>
+      <titel>Übergangs- und Schlußbestimmungen</titel>
+    </gliederung>
+    <norm id="115">
+      <bezeichnung>§ 115</bezeichnung>
+      <titel>Öffentlich-rechtliche Dienst- oder Amtsverhältnisse</titel>
+      <text>Vorschriften dieses Gesetzes für Beamte sind auf andere öffentlich-rechtliche Dienst- oder Amtsverhältnisse entsprechend anzuwenden. § <verweis norm="§ 48">48</verweis> gilt nicht bei der Berufung zum Richter an einem obersten Bundesgericht.</text>
+    </norm>
+    <norm id="116">
+      <bezeichnung>§ 116</bezeichnung>
+      <titel>Endgültige Entscheidung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesministerium der Finanzen entscheidet in den Fällen des § <verweis norm="§ 37">37</verweis> Abs. 1 endgültig.</satz>
+          <satz zahl="2">Soweit dieses Gesetz in anderen Fällen Befugnisse des Bundesministeriums der Finanzen enthält, kann der zuständige Bundesminister über die Maßnahme des Bundesministeriums der Finanzen die Entscheidung der Bundesregierung einholen; die Bundesregierung entscheidet anstelle des Bundesministeriums der Finanzen endgültig.</satz>
+          <satz zahl="3">Entscheidet die Bundesregierung gegen oder ohne die Stimme des Bundesministers der Finanzen, so steht ihm ein Widerspruchsrecht zu.</satz>
+          <satz zahl="4">Das Nähere regelt die Geschäftsordnung der Bundesregierung.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Einwilligung des Bundesministeriums der Finanzen bedarf es ausnahmsweise nicht, wenn sofortiges Handeln zur Abwendung einer dem Bund drohenden unmittelbar bevorstehenden Gefahr erforderlich ist, das durch die Notlage gebotene Maß nicht überschritten wird und die Einwilligung nicht rechtzeitig eingeholt werden kann.</satz>
+          <satz zahl="2">Zu den getroffenen Maßnahmen ist die Genehmigung des Bundesministeriums der Finanzen unverzüglich einzuholen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="117">
+      <bezeichnung>§ 117</bezeichnung>
+      <titel>Berlin-Klausel</titel>
+      <text>Dieses Gesetz gilt nach Maßgabe des § <verweis norm="§ 13">13</verweis> Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.</text>
+    </norm>
+    <norm id="118">
+      <bezeichnung>§ 118</bezeichnung>
+      <text>-</text>
+    </norm>
+    <norm id="119">
+      <bezeichnung>§ 119</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>
+        <absatz zahl="(1)">Dieses Gesetz tritt am 1. Januar 1970 in Kraft.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">...</satz>
+          <satz zahl="2">Ferner treten diejenigen Vorschriften anderer Gesetze außer Kraft, die mit den Bestimmungen dieses Gesetzes nicht vereinbar sind.</satz>
+        </absatz>
+        <absatz zahl="(3)">Soweit in anderen Gesetzen auf die nach Absatz 2 aufgehobenen Bestimmungen Bezug genommen wird, treten an ihre Stelle die Vorschriften dieses Gesetzes.</absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

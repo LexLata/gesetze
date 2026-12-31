@@ -1,0 +1,683 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über die Finanzverwaltung</langtitel>
+    <kurztitel>FVG</kurztitel>
+    <fundstelle>BGBl I 1971, 1426, 1427</fundstelle>
+    <ausfertigung>1971-08-30</ausfertigung>
+    <stand>
+      <neugefasst>Neugefasst durch Bek. v. 4.4.2006 I 846, 1202;</neugefasst>
+      <aenderungsvermerk>zuletzt geändert durch Art. 5 G v. 8.12.2026 I Nr. 371</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Abschnitt I</bezeichnung>
+      <titel>Allgemeine Vorschriften</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Bundesfinanzbehörden</titel>
+      <text>Bundesfinanzbehörden sind
+        <nummer zahl="1.">als oberste Behörde:<zeilenumbruch/>das Bundesministerium der Finanzen;</nummer>
+        <nummer zahl="2.">als Oberbehörden:<zeilenumbruch/>das Bundeszentralamt für Steuern, das Informationstechnikzentrum Bund und die Generalzolldirektion;</nummer>
+        <nummer zahl="3.">als örtliche Behörden:<zeilenumbruch/>die Hauptzollämter einschließlich ihrer Dienststellen (Zollämter) und die Zollfahndungsämter.</nummer>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Landesfinanzbehörden</titel>
+      <text>
+        <absatz zahl="(1)">Landesfinanzbehörden sind
+          <nummer zahl="1.">als oberste Behörde:<zeilenumbruch/>die für die Finanzverwaltung zuständige oberste Landesbehörde;</nummer>
+          <nummer zahl="2.">Oberbehörden, soweit nach diesem Gesetz oder nach Landesrecht als Landesfinanzbehörden eingerichtet;</nummer>
+          <nummer zahl="3.">als Mittelbehörden, soweit eingerichtet:<zeilenumbruch/>die Oberfinanzdirektionen; anstelle der Oberfinanzdirektionen können Oberbehörden nach Nummer 2 oder andere nach Landesrecht eingerichtete Mittelbehörden treten;</nummer>
+          <nummer zahl="4.">als örtliche Behörden:<zeilenumbruch/>die Finanzämter.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Durch Rechtsverordnung der zuständigen Landesregierung kann ein Rechenzentrum der Landesfinanzverwaltung als Teil der für die Finanzverwaltung zuständigen obersten Landesbehörde, als Oberbehörde oder als Teil einer Oberbehörde, die nach Landesrecht als Landesfinanzbehörde nach Absatz 1 Nr. 2 oder 3 eingerichtet ist, als Teil einer Mittelbehörde, als Finanzamt oder als Teil eines Finanzamtes eingerichtet werden.</satz>
+          <satz zahl="2">Die Landesregierung kann die Ermächtigung durch Rechtsverordnung auf die für die Finanzverwaltung zuständige oberste Landesbehörde übertragen.</satz>
+          <satz zahl="3">Soweit ein Rechenzentrum der Finanzverwaltung eingerichtet ist, können ihm weitere Aufgaben, auch aus dem Geschäftsbereich einer anderen obersten Landesbehörde, übertragen werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Durch Rechtsverordnung der zuständigen Landesregierung können für Kassengeschäfte andere örtliche Landesbehörden zu Landesfinanzbehörden bestimmt werden (besondere Landesfinanzbehörden).</satz>
+          <satz zahl="2">Absatz 2 Satz 2 ist anzuwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2a">
+      <bezeichnung>§ 2a</bezeichnung>
+      <titel>Verzicht auf Mittelbehörden, Aufgabenwahrnehmung durch andere Finanzbehörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Durch Rechtsverordnung kann auf Mittelbehörden verzichtet werden.</satz>
+          <satz zahl="2">Die Rechtsverordnung erlässt für den Bereich von Aufgaben des Landes die zuständige Landesregierung.</satz>
+          <satz zahl="3">Die Landesregierung kann die Ermächtigung durch Rechtsverordnung auf die für die Finanzverwaltung zuständige oberste Landesbehörde übertragen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird auf Mittelbehörden verzichtet, gehen die diesen zugewiesenen Aufgaben der Landesfinanzverwaltung auf die oberste Behörde nach § <verweis norm="§ 2">2</verweis> Abs. 1 Nr. 1 über.</satz>
+          <satz zahl="2">Durch Rechtsverordnung der zuständigen Landesregierung können Landesaufgaben nach Satz 1 einer anderen Landesfinanzbehörde übertragen werden.</satz>
+          <satz zahl="3">Die Landesregierung kann die Ermächtigung durch Rechtsverordnung auf die für die Finanzverwaltung zuständige oberste Landesbehörde übertragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2b" status="weggefallen">
+      <bezeichnung>§ 2b</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Leitung der Finanzverwaltung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesministerium der Finanzen leitet die Bundesfinanzverwaltung.</satz>
+          <satz zahl="2">Soweit die Bundesfinanzbehörden Aufgaben aus dem Geschäftsbereich eines anderen Bundesministeriums zu erledigen haben, erteilt dieses die fachlichen Weisungen.</satz>
+          <satz zahl="3">Fachliche Weisungen, die wesentliche organisatorische Auswirkungen haben, ergehen im Benehmen mit dem Bundesministerium der Finanzen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die für die Finanzverwaltung zuständige oberste Landesbehörde leitet die Landesfinanzverwaltung.</satz>
+          <satz zahl="2">Soweit Landesfinanzbehörden Aufgaben aus dem Geschäftsbereich einer anderen obersten Landesbehörde zu erledigen haben, erteilt diese die fachlichen Weisungen.</satz>
+          <satz zahl="3">Fachliche Weisungen, die wesentliche organisatorische Auswirkungen haben, ergehen im Benehmen mit der für die Finanzverwaltung zuständigen obersten Landesbehörde.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Abschnitt II</bezeichnung>
+      <titel>Oberbehörden</titel>
+    </gliederung>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Sitz und Aufgaben der Bundesoberbehörden</titel>
+      <text>
+        <absatz zahl="(1)">Das Bundesministerium der Finanzen bestimmt den Sitz der Bundesoberbehörden, soweit durch Gesetz nichts anderes bestimmt ist.</absatz>
+        <absatz zahl="(2)">Die Bundesoberbehörden erledigen in eigener Zuständigkeit Aufgaben, die ihnen durch dieses Gesetz, durch andere oder aufgrund anderer Bundesgesetze zugewiesen werden.</absatz>
+        <absatz zahl="(3)">Die Bundesoberbehörden erledigen als beauftragte Behörden Aufgaben des Bundes, mit deren Durchführung sie vom Bundesministerium der Finanzen oder mit dessen Zustimmung von dem fachlich zuständigen Bundesministerium beauftragt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Aufgaben des Bundeszentralamtes für Steuern</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundeszentralamt für Steuern hat unbeschadet des § <verweis norm="§ 4">4</verweis> Abs. 2 und 3 folgende Aufgaben:
+            <nummer zahl="1.">die Mitwirkung an Außenprüfungen (§ <verweis norm="§ 19">19</verweis>);</nummer>
+            <nummer zahl="2.">die Erstattung von Kapitalertragsteuer und von im Wege des Steuerabzugs nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 50a">50a</verweis> des Einkommensteuergesetzes erhobener Steuer an beschränkt Steuerpflichtige, soweit die Einkommensteuer oder die Körperschaftsteuer mit dem Steuerabzug abgegolten ist und die beschränkte Steuerpflicht nicht auf § <verweis gesetz="KStG" normgeber="de-bund" norm="§ 2">2</verweis> Nummer 2 des Körperschaftsteuergesetzes beruht;</nummer>
+            <nummer zahl="2a.">die Entgegennahme der Anträge nach § <verweis gesetz="KStG" normgeber="de-bund" norm="§ 1a">1a</verweis> Absatz 1 Satz 4 des Körperschaftsteuergesetzes und Berücksichtigung des Status der optierenden Gesellschaft in den Verfahren zur Entlastung von deutschen Abzugsteuern (Erstattungen und Freistellungen) auf Grund von Abkommen zur Vermeidung der Doppelbesteuerung;</nummer>
+            <nummer zahl="3.">die Entlastung bei deutschen Besitz- oder Verkehrsteuern gegenüber internationalen Organisationen, amtlichen zwischenstaatlichen Einrichtungen, ausländischen Missionen, berufskonsularischen Vertretungen und deren Mitgliedern auf Grund völkerrechtlicher Vereinbarung oder besonderer gesetzlicher Regelung nach näherer Weisung des Bundesministeriums der Finanzen sowie die Durchführung des Besteuerungsverfahrens nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18">18</verweis> Absatz 5a des Umsatzsteuergesetzes einschließlich der damit im Zusammenhang stehenden Tätigkeiten für ausländische Missionen, berufskonsularische Vertretungen und deren Mitglieder;</nummer>
+            <nummer zahl="4.">
+              <satz zahl="1">die Besteuerung von Investmentfonds und Spezial-Investmentfonds sowie die Feststellung der Besteuerungsgrundlagen von Spezial-Investmentfonds, soweit es nach § <verweis gesetz="InvStG" normgeber="de-bund" norm="§ 4">4</verweis> Absatz 2 Nummer 2 des Investmentsteuergesetzes zuständig ist.</satz>
+              <satz zahl="2">Daneben stellt das Bundeszentralamt für Steuern auf Anforderung den für die Besteuerung von Investmentfonds, Spezial-Investmentfonds oder deren Anlegern zuständigen Landesfinanzbehörden seine Erkenntnisse über ausländische Rechtsformen und ausländisches Recht zur Verfügung;</satz>
+            </nummer>
+            <nummer zahl="5.">die Ausübung der Funktion der zuständigen Behörde
+              <litera buchstabe="a)">auf dem Gebiet der steuerlichen Rechts- und Amtshilfe,</litera>
+              <litera buchstabe="b)">bei der Durchführung von Verständigungs- und Schiedsverfahren im Einvernehmen mit der zuständigen obersten Landesfinanzbehörde oder mit der von dieser beauftragten Behörde nach
+                <litera buchstabe="aa)">den Doppelbesteuerungsabkommen,</litera>
+                <litera buchstabe="bb)">dem Übereinkommen Nr. 90/436/EWG über die Beseitigung der Doppelbesteuerung im Falle von Gewinnberichtigungen zwischen verbundenen Unternehmen (ABl. L 225 vom 20.8.1990, S. 10) in der jeweils geltenden Fassung,</litera>
+                <litera buchstabe="cc)">dem EU-Doppelbesteuerungsabkommen-Streitbeilegungsgesetz vom 10. Dezember 2019 (BGBl. I S. 2103) in der jeweils geltenden Fassung,</litera>
+                <litera buchstabe="dd)">dem BEPS-MLI-Anwendungsgesetz vom 19. Juni 2024 (BGBl. 2024 I Nr. 205) in der jeweils geltenden Fassung und</litera>
+              </litera>
+              <litera buchstabe="c)">bei der Durchführung von Vorabverständigungsverfahren nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 89a">89a</verweis> der Abgabenordnung,</litera>
+              <zeilenumbruch/>soweit das zuständige Bundesministerium seine Befugnisse in diesem Bereich delegiert;
+            </nummer>
+            <nummer zahl="5a.">die Entgegennahme und Weiterleitung von Meldungen nach auf der Grundlage von § <verweis gesetz="AO" normgeber="de-bund" norm="§ 117a">117a</verweis> der Abgabenordnung ergangenen Rechtsverordnungen und die Durchführung von Bußgeldverfahren in den Fällen des § <verweis norm="§ 379">379</verweis> Absatz 2 Nummer 1b und des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 383a">383a</verweis> der Abgabenordnung sowie die Auswertung dieser Meldungen im Rahmen der dem Bundeszentralamt für Steuern gesetzlich übertragenen Aufgaben;</nummer>
+            <nummer zahl="5b.">die Entgegennahme und Weiterleitung von Meldungen und Auswertungen im Rahmen der nach § <verweis gesetz="FKAustG" normgeber="de-bund" norm="§ 2">2</verweis> des Gesetzes zum automatischen Austausch von Informationen über Finanzkonten in Steuersachen auszutauschenden Informationen und die Durchführung von Bußgeldverfahren nach § <verweis norm="§ 28">28</verweis> des vorgenannten Gesetzes;</nummer>
+            <nummer zahl="5c.">die Einstellung von Informationen zu grenzüberschreitenden Vorbescheiden oder Vorabverständigungen über die Verrechnungspreisgestaltung gemäß § <verweis norm="§ 7">7</verweis> Absatz 3 bis 5 des EU-Amtshilfegesetzes in das Zentralverzeichnis der Mitgliedstaaten der Europäischen Union gemäß Artikel <verweis gesetz="Amtshilfe-RL" normgeber="eu" norm="Art. 21">21</verweis> Absatz 5 der Richtlinie 2011/16/EU des Rates vom 15. Februar 2011 über die Zusammenarbeit der Verwaltungsbehörden im Bereich der Besteuerung und zur Aufhebung der Richtlinie 77/799/EWG (ABl. L 64 vom 11.3.2011, S. 1) in der jeweils geltenden Fassung sowie die Entgegennahme der von den anderen Mitgliedstaaten der Europäischen Union in das Zentralverzeichnis eingestellten Informationen im Sinne des Artikels <verweis norm="Art. 8a">8a</verweis> der Richtlinie 2011/16/EU und ihre Weiterleitung an die jeweils zuständige Landesfinanzbehörde nach Maßgabe des § <verweis norm="§ 7">7</verweis> Absatz 9 des EU-Amtshilfegesetzes;</nummer>
+            <nummer zahl="5d.">die automatische Übermittlung der länderbezogenen Berichte, die dem Bundeszentralamt für Steuern hierzu von den Unternehmen nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138a">138a</verweis> Absatz 6 der Abgabenordnung übermittelt worden sind, an
+              <litera buchstabe="a)">die jeweils zuständige Landesfinanzbehörde,</litera>
+              <litera buchstabe="b)">die zuständigen Behörden der Vertragsstaaten der am 27. Januar 2016 unterzeichneten „Mehrseitigen Vereinbarung zwischen den zuständigen Behörden über den Austausch länderbezogener Berichte“ (BGBl. 2016 II S. 1178, 1179),</litera>
+              <litera buchstabe="c)">die zuständigen Behörden der anderen Mitgliedstaaten gemäß Artikel <verweis norm="Art. 8aa">8aa</verweis> der Richtlinie 2011/16/EU sowie</litera>
+              <litera buchstabe="d)">die zuständigen Behörden der Drittstaaten, mit denen die Bundesrepublik Deutschland ein Abkommen über den steuerlichen Informationsaustausch geschlossen hat, nach dem ein automatischer Austausch von Informationen vereinbart werden kann;</litera>
+            </nummer>
+            <nummer zahl="5e.">die Entgegennahme und Weiterleitung
+              <litera buchstabe="a)">der länderbezogenen Berichte, die dem zentralen Verbindungsbüro von den zuständigen Behörden der anderen Mitgliedstaaten gemäß Artikel <verweis norm="Art. 8aa">8aa</verweis> der Richtlinie 2011/16/EU übersandt wurden, an die zuständigen Landesfinanzbehörden,</litera>
+              <litera buchstabe="b)">der länderbezogenen Berichte im Sinne des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138a">138a</verweis> Absatz 2 der Abgabenordnung, die dem zentralen Verbindungsbüro von den zuständigen Behörden der Vertragsstaaten der am 27. Januar 2016 unterzeichneten „Mehrseitigen Vereinbarung zwischen den zuständigen Behörden über den Austausch länderbezogener Berichte“ (BGBl. 2016 II S. 1178, 1179) übermittelt wurden, an die jeweils zuständige Landesfinanzbehörde sowie</litera>
+              <litera buchstabe="c)">der länderbezogenen Berichte im Sinne des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138a">138a</verweis> Absatz 2 der Abgabenordnung, die dem zentralen Verbindungsbüro von den zuständigen Behörden der Drittstaaten, mit denen die Bundesrepublik Deutschland ein Abkommen über den steuerlichen Informationsaustausch geschlossen hat, nach dem ein automatischer Austausch von Informationen vereinbart werden kann, übermittelt wurden, an die jeweils zuständige Landesfinanzbehörde;</litera>
+            </nummer>
+            <nummer zahl="5f.">die automatische Übermittlung von Informationen zu grenzüberschreitenden Steuergestaltungen gemäß § <verweis norm="§ 7">7</verweis> Absatz 13 des EU-Amtshilfegesetzes sowie die Entgegennahme von Informationen im Sinne des Artikels <verweis norm="Art. 8ab">8ab</verweis> der Richtlinie 2011/16/EU gemäß § <verweis norm="§ 7">7</verweis> Absatz 14 des EU-Amtshilfegesetzes;</nummer>
+            <nummer zahl="5g.">die Entgegennahme, die Weiterleitung und die Übermittlung von Informationen nach § <verweis norm="§ 9">9</verweis> Absatz 1 bis 3 und die Durchführung der Verfahren gemäß den §§ <verweis norm="§ 10">10</verweis> bis <verweis norm="§ 12">12</verweis> und <verweis norm="§ 25">25</verweis> bis <verweis norm="§ 27">27</verweis> des Plattformen-Steuertransparenzgesetzes;</nummer>
+            <nummer zahl="5h.">die Entgegennahme, Ermittlung, Weiterleitung und Auswertung der Meldungen nach § <verweis norm="§ 3">3</verweis> Absatz 4 des Mindeststeuergesetzes sowie die Entgegennahme, Ermittlung, Weiterleitung, Übermittlung und Auswertung von Informationen nach § <verweis norm="§ 75">75</verweis> des Mindeststeuergesetzes sowie die Kommunikation mit den zuständigen Behörden und die Berichtigungsaufforderung an die obersten Muttergesellschaften beziehungsweise die berichtspflichtigen Geschäftseinheiten nach § <verweis norm="§ 75a">75a</verweis> des Mindeststeuergesetzes;</nummer>
+            <nummer zahl="5i.">die Entgegennahme und die Übermittlung von Informationen nach § <verweis norm="§ 16">16</verweis> Absatz 1 bis 3 des Kryptowerte-Steuertransparenz-Gesetzes und die Durchführung der Verfahren gemäß den §§ <verweis norm="§ 17">17</verweis> und <verweis norm="§ 18">18</verweis> des Kryptowerte-Steuertransparenz-Gesetzes;</nummer>
+            <nummer zahl="5j.">die Auswertung der Informationen nach den Nummern 5c bis 5i im Rahmen der dem Bundeszentralamt für Steuern gesetzlich übertragenen Aufgaben; Auswertungen der Informationen nach den Nummern 5c bis 5i durch die jeweils zuständige Landesfinanzbehörde bleiben hiervon unberührt;</nummer>
+            <nummer zahl="6.">die zentrale Sammlung und Auswertung von Unterlagen über steuerliche Auslandsbeziehungen nach näherer Weisung des Bundesministeriums der Finanzen;</nummer>
+            <nummer zahl="7.">(weggefallen)</nummer>
+            <nummer zahl="8.">die Vergütung der Vorsteuerbeträge in dem besonderen Verfahren nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18">18</verweis> Abs. 9 des Umsatzsteuergesetzes;</nummer>
+            <nummer zahl="9.">auf Grund der Verordnung (EU) Nr. 904/2010 des Rates vom 7. Oktober 2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer (ABl. L 268 vom 12.10.2010, S. 1)
+              <litera buchstabe="a)">die Vergabe der Umsatzsteuer-Identifikationsnummer (§ <verweis gesetz="UStG" normgeber="de-bund" norm="§ 27a">27a</verweis> des Umsatzsteuergesetzes),</litera>
+              <litera buchstabe="b)">die Entgegennahme der Zusammenfassenden Meldungen (§ <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18a">18a</verweis> des Umsatzsteuergesetzes) und Speicherung der Daten,</litera>
+              <litera buchstabe="c)">den Austausch von gespeicherten Informationen mit anderen Mitgliedstaaten;</litera>
+            </nummer>
+            <nummer zahl="10.">die Erteilung von Bescheinigungen in Anwendung des Artikels <verweis gesetz="MwStSystRL" normgeber="eu" norm="Art. 151">151</verweis> der Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (ABl. L 347 vom 11.12.2006, S. 1, L 335 vom 20.12.2007, S. 60), die zuletzt durch die Richtlinie 2013/61/EU (ABl. L 353 vom 28.12.2013, S. 5) geändert worden ist, in der jeweils geltenden Fassung zum Nachweis der Umsatzsteuerbefreiung der Umsätze, die in anderen Mitgliedstaaten der Europäischen Union an im Geltungsbereich dieses Gesetzes ansässige zwischenstaatliche Einrichtungen, ständige diplomatische Missionen und berufskonsularische Vertretungen sowie deren Mitglieder ausgeführt werden;</nummer>
+            <nummer zahl="11.">
+              <satz zahl="1">die Durchführung des Familienleistungsausgleichs nach Maßgabe der §§ <verweis gesetz="EStG" normgeber="de-bund" norm="§ 31">31</verweis>, <verweis gesetz="EStG" normgeber="de-bund" norm="§ 62">62</verweis> bis <verweis gesetz="EStG" normgeber="de-bund" norm="§ 78">78</verweis> des Einkommensteuergesetzes.</satz>
+              <satz zahl="2">Die Bundesagentur für Arbeit stellt dem Bundeszentralamt für Steuern zur Durchführung dieser Aufgaben ihre Dienststellen als Familienkassen zur Verfügung.</satz>
+              <satz zahl="3">Das Nähere, insbesondere die Höhe der Verwaltungskostenerstattung, wird durch Verwaltungsvereinbarung geregelt.</satz>
+              <satz zahl="4">Der Vorstand der Bundesagentur für Arbeit kann innerhalb seines Zuständigkeitsbereichs abweichend von den Vorschriften der Abgabenordnung über die örtliche Zuständigkeit von Finanzbehörden die Entscheidung über den Anspruch auf Kindergeld für bestimmte Bezirke oder Gruppen von Berechtigten einer anderen Familienkasse übertragen.</satz>
+              <satz zahl="5">Für die besonderen Belange der Personen, die in einem öffentlich-rechtlichen Dienst-, Amts- oder Ausbildungsverhältnis zum Bund stehen oder Versorgungsbezüge nach bundesbeamten- oder soldatenrechtlichen Vorschriften oder Grundsätzen erhalten oder Arbeitnehmer des Bundes oder einer sonstigen Körperschaft, einer Anstalt oder einer Stiftung des öffentlichen Rechts im Bereich des Bundes sind, benennt die Bundesagentur für Arbeit als Familienkasse zentrale Ansprechpartner.</satz>
+              <satz zahl="6">Die Familienkassen gelten als Bundesfinanzbehörden, soweit sie den Familienleistungsausgleich durchführen, und unterliegen insoweit der Fachaufsicht des Bundeszentralamtes für Steuern.</satz>
+            </nummer>
+            <nummer zahl="12.">die Durchführung der Veranlagung nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 50">50</verweis> Absatz 2 Satz 2 Nummer 5 des Einkommensteuergesetzes und § <verweis gesetz="KStG" normgeber="de-bund" norm="§ 32">32</verweis> Absatz 2 Nummer 2 des Körperschaftsteuergesetzes sowie die Durchführung des Steuerabzugsverfahrens nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 50a">50a</verweis> Absatz 1 des Einkommensteuergesetzes und nach § <verweis norm="§ 10">10</verweis> des Steueroasen-Abwehrgesetzes; einschließlich des Erlasses von Haftungs- und Nachforderungsbescheiden und deren Vollstreckung;</nummer>
+            <nummer zahl="13.">die zentrale Sammlung und Auswertung der von den Finanzbehörden der Länder übermittelten Informationen über Betrugsfälle im Bereich der Umsatzsteuer;</nummer>
+            <nummer zahl="14.">die Sammlung, Auswertung und Weitergabe der Daten, die nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 45d">45d</verweis> des Einkommensteuergesetzes in den dort genannten Fällen zu übermitteln sind sowie die Übermittlung der Identifikationsnummer (§ <verweis gesetz="AO" normgeber="de-bund" norm="§ 139b">139b</verweis> der Abgabenordnung) in dem Anfrageverfahren nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 44a">44a</verweis> Absatz 2a Satz 3 bis 7 des Einkommensteuergesetzes;</nummer>
+            <nummer zahl="14a.">die Sammlung, Auswertung und Bereitstellung der Daten, die nach den §§ <verweis gesetz="EStG" normgeber="de-bund" norm="§ 45b">45b</verweis> und <verweis gesetz="EStG" normgeber="de-bund" norm="§ 45c">45c</verweis> des Einkommensteuergesetzes in den dort genannten Fällen zu übermitteln sind; das Bundeszentralamt für Steuern unterrichtet die Finanzbehörden der Länder über die Ergebnisse der Datenauswertung und stellt den Finanzbehörden der Länder Daten für die Verwendung in Besteuerungsverfahren zur Verfügung;</nummer>
+            <nummer zahl="15.">die Koordinierung von Umsatzsteuerprüfungen der Landesfinanzbehörden in grenz- und länderübergreifenden Fällen;</nummer>
+            <nummer zahl="16.">das Zusammenführen und Auswerten von umsatzsteuerlich erheblichen Informationen zur Identifizierung prüfungswürdiger Sachverhalte;</nummer>
+            <nummer zahl="17.">die Beobachtung von elektronisch angebotenen Dienstleistungen zur Unterstützung der Landesfinanzverwaltungen bei der Umsatzbesteuerung des elektronischen Handels;</nummer>
+            <nummer zahl="18.">
+              <litera buchstabe="a)">die Weiterleitung der Daten, die nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 10">10</verweis> Absatz 2a, 2b, 2c und 4b des Einkommensteuergesetzes in den dort genannten Fällen zu übermitteln sind,</litera>
+              <litera buchstabe="b)">die Sammlung, Auswertung und Weitergabe der Daten, die nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 10a">10a</verweis> Absatz 5 des Einkommensteuergesetzes in den dort genannten Fällen zu übermitteln sind,</litera>
+              <litera buchstabe="c)">die Sammlung, Auswertung und Weitergabe der Daten, die nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 22a">22a</verweis> des Einkommensteuergesetzes in den dort genannten Fällen zu übermitteln sind,</litera>
+              <litera buchstabe="d)">bei einer Datenübermittlung nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 22a">22a</verweis> Absatz 1 des Einkommensteuergesetzes die Prüfung nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 93c">93c</verweis> Absatz 4 Satz 1 der Abgabenordnung und die Erhebung des Verspätungsgeldes nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 22a">22a</verweis> Absatz 5 des Einkommensteuergesetzes,</litera>
+              <litera buchstabe="e)">die Übermittlung der Identifikationsnummer (§ <verweis gesetz="AO" normgeber="de-bund" norm="§ 139b">139b</verweis> der Abgabenordnung) im Anfrageverfahren nach § <verweis norm="§ 22a">22a</verweis> Absatz 2 in Verbindung mit § <verweis norm="§ 10">10</verweis> Absatz 2a, 2b, 2c und 4b, § <verweis norm="§ 10a">10a</verweis> Absatz 5 und § <verweis norm="§ 32b">32b</verweis> Absatz 3 Satz 1 sowie nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 52">52</verweis> Absatz 30b des Einkommensteuergesetzes,</litera>
+              <litera buchstabe="f)">die Gewährung der Altersvorsorgezulage nach Abschnitt XI des Einkommensteuergesetzes sowie</litera>
+              <litera buchstabe="g)">die Durchführung von Bußgeldverfahren nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 50f">50f</verweis> des Einkommensteuergesetzes.</litera>
+              <zeilenumbruch/>Das Bundeszentralamt für Steuern bedient sich zur Durchführung dieser Aufgaben der Deutschen Rentenversicherung Bund, soweit diese zentrale Stelle im Sinne des § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 81">81</verweis> des Einkommensteuergesetzes ist, im Wege der Organleihe. Die Deutsche Rentenversicherung Bund unterliegt insoweit der Fachaufsicht des Bundeszentralamtes für Steuern. Das Nähere, insbesondere die Höhe der Verwaltungskostenerstattung, wird durch Verwaltungsvereinbarung geregelt;
+            </nummer>
+            <nummer zahl="19.">die zentrale Sammlung der von den Finanzbehörden übermittelten Angaben über erteilte Freistellungsbescheinigungen nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 48b">48b</verweis> des Einkommensteuergesetzes und die Erteilung von Auskünften im Wege einer elektronischen Abfrage an den Leistungsempfänger im Sinne des § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 48">48</verweis> Abs. 1 Satz 1 des Einkommensteuergesetzes über die übermittelten Freistellungsbescheinigungen;</nummer>
+            <nummer zahl="20.">
+              <satz zahl="1">den Einzug der einheitlichen Pauschsteuer nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 40a">40a</verweis> Abs. 2 des Einkommensteuergesetzes.</satz>
+              <satz zahl="2">Das Bundeszentralamt für Steuern bedient sich zur Durchführung dieser Aufgabe der Deutschen Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung im Wege der Organleihe.</satz>
+              <satz zahl="3">Das Nähere, insbesondere die Höhe der Verwaltungskostenerstattung, wird durch Verwaltungsvereinbarung geregelt.</satz>
+              <satz zahl="4">Die Deutsche Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung gilt für die Durchführung dieser Aufgabe als Bundesfinanzbehörde und unterliegt insoweit der Fachaufsicht des Bundeszentralamtes für Steuern.</satz>
+            </nummer>
+            <nummer zahl="21.">für vor dem 1. Juli 2021 ausgeführte Umsätze die Durchführung des Besteuerungsverfahrens nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18">18</verweis> Absatz 4c des Umsatzsteuergesetzes in der bis zum 30. Juni 2021 geltenden Fassung einschließlich der damit im Zusammenhang stehenden Tätigkeiten auf Grund von Kapitel XI Abschnitt 1 und 2 der Verordnung (EU) Nr. 904/2010 des Rates vom 7. Oktober 2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer (ABl. L 268 vom 12.10.2010, S. 1) sowie für nach dem 30. Juni 2021 ausgeführte Umsätze die Entgegennahme und Weiterleitung von Anzeigen, Umsatzsteuererklärungen und Zahlungen von nicht im Gemeinschaftsgebiet ansässigen Unternehmern in Anwendung der Artikel <verweis norm="Art. 360">360</verweis> bis <verweis norm="Art. 367">367</verweis> und <verweis norm="Art. 369">369</verweis> der Richtlinie 2006/112/EG des Rates in der Fassung von Artikel <verweis norm="Art. 2">2</verweis> Nummer 17 bis 19 der Richtlinie (EU) 2017/2455 des Rates vom 5. Dezember 2017 zur Änderung der Richtlinie 2006/112/EG und der Richtlinie 2009/132/EG in Bezug auf bestimmte mehrwertsteuerliche Pflichten für die Erbringung von Dienstleistungen und für Fernverkäufe von Gegenständen (ABl. L 348 vom 29.12.2017, S. 7) einschließlich der mit der Durchführung des Besteuerungsverfahrens nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18i">18i</verweis> des Umsatzsteuergesetzes zusammenhängenden Tätigkeiten auf Grund der Kapitel V und XI der Verordnung (EU) Nr. 904/2010 des Rates in der Fassung von Artikel <verweis norm="Art. 1">1</verweis> der Verordnung (EU) 2017/2454 des Rates vom 5. Dezember 2017 zur Änderung der Verordnung (EU) Nr. 904/2010 des Rates über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer (ABl. L 348 vom 29.12.2017, S. 1);</nummer>
+            <nummer zahl="22.">die Vergabe und die Verwaltung des Identifikationsmerkmals nach den §§ <verweis gesetz="AO" normgeber="de-bund" norm="§ 139a">139a</verweis> bis <verweis gesetz="AO" normgeber="de-bund" norm="§ 139d">139d</verweis> der Abgabenordnung;</nummer>
+            <nummer zahl="23.">die Bestätigungen nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18e">18e</verweis> des Umsatzsteuergesetzes 1999;</nummer>
+            <nummer zahl="24.">den Abruf von Daten aus den nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 93b">93b</verweis> der Abgabenordnung in Verbindung mit § <verweis gesetz="KWG" normgeber="de-bund" norm="§ 24c">24c</verweis> Abs. 1 Satz 1 des Kreditwesengesetzes von den Kreditinstituten geführten Dateien und die Weiterleitung der abgerufenen Daten an die zuständigen Finanzbehörden;</nummer>
+            <nummer zahl="25.">die Verwaltung der Versicherung- und Feuerschutzsteuer und die zentrale Sammlung und Auswertung der Informationen für die Verwaltung der Versicherung- und Feuerschutzsteuer;</nummer>
+            <nummer zahl="26.">(weggefallen)</nummer>
+            <nummer zahl="27.">die Erteilung von verbindlichen Auskünften nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 89">89</verweis> Abs. 2 Satz 3 der Abgabenordnung;</nummer>
+            <nummer zahl="28.">
+              <satz zahl="1">die Unterstützung der Finanzbehörden der Länder bei der Verhütung und Verfolgung von Steuerstraftaten mit länderübergreifender, internationaler oder erheblicher Bedeutung sowie bei Anzeigen nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 116">116</verweis> Abs. 1 der Abgabenordnung.</satz>
+              <satz zahl="2">Das Bundeszentralamt für Steuern hat zur Wahrnehmung dieser Aufgabe alle hierfür erforderlichen Informationen zu sammeln und auszuwerten und die Behörden der Länder über die sie betreffenden Informationen und die in Erfahrung gebrachten Zusammenhänge von Straftaten zu unterrichten;</satz>
+            </nummer>
+            <nummer zahl="28a.">die Weiterleitung von Mitteilungen nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 116">116</verweis> Abs. 1 der Abgabenordnung an die zuständigen Finanzbehörden der Zollverwaltung;</nummer>
+            <nummer zahl="28b.">die Unterstützung der Finanzbehörden der Länder bei der Ermittlung von Steuergestaltungen, die die Erlangung eines Steuervorteils aus der Erhebung oder Entlastung von Kapitalertragsteuer mit länderübergreifender, internationaler oder erheblicher Bedeutung zum Gegenstand haben; das Bundeszentralamt für Steuern hat zur Wahrnehmung dieser Aufgabe alle hierfür erforderlichen Informationen zu sammeln und auszuwerten und die Behörden der Länder über die sie betreffenden Informationen zu unterrichten;</nummer>
+            <nummer zahl="29.">die Durchführung der gesonderten Feststellung der Einlagenrückgewähr nach § <verweis gesetz="KStG" normgeber="de-bund" norm="§ 27">27</verweis> Absatz 8 des Körperschaftsteuergesetzes;</nummer>
+            <nummer zahl="29a.">Entgegennahme, Verarbeitung und Weiterleitung der Versicherungsdaten bei privaten Krankenversicherungen und privaten Pflege-Pflichtversicherungen nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 39">39</verweis> Absatz 4a des Einkommensteuergesetzes;</nummer>
+            <nummer zahl="30.">die Bildung, Speicherung und Bereitstellung elektronischer Lohnsteuerabzugsmerkmale;</nummer>
+            <nummer zahl="31.">die zentrale Sammlung der von den Finanzbehörden der Länder übermittelten Daten zu Konzernübersichten (Konzernverzeichnis) sowie die Erteilung von Auskünften daraus im Wege einer elektronischen Abfrage durch die Finanzbehörden der Länder;</nummer>
+            <nummer zahl="32.">die zentrale Sammlung der von den Finanzbehörden der Länder übermittelten branchenbezogenen Kennzahlen sowie die Erteilung von Auskünften daraus im Wege einer elektronischen Abfrage durch die Finanzbehörden der Länder;</nummer>
+            <nummer zahl="33.">(weggefallen)</nummer>
+            <nummer zahl="34.">die Zertifizierung von Altersvorsorge- und Basisrentenverträgen nach dem Altersvorsorgeverträge-Zertifizierungsgesetz und die Durchführung von Bußgeldverfahren nach § <verweis norm="§ 13">13</verweis> des Altersvorsorgeverträge-Zertifizierungsgesetzes;</nummer>
+            <nummer zahl="35.">die Prüfung der Vollständigkeit und Zulässigkeit von Anträgen auf Vorsteuer-Vergütung für im Inland ansässige Unternehmer in Anwendung von Artikel <verweis norm="Art. 18">18</verweis> der Richtlinie 2008/9/EG des Rates vom 12. Februar 2008 zur Regelung der Erstattung der Mehrwertsteuer gemäß der Richtlinie 2006/112/EG an nicht im Mitgliedstaat der Erstattung, sondern in einem anderen Mitgliedstaat ansässige Steuerpflichtige (ABl. EU Nr. L 44 S. 23);</nummer>
+            <nummer zahl="36.">die Prüfung nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 93c">93c</verweis> Absatz 4 Satz 1 der Abgabenordnung der nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 10">10</verweis> Absatz 2b des Einkommensteuergesetzes zu übermittelnden Daten sowie bei dieser Datenübermittlung die Festsetzung und Erhebung des Haftungsbetrages nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 72a">72a</verweis> Absatz 4 der Abgabenordnung;</nummer>
+            <nummer zahl="37.">Ausstellung der Bescheinigung an Unternehmer über die Erfüllung der Voraussetzungen des § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 4">4</verweis> Nummer 11b des Umsatzsteuergesetzes;</nummer>
+            <nummer zahl="38.">ab 14. Dezember 2010 die Weiterleitung von Anzeigen nach § <verweis gesetz="ErbStDV" normgeber="de-bund" norm="§ 9">9</verweis> der Erbschaftsteuer-Durchführungsverordnung an die zuständigen Finanzbehörden der Länder;</nummer>
+            <nummer zahl="39.">(weggefallen)</nummer>
+            <nummer zahl="40.">für vor dem 1. Juli 2021 ausgeführte Umsätze die mit der Durchführung des Besteuerungsverfahrens nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18">18</verweis> Absatz 4e des Umsatzsteuergesetzes in Zusammenhang stehenden Tätigkeiten auf Grund der Kapitel V und XI Abschnitt 2 der Verordnung (EU) Nr. 904/2010 des Rates vom 7. Oktober 2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer (ABl. L 268 vom 12.10.2010, S. 1) und die Entgegennahme und Weiterleitung von Anzeigen und Umsatzsteuererklärungen für im Inland ansässige Unternehmer in Anwendung der Artikel <verweis norm="Art. 369c">369c</verweis> bis <verweis norm="Art. 369i">369i</verweis> der Richtlinie 2006/112/EG des Rates in der Fassung des Artikels <verweis norm="Art. 5">5</verweis> Nummer 15 der Richtlinie 2008/8/EG des Rates vom 12. Februar 2008 zur Änderung der Richtlinie 2006/112/EG bezüglich des Ortes der Dienstleistung (ABl. L 44 vom 20.2.2008, S. 11) einschließlich der damit zusammenhängenden Tätigkeiten auf Grund von Artikel <verweis norm="Art. 17">17</verweis> Absatz 1 Buchstabe d und Artikel <verweis norm="Art. 21">21</verweis> Absatz 1 sowie Kapitel XI Abschnitt 2 der Verordnung (EU) Nr. 904/2010 des Rates vom 7. Oktober 2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer (ABl. L 268 vom 12.10.2010, S. 1) sowie für nach dem 30. Juni 2021 ausgeführte Umsätze die Entgegennahme und Weiterleitung von Anzeigen, Umsatzsteuererklärungen und Zahlungen von im Inland oder nicht im Gemeinschaftsgebiet ansässigen Unternehmern in Anwendung der Artikel <verweis norm="Art. 369c">369c</verweis> bis <verweis norm="Art. 369i">369i</verweis> und <verweis norm="Art. 369k">369k</verweis> der Richtlinie 2006/112/EG des Rates in der Fassung von Artikel <verweis norm="Art. 1">1</verweis> Nummer 11 bis 13 der Richtlinie (EU) 2019/1995 des Rates vom 21. November 2019 zur Änderung der Richtlinie 2006/112/EG des Rates vom 28. November 2006 in Bezug auf Vorschriften für Fernverkäufe von Gegenständen und bestimmte inländische Lieferungen von Gegenständen (ABl. L 310 vom 2.12.2019, S. 1) einschließlich der mit der Durchführung des Besteuerungsverfahrens nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18j">18j</verweis> des Umsatzsteuergesetzes zusammenhängenden Tätigkeiten auf Grund der Kapitel V und XI Abschnitt 2 und 3 der Verordnung (EU) Nr. 904/2010 des Rates in der Fassung von Artikel <verweis norm="Art. 1">1</verweis> der Verordnung (EU) 2017/2454 des Rates vom 5. Dezember 2017 zur Änderung der Verordnung (EU) Nr. 904/2010 des Rates über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer (ABl. L 348 vom 29.12.2017, S. 1);</nummer>
+            <nummer zahl="41.">die Entgegennahme und Weiterleitung von Anzeigen, Umsatzsteuererklärungen und Zahlungen von im Inland oder nicht im Gemeinschaftsgebiet ansässigen Unternehmern oder von im Auftrag handelnden im Inland ansässigen Vertretern in Anwendung der Artikel <verweis norm="Art. 369o">369o</verweis> bis <verweis norm="Art. 369v">369v</verweis> und <verweis norm="Art. 369x">369x</verweis> der Richtlinie 2006/112/EG des Rates in der Fassung von Artikel <verweis norm="Art. 2">2</verweis> Nummer 30 der Richtlinie (EU) 2017/2455 des Rates vom 5. Dezember 2017 zur Änderung der Richtlinie 2006/112/EG und der Richtlinie 2009/132/EG in Bezug auf bestimmte mehrwertsteuerliche Pflichten für die Erbringung von Dienstleistungen und für Fernverkäufe von Gegenständen (ABl. L 348 vom 29.12.2017, S. 7) einschließlich der mit der Durchführung des Besteuerungsverfahrens nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 18k">18k</verweis> des Umsatzsteuergesetzes zusammenhängenden Tätigkeiten auf Grund der Kapitel V und XI Abschnitt 3 der Verordnung (EU) Nr. 904/2010 des Rates in der Fassung von Artikel <verweis norm="Art. 1">1</verweis> der Verordnung (EU) 2017/2454 des Rates vom 5. Dezember 2017 zur Änderung der Verordnung (EU) Nr. 904/2010 des Rates über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer (ABl. L 348 vom 29.12.2017, S. 1);</nummer>
+            <nummer zahl="41a.">die Durchführung des Meldeverfahrens für Kleinunternehmer im übrigen Gemeinschaftsgebiet nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 19a">19a</verweis> des Umsatzsteuergesetzes;</nummer>
+            <nummer zahl="41b.">die Zusammenarbeit mit anderen Mitgliedstaaten nach Kapitel Xa der Verordnung (EU) Nr. 904/2010 des Rates vom 7. Oktober 2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer (ABl. L 268 vom 12.10.2010, S. 1) in der jeweils geltenden Fassung;</nummer>
+            <nummer zahl="42.">die Einrichtung und Pflege des Online-Zugriffs der Finanzämter auf ATLAS-Ein- und Ausfuhrdaten;</nummer>
+            <nummer zahl="43.">die Unterstützung des Bundesministeriums der Finanzen bei der Gesetzesfolgenabschätzung im Steuerrecht;</nummer>
+            <nummer zahl="44.">die Sammlung, Sortierung, Zuordnung und Auswertung der ihm nach den §§ <verweis gesetz="AO" normgeber="de-bund" norm="§ 138d">138d</verweis> bis <verweis gesetz="AO" normgeber="de-bund" norm="§ 138h">138h</verweis> der Abgabenordnung und § <verweis norm="§ 7">7</verweis> Absatz 14 Satz 2 des EU-Amtshilfegesetzes zugegangenen Mitteilungen über grenzüberschreitende Steuergestaltungen, ihre Weiterleitung an die Generalzolldirektion nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138j">138j</verweis> Absatz 1 Satz 2 der Abgabenordnung, die Information der Landesfinanzbehörden nach § <verweis norm="§ 138i">138i</verweis> und § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138j">138j</verweis> Absatz 3 der Abgabenordnung sowie die Unterrichtung des Bundesministeriums der Finanzen über die Ergebnisse der Auswertung nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138j">138j</verweis> Absatz 1 der Abgabenordnung;</nummer>
+            <nummer zahl="44a.">die Durchführung des Bußgeldverfahrens in den Fällen des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 379">379</verweis> Absatz 2 Nummer 1e und 1f der Abgabenordnung;</nummer>
+            <nummer zahl="45.">die Übermittlung von Daten im Rahmen des automatisierten Datenabrufverfahrens mit den Trägern der gesetzlichen Rentenversicherung in dem in § <verweis norm="§ 151b">151b</verweis> Absatz 2 Satz 2 des Sechsten Buches Sozialgesetzbuch genannten Fall;</nummer>
+            <nummer zahl="45a.">die Durchführung des Besteuerungsverfahrens nach dem Gesetz zur Einführung eines EU-Energiekrisenbeitrags nach der Verordnung (EU) 2022/1854;</nummer>
+            <nummer zahl="46.">Mitwirkung bei der Festlegung der Einzelheiten der Risikomanagementsysteme zur Gewährleistung eines bundeseinheitlichen Vollzugs auf dem Gebiet der Steuern, die von den Landesfinanzbehörden im Auftrag des Bundes verwaltet werden;</nummer>
+            <nummer zahl="46a.">die Prüfung nach § <verweis gesetz="KapErhStG" normgeber="de-bund" norm="§ 7">7</verweis> Absatz 1 Satz 1 und 2 des Gesetzes über steuerrechtliche Maßnahmen bei Erhöhung des Nennkapitals aus Gesellschaftsmitteln, wenn im Zeitpunkt der Antragstellung keine Finanzbehörde nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 20">20</verweis> der Abgabenordnung für die Besteuerung der ausländischen Gesellschaft nach dem Einkommen örtlich zuständig ist;</nummer>
+            <nummer zahl="46b.">die Koordinierung von und Mitwirkung an internationalen Risikobewertungsverfahren im Sinne des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 89b">89b</verweis> der Abgabenordnung;</nummer>
+            <nummer zahl="47.">
+              <litera buchstabe="a)">die zentrale Sammlung sowohl der von den Finanzbehörden der Länder nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 60b">60b</verweis> der Abgabenordnung übermittelten Daten als auch der Zuwendungsempfänger des Buchstaben b,</litera>
+              <litera buchstabe="b)">für Körperschaften, juristische Personen des öffentlichen Rechts oder öffentliche Dienststellen ohne Sitz im Geltungsbereich des Grundgesetzes, die die Voraussetzungen des § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 10b">10b</verweis> Absatz 1 Satz 2 Nummer 1 oder Nummer 3, Satz 3 bis 6 des Einkommensteuergesetzes erfüllen und nachweislich Zuwendungen von Personen mit Wohnsitz, Aufenthalt, Sitz oder Geschäftsleitung im Geltungsbereich dieses Gesetzes erhalten haben, auf Antrag nach amtlich vorgeschriebenem Datensatz durch Datenfernübertragung des Zuwendungsempfängers die Aufnahme in das Zuwendungsempfängerregister für die Zwecke des § <verweis gesetz="EStDV 1955" normgeber="de-bund" norm="§ 50">50</verweis> Absatz 1 der Einkommensteuer-Durchführungsverordnung,</litera>
+              <litera buchstabe="c)">der Abgleich der in den Verfassungsschutzberichten des Bundes und der Länder als „extremistisch“ eingestuften Organisationen mit den im Zuwendungsempfängerregister aufgeführten Körperschaften auf die Voraussetzungen des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 51">51</verweis> Absatz 3 der Abgabenordnung und die Mitteilung des Ergebnisses der Prüfung an die zuständige Landesfinanzbehörde,</litera>
+              <litera buchstabe="d)">die Bereitstellung für Zwecke des Sonderausgabenabzugs nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 10b">10b</verweis> des Einkommensteuergesetzes und der Steuerermäßigung des § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 34g">34g</verweis> des Einkommensteuergesetzes der in § <verweis gesetz="AO" normgeber="de-bund" norm="§ 60b">60b</verweis> Absatz 2 der Abgabenordnung als automatisiert abrufbare Merkmale der im Zuwendungsempfängerregister geführten Körperschaften, Personenvereinigungen, Vermögensmassen, juristischen Personen des öffentlichen Rechts oder öffentlichen Dienststellen für die Finanzbehörden der Länder und für Dritte,</litera>
+              <litera buchstabe="e)">die Erteilung von Auskünften aus der zentralen Sammlung nach Buchstabe a im Wege einer elektronischen Abfrage durch die Finanzbehörden der Länder und durch Dritte;</litera>
+            </nummer>
+            <nummer zahl="48.">die Wahrnehmung der Aufgaben der Direktauszahlungsbehörde nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 139e">139e</verweis> der Abgabenordnung;</nummer>
+            <nummer zahl="49.">die Durchführung von Bußgeldverfahren nach § <verweis norm="§ 98">98</verweis> des Mindeststeuergesetzes.</nummer>
+          </satz>
+          <satz zahl="2">Das Bundeszentralamt für Steuern hat Daten, die von ihm oder der zentralen Stelle im Sinne des § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 81">81</verweis> des Einkommensteuergesetzes nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 88">88</verweis> Absatz 4 der Abgabenordnung nicht an die Landesfinanzbehörden weitergeleitet wurden, bis zum Ablauf des 15. Jahres nach dem Jahr des Zugangs der Daten zur Durchführung von Verfahren im Sinne des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 30">30</verweis> Absatz 2 Nummer 1 Buchstabe a und b der Abgabenordnung sowie zur Datenschutzkontrolle zu speichern.</satz>
+        </absatz>
+        <absatz zahl="(1a)">
+          <satz zahl="1">Soweit durch Absatz 1 Aufgaben der Steuerverwaltung übertragen wurden, ist hiervon auch die Durchführung von Vorfeldermittlungen nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 208">208</verweis> Absatz 1 Satz 1 Nummer 3 der Abgabenordnung umfasst.</satz>
+          <satz zahl="2">Dies gilt nicht für Fälle des Absatzes 1 Satz 1 Nummer 1, 5, 5c bis 5f, 6, 9, 10, 13 bis 17, 19, 22 bis 24, 28 bis 28b, 29a bis 34, 36, 38, 42 bis 45, 46, 46b, 48 und 49.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die vom Bundeszentralamt für Steuern auf Grund gesetzlicher Vorschriften gewährten Steuererstattungen und Steuervergütungen sowie die nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 44b">44b</verweis> Absatz 6 Satz 1 bis 3 des Einkommensteuergesetzes erstattete Kapitalertragsteuer werden von den Ländern in dem Verhältnis getragen, in dem sie an dem Aufkommen der betreffenden Steuern beteiligt sind.</satz>
+          <satz zahl="2">Kapitalertragsteuer, die das Bundeszentralamt für Steuern anlässlich der Vergütung von Körperschaftsteuer vereinnahmt hat, steht den Ländern in demselben Verhältnis zu.</satz>
+          <satz zahl="3">Für die Aufteilung ist das Aufkommen an den betreffenden Steuern in den einzelnen Ländern maßgebend, das sich ohne Berücksichtigung der in den Sätzen 1 und 2 bezeichneten Steuerbeträge für das Vorjahr ergibt.</satz>
+          <satz zahl="4">Das Nähere bestimmt das Bundesministerium der Finanzen durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die von den Familienkassen bei der Durchführung des Familienleistungsausgleichs nach Absatz 1 Nr. 11 ausgezahlten Steuervergütungen im Sinne des § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 31">31</verweis> des Einkommensteuergesetzes werden jeweils von den Ländern und Gemeinden, in denen der Gläubiger der Steuervergütung seinen Wohnsitz hat, nach den für die Verteilung des Aufkommens der Einkommensteuer maßgebenden Vorschriften mitgetragen.</satz>
+          <satz zahl="2">Das Bundeszentralamt für Steuern stellt nach Ablauf eines jeden Monats die Anteile der einzelnen Länder einschließlich ihrer Gemeinden an den gewährten Leistungen fest.</satz>
+          <satz zahl="3">Die nach Satz 2 festgestellten Anteile sind dem Bund von den Ländern bis zum 15. des dem Zahlungsmonat folgenden Monats zu erstatten.</satz>
+          <satz zahl="4">Für den Monat Dezember ist dem Bund von den Ländern ein Abschlag auf der Basis der Abrechnung des Vormonats zu leisten.</satz>
+          <satz zahl="5">Die Abrechnung für den Monat Dezember hat bis zum 15. Januar des Folgejahres zu erfolgen.</satz>
+          <satz zahl="6">Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere zu bestimmen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die von der zentralen Stelle (§ <verweis gesetz="EStG" normgeber="de-bund" norm="§ 81">81</verweis> des Einkommensteuergesetzes) veranlassten Auszahlungen von Altersvorsorgezulagen (§ <verweis gesetz="EStG" normgeber="de-bund" norm="§ 83">83</verweis> des Einkommensteuergesetzes) werden nach den für die Verteilung des Aufkommens der Einkommensteuer maßgebenden Vorschriften von den Ländern und Gemeinden mitgetragen, in denen der Gläubiger der Steuervergütung seinen inländischen Wohnsitz hat; bei Gläubigern mit ausländischem Wohnsitz wird der letzte bekannte inländische Wohnsitz zugrunde gelegt.</satz>
+          <satz zahl="2">Die sich aus Satz 1 ergebenden Finanzierungsanteile gelten auch, wenn der Wohnsitz nicht nach Satz 1 zugeordnet werden kann.</satz>
+          <satz zahl="3">Die zentrale Stelle stellt nach Ablauf des dem Kalendervierteljahr folgenden Monats die Anteile der einzelnen Länder einschließlich ihrer Gemeinden an den zu gewährenden Leistungen fest.</satz>
+          <satz zahl="4">Die nach Satz 2 festgestellten Anteile sind dem Bund von den Ländern bis zum 15. des zweiten, dem Kalendervierteljahr folgenden Monats zu erstatten.</satz>
+          <satz zahl="5">Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere zu bestimmen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">An dem Aufkommen der von der vereinnahmten pauschalen Lohnsteuer (§ <verweis gesetz="EStG" normgeber="de-bund" norm="§ 40a">40a</verweis> Abs. 6 des Einkommensteuergesetzes) sind die Länder und Gemeinden, in denen die Steuerpflichtigen ihren Wohnsitz haben, nach den für die Verteilung des Aufkommens der Einkommensteuer maßgebenden Vorschriften zu beteiligen.</satz>
+          <satz zahl="2">Nach Ablauf eines jeden Monats werden die Anteile der einzelnen Länder einschließlich ihrer Gemeinden an der vereinnahmten pauschalen Lohnsteuer festgestellt.</satz>
+          <satz zahl="3">Die nach Satz 2 festgestellten Anteile sind an die Länder bis zum 15. des darauf folgenden Monats auszuzahlen.</satz>
+          <satz zahl="4">Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere zur Verwaltung und Auszahlung der einheitlichen Pauschsteuer zu bestimmen.</satz>
+        </absatz>
+        <absatz zahl="(6)">(weggefallen)</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Das Aufkommen der in Ausübung der Aufgaben nach Absatz 1 Nummer 12 zugeflossenen Einkommen- und Körperschaftsteuer steht den Ländern und Gemeinden nach den für die Verteilung des Aufkommens der Einkommen- und Körperschaftsteuer maßgebenden Vorschriften zu.</satz>
+          <satz zahl="2">Nach Ablauf eines jeden Monats werden die Anteile der einzelnen Länder einschließlich ihrer Gemeinden an den Einnahmen durch das Bundeszentralamt für Steuern festgestellt.</satz>
+          <satz zahl="3">Die nach Satz 2 festgestellten Anteile sind an die Länder bis zum 15. des darauf folgenden Monats auszuzahlen.</satz>
+          <satz zahl="4">Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere zur Verwaltung und Auszahlung der Einnahmen in Ausübung der Aufgaben nach Absatz 1 Nummer 12 zu bestimmen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5a">
+      <bezeichnung>§ 5a</bezeichnung>
+      <titel>Aufgaben und Gliederung der Generalzolldirektion</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Unbeschadet des § <verweis norm="§ 4">4</verweis> Absatz 2 und 3 leitet die Generalzolldirektion bundesweit die Durchführung der Aufgaben der Zollverwaltung.</satz>
+          <satz zahl="2">Sie übt die Dienst- und Fachaufsicht über die Hauptzollämter und Zollfahndungsämter aus.</satz>
+          <satz zahl="3">Sie wertet die ihr nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138j">138j</verweis> Absatz 1 Satz 2 der Abgabenordnung vom Bundeszentralamt für Steuern übermittelten Daten über grenzüberschreitende Steuergestaltungen aus, unterrichtet nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138j">138j</verweis> Absatz 2 der Abgabenordnung das Bundesministerium der Finanzen über die Ergebnisse der Auswertung und stellt dem zuständigen Hauptzollamt die zur Durchführung des Besteuerungsverfahrens und des Bußgeldverfahrens erforderlichen Informationen zur Verfügung.</satz>
+          <satz zahl="4">Außerdem nimmt die Generalzolldirektion die ihr sonst übertragenen Aufgaben wahr.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Generalzolldirektion gliedert sich in Direktionen.</satz>
+          <satz zahl="2">Es wird neben der für den Zollfahndungsdienst zuständigen Direktion (Zollkriminalamt) eine für die Aufgaben nach dem Gesetz über das Aufspüren von Gewinnen aus schweren Straftaten (Geldwäschegesetz) zuständige Direktion (Zentralstelle für Finanztransaktionsuntersuchungen) eingerichtet.</satz>
+          <satz zahl="3">Für die Aufgaben nach § <verweis norm="§ 1">1</verweis> des Sanktionsdurchsetzungsgesetzes wird eine zuständige Direktion (Zentralstelle für Sanktionsdurchsetzung) eingerichtet.</satz>
+          <satz zahl="4">Andere Organisationseinheiten können eingerichtet werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Zuständigkeiten und Aufgaben der Direktionen und der anderen Organisationseinheiten bestimmt das Bundesministerium der Finanzen.</satz>
+          <satz zahl="2">Aufgaben des Zollfahndungsdienstes werden durch das Zollkriminalamt wahrgenommen.</satz>
+        </absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="5b">
+      <bezeichnung>§ 5b</bezeichnung>
+      <titel>Übertragung von Bauaufgaben</titel>
+      <text>
+        <satz zahl="1">Durch Verwaltungsvereinbarung mit dem jeweiligen Land kann der Bund die Leitung und Erledigung seiner Bauaufgaben im Wege der Organleihe Landesbehörden sowie Landesbetrieben, Sondervermögen des Landes und landesunmittelbaren juristischen Personen des öffentlichen Rechts übertragen.</satz>
+        <satz zahl="2">Die Verwaltungsvereinbarung muss vorsehen, dass die Landesbehörden die Anordnungen der fachlich zuständigen Bundesbehörde zu befolgen haben.</satz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Sitz und Aufgaben der Landesoberbehörde</titel>
+      <text>
+        <absatz zahl="(1)">Die für die Finanzverwaltung zuständige oberste Landesbehörde bestimmt den Sitz der Landesoberbehörde, soweit durch Gesetz nichts anderes bestimmt ist.</absatz>
+        <absatz zahl="(2)">Die Landesoberbehörde erledigt Aufgaben, die ihr nach Maßgabe des § <verweis norm="§ 17">17</verweis> Abs. 3 Satz 1 zugewiesen werden und die ihr sonst übertragenen Aufgaben.</absatz>
+        <absatz zahl="(3)">Für die Ernennung und Entlassung des Leiters einer Oberbehörde, die nach § <verweis norm="§ 2">2</verweis> Abs. 1 Nr. 3 anstelle einer Oberfinanzdirektion tritt, gilt § <verweis norm="§ 9a">9a</verweis> Satz 3 entsprechend.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Abschnitt III</bezeichnung>
+      <titel>Mittelbehörden</titel>
+    </gliederung>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Bezirk und Sitz</titel>
+      <text>Die obersten Landesbehörden bestimmen den Bezirk und Sitz der Mittelbehörde, die ihnen jeweils untersteht.</text>
+    </norm>
+    <norm id="8" status="weggefallen">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="8a">
+      <bezeichnung>§ 8a</bezeichnung>
+      <titel>Aufgaben und Gliederung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mittelbehörden leiten die Finanzverwaltung des jeweiligen Landes in ihrem Bezirk.</satz>
+          <satz zahl="2">Einer Mittelbehörde kann auch die Leitung der Finanzverwaltung eines Landes für mehrere Oberfinanzbezirke übertragen werden.</satz>
+          <satz zahl="3">Die Mittelbehörden können weitere Aufgaben erledigen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mittelbehörden können sich in eine Besitz- und Verkehrsteuerabteilung und eine Landesbauabteilung oder Landesvermögens- und Bauabteilung gliedern.</satz>
+          <satz zahl="2">Außerdem können weitere Landesabteilungen oder andere Organisationseinheiten des Landes eingerichtet werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Durch Rechtsverordnung können Aufgaben einer Mittelbehörde für den ganzen Bezirk oder einen Teil davon auf andere Mittelbehörden übertragen werden, wenn dadurch der Vollzug der Aufgaben verbessert oder erleichtert wird.</satz>
+          <satz zahl="2">Die Rechtsverordnung erlässt die zuständige Landesregierung.</satz>
+          <satz zahl="3">Die Landesregierung kann die Ermächtigung auf die für die Finanzverwaltung zuständige oberste Landesbehörde übertragen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Besitz- und Verkehrsteuerabteilung leitet die Durchführung der Aufgaben, für deren Erledigung die Finanzämter zuständig sind.</satz>
+          <satz zahl="2">Außerdem erledigt sie die ihr sonst übertragenen Aufgaben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="9" status="weggefallen">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="9a">
+      <bezeichnung>§ 9a</bezeichnung>
+      <titel>Leitung</titel>
+      <text>
+        <satz zahl="1">Der Präsident oder die Präsidentin leitet die jeweilige Mittelbehörde.</satz>
+        <satz zahl="2">Ihm oder ihr kann auch die Leitung einer Abteilung übertragen werden.</satz>
+        <satz zahl="3">Er oder sie wird auf Vorschlag der für die Finanzverwaltung zuständigen obersten Landesbehörde im Einvernehmen mit der Bundesregierung durch die zuständige Stelle des Landes ernannt und entlassen.</satz>
+      </text>
+    </norm>
+    <norm id="10" status="weggefallen">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="10a">
+      <bezeichnung>§ 10a</bezeichnung>
+      <titel>Landeskassen</titel>
+      <text>
+        <satz zahl="1">Werden oder sind bei einer Mittelbehörde eine oder mehrere Landeskassen errichtet, so kann eine Landeskasse Kassengeschäfte für mehrere Bezirke oder für Teile davon wahrnehmen.</satz>
+        <satz zahl="2">Die Landeskassen können unmittelbar dem zuständigen Präsidenten oder der zuständigen Präsidentin unterstellt werden.</satz>
+      </text>
+    </norm>
+    <norm id="11" status="weggefallen">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Abschnitt IV</bezeichnung>
+      <titel>Örtliche Behörden</titel>
+    </gliederung>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Bezirk und Sitz der Hauptzollämter und Zollfahndungsämter sowie Aufgaben der Hauptzollämter</titel>
+      <text>
+        <absatz zahl="(1)">Die Generalzolldirektion bestimmt den Bezirk und den Sitz der Hauptzollämter und der Zollfahndungsämter.</absatz>
+        <absatz zahl="(2)">Die Hauptzollämter sind als örtliche Bundesbehörden für die Verwaltung der Zölle, der bundesgesetzlich geregelten Verbrauchsteuern einschließlich der Einfuhrumsatzsteuer und der Biersteuer, der Luftverkehrsteuer, der Kraftfahrzeugsteuer, der Abgaben im Rahmen der Europäischen Gemeinschaften, für die zollamtliche Überwachung des Warenverkehrs über die Grenze, für die Grenzaufsicht, für die Bekämpfung der Schwarzarbeit und der illegalen Beschäftigung und für die ihnen sonst übertragenen Aufgaben zuständig.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Bundesministerium der Finanzen kann durch Rechtsverordnung ohne Zustimmung des Bundesrates die Zuständigkeit eines Hauptzollamts nach Absatz 2 auf einzelne Aufgaben beschränken oder Zuständigkeiten nach Absatz 2 einem Hauptzollamt für den Bereich mehrerer Hauptzollämter übertragen, wenn dadurch der Vollzug der Aufgaben verbessert oder erleichtert wird.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann die Ermächtigung nach Satz 1 durch Rechtsverordnung auf die Generalzolldirektion übertragen.</satz>
+        </absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="12a" status="weggefallen">
+      <bezeichnung>§ 12a</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="12b" status="weggefallen">
+      <bezeichnung>§ 12b</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="12c" status="weggefallen">
+      <bezeichnung>§ 12c</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="12d" status="weggefallen">
+      <bezeichnung>§ 12d</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Beistandspflicht der Ortsbehörden</titel>
+      <text>
+        <absatz zahl="(1)">Die Gemeindebehörden, die Ortspolizeibehörden und die sonstigen Ortsbehörden haben den Hauptzollämtern auch neben der in § <verweis gesetz="AO" normgeber="de-bund" norm="§ 111">111</verweis> der Abgabenordnung vorgesehenen Beistandspflicht Hilfe zu leisten, soweit dies wegen ihrer Kenntnis der örtlichen Verhältnisse oder zur Ersparung von Kosten oder Zeit zweckmäßig ist.</absatz>
+        <absatz zahl="(2)">Für Hilfeleistungen nach Absatz 1 werden Entschädigungen nicht gewährt.</absatz>
+      </text>
+    </norm>
+    <norm id="14" status="weggefallen">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="15" status="weggefallen">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="16" status="weggefallen">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Bezirk, Sitz und Aufgaben der Finanzämter</titel>
+      <text>
+        <absatz zahl="(1)">Die für die Finanzverwaltung zuständige oberste Landesbehörde bestimmt den Bezirk und den Sitz der Finanzämter.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Finanzämter sind als örtliche Landesbehörden für die Verwaltung der Steuern mit Ausnahme der Kraftfahrzeugsteuer, der sonstigen auf motorisierte Verkehrsmittel bezogenen Verkehrsteuern, der Zölle und der bundesgesetzlich geregelten Verbrauchsteuern (§ <verweis norm="§ 12">12</verweis>) zuständig, soweit die Verwaltung nicht auf Grund des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 108">108</verweis> Absatz 4 Satz 1 des Grundgesetzes den Bundesfinanzbehörden oder auf Grund des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 108">108</verweis> Absatz 4 Satz 2 des Grundgesetzes den Gemeinden (Gemeindeverbänden) übertragen worden ist.</satz>
+          <satz zahl="2">Sie sind ferner für die ihnen sonst übertragenen Aufgaben zuständig.</satz>
+          <satz zahl="3">Soweit es sich um Aufgaben der Finanzverwaltung handelt und der Vollzug der Aufgaben verbessert oder erleichtert wird, kann die zuständige Landesregierung durch Rechtsverordnung
+            <nummer zahl="1.">die Zuständigkeit eines Finanzamts oder einer besonderen Landesfinanzbehörde (§ <verweis norm="§ 2">2</verweis> Absatz 3) auf einzelne Aufgaben beschränken,</nummer>
+            <nummer zahl="2.">einem Finanzamt oder einer besonderen Landesfinanzbehörde (§ <verweis norm="§ 2">2</verweis> Absatz 3) Zuständigkeiten für die Bezirke mehrerer Finanzämter übertragen oder</nummer>
+            <nummer zahl="3.">einer Landesoberbehörde (§ <verweis norm="§ 6">6</verweis>) die landesweite Zuständigkeit für Kassengeschäfte und das Erhebungsverfahren einschließlich der Vollstreckung übertragen.</nummer>
+          </satz>
+          <satz zahl="4">Die Landesregierung kann die Ermächtigung durch Rechtsverordnung auf die für die Finanzverwaltung zuständige oberste Landesbehörde übertragen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wenn im Besteuerungsverfahren automatische Einrichtungen eingesetzt werden, können durch Rechtsverordnung der zuständigen Landesregierung damit zusammenhängende Steuerverwaltungstätigkeiten auf ein nach § <verweis norm="§ 2">2</verweis> Abs. 2 eingerichtetes Rechenzentrum übertragen werden.</satz>
+          <satz zahl="2">Dieses handelt insoweit für das jeweils örtlich zuständige Finanzamt.</satz>
+          <satz zahl="3">Absatz 2 Satz 4 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(4)">Auf Grund eines Staatsvertrages zwischen mehreren Ländern können Zuständigkeiten nach Absatz 2 Satz 1 und 2 auf ein Finanzamt, ein nach § <verweis norm="§ 2">2</verweis> Abs. 2 eingerichtetes Rechenzentrum der Landesfinanzverwaltung oder eine besondere Landesfinanzbehörde (§ <verweis norm="§ 2">2</verweis> Abs. 3) außerhalb des Landes übertragen werden.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Das Bundesministerium der Finanzen kann zur Effizienzsteigerung im Verwaltungsvollzug auf Antrag von und im Einvernehmen mit allen unmittelbar betroffenen Ländern durch Rechtsverordnung mit Zustimmung des Bundesrates jeweils Zuständigkeiten nach Absatz 2 Satz 1 eines Landes oder mehrerer Länder auf ein Finanzamt, ein nach § <verweis norm="§ 2">2</verweis> Absatz 2 eingerichtetes Rechenzentrum der Landesfinanzverwaltung oder eine besondere Landesfinanzbehörde (§ <verweis norm="§ 2">2</verweis> Absatz 3) eines anderen Landes übertragen.</satz>
+          <satz zahl="2">Absatz 4 bleibt unberührt.</satz>
+          <satz zahl="3">Durch die Rechtsverordnung nach Satz 1 kann zugleich die Kostentragung geregelt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Abschnitt V</bezeichnung>
+      <titel>Zusammenwirken von Bundes- und
+Landesfinanzbehörden</titel>
+    </gliederung>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Verwaltung der Umsatzsteuer</titel>
+      <text>
+        <satz zahl="1">Die Hauptzollämter und ihre Dienststellen wirken bei der Verwaltung der Umsatzsteuer nach Maßgabe der für diese Steuer geltenden Vorschriften mit.</satz>
+        <satz zahl="2">Sie handeln hierbei für die Finanzbehörde, die für die Besteuerung örtlich zuständig ist.</satz>
+      </text>
+    </norm>
+    <norm id="18a" status="weggefallen">
+      <bezeichnung>§ 18a</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Mitwirkung des Bundeszentralamtes für Steuern an Außenprüfungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundeszentralamt für Steuern ist zur Mitwirkung an Außenprüfungen berechtigt, die durch Landesfinanzbehörden durchgeführt werden.</satz>
+          <satz zahl="2">Es kann verlangen, dass bestimmte von ihm namhaft gemachte Betriebe zu einem bestimmten Zeitpunkt geprüft werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Bundeszentralamt für Steuern bestimmt Art und Umfang seiner Mitwirkung.</satz>
+          <satz zahl="2">Die Landesfinanzbehörden machen dem Bundeszentralamt für Steuern auf Anforderung alle den Prüfungsfall betreffenden Unterlagen zugänglich und erteilen die erforderlichen Auskünfte.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Im Einvernehmen mit den zuständigen Landesfinanzbehörden kann das Bundeszentralamt für Steuern im Auftrag des zuständigen Finanzamtes Außenprüfungen durchführen.</satz>
+          <satz zahl="2">Das gilt insbesondere bei Prüfungen von Auslandsbeziehungen und bei Prüfungen, die sich über das Gebiet eines Landes hinaus erstrecken.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ist bei der Auswertung des Prüfungsberichts oder im Rechtsbehelfsverfahren beabsichtigt, von den Feststellungen des Bundeszentralamts für Steuern abzuweichen, so ist hierüber Einvernehmen mit dem Bundeszentralamt für Steuern zu erzielen.</satz>
+          <satz zahl="2">Dies gilt auch für die in diesen Fällen zu erteilenden verbindlichen Zusagen nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 204">204</verweis> der Abgabenordnung.</satz>
+          <satz zahl="3">Wird kein Einvernehmen erzielt, kann die Frage dem Bundesministerium der Finanzen zur Entscheidung vorgelegt werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Das Bundeszentralamt für Steuern kann verlangen, dass bestimmte von ihm namhaft gemachte Steuerpflichtige, die nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 193">193</verweis> der Abgabenordnung oder § <verweis gesetz="InvStG" normgeber="de-bund" norm="§ 5">5</verweis> des Investmentsteuergesetzes der Außenprüfung unterliegen, geprüft werden und Regelungen zur Durchführung und zu Inhalten der Außenprüfung dieser Steuerpflichtigen festlegen.</satz>
+          <satz zahl="2">Es wirkt in diesen Fällen an der jeweiligen Außenprüfung mit.</satz>
+          <satz zahl="3">Dies gilt insbesondere in Fällen, in denen die Gleichmäßigkeit der Rechtsanwendung in mehreren Betrieben sicherzustellen ist, sowie in den Fällen des Absatzes 3 Satz 2.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Einsatz von automatischen Einrichtungen</titel>
+      <text>
+        <absatz zahl="(1)">Die für die Finanzverwaltung zuständigen obersten Landesbehörden bestimmen Art, Umfang und Organisation des Einsatzes der automatischen Einrichtungen für die Festsetzung und Erhebung von Steuern, die von den Landesfinanzbehörden verwaltet werden; zur Gewährleistung gleicher Programmergebnisse und eines ausgewogenen Leistungsstandes ist Einvernehmen mit dem Bundesministerium der Finanzen herbeizuführen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Werden Steuern von den Landesfinanzbehörden im Auftrag des Bundes verwaltet, wirken die obersten Finanzbehörden des Bundes und der Länder zur Verbesserung oder Erleichterung des gleichmäßigen Vollzugs der Steuergesetze zusammen.</satz>
+          <satz zahl="2">Art, Umfang und Organisation des Einsatzes der automatischen Einrichtung für die Festsetzung und Erhebung der Steuern bedürfen des Einvernehmens des Bundesministeriums der Finanzen.</satz>
+          <satz zahl="3">Wird dieses nicht erzielt, kann das Bundesministerium der Finanzen Vorgaben hierzu erlassen, wenn nicht mindestens elf Länder widersprechen.</satz>
+          <satz zahl="4">Im Falle von Vorgaben sind die Länder verpflichtet, die für die Umsetzung erforderlichen Voraussetzungen zu schaffen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die für die Finanzverwaltung zuständigen obersten Landesbehörden können technische Hilfstätigkeiten durch automatische Einrichtungen der Finanzbehörden des Bundes, eines anderen Landes oder anderer Verwaltungsträger verrichten lassen.</satz>
+          <satz zahl="2">Das Bundesministerium der Finanzen kann technische Hilfstätigkeiten durch automatische Einrichtungen der Finanzbehörden eines Landes oder anderer Verwaltungsträger verrichten lassen.</satz>
+          <satz zahl="3">Technische Hilfstätigkeiten sind unterstützende Dienstleistungen, insbesondere die Entgegennahme elektronischer Steuererklärungen einschließlich der Authentifizierung des Datenübermittlers, die Bereitstellung des Zugangs zum Abruf von Steuerdaten durch die Steuerpflichtigen, die elektronische Übermittlung von Steuerverwaltungsakten und anderer Mitteilungen und die elektronische Übermittlung von Daten innerhalb der Finanzverwaltung.</satz>
+          <satz zahl="4">Die technischen Hilfstätigkeiten der beauftragten Stelle oder Einrichtung sind der sachlich und örtlich zuständigen Finanzbehörde zuzurechnen.</satz>
+          <satz zahl="5">In diesen Fällen ist sicherzustellen, dass die technischen Hilfstätigkeiten entsprechend den fachlichen Weisungen der für die Finanzverwaltung zuständigen obersten Behörde oder der von ihr bestimmten Finanzbehörde der Gebietskörperschaft verrichtet werden, die die Aufgabenwahrnehmung übertragen hat.</satz>
+        </absatz>
+        <absatz zahl="(4)">Das Bundesministerium der Finanzen erstattet dem Haushalts- und dem Finanzausschuss des Deutschen Bundestages jährlich zum 1. März Bericht über den aktuellen Stand und die Fortschritte des Zusammenwirkens von Bund und Ländern nach Absatz 2.</absatz>
+      </text>
+    </norm>
+    <norm id="20a">
+      <bezeichnung>§ 20a</bezeichnung>
+      <titel>Druckdienstleistungen für Bundes- oder Landesfinanzbehörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesministerium der Finanzen darf sich zum Drucken und Kuvertieren von schriftlichen Verwaltungsakten im Sinne des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 118">118</verweis> der Abgabenordnung und sonstigen Schreiben im Verwaltungsverfahren nach der Abgabenordnung der Bundesfinanzbehörden und zu deren anschließenden verschlossenen Übergabe an einen Postdienstleister (Druckdienstleistung) nur dann einer nicht öffentlichen Stelle als Auftragsverarbeiter im Sinne des Artikels <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 4">4</verweis> Nummer 8 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2; L 47 vom 4.3.2021, S. 35) in der jeweils geltenden Fassung im Rahmen eines Vertrages bedienen, wenn
+            <nummer zahl="1.">die Druckdienstleistung insoweit weder von der Bundesverwaltung noch durch automatische Einrichtungen der Behörden eines Landes oder eines anderen Verwaltungsträgers in wirtschaftlich vertretbarer Weise geleistet werden kann,</nummer>
+            <nummer zahl="2.">geschützte Daten im Sinne des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 30">30</verweis> der Abgabenordnung ausschließlich durch Amtsträger oder nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 11">11</verweis> Absatz 1 Nummer 4 des Strafgesetzbuchs für den öffentlichen Dienst besonders verpflichtete Personen verarbeitet werden,</nummer>
+            <nummer zahl="3.">die zur Erbringung der Druckdienstleistung überlassenen Daten sowie die Protokolldaten nicht für andere Zwecke verarbeitet werden,</nummer>
+            <nummer zahl="4.">die Druckdienstleistung im Inland stattfindet,</nummer>
+            <nummer zahl="5.">der Auftragsverarbeiter im Rahmen der Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 25">25</verweis> und <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 32">32</verweis> der Verordnung (EU) 2016/679 ein vom Bundesministerium der Finanzen freizugebendes IT-Sicherheitskonzept nach dem Standard des aktuellen IT-Grundschutzkompendiums des Bundesamtes für Sicherheit in der Informationstechnik erstellt hat,</nummer>
+            <nummer zahl="6.">der Auftragsverarbeiter die überlassenen Daten entsprechend der vertraglich festgelegten Frist nach Abschluss der Druckdienstleistung löscht und</nummer>
+            <nummer zahl="7.">das Ergebnis der Druckdienstleistung vom Auftragsverarbeiter protokolliert und diese Protokolldaten entsprechend der vertraglich festgelegten Frist an die vom Auftraggeber benannte Stelle übermittelt werden.</nummer>
+          </satz>
+          <satz zahl="2">Satz 1 gilt für die obersten Finanzbehörden der Länder entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt entsprechend, wenn der Auftragsverarbeiter sich eines weiteren Auftragsverarbeiters bedienen will.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Auskunfts- und Teilnahmerechte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Soweit die den Ländern zustehenden Steuern von Bundesfinanzbehörden verwaltet werden, haben die für die Finanzverwaltung zuständigen obersten Landesbehörden das Recht, sich über die für diese Steuern erheblichen Vorgänge bei den zuständigen Bundesfinanzbehörden zu unterrichten.</satz>
+          <satz zahl="2">Zu diesem Zweck steht ihnen das Recht auf Akteneinsicht und auf mündliche und schriftliche Auskunft zu.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die für die Finanzverwaltung zuständigen obersten Landesbehörden sind berechtigt, durch Landesbedienstete an Außenprüfungen teilzunehmen, die durch Bundesfinanzbehörden durchgeführt werden und die in Absatz 1 genannten Steuern betreffen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die in den Absätzen 1 und 2 genannten Rechte stehen den Gemeinden hinsichtlich der Realsteuern insoweit zu, als diese von den Landesfinanzbehörden verwaltet werden.</satz>
+          <satz zahl="2">Die Gemeinden sind jedoch abweichend von Absatz 2 nur dann berechtigt, durch Gemeindebedienstete an Außenprüfungen bei Steuerpflichtigen teilzunehmen, wenn diese in der Gemeinde eine Betriebsstätte unterhalten oder Grundbesitz haben und die Außenprüfungen im Gemeindebezirk erfolgen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Das Bundeszentralamt für Steuern, die Familienkassen, soweit sie den Familienleistungsausgleich nach Maßgabe der §§ <verweis gesetz="EStG" normgeber="de-bund" norm="§ 31">31</verweis> und <verweis gesetz="EStG" normgeber="de-bund" norm="§ 62">62</verweis> bis <verweis gesetz="EStG" normgeber="de-bund" norm="§ 78">78</verweis> des Einkommensteuergesetzes durchführen, und die Landesfinanzbehörden stellen sich gegenseitig die für die Durchführung des § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 31">31</verweis> des Einkommensteuergesetzes erforderlichen Daten und Auskünfte zur Verfügung.</absatz>
+        <absatz zahl="(5)">Das Bundeszentralamt für Steuern, die Deutsche Rentenversicherung Knappschaft-Bahn-See als Träger der knappschaftlichen Rentenversicherung, soweit sie den Einzug der einheitlichen Pauschalsteuer nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 40a">40a</verweis> Abs. 2 des Einkommensteuergesetzes durchführt, und die Landesfinanzbehörden stellen sich gegenseitig die für die Durchführung des § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 40a">40a</verweis> Abs. 6 des Einkommensteuergesetzes erforderlichen Daten und Auskünfte zur Verfügung.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Soweit die dem Bund ganz oder zum Teil zufließenden Steuern von Landesfinanzbehörden verwaltet werden, stellen die Länder den Bundesfinanzbehörden Daten des Steuervollzugs zur eigenständigen Auswertung, insbesondere für Zwecke der Gesetzesfolgenabschätzung, zur Verfügung.</satz>
+          <satz zahl="2">Dies gilt unter den Voraussetzungen des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 29c">29c</verweis> Absatz 1 Satz 1 Nummer 5 der Abgabenordnung auch für nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 30">30</verweis> der Abgabenordnung geschützte Daten.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Zur Durchführung der Verpflichtungen des Bundeszentralamtes für Steuern nach § <verweis norm="§ 7">7</verweis> Absatz 3 bis 5 des EU-Amtshilfegesetzes stellen die zuständigen Landesfinanzbehörden dem Bundeszentralamt für Steuern die erforderlichen Informationen nach Maßgabe der in § <verweis norm="§ 7">7</verweis> Absatz 7 Satz 2 des EU-Amtshilfegesetzes angeführten praktischen Regelungen der Europäischen Kommission zur Verfügung.</satz>
+          <satz zahl="2">Hierzu nutzen die Landesfinanzbehörden das Zentralverzeichnis der Mitgliedstaaten der Europäischen Kommission gemäß Artikel <verweis norm="Art. 21">21</verweis> Absatz 5 der Richtlinie 2011/16/EU ab dem Zeitpunkt seiner Bereitstellung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21a">
+      <bezeichnung>§ 21a</bezeichnung>
+      <titel>Allgemeine Verfahrensgrundsätze</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zur Verbesserung und Erleichterung des Vollzugs von Steuergesetzen und im Interesse des Zieles der Gleichmäßigkeit der Besteuerung bestimmt das Bundesministerium der Finanzen mit Zustimmung der obersten Finanzbehörden der Länder einheitliche Verwaltungsgrundsätze, Regelungen zur Zusammenarbeit des Bundes mit den Ländern und erteilt allgemeine fachliche Weisungen.</satz>
+          <satz zahl="2">Die Zustimmung gilt als erteilt, wenn nicht mindestens elf Länder widersprechen.</satz>
+          <satz zahl="3">Initiativen zur Festlegung der Angelegenheiten des Satzes 1 kann das Bundesministerium der Finanzen allein oder auf gemeinsame Veranlassung von mindestens vier Ländern ergreifen.</satz>
+          <satz zahl="4">Die Vertraulichkeit der Sitzungen ist zu wahren, wenn nicht im Einzelfall einstimmig etwas anderes beschlossen wurde.</satz>
+          <satz zahl="5">Für Beratungen im schriftlichen Verfahren gilt Entsprechendes.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die oberste Finanzbehörde jedes Landes vereinbart mit dem Bundesministerium der Finanzen bilateral Vollzugsziele für die Steuerverwaltung des Landes auf der Grundlage eines vom Bundesministerium der Finanzen mit Zustimmung der obersten Finanzbehörden der Länder bestimmten Rahmenkatalogs maßgebender Leistungskennzahlen.</satz>
+          <satz zahl="2">Die Zustimmung gilt als erteilt, wenn eine Mehrheit der Länder nicht widerspricht.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die obersten Finanzbehörden des Bundes und der Länder überprüfen regelmäßig die Erfüllung der vereinbarten Vollzugsziele.</satz>
+          <satz zahl="2">Hierzu übermitteln die obersten Finanzbehörden der Länder dem Bundesministerium der Finanzen die erforderlichen Daten.</satz>
+        </absatz>
+        <absatz zahl="(4)">Vereinbarungen nach Absatz 2 sind für die obersten Finanzbehörden des Bundes und der Länder verbindlich.</absatz>
+        <absatz zahl="(5)">Die Finanzbehörden der Länder wirken bei der Auswertung von Mitteilungen über grenzüberschreitende Steuergestaltungen nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 138j">138j</verweis> Absatz 1 Satz 1 der Abgabenordnung durch das Bundeszentralamt für Steuern mit, soweit Steuern betroffen sind, die von den Ländern oder Gemeinden verwaltet werden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Abschnitt VI</bezeichnung>
+      <titel>Übergangsregelungen aus Anlass des Zweiten Gesetzes zur Änderung des Finanzverwaltungsgesetzes und anderer Gesetze vom 13. Dezember 2007</titel>
+    </gliederung>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Dienstrechtliche Folgen und Regelung der Versorgungslasten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für die am 31. Dezember 2007 vorhandenen Oberfinanzpräsidenten und Oberfinanzpräsidentinnen der Oberfinanzdirektionen Chemnitz, Hannover, Karlsruhe und Koblenz endet das Beamtenverhältnis zur Bundesrepublik Deutschland mit Ablauf dieses Tages. § <verweis norm="§ 107b">107b</verweis> des Beamtenversorgungsgesetzes in der Fassung der Bekanntmachung vom 24. Februar 2010 (BGBl. I S. 150) gilt entsprechend mit der Maßgabe, dass der in § <verweis norm="§ 107b">107b</verweis> Abs. 1 Satz 1 des Beamtenversorgungsgesetzes genannte Dienstherrenwechsel sowie der dort genannte Zeitraum von mindestens fünf Jahren unberücksichtigt bleiben und dass abgeleistete ruhegehaltfähige Dienstzeiten, in denen die Oberfinanzpräsidenten oder Oberfinanzpräsidentinnen sowohl beim Bund als auch beim Land beamtet waren, vom Bund und vom Land je zur Hälfte getragen werden.</satz>
+          <satz zahl="2">Für die Zeit ab 1. Januar 2008 trägt das jeweilige Bundesland, dem die genannte Oberfinanzdirektion untersteht, die vollen Versorgungslasten.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für die übrigen Personen, die
+          <nummer zahl="1.">das Amt des Oberfinanzpräsidenten oder der Oberfinanzpräsidentin am oder vor dem 31. Dezember 2007 innehatten und</nummer>
+          <nummer zahl="2.">an diesem Tag noch nicht im Ruhestand waren,</nummer>
+gilt Absatz 1 Satz 2 entsprechend.
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>ÜbergangsregelungKosten der Oberfinanzdirektion</titel>
+      <text>Die Kosten der Oberfinanzdirektion werden vom Bund getragen, soweit sie auf den Bund entfallen.</text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Abschnitt VII</bezeichnung>
+      <titel>Überleitungs- und Übergangsregelungen aus Anlass des Gesetzes zur Neuorganisation der Zollverwaltung vom 3. Dezember 2015 (BGBl. I S. 2178)</titel>
+    </gliederung>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Überleitung der Beschäftigten der Bundesfinanzdirektionen, des Zollkriminalamtes und des Bildungs- und Wissenschaftszentrums der Bundesfinanzverwaltung</titel>
+      <text>
+        <satz zahl="1">Auf Grund der mit Inkrafttreten des Gesetzes zur Neuorganisation der Zollverwaltung vom 3. Dezember 2015 (BGBl. I S. 2178) vollzogenen Überführung der Bundesfinanzdirektionen Nord, Mitte, West, Südwest und Südost, des Zollkriminalamtes und des Bildungs- und Wissenschaftszentrums der Bundesfinanzverwaltung in die Generalzolldirektion sind die Beamtinnen und Beamten sowie die Arbeitnehmerinnen und Arbeitnehmer, die bei diesen Bundesfinanzdirektionen, dem Zollkriminalamt oder dem Bildungs- und Wissenschaftszentrum der Bundesfinanzverwaltung am 31. Dezember 2015 beschäftigt waren, ab dem 1. Januar 2016 Beschäftigte der Generalzolldirektion.</satz>
+        <satz zahl="2">Satz 1 gilt für die Auszubildenden bei den zuvor genannten Behörden entsprechend.</satz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Übergangsregelung Personalvertretung, Jugend- und Auszubildendenvertretung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die erstmaligen Wahlen zu den Personalvertretungen finden bei der Generalzolldirektion spätestens bis zum 31. Mai 2016 statt.</satz>
+          <satz zahl="2">Bis zu diesen Wahlen werden die Personalratsaufgaben des örtlichen Personalrats und des Bezirkspersonalrats übergangsweise vom Hauptpersonalrat beim Bundesministerium der Finanzen wahrgenommen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die am 31. Dezember 2015 bestehenden Dienstvereinbarungen zwischen den aufgelösten Dienststellen und den dort gebildeten Personalvertretungen gelten bis zum Abschluss neuer Dienstvereinbarungen fort, längstens aber für die Dauer von 18 Monaten.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Für die Jugend- und Auszubildendenvertretungen bei der Generalzolldirektion gelten die Absätze 1 und 2 entsprechend.</satz>
+          <satz zahl="2">Bis zu den erstmaligen Wahlen werden die Aufgaben der örtlichen Jugend- und Auszubildendenvertretung und der Bezirksjugend- und Auszubildendenvertretung übergangsweise von der Hauptjugend- und Auszubildendenvertretung beim Bundesministerium der Finanzen wahrgenommen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Übergangsregelung Schwerbehindertenvertretung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die erstmaligen Wahlen zur örtlichen Schwerbehindertenvertretung nach dem Neunten Buch Sozialgesetzbuch finden in der Generalzolldirektion spätestens bis zum 30. Juni 2016 statt.</satz>
+          <satz zahl="2">Bis die Schwerbehindertenvertretung ihre Tätigkeit aufnimmt, werden deren Aufgaben übergangsweise von der Hauptschwerbehindertenvertretung im Geschäftsbereich des Bundesministeriums der Finanzen wahrgenommen.</satz>
+          <satz zahl="3">Die Hauptvertrauensperson der schwerbehinderten Menschen in der Bundesfinanzverwaltung bestellt unter Beachtung der gesetzlichen Bestimmungen unverzüglich den Wahlvorstand für die erstmaligen Wahlen nach Satz 1.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die erstmalige Wahl zur Bezirksschwerbehindertenvertretung nach dem Neunten Buch Sozialgesetzbuch findet in der Generalzolldirektion zeitnah nach den Wahlen zur örtlichen Schwerbehindertenvertretung, spätestens bis zum 30. September 2016 statt.</satz>
+          <satz zahl="2">Bis die Bezirksschwerbehindertenvertretung ihre Tätigkeit aufnimmt, werden deren Aufgaben übergangsweise von der Hauptschwerbehindertenvertretung im Geschäftsbereich des Bundesministeriums der Finanzen wahrgenommen.</satz>
+          <satz zahl="3">Die Hauptvertrauensperson der schwerbehinderten Menschen in der Bundesfinanzverwaltung bestellt unverzüglich den Wahlvorstand für die erstmalige Wahl nach Satz 1.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Übergangsregelung Gleichstellungsbeauftragte</titel>
+      <text>
+        <absatz zahl="(1)">Die erstmalige Wahl der Gleichstellungsbeauftragten der Generalzolldirektion sowie der Stellvertreterinnen findet spätestens bis zum 31. März 2016 statt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bis zur erstmaligen Wahl führen die bisherigen Gleichstellungsbeauftragten der Bundesfinanzdirektionen, des Zollkriminalamtes und des Bildungs- und Wissenschaftszentrums der Bundesfinanzverwaltung sowie die Stellvertreterinnen ihr Amt bei der Generalzolldirektion fort.</satz>
+          <satz zahl="2">Bis zur erstmaligen Wahl bleiben sie für die Beschäftigten derjenigen Dienststellen zuständig, für die sie vor der Einrichtung der Generalzolldirektion zuständig waren.</satz>
+          <satz zahl="3">Sofern Entscheidungen getroffen und Maßnahmen durchgeführt werden, die die gesamte Generalzolldirektion betreffen, sind bis zur erstmaligen Wahl alle bisherigen Gleichstellungsbeauftragten zu beteiligen.</satz>
+        </absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

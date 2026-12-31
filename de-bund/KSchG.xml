@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Kündigungsschutzgesetz</langtitel>
+    <kurztitel>KSchG</kurztitel>
+    <fundstelle>BGBl I 1951, 499</fundstelle>
+    <ausfertigung>1951-08-10</ausfertigung>
+    <stand>
+      <neugefasst>Neugefasst durch Bek. v. 25.8.1969 I 1317</neugefasst>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 2 G v. 14.6.2021 I 1762</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Erster Abschnitt</bezeichnung>
+      <titel>Allgemeiner Kündigungsschutz</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Sozial ungerechtfertigte Kündigungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Kündigung des Arbeitsverhältnisses gegenüber einem Arbeitnehmer, dessen Arbeitsverhältnis in demselben Betrieb oder Unternehmen ohne Unterbrechung länger als sechs Monate bestanden hat, ist rechtsunwirksam, wenn sie sozial ungerechtfertigt ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Sozial ungerechtfertigt ist die Kündigung, wenn sie nicht durch Gründe, die in der Person oder in dem Verhalten des Arbeitnehmers liegen, oder durch dringende betriebliche Erfordernisse, die einer Weiterbeschäftigung des Arbeitnehmers in diesem Betrieb entgegenstehen, bedingt ist.</satz>
+          <satz zahl="2">Die Kündigung ist auch sozial ungerechtfertigt, wenn
+            <nummer zahl="1.">in Betrieben des privaten Rechts
+              <litera buchstabe="a)">die Kündigung gegen eine Richtlinie nach § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 95">95</verweis> des Betriebsverfassungsgesetzes verstößt,</litera>
+              <litera buchstabe="b)">der Arbeitnehmer an einem anderen Arbeitsplatz in demselben Betrieb oder in einem anderen Betrieb des Unternehmens weiterbeschäftigt werden kann</litera>
+              <zeilenumbruch/>und der Betriebsrat oder eine andere nach dem Betriebsverfassungsgesetz insoweit zuständige Vertretung der Arbeitnehmer aus einem dieser Gründe der Kündigung innerhalb der Frist des § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 102">102</verweis> Abs. 2 Satz 1 des Betriebsverfassungsgesetzes schriftlich widersprochen hat,
+            </nummer>
+            <nummer zahl="2.">in Betrieben und Verwaltungen des öffentlichen Rechts
+              <litera buchstabe="a)">die Kündigung gegen eine Richtlinie über die personelle Auswahl bei Kündigungen verstößt,</litera>
+              <litera buchstabe="b)">der Arbeitnehmer an einem anderen Arbeitsplatz in derselben Dienststelle oder in einer anderen Dienststelle desselben Verwaltungszweigs an demselben Dienstort einschließlich seines Einzugsgebiets weiterbeschäftigt werden kann</litera>
+              <zeilenumbruch/>und die zuständige Personalvertretung aus einem dieser Gründe fristgerecht gegen die Kündigung Einwendungen erhoben hat, es sei denn, daß die Stufenvertretung in der Verhandlung mit der übergeordneten Dienststelle die Einwendungen nicht aufrechterhalten hat.
+            </nummer>
+Satz 2 gilt entsprechend, wenn die Weiterbeschäftigung des Arbeitnehmers nach zumutbaren Umschulungs- oder Fortbildungsmaßnahmen oder eine Weiterbeschäftigung des Arbeitnehmers unter geänderten Arbeitsbedingungen möglich ist und der Arbeitnehmer sein Einverständnis hiermit erklärt hat.
+          </satz>
+          <satz zahl="3">Der Arbeitgeber hat die Tatsachen zu beweisen, die die Kündigung bedingen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist einem Arbeitnehmer aus dringenden betrieblichen Erfordernissen im Sinne des Absatzes 2 gekündigt worden, so ist die Kündigung trotzdem sozial ungerechtfertigt, wenn der Arbeitgeber bei der Auswahl des Arbeitnehmers die Dauer der Betriebszugehörigkeit, das Lebensalter, die Unterhaltspflichten und die Schwerbehinderung des Arbeitnehmers nicht oder nicht ausreichend berücksichtigt hat; auf Verlangen des Arbeitnehmers hat der Arbeitgeber dem Arbeitnehmer die Gründe anzugeben, die zu der getroffenen sozialen Auswahl geführt haben.</satz>
+          <satz zahl="2">In die soziale Auswahl nach Satz 1 sind Arbeitnehmer nicht einzubeziehen, deren Weiterbeschäftigung, insbesondere wegen ihrer Kenntnisse, Fähigkeiten und Leistungen oder zur Sicherung einer ausgewogenen Personalstruktur des Betriebes, im berechtigten betrieblichen Interesse liegt.</satz>
+          <satz zahl="3">Der Arbeitnehmer hat die Tatsachen zu beweisen, die die Kündigung als sozial ungerechtfertigt im Sinne des Satzes 1 erscheinen lassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Ist in einem Tarifvertrag, in einer Betriebsvereinbarung nach § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 95">95</verweis> des Betriebsverfassungsgesetzes oder in einer entsprechenden Richtlinie nach den Personalvertretungsgesetzen festgelegt, wie die sozialen Gesichtspunkte nach Absatz 3 Satz 1 im Verhältnis zueinander zu bewerten sind, so kann die Bewertung nur auf grobe Fehlerhaftigkeit überprüft werden.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Sind bei einer Kündigung auf Grund einer Betriebsänderung nach § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 111">111</verweis> des Betriebsverfassungsgesetzes die Arbeitnehmer, denen gekündigt werden soll, in einem Interessenausgleich zwischen Arbeitgeber und Betriebsrat namentlich bezeichnet, so wird vermutet, dass die Kündigung durch dringende betriebliche Erfordernisse im Sinne des Absatzes 2 bedingt ist.</satz>
+          <satz zahl="2">Die soziale Auswahl der Arbeitnehmer kann nur auf grobe Fehlerhaftigkeit überprüft werden.</satz>
+          <satz zahl="3">Die Sätze 1 und 2 gelten nicht, soweit sich die Sachlage nach Zustandekommen des Interessenausgleichs wesentlich geändert hat.</satz>
+          <satz zahl="4">Der Interessenausgleich nach Satz 1 ersetzt die Stellungnahme des Betriebsrates nach § <verweis norm="§ 17">17</verweis> Abs. 3 Satz 2.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="1a">
+      <bezeichnung>§ 1a</bezeichnung>
+      <titel>Abfindungsanspruch bei betriebsbedingter Kündigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Kündigt der Arbeitgeber wegen dringender betrieblicher Erfordernisse nach § <verweis norm="§ 1">1</verweis> Abs. 2 Satz 1 und erhebt der Arbeitnehmer bis zum Ablauf der Frist des § <verweis norm="§ 4">4</verweis> Satz 1 keine Klage auf Feststellung, dass das Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist, hat der Arbeitnehmer mit dem Ablauf der Kündigungsfrist Anspruch auf eine Abfindung.</satz>
+          <satz zahl="2">Der Anspruch setzt den Hinweis des Arbeitgebers in der Kündigungserklärung voraus, dass die Kündigung auf dringende betriebliche Erfordernisse gestützt ist und der Arbeitnehmer bei Verstreichenlassen der Klagefrist die Abfindung beanspruchen kann.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Höhe der Abfindung beträgt 0,5 Monatsverdienste für jedes Jahr des Bestehens des Arbeitsverhältnisses. § <verweis norm="§ 10">10</verweis> Abs. 3 gilt entsprechend.</satz>
+          <satz zahl="2">Bei der Ermittlung der Dauer des Arbeitsverhältnisses ist ein Zeitraum von mehr als sechs Monaten auf ein volles Jahr aufzurunden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Änderungskündigung</titel>
+      <text>
+        <satz zahl="1">Kündigt der Arbeitgeber das Arbeitsverhältnis und bietet er dem Arbeitnehmer im Zusammenhang mit der Kündigung die Fortsetzung des Arbeitsverhältnisses zu geänderten Arbeitsbedingungen an, so kann der Arbeitnehmer dieses Angebot unter dem Vorbehalt annehmen, daß die Änderung der Arbeitsbedingungen nicht sozial ungerechtfertigt ist (§ <verweis norm="§ 1">1</verweis> Abs. 2 Satz 1 bis 3, Abs. 3 Satz 1 und 2).</satz>
+        <satz zahl="2">Diesen Vorbehalt muß der Arbeitnehmer dem Arbeitgeber innerhalb der Kündigungsfrist, spätestens jedoch innerhalb von drei Wochen nach Zugang der Kündigung erklären.</satz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Kündigungseinspruch</titel>
+      <text>
+        <satz zahl="1">Hält der Arbeitnehmer eine Kündigung für sozial ungerechtfertigt, so kann er binnen einer Woche nach der Kündigung Einspruch beim Betriebsrat einlegen.</satz>
+        <satz zahl="2">Erachtet der Betriebsrat den Einspruch für begründet, so hat er zu versuchen, eine Verständigung mit dem Arbeitgeber herbeizuführen.</satz>
+        <satz zahl="3">Er hat seine Stellungnahme zu dem Einspruch dem Arbeitnehmer und dem Arbeitgeber auf Verlangen schriftlich mitzuteilen.</satz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Anrufung des Arbeitsgerichts</titel>
+      <text>
+        <satz zahl="1">Will ein Arbeitnehmer geltend machen, dass eine Kündigung sozial ungerechtfertigt oder aus anderen Gründen rechtsunwirksam ist, so muss er innerhalb von drei Wochen nach Zugang der schriftlichen Kündigung Klage beim Arbeitsgericht auf Feststellung erheben, dass das Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist.</satz>
+        <satz zahl="2">Im Falle des § <verweis norm="§ 2">2</verweis> ist die Klage auf Feststellung zu erheben, daß die Änderung der Arbeitsbedingungen sozial ungerechtfertigt oder aus anderen Gründen rechtsunwirksam ist.</satz>
+        <satz zahl="3">Hat der Arbeitnehmer Einspruch beim Betriebsrat eingelegt (§ <verweis norm="§ 3">3</verweis>), so soll er der Klage die Stellungnahme des Betriebsrats beifügen.</satz>
+        <satz zahl="4">Soweit die Kündigung der Zustimmung einer Behörde bedarf, läuft die Frist zur Anrufung des Arbeitsgerichts erst von der Bekanntgabe der Entscheidung der Behörde an den Arbeitnehmer ab.</satz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Zulassung verspäteter Klagen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">War ein Arbeitnehmer nach erfolgter Kündigung trotz Anwendung aller ihm nach Lage der Umstände zuzumutenden Sorgfalt verhindert, die Klage innerhalb von drei Wochen nach Zugang der schriftlichen Kündigung zu erheben, so ist auf seinen Antrag die Klage nachträglich zuzulassen.</satz>
+          <satz zahl="2">Gleiches gilt, wenn eine Frau von ihrer Schwangerschaft aus einem von ihr nicht zu vertretenden Grund erst nach Ablauf der Frist des § <verweis norm="§ 4">4</verweis> Satz 1 Kenntnis erlangt hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Mit dem Antrag ist die Klageerhebung zu verbinden; ist die Klage bereits eingereicht, so ist auf sie im Antrag Bezug zu nehmen.</satz>
+          <satz zahl="2">Der Antrag muß ferner die Angabe der die nachträgliche Zulassung begründenden Tatsachen und der Mittel für deren Glaubhaftmachung enthalten.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Antrag ist nur innerhalb von zwei Wochen nach Behebung des Hindernisses zulässig.</satz>
+          <satz zahl="2">Nach Ablauf von sechs Monaten, vom Ende der versäumten Frist an gerechnet, kann der Antrag nicht mehr gestellt werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Das Verfahren über den Antrag auf nachträgliche Zulassung ist mit dem Verfahren über die Klage zu verbinden.</satz>
+          <satz zahl="2">Das Arbeitsgericht kann das Verfahren zunächst auf die Verhandlung und Entscheidung über den Antrag beschränken.</satz>
+          <satz zahl="3">In diesem Fall ergeht die Entscheidung durch Zwischenurteil, das wie ein Endurteil angefochten werden kann.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Hat das Arbeitsgericht über einen Antrag auf nachträgliche Klagezulassung nicht entschieden oder wird ein solcher Antrag erstmals vor dem Landesarbeitsgericht gestellt, entscheidet hierüber die Kammer des Landesarbeitsgerichts.</satz>
+          <satz zahl="2">Absatz 4 gilt entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Verlängerte Anrufungsfrist</titel>
+      <text>
+        <satz zahl="1">Hat ein Arbeitnehmer innerhalb von drei Wochen nach Zugang der schriftlichen Kündigung im Klagewege geltend gemacht, dass eine rechtswirksame Kündigung nicht vorliege, so kann er sich in diesem Verfahren bis zum Schluss der mündlichen Verhandlung erster Instanz zur Begründung der Unwirksamkeit der Kündigung auch auf innerhalb der Klagefrist nicht geltend gemachte Gründe berufen.</satz>
+        <satz zahl="2">Das Arbeitsgericht soll ihn hierauf hinweisen.</satz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Wirksamwerden der Kündigung</titel>
+      <text>Wird die Rechtsunwirksamkeit einer Kündigung nicht rechtzeitig geltend gemacht (§ <verweis norm="§ 4">4</verweis> Satz 1, §§ <verweis norm="§ 5">5</verweis> und <verweis norm="§ 6">6</verweis>), so gilt die Kündigung als von Anfang an rechtswirksam; ein vom Arbeitnehmer nach § <verweis norm="§ 2">2</verweis> erklärter Vorbehalt erlischt.</text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Wiederherstellung der früheren Arbeitsbedingungen</titel>
+      <text>Stellt das Gericht im Falle des § <verweis norm="§ 2">2</verweis> fest, daß die Änderung der Arbeitsbedingungen sozial ungerechtfertigt ist, so gilt die Änderungskündigung als von Anfang an rechtsunwirksam.</text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Auflösung des Arbeitsverhältnisses durch Urteil des
+Gerichts, Abfindung des Arbeitnehmers</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Stellt das Gericht fest, daß das Arbeitsverhältnis durch die Kündigung nicht aufgelöst ist, ist jedoch dem Arbeitnehmer die Fortsetzung des Arbeitsverhältnisses nicht zuzumuten, so hat das Gericht auf Antrag des Arbeitnehmers das Arbeitsverhältnis aufzulösen und den Arbeitgeber zur Zahlung einer angemessenen Abfindung zu verurteilen.</satz>
+          <satz zahl="2">Die gleiche Entscheidung hat das Gericht auf Antrag des Arbeitgebers zu treffen, wenn Gründe vorliegen, die eine den Betriebszwecken dienliche weitere Zusammenarbeit zwischen Arbeitgeber und Arbeitnehmer nicht erwarten lassen.</satz>
+          <satz zahl="3">Arbeitnehmer und Arbeitgeber können den Antrag auf Auflösung des Arbeitsverhältnisses bis zum Schluß der letzten mündlichen Verhandlung in der Berufungsinstanz stellen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Gericht hat für die Auflösung des Arbeitsverhältnisses den Zeitpunkt festzusetzen, an dem es bei sozial gerechtfertigter Kündigung geendet hätte.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Höhe der Abfindung</titel>
+      <text>
+        <absatz zahl="(1)">Als Abfindung ist ein Betrag bis zu zwölf Monatsverdiensten festzusetzen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Hat der Arbeitnehmer das fünfzigste Lebensjahr vollendet und hat das Arbeitsverhältnis mindestens fünfzehn Jahre bestanden, so ist ein Betrag bis zu fünfzehn Monatsverdiensten, hat der Arbeitnehmer das fünfundfünfzigste Lebensjahr vollendet und hat das Arbeitsverhältnis mindestens zwanzig Jahre bestanden, so ist ein Betrag bis zu achtzehn Monatsverdiensten festzusetzen.</satz>
+          <satz zahl="2">Dies gilt nicht, wenn der Arbeitnehmer in dem Zeitpunkt, den das Gericht nach § <verweis norm="§ 9">9</verweis> Abs. 2 für die Auflösung des Arbeitsverhältnisses festsetzt, das in der Vorschrift des Sechsten Buches Sozialgesetzbuch über die Regelaltersrente bezeichnete Lebensalter erreicht hat.</satz>
+        </absatz>
+        <absatz zahl="(3)">Als Monatsverdienst gilt, was dem Arbeitnehmer bei der für ihn maßgebenden regelmäßigen Arbeitszeit in dem Monat, in dem das Arbeitsverhältnis endet (§ <verweis norm="§ 9">9</verweis> Abs. 2), an Geld und Sachbezügen zusteht.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Anrechnung auf entgangenen Zwischenverdienst</titel>
+      <text>Besteht nach der Entscheidung des Gerichts das Arbeitsverhältnis fort, so muß sich der Arbeitnehmer auf das Arbeitsentgelt, das ihm der Arbeitgeber für die Zeit nach der Entlassung schuldet, anrechnen lassen,
+        <nummer zahl="1.">was er durch anderweitige Arbeit verdient hat,</nummer>
+        <nummer zahl="2.">was er hätte verdienen können, wenn er es nicht böswillig unterlassen hätte, eine ihm zumutbare Arbeit anzunehmen,</nummer>
+        <nummer zahl="3.">
+          <satz zahl="1">was ihm an öffentlich-rechtlichen Leistungen infolge Arbeitslosigkeit aus der Sozialversicherung, der Arbeitslosenversicherung, der Sicherung des Lebensunterhalts nach dem Zweiten Buch Sozialgesetzbuch oder der Sozialhilfe für die Zwischenzeit gezahlt worden ist.</satz>
+          <satz zahl="2">Diese Beträge hat der Arbeitgeber der Stelle zu erstatten, die sie geleistet hat.</satz>
+        </nummer>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Neues Arbeitsverhältnis des Arbeitnehmers, Auflösung des
+alten Arbeitsverhältnisses</titel>
+      <text>
+        <satz zahl="1">Besteht nach der Entscheidung des Gerichts das Arbeitsverhältnis fort, ist jedoch der Arbeitnehmer inzwischen ein neues Arbeitsverhältnis eingegangen, so kann er binnen einer Woche nach der Rechtskraft des Urteils durch Erklärung gegenüber dem alten Arbeitgeber die Fortsetzung des Arbeitsverhältnisses bei diesem verweigern.</satz>
+        <satz zahl="2">Die Frist wird auch durch eine vor ihrem Ablauf zur Post gegebene schriftliche Erklärung gewahrt.</satz>
+        <satz zahl="3">Mit dem Zugang der Erklärung erlischt das Arbeitsverhältnis.</satz>
+        <satz zahl="4">Macht der Arbeitnehmer von seinem Verweigerungsrecht Gebrauch, so ist ihm entgangener Verdienst nur für die Zeit zwischen der Entlassung und dem Tag des Eintritts in das neue Arbeitsverhältnis zu gewähren. § <verweis norm="§ 11">11</verweis> findet entsprechende Anwendung.</satz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Außerordentliche, sittenwidrige und sonstige Kündigungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Vorschriften über das Recht zur außerordentlichen Kündigung eines Arbeitsverhältnisses werden durch das vorliegende Gesetz nicht berührt.</satz>
+          <satz zahl="2">Die Rechtsunwirksamkeit einer außerordentlichen Kündigung kann jedoch nur nach Maßgabe des § <verweis norm="§ 4">4</verweis> Satz 1 und der §§ <verweis norm="§ 5">5</verweis> bis <verweis norm="§ 7">7</verweis> geltend gemacht werden.</satz>
+          <satz zahl="3">Stellt das Gericht fest, dass die außerordentliche Kündigung unbegründet ist, ist jedoch dem Arbeitnehmer die Fortsetzung des Arbeitsverhältnisses nicht zuzumuten, so hat auf seinen Antrag das Gericht das Arbeitsverhältnis aufzulösen und den Arbeitgeber zur Zahlung einer angemessenen Abfindung zu verurteilen.</satz>
+          <satz zahl="4">Das Gericht hat für die Auflösung des Arbeitsverhältnisses den Zeitpunkt festzulegen, zu dem die außerordentliche Kündigung ausgesprochen wurde.</satz>
+          <satz zahl="5">Die Vorschriften der §§ <verweis norm="§ 10">10</verweis> bis <verweis norm="§ 12">12</verweis> gelten entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">Verstößt eine Kündigung gegen die guten Sitten, so finden die Vorschriften des § <verweis norm="§ 9">9</verweis> Abs. 1 Satz 1 und Abs. 2 und der §§ <verweis norm="§ 10">10</verweis> bis <verweis norm="§ 12">12</verweis> entsprechende Anwendung.</absatz>
+        <absatz zahl="(3)">Im Übrigen finden die Vorschriften dieses Abschnitts mit Ausnahme der §§ <verweis norm="§ 4">4</verweis> bis <verweis norm="§ 7">7</verweis> auf eine Kündigung, die bereits aus anderen als den in § <verweis norm="§ 1">1</verweis> Abs. 2 und 3 bezeichneten Gründen rechtsunwirksam ist, keine Anwendung.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Angestellte in leitender Stellung</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften dieses Abschnitts gelten nicht
+          <nummer zahl="1.">in Betrieben einer juristischen Person für die Mitglieder des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist,</nummer>
+          <nummer zahl="2.">in Betrieben einer Personengesamtheit für die durch Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung der Personengesamtheit berufenen Personen.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Auf Geschäftsführer, Betriebsleiter und ähnliche leitende Angestellte, soweit diese zur selbständigen Einstellung oder Entlassung von Arbeitnehmern berechtigt sind, finden die Vorschriften dieses Abschnitts mit Ausnahme des § <verweis norm="§ 3">3</verweis> Anwendung. § <verweis norm="§ 9">9</verweis> Abs. 1 Satz 2 findet mit der Maßgabe Anwendung, daß der Antrag des Arbeitgebers auf Auflösung des Arbeitsverhältnisses keiner Begründung bedarf.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Zweiter Abschnitt</bezeichnung>
+      <titel>Kündigungsschutz im Rahmen der
+Betriebsverfassung und Personalvertretung</titel>
+    </gliederung>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Unzulässigkeit der Kündigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kündigung eines Mitglieds eines Betriebsrats, einer Jugend- und Auszubildendenvertretung, einer Bordvertretung oder eines Seebetriebsrats ist unzulässig, es sei denn, daß Tatsachen vorliegen, die den Arbeitgeber zur Kündigung aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist berechtigen, und daß die nach § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 103">103</verweis> des Betriebsverfassungsgesetzes erforderliche Zustimmung vorliegt oder durch gerichtliche Entscheidung ersetzt ist.</satz>
+          <satz zahl="2">Nach Beendigung der Amtszeit ist die Kündigung eines Mitglieds eines Betriebsrats, einer Jugend- und Auszubildendenvertretung oder eines Seebetriebsrats innerhalb eines Jahres, die Kündigung eines Mitglieds einer Bordvertretung innerhalb von sechs Monaten, jeweils vom Zeitpunkt der Beendigung der Amtszeit an gerechnet, unzulässig, es sei denn, daß Tatsachen vorliegen, die den Arbeitgeber zur Kündigung aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist berechtigen; dies gilt nicht, wenn die Beendigung der Mitgliedschaft auf einer gerichtlichen Entscheidung beruht.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Kündigung eines Mitglieds einer Personalvertretung, einer Jugend- und Auszubildendenvertretung oder einer Jugendvertretung ist unzulässig, es sei denn, daß Tatsachen vorliegen, die den Arbeitgeber zur Kündigung aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist berechtigen, und daß die nach dem Personalvertretungsrecht erforderliche Zustimmung vorliegt oder durch gerichtliche Entscheidung ersetzt ist.</satz>
+          <satz zahl="2">Nach Beendigung der Amtszeit der in Satz 1 genannten Personen ist ihre Kündigung innerhalb eines Jahres, vom Zeitpunkt der Beendigung der Amtszeit an gerechnet, unzulässig, es sei denn, daß Tatsachen vorliegen, die den Arbeitgeber zur Kündigung aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist berechtigen; dies gilt nicht, wenn die Beendigung der Mitgliedschaft auf einer gerichtlichen Entscheidung beruht.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Kündigung eines Mitglieds eines Wahlvorstands ist vom Zeitpunkt seiner Bestellung an, die Kündigung eines Wahlbewerbers vom Zeitpunkt der Aufstellung des Wahlvorschlags an, jeweils bis zur Bekanntgabe des Wahlergebnisses unzulässig, es sei denn, daß Tatsachen vorliegen, die den Arbeitgeber zur Kündigung aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist berechtigen, und daß die nach § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 103">103</verweis> des Betriebsverfassungsgesetzes oder nach dem Personalvertretungsrecht erforderliche Zustimmung vorliegt oder durch eine gerichtliche Entscheidung ersetzt ist.</satz>
+          <satz zahl="2">Innerhalb von sechs Monaten nach Bekanntgabe des Wahlergebnisses ist die Kündigung unzulässig, es sei denn, daß Tatsachen vorliegen, die den Arbeitgeber zur Kündigung aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist berechtigen; dies gilt nicht für Mitglieder des Wahlvorstands, wenn dieser durch gerichtliche Entscheidung durch einen anderen Wahlvorstand ersetzt worden ist.</satz>
+        </absatz>
+        <absatz zahl="(3a)">
+          <satz zahl="1">Die Kündigung eines Arbeitnehmers, der zu einer Betriebs-, Wahl- oder Bordversammlung nach § <verweis norm="§ 17">17</verweis> Abs. 3, § <verweis norm="§ 17a">17a</verweis> Nr. 3 Satz 2, § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 115">115</verweis> Abs. 2 Nr. 8 Satz 1 des Betriebsverfassungsgesetzes einlädt oder die Bestellung eines Wahlvorstands nach § <verweis norm="§ 16">16</verweis> Abs. 2 Satz 1, § <verweis norm="§ 17">17</verweis> Abs. 4, § <verweis norm="§ 17a">17a</verweis> Nr. 4, § <verweis norm="§ 63">63</verweis> Abs. 3, § <verweis norm="§ 115">115</verweis> Abs. 2 Nr. 8 Satz 2 oder § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 116">116</verweis> Abs. 2 Nr. 7 Satz 5 des Betriebsverfassungsgesetzes beantragt, ist vom Zeitpunkt der Einladung oder Antragstellung an bis zur Bekanntgabe des Wahlergebnisses unzulässig, es sei denn, dass Tatsachen vorliegen, die den Arbeitgeber zur Kündigung aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist berechtigen; der Kündigungsschutz gilt für die ersten sechs in der Einladung oder die ersten drei in der Antragstellung aufgeführten Arbeitnehmer.</satz>
+          <satz zahl="2">Wird ein Betriebsrat, eine Jugend- und Auszubildendenvertretung, eine Bordvertretung oder ein Seebetriebsrat nicht gewählt, besteht der Kündigungsschutz nach Satz 1 vom Zeitpunkt der Einladung oder Antragstellung an drei Monate.</satz>
+        </absatz>
+        <absatz zahl="(3b)">
+          <satz zahl="1">Die Kündigung eines Arbeitnehmers, der Vorbereitungshandlungen zur Errichtung eines Betriebsrats oder einer Bordvertretung unternimmt und eine öffentlich beglaubigte Erklärung mit dem Inhalt abgegeben hat, dass er die Absicht hat, einen Betriebsrat oder eine Bordvertretung zu errichten, ist unzulässig, soweit sie aus Gründen erfolgt, die in der Person oder in dem Verhalten des Arbeitnehmers liegen, es sei denn, dass Tatsachen vorliegen, die den Arbeitgeber zur Kündigung aus wichtigem Grund ohne Einhaltung einer Kündigungsfrist berechtigen.</satz>
+          <satz zahl="2">Der Kündigungsschutz gilt von der Abgabe der Erklärung nach Satz 1 bis zum Zeitpunkt der Einladung zu einer Betriebs-, Wahl- oder Bordversammlung nach § <verweis norm="§ 17">17</verweis> Absatz 3, § <verweis norm="§ 17a">17a</verweis> Nummer 3 Satz 2, § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 115">115</verweis> Absatz 2 Nummer 8 Satz 1 des Betriebsverfassungsgesetzes, längstens jedoch für drei Monate.</satz>
+        </absatz>
+        <absatz zahl="(4)">Wird der Betrieb stillgelegt, so ist die Kündigung der in den Absätzen 1 bis 3a genannten Personen frühestens zum Zeitpunkt der Stillegung zulässig, es sei denn, daß ihre Kündigung zu einem früheren Zeitpunkt durch zwingende betriebliche Erfordernisse bedingt ist.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Wird eine der in den Absätzen 1 bis 3a genannten Personen in einer Betriebsabteilung beschäftigt, die stillgelegt wird, so ist sie in eine andere Betriebsabteilung zu übernehmen.</satz>
+          <satz zahl="2">Ist dies aus betrieblichen Gründen nicht möglich, so findet auf ihre Kündigung die Vorschrift des Absatzes 4 über die Kündigung bei Stillegung des Betriebs sinngemäß Anwendung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Neues Arbeitsverhältnis, Auflösung des alten Arbeitsverhältnisses</titel>
+      <text>
+        <satz zahl="1">Stellt das Gericht die Unwirksamkeit der Kündigung einer der in § <verweis norm="§ 15">15</verweis> Absatz 1 bis 3b genannten Personen fest, so kann diese Person, falls sie inzwischen ein neues Arbeitsverhältnis eingegangen ist, binnen einer Woche nach Rechtskraft des Urteils durch Erklärung gegenüber dem alten Arbeitgeber die Weiterbeschäftigung bei diesem verweigern.</satz>
+        <satz zahl="2">Im übrigen finden die Vorschriften des § <verweis norm="§ 11">11</verweis> und des § <verweis norm="§ 12">12</verweis> Satz 2 bis 4 entsprechende Anwendung.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Dritter Abschnitt</bezeichnung>
+      <titel>Anzeigepflichtige Entlassungen</titel>
+    </gliederung>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Anzeigepflicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Arbeitgeber ist verpflichtet, der Agentur für Arbeit Anzeige zu erstatten, bevor er
+            <nummer zahl="1.">in Betrieben mit in der Regel mehr als 20 und weniger als 60 Arbeitnehmern mehr als 5 Arbeitnehmer,</nummer>
+            <nummer zahl="2.">in Betrieben mit in der Regel mindestens 60 und weniger als 500 Arbeitnehmern 10 vom Hundert der im Betrieb regelmäßig beschäftigten Arbeitnehmer oder aber mehr als 25 Arbeitnehmer,</nummer>
+            <nummer zahl="3.">in Betrieben mit in der Regel mindestens 500 Arbeitnehmern mindestens 30 Arbeitnehmer</nummer>
+innerhalb von 30 Kalendertagen entläßt.
+          </satz>
+          <satz zahl="2">Den Entlassungen stehen andere Beendigungen des Arbeitsverhältnisses gleich, die vom Arbeitgeber veranlaßt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Beabsichtigt der Arbeitgeber, nach Absatz 1 anzeigepflichtige Entlassungen vorzunehmen, hat er dem Betriebsrat rechtzeitig die zweckdienlichen Auskünfte zu erteilen und ihn schriftlich insbesondere zu unterrichten über
+            <nummer zahl="1.">die Gründe für die geplanten Entlassungen,</nummer>
+            <nummer zahl="2.">die Zahl und die Berufsgruppen der zu entlassenden Arbeitnehmer,</nummer>
+            <nummer zahl="3.">die Zahl und die Berufsgruppen der in der Regel beschäftigten Arbeitnehmer,</nummer>
+            <nummer zahl="4.">den Zeitraum, in dem die Entlassungen vorgenommen werden sollen,</nummer>
+            <nummer zahl="5.">die vorgesehenen Kriterien für die Auswahl der zu entlassenden Arbeitnehmer,</nummer>
+            <nummer zahl="6.">die für die Berechnung etwaiger Abfindungen vorgesehenen Kriterien.</nummer>
+          </satz>
+          <satz zahl="2">Arbeitgeber und Betriebsrat haben insbesondere die Möglichkeiten zu beraten, Entlassungen zu vermeiden oder einzuschränken und ihre Folgen zu mildern.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Arbeitgeber hat gleichzeitig der Agentur für Arbeit eine Abschrift der Mitteilung an den Betriebsrat zuzuleiten; sie muß zumindest die in Absatz 2 Satz 1 Nr. 1 bis 5 vorgeschriebenen Angaben enthalten.</satz>
+          <satz zahl="2">Die Anzeige nach Absatz 1 ist schriftlich unter Beifügung der Stellungnahme des Betriebsrats zu den Entlassungen zu erstatten.</satz>
+          <satz zahl="3">Liegt eine Stellungnahme des Betriebsrats nicht vor, so ist die Anzeige wirksam, wenn der Arbeitgeber glaubhaft macht, daß er den Betriebsrat mindestens zwei Wochen vor Erstattung der Anzeige nach Absatz 2 Satz 1 unterrichtet hat, und er den Stand der Beratungen darlegt.</satz>
+          <satz zahl="4">Die Anzeige muß Angaben über den Namen des Arbeitgebers, den Sitz und die Art des Betriebes enthalten, ferner die Gründe für die geplanten Entlassungen, die Zahl und die Berufsgruppen der zu entlassenden und der in der Regel beschäftigten Arbeitnehmer, den Zeitraum, in dem die Entlassungen vorgenommen werden sollen und die vorgesehenen Kriterien für die Auswahl der zu entlassenden Arbeitnehmer.</satz>
+          <satz zahl="5">In der Anzeige sollen ferner im Einvernehmen mit dem Betriebsrat für die Arbeitsvermittlung Angaben über Geschlecht, Alter, Beruf und Staatsangehörigkeit der zu entlassenden Arbeitnehmer gemacht werden.</satz>
+          <satz zahl="6">Der Arbeitgeber hat dem Betriebsrat eine Abschrift der Anzeige zuzuleiten.</satz>
+          <satz zahl="7">Der Betriebsrat kann gegenüber der Agentur für Arbeit weitere Stellungnahmen abgeben.</satz>
+          <satz zahl="8">Er hat dem Arbeitgeber eine Abschrift der Stellungnahme zuzuleiten.</satz>
+        </absatz>
+        <absatz zahl="(3a)">
+          <satz zahl="1">Die Auskunfts-, Beratungs- und Anzeigepflichten nach den Absätzen 1 bis 3 gelten auch dann, wenn die Entscheidung über die Entlassungen von einem den Arbeitgeber beherrschenden Unternehmen getroffen wurde.</satz>
+          <satz zahl="2">Der Arbeitgeber kann sich nicht darauf berufen, daß das für die Entlassungen verantwortliche Unternehmen die notwendigen Auskünfte nicht übermittelt hat.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Das Recht zur fristlosen Entlassung bleibt unberührt.</satz>
+          <satz zahl="2">Fristlose Entlassungen werden bei Berechnung der Mindestzahl der Entlassungen nach Absatz 1 nicht mitgerechnet.</satz>
+        </absatz>
+        <absatz zahl="(5)">Als Arbeitnehmer im Sinne dieser Vorschrift gelten nicht
+          <nummer zahl="1.">in Betrieben einer juristischen Person die Mitglieder des Organs, das zur gesetzlichen Vertretung der juristischen Person berufen ist,</nummer>
+          <nummer zahl="2.">in Betrieben einer Personengesamtheit die durch Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung der Personengesamtheit berufenen Personen,</nummer>
+          <nummer zahl="3.">Geschäftsführer, Betriebsleiter und ähnliche leitende Personen, soweit diese zur selbständigen Einstellung oder Entlassung von Arbeitnehmern berechtigt sind.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Entlassungssperre</titel>
+      <text>
+        <absatz zahl="(1)">Entlassungen, die nach § <verweis norm="§ 17">17</verweis> anzuzeigen sind, werden vor Ablauf eines Monats nach Eingang der Anzeige bei der Agentur für Arbeit nur mit deren Zustimmung wirksam; die Zustimmung kann auch rückwirkend bis zum Tage der Antragstellung erteilt werden.</absatz>
+        <absatz zahl="(2)">Die Agentur für Arbeit kann im Einzelfall bestimmen, daß die Entlassungen nicht vor Ablauf von längstens zwei Monaten nach Eingang der Anzeige wirksam werden.</absatz>
+        <absatz zahl="(3)">(weggefallen)</absatz>
+        <absatz zahl="(4)">Soweit die Entlassungen nicht innerhalb von 90 Tagen nach dem Zeitpunkt, zu dem sie nach den Absätzen 1 und 2 zulässig sind, durchgeführt werden, bedarf es unter den Voraussetzungen des § <verweis norm="§ 17">17</verweis> Abs. 1 einer erneuten Anzeige.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Zulässigkeit von Kurzarbeit</titel>
+      <text>
+        <absatz zahl="(1)">Ist der Arbeitgeber nicht in der Lage, die Arbeitnehmer bis zu dem in § <verweis norm="§ 18">18</verweis> Abs. 1 und 2 bezeichneten Zeitpunkt voll zu beschäftigen, so kann die Bundesagentur für Arbeit zulassen, daß der Arbeitgeber für die Zwischenzeit Kurzarbeit einführt.</absatz>
+        <absatz zahl="(2)">Der Arbeitgeber ist im Falle der Kurzarbeit berechtigt, Lohn oder Gehalt der mit verkürzter Arbeitszeit beschäftigten Arbeitnehmer entsprechend zu kürzen; die Kürzung des Arbeitsentgelts wird jedoch erst von dem Zeitpunkt an wirksam, an dem das Arbeitsverhältnis nach den allgemeinen gesetzlichen oder den vereinbarten Bestimmungen enden würde.</absatz>
+        <absatz zahl="(3)">Tarifvertragliche Bestimmungen über die Einführung, das Ausmaß und die Bezahlung von Kurzarbeit werden durch die Absätze 1 und 2 nicht berührt.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Entscheidungen der Agentur für Arbeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Entscheidungen der Agentur für Arbeit nach § <verweis norm="§ 18">18</verweis> Abs. 1 und 2 trifft deren Geschäftsführung oder ein Ausschuß (Entscheidungsträger).</satz>
+          <satz zahl="2">Die Geschäftsführung darf nur dann entscheiden, wenn die Zahl der Entlassungen weniger als 50 beträgt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Ausschuß setzt sich aus dem Geschäftsführer, der Geschäftsführerin oder dem oder der Vorsitzenden der Geschäftsführung der Agentur für Arbeit oder einem von ihm oder ihr beauftragten Angehörigen der Agentur für Arbeit als Vorsitzenden und je zwei Vertretern der Arbeitnehmer, der Arbeitgeber und der öffentlichen Körperschaften zusammen, die von dem Verwaltungsausschuss der Agentur für Arbeit benannt werden.</satz>
+          <satz zahl="2">Er trifft seine Entscheidungen mit Stimmenmehrheit.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Entscheidungsträger hat vor seiner Entscheidung von Arbeitgeber und den Betriebsrat anzuhören.</satz>
+          <satz zahl="2">Dem Entscheidungsträger sind, insbesondere vom Arbeitgeber und Betriebsrat, die von ihm für die Beurteilung des Falles erforderlich gehaltenen Auskünfte zu erteilen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Der Entscheidungsträger hat sowohl das Interesse des Arbeitgebers als auch das der zu entlassenden Arbeitnehmer, das öffentliche Interesse und die Lage des gesamten Arbeitsmarktes unter besonderer Beachtung des Wirtschaftszweiges, dem der Betrieb angehört, zu berücksichtigen.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Entscheidungen der Zentrale der Bundesagentur für Arbeit</titel>
+      <text>
+        <satz zahl="1">Für Betriebe, die zum Geschäftsbereich des Bundesministers für Verkehr oder des Bundesministers für Post und Telekommunikation gehören, trifft, wenn mehr als 500 Arbeitnehmer entlassen werden sollen, ein gemäß § <verweis norm="§ 20">20</verweis> Abs. 1 bei der Zentrale der Bundesagentur für Arbeit zu bildender Ausschuß die Entscheidungen nach § <verweis norm="§ 18">18</verweis> Abs. 1 und 2. Der zuständige Bundesminister kann zwei Vertreter mit beratender Stimme in den Ausschuß entsenden.</satz>
+        <satz zahl="2">Die Anzeigen nach § <verweis norm="§ 17">17</verweis> sind in diesem Falle an die Zentrale der Bundesagentur für Arbeit zu erstatten.</satz>
+        <satz zahl="3">Im übrigen gilt § <verweis norm="§ 20">20</verweis> Abs. 1 bis 3 entsprechend.</satz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Ausnahmebetriebe</titel>
+      <text>
+        <absatz zahl="(1)">Auf Saisonbetriebe und Kampagne-Betriebe finden die Vorschriften dieses Abschnitts bei Entlassungen, die durch diese Eigenart der Betriebe bedingt sind, keine Anwendung.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Keine Saisonbetriebe oder Kampagne-Betriebe sind Betriebe des Baugewerbes, in denen die ganzjährige Beschäftigung nach dem Dritten Buch Sozialgesetzbuch gefördert wird.</satz>
+          <satz zahl="2">Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung Vorschriften zu erlassen, welche Betriebe als Saisonbetriebe oder Kampagne-Betriebe im Sinne des Absatzes 1 gelten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Vierter Abschnitt</bezeichnung>
+      <titel>Schlußbestimmungen</titel>
+    </gliederung>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Vorschriften des Ersten und Zweiten Abschnitts gelten für Betriebe und Verwaltungen des privaten und des öffentlichen Rechts, vorbehaltlich der Vorschriften des § <verweis norm="§ 24">24</verweis> für die Seeschiffahrts-, Binnenschiffahrts- und Luftverkehrsbetriebe.</satz>
+          <satz zahl="2">Die Vorschriften des Ersten Abschnitts gelten mit Ausnahme der §§ <verweis norm="§ 4">4</verweis> bis <verweis norm="§ 7">7</verweis> und des § <verweis norm="§ 13">13</verweis> Abs. 1 Satz 1 und 2 nicht für Betriebe und Verwaltungen, in denen in der Regel fünf oder weniger Arbeitnehmer ausschließlich der zu ihrer Berufsbildung Beschäftigten beschäftigt werden.</satz>
+          <satz zahl="3">In Betrieben und Verwaltungen, in denen in der Regel zehn oder weniger Arbeitnehmer ausschließlich der zu ihrer Berufsbildung Beschäftigten beschäftigt werden, gelten die Vorschriften des Ersten Abschnitts mit Ausnahme der §§ <verweis norm="§ 4">4</verweis> bis <verweis norm="§ 7">7</verweis> und des § <verweis norm="§ 13">13</verweis> Abs. 1 Satz 1 und 2 nicht für Arbeitnehmer, deren Arbeitsverhältnis nach dem 31. Dezember 2003 begonnen hat; diese Arbeitnehmer sind bei der Feststellung der Zahl der beschäftigten Arbeitnehmer nach Satz 2 bis zur Beschäftigung von in der Regel zehn Arbeitnehmern nicht zu berücksichtigen.</satz>
+          <satz zahl="4">Bei der Feststellung der Zahl der beschäftigten Arbeitnehmer nach den Sätzen 2 und 3 sind teilzeitbeschäftigte Arbeitnehmer mit einer regelmäßigen wöchentlichen Arbeitszeit von nicht mehr als 20 Stunden mit 0,5 und nicht mehr als 30 Stunden mit 0,75 zu berücksichtigen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Vorschriften des Dritten Abschnitts gelten für Betriebe und Verwaltungen des privaten Rechts sowie für Betriebe, die von einer öffentlichen Verwaltung geführt werden, soweit sie wirtschaftliche Zwecke verfolgen.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Anwendung des Gesetzes auf Betriebe der Schifffahrt und des Luftverkehrs</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften des Ersten und Zweiten Abschnitts finden nach Maßgabe der Absätze 2 bis 4 auf Arbeitsverhältnisse der Besatzung von Seeschiffen, Binnenschiffen und Luftfahrzeugen Anwendung.</absatz>
+        <absatz zahl="(2)">Als Betrieb im Sinne dieses Gesetzes gilt jeweils die Gesamtheit der Seeschiffe oder der Binnenschiffe eines Schifffahrtsbetriebs oder der Luftfahrzeuge eines Luftverkehrsbetriebs.</absatz>
+        <absatz zahl="(3)">Dauert die erste Reise eines Besatzungsmitglieds eines Seeschiffes oder eines Binnenschiffes länger als sechs Monate, so verlängert sich die Sechsmonatsfrist des § <verweis norm="§ 1">1</verweis> Absatz 1 bis drei Tage nach Beendigung dieser Reise.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Klage nach § <verweis norm="§ 4">4</verweis> ist binnen drei Wochen zu erheben, nachdem die Kündigung dem Besatzungsmitglied an Land zugegangen ist.</satz>
+          <satz zahl="2">Geht dem Besatzungsmitglied eines Seeschiffes oder eines Binnenschiffes die Kündigung während der Fahrt des Schiffes zu, ist die Klage innerhalb von sechs Wochen nach dem Dienstende an Bord zu erheben.</satz>
+          <satz zahl="3">Geht dem Besatzungsmitglied eines Seeschiffes die Kündigung während einer Gefangenschaft aufgrund von seeräuberischen Handlungen oder bewaffneten Raubüberfällen auf Schiffe im Sinne von § <verweis gesetz="SeeArbG" normgeber="de-bund" norm="§ 2">2</verweis> Nummer 11 oder 12 des Seearbeitsgesetzes zu oder gerät das Besatzungsmitglied während des Laufs der Frist nach Satz 1 oder 2 in eine solche Gefangenschaft, ist die Klage innerhalb von sechs Wochen nach der Freilassung des Besatzungsmitglieds zu erheben; nimmt das Besatzungsmitglied nach der Freilassung den Dienst an Bord wieder auf, beginnt die Frist mit dem Dienstende an Bord.</satz>
+          <satz zahl="4">An die Stelle der Dreiwochenfrist in § <verweis norm="§ 5">5</verweis> Absatz 1 und § <verweis norm="§ 6">6</verweis> treten die in den Sätzen 1 bis 3 genannten Fristen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Vorschriften des Dritten Abschnitts finden nach Maßgabe der folgenden Sätze Anwendung auf die Besatzungen von Seeschiffen.</satz>
+          <satz zahl="2">Bei Schiffen nach § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 114">114</verweis> Absatz 4 Satz 1 des Betriebsverfassungsgesetzes tritt, soweit sie nicht als Teil des Landbetriebs gelten, an die Stelle des Betriebsrats der Seebetriebsrat.</satz>
+          <satz zahl="3">Betrifft eine anzeigepflichtige Entlassung die Besatzung eines Seeschiffes, welches unter der Flagge eines anderen Mitgliedstaates der Europäischen Union fährt, so ist die Anzeige an die Behörde des Staates zu richten, unter dessen Flagge das Schiff fährt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Kündigung in Arbeitskämpfen</titel>
+      <text>Die Vorschriften dieses Gesetzes finden keine Anwendung auf Kündigungen und Entlassungen, die lediglich als Maßnahmen in wirtschaftlichen Kämpfen zwischen Arbeitgebern und Arbeitnehmern vorgenommen werden.</text>
+    </norm>
+    <norm id="25a">
+      <bezeichnung>§ 25a</bezeichnung>
+      <titel>Berlin-Klausel</titel>
+      <text>
+        <satz zahl="1">Dieses Gesetz gilt nach Maßgabe des § <verweis norm="§ 13">13</verweis> Abs. 1 des Dritten Überleitungsgesetzes auch im Land Berlin.</satz>
+        <satz zahl="2">Rechtsverordnungen, die auf Grund dieses Gesetzes erlassen werden, gelten im Land Berlin nach § <verweis norm="§ 14">14</verweis> des Dritten Überleitungsgesetzes.</satz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Dieses Gesetz tritt am Tag nach seiner Verkündung in Kraft.</text>
+    </norm>
+  </inhalt>
+</gesetz>

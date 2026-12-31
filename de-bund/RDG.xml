@@ -1,0 +1,606 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über außergerichtliche Rechtsdienstleistungen</langtitel>
+    <kurztitel>RDG</kurztitel>
+    <fundstelle>BGBl I 2007, 2840</fundstelle>
+    <ausfertigung>2007-12-12</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 2 G v. 10.3.2023 I Nr. 64</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Teil 1</bezeichnung>
+      <titel>Allgemeine Vorschriften</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Dieses Gesetz regelt die Befugnis, in der Bundesrepublik Deutschland außergerichtliche Rechtsdienstleistungen zu erbringen.</satz>
+          <satz zahl="2">Es dient dazu, die Rechtsuchenden, den Rechtsverkehr und die Rechtsordnung vor unqualifizierten Rechtsdienstleistungen zu schützen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird eine Rechtsdienstleistung ausschließlich aus einem anderen Staat heraus erbracht, gilt dieses Gesetz nur, wenn ihr Gegenstand deutsches Recht ist.</absatz>
+        <absatz zahl="(3)">Regelungen in anderen Gesetzen über die Befugnis, Rechtsdienstleistungen zu erbringen, bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Begriff der Rechtsdienstleistung</titel>
+      <text>
+        <absatz zahl="(1)">Rechtsdienstleistung ist jede Tätigkeit in konkreten fremden Angelegenheiten, sobald sie eine rechtliche Prüfung des Einzelfalls erfordert.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Rechtsdienstleistung ist, unabhängig vom Vorliegen der Voraussetzungen des Absatzes 1, die Einziehung fremder oder zum Zweck der Einziehung auf fremde Rechnung abgetretener Forderungen, wenn die Forderungseinziehung als eigenständiges Geschäft betrieben wird, einschließlich der auf die Einziehung bezogenen rechtlichen Prüfung und Beratung (Inkassodienstleistung).</satz>
+          <satz zahl="2">Abgetretene Forderungen gelten für den bisherigen Gläubiger nicht als fremd.</satz>
+        </absatz>
+        <absatz zahl="(3)">Rechtsdienstleistung ist nicht:
+          <nummer zahl="1.">die Erstattung wissenschaftlicher Gutachten,</nummer>
+          <nummer zahl="2.">die Tätigkeit von Einigungs- und Schlichtungsstellen, Schiedsrichterinnen und Schiedsrichtern,</nummer>
+          <nummer zahl="3.">die Erörterung der die Beschäftigten berührenden Rechtsfragen mit ihren gewählten Interessenvertretungen, soweit ein Zusammenhang zu den Aufgaben dieser Vertretungen besteht,</nummer>
+          <nummer zahl="4.">die Mediation und jede vergleichbare Form der alternativen Streitbeilegung, sofern die Tätigkeit nicht durch rechtliche Regelungsvorschläge in die Gespräche der Beteiligten eingreift,</nummer>
+          <nummer zahl="5.">die an die Allgemeinheit gerichtete Darstellung und Erörterung von Rechtsfragen und Rechtsfällen in den Medien,</nummer>
+          <nummer zahl="6.">die Erledigung von Rechtsangelegenheiten innerhalb verbundener Unternehmen (§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 15">15</verweis> des Aktiengesetzes).</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Befugnis zur Erbringung außergerichtlicher Rechtsdienstleistungen</titel>
+      <text>Die selbständige Erbringung außergerichtlicher Rechtsdienstleistungen ist unzulässig, soweit sie nicht erlaubt wird
+        <nummer zahl="1.">durch § <verweis norm="§ 5">5</verweis> Absatz 1 Satz 1, § <verweis norm="§ 6">6</verweis> Absatz 1, § <verweis norm="§ 7">7</verweis> Absatz 1 Satz 1, § <verweis norm="§ 8">8</verweis> Absatz 1, § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 oder § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 oder 2 und Absatz 2 Satz 1 und 5 oder</nummer>
+        <nummer zahl="2.">durch oder aufgrund eines anderen Gesetzes.</nummer>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Unvereinbarkeit mit einer anderen Leistungspflicht</titel>
+      <text>
+        <satz zahl="1">Rechtsdienstleistungen, die unmittelbaren Einfluss auf die Erfüllung einer anderen Leistungspflicht haben können, dürfen nicht erbracht werden, wenn hierdurch die ordnungsgemäße Erbringung der Rechtsdienstleistung gefährdet wird.</satz>
+        <satz zahl="2">Eine solche Gefährdung ist nicht schon deshalb anzunehmen, weil aufgrund eines Vertrags mit einem Prozessfinanzierer Berichtspflichten gegenüber dem Prozessfinanzierer bestehen.</satz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Rechtsdienstleistungen im Zusammenhang mit einer anderen Tätigkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Erlaubt sind Rechtsdienstleistungen im Zusammenhang mit einer anderen Tätigkeit, wenn sie als Nebenleistung zum Berufs- oder Tätigkeitsbild gehören.</satz>
+          <satz zahl="2">Ob eine Nebenleistung vorliegt, ist nach ihrem Inhalt, Umfang und sachlichen Zusammenhang mit der Haupttätigkeit unter Berücksichtigung der Rechtskenntnisse zu beurteilen, die für die Haupttätigkeit erforderlich sind.</satz>
+          <satz zahl="3">Andere Tätigkeit im Sinne des Satzes 1 kann auch eine andere Rechtsdienstleistung sein.</satz>
+        </absatz>
+        <absatz zahl="(2)">Als erlaubte Nebenleistungen gelten Rechtsdienstleistungen, die im Zusammenhang mit einer der folgenden Tätigkeiten erbracht werden:
+          <nummer zahl="1.">Testamentsvollstreckung,</nummer>
+          <nummer zahl="2.">Haus- und Wohnungsverwaltung,</nummer>
+          <nummer zahl="3.">Fördermittelberatung.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Teil 2</bezeichnung>
+      <titel>Rechtsdienstleistungen durch nicht registrierte Personen</titel>
+    </gliederung>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Unentgeltliche Rechtsdienstleistungen</titel>
+      <text>
+        <absatz zahl="(1)">Erlaubt sind Rechtsdienstleistungen, die nicht im Zusammenhang mit einer entgeltlichen Tätigkeit stehen (unentgeltliche Rechtsdienstleistungen).</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wer unentgeltliche Rechtsdienstleistungen außerhalb familiärer, nachbarschaftlicher oder ähnlich enger persönlicher Beziehungen erbringt, muss sicherstellen, dass die Rechtsdienstleistung durch eine Person, der die entgeltliche Erbringung dieser Rechtsdienstleistung erlaubt ist, durch eine Person mit Befähigung zum Richteramt oder unter Anleitung einer solchen Person erfolgt.</satz>
+          <satz zahl="2">Anleitung erfordert eine an Umfang und Inhalt der zu erbringenden Rechtsdienstleistungen ausgerichtete Einweisung und Fortbildung sowie eine Mitwirkung bei der Erbringung der Rechtsdienstleistung, soweit dies im Einzelfall erforderlich ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Berufs- und Interessenvereinigungen, Genossenschaften</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Erlaubt sind Rechtsdienstleistungen, die
+            <nummer zahl="1.">berufliche oder andere zur Wahrung gemeinschaftlicher Interessen gegründete Vereinigungen und deren Zusammenschlüsse,</nummer>
+            <nummer zahl="2.">Genossenschaften, genossenschaftliche Prüfungsverbände und deren Spitzenverbände sowie genossenschaftliche Treuhandstellen und ähnliche genossenschaftliche Einrichtungen</nummer>
+im Rahmen ihres satzungsmäßigen Aufgabenbereichs für ihre Mitglieder oder für die Mitglieder der ihnen angehörenden Vereinigungen oder Einrichtungen erbringen, soweit sie gegenüber der Erfüllung ihrer übrigen satzungsmäßigen Aufgaben nicht von übergeordneter Bedeutung sind.
+          </satz>
+          <satz zahl="2">Die Rechtsdienstleistungen können durch eine im alleinigen wirtschaftlichen Eigentum der in Satz 1 genannten Vereinigungen oder Zusammenschlüsse stehende juristische Person erbracht werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wer Rechtsdienstleistungen nach Absatz 1 erbringt, muss über die zur sachgerechten Erbringung dieser Rechtsdienstleistungen erforderliche personelle, sachliche und finanzielle Ausstattung verfügen und sicherstellen, dass die Rechtsdienstleistung durch eine Person, der die entgeltliche Erbringung dieser Rechtsdienstleistung erlaubt ist, durch eine Person mit Befähigung zum Richteramt oder unter Anleitung einer solchen Person erfolgt. § <verweis norm="§ 6">6</verweis> Abs. 2 Satz 2 gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Öffentliche und öffentlich anerkannte Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Erlaubt sind Rechtsdienstleistungen, die
+          <nummer zahl="1.">gerichtlich oder behördlich bestellte Personen,</nummer>
+          <nummer zahl="2.">Behörden und juristische Personen des öffentlichen Rechts einschließlich der von ihnen zur Erfüllung ihrer öffentlichen Aufgaben gebildeten Unternehmen und Zusammenschlüsse,</nummer>
+          <nummer zahl="3.">nach Landesrecht als geeignet anerkannte Personen oder Stellen im Sinn des § <verweis gesetz="InsO" normgeber="de-bund" norm="§ 305">305</verweis> Abs. 1 Nr. 1 der Insolvenzordnung,</nummer>
+          <nummer zahl="4.">Verbraucherzentralen und andere mit öffentlichen Mitteln geförderte Verbraucherverbände,</nummer>
+          <nummer zahl="5.">Verbände der freien Wohlfahrtspflege im Sinn des § <verweis norm="§ 5">5</verweis> des Zwölften Buches Sozialgesetzbuch, anerkannte Träger der freien Jugendhilfe im Sinn des § <verweis gesetz="SGB 8" normgeber="de-bund" norm="§ 75">75</verweis> des Achten Buches Sozialgesetzbuch und anerkannte Verbände zur Förderung der Belange von Menschen mit Behinderungen im Sinne des § <verweis norm="§ 15">15</verweis> Absatz 3 des Behindertengleichstellungsgesetzes</nummer>
+im Rahmen ihres Aufgaben- und Zuständigkeitsbereichs erbringen.
+        </absatz>
+        <absatz zahl="(2)">Für die in Absatz 1 Nr. 4 und 5 genannten Stellen gilt § <verweis norm="§ 7">7</verweis> Abs. 2 entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Untersagung von Rechtsdienstleistungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesamt für Justiz kann den in den §§ <verweis norm="§ 6">6</verweis>, <verweis norm="§ 7">7</verweis> Abs. 1 und § <verweis norm="§ 8">8</verweis> Abs. 1 Nr. 4 und 5 genannten Personen und Vereinigungen die weitere Erbringung von Rechtsdienstleistungen für längstens fünf Jahre untersagen, wenn begründete Tatsachen die Annahme dauerhaft unqualifizierter Rechtsdienstleistungen zum Nachteil der Rechtsuchenden oder des Rechtsverkehrs rechtfertigen.</satz>
+          <satz zahl="2">Das ist insbesondere der Fall, wenn erhebliche Verstöße gegen die Pflichten nach § <verweis norm="§ 6">6</verweis> Abs. 2, § <verweis norm="§ 7">7</verweis> Abs. 2 oder § <verweis norm="§ 8">8</verweis> Abs. 2 vorliegen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die bestandskräftige Untersagung ist beim Bundesamt für Justiz zu registrieren und im Rechtsdienstleistungsregister nach § <verweis norm="§ 16">16</verweis> öffentlich bekanntzumachen.</satz>
+          <satz zahl="2">Bei einer bestandskräftigen Untersagung gilt § <verweis norm="§ 15b">15b</verweis> entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">Von der Untersagung bleibt die Befugnis, unentgeltliche Rechtsdienstleistungen innerhalb familiärer, nachbarschaftlicher oder ähnlich enger persönlicher Beziehungen zu erbringen, unberührt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Teil 3</bezeichnung>
+      <titel>Rechtsdienstleistungen durch registrierte Personen</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Rechtsdienstleistungen aufgrund besonderer Sachkunde</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Natürliche und juristische Personen sowie rechtsfähige Personengesellschaften, die beim Bundesamt für Justiz registriert sind (registrierte Personen), dürfen aufgrund besonderer Sachkunde Rechtsdienstleistungen in folgenden Bereichen erbringen:
+            <nummer zahl="1.">Inkassodienstleistungen (§ <verweis norm="§ 2">2</verweis> Abs. 2 Satz 1),</nummer>
+            <nummer zahl="2.">Rentenberatung auf dem Gebiet der gesetzlichen Renten- und Unfallversicherung, des sozialen Entschädigungsrechts, des übrigen Sozialversicherungs- und Schwerbehindertenrechts mit Bezug zu einer gesetzlichen Rente sowie der betrieblichen und berufsständischen Versorgung,</nummer>
+            <nummer zahl="3.">Rechtsdienstleistungen in einem ausländischen Recht; ist das ausländische Recht das Recht eines Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz, darf auch auf dem Gebiet des Rechts der Europäischen Union und des Rechts des Europäischen Wirtschaftsraums beraten werden.</nummer>
+          </satz>
+          <satz zahl="2">Die Registrierung kann auf einen Teilbereich der in Satz 1 genannten Bereiche beschränkt werden, wenn sich der Teilbereich von den anderen in den Bereich fallenden Tätigkeiten trennen lässt und der Registrierung für den Teilbereich keine zwingenden Gründe des Allgemeininteresses entgegenstehen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Registrierung erfolgt auf Antrag.</satz>
+          <satz zahl="2">Soll die Registrierung nach Absatz 1 Satz 2 für einen Teilbereich erfolgen, ist dieser im Antrag zu bezeichnen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Registrierung kann, wenn dies zum Schutz der Rechtsuchenden oder des Rechtsverkehrs erforderlich ist, von Bedingungen abhängig gemacht oder mit Auflagen verbunden werden.</satz>
+          <satz zahl="2">Auflagen können jederzeit angeordnet oder geändert werden.</satz>
+          <satz zahl="3">Ist die Registrierung auf einen Teilbereich beschränkt, muss der Umfang der beruflichen Tätigkeit den Rechtsuchenden gegenüber eindeutig angegeben werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Besondere Sachkunde, Berufsbezeichnungen</titel>
+      <text>
+        <absatz zahl="(1)">Inkassodienstleistungen erfordern besondere Sachkunde in den für die beantragte Inkassotätigkeit bedeutsamen Gebieten des Rechts, insbesondere des Bürgerlichen Rechts, des Handels-, Wertpapier- und Gesellschaftsrechts, des Zivilprozessrechts einschließlich des Zwangsvollstreckungs- und Insolvenzrechts sowie des Kostenrechts.</absatz>
+        <absatz zahl="(2)">Rentenberatung erfordert besondere Sachkunde im Recht der gesetzlichen Renten- und Unfallversicherung und in den übrigen Teilbereichen des § <verweis norm="§ 10">10</verweis> Abs. 1 Satz 1 Nr. 2, für die eine Registrierung beantragt wird, Kenntnisse über Aufbau, Gliederung und Strukturprinzipien der sozialen Sicherung sowie Kenntnisse der gemeinsamen, für alle Sozialleistungsbereiche geltenden Rechtsgrundsätze einschließlich des sozialrechtlichen Verwaltungsverfahrens und des sozialgerichtlichen Verfahrens.</absatz>
+        <absatz zahl="(3)">Rechtsdienstleistungen in einem ausländischen Recht erfordern besondere Sachkunde in dem ausländischen Recht oder in den Teilbereichen des ausländischen Rechts, für die eine Registrierung beantragt wird.</absatz>
+        <absatz zahl="(4)">Berufsbezeichnungen, die den Begriff „Inkasso“ enthalten, sowie die Berufsbezeichnung „Rentenberaterin“ oder „Rentenberater“ oder diesen zum Verwechseln ähnliche Bezeichnungen dürfen nur von entsprechend registrierten Personen geführt werden.</absatz>
+        <absatz zahl="(5)">Personen, die eine Berufsqualifikation im Sinne des § <verweis norm="§ 12">12</verweis> Absatz 3 Satz 4 besitzen und nur für einen Teilbereich nach § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 2 registriert sind, haben ihre Berufstätigkeit unter der in die deutsche Sprache übersetzten Berufsbezeichnung ihres Herkunftsstaates auszuüben.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Registrierungsvoraussetzungen; Verordnungsermächtigung</titel>
+      <text>
+        <absatz zahl="(1)">Voraussetzungen für die Registrierung sind
+          <nummer zahl="1.">persönliche Eignung und Zuverlässigkeit; hieran fehlt es in der Regel, wenn
+            <litera buchstabe="a)">die Person aus gesundheitlichen Gründen nicht nur vorübergehend unfähig ist, die beantragte Tätigkeit ordnungsgemäß auszuüben,</litera>
+            <litera buchstabe="b)">die Person eine Tätigkeit ausübt, die mit der beantragten Tätigkeit nicht vereinbar ist, insbesondere weil die Wahrscheinlichkeit einer über den Einzelfall hinausgehenden Pflichtenkollision besteht,</litera>
+            <litera buchstabe="c)">die Vermögensverhältnisse der Person ungeordnet sind,</litera>
+            <litera buchstabe="d)">einer der in § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 7">7</verweis> Satz 1 Nummer 1, 2 oder 6 der Bundesrechtsanwaltsordnung genannten Gründe vorliegt oder</litera>
+            <litera buchstabe="e)">die Person in den letzten drei Jahren vor der Antragstellung
+              <litera buchstabe="aa)">wegen eines Verbrechens oder eines die Berufsausübung betreffenden Vergehens rechtskräftig verurteilt worden ist oder</litera>
+              <litera buchstabe="bb)">aus der Rechts- oder Patentanwaltschaft oder einem im Steuerberatungsgesetz oder in der Wirtschaftsprüferordnung geregelten Beruf ausgeschlossen, im Disziplinarverfahren aus dem notariellen Amt oder dem Dienst in der Rechtspflege entfernt oder im Verfahren über die Richteranklage entlassen worden ist oder sie einer dieser Maßnahmen durch einen Verzicht zuvorgekommen ist,</litera>
+            </litera>
+          </nummer>
+          <nummer zahl="2.">theoretische und praktische Sachkunde in dem Bereich oder den Teilbereichen des § <verweis norm="§ 10">10</verweis> Abs. 1, in denen die Rechtsdienstleistungen erbracht werden sollen,</nummer>
+          <nummer zahl="3.">eine Berufshaftpflichtversicherung mit einer Mindestversicherungssumme von 250 000 Euro für jeden Versicherungsfall.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Vermögensverhältnisse einer Person sind in der Regel ungeordnet, wenn über ihr Vermögen das Insolvenzverfahren eröffnet worden oder sie in das vom Vollstreckungsgericht zu führende Verzeichnis (§ <verweis gesetz="InsO" normgeber="de-bund" norm="§ 26">26</verweis> Abs. 2 der Insolvenzordnung, § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> der Zivilprozessordnung) eingetragen ist.</satz>
+          <satz zahl="2">Ungeordnete Vermögensverhältnisse liegen nicht vor, wenn im Fall der Insolvenzeröffnung die Gläubigerversammlung einer Fortführung des Unternehmens auf der Grundlage eines Insolvenzplans zugestimmt und das Gericht den Plan bestätigt hat, oder wenn die Vermögensinteressen der Rechtsuchenden aus anderen Gründen nicht konkret gefährdet sind.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die theoretische Sachkunde ist durch Zeugnisse nachzuweisen.</satz>
+          <satz zahl="2">Praktische Sachkunde setzt in der Regel eine mindestens zwei Jahre unter Anleitung erfolgte Berufsausübung oder praktische Berufsausbildung voraus.</satz>
+          <satz zahl="3">In der Regel müssen im Fall des § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 1 zumindest zwölf Monate, im Fall des § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 2 zumindest 18 Monate der Berufsausübung oder -ausbildung im Inland erfolgen.</satz>
+          <satz zahl="4">Ist die Person berechtigt, in einem anderen Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz einen der in § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 1 oder 2 genannten Berufe oder einen vergleichbaren Beruf auszuüben, und liegen die Voraussetzungen des § <verweis gesetz="EuPAG" normgeber="de-bund" norm="§ 1">1</verweis> Absatz 2 und 3 des Gesetzes über die Tätigkeit europäischer Patentanwälte in Deutschland sinngemäß vor, so kann die Sachkunde unter Berücksichtigung der bestehenden Berufsqualifikation auch durch einen mindestens sechsmonatigen Anpassungslehrgang nachgewiesen werden.</satz>
+          <satz zahl="5">Das Berufsqualifikationsfeststellungsgesetz ist nicht anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Juristische Personen und rechtsfähige Personengesellschaften müssen mindestens eine natürliche Person benennen, die alle nach Absatz 1 Nr. 1 und 2 erforderlichen Voraussetzungen erfüllt (qualifizierte Person).</satz>
+          <satz zahl="2">Die qualifizierte Person muss in dem Unternehmen dauerhaft beschäftigt, in allen Angelegenheiten, die Rechtsdienstleistungen des Unternehmens betreffen, weisungsunabhängig und weisungsbefugt sowie zur Vertretung nach außen berechtigt sein.</satz>
+          <satz zahl="3">Registrierte Einzelpersonen können qualifizierte Personen benennen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Das Bundesministerium der Justiz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Einzelheiten zu den Voraussetzungen der Registrierung nach den §§ <verweis norm="§ 11">11</verweis> und <verweis norm="§ 12">12</verweis> zu regeln, insbesondere die Anforderungen an die Sachkunde und ihren Nachweis einschließlich der Anerkennung und Zertifizierung privater Anbieter von Sachkundelehrgängen, an die Anerkennung ausländischer Berufsqualifikationen und den Anpassungslehrgang sowie, auch abweichend von den Vorschriften des Versicherungsvertragsgesetzes für die Pflichtversicherung, an Inhalt und Ausgestaltung der Berufshaftpflichtversicherung.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Registrierungsverfahren; Verordnungsermächtigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Antrag auf Registrierung ist beim Bundesamt für Justiz zu stellen.</satz>
+          <satz zahl="2">Das Registrierungsverfahren kann auch über eine einheitliche Stelle nach den §§ <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 71a">71a</verweis> bis <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 71e">71e</verweis> des Verwaltungsverfahrensgesetzes abgewickelt werden.</satz>
+          <satz zahl="3">Mit dem Antrag, der alle nach § <verweis norm="§ 16">16</verweis> Absatz 2 Satz 1 Nummer 1 Buchstabe a bis d und Satz 2 in das Rechtsdienstleistungsregister einzutragenden Angaben enthalten muss, sind zur Prüfung der Voraussetzungen nach § <verweis norm="§ 12">12</verweis> Abs. 1 Nr. 1 und 2 sowie Abs. 4 beizubringen:
+            <nummer zahl="1.">eine zusammenfassende Darstellung des beruflichen Ausbildungsgangs und der bisherigen Berufsausübung,</nummer>
+            <nummer zahl="2.">ein Führungszeugnis nach § <verweis norm="§ 30">30</verweis> Abs. 5 des Bundeszentralregistergesetzes,</nummer>
+            <nummer zahl="3.">bei einem Antrag auf Registrierung für den Bereich Inkassodienstleistungen eine Auskunft nach § <verweis gesetz="GewO" normgeber="de-bund" norm="§ 150">150</verweis> Absatz 5 der Gewerbeordnung,</nummer>
+            <nummer zahl="4.">eine Erklärung, ob ein Insolvenzverfahren anhängig ist oder in den letzten drei Jahren vor Antragstellung eine Eintragung in das Schuldnerverzeichnis (§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> der Zivilprozessordnung) erfolgt ist,</nummer>
+            <nummer zahl="5.">Unterlagen zum Nachweis der theoretischen und praktischen Sachkunde.</nummer>
+          </satz>
+          <satz zahl="4">In den Fällen des § <verweis norm="§ 12">12</verweis> Abs. 4 müssen die in Satz 3 genannten Unterlagen sowie Unterlagen zum Nachweis der in § <verweis norm="§ 12">12</verweis> Abs. 4 Satz 2 genannten Voraussetzungen für jede qualifizierte Person gesondert beigebracht werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zur Prüfung der Voraussetzungen nach § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 1, § <verweis norm="§ 12">12</verweis> Absatz 1 Nummer 2 sowie § <verweis norm="§ 5">5</verweis> Absatz 1 ist mit dem Antrag auf Registrierung einer Inkassodienstleistung eine inhaltliche Darstellung der beabsichtigten Tätigkeiten beizufügen.</satz>
+          <satz zahl="2">Diese muss insbesondere Angaben dazu enthalten,
+            <nummer zahl="1.">auf welchen Rechtsgebieten die Tätigkeiten erbracht werden sollen und</nummer>
+            <nummer zahl="2.">ob und gegebenenfalls welche weiteren Tätigkeiten als Nebenleistungen erbracht werden sollen.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Über den Antrag ist innerhalb einer Frist von drei Monaten zu entscheiden; § <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 42a">42a</verweis> Absatz 2 Satz 2 bis 4 des Verwaltungsverfahrensgesetzes gilt entsprechend.</satz>
+          <satz zahl="2">Für Entscheidungen über den Versagungsgrund des § <verweis norm="§ 12">12</verweis> Absatz 1 Nummer 1 Buchstabe a gilt § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 15">15</verweis> der Bundesrechtsanwaltsordnung entsprechend.</satz>
+          <satz zahl="3">Wenn die Registrierungsvoraussetzungen nach § <verweis norm="§ 12">12</verweis> Absatz 1 Nummer 1 und 2 sowie Absatz 4 vorliegen, fordert das Bundesamt für Justiz den Antragsteller vor Ablauf der Frist nach Satz 1 auf, den Nachweis über die Berufshaftpflichtversicherung sowie über die Erfüllung von Bedingungen (§ <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1) zu erbringen.</satz>
+          <satz zahl="4">Sobald diese Nachweise erbracht sind, nimmt es die Registrierung vor und veranlasst ihre öffentliche Bekanntmachung im Rechtsdienstleistungsregister.</satz>
+          <satz zahl="5">Erachtet das Bundesamt für Justiz eine Nebenleistung, zu der Angaben nach Absatz 2 Satz 2 Nummer 2 erfolgt sind, als nicht zulässig, so hat es dies dem Antragsteller spätestens mit der Registrierung der Inkassodienstleistung mitzuteilen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Registrierte Personen oder ihre Rechtsnachfolger müssen alle Änderungen, die sich auf die Registrierung oder den Inhalt des Rechtsdienstleistungsregisters auswirken, dem Bundesamt für Justiz unverzüglich in Textform mitteilen.</satz>
+          <satz zahl="2">Dieses veranlasst die notwendigen Registrierungen und ihre öffentliche Bekanntmachung im Rechtsdienstleistungsregister.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Inkassodienstleister, die Tätigkeiten auf anderen als bereits zuvor mitgeteilten Rechtsgebieten erbringen wollen, haben diese Tätigkeiten unverzüglich dem Bundesamt für Justiz in Textform mitzuteilen.</satz>
+          <satz zahl="2">Satz 1 gilt entsprechend, wenn andere als bereits zuvor mitgeteilte Nebenleistungen erbracht werden sollen.</satz>
+          <satz zahl="3">Erachtet das Bundesamt für Justiz eine nach Satz 2 mitgeteilte Nebenleistung als nicht zulässig, so hat es dies dem Inkassodienstleister innerhalb von zwei Monaten mitzuteilen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Das Bundesministerium der Justiz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Einzelheiten des Registrierungsverfahrens und des Meldeverfahrens nach § <verweis norm="§ 15">15</verweis> zu regeln.</satz>
+          <satz zahl="2">Dabei sind insbesondere Aufbewahrungs- und Löschungsfristen vorzusehen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13a">
+      <bezeichnung>§ 13a</bezeichnung>
+      <titel>Darlegungs- und Informationspflichten bei Inkassodienstleistungen gegenüber Privatpersonen</titel>
+      <text>
+        <absatz zahl="(1)">Registrierte Personen, die Inkassodienstleistungen erbringen (Inkassodienstleister), müssen mit der ersten Geltendmachung einer Forderung gegenüber einer Privatperson folgende Informationen klar und verständlich in Textform übermitteln:
+          <nummer zahl="1.">den Namen oder die Firma ihres Auftraggebers sowie dessen Anschrift, sofern nicht dargelegt wird, dass durch die Angabe der Anschrift überwiegende schutzwürdige Interessen des Auftraggebers beeinträchtigt würden,</nummer>
+          <nummer zahl="2.">den Forderungsgrund, bei Verträgen unter konkreter Darlegung des Vertragsgegenstands und des Datums des Vertragsschlusses, bei unerlaubten Handlungen unter Darlegung der Art und des Datums der Handlung,</nummer>
+          <nummer zahl="3.">wenn Zinsen geltend gemacht werden, eine Zinsberechnung unter Darlegung der zu verzinsenden Forderung, des Zinssatzes und des Zeitraums, für den die Zinsen berechnet werden,</nummer>
+          <nummer zahl="4.">wenn ein Zinssatz über dem gesetzlichen Verzugszinssatz geltend gemacht wird, einen gesonderten Hinweis hierauf und die Angabe, aufgrund welcher Umstände der erhöhte Zinssatz gefordert wird,</nummer>
+          <nummer zahl="5.">wenn Inkassokosten geltend gemacht werden, Angaben zu deren Art, Höhe und Entstehungsgrund,</nummer>
+          <nummer zahl="6.">wenn mit den Inkassokosten Umsatzsteuerbeträge geltend gemacht werden, eine Erklärung, dass der Auftraggeber diese Beträge nicht als Vorsteuer abziehen kann,</nummer>
+          <nummer zahl="7.">wenn die Anschrift der Privatperson nicht vom Gläubiger mitgeteilt, sondern anderweitig ermittelt wurde, einen Hinweis hierauf sowie darauf, wie eventuell aufgetretene Fehler geltend gemacht werden können,</nummer>
+          <nummer zahl="8.">Bezeichnung, Anschrift und elektronische Erreichbarkeit der für sie zuständigen Aufsichtsbehörde.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Auf die entsprechende Anfrage einer Privatperson hat ein Inkassodienstleister die folgenden ergänzenden Informationen unverzüglich in Textform mitzuteilen:
+          <nummer zahl="1.">den Namen oder die Firma desjenigen, in dessen Person die Forderung entstanden ist,</nummer>
+          <nummer zahl="2.">bei Verträgen die wesentlichen Umstände des Vertragsschlusses.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Beabsichtigt ein Inkassodienstleister, mit einer Privatperson eine Stundungs- oder Ratenzahlungsvereinbarung zu treffen, so hat er sie zuvor in Textform auf die dadurch entstehenden Kosten hinzuweisen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Fordert ein Inkassodienstleister eine Privatperson zur Abgabe eines Schuldanerkenntnisses auf, so hat er sie mit der Aufforderung nach Maßgabe des Satzes 2 in Textform darauf hinzuweisen, dass sie durch das Schuldanerkenntnis in der Regel die Möglichkeit verliert, solche Einwendungen und Einreden gegen die anerkannte Forderung geltend zu machen, die zum Zeitpunkt der Abgabe des Schuldanerkenntnisses begründet waren.</satz>
+          <satz zahl="2">Der Hinweis muss
+            <nummer zahl="1.">deutlich machen, welche Teile der Forderung vom Schuldanerkenntnis erfasst werden, und</nummer>
+            <nummer zahl="2.">typische Beispiele von Einwendungen und Einreden benennen, die nicht mehr geltend gemacht werden können, wie das Nichtbestehen, die Erfüllung oder die Verjährung der anerkannten Forderung.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(5)">Privatperson im Sinne dieser Vorschrift ist jede natürliche Person, gegen die eine Forderung geltend gemacht wird, die nicht im Zusammenhang mit ihrer gewerblichen oder selbständigen beruflichen Tätigkeit steht.</absatz>
+      </text>
+    </norm>
+    <norm id="13b">
+      <bezeichnung>§ 13b</bezeichnung>
+      <titel>Darlegungs- und Informationspflichten bei Inkassodienstleistungen für Verbraucher</titel>
+      <text>
+        <absatz zahl="(1)">Inkassodienstleister, die für einen Verbraucher tätig werden, müssen diesem vor Abgabe seiner Vertragserklärung über eine Inkassodienstleistung folgende Informationen in klarer und verständlicher Weise zur Verfügung stellen:
+          <nummer zahl="1.">falls ein Erfolgshonorar (§ <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 49b">49b</verweis> Absatz 2 Satz 1 der Bundesrechtsanwaltsordnung) vereinbart werden soll, einen Hinweis darauf, welche anderen Möglichkeiten zur Durchsetzung der Forderung bestehen, insbesondere, wenn diese es dem Verbraucher im Erfolgsfall ermöglichen, seine Forderung in voller Höhe zu realisieren,</nummer>
+          <nummer zahl="2.">falls Kostenrisiken durch einen Prozessfinanzierer abgesichert werden sollen, einen Hinweis hierauf und auf die mit dem Prozessfinanzierer im Hinblick auf die Prozessführung getroffenen Vereinbarungen,</nummer>
+          <nummer zahl="3.">falls der Inkassodienstleister berechtigt sein soll, mit dem Schuldner einen Vergleich zu schließen, einen Hinweis hierauf und insbesondere Erläuterungen dazu,
+            <litera buchstabe="a)">ob der Vergleichsschluss der vorherigen Zustimmung des Verbrauchers bedarf oder ob und unter welchen Voraussetzungen er von ihm widerrufen werden kann,</litera>
+            <litera buchstabe="b)">wie sich die Ablehnung oder der Widerruf eines Vergleichsschlusses durch den Verbraucher auf die Vergütung des Inkassodienstleisters und das weitere Verfahren auswirkt,</litera>
+            <litera buchstabe="c)">wie sich ein Vergleichsschluss auf die Vergütung des Inkassodienstleisters auswirkt,</litera>
+            <litera buchstabe="d)">welche Auswirkungen es auf einen Vergleichsschluss haben kann, wenn Forderungen mehrerer Personen zum Gegenstand eines Vergleichs gemacht werden sollen, sofern dies beabsichtigt ist, sowie</litera>
+          </nummer>
+          <nummer zahl="4.">Bezeichnung, Anschrift und elektronische Erreichbarkeit der für den Inkassodienstleister zuständigen Aufsichtsbehörde.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Inkassodienstleister, die für Verbraucher tätig werden, müssen Verbrauchern, für die sie im Einzelfall nicht tätig werden wollen, die hierfür wesentlichen Gründe mit der Ablehnung der Tätigkeit in Textform mitteilen.</satz>
+          <satz zahl="2">In der Mitteilung ist darauf hinzuweisen, ob eine rechtliche Prüfung der Forderung stattgefunden hat und ob diese ganz oder teilweise automatisiert vorgenommen wurde.</satz>
+          <satz zahl="3">Die Mitteilung ist mit einem Hinweis zu verbinden, dass die Ablehnung der Tätigkeit andere Möglichkeiten zur Durchsetzung der Forderung unberührt lässt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13c">
+      <bezeichnung>§ 13c</bezeichnung>
+      <titel>Vergütungsvereinbarungen für Inkassodienstleistungen und Rechtsdienstleistungen in einem ausländischen Recht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Eine Vereinbarung über die Vergütung für eine Inkassodienstleistung bedarf, soweit sich die Tätigkeit nicht auf einen mündlichen oder schriftlichen Rat oder eine Auskunft beschränkt, der Textform.</satz>
+          <satz zahl="2">Die Vereinbarung muss
+            <nummer zahl="1.">als Vergütungsvereinbarung oder in vergleichbarer Weise bezeichnet sein,</nummer>
+            <nummer zahl="2.">von anderen Vereinbarungen mit Ausnahme der Auftragserteilung deutlich abgesetzt sein,</nummer>
+            <nummer zahl="3.">von der Vollmacht getrennt sein und</nummer>
+            <nummer zahl="4.">einen Hinweis auf die Rechtsfolge des § <verweis norm="§ 13e">13e</verweis> Absatz 1 enthalten.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Ist eine vereinbarte Vergütung unter Berücksichtigung aller Umstände unangemessen hoch, so kann sie im Rechtsstreit auf den angemessenen Betrag herabgesetzt werden.</absatz>
+        <absatz zahl="(3)">Eine Vereinbarung über ein Erfolgshonorar muss Folgendes enthalten:
+          <nummer zahl="1.">die Angabe, welche Vergütung bei Eintritt welcher Bedingungen verdient sein soll,</nummer>
+          <nummer zahl="2.">die Angabe, ob und gegebenenfalls welchen Einfluss die Vereinbarung auf die gegebenenfalls von dem Auftraggeber zu zahlenden Gerichtskosten, Verwaltungskosten und die von diesem zu erstattenden Kosten anderer Beteiligter haben soll,</nummer>
+          <nummer zahl="3.">die wesentlichen Gründe, die für die Bemessung des Erfolgshonorars bestimmend sind, insbesondere im Hinblick auf die Erfolgsaussichten der Rechtsdurchsetzung, den Aufwand des Inkassodienstleisters und die Möglichkeit, die Kosten für die Inkassotätigkeit vom Schuldner ersetzt zu erhalten, sowie</nummer>
+          <nummer zahl="4.">die Angabe, ob bei einer vorzeitigen Vertragsbeendigung eine Vergütung fällig wird.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Die Vereinbarung eines Erfolgshonorars ist unzulässig, soweit sich die Inkassodienstleistung auf eine Forderung bezieht, die der Pfändung nicht unterworfen ist.</absatz>
+        <absatz zahl="(5)">Für Rechtsdienstleistungen in einem ausländischen Recht gelten Absatz 1 Satz 1 und 2 Nummer 1 bis 3 und die Absätze 2 bis 4 entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="13d">
+      <bezeichnung>§ 13d</bezeichnung>
+      <titel>Vergütung der Rentenberater</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für die Vergütung der Rentenberater gilt das Rechtsanwaltsvergütungsgesetz entsprechend.</satz>
+          <satz zahl="2">Richtet sich die Vergütung nach dem Gegenstandswert, so hat der Rentenberater den Auftraggeber vor der Übernahme des Auftrags hierauf hinzuweisen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Rentenberatern ist es untersagt, geringere Gebühren und Auslagen zu vereinbaren oder zu fordern, als das Rechtsanwaltsvergütungsgesetz vorsieht, soweit dieses nichts anderes bestimmt.</satz>
+          <satz zahl="2">Die Vereinbarung eines Erfolgshonorars (§ <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 49b">49b</verweis> Absatz 2 Satz 1 der Bundesrechtsanwaltsordnung) ist unzulässig, soweit das Rechtsanwaltsvergütungsgesetz nichts anderes bestimmt; Verpflichtungen, die Gerichtskosten, Verwaltungskosten oder Kosten anderer Beteiligter zu tragen, sind unzulässig.</satz>
+          <satz zahl="3">Im Einzelfall darf besonderen Umständen in der Person des Auftraggebers, insbesondere dessen Bedürftigkeit, durch Ermäßigung oder Erlass von Gebühren oder Auslagen nach Erledigung des Auftrags Rechnung getragen werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Für die Erstattung der Vergütung der Rentenberater in einem gerichtlichen Verfahren gelten die Vorschriften der Verfahrensordnungen über die Erstattung der Vergütung eines Rechtsanwalts entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="13e">
+      <bezeichnung>§ 13e</bezeichnung>
+      <titel>Erstattungsfähigkeit der Kosten von Inkassodienstleistern</titel>
+      <text>
+        <absatz zahl="(1)">Ein Gläubiger kann die Kosten, die ihm ein Inkassodienstleister für seine Tätigkeit berechnet hat, von seinem Schuldner nur bis zur Höhe der Vergütung als Schaden ersetzt verlangen, die einem Rechtsanwalt für diese Tätigkeit nach den Vorschriften des Rechtsanwaltsvergütungsgesetzes zustehen würde.</absatz>
+        <absatz zahl="(2)">Die Erstattung der Vergütung von Inkassodienstleistern für die Vertretung im Zwangsvollstreckungsverfahren richtet sich nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 788">788</verweis> der Zivilprozessordnung.</absatz>
+      </text>
+    </norm>
+    <norm id="13f">
+      <bezeichnung>§ 13f</bezeichnung>
+      <titel>Beauftragung von Rechtsanwälten und Inkassodienstleistern</titel>
+      <text>
+        <satz zahl="1">Beauftragt der Gläubiger einer Forderung mit deren Einziehung sowohl einen Inkassodienstleister als auch einen Rechtsanwalt, so kann er die ihm dadurch entstehenden Kosten nur bis zu der Höhe als Schaden ersetzt verlangen, wie sie entstanden wären, wenn er nur einen Rechtsanwalt beauftragt hätte.</satz>
+        <satz zahl="2">Dies gilt für alle außergerichtlichen und gerichtlichen Aufträge.</satz>
+        <satz zahl="3">Die Sätze 1 und 2 gelten nicht, wenn der Schuldner die Forderung erst nach der Beauftragung eines Inkassodienstleisters bestritten hat und das Bestreiten Anlass für die Beauftragung eines Rechtsanwalts gegeben hat.</satz>
+      </text>
+    </norm>
+    <norm id="13g">
+      <bezeichnung>§ 13g</bezeichnung>
+      <titel>Umgang mit Fremdgeldern</titel>
+      <text>Inkassodienstleister haben fremde Gelder unverzüglich an eine empfangsberechtigte Person weiterzuleiten oder auf ein gesondertes Konto einzuzahlen.</text>
+    </norm>
+    <norm id="13h">
+      <bezeichnung>§ 13h</bezeichnung>
+      <titel>Aufsichtsmaßnahmen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesamt für Justiz übt die Aufsicht über die Einhaltung dieses Gesetzes aus.</satz>
+          <satz zahl="2">Die Aufsicht umfasst zudem die Einhaltung anderer Gesetze, soweit sich aus diesen Vorgaben für die berufliche Tätigkeit der registrierten Personen ergeben.</satz>
+          <satz zahl="3">Das Bundesamt für Justiz ist zuständige Stelle im Sinne des § <verweis norm="§ 117">117</verweis> Absatz 2 des Versicherungsvertragsgesetzes.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Bundesamt für Justiz trifft gegenüber registrierten Personen Maßnahmen, um die Einhaltung der in Absatz 1 genannten Gesetze sicherzustellen.</satz>
+          <satz zahl="2">Es kann insbesondere anordnen, dass ein bestimmtes Verhalten zu unterlassen ist.</satz>
+          <satz zahl="3">Eine solche Anordnung kommt insbesondere zur Klärung einer Rechtsfrage von grundsätzlicher Bedeutung oder bei einem erheblichen oder wiederholten Verstoß gegen Rechtsvorschriften in Betracht.</satz>
+        </absatz>
+        <absatz zahl="(3)">Obliegt die Kontrolle der Einhaltung von Vorgaben im Sinne des Absatzes 1 Satz 2 vorrangig einer anderen Behörde oder ist in Bezug auf solche Vorgaben ein sonstiges Verfahren anhängig, so hat das Bundesamt für Justiz in der Regel den Ausgang der Prüfung der anderen Behörde oder des sonstigen Verfahrens abzuwarten und erst im Anschluss daran zu entscheiden, ob noch Maßnahmen nach diesem Gesetz erforderlich sind.</absatz>
+        <absatz zahl="(4)">Das Bundesamt für Justiz kann einer Person, die Rechtsdienstleistungen erbringt, den Betrieb vorübergehend ganz oder teilweise untersagen, wenn begründete Tatsachen die Annahme rechtfertigen, dass
+          <nummer zahl="1.">eine Voraussetzung für die Registrierung nach § <verweis norm="§ 12">12</verweis> weggefallen ist oder</nummer>
+          <nummer zahl="2.">erheblich oder dauerhaft gegen Pflichten verstoßen wird.</nummer>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Soweit es zur Erfüllung der Aufgaben der Aufsichtsbehörde erforderlich ist, hat die registrierte Person ihr und den in ihrem Auftrag handelnden Personen
+            <nummer zahl="1.">das Betreten der Geschäftsräume während der üblichen Betriebszeiten zu gestatten,</nummer>
+            <nummer zahl="2.">auf Verlangen die in Betracht kommenden Bücher und Dokumente, auch soweit sie elektronisch geführt werden, in geeigneter Weise zur Einsicht vorzulegen,</nummer>
+            <nummer zahl="3.">Auskunft zu erteilen und</nummer>
+            <nummer zahl="4.">die sonst erforderliche Unterstützung zu gewähren.</nummer>
+          </satz>
+          <satz zahl="2">Der zur Erteilung einer Auskunft Verpflichtete kann die Auskunft verweigern, wenn er sich damit selbst oder einen der in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 383">383</verweis> Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.</satz>
+          <satz zahl="3">Er ist auf dieses Recht hinzuweisen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">In Beschwerdeverfahren teilt die Aufsichtsbehörde dem Beschwerdeführer ihre Entscheidung mit, sobald das Verfahren bei ihr abgeschlossen ist.</satz>
+          <satz zahl="2">In der Mitteilung sind die wesentlichen Gründe für die Entscheidung kurz darzustellen.</satz>
+          <satz zahl="3">Die Mitteilung ist nicht anfechtbar.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Widerruf der Registrierung</titel>
+      <text>
+        <satz zahl="1">Das Bundesamt für Justiz widerruft die Registrierung unbeschadet des § <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 49">49</verweis> des Verwaltungsverfahrensgesetzes oder entsprechender landesrechtlicher Vorschriften,
+          <nummer zahl="1.">wenn begründete Tatsachen die Annahme rechtfertigen, dass die registrierte Person oder eine qualifizierte Person die erforderliche persönliche Eignung oder Zuverlässigkeit nicht mehr besitzt; dies ist in der Regel der Fall, wenn einer der in § <verweis norm="§ 12">12</verweis> Abs. 1 Nr. 1 genannten Gründe nachträglich eintritt oder die registrierte Person beharrlich Änderungsmitteilungen nach § <verweis norm="§ 13">13</verweis> Absatz 4 Satz 1 oder Mitteilungen nach § <verweis norm="§ 13">13</verweis> Absatz 5 Satz 1 oder 2 unterlässt,</nummer>
+          <nummer zahl="2.">wenn die registrierte Person keine Berufshaftpflichtversicherung nach § <verweis norm="§ 12">12</verweis> Abs. 1 Nr. 3 mehr unterhält,</nummer>
+          <nummer zahl="3.">wenn begründete Tatsachen die Annahme dauerhaft unqualifizierter Rechtsdienstleistungen zum Nachteil der Rechtsuchenden oder des Rechtsverkehrs rechtfertigen; dies ist in der Regel der Fall, wenn die registrierte Person in erheblichem Umfang Rechtsdienstleistungen über die eingetragene Befugnis hinaus erbringt oder beharrlich gegen Auflagen, Darlegungs- und Informationspflichten nach den §§ <verweis norm="§ 13a">13a</verweis> oder <verweis norm="§ 13b">13b</verweis> oder Pflichten nach § <verweis norm="§ 13g">13g</verweis> verstößt,</nummer>
+          <nummer zahl="4.">wenn eine juristische Person oder eine rechtsfähige Personengesellschaft, die keine weitere qualifizierte Person benannt hat, bei Ausscheiden der qualifizierten Person nicht innerhalb von sechs Monaten eine qualifizierte Person benennt.</nummer>
+        </satz>
+        <satz zahl="2">Für die Entscheidung über einen Widerruf nach Satz 1 Nummer 1 in Verbindung mit § <verweis norm="§ 12">12</verweis> Absatz 1 Nummer 1 Buchstabe a gilt § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 15">15</verweis> der Bundesrechtsanwaltsordnung entsprechend.</satz>
+      </text>
+    </norm>
+    <norm id="14a">
+      <bezeichnung>§ 14a</bezeichnung>
+      <titel>Bestellung eines Abwicklers für Rentenberater</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist eine als Rentenberater registrierte Person (§ <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 2) verstorben oder wurde ihre Registrierung zurückgenommen oder widerrufen, so kann das Bundesamt für Justiz einen Abwickler für ihre Praxis bestellen.</satz>
+          <satz zahl="2">Der Abwickler muss Rechtsanwalt sein oder eine Registrierung für denselben Bereich besitzen wie die registrierte Person, deren Praxis abzuwickeln ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für die Bestellung und Durchführung der Abwicklung gelten § <verweis norm="§ 53">53</verweis> Absatz 4 Satz 3, § <verweis norm="§ 54">54</verweis> Absatz 1 Satz 2 und 3, Absatz 3 und 4 Satz 1 bis 3 sowie § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 55">55</verweis> Absatz 1 Satz 4 und 5, Absatz 2 Satz 1 und 4, Absatz 3 Satz 2 und Absatz 4 der Bundesrechtsanwaltsordnung entsprechend mit der Maßgabe, dass an die Stelle des Vorstands der Rechtsanwaltskammer das Bundesamt für Justiz tritt.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Vorübergehende Rechtsdienstleistungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Natürliche und juristische Personen sowie rechtsfähige Personengesellschaften, die in einem anderen Mitgliedstaat der Europäischen Union, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz zur Ausübung eines in § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 1 oder 2 genannten oder eines vergleichbaren Berufs rechtmäßig niedergelassen sind, dürfen diesen Beruf in der Bundesrepublik Deutschland mit denselben Rechten und Pflichten wie eine nach § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 1 oder 2 registrierte Person vorübergehend und gelegentlich ausüben (vorübergehende Rechtsdienstleistungen).</satz>
+          <satz zahl="2">Wenn weder der Beruf noch die Ausbildung zu diesem Beruf im Staat der Niederlassung reglementiert sind, gilt dies nur, wenn die Person oder Gesellschaft den Beruf in den in Satz 1 genannten Staaten während der vorhergehenden zehn Jahre mindestens ein Jahr ausgeübt hat.</satz>
+          <satz zahl="3">Ob Rechtsdienstleistungen vorübergehend und gelegentlich erbracht werden, ist insbesondere anhand ihrer Dauer, Häufigkeit, regelmäßigen Wiederkehr und Kontinuität zu beurteilen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Vorübergehende Rechtsdienstleistungen sind nur zulässig, wenn die Person oder Gesellschaft vor der ersten Erbringung von Dienstleistungen im Inland dem Bundesamt für Justiz in Textform eine Meldung mit dem Inhalt nach Satz 3 erstattet.</satz>
+          <satz zahl="2">Das Meldeverfahren kann auch über eine einheitliche Stelle nach den §§ <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 71a">71a</verweis> bis <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 71e">71e</verweis> des Verwaltungsverfahrensgesetzes abgewickelt werden.</satz>
+          <satz zahl="3">Die Meldung muss neben den nach § <verweis norm="§ 16">16</verweis> Absatz 2 Satz 1 Nummer 1 Buchstabe a bis c und Satz 2 im Rechtsdienstleistungsregister öffentlich bekanntzumachenden Angaben enthalten:
+            <nummer zahl="1.">eine Bescheinigung darüber, dass die Person oder Gesellschaft in einem Mitgliedstaat der Europäischen Union, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz rechtmäßig zur Ausübung eines der in § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 1 oder 2 genannten Berufe oder eines vergleichbaren Berufs niedergelassen ist und dass ihr die Ausübung dieser Tätigkeit zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,</nummer>
+            <nummer zahl="2.">einen Nachweis darüber, dass die Person oder Gesellschaft den Beruf in den in Nummer 1 genannten Staaten während der vorhergehenden zehn Jahre mindestens ein Jahr rechtmäßig ausgeübt hat, wenn der Beruf dort nicht reglementiert ist,</nummer>
+            <nummer zahl="3.">sofern der Beruf auf dem Gebiet der Bundesrepublik Deutschland ausgeübt wird, einen Nachweis über das Bestehen einer Berufshaftpflichtversicherung nach Absatz 5 oder Angaben dazu, warum der Abschluss einer solchen Versicherung nicht möglich oder unzumutbar ist; anderenfalls eine Erklärung darüber, dass der Beruf ausschließlich aus dem Niederlassungsstaat heraus ausgeübt wird,</nummer>
+            <nummer zahl="4.">die Angabe der Berufsbezeichnung, unter der die Tätigkeit im Inland zu erbringen ist, und</nummer>
+            <nummer zahl="5.">eine Einwilligung zur Veröffentlichung von Telefonnummer und E-Mail-Adresse im Rechtsdienstleistungsregister, falls eine solche erteilt werden soll.</nummer>
+          </satz>
+          <satz zahl="4">§ <verweis norm="§ 13">13</verweis> Absatz 4 Satz 1 und 2 gilt entsprechend.</satz>
+          <satz zahl="5">Die Meldung ist jährlich zu wiederholen, wenn die Person oder Gesellschaft nach Ablauf eines Jahres erneut vorübergehende Rechtsdienstleistungen im Inland erbringen will.</satz>
+          <satz zahl="6">In diesem Fall ist der Nachweis oder die Erklärung nach Satz 3 Nummer 3 erneut beizufügen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Sobald die Meldung nach Absatz 2 vollständig vorliegt, nimmt das Bundesamt für Justiz eine vorübergehende Registrierung oder ihre Verlängerung um ein Jahr vor und veranlasst die öffentliche Bekanntmachung im Rechtsdienstleistungsregister.</satz>
+          <satz zahl="2">Das Verfahren ist kostenfrei.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Vorübergehende Rechtsdienstleistungen sind unter der in der Sprache des Niederlassungsstaats für die Tätigkeit bestehenden Berufsbezeichnung zu erbringen.</satz>
+          <satz zahl="2">Eine Verwechslung mit den in § <verweis norm="§ 11">11</verweis> Abs. 4 aufgeführten Berufsbezeichnungen muss ausgeschlossen sein.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Vorübergehend registrierte Personen oder Gesellschaften, die ihren Beruf auf dem Gebiet der Bundesrepublik Deutschland ausüben, sind verpflichtet, eine Berufshaftpflichtversicherung zur Deckung der sich aus ihrer Berufstätigkeit in Deutschland ergebenden Haftpflichtgefahren für Vermögensschäden abzuschließen, die nach Art und Umfang den durch ihre berufliche Tätigkeit entstehenden Risiken angemessen ist.</satz>
+          <satz zahl="2">Ist der Person oder Gesellschaft der Abschluss einer solchen Versicherung nicht möglich oder unzumutbar, hat sie ihre Auftraggeberin oder ihren Auftraggeber vor ihrer Beauftragung auf diese Tatsache und deren Folgen in Textform hinzuweisen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Das Bundesamt für Justiz kann einer vorübergehend registrierten Person oder Gesellschaft die weitere Erbringung von Rechtsdienstleistungen untersagen, wenn aufgrund begründeter Tatsachen anzunehmen ist, dass sie dauerhaft unqualifizierte Rechtsdienstleistungen zum Nachteil der Rechtsuchenden oder des Rechtsverkehrs erbringen wird oder wenn sie in erheblichem Maß gegen Berufspflichten verstoßen hat.</satz>
+          <satz zahl="2">Die Voraussetzungen nach Satz 1 sind regelmäßig erfüllt, wenn die Person oder Gesellschaft
+            <nummer zahl="1.">im Staat der Niederlassung nicht mehr rechtmäßig niedergelassen ist oder ihr die Ausübung der Tätigkeit dort untersagt ist,</nummer>
+            <nummer zahl="2.">in erheblichem Umfang Rechtsdienstleistungen über die eingetragene Befugnis hinaus erbringt,</nummer>
+            <nummer zahl="3.">beharrlich gegen Darlegungs- und Informationspflichten nach § <verweis norm="§ 13a">13a</verweis> verstößt,</nummer>
+            <nummer zahl="4.">nicht über die für die Ausübung der Berufstätigkeit im Inland erforderlichen deutschen Sprachkenntnisse verfügt,</nummer>
+            <nummer zahl="5.">beharrlich entgegen Absatz 4 eine unrichtige Berufsbezeichnung führt oder</nummer>
+            <nummer zahl="6.">beharrlich gegen die Vorgaben des Absatzes 5 über die Berufshaftpflichtversicherung verstößt.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Natürliche und juristische Personen sowie rechtsfähige Personengesellschaften, die in einem in Absatz 1 Satz 1 genannten Staat zur Erbringung von Rechtsdienstleistungen in einem ausländischen Recht (§ <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 3) rechtmäßig niedergelassen sind, dürfen diese Rechtsdienstleistungen in der Bundesrepublik Deutschland mit denselben Befugnissen wie eine nach § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 3 registrierte Person vorübergehend und gelegentlich ausüben (vorübergehende Rechtsdienstleistungen).</satz>
+          <satz zahl="2">Absatz 1 Satz 2 und 3 sowie die Absätze 2 bis 6 gelten entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15a">
+      <bezeichnung>§ 15a</bezeichnung>
+      <titel>Statistik</titel>
+      <text>Über Verfahren nach § <verweis norm="§ 12">12</verweis> Absatz 3 Satz 4 und § <verweis norm="§ 15">15</verweis> wird eine Bundesstatistik durchgeführt. § <verweis norm="§ 17">17</verweis> des Berufsqualifikationsfeststellungsgesetzes ist anzuwenden.</text>
+    </norm>
+    <norm id="15b">
+      <bezeichnung>§ 15b</bezeichnung>
+      <titel>Betrieb ohne Registrierung</titel>
+      <text>Werden Rechtsdienstleistungen ohne erforderliche Registrierung oder vorübergehende Registrierung erbracht, so kann das Bundesamt für Justiz die Fortsetzung des Betriebs verhindern.</text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Teil 4</bezeichnung>
+      <titel>Rechtsdienstleistungsregister</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Inhalt des Rechtsdienstleistungsregisters; Verordnungsermächtigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Rechtsdienstleistungsregister dient der Information der Rechtsuchenden, der Personen, die Rechtsdienstleistungen anbieten, des Rechtsverkehrs und öffentlicher Stellen.</satz>
+          <satz zahl="2">Die Einsicht in das Rechtsdienstleistungsregister steht jedem unentgeltlich zu.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im Rechtsdienstleistungsregister hat das Bundesamt für Justiz unter Angabe des Datums der jeweiligen Registrierung öffentlich bekanntzumachen:
+            <nummer zahl="1.">die Registrierung von Personen, denen Rechtsdienstleistungen in einem oder mehreren der in § <verweis norm="§ 10">10</verweis> Abs. 1 genannten Bereiche oder Teilbereiche erlaubt sind, unter Angabe
+              <litera buchstabe="a)">ihres Familiennamens und Vornamens, ihres Namens oder ihrer Firma einschließlich ihrer gesetzlichen Vertreter sowie des Registergerichts und der Registernummer, unter der sie in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister eingetragen sind,</litera>
+              <litera buchstabe="b)">ihres Gründungsjahres,</litera>
+              <litera buchstabe="c)">ihrer Geschäftsanschrift einschließlich der Anschriften aller Zweigstellen,</litera>
+              <litera buchstabe="d)">der für sie nach § <verweis norm="§ 12">12</verweis> Abs. 4 benannten qualifizierten Personen unter Angabe des Familiennamens und Vornamens,</litera>
+              <litera buchstabe="e)">des Inhalts und Umfangs der Rechtsdienstleistungsbefugnis einschließlich erteilter Auflagen,</litera>
+              <litera buchstabe="f)">gegebenenfalls des Umstands, dass es sich um eine vorübergehende Registrierung nach § <verweis norm="§ 15">15</verweis> handelt, und der Berufsbezeichnung, unter der die Rechtsdienstleistungen nach § <verweis norm="§ 15">15</verweis> Absatz 4 im Inland zu erbringen sind,</litera>
+              <litera buchstabe="g)">bestehender sofort vollziehbarer Rücknahmen und Widerrufe der Registrierung,</litera>
+            </nummer>
+            <nummer zahl="2.">die Registrierung von Personen oder Vereinigungen, denen die Erbringung von Rechtsdienstleistungen nach § <verweis norm="§ 9">9</verweis> Abs. 1 bestandskräftig untersagt worden ist, unter Angabe
+              <litera buchstabe="a)">ihres Familiennamens und Vornamens, ihres Namens oder ihrer Firma einschließlich ihrer gesetzlichen Vertreter sowie des Registergerichts und der Registernummer, unter der sie in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister eingetragen sind,</litera>
+              <litera buchstabe="b)">ihres Gründungsjahres,</litera>
+              <litera buchstabe="c)">ihrer Anschrift,</litera>
+              <litera buchstabe="d)">der Dauer der Untersagung.</litera>
+            </nummer>
+Bei öffentlichen Bekanntmachungen nach Satz 1 Nummer 1 und 2, die sich auf eine nicht im Gesellschaftsregister eingetragene Gesellschaft bürgerlichen Rechts beziehen, sind anstelle des Registergerichts und der Registernummer Name und Anschrift ihrer vertretungsberechtigten Gesellschafter anzugeben.
+          </satz>
+          <satz zahl="2">Bei öffentlichen Bekanntmachungen nach Satz 1 Nummer 1 werden mit der Geschäftsanschrift auch die Telefonnummer und die E-Mail-Adresse der registrierten Person veröffentlicht, wenn sie in die Veröffentlichung dieser Daten in Textform eingewilligt hat.</satz>
+          <satz zahl="3">Wird ein Abwickler bestellt, ist auch dies unter Angabe von Familienname, Vorname und Anschrift des Abwicklers zu veröffentlichen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die öffentliche Bekanntmachung erfolgt durch eine Veröffentlichung im Internet unter der Adresse www.rechtsdienstleistungsregister.de.</satz>
+          <satz zahl="2">Das Bundesministerium der Justiz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Einzelheiten der öffentlichen Bekanntmachung im Internet zu regeln.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Löschung von Veröffentlichungen; Verordnungsermächtigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesamt für Justiz hat die im Rechtsdienstleistungsregister öffentlich bekanntgemachten Daten zu löschen:
+            <nummer zahl="1.">bei registrierten Personen mit dem Verzicht auf die Registrierung,</nummer>
+            <nummer zahl="2.">bei natürlichen Personen mit ihrem Tod,</nummer>
+            <nummer zahl="3.">bei juristischen Personen und rechtsfähigen Personengesellschaften mit ihrer Beendigung,</nummer>
+            <nummer zahl="4.">bei Personen, deren Registrierung zurückgenommen oder widerrufen worden ist, mit der Bestandskraft der Entscheidung,</nummer>
+            <nummer zahl="5.">bei Personen oder Vereinigungen, denen die Erbringung von Rechtsdienstleistungen nach § <verweis norm="§ 9">9</verweis> Abs. 1 untersagt ist, nach Ablauf der Dauer der Untersagung,</nummer>
+            <nummer zahl="6.">bei Personen oder Gesellschaften nach § <verweis norm="§ 15">15</verweis> mit Ablauf eines Jahres nach der vorübergehenden Registrierung oder ihrer letzten Verlängerung, im Fall der Untersagung nach § <verweis norm="§ 15">15</verweis> Absatz 6 mit Bestandskraft der Untersagung.</nummer>
+          </satz>
+          <satz zahl="2">Wird im Fall des Satzes 1 Nummer 2 oder 4 ein Abwickler bestellt, erfolgt eine Löschung erst nach Beendigung der Abwicklung.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Bundesministerium der Justiz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Einzelheiten des Löschungsverfahrens zu regeln.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Teil 5</bezeichnung>
+      <titel>Datenübermittlung und Zuständigkeiten, Bußgeldvorschriften</titel>
+    </gliederung>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Umgang mit personenbezogenen Daten; Verordnungsermächtigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Gerichte und Behörden dürfen dem Bundesamt für Justiz personenbezogene Daten übermitteln, soweit deren Kenntnis für folgende Zwecke erforderlich ist:
+            <nummer zahl="1.">die Registrierung oder die Rücknahme oder den Widerruf der Registrierung,</nummer>
+            <nummer zahl="2.">eine Untersagung nach § <verweis norm="§ 9">9</verweis> Absatz 1 oder § <verweis norm="§ 15">15</verweis> Absatz 6,</nummer>
+            <nummer zahl="3.">eine Aufsichtsmaßnahme nach § <verweis norm="§ 13h">13h</verweis>,</nummer>
+            <nummer zahl="4.">eine Maßnahme nach § <verweis norm="§ 15b">15b</verweis> oder</nummer>
+            <nummer zahl="5.">die europäische Verwaltungszusammenarbeit nach Absatz 2.</nummer>
+          </satz>
+          <satz zahl="2">Satz 1 gilt nur, soweit durch die Übermittlung der Daten schutzwürdige Interessen der Person nicht beeinträchtigt werden oder soweit das öffentliche Interesse das Geheimhaltungsinteresse der Person überwiegt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Verwaltungszusammenarbeit mit Behörden anderer Mitgliedstaaten der Europäischen Union, anderer Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz gelten die §§ <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 8a">8a</verweis> bis <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 8d">8d</verweis> des Verwaltungsverfahrensgesetzes entsprechend.</satz>
+          <satz zahl="2">Für diese Verwaltungszusammenarbeit ist das Binnenmarkt-Informationssystem der Europäischen Union zu nutzen.</satz>
+        </absatz>
+        <absatz zahl="(2a)">Wird in einem verwaltungsgerichtlichen Verfahren festgestellt, dass eine Person bei einem Antrag auf Anerkennung ihrer Berufsqualifikation nach der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch die Richtlinie 2013/55/EU (ABl. L 354 vom 28.12.2013, S. 132; L 268 vom 15.10.2015, S. 35; L 95 vom 9.4.2016, S. 20) geändert worden ist, in der jeweils geltenden Fassung einen gefälschten Berufsqualifikationsnachweis verwendet hat, hat das Bundesamt für Justiz die Angaben zur Identität der Person und die Tatsache, dass sie einen gefälschten Berufsqualifikationsnachweis verwendet hat, binnen drei Tagen nach Rechtskraft der gerichtlichen Entscheidung über das Binnenmarkt-Informationssystem den anderen Mitgliedstaaten der Europäischen Union, den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz mitzuteilen. § <verweis gesetz="EuRAG" normgeber="de-bund" norm="§ 38">38</verweis> Absatz 2 des Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland gilt entsprechend.</absatz>
+        <absatz zahl="(3)">Das Bundesministerium der Justiz wird ermächtigt, die Einzelheiten des Umgangs mit personenbezogenen Daten, insbesondere der Veröffentlichung in dem Rechtsdienstleistungsregister, der Einsichtnahme in das Register, der Datenübermittlung einschließlich des automatisierten Datenabrufs und der Amtshilfe, durch Rechtsverordnung ohne Zustimmung des Bundesrates zu regeln.</absatz>
+      </text>
+    </norm>
+    <norm id="19" status="weggefallen">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Ordnungswidrig handelt, wer
+          <nummer zahl="1.">entgegen § <verweis norm="§ 3">3</verweis> eine außergerichtliche Rechtsdienstleistung geschäftsmäßig erbringt,</nummer>
+          <nummer zahl="2.">einer vollziehbaren Anordnung nach § <verweis norm="§ 9">9</verweis> Absatz 1 Satz 1, § <verweis norm="§ 13h">13h</verweis> Absatz 2 Satz 3 oder § <verweis norm="§ 15">15</verweis> Absatz 6 Satz 1, auch in Verbindung mit Absatz 7 Satz 2, zuwiderhandelt,</nummer>
+          <nummer zahl="3.">einer vollziehbaren Auflage nach § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 zuwiderhandelt,</nummer>
+          <nummer zahl="4.">entgegen § <verweis norm="§ 11">11</verweis> Absatz 4 eine dort genannte Berufsbezeichnung oder Bezeichnung führt oder</nummer>
+          <nummer zahl="5.">entgegen § <verweis norm="§ 13g">13g</verweis> fremde Gelder nicht oder nicht rechtzeitig weiterleitet und nicht oder nicht rechtzeitig einzahlt.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+          <nummer zahl="1.">entgegen § <verweis norm="§ 13">13</verweis> Absatz 4 Satz 1, auch in Verbindung mit § <verweis norm="§ 15">15</verweis> Absatz 2 Satz 4, auch in Verbindung mit § <verweis norm="§ 15">15</verweis> Absatz 7 Satz 2, entgegen § <verweis norm="§ 13">13</verweis> Absatz 5 Satz 1, auch in Verbindung mit Satz 2, oder entgegen § <verweis norm="§ 13a">13a</verweis> Absatz 2 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,</nummer>
+          <nummer zahl="2.">entgegen § <verweis norm="§ 13a">13a</verweis> Absatz 1 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder</nummer>
+          <nummer zahl="3.">entgegen § <verweis norm="§ 13a">13a</verweis> Absatz 3 oder 4 Satz 1 einen Hinweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.</absatz>
+        <absatz zahl="(4)">Verwaltungsbehörde im Sinne des § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 36">36</verweis> Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Bundesamt für Justiz.</absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

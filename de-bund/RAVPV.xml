@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung über die Rechtsanwaltsverzeichnisse und die besonderen elektronischen Anwaltspostfächer</langtitel>
+    <kurztitel>RAVPV</kurztitel>
+    <fundstelle>BGBl I 2016, 2167</fundstelle>
+    <ausfertigung>2016-09-23</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 9 G v. 15.7.2022 I 1146</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="Eingangsformel">
+      <bezeichnung>Eingangsformel</bezeichnung>
+      <text>Auf Grund des § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 31c">31c</verweis> der Bundesrechtsanwaltsordnung in Verbindung mit
+        <litera buchstabe="–">den §§ <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 31">31</verweis> bis <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 31b">31b</verweis> der Bundesrechtsanwaltsordnung, die durch Artikel <verweis norm="Art. 1">1</verweis> Nummer 1 des Gesetzes vom 21. Dezember 2015 (BGBl. I S. 2517) geändert worden sind,</litera>
+        <litera buchstabe="–">§ <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 207">207</verweis> Absatz 2 Satz 1 der Bundesrechtsanwaltsordnung, der zuletzt durch Artikel <verweis norm="Art. 1">1</verweis> Nummer 63 Buchstabe b des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2449) geändert worden ist,</litera>
+        <litera buchstabe="–">§ <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 209">209</verweis> Absatz 1 Satz 3 der Bundesrechtsanwaltsordnung, der zuletzt durch Artikel <verweis norm="Art. 1">1</verweis> Nummer 66 Buchstabe a des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2449) geändert worden ist, sowie</litera>
+        <litera buchstabe="–">§ <verweis gesetz="EuRAG" normgeber="de-bund" norm="§ 6">6</verweis> Absatz 1 des Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland, der durch Artikel <verweis norm="Art. 2">2</verweis> Nummer 3 des Gesetzes vom 21. Dezember 2015 (BGBl. I S. 2517) geändert worden ist,</litera>
+verordnet das Bundesministerium der Justiz und für Verbraucherschutz:
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Teil 1</bezeichnung>
+      <titel>Elektronische Verzeichnisse der Rechtsanwaltskammern</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Gegenstand des Verzeichnisses</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jede Rechtsanwaltskammer führt ein elektronisches Verzeichnis der in ihrem Bezirk zugelassenen Rechtsanwälte einschließlich der Syndikusrechtsanwälte.</satz>
+          <satz zahl="2">In ihr Verzeichnis sind zudem die folgenden Personen einzutragen:
+            <nummer zahl="1.">von ihr aufgenommene niedergelassene europäische Rechtsanwälte einschließlich der niedergelassenen europäischen Syndikusrechtsanwälte nach § <verweis gesetz="EuRAG" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 1 des Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland;</nummer>
+            <nummer zahl="2.">von ihr aufgenommene Rechtsanwälte aus anderen Staaten einschließlich der Syndikusrechtsanwälte aus anderen Staaten nach § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 206">206</verweis> Absatz 1 der Bundesrechtsanwaltsordnung;</nummer>
+            <nummer zahl="3.">von ihr aufgenommene Inhaber einer Erlaubnis zur geschäftsmäßigen Rechtsbesorgung nach § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 209">209</verweis> Absatz 1 Satz 1 der Bundesrechtsanwaltsordnung;</nummer>
+            <nummer zahl="4.">dienstleistende europäische Rechtsanwälte einschließlich dienstleistender europäischer Syndikusrechtsanwälte, sofern für diese ein besonderes elektronisches Anwaltspostfach einzurichten und dies nach § <verweis norm="§ 27a">27a</verweis> Absatz 1 Satz 1 in Verbindung mit § <verweis gesetz="EuRAG" normgeber="de-bund" norm="§ 32">32</verweis> Absatz 4 des Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland bei ihr zu beantragen ist.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">In das Verzeichnis nach Absatz 1 sind von den Rechtsanwaltskammern zudem die Berufsausübungsgesellschaften einzutragen, die in ihrem Bezirk
+          <nummer zahl="1.">nach § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 59f">59f</verweis> der Bundesrechtsanwaltsordnung zugelassen sind oder</nummer>
+          <nummer zahl="2.">als niedergelassene ausländische Berufsausübungsgesellschaften nach § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 207a">207a</verweis> der Bundesrechtsanwaltsordnung zugelassen sind.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Inhalt des Verzeichnisses</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Als Zusatz zum Familiennamen werden, soweit von der eingetragenen Person geführt und mitgeteilt, akademische Grade und Ehrengrade sowie die Bezeichnung „Professor“ eingetragen.</satz>
+          <satz zahl="2">Nicht-juristische Grade und Bezeichnungen müssen als solche erkennbar sein.</satz>
+          <satz zahl="3">Die Rechtsanwaltskammer kann die Eintragung davon abhängig machen, dass die Berechtigung zum Führen des akademischen Grades, des Ehrengrades oder der Bezeichnung „Professor“ nachgewiesen wird.</satz>
+        </absatz>
+        <absatz zahl="(2)">Führt die eingetragene Person einen Berufsnamen und teilt sie diesen mit, wird auch dieser eingetragen.</absatz>
+        <absatz zahl="(3)">Verfügt eine eingetragene Person über mehrere Vornamen, so sind diese nur insoweit einzutragen, als sie im Rahmen der Berufsausübung üblicherweise verwendet werden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Als Name der Kanzlei, Zweigstelle oder Berufsausübungsgesellschaft ist die Bezeichnung einzutragen, unter der die eingetragene Person oder Berufsausübungsgesellschaft am jeweiligen Standort beruflich auftritt.</satz>
+          <satz zahl="2">Führt eine Berufsausübungsgesellschaft eine Kurzbezeichnung, so ist diese als Name einzutragen.</satz>
+          <satz zahl="3">Bei Syndikusrechtsanwälten ist als Name der Arbeitgeber einzutragen.</satz>
+          <satz zahl="4">Wird eine weitere Kanzlei eingetragen, muss sich deren Name von dem Namen anderer für die Person eingetragener Kanzleien unterscheiden.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">An Telekommunikationsdaten werden, soweit von der eingetragenen Person oder Berufsausübungsgesellschaft mitgeteilt, jeweils eine Telefon- und eine Telefaxnummer sowie eine E-Mail-Adresse je Kanzlei und Zweigstelle eingetragen.</satz>
+          <satz zahl="2">Zudem wird, soweit von der eingetragenen Person oder Berufsausübungsgesellschaft mitgeteilt, eine Internetadresse je Kanzlei und Zweigstelle eingetragen.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Als Zeitpunkt der Zulassung ist der Zeitpunkt der erstmaligen Zulassung zur Rechtsanwaltschaft oder als Berufsausübungsgesellschaft in der Bundesrepublik Deutschland einzutragen, sofern die eingetragene Person oder Berufsausübungsgesellschaft seitdem ununterbrochen Mitglied einer Rechtsanwaltskammer gewesen ist.</satz>
+          <satz zahl="2">Anderenfalls ist der Zeitpunkt der letzten Aufnahme in die Rechtsanwaltskammer einzutragen.</satz>
+          <satz zahl="3">Weist die eingetragene Person im Fall des Satzes 2 der Rechtsanwaltskammer den Zeitpunkt ihrer ersten Zulassung zur Rechtsanwaltschaft in der Bundesrepublik Deutschland nach, so ist auch dieser einzutragen.</satz>
+          <satz zahl="4">Bei nach § <verweis norm="§ 1">1</verweis> Absatz 1 Satz 2 Nummer 1 und 2 in das Verzeichnis eingetragenen Personen tritt an die Stelle der Zulassung die Aufnahme in die Rechtsanwaltskammer.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Vollziehbare Berufs-, Berufsausübungs- und Vertretungsverbote sind unter Angabe des Zeitpunkts des Beginns sowie der Dauer des Verbots einzutragen.</satz>
+          <satz zahl="2">Betrifft das Verbot nur einen Teilbereich der beruflichen Tätigkeit, ist auch der Umfang des Verbots einzutragen.</satz>
+          <satz zahl="3">Bei der Eintragung eines Berufsausübungsverbots ist zu vermerken, dass dieses für die Dauer einer Tätigkeit im öffentlichen Dienst oder einer Übernahme eines öffentlichen Amtes besteht.</satz>
+          <satz zahl="4">Wurde nach § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 14">14</verweis> Absatz 4 Satz 1 der Bundesrechtsanwaltsordnung die sofortige Vollziehung der Rücknahme oder des Widerrufs der Zulassung angeordnet, so ist auch diese Maßnahme unter Angabe des Zeitpunkts des Beginns einzutragen; Absatz 6 Satz 4 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(8)">Die Eintragung einer Vertretung muss den Zeitraum erkennen lassen, für den diese bestellt ist.</absatz>
+        <absatz zahl="(9)">Im Fall der Befreiung von der Kanzleipflicht sind auch der Zeitpunkt des Beginns der Befreiung und bestehende Auflagen einzutragen.</absatz>
+      </text>
+      <fussnoten>(+++ § 2 Abs. 1 bis 4 Satz 1 u. 2: Zur Anwendung vgl. § 17 Abs. 2 +++) (+++ § 2 Abs. 5: Zur Anwendung vgl. § 17 Abs. 2 +++)</fussnoten>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Eintragungen in das Verzeichnis</titel>
+      <text>
+        <satz zahl="1">Die Eintragung der nach § <verweis norm="§ 1">1</verweis> Absatz 1 Satz 1 und 2 Nummer 1 bis 3 sowie Absatz 2 Nummer 1 und 2 in das Verzeichnis einzutragenden Personen und Berufsausübungsgesellschaften erfolgt unverzüglich nach ihrer Aufnahme in die Rechtsanwaltskammer.</satz>
+        <satz zahl="2">Im Fall des § <verweis norm="§ 1">1</verweis> Absatz 1 Satz 2 Nummer 4 erfolgt die Eintragung unverzüglich nach der Feststellung der Voraussetzungen für die Einrichtung des besonderen elektronischen Anwaltspostfachs.</satz>
+        <satz zahl="3">Im Übrigen nimmt die Rechtsanwaltskammer Eintragungen unverzüglich vor, nachdem sie von den einzutragenden Umständen Kenntnis erlangt hat und ihr erforderliche Nachweise vorgelegt wurden.</satz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Berichtigungen des Verzeichnisses</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Stellt die Rechtsanwaltskammer fest, dass Eintragungen in ihrem Verzeichnis unrichtig oder unvollständig sind, hat sie diese unverzüglich zu berichtigen.</satz>
+          <satz zahl="2">Insbesondere sind nicht mehr bestehende Berufs-, Berufsausübungs- oder Vertretungsverbote unverzüglich aus dem Verzeichnis zu löschen.</satz>
+          <satz zahl="3">Bestehen Zweifel an der Richtigkeit oder Vollständigkeit des Verzeichnisses, hat die Rechtsanwaltskammer Auskünfte einzuholen und gegebenenfalls die Vorlage von Nachweisen durch die eingetragene Person oder Berufsausübungsgesellschaft zu verlangen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Stellt eine andere Rechtsanwaltskammer oder die Bundesrechtsanwaltskammer Umstände fest, die die Unrichtigkeit oder Unvollständigkeit eines von einer Rechtsanwaltskammer geführten Verzeichnisses nahelegen, unterrichtet sie die für die Führung des Verzeichnisses zuständige Rechtsanwaltskammer hiervon.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Sperrung und Löschung von Eintragungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Scheidet eine in das Verzeichnis eingetragene Person oder zugelassene Berufsausübungsgesellschaft aus der das Verzeichnis führenden Rechtsanwaltskammer aus, sperrt die Rechtsanwaltskammer unverzüglich sämtliche zu der Person oder Berufsausübungsgesellschaft eingetragenen Angaben.</satz>
+          <satz zahl="2">Die Rechtsfolge des Satzes 1 gilt sinngemäß für die gesonderte Eintragung eines Syndikusrechtsanwalts nach § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 46c">46c</verweis> Absatz 5 Satz 2 der Bundesrechtsanwaltsordnung, soweit dessen Zulassung widerrufen wird.</satz>
+          <satz zahl="3">Für dienstleistende europäische Rechtsanwälte gilt Satz 1 mit der Maßgabe nach § <verweis gesetz="EuRAG" normgeber="de-bund" norm="§ 27a">27a</verweis> Absatz 1 Satz 3 des Gesetzes über die Tätigkeit europäischer Rechtsanwälte in Deutschland sinngemäß.</satz>
+        </absatz>
+        <absatz zahl="(2)">Gesperrte Eintragungen dürfen nicht durch Einsichtnahme in das Register ersichtlich sein.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Gesperrte Eintragungen werden spätestens zwei Jahre nach der Sperrung gelöscht, soweit nicht die eingetragene Person oder Berufsausübungsgesellschaft einer längeren Speicherung ausdrücklich zustimmt.</satz>
+          <satz zahl="2">Auf Antrag der eingetragenen Person oder Berufsausübungsgesellschaft sind gesperrte Eintragungen unverzüglich zu löschen. § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 31">31</verweis> Absatz 6 Satz 5 der Bundesrechtsanwaltsordnung bleibt unberührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Eine zu Unrecht erfolgte Sperrung ist unverzüglich rückgängig zu machen.</absatz>
+        <absatz zahl="(5)">Ist für die Abwicklung einer Kanzlei oder Berufsausübungsgesellschaft ein Abwickler bestellt, so ist im Verzeichnis zu vermerken, dass die eingetragene Person oder Berufsausübungsgesellschaft nicht mehr Mitglied der Rechtsanwaltskammer ist und dass ein Abwickler bestellt wurde.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Einsichtnahme in das Verzeichnis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Einsichtnahme in das Verzeichnis der Rechtsanwaltskammer ist ausschließlich über das Internet möglich.</satz>
+          <satz zahl="2">Eine Einsichtnahme muss jederzeit kostenfrei und ohne vorherige Registrierung möglich sein.</satz>
+        </absatz>
+        <absatz zahl="(2)">Eine anstelle der Kanzleianschrift in das Verzeichnis eingetragene zustellfähige Anschrift ist nicht einsehbar.</absatz>
+        <absatz zahl="(3)">Eintragungen nach § <verweis norm="§ 1">1</verweis> Absatz 1 Satz 2 Nummer 4 sind nicht einsehbar.</absatz>
+        <absatz zahl="(4)">Die Ausgestaltung der Möglichkeit zur Einsichtnahme soll die Anforderungen der Barrierefreiheit im Sinne der Barrierefreie-Informationstechnik-Verordnung berücksichtigen.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Suchfunktion</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Rechtsanwaltskammern haben die Einsichtnahme in ihr Verzeichnis über eine Suchfunktion zu gewährleisten.</satz>
+          <satz zahl="2">Die Suchfunktion hat die alternative und die kumulative Suche anhand folgender Angaben zu ermöglichen:
+            <nummer zahl="1.">Familienname; ist als Zusatz hierzu ein Berufsname eingetragen, muss auch dieser bei der Suche gefunden werden können;</nummer>
+            <nummer zahl="2.">Vorname;</nummer>
+            <nummer zahl="3.">Anschrift von Kanzlei oder Zweigstelle;</nummer>
+            <nummer zahl="4.">Kanzleiname, Name oder Firma der Berufsausübungsgesellschaft oder Name der Zweigstelle;</nummer>
+            <nummer zahl="5.">Berufsbezeichnung;</nummer>
+            <nummer zahl="6.">Fachanwaltsbezeichnung;</nummer>
+            <nummer zahl="7.">Interesse an der Übernahme von Pflichtverteidigungen.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Die Nutzung der Suchfunktion kann von der Eingabe eines auf der Internetseite angegebenen Sicherheitscodes abhängig gemacht werden.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Datensicherheit und Einsehbarkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die das Verzeichnis führende Rechtsanwaltskammer hat zu gewährleisten, dass Eintragungen, Berichtigungen, Sperrungen, Entsperrungen und Löschungen allein durch sie selbst vorgenommen werden können.</satz>
+          <satz zahl="2">Zudem muss nachträglich überprüft und festgestellt werden können, wer diese Maßnahmen innerhalb der Rechtsanwaltskammer zu welchem Zeitpunkt vorgenommen hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">Jede Rechtsanwaltskammer hat durch geeignete organisatorische und dem aktuellen Stand entsprechende technische Maßnahmen sicherzustellen, dass die in das Verzeichnis aufgenommenen Angaben jederzeit einsehbar sind.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Jede Rechtsanwaltskammer hat durch geeignete organisatorische und dem aktuellen Stand entsprechende technische Maßnahmen Vorkehrungen zu treffen, dass sie von auftretenden Fehlfunktionen des von ihr zu führenden Verzeichnisses unverzüglich Kenntnis erlangt.</satz>
+          <satz zahl="2">Schwerwiegende Fehlfunktionen hat sie unverzüglich, andere Fehlfunktionen hat sie zeitnah zu beheben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Teil 2</bezeichnung>
+      <titel>Gesamtverzeichnis der Bundesrechtsanwaltskammer</titel>
+    </gliederung>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Führung des Gesamtverzeichnisses</titel>
+      <text>
+        <satz zahl="1">Die Bundesrechtsanwaltskammer führt ein elektronisches Gesamtverzeichnis aller in den Verzeichnissen der Rechtsanwaltskammern eingetragenen Personen und Berufsausübungsgesellschaften.</satz>
+        <satz zahl="2">Es trägt die Bezeichnung „Bundesweites Amtliches Anwaltsverzeichnis“.</satz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Inhalt des Gesamtverzeichnisses</titel>
+      <text>Das Gesamtverzeichnis enthält zu den einzutragenden Personen und Berufsausübungsgesellschaften
+        <nummer zahl="1.">die in den Verzeichnissen der Rechtsanwaltskammern enthaltenen Angaben,</nummer>
+        <nummer zahl="2.">die Angabe der Kammer, der sie angehören oder die sonst für sie zuständig ist,</nummer>
+        <nummer zahl="3.">die von der Bundesrechtsanwaltskammer zusätzlich eingetragenen Angaben und</nummer>
+        <nummer zahl="4.">die Sprachkenntnisse und die Tätigkeitsschwerpunkte, die die eingetragenen Personen selbst eingetragen haben.</nummer>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Eintragungen in das Gesamtverzeichnis</titel>
+      <text>
+        <absatz zahl="(1)">Sofern die Rechtsanwaltskammern die in ihren Verzeichnissen enthaltenen Angaben im automatisierten Verfahren in das Gesamtverzeichnis eingeben, sind die zu übertragenden Daten zumindest mit einer fortgeschrittenen elektronischen Signatur zu versehen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer trägt zu den eingetragenen Personen und Berufsausübungsgesellschaften die Bezeichnung ihres besonderen elektronischen Anwaltspostfachs in das Gesamtverzeichnis ein.</satz>
+          <satz zahl="2">Wurde für eine Vertretung, einen Abwickler oder einen Zustellungsbevollmächtigten ein besonderes elektronisches Anwaltspostfach eingerichtet, ist auch dessen Bezeichnung bei der eingetragenen Person oder Berufsausübungsgesellschaft einzutragen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer ermöglicht den in § <verweis norm="§ 16">16</verweis> Satz 2 genannten Personen durch geeignete technische Vorkehrungen für die Zwecke der Suche nach diesen Angaben über das Europäische Rechtsanwaltsverzeichnis die Eintragung von Sprachkenntnissen und Tätigkeitsschwerpunkten in das Gesamtverzeichnis.</satz>
+          <satz zahl="2">Dabei sind nur folgende Tätigkeitsschwerpunkte eintragungsfähig:
+            <nummer zahl="1.">Insolvenzrecht;</nummer>
+            <nummer zahl="2.">Wirtschaftsrecht;</nummer>
+            <nummer zahl="3.">Verbraucherrecht;</nummer>
+            <nummer zahl="4.">Strafrecht;</nummer>
+            <nummer zahl="5.">Arbeitsrecht;</nummer>
+            <nummer zahl="6.">Umweltrecht;</nummer>
+            <nummer zahl="7.">Recht der Europäischen Union (EU);</nummer>
+            <nummer zahl="8.">Familienrecht;</nummer>
+            <nummer zahl="9.">Menschen- und Bürgerrechte;</nummer>
+            <nummer zahl="10.">Immigrations- und Asylrecht;</nummer>
+            <nummer zahl="11.">Gewerblicher Rechtsschutz und Urheberrecht;</nummer>
+            <nummer zahl="12.">Recht der Informationstechnologie (IT);</nummer>
+            <nummer zahl="13.">Prozessvertretung, Mediation und Schiedsverfahren;</nummer>
+            <nummer zahl="14.">Schadensersatzrecht;</nummer>
+            <nummer zahl="15.">Eigentumsrecht;</nummer>
+            <nummer zahl="16.">Öffentliches Recht;</nummer>
+            <nummer zahl="17.">Sozialrecht;</nummer>
+            <nummer zahl="18.">Erbrecht;</nummer>
+            <nummer zahl="19.">Steuerrecht;</nummer>
+            <nummer zahl="20.">Verkehrs- und Transportrecht.</nummer>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Berichtigung des Gesamtverzeichnisses</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Sofern die Rechtsanwaltskammern in ihren Verzeichnissen enthaltene Angaben in das Gesamtverzeichnis eingegeben haben, erfolgen Berichtigungen, Sperrungen, Entsperrungen und Löschungen dieser Angaben durch die Rechtsanwaltskammern im automatisierten Verfahren.</satz>
+          <satz zahl="2">Zu diesem Zweck zu übertragende Daten sind zumindest mit einer fortgeschrittenen elektronischen Signatur zu versehen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Erlangt die Bundesrechtsanwaltskammer Kenntnis von einer von ihr zu verantwortenden Unrichtigkeit der Bezeichnung eines besonderen elektronischen Anwaltspostfachs, berichtigt sie diese unverzüglich und unterrichtet den Postfachinhaber hierüber.</satz>
+          <satz zahl="2">Stellt eine Rechtsanwaltskammer Umstände fest, die eine Unrichtigkeit im Sinne des Satzes 1 nahelegen, so unterrichtet sie die Bundesrechtsanwaltskammer hiervon.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Bundesrechtsanwaltskammer ermöglicht den eingetragenen Personen die Berichtigung und Löschung der jeweiligen von ihnen im Gesamtverzeichnis eingetragenen Sprachkenntnisse und Tätigkeitsschwerpunkte.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Einsichtnahme in das Gesamtverzeichnis</titel>
+      <text>
+        <absatz zahl="(1)">§ <verweis norm="§ 6">6</verweis> gilt entsprechend.</absatz>
+        <absatz zahl="(2)">In das Gesamtverzeichnis eingetragene Sprachkenntnisse und Tätigkeitsschwerpunkte sind ausschließlich über das Europäische Rechtsanwaltsverzeichnis einsehbar.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Suchfunktion</titel>
+      <text>Die Einsichtnahme in das Gesamtverzeichnis erfolgt über eine Suchfunktion. § <verweis norm="§ 7">7</verweis> gilt mit der Maßgabe entsprechend, dass auch eine Suche nach der Kammerzugehörigkeit zu ermöglichen ist.</text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Datensicherheit und Einsehbarkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer gewährleistet, dass die von den Rechtsanwaltskammern vorzunehmenden Eingaben in das Gesamtverzeichnis allein durch die jeweils zuständige Rechtsanwaltskammer erfolgen.</satz>
+          <satz zahl="2">Von der Bundesrechtsanwaltskammer vorzunehmende Eintragungen dürfen nur durch diese erfolgen.</satz>
+          <satz zahl="3">Die Bundesrechtsanwaltskammer gewährleistet zudem, dass Sprachkenntnisse und Tätigkeitsschwerpunkte nur von der eingetragenen Person eingetragen, berichtigt und gelöscht werden können.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Rechtsanwaltskammern gewährleisten, dass hinsichtlich der von ihnen vorgenommenen Eingaben in das Gesamtverzeichnis nachträglich überprüft und festgestellt werden kann, wer diese vorgenommen hat.</satz>
+          <satz zahl="2">Gleiches gilt für die Bundesrechtsanwaltskammer hinsichtlich der von ihr in das Gesamtverzeichnis eingetragenen Angaben.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer stellt durch geeignete organisatorische und dem aktuellen Stand entsprechende technische Maßnahmen sicher, dass die in das Gesamtverzeichnis aufgenommenen Angaben ständig einsehbar sind.</satz>
+          <satz zahl="2">Sie hat durch solche Maßnahmen zudem Vorkehrungen zu treffen, dass sie von auftretenden Fehlfunktionen des von ihr zu führenden Verzeichnisses unverzüglich Kenntnis erlangt.</satz>
+          <satz zahl="3">Schwerwiegende Fehlfunktionen hat sie unverzüglich, andere Fehlfunktionen hat sie zeitnah zu beheben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Teil 3</bezeichnung>
+      <titel>Europäisches Rechtsanwaltsverzeichnis</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Abruf von Angaben über das Europäische Rechtsanwaltsverzeichnis</titel>
+      <text>
+        <satz zahl="1">Die Bundesrechtsanwaltskammer stellt die in § <verweis norm="§ 17">17</verweis> genannten Angaben des Gesamtverzeichnisses für die Einsichtnahme über das auf den Internetseiten der Europäischen Kommission unter der Bezeichnung „Find a lawyer“ betriebene elektronische Suchsystem, das im Deutschen die Bezeichnung „Europäisches Rechtsanwaltsverzeichnis“ trägt, abrufbereit zur Verfügung.</satz>
+        <satz zahl="2">Der Abruf ist bezüglich des in § <verweis norm="§ 1">1</verweis> Absatz 1 Satz 1 und 2 Nummer 1 bis 3 genannten Personenkreises mit Ausnahme der Syndikusrechtsanwälte, der niedergelassenen europäischen Syndikusrechtsanwälte und der Syndikusrechtsanwälte aus anderen Staaten zu ermöglichen.</satz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Abrufbare Angaben</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesrechtsanwaltskammer ermöglicht über das Europäische Rechtsanwaltsverzeichnis den Abruf der folgenden im Gesamtverzeichnis eingetragenen Angaben:
+          <nummer zahl="1.">Familienname und Vorname oder Vornamen des Rechtsanwalts;</nummer>
+          <nummer zahl="2.">Berufsbezeichnung;</nummer>
+          <nummer zahl="3.">Name der Kanzlei und deren Anschrift;</nummer>
+          <nummer zahl="4.">Telefon- und Telefaxnummer sowie E-Mail-Adresse der Kanzlei;</nummer>
+          <nummer zahl="5.">Internetadresse der Kanzlei;</nummer>
+          <nummer zahl="6.">Kammerzugehörigkeit.</nummer>
+        </absatz>
+        <absatz zahl="(2)">§ <verweis norm="§ 2">2</verweis> Absatz 1 bis 4 Satz 1 und 2 sowie Absatz 5 ist entsprechend anwendbar.</absatz>
+        <absatz zahl="(3)">Die Bundesrechtsanwaltskammer stellt zudem die Informationen abrufbereit zur Verfügung, die für eine Suche nach Fachanwaltsbezeichnungen, Sprachkenntnissen und Tätigkeitsschwerpunkten erforderlich sind.</absatz>
+        <absatz zahl="(4)">Der Abruf von weiteren, in den Absätzen 1 bis 3 nicht genannten Eintragungen im Gesamtverzeichnis darf über das Europäische Rechtsanwaltsverzeichnis nicht ermöglicht werden.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Abrufbarkeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesrechtsanwaltskammer stellt durch geeignete organisatorische und dem aktuellen Stand entsprechende technische Maßnahmen sicher, dass in ihrem Verantwortungsbereich alle Voraussetzungen dafür erfüllt sind, dass die in § <verweis norm="§ 17">17</verweis> genannten Angaben des Gesamtverzeichnisses jederzeit über das Europäische Rechtsanwaltsverzeichnis abrufbar sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer hat durch geeignete organisatorische und dem aktuellen Stand entsprechende technische Maßnahmen zu gewährleisten, dass sie von in ihrem Verantwortungsbereich auftretenden Fehlfunktionen beim Abruf über das Europäische Rechtsanwaltsverzeichnis unverzüglich Kenntnis erlangt.</satz>
+          <satz zahl="2">Entsprechende schwerwiegende Fehlfunktionen hat sie unverzüglich, entsprechende andere Fehlfunktionen hat sie zeitnah zu beheben.</satz>
+          <satz zahl="3">Über sonstige ihr bekannt werdende Fehlfunktionen des Europäischen Rechtsanwaltsverzeichnisses hat sie den für dessen Führung Verantwortlichen unverzüglich zu unterrichten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Teil 4</bezeichnung>
+      <titel>Besonderes elektronisches Anwaltspostfach</titel>
+    </gliederung>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Besonderes elektronisches Anwaltspostfach</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das besondere elektronische Anwaltspostfach nach den §§ <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 31a">31a</verweis> und <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 31b">31b</verweis> der Bundesrechtsanwaltsordnung dient der elektronischen Kommunikation der in das Gesamtverzeichnis eingetragenen Mitglieder der Rechtsanwaltskammern, der Rechtsanwaltskammern und der Bundesrechtsanwaltskammer mit den Gerichten auf einem sicheren Übermittlungsweg.</satz>
+          <satz zahl="2">Ebenso dient es der elektronischen Kommunikation der Mitglieder der Rechtsanwaltskammern, der Rechtsanwaltskammern und der Bundesrechtsanwaltskammer untereinander.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das besondere elektronische Anwaltspostfach kann auch der elektronischen Kommunikation mit anderen Personen oder Stellen dienen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer hat den Mitgliedern der Rechtsanwaltskammern, den Rechtsanwaltskammern und sich selbst zum Zweck des Versendens von Nachrichten über das besondere elektronische Anwaltspostfach die elektronische Suche nach allen Personen und Stellen zu ermöglichen, die über das Postfach erreichbar sind.</satz>
+          <satz zahl="2">Die Bundesrechtsanwaltskammer hat zudem die Daten, die eine Suche im Sinne des Satzes 1 ermöglichen, auch den Gerichten zugänglich zu machen.</satz>
+          <satz zahl="3">Sie kann sie auch anderen Personen und Stellen zugänglich machen, mit denen sie nach Absatz 2 eine Kommunikation ermöglicht.</satz>
+        </absatz>
+        <absatz zahl="(4)">Den Mitgliedern der Rechtsanwaltskammern nach den Absätzen 1 bis 3 stehen gleich:
+          <nummer zahl="1.">Vertretungen, Abwickler und Zustellungsbevollmächtigte, die nicht bereits von Absatz 1 Satz 1 erfasst sind, und</nummer>
+          <nummer zahl="2.">nach § <verweis norm="§ 1">1</verweis> Absatz 1 Satz 2 Nummer 4 eingetragene Personen.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Führung der besonderen elektronischen Postfächer</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer hat die besonderen elektronischen Anwaltspostfächer auf der Grundlage des Protokollstandards „Online Services Computer Interface – OSCI“ oder einem künftig nach dem Stand der Technik an dessen Stelle tretenden Standard zu betreiben.</satz>
+          <satz zahl="2">Die Bundesrechtsanwaltskammer hat fortlaufend zu gewährleisten, dass die in § <verweis norm="§ 19">19</verweis> Absatz 1 genannten Personen und Stellen miteinander sicher elektronisch kommunizieren können.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Zugang zum besonderen elektronischen Anwaltspostfach soll barrierefrei im Sinne der Barrierefreie-Informationstechnik-Verordnung sein.</absatz>
+        <absatz zahl="(3)">Die Bundesrechtsanwaltskammer hat zu gewährleisten, dass
+          <nummer zahl="1.">bei der Übermittlung eines Dokuments mit einer nicht-qualifizierten elektronischen Signatur auf einem sicheren Übermittlungsweg durch einen Rechtsanwalt für den Empfänger feststellbar ist, dass die Nachricht von dem Rechtsanwalt selbst versandt wurde,</nummer>
+          <nummer zahl="2.">bei der Übermittlung eines Dokuments mit einer nicht-qualifizierten elektronischen Signatur auf einem sicheren Übermittlungsweg durch eine zugelassene Berufsausübungsgesellschaft für den Empfänger feststellbar ist, dass die Nachricht durch einen Rechtsanwalt versandt wurde, der zur Vertretung der Berufsausübungsgesellschaft berechtigt ist.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Einrichtung eines Postfachs</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Rechtsanwaltskammern unterrichten die Bundesrechtsanwaltskammer über die bevorstehende Eintragung einer Person oder einer Berufsausübungsgesellschaft in das Gesamtverzeichnis.</satz>
+          <satz zahl="2">Die Bundesrechtsanwaltskammer richtet unverzüglich nach der Eintragung einer Person oder einer Berufsausübungsgesellschaft in das Gesamtverzeichnis für diese ein besonderes elektronisches Anwaltspostfach empfangsbereit ein.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt nicht, wenn die eingetragene Person oder Berufsausübungsgesellschaft von einer Rechtsanwaltskammer in eine andere wechselt.</absatz>
+        <absatz zahl="(3)">Für weitere besondere elektronische Anwaltspostfächer gelten die §§ <verweis norm="§ 19">19</verweis>, <verweis norm="§ 20">20</verweis> und <verweis norm="§ 22">22</verweis> bis <verweis norm="§ 30">30</verweis> entsprechend.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Beantragt ein dienstleistender europäischer Rechtsanwalt die Einrichtung eines besonderen elektronischen Anwaltspostfachs, so hat er eine höchstens einen Monat alte Bescheinigung darüber vorzulegen, dass er zur Ausübung des Berufs des Rechtsanwalts in seinem Niederlassungsstaat berechtigt ist.</satz>
+          <satz zahl="2">Verliert ein dienstleistender europäischer Rechtsanwalt, für den ein besonderes elektronisches Anwaltspostfach eingerichtet wurde, seine Zulassung, ist er verpflichtet, der für ihn zuständigen Rechtsanwaltskammer diesen Verlust unverzüglich mitzuteilen.</satz>
+          <satz zahl="3">Hierüber ist er von der Rechtsanwaltskammer zu belehren.</satz>
+          <satz zahl="4">Die Rechtsanwaltskammer hat zudem die für die Zulassung des Rechtsanwalts in seinem Niederlassungsstaat zuständige Stelle darum zu bitten, ihr einen Verlust der Zulassung unverzüglich mitzuteilen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Erstanmeldung am Postfach</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Erstanmeldung des Postfachinhabers an seinem besonderen elektronischen Anwaltspostfach erfolgt unter Verwendung eines für ihn zu diesem Zweck erzeugten und auf einer Hardwarekomponente gespeicherten Zertifikats, das die eindeutige Bezeichnung des Postfachs enthält, sowie unter Verwendung der zugehörigen Zertifikats-PIN.</satz>
+          <satz zahl="2">Eine Hardwarekomponente im Sinne des Satzes 1 und des § <verweis norm="§ 23">23</verweis> muss vergleichbaren Anforderungen genügen, wie sie nach dem Anhang II der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73) für qualifizierte elektronische Signaturerstellungseinheiten gelten.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Postfachinhaber erlangt das zur Erstanmeldung erforderliche Zertifikat und die zugehörige Zertifikats-PIN durch Bestellung des Zertifikats bei der Bundesrechtsanwaltskammer oder einer von ihr bestimmten Stelle.</satz>
+          <satz zahl="2">Der Postfachinhaber kann auch mehrere zur Erstanmeldung geeignete Zertifikate bestellen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Ausgabe des zur Erstanmeldung erforderlichen Zertifikats und die Zuteilung der zugehörigen Zertifikats-PIN haben in einem Verfahren zu erfolgen, das gewährleistet, dass
+          <nummer zahl="1.">der Postfachinhaber das Zertifikat und die Zertifikats-PIN unverzüglich, jedoch getrennt voneinander erlangt,</nummer>
+          <nummer zahl="2.">das besondere elektronische Anwaltspostfach dem Zertifikat zweifelsfrei zugeordnet ist,</nummer>
+          <nummer zahl="3.">keine unbefugte Inbesitznahme des Zertifikats durch Dritte erfolgt und</nummer>
+          <nummer zahl="4.">keine unbefugte Kenntnisnahme Dritter von der Zertifikats-PIN erfolgt.</nummer>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer hat sich in geeigneter Weise davon zu überzeugen, dass das zur Erstanmeldung erforderliche Zertifikat dem Postfachinhaber zugegangen ist.</satz>
+          <satz zahl="2">Hierzu kann sie sich einer anderen öffentlichen Stelle bedienen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Bundesrechtsanwaltskammer hat das zur Erstanmeldung erteilte Zertifikat unverzüglich zu sperren, wenn Anhaltspunkte dafür bestehen, dass die Voraussetzungen nach Absatz 3 Nummer 2 bis 4 nicht erfüllt sind.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Weitere Zugangsberechtigungen zum Postfach</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Postfachinhaber kann mit einem auf einer Hardwarekomponente gespeicherten Zertifikat weitere ihm zugeordnete Zertifikate berechtigen, ihm Zugang zu seinem besonderen elektronischen Anwaltspostfach zu gewähren.</satz>
+          <satz zahl="2">Diese Zertifikate müssen nicht auf einer Hardwarekomponente gespeichert sein.</satz>
+          <satz zahl="3">Zu ihnen muss jedoch ebenfalls eine Zertifikats-PIN gehören.</satz>
+          <satz zahl="4">Zudem müssen sie von einem von der Bundesrechtsanwaltskammer anerkannten Zertifizierungsdiensteanbieter authentifiziert sein.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Postfachinhaber kann auch anderen Personen Zugang zu seinem besonderen elektronischen Anwaltspostfach gewähren.</satz>
+          <satz zahl="2">Verfügen die anderen Personen nicht über ein eigenes besonderes elektronisches Anwaltspostfach, hat der Postfachinhaber für sie ein Zugangskonto anzulegen.</satz>
+          <satz zahl="3">Der Zugang der anderen Personen über ihr Zugangskonto erfolgt unter Verwendung eines ihnen zugeordneten Zertifikats und einer zugehörigen Zertifikats-PIN.</satz>
+          <satz zahl="4">Der Postfachinhaber kann hierzu mit einem auf einer Hardwarekomponente gespeicherten Zertifikat weitere Zertifikate berechtigen, anderen Personen Zugang zu seinem Postfach zu gewähren.</satz>
+          <satz zahl="5">Für diese Zertifikate gilt Absatz 1 Satz 2 bis 4 entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Postfachinhaber kann, wenn er mit einem auf einer Hardwarekomponente gespeicherten Zertifikat angemeldet ist, anderen Personen unterschiedlich weit reichende Zugangsberechtigungen zu seinem besonderen elektronischen Anwaltspostfach erteilen.</satz>
+          <satz zahl="2">Er kann anderen Personen, deren Zertifikat auf einer Hardwarekomponente gespeichert ist, auch die Befugnis einräumen, weitere Zugangsberechtigungen zu erteilen.</satz>
+          <satz zahl="3">Für die Erteilung weiterer Zugangsberechtigungen durch entsprechend ermächtigte andere Personen gelten die Absätze 1 und 2 entsprechend.</satz>
+          <satz zahl="4">Der Postfachinhaber kann anderen Personen zudem die Befugnis einräumen, Nachrichten zu versenden.</satz>
+          <satz zahl="5">Das Recht, nicht-qualifiziert elektronisch signierte Dokumente auf einem sicheren Übermittlungsweg zu versenden, kann er jedoch nicht auf andere Personen übertragen.</satz>
+          <satz zahl="6">Satz 5 gilt nicht für die Befugnis von Vertretungen und Zustellungsbevollmächtigten, elektronische Empfangsbekenntnisse abzugeben.</satz>
+          <satz zahl="7">Handelt es sich bei dem Postfachinhaber um eine Berufsausübungsgesellschaft, so darf diese das Recht, nicht-qualifiziert elektronisch signierte Dokumente für die Berufsausübungsgesellschaft auf einem sicheren Übermittlungsweg zu versenden, nur solchen vertretungsberechtigten Rechtsanwälten einräumen, die ihren Beruf in der Berufsausübungsgesellschaft ausüben.</satz>
+        </absatz>
+        <absatz zahl="(4)">Der Postfachinhaber und die von ihm entsprechend ermächtigten anderen Personen können erteilte Zugangsberechtigungen jederzeit ändern und widerrufen.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Zugang zum Postfach</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Anmeldung des Inhabers an seinem besonderen elektronischen Anwaltspostfach erfolgt mit einem ihm zugeordneten Zertifikat und der zugehörigen Zertifikats-PIN.</satz>
+          <satz zahl="2">Hat der Inhaber die Nutzung des Postfachs beendet, hat er sich abzumelden.</satz>
+          <satz zahl="3">Die Bundesrechtsanwaltskammer hat für den Fall, dass der aktivierte Zugang für eine bestimmte Zeitdauer nicht genutzt wird, eine automatische Abmeldung des Postfachinhabers durch das System vorzusehen.</satz>
+          <satz zahl="4">Bei der Bemessung der Zeitdauer sind die Belange des Datenschutzes gegen den Aufwand für die erneute Anmeldung abzuwägen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Anmeldung anderer Personen an einem besonderen elektronischen Anwaltspostfach erfolgt mit einem ihnen zugeordneten Zertifikat und der zugehörigen Zertifikats-PIN; Absatz 1 Satz 2 bis 4 gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Vertretungen, Abwickler und Zustellungsbevollmächtigte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Verfügt eine Person, die für eine im Gesamtverzeichnis eingetragene Person oder Berufsausübungsgesellschaft von der Rechtsanwaltskammer als Vertretung oder Abwickler bestellt wird, nicht über ein besonderes elektronisches Anwaltspostfach, unterrichtet die für die eingetragene Person zuständige Rechtsanwaltskammer die Bundesrechtsanwaltskammer über deren Bestellung oder Benennung.</satz>
+          <satz zahl="2">Sie übermittelt hierzu die Angaben zur Identität der eingetragenen Person oder Berufsausübungsgesellschaft sowie den Familiennamen, die Vornamen und eine zustellfähige Anschrift der Person, für die das Postfach einzurichten ist.</satz>
+          <satz zahl="3">Die Bundesrechtsanwaltskammer richtet daraufhin für die bestellte oder benannte Person für die Dauer ihrer Tätigkeit ein besonderes elektronisches Anwaltspostfach ein.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Rechtsanwaltskammern teilen der Bundesrechtsanwaltskammer mit, wenn aufgrund veränderter Umstände die Voraussetzungen für die Einrichtung eines besonderen elektronischen Anwaltspostfachs im Sinne des Absatzes 1 entfallen sind.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bestellt die Rechtsanwaltskammer eine Vertretung oder einen Abwickler, so räumt die Bundesrechtsanwaltskammer dieser Person oder der Berufsausübungsgesellschaft für die Dauer ihrer Bestellung einen auf die Übersicht der eingegangenen Nachrichten beschränkten Zugang zum besonderen elektronischen Anwaltspostfach der Person ein, für die sie bestellt wurde.</satz>
+          <satz zahl="2">Dabei müssen für die Vertretung oder den Abwickler der Absender und der Eingangszeitpunkt der Nachricht einsehbar sein; der Betreff, der Text und die Anhänge der Nachricht dürfen nicht einsehbar sein.</satz>
+          <satz zahl="3">Die zur Einräumung des Zugangs erforderliche Übermittlung von Daten durch die Rechtsanwaltskammer an die Bundesrechtsanwaltskammer erfolgt im automatisierten Verfahren.</satz>
+          <satz zahl="4">Zu diesem Zweck zu übertragende Daten sind zumindest mit einer fortgeschrittenen elektronischen Signatur zu versehen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Hat es ein Rechtsanwalt in den Fällen des § <verweis norm="§ 30">30</verweis>, des § <verweis norm="§ 46c">46c</verweis> Absatz 6 oder des § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 54">54</verweis> Absatz 2 der Bundesrechtsanwaltsordnung unterlassen, einem von ihm benannten Zustellungsbevollmächtigten oder einer von ihm bestellten Vertretung einen Zugang zu seinem besonderen elektronischen Anwaltspostfach einzuräumen, so kann die Bundesrechtsanwaltskammer dieser Person für die Dauer ihrer Benennung oder Bestellung einen auf die Übersicht der eingegangenen Nachrichten beschränkten Zugang zum besonderen elektronischen Anwaltspostfach des Rechtsanwalts einräumen, für den sie benannt oder bestellt wurde.</satz>
+          <satz zahl="2">Absatz 3 Satz 2 bis 4 gilt entsprechend.</satz>
+          <satz zahl="3">Der Antrag auf Einräumung eines Zugangs nach Satz 1 ist bei der Rechtsanwaltskammer zu stellen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Hat es eine Berufsausübungsgesellschaft in den Fällen des § <verweis norm="§ 59m">59m</verweis> Absatz 4 in Verbindung mit § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 30">30</verweis> der Bundesrechtsanwaltsordnung oder des § <verweis norm="§ 59e">59e</verweis> Absatz 1 in Verbindung mit § <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 54">54</verweis> Absatz 2 der Bundesrechtsanwaltsordnung unterlassen, einem von ihr benannten Zustellungsbevollmächtigten oder einer von ihr bestellten Vertretung einen Zugang zu ihrem besonderen elektronischen Anwaltspostfach einzuräumen, so gilt Absatz 4 entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Datensicherheit</titel>
+      <text>
+        <absatz zahl="(1)">Die Inhaber eines für sie erzeugten Zertifikats dürfen dieses keiner weiteren Person überlassen und haben die dem Zertifikat zugehörige Zertifikats-PIN geheim zu halten.</absatz>
+        <absatz zahl="(2)">Der Postfachinhaber hat unverzüglich alle erforderlichen Maßnahmen zu ergreifen, um einen unbefugten Zugriff auf sein Postfach zu verhindern, sofern Anhaltspunkte dafür bestehen, dass
+          <nummer zahl="1.">ein Zertifikat in den Besitz einer unbefugten Person gelangt ist,</nummer>
+          <nummer zahl="2.">die einem Zertifikat zugehörige Zertifikats-PIN einer unbefugten Person bekannt geworden ist,</nummer>
+          <nummer zahl="3.">ein Zertifikat unbefugt kopiert wurde oder</nummer>
+          <nummer zahl="4.">sonst von einer Person mittels eines Zertifikats auf das besondere elektronische Anwaltspostfach unbefugt zugegriffen werden könnte.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Automatisches Löschen von Nachrichten</titel>
+      <text>
+        <satz zahl="1">Nachrichten dürfen frühestens 90 Tage nach ihrem Eingang automatisch in den Papierkorb des besonderen elektronischen Anwaltspostfachs verschoben werden.</satz>
+        <satz zahl="2">Im Papierkorb befindliche Nachrichten dürfen frühestens nach 30 Tagen automatisch gelöscht werden.</satz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Aufhebung der Zugangsberechtigung und Sperrung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesrechtsanwaltskammer sperrt ein besonderes elektronisches Anwaltspostfach, wenn die Eintragungen zum Postfachinhaber im Gesamtverzeichnis gesperrt wurden.</satz>
+          <satz zahl="2">Ein für die Zweigstelle einer Berufsausübungsgesellschaft eingerichtetes weiteres besonderes elektronisches Anwaltspostfach wird zudem gesperrt, wenn die Berufsausübungsgesellschaft dieses nicht mehr wünscht.</satz>
+          <satz zahl="3">Der Zugang zu einem gesperrten besonderen elektronischen Anwaltspostfach ist nicht möglich.</satz>
+          <satz zahl="4">Dies gilt für den Postfachinhaber und alle anderen Personen, denen eine Zugangsberechtigung zu dem Postfach erteilt wurde.</satz>
+          <satz zahl="5">Die Sätze 1 bis 4 gelten nicht, wenn der Postfachinhaber von einer Rechtsanwaltskammer in eine andere wechselt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das besondere elektronische Anwaltspostfach wird zudem gesperrt, wenn für dessen Inhaber ein Abwickler bestellt ist.</satz>
+          <satz zahl="2">Der Zugang des Abwicklers nach § <verweis norm="§ 25">25</verweis> Absatz 3 Satz 1 und 2 bleibt hiervon unberührt.</satz>
+        </absatz>
+        <absatz zahl="(3)">Gesperrte besondere elektronische Anwaltspostfächer sind nicht adressierbar.</absatz>
+        <absatz zahl="(4)">Wird eine Sperrung der Eintragung des Postfachinhabers im Gesamtverzeichnis aufgehoben, ist auch die Sperrung des besonderen elektronischen Anwaltspostfachs unverzüglich rückgängig zu machen.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Löschung des Postfachs</titel>
+      <text>
+        <satz zahl="1">Gesperrte besondere elektronische Anwaltspostfächer werden einschließlich der darin gespeicherten Nachrichten sechs Monate nach der Sperrung gelöscht.</satz>
+        <satz zahl="2">Wird ein Abwickler bestellt, erfolgt die Löschung nicht vor Beendigung der Abwicklung.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Teil 5</bezeichnung>
+      <titel>Schlussvorschriften</titel>
+    </gliederung>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Die Rechtsanwaltschaft bei dem Bundesgerichtshof</titel>
+      <text>Von den Aufgaben, die nach dieser Verordnung der Rechtsanwaltskammer zugewiesen sind, nimmt das Bundesministerium der Justiz und für Verbraucherschutz die Aufgaben wahr, die mit der Zulassung zur Rechtsanwaltschaft bei dem Bundesgerichtshof, dem Erlöschen dieser Zulassung und der Bestellung einer Vertretung oder eines Abwicklers für einen Rechtsanwalt bei dem Bundesgerichtshof verbunden sind.</text>
+    </norm>
+    <norm id="31" status="weggefallen">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung tritt vorbehaltlich des Absatzes 2 am Tag nach der Verkündung in Kraft.</absatz>
+        <absatz zahl="(2)">§ <verweis norm="§ 2">2</verweis> Absatz 6 Satz 3, Absatz 7 bis 9, § <verweis norm="§ 7">7</verweis> Absatz 1 Satz 2 Nummer 5 und 6, § <verweis norm="§ 20">20</verweis> Absatz 3 sowie § <verweis norm="§ 23">23</verweis> Absatz 3 Satz 5 treten am 1. Januar 2018 in Kraft.</absatz>
+      </text>
+    </norm>
+    <norm id="Schlussformel">
+      <bezeichnung>Schlussformel</bezeichnung>
+      <text>Der Bundesrat hat zugestimmt.</text>
+    </norm>
+  </inhalt>
+</gesetz>

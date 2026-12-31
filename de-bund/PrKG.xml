@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über das Verbot der Verwendung von Preisklauseln bei der Bestimmung von Geldschulden</langtitel>
+    <kurztitel>PrKG</kurztitel>
+    <fundstelle>BGBl I 2007, 2246, 2247</fundstelle>
+    <ausfertigung>2007-09-07</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 8 Abs. 8 G v. 29.7.2009 I 2355</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Preisklauselverbot</titel>
+      <text>
+        <absatz zahl="(1)">Der Betrag von Geldschulden darf nicht unmittelbar und selbsttätig durch den Preis oder Wert von anderen Gütern oder Leistungen bestimmt werden, die mit den vereinbarten Gütern oder Leistungen nicht vergleichbar sind.</absatz>
+        <absatz zahl="(2)">Das Verbot nach Absatz 1 gilt nicht für Klauseln,
+          <nummer zahl="1.">die hinsichtlich des Ausmaßes der Änderung des geschuldeten Betrages einen Ermessensspielraum lassen, der es ermöglicht, die neue Höhe der Geldschuld nach Billigkeitsgrundsätzen zu bestimmen (Leistungsvorbehaltsklauseln),</nummer>
+          <nummer zahl="2.">bei denen die in ein Verhältnis zueinander gesetzten Güter oder Leistungen im Wesentlichen gleichartig oder zumindest vergleichbar sind (Spannungsklauseln),</nummer>
+          <nummer zahl="3.">nach denen der geschuldete Betrag insoweit von der Entwicklung der Preise oder Werte für Güter oder Leistungen abhängig gemacht wird, als diese die Selbstkosten des Gläubigers bei der Erbringung der Gegenleistung unmittelbar beeinflussen (Kostenelementeklauseln),</nummer>
+          <nummer zahl="4.">die lediglich zu einer Ermäßigung der Geldschuld führen können.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Vorschriften über die Indexmiete nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 557b">557b</verweis> des Bürgerlichen Gesetzbuches und über die Zulässigkeit von Preisklauseln in Wärmelieferungsverträgen nach der Verordnung über Allgemeine Bedingungen für die Versorgung mit Fernwärme bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Ausnahmen vom Verbot</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Von dem Verbot nach § <verweis norm="§ 1">1</verweis> Abs. 1 ausgenommen sind die in den §§ <verweis norm="§ 3">3</verweis> bis <verweis norm="§ 7">7</verweis> genannten zulässigen Preisklauseln.</satz>
+          <satz zahl="2">Satz 1 gilt im Fall
+            <nummer zahl="1.">der in § <verweis norm="§ 3">3</verweis> genannten Preisklauseln,</nummer>
+            <nummer zahl="2.">von in Verbraucherkreditverträgen im Sinne der §§ <verweis gesetz="BGB" normgeber="de-bund" norm="§ 491">491</verweis> und <verweis gesetz="BGB" normgeber="de-bund" norm="§ 506">506</verweis> des Bürgerlichen Gesetzbuches verwendeten Preisklauseln (§ <verweis norm="§ 5">5</verweis>)</nummer>
+nur, wenn die Preisklausel im Einzelfall hinreichend bestimmt ist und keine Vertragspartei unangemessen benachteiligt.
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Eine Preisklausel ist nicht hinreichend bestimmt, wenn ein geschuldeter Betrag allgemein von der künftigen Preisentwicklung oder von einem anderen Maßstab abhängen soll, der nicht erkennen lässt, welche Preise oder Werte bestimmend sein sollen.</absatz>
+        <absatz zahl="(3)">Eine unangemessene Benachteiligung liegt insbesondere vor, wenn
+          <nummer zahl="1.">einseitig ein Preis- oder Wertanstieg eine Erhöhung, nicht aber umgekehrt ein Preis- oder Wertrückgang eine entsprechende Ermäßigung des Zahlungsanspruchs bewirkt,</nummer>
+          <nummer zahl="2.">nur eine Vertragspartei das Recht hat, eine Anpassung zu verlangen, oder</nummer>
+          <nummer zahl="3.">der geschuldete Betrag sich gegenüber der Entwicklung der Bezugsgröße unverhältnismäßig ändern kann.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Langfristige Verträge</titel>
+      <text>
+        <absatz zahl="(1)">Preisklauseln in Verträgen
+          <nummer zahl="1.">über wiederkehrende Zahlungen, die zu erbringen sind
+            <litera buchstabe="a)">auf Lebenszeit des Gläubigers, Schuldners oder eines Beteiligten,</litera>
+            <litera buchstabe="b)">bis zum Erreichen der Erwerbsfähigkeit oder eines bestimmten Ausbildungszieles des Empfängers,</litera>
+            <litera buchstabe="c)">bis zum Beginn der Altersversorgung des Empfängers,</litera>
+            <litera buchstabe="d)">für die Dauer von mindestens zehn Jahren, gerechnet vom Vertragsabschluss bis zur Fälligkeit der letzten Zahlung, oder</litera>
+            <litera buchstabe="e)">auf Grund von Verträgen, bei denen der Gläubiger auf die Dauer von mindestens zehn Jahren auf das Recht zur ordentlichen Kündigung verzichtet oder der Schuldner das Recht hat, die Vertragsdauer auf mindestens zehn Jahre zu verlängern,</litera>
+          </nummer>
+          <nummer zahl="2.">über Zahlungen, die zu erbringen sind
+            <litera buchstabe="a)">auf Grund einer Verbindlichkeit aus der Auseinandersetzung zwischen Miterben, Ehegatten, Eltern und Kindern, auf Grund einer Verfügung von Todes wegen oder</litera>
+            <litera buchstabe="b)">von dem Übernehmer eines Betriebes oder eines sonstigen Sachvermögens zur Abfindung eines Dritten,</litera>
+          </nummer>
+sind zulässig, wenn der geschuldete Betrag durch die Änderung eines von dem Statistischen Bundesamt oder einem Statistischen Landesamt ermittelten Preisindexes für die Gesamtlebenshaltung oder eines vom Statistischen Amt der Europäischen Gemeinschaft ermittelten Verbraucherpreisindexes bestimmt werden soll und in den Fällen der Nummer 2 zwischen der Begründung der Verbindlichkeit und der Endfälligkeit ein Zeitraum von mindestens zehn Jahren liegt oder die Zahlungen nach dem Tode des Beteiligten zu erfolgen haben.
+        </absatz>
+        <absatz zahl="(2)">Preisklauseln in Verträgen über wiederkehrende Zahlungen, die für die Lebenszeit, bis zum Erreichen der Erwerbsfähigkeit oder eines bestimmten Ausbildungszieles oder bis zum Beginn der Altersversorgung des Empfängers zu erbringen sind, sind zulässig, wenn der geschuldete Betrag von der künftigen Einzel- oder Durchschnittsentwicklung von Löhnen, Gehältern, Ruhegehältern oder Renten abhängig sein soll.</absatz>
+        <absatz zahl="(3)">Preisklauseln in Verträgen über wiederkehrende Zahlungen, die zu erbringen sind
+          <nummer zahl="1.">für die Dauer von mindestens zehn Jahren, gerechnet vom Vertragsabschluss bis zur Fälligkeit der letzten Zahlung, oder</nummer>
+          <nummer zahl="2.">auf Grund von Verträgen, bei denen der Gläubiger für die Dauer von mindestens zehn Jahren auf das Recht zur ordentlichen Kündigung verzichtet, oder der Schuldner das Recht hat, die Vertragsdauer auf mindestens zehn Jahre zu verlängern,</nummer>
+sind zulässig, wenn der geschuldete Betrag von der künftigen Einzel- oder Durchschnittsentwicklung von Preisen oder Werten für Güter oder Leistungen abhängig gemacht wird, die der Schuldner in seinem Betrieb erzeugt, veräußert oder erbringt, oder wenn der geschuldete Betrag von der künftigen Einzel- oder Durchschnittsentwicklung von Preisen oder Werten von Grundstücken abhängig sein soll und das Schuldverhältnis auf die land- oder forstwirtschaftliche Nutzung beschränkt ist.
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Erbbaurechtsverträge</titel>
+      <text>Zulässig sind Preisklauseln in Erbbaurechtsbestellungsverträgen und Erbbauzinsreallasten mit einer Laufzeit von mindestens 30 Jahren. § <verweis norm="§ 9a">9a</verweis> der Verordnung über das Erbbaurecht, § <verweis norm="§ 46">46</verweis> des Sachenrechtsbereinigungsgesetzes und § <verweis norm="§ 4">4</verweis> des Erholungsnutzungsrechtsgesetzes bleiben unberührt.</text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Geld- und Kapitalverkehr</titel>
+      <text>Zulässig sind Preisklauseln im Geld- und Kapitalverkehr, einschließlich der Finanzinstrumente im Sinne des § <verweis gesetz="KWG" normgeber="de-bund" norm="§ 1">1</verweis> Abs. 11 des Kreditwesengesetzes sowie die hierauf bezogenen Pensions- und Darlehensgeschäfte.</text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Verträge mit Gebietsfremden</titel>
+      <text>Zulässig sind Preisklauseln in Verträgen von gebietsansässigen Unternehmern (§ <verweis gesetz="BGB" normgeber="de-bund" norm="§ 14">14</verweis> des Bürgerlichen Gesetzbuches) mit Gebietsfremden.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Verträge zur Deckung des Bedarfs der Streitkräfte</titel>
+      <text>Zulässig sind Preisklauseln bei Verträgen, die der Deckung des Bedarfs der Streitkräfte dienen, wenn der geschuldete Betrag durch die Änderung eines von dem Statistischen Bundesamt, einem Statistischen Landesamt oder dem Statistischen Amt der Europäischen Gemeinschaften ermittelten Preisindex bestimmt wird.</text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Unwirksamkeit der Preisklausel</titel>
+      <text>
+        <satz zahl="1">Die Unwirksamkeit der Preisklausel tritt zum Zeitpunkt des rechtskräftig festgestellten Verstoßes gegen dieses Gesetz ein, soweit nicht eine frühere Unwirksamkeit vereinbart ist.</satz>
+        <satz zahl="2">Die Rechtswirkungen der Preisklausel bleiben bis zum Zeitpunkt der Unwirksamkeit unberührt.</satz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Übergangsvorschrift</titel>
+      <text>
+        <absatz zahl="(1)">Nach § <verweis norm="§ 2">2</verweis> des Preisangaben- und Preisklauselgesetzes in der bis zum 13. September 2007 geltenden Fassung erteilte Genehmigungen gelten fort.</absatz>
+        <absatz zahl="(2)">Auf Preisklauseln, die bis zum 13. September 2007 vereinbart worden sind und deren Genehmigung bis dahin beim Bundesamt für Wirtschaft und Ausfuhrkontrolle beantragt worden ist, sind die bislang geltenden Vorschriften weiter anzuwenden.</absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

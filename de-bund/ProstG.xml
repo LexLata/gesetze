@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz zur Regelung der Rechtsverhältnisse der Prostituierten</langtitel>
+    <kurztitel>ProstG</kurztitel>
+    <fundstelle>BGBl I 2001, 3983</fundstelle>
+    <ausfertigung>2001-12-20</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Geändert durch Art. 2 G v. 21.10.2016 I 2372</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <text>
+        <satz zahl="1">Sind sexuelle Handlungen gegen ein vorher vereinbartes Entgelt vorgenommen worden, so begründet diese Vereinbarung eine rechtswirksame Forderung.</satz>
+        <satz zahl="2">Das Gleiche gilt, wenn sich eine Person, insbesondere im Rahmen eines Beschäftigungsverhältnisses, für die Erbringung derartiger Handlungen gegen ein vorher vereinbartes Entgelt für eine bestimmte Zeitdauer bereithält.</satz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <text>
+        <satz zahl="1">Die Forderung kann nicht abgetreten und nur im eigenen Namen geltend gemacht werden.</satz>
+        <satz zahl="2">Gegen eine Forderung gemäß § <verweis norm="§ 1">1</verweis> Satz 1 kann nur die vollständige, gegen eine Forderung nach § <verweis norm="§ 1">1</verweis> Satz 2 auch die teilweise Nichterfüllung, soweit sie die vereinbarte Zeitdauer betrifft, eingewendet werden.</satz>
+        <satz zahl="3">Mit Ausnahme des Erfüllungseinwandes gemäß des § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 362">362</verweis> des Bürgerlichen Gesetzbuchs und der Einrede der Verjährung sind weitere Einwendungen und Einreden ausgeschlossen.</satz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Weisungen, die das Ob, die Art oder das Ausmaß der Erbringung sexueller Dienstleistungen vorschreiben, sind unzulässig.</absatz>
+        <absatz zahl="(2)">Bei Prostituierten steht das eingeschränkte Weisungsrecht im Rahmen einer abhängigen Tätigkeit nicht der Annahme einer Beschäftigung im Sinne des Sozialversicherungsrechts entgegen.</absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

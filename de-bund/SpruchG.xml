@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über das gesellschaftsrechtliche Spruchverfahren</langtitel>
+    <kurztitel>SpruchG</kurztitel>
+    <fundstelle>BGBl I 2003, 838</fundstelle>
+    <ausfertigung>2003-06-12</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 1 G v. 4.2.2026 I Nr. 33</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>Dieses Gesetz ist anzuwenden auf das gerichtliche Verfahren für die Bestimmung
+        <nummer zahl="1.">der Ausgleichszahlung oder der zusätzlich zu gewährenden Aktien für Aktionäre bei Kapitalerhöhungen (§ <verweis norm="§ 255">255</verweis> Absatz 4 bis 7 und § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 255a">255a</verweis> des Aktiengesetzes);</nummer>
+        <nummer zahl="2.">des Ausgleichs für außenstehende Aktionäre und der Abfindung solcher Aktionäre bei Beherrschungs- und Gewinnabführungsverträgen (§§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 304">304</verweis> und <verweis gesetz="AktG" normgeber="de-bund" norm="§ 305">305</verweis> des Aktiengesetzes);</nummer>
+        <nummer zahl="3.">der Abfindung von ausgeschiedenen Aktionären bei der Eingliederung von Aktiengesellschaften (§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 320b">320b</verweis> des Aktiengesetzes);</nummer>
+        <nummer zahl="4.">der Barabfindung von Minderheitsaktionären, deren Aktien durch Beschluss der Hauptversammlung auf den Hauptaktionär übertragen worden sind (§§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 327a">327a</verweis> bis <verweis gesetz="AktG" normgeber="de-bund" norm="§ 327f">327f</verweis> des Aktiengesetzes);</nummer>
+        <nummer zahl="5.">der Zuzahlung oder der zusätzlich zu gewährenden Aktien an Anteilsinhaber oder der Barabfindung von Anteilsinhabern (§§ <verweis norm="§ 15">15</verweis>, <verweis norm="§ 34">34</verweis>, <verweis norm="§ 72a">72a</verweis>, <verweis norm="§ 125">125</verweis> Absatz 1 Satz 1, §§ <verweis norm="§ 176">176</verweis> bis <verweis norm="§ 181">181</verweis>, <verweis norm="§ 184">184</verweis>, <verweis norm="§ 186">186</verweis>, <verweis norm="§ 196">196</verweis>, <verweis norm="§ 212">212</verweis>, <verweis norm="§ 305">305</verweis> Absatz 2, §§ <verweis norm="§ 313">313</verweis>, <verweis norm="§ 320">320</verweis> Absatz 2, §§ <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 327">327</verweis> und <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 340">340</verweis> des Umwandlungsgesetzes);</nummer>
+        <nummer zahl="6.">der Zuzahlung oder der zusätzlich zu gewährenden Aktien an Anteilsinhaber oder der Barabfindung von Anteilsinhabern bei der Gründung oder Sitzverlegung einer SE (§§ <verweis norm="§ 6">6</verweis>, <verweis norm="§ 7">7</verweis>, <verweis norm="§ 9">9</verweis>, <verweis norm="§ 11">11</verweis> und <verweis norm="§ 12">12</verweis> des SE-Ausführungsgesetzes);</nummer>
+        <nummer zahl="7.">der Zuzahlung an Mitglieder bei der Gründung einer Europäischen Genossenschaft (§ <verweis norm="§ 7">7</verweis> des SCE-Ausführungsgesetzes);</nummer>
+        <nummer zahl="8.">der Höhe der Gegenleistung aus einem Vertrag, der auf einem Angebot beim Widerruf der Zulassung von Wertpapieren zum Handel auf Antrag des Emittenten nach § <verweis gesetz="BörsG" normgeber="de-bund" norm="§ 39">39</verweis> Absatz 2 Satz 2 Nummer 1 des Börsengesetzes beruht.</nummer>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Zuständigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Zuständig ist das Landgericht, in dessen Bezirk der Rechtsträger, dessen Anteilsinhaber antragsberechtigt sind, seinen Sitz hat oder hatte.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Sind nach Absatz 1 mehrere Gerichte zuständig oder sind bei verschiedenen Landgerichten Spruchverfahren anhängig, die in einem sachlichen Zusammenhang stehen, so ist das Gericht zuständig, das zuerst mit der Angelegenheit befasst ist.</satz>
+          <satz zahl="2">Besteht Streit oder Ungewissheit über das zuständige Gericht nach Satz 1, so ist § <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 5">5</verweis> des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechend anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Ist bei dem Landgericht eine Kammer für Handelssachen gebildet, so entscheidet diese anstelle der Zivilkammer.</absatz>
+        <absatz zahl="(4)">Die Länder können vereinbaren, dass Entscheidungen in Verfahren nach diesem Gesetz für mehrere Länder den Landgerichten eines Landes zugewiesen werden.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Der Vorsitzende einer Kammer für Handelssachen entscheidet
+            <nummer zahl="1.">über die Abgabe von Verfahren;</nummer>
+            <nummer zahl="2.">im Zusammenhang mit öffentlichen Bekanntmachungen;</nummer>
+            <nummer zahl="3.">über Fragen, welche die Zulässigkeit des Antrags betreffen;</nummer>
+            <nummer zahl="4.">über alle vorbereitenden Maßnahmen für die Beweisaufnahme und in den Fällen des § <verweis norm="§ 7">7</verweis>;</nummer>
+            <nummer zahl="5.">in den Fällen des § <verweis norm="§ 6">6</verweis>;</nummer>
+            <nummer zahl="6.">über Geschäftswert, Kosten, Gebühren und Auslagen;</nummer>
+            <nummer zahl="7.">über die einstweilige Einstellung der Zwangsvollstreckung;</nummer>
+            <nummer zahl="8.">über die Verbindung von Verfahren.</nummer>
+          </satz>
+          <satz zahl="2">Im Einverständnis der Beteiligten kann der Vorsitzende auch im Übrigen an Stelle der Kammer entscheiden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Antragsberechtigung</titel>
+      <text>
+        <satz zahl="1">Antragsberechtigt für Verfahren nach § <verweis norm="§ 1">1</verweis> ist in den Fällen
+          <nummer zahl="1.">der Nummer 1 jeder Aktionär, dessen Bezugsrecht ganz oder teilweise ausgeschlossen worden ist;</nummer>
+          <nummer zahl="2.">der Nummer 2 jeder außenstehende Aktionär;</nummer>
+          <nummer zahl="3.">der Nummern 3 und 4 jeder ausgeschiedene Aktionär;</nummer>
+          <nummer zahl="4.">der Nummer 5 jeder in den dort angeführten Vorschriften des Umwandlungsgesetzes bezeichnete Anteilsinhaber;</nummer>
+          <nummer zahl="5.">der Nummer 6 jeder in den dort angeführten Vorschriften des SE-Ausführungsgesetzes bezeichnete Anteilsinhaber;</nummer>
+          <nummer zahl="6.">der Nummer 7 jedes in der dort angeführten Vorschrift des SCE-Ausführungsgesetzes bezeichnete Mitglied;</nummer>
+          <nummer zahl="7.">der Nummer 8 jeder, der ein Angebot beim Widerruf der Zulassung von Wertpapieren zum Handel auf Antrag des Emittenten nach § <verweis gesetz="BörsG" normgeber="de-bund" norm="§ 39">39</verweis> Absatz 2 Satz 2 Nummer 1 des Börsengesetzes angenommen hat.</nummer>
+        </satz>
+        <satz zahl="2">In den Fällen der Nummern 1, 2, 4, 5 und 6 ist die Antragsberechtigung nur gegeben, wenn der Antragsteller zum Zeitpunkt der Antragstellung Anteilsinhaber ist; dies gilt nicht für die Bestimmung der Barabfindung bei grenzüberschreitenden Umwandlungen (§§ <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 313">313</verweis>, <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 327">327</verweis> und <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 340">340</verweis> des Umwandlungsgesetzes) gemäß § <verweis norm="§ 1">1</verweis> Nummer 4. Die Stellung als Aktionär ist dem Gericht ausschließlich durch Urkunden nachzuweisen.</satz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Antragsfrist und Antragsbegründung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Antrag auf gerichtliche Entscheidung in einem Verfahren nach § <verweis norm="§ 1">1</verweis> kann nur binnen drei Monaten seit dem Tag gestellt werden, an dem in den Fällen
+            <nummer zahl="1.">der Nummer 1 die Eintragung der Durchführung der Kapitalerhöhung;</nummer>
+            <nummer zahl="2.">der Nummer 2 der Unternehmensvertrag oder seine Änderung;</nummer>
+            <nummer zahl="3.">der Nummer 3 die Eingliederung;</nummer>
+            <nummer zahl="4.">der Nummer 4 der Übergang aller Aktien der Minderheitsaktionäre auf den Hauptaktionär;</nummer>
+            <nummer zahl="5.">der Nummer 5 die Umwandlung;</nummer>
+            <nummer zahl="6.">der Nummer 6 die Gründung oder Sitzverlegung der SE;</nummer>
+            <nummer zahl="7.">der Nummer 7 die Gründung der Europäischen Genossenschaft oder</nummer>
+            <nummer zahl="8.">der Nummer 8 der Antrag auf Widerruf der Zulassung</nummer>
+wirksam geworden ist.
+          </satz>
+          <satz zahl="2">Die Frist wird in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 durch Einreichung bei jedem zunächst zuständigen Gericht gewahrt.</satz>
+          <satz zahl="3">Die Frist wird auch dann gewahrt, wenn der Antrag bei einem sachlich oder örtlich unzuständigen Gericht eingereicht wird.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Antragsteller muss den Antrag innerhalb der Frist nach Absatz 1 begründen.</satz>
+          <satz zahl="2">Die Antragsbegründung hat zu enthalten:
+            <nummer zahl="1.">die Bezeichnung des Antragsgegners;</nummer>
+            <nummer zahl="2.">die Darlegung der Antragsberechtigung nach § <verweis norm="§ 3">3</verweis>;</nummer>
+            <nummer zahl="3.">Angaben zur Art der Strukturmaßnahme und der vom Gericht zu bestimmenden Kompensation nach § <verweis norm="§ 1">1</verweis>;</nummer>
+            <nummer zahl="4.">
+              <satz zahl="1">Konkrete Einwendungen gegen die Angemessenheit der Kompensation nach § <verweis norm="§ 1">1</verweis> oder gegebenenfalls gegen den als Grundlage für die Kompensation ermittelten Unternehmenswert, soweit hierzu Angaben in den in § <verweis norm="§ 7">7</verweis> Abs. 3 genannten Unterlagen enthalten sind.</satz>
+              <satz zahl="2">Macht der Antragsteller glaubhaft, dass er im Zeitpunkt der Antragstellung aus Gründen, die er nicht zu vertreten hat, über diese Unterlagen nicht verfügt, so kann auf Antrag die Frist zur Begründung angemessen verlängert werden, wenn er gleichzeitig Abschrifterteilung gemäß § <verweis norm="§ 7">7</verweis> Abs. 3 verlangt.</satz>
+            </nummer>
+          </satz>
+          <satz zahl="3">Aus der Antragsbegründung soll sich außerdem die Zahl der von dem Antragsteller gehaltenen Anteile ergeben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Antragsgegner</titel>
+      <text>
+        <satz zahl="1">Der Antrag auf gerichtliche Entscheidung in einem Verfahren nach § <verweis norm="§ 1">1</verweis> ist in den Fällen
+          <nummer zahl="1.">der Nummer 1 gegen die Gesellschaft, deren Kapital erhöht worden ist;</nummer>
+          <nummer zahl="2.">der Nummer 2 gegen den anderen Vertragsteil des Unternehmensvertrags;</nummer>
+          <nummer zahl="3.">der Nummer 3 gegen die Hauptgesellschaft;</nummer>
+          <nummer zahl="4.">der Nummer 4 gegen den Hauptaktionär;</nummer>
+          <nummer zahl="5.">der Nummer 5 gegen die übernehmenden oder neuen Rechtsträger oder gegen den Rechtsträger neuer Rechtsform;</nummer>
+          <nummer zahl="6.">der Nummer 6 gegen die SE, aber im Fall des § <verweis norm="§ 9">9</verweis> des SE-Ausführungsgesetzes gegen die die Gründung anstrebende Gesellschaft;</nummer>
+          <nummer zahl="7.">der Nummer 7 gegen die Europäische Genossenschaft;</nummer>
+          <nummer zahl="8.">der Nummer 8 gegen den Bieter</nummer>
+zu richten.
+        </satz>
+        <satz zahl="2">In den Fällen des § <verweis norm="§ 1">1</verweis> Nummer 1 ist auf Antrag der Gesellschaft der neue Aktionär als Beteiligter hinzuzuziehen.</satz>
+        <satz zahl="3">In den Fällen des Satzes 1 Nummer 5 kann bei einer Abspaltung ein Antrag auf Bestimmung der Barabfindung wahlweise auch gegen den übertragenden Rechtsträger gerichtet werden.</satz>
+      </text>
+    </norm>
+    <norm id="5a">
+      <bezeichnung>§ 5a</bezeichnung>
+      <titel>Vertretung durch einen Rechtsanwalt</titel>
+      <text>
+        <satz zahl="1">Vor den Landgerichten, den Oberlandesgerichten und einem Obersten Landesgericht müssen sich die Beteiligten durch einen Rechtsanwalt vertreten lassen.</satz>
+        <satz zahl="2">Vor dem Bundesgerichtshof müssen sich die Beteiligten durch einen bei dem Bundesgerichtshof zugelassenen Rechtsanwalt vertreten lassen.</satz>
+        <satz zahl="3">Satz 1 ist auf den gemeinsamen Vertreter nicht anzuwenden.</satz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Gemeinsamer Vertreter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Gericht hat den Antragsberechtigten, die nicht selbst Antragsteller sind, zur Wahrung ihrer Rechte frühzeitig einen Rechtsanwalt als gemeinsamen Vertreter zu bestellen; dieser hat die Stellung eines gesetzlichen Vertreters.</satz>
+          <satz zahl="2">Werden die Festsetzung des angemessenen Ausgleichs und die Festsetzung der angemessenen Abfindung beantragt, so hat es für jeden Antrag einen gemeinsamen Vertreter zu bestellen, wenn aufgrund der konkreten Umstände davon auszugehen ist, dass die Wahrung der Rechte aller betroffenen Antragsberechtigten durch einen einzigen gemeinsamen Vertreter nicht sichergestellt ist.</satz>
+          <satz zahl="3">Die Bestellung eines gemeinsamen Vertreters kann vollständig unterbleiben, wenn die Wahrung der Rechte der Antragsberechtigten auf andere Weise sichergestellt ist.</satz>
+          <satz zahl="4">Das Gericht hat die Bestellung des gemeinsamen Vertreters im Bundesanzeiger bekannt zu machen.</satz>
+          <satz zahl="5">Wenn in den Fällen des § <verweis norm="§ 1">1</verweis> Nr. 1 bis 4 die Satzung der Gesellschaft, deren außenstehende oder ausgeschiedene Aktionäre antragsberechtigt sind, oder in den Fällen des § <verweis norm="§ 1">1</verweis> Nr. 5 der Gesellschaftsvertrag, der Partnerschaftsvertrag, die Satzung oder das Statut des übertragenden, übernehmenden oder formwechselnden Rechtsträgers noch andere Blätter oder elektronische Informationsmedien für die öffentlichen Bekanntmachungen bestimmt hatte, so hat es die Bestellung auch dort bekannt zu machen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der gemeinsame Vertreter kann von dem Antragsgegner in entsprechender Anwendung des Rechtsanwaltsvergütungsgesetzes den Ersatz seiner Auslagen und eine Vergütung für seine Tätigkeit verlangen; mehrere Antragsgegner haften als Gesamtschuldner.</satz>
+          <satz zahl="2">Die Auslagen und die Vergütung setzt das Gericht fest.</satz>
+          <satz zahl="3">Gegenstandswert ist der für die Gerichtsgebühren maßgebliche Geschäftswert.</satz>
+          <satz zahl="4">Das Gericht kann den Zahlungsverpflichteten auf Verlangen des Vertreters die Leistung von Vorschüssen aufgeben.</satz>
+          <satz zahl="5">Aus der Festsetzung findet die Zwangsvollstreckung nach der Zivilprozessordnung statt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der gemeinsame Vertreter kann das Verfahren auch nach Rücknahme eines Antrags fortführen.</satz>
+          <satz zahl="2">Er steht in diesem Falle einem Antragsteller gleich.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6a">
+      <bezeichnung>§ 6a</bezeichnung>
+      <titel>Gemeinsamer Vertreter bei Gründung einer SE</titel>
+      <text>Wird bei der Gründung einer SE durch Verschmelzung oder bei der Gründung einer Holding-SE nach dem Verfahren der Verordnung (EG) Nr. 2157/2001 des Rates vom 8. Oktober 2001 über das Statut der Europäischen Gesellschaft (SE) (ABl. EG Nr. L 294 S. 1) gemäß den Vorschriften des SE-Ausführungsgesetzes ein Antrag auf Bestimmung einer Zuzahlung, zusätzlichen Gewährung von Aktien oder Barabfindung gestellt, bestellt das Gericht auf Antrag eines oder mehrerer Anteilsinhaber einer sich verschmelzenden oder die Gründung einer SE anstrebenden Gesellschaft, die selbst nicht antragsberechtigt sind, zur Wahrung ihrer Interessen einen Rechtsanwalt als gemeinsamen Vertreter, der am Spruchverfahren beteiligt ist. § <verweis norm="§ 6">6</verweis> Abs. 1 Satz 4 und Abs. 2 gilt entsprechend.</text>
+    </norm>
+    <norm id="6b">
+      <bezeichnung>§ 6b</bezeichnung>
+      <titel>Gemeinsamer Vertreter bei Gründung einer Europäischen Genossenschaft</titel>
+      <text>Wird bei der Gründung einer Europäischen Genossenschaft durch Verschmelzung nach dem Verfahren der Verordnung (EG) Nr. 1435/2003 des Rates vom 22. Juli 2003 über das Statut der Europäischen Genossenschaft (SCE) (ABl. EU Nr. L 207 S. 1) nach den Vorschriften des SCE-Ausführungsgesetzes ein Antrag auf Bestimmung einer baren Zuzahlung gestellt, bestellt das Gericht auf Antrag eines oder mehrerer Mitglieder einer sich verschmelzenden Genossenschaft, die selbst nicht antragsberechtigt sind, zur Wahrung ihrer Interessen einen Rechtsanwalt als gemeinsamen Vertreter, der am Spruchverfahren beteiligt ist. § <verweis norm="§ 6">6</verweis> Abs. 1 Satz 4 und Abs. 2 gilt entsprechend.</text>
+    </norm>
+    <norm id="6c">
+      <bezeichnung>§ 6c</bezeichnung>
+      <titel>Grenzüberschreitende Umwandlungen</titel>
+      <text>
+        <absatz zahl="(1)">Wird bei einer grenzüberschreitenden Umwandlung (§§ <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 305">305</verweis>, <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 320">320</verweis> und <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 333">333</verweis> des Umwandlungsgesetzes) ein Antrag auf Bestimmung einer Zuzahlung, zusätzlich zu gewährender Aktien oder einer Barabfindung gestellt, so bestellt das Gericht auf Antrag eines oder mehrerer Anteilsinhaber einer beteiligten Gesellschaft, die selbst nicht antragsberechtigt sind, zur Wahrung ihrer Interessen einen Rechtsanwalt als gemeinsamen Vertreter, der am Spruchverfahren beteiligt ist. § <verweis norm="§ 6">6</verweis> Absatz 1 Satz 4 und Absatz 2 gilt entsprechend.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird bei einer grenzüberschreitenden Umwandlung ein Antrag auf Bestimmung einer Zuzahlung oder zusätzlich zu gewährender Aktien gestellt, so soll das Gericht mit jeder Stelle, die nach dem Recht eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum, dem eine andere an der grenzüberschreitenden Umwandlung beteiligte Gesellschaft unterliegt, und die für einen Antrag auf Bestimmung einer Zuzahlung oder zusätzlich zu gewährender Anteile zuständig ist, zusammenarbeiten.</satz>
+          <satz zahl="2">Ist anlässlich der grenzüberschreitenden Umwandlung vor der zuständigen ausländischen Behörde oder Stelle ein Verfahren nach Satz 1 eingeleitet worden, so kann das Gericht insbesondere
+            <nummer zahl="1.">Informationen austauschen und</nummer>
+            <nummer zahl="2.">nach Maßgabe des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 404">404</verweis> der Zivilprozessordnung dieselbe Person als Sachverständigen bestimmen.</nummer>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Vorbereitung der mündlichen Verhandlung</titel>
+      <text>
+        <absatz zahl="(1)">Das Gericht stellt dem Antragsgegner und dem gemeinsamen Vertreter die Anträge der Antragsteller unverzüglich zu.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Gericht fordert den Antragsgegner zugleich zu einer schriftlichen Erwiderung auf.</satz>
+          <satz zahl="2">Darin hat der Antragsgegner insbesondere zur Höhe des Ausgleichs, der Zuzahlung oder der Barabfindung oder sonstigen Abfindung Stellung zu nehmen.</satz>
+          <satz zahl="3">Für die Stellungnahme setzt das Gericht eine Frist, die mindestens einen Monat beträgt und drei Monate nicht überschreiten soll.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Außerdem hat der Antragsgegner den Bericht über den Unternehmensvertrag, den Eingliederungsbericht, den Bericht über die Übertragung der Aktien auf den Hauptaktionär oder den Umwandlungsbericht nach Zustellung der Anträge bei Gericht einzureichen.</satz>
+          <satz zahl="2">In den Fällen, in denen der Beherrschungs- oder Gewinnabführungsvertrag, die Eingliederung, die Übertragung der Aktien auf den Hauptaktionär oder die Umwandlung durch sachverständige Prüfer geprüft worden ist, ist auch der jeweilige Prüfungsbericht einzureichen.</satz>
+          <satz zahl="3">Auf Verlangen des Antragstellers oder des gemeinsamen Vertreters gibt das Gericht dem Antragsgegner auf, dem Antragsteller oder dem gemeinsamen Vertreter unverzüglich und kostenlos eine Abschrift der genannten Unterlagen zu erteilen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Stellungnahme nach Absatz 2 wird dem Antragsteller und dem gemeinsamen Vertreter zugeleitet.</satz>
+          <satz zahl="2">Sie haben Einwendungen gegen die Erwiderung und die in Absatz 3 genannten Unterlagen binnen einer vom Gericht gesetzten Frist, die mindestens einen Monat beträgt und drei Monate nicht überschreiten soll, schriftlich vorzubringen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Das Gericht kann weitere vorbereitende Maßnahmen erlassen.</satz>
+          <satz zahl="2">Es kann den Beteiligten die Ergänzung oder Erläuterung ihres schriftlichen Vorbringens sowie die Vorlage von Aufzeichnungen aufgeben, insbesondere eine Frist zur Erklärung über bestimmte klärungsbedürftige Punkte setzen.</satz>
+          <satz zahl="3">In jeder Lage des Verfahrens ist darauf hinzuwirken, dass sich die Beteiligten rechtzeitig und vollständig erklären.</satz>
+          <satz zahl="4">Die Beteiligten sind von jeder Anordnung zu benachrichtigen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Das Gericht kann bereits vor dem ersten Termin eine Beweisaufnahme durch Sachverständige zur Klärung von Vorfragen, insbesondere zu Art und Umfang einer folgenden Beweisaufnahme, für die Vorbereitung der mündlichen Verhandlung anordnen oder dazu eine schriftliche Stellungnahme des sachverständigen Prüfers einholen.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Sonstige Unterlagen, die für die Entscheidung des Gerichts erheblich sind, hat der Antragsgegner auf Verlangen des Antragstellers oder des Vorsitzenden dem Gericht und gegebenenfalls einem vom Gericht bestellten Sachverständigen unverzüglich vorzulegen.</satz>
+          <satz zahl="2">Der Vorsitzende kann auf Antrag des Antragsgegners anordnen, dass solche Unterlagen den Antragstellern nicht zugänglich gemacht werden dürfen, wenn die Geheimhaltung aus wichtigen Gründen, insbesondere zur Wahrung von Fabrikations-, Betriebs- oder Geschäftsgeheimnissen, nach Abwägung mit den Interessen der Antragsteller, sich zu den Unterlagen äußern zu können, geboten ist.</satz>
+          <satz zahl="3">Gegen die Entscheidung des Vorsitzenden kann das Gericht angerufen werden; dessen Entscheidung ist nicht anfechtbar.</satz>
+        </absatz>
+        <absatz zahl="(8)">Für die Durchsetzung der Verpflichtung des Antragsgegners nach Absatz 3 und 7 ist § <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 35">35</verweis> des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechend anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Mündliche Verhandlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Gericht soll aufgrund mündlicher Verhandlung entscheiden.</satz>
+          <satz zahl="2">Sie soll so früh wie möglich stattfinden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In den Fällen des § <verweis norm="§ 7">7</verweis> Abs. 3 Satz 2 soll das Gericht das persönliche Erscheinen der sachverständigen Prüfer anordnen, wenn nicht nach seiner freien Überzeugung deren Anhörung als sachverständige Zeugen zur Aufklärung des Sachverhalts entbehrlich erscheint.</satz>
+          <satz zahl="2">Den sachverständigen Prüfern sind mit der Ladung die Anträge der Antragsteller, die Erwiderung des Antragsgegners sowie das weitere schriftliche Vorbringen der Beteiligten mitzuteilen.</satz>
+          <satz zahl="3">In geeigneten Fällen kann das Gericht die mündliche oder schriftliche Beantwortung von einzelnen Fragen durch den sachverständigen Prüfer anordnen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die §§ <verweis norm="§ 138">138</verweis> und <verweis norm="§ 139">139</verweis> sowie für die Durchführung der mündlichen Verhandlung § <verweis norm="§ 279">279</verweis> Abs. 2 und 3 und § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 283">283</verweis> der Zivilprozessordnung gelten entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Verfahrensförderungspflicht</titel>
+      <text>
+        <absatz zahl="(1)">Jeder Beteiligte hat in der mündlichen Verhandlung und bei deren schriftlicher Vorbereitung seine Anträge sowie sein weiteres Vorbringen so zeitig vorzubringen, wie es nach der Verfahrenslage einer sorgfältigen und auf Förderung des Verfahrens bedachten Verfahrensführung entspricht.</absatz>
+        <absatz zahl="(2)">Vorbringen, auf das andere Beteiligte oder in den Fällen des § <verweis norm="§ 8">8</verweis> Abs. 2 die in der mündlichen Verhandlung anwesenden sachverständigen Prüfer voraussichtlich ohne vorhergehende Erkundigung keine Erklärungen abgeben können, ist vor der mündlichen Verhandlung durch vorbereitenden Schriftsatz so zeitig mitzuteilen, dass die Genannten die erforderliche Erkundigung noch einziehen können.</absatz>
+        <absatz zahl="(3)">Rügen, welche die Zulässigkeit der Anträge betreffen, hat der Antragsgegner innerhalb der ihm nach § <verweis norm="§ 7">7</verweis> Abs. 2 gesetzten Frist geltend zu machen.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Verletzung der Verfahrensförderungspflicht</titel>
+      <text>
+        <absatz zahl="(1)">Stellungnahmen oder Einwendungen, die erst nach Ablauf einer hierfür gesetzten Frist (§ <verweis norm="§ 7">7</verweis> Abs. 2 Satz 3, Abs. 4) vorgebracht werden, sind nur zuzulassen, wenn nach der freien Überzeugung des Gerichts ihre Zulassung die Erledigung des Rechtsstreits nicht verzögern würde oder wenn der Beteiligte die Verspätung entschuldigt.</absatz>
+        <absatz zahl="(2)">Vorbringen, das entgegen § <verweis norm="§ 9">9</verweis> Abs. 1 oder 2 nicht rechtzeitig erfolgt, kann zurückgewiesen werden, wenn die Zulassung nach der freien Überzeugung des Gerichts die Erledigung des Verfahrens verzögern würde und die Verspätung nicht entschuldigt wird.</absatz>
+        <absatz zahl="(3)">§ <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 26">26</verweis> des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit ist insoweit nicht anzuwenden.</absatz>
+        <absatz zahl="(4)">Verspätete Rügen, die die Zulässigkeit der Anträge betreffen und nicht von Amts wegen zu berücksichtigen sind, sind nur zuzulassen, wenn der Beteiligte die Verspätung genügend entschuldigt.</absatz>
+      </text>
+    </norm>
+    <norm id="10a">
+      <bezeichnung>§ 10a</bezeichnung>
+      <titel>Gewährung zusätzlicher Aktien</titel>
+      <text>
+        <absatz zahl="(1)">Soweit gemäß § <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 72a">72a</verweis> des Umwandlungsgesetzes oder § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 255a">255a</verweis> des Aktiengesetzes zusätzliche Aktien zu gewähren sind, bestimmt das Gericht
+          <nummer zahl="1.">in den Fällen des § <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 72a">72a</verweis> Absatz 1 und 2 Satz 1 des Umwandlungsgesetzes unter Zugrundelegung des angemessenen Umtauschverhältnisses oder des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 255a">255a</verweis> Absatz 1 und 2 Satz 1 des Aktiengesetzes unter Zugrundelegung der angemessenen Einlage
+            <litera buchstabe="a)">den zusätzlich zu gewährenden Nennbetrag oder bei Stückaktien die Zahl der zusätzlich zu gewährenden Aktien und</litera>
+            <litera buchstabe="b)">den dem Zinsanspruch gemäß § <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 72a">72a</verweis> Absatz 6 Satz 1 Nummer 1 des Umwandlungsgesetzes oder § <verweis norm="§ 255">255</verweis> Absatz 6 Satz 1 in Verbindung mit § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 255a">255a</verweis> Absatz 6 des Aktiengesetzes zugrunde zu legenden Ausgleichsbetrag,</litera>
+          </nummer>
+          <nummer zahl="2.">im Fall des § <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 72a">72a</verweis> Absatz 2 Satz 2 des Umwandlungsgesetzes oder des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 255a">255a</verweis> Absatz 2 Satz 2 des Aktiengesetzes die Höhe des nachträglich einzuräumenden Bezugsrechts,</nummer>
+          <nummer zahl="3.">in den Fällen des § <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 72a">72a</verweis> Absatz 3 des Umwandlungsgesetzes oder des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 255a">255a</verweis> Absatz 3 des Aktiengesetzes die Höhe der baren Zuzahlung und</nummer>
+          <nummer zahl="4.">in den Fällen des § <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 72a">72a</verweis> Absatz 4 und 5 des Umwandlungsgesetzes oder des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 255a">255a</verweis> Absatz 4 und 5 des Aktiengesetzes die Höhe der Entschädigung in Geld.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In den Fällen des § <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 72a">72a</verweis> Absatz 1 Satz 2 des Umwandlungsgesetzes oder des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 255a">255a</verweis> Absatz 1 Satz 2 des Aktiengesetzes hat das Gericht den zusätzlich zu gewährenden Nennbetrag oder bei Stückaktien die Zahl der zusätzlich zu gewährenden Aktien unter Zugrundelegung des Umtauschverhältnisses des nachfolgenden Umwandlungsvorgangs zu bestimmen.</satz>
+          <satz zahl="2">Antragsgegner ist die Gesellschaft, auf die die Pflicht zur Gewährung zusätzlicher Aktien übergegangen ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 gelten für die Gewährung zusätzlicher Aktien gemäß § <verweis gesetz="UmwG" normgeber="de-bund" norm="§ 248a">248a</verweis> des Umwandlungsgesetzes entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Gerichtliche Entscheidung; Gütliche Einigung</titel>
+      <text>
+        <absatz zahl="(1)">Das Gericht entscheidet durch einen mit Gründen versehenen Beschluss.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Gericht soll in jeder Lage des Verfahrens auf eine gütliche Einigung bedacht sein.</satz>
+          <satz zahl="2">Kommt eine solche Einigung aller Beteiligten zustande, so ist hierüber eine Niederschrift aufzunehmen; die Vorschriften, die für die Niederschrift über einen Vergleich in bürgerlichen Rechtsstreitigkeiten gelten, sind entsprechend anzuwenden.</satz>
+          <satz zahl="3">Die Vollstreckung richtet sich nach den Vorschriften der Zivilprozessordnung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Das Gericht hat seine Entscheidung oder die Niederschrift über einen Vergleich den Beteiligten zuzustellen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ein gerichtlicher Vergleich kann auch dadurch geschlossen werden, dass die Beteiligten
+            <nummer zahl="1.">dem Gericht einen schriftlichen Vergleichsvorschlag unterbreiten oder</nummer>
+            <nummer zahl="2.">einen schriftlichen oder zu Protokoll der mündlichen Verhandlung erklärten Vergleichsvorschlag des Gerichts durch Schriftsatz oder durch Erklärung zu Protokoll der mündlichen Verhandlung gegenüber dem Gericht annehmen.</nummer>
+          </satz>
+          <satz zahl="2">Das Gericht stellt das Zustandekommen und den Inhalt eines nach Satz 1 geschlossenen Vergleichs durch Beschluss fest. § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 164">164</verweis> der Zivilprozessordnung gilt entsprechend.</satz>
+          <satz zahl="3">Der Beschluss ist den Beteiligten zuzustellen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11a">
+      <bezeichnung>§ 11a</bezeichnung>
+      <titel>Ermittlung der Kompensation durch das Gericht</titel>
+      <text>Einigen sich der Antragsgegner, die gemeinsamen Vertreter und eine Mehrheit von Antragstellern, die mindestens 90 Prozent des von sämtlichen Antragstellern gehaltenen Grund- oder Stammkapitals umfasst, auf eine bestimmte Kompensation, so kann das Gericht deren Höhe im Rahmen seiner Schätzung berücksichtigen.</text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Beschwerde</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Gegen die Entscheidungen nach § <verweis norm="§ 11">11</verweis> findet die Beschwerde statt.</satz>
+          <satz zahl="2">Sie ist durch Einreichung einer Beschwerdeschrift bei dem Beschwerdegericht einzulegen; § <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 68">68</verweis> Absatz 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit ist nicht anzuwenden.</satz>
+          <satz zahl="3">Die Beschwerde ist zu begründen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Landesregierung kann die Entscheidung über die Beschwerde durch Rechtsverordnung für die Bezirke mehrerer Oberlandesgerichte einem der Oberlandesgerichte oder dem Obersten Landesgericht übertragen, wenn dies zur Sicherung einer einheitlichen Rechtsprechung dient.</satz>
+          <satz zahl="2">Die Landesregierung kann die Ermächtigung auf die Landesjustizverwaltung übertragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Wirkung der Entscheidung</titel>
+      <text>
+        <satz zahl="1">Die Entscheidung wird erst mit der Rechtskraft wirksam.</satz>
+        <satz zahl="2">Sie wirkt für und gegen alle, einschließlich derjenigen Anteilsinhaber, die bereits gegen die ursprünglich angebotene Barabfindung oder sonstige Abfindung aus dem betroffenen Rechtsträger ausgeschieden sind.</satz>
+        <satz zahl="3">Ein Vergleich bleibt unberührt, auch wenn er vom gemeinsamen Vertreter geschlossen wurde.</satz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Bekanntmachung der Entscheidung</titel>
+      <text>Die rechtskräftige Entscheidung in einem Verfahren nach § <verweis norm="§ 1">1</verweis> ist ohne Gründe nach Maßgabe des § <verweis norm="§ 6">6</verweis> Abs. 1 Satz 4 und 5 in den Fällen
+        <nummer zahl="1.">der Nummer 1 durch den Vorstand der Gesellschaft, deren Kapital erhöht worden ist;</nummer>
+        <nummer zahl="2.">der Nummer 2 durch den Vorstand der Gesellschaft, deren außenstehende Aktionäre antragsberechtigt waren;</nummer>
+        <nummer zahl="3.">der Nummer 3 durch den Vorstand der Hauptgesellschaft;</nummer>
+        <nummer zahl="4.">der Nummer 4 durch den Hauptaktionär der Gesellschaft;</nummer>
+        <nummer zahl="5.">der Nummer 5 durch die gesetzlichen Vertreter jedes übernehmenden oder neuen Rechtsträgers oder des Rechtsträgers neuer Rechtsform;</nummer>
+        <nummer zahl="6.">der Nummer 6 durch die gesetzlichen Vertreter der SE, aber im Fall des § <verweis norm="§ 9">9</verweis> des SE-Ausführungsgesetzes durch die gesetzlichen Vertreter der die Gründung anstrebenden Gesellschaft;</nummer>
+        <nummer zahl="7.">der Nummer 7 durch die gesetzlichen Vertreter der Europäischen Genossenschaft und</nummer>
+        <nummer zahl="8.">der Nummer 8 durch die gesetzlichen Vertreter des Emittenten</nummer>
+bekannt zu machen.
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Kosten</titel>
+      <text>
+        <absatz zahl="(1)">Die Gerichtskosten können ganz oder zum Teil den Antragstellern auferlegt werden, wenn dies der Billigkeit entspricht.</absatz>
+        <absatz zahl="(2)">Das Gericht ordnet an, dass die Kosten der Antragsteller, die zur zweckentsprechenden Erledigung der Angelegenheit notwendig waren, ganz oder zum Teil vom Antragsgegner zu erstatten sind, wenn dies unter Berücksichtigung des Ausgangs des Verfahrens der Billigkeit entspricht.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Zuständigkeit bei Leistungsklage</titel>
+      <text>Für Klagen auf Leistung des Ausgleichs, der Zuzahlung, zusätzlich zu gewährenden Aktien oder der Abfindung, die im Spruchverfahren bestimmt worden sind, ist das Gericht des ersten Rechtszuges und der gleiche Spruchkörper ausschließlich zuständig, der gemäß § <verweis norm="§ 2">2</verweis> mit dem Verfahren zuletzt inhaltlich befasst war.</text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Allgemeine Bestimmungen; Übergangsvorschrift</titel>
+      <text>
+        <absatz zahl="(1)">Sofern in diesem Gesetz nichts anderes bestimmt ist, finden auf das Verfahren die Vorschriften des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit Anwendung.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für Verfahren, in denen ein Antrag auf gerichtliche Entscheidung vor dem 1. September 2003 gestellt worden ist, sind weiter die entsprechenden bis zu diesem Tag geltenden Vorschriften des Aktiengesetzes und des Umwandlungsgesetzes anzuwenden.</satz>
+          <satz zahl="2">Auf Beschwerdeverfahren, in denen die Beschwerde nach dem 1. September 2003 eingelegt wird, sind die Vorschriften dieses Gesetzes anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Änderungen der §§ <verweis norm="§ 1">1</verweis> bis <verweis norm="§ 6c">6c</verweis>, <verweis norm="§ 10a">10a</verweis> bis <verweis norm="§ 13">13</verweis>, <verweis norm="§ 16">16</verweis> und <verweis norm="§ 17">17</verweis> durch das Gesetz zur Umsetzung der Umwandlungsrichtlinie und zur Änderung weiterer Gesetze vom 22. Februar 2023 (BGBl. 2023 I Nr. 51) sind erstmals auf Spruchverfahren anzuwenden, in denen ein Antrag auf gerichtliche Entscheidung ab dem 31. Januar 2023 gestellt wurde.</absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

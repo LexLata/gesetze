@@ -1,0 +1,1090 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Sozialgesetzbuch (SGB) Erstes Buch (I) - Allgemeiner Teil - (Artikel I des Gesetzes vom 11. Dezember 1975, BGBl. I S. 3015)</langtitel>
+    <kurztitel>SGB 1</kurztitel>
+    <fundstelle>BGBl I 1975, 3015</fundstelle>
+    <ausfertigung>1975-12-11</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 3 G v. 22.7.2026 I Nr. 223</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Erster Abschnitt</bezeichnung>
+      <titel>Aufgaben des Sozialgesetzbuchs
+und soziale Rechte</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Aufgaben des Sozialgesetzbuchs</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Recht des Sozialgesetzbuchs soll zur Verwirklichung sozialer Gerechtigkeit und sozialer Sicherheit Sozialleistungen einschließlich sozialer und erzieherischer Hilfen gestalten.</satz>
+          <satz zahl="2">Es soll dazu beitragen,
+            <litera buchstabe="-">ein menschenwürdiges Dasein zu sichern,<zeilenumbruch/>gleiche Voraussetzungen für die freie Entfaltung der Persönlichkeit, insbesondere auch für junge Menschen, zu schaffen,<zeilenumbruch/>die Familie zu schützen und zu fördern,<zeilenumbruch/>den Erwerb des Lebensunterhalts durch eine frei gewählte Tätigkeit zu ermöglichen und<zeilenumbruch/>besondere Belastungen des Lebens, auch durch Hilfe zur Selbsthilfe, abzuwenden oder auszugleichen.</litera>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Das Recht des Sozialgesetzbuchs soll auch dazu beitragen, daß die zur Erfüllung der in Absatz 1 genannten Aufgaben erforderlichen sozialen Dienste und Einrichtungen rechtzeitig und ausreichend zur Verfügung stehen.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Soziale Rechte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Erfüllung der in § <verweis norm="§ 1">1</verweis> genannten Aufgaben dienen die nachfolgenden sozialen Rechte.</satz>
+          <satz zahl="2">Aus ihnen können Ansprüche nur insoweit geltend gemacht oder hergeleitet werden, als deren Voraussetzungen und Inhalt durch die Vorschriften der besonderen Teile dieses Gesetzbuchs im einzelnen bestimmt sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die nachfolgenden sozialen Rechte sind bei der Auslegung der Vorschriften dieses Gesetzbuchs und bei der Ausübung von Ermessen zu beachten; dabei ist sicherzustellen, daß die sozialen Rechte möglichst weitgehend verwirklicht werden.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Bildungs- und Arbeitsförderung</titel>
+      <text>
+        <absatz zahl="(1)">Wer an einer Ausbildung teilnimmt, die seiner Neigung, Eignung und Leistung entspricht, hat ein Recht auf individuelle Förderung seiner Ausbildung, wenn ihm die hierfür erforderlichen Mittel nicht anderweitig zur Verfügung stehen.</absatz>
+        <absatz zahl="(2)">Wer am Arbeitsleben teilnimmt oder teilnehmen will, hat ein Recht auf
+          <nummer zahl="1.">Beratung bei der Wahl des Bildungswegs und des Berufs,</nummer>
+          <nummer zahl="2.">individuelle Förderung seiner beruflichen Weiterbildung,</nummer>
+          <nummer zahl="3.">Hilfe zur Erlangung und Erhaltung eines angemessenen Arbeitsplatzes und</nummer>
+          <nummer zahl="4.">wirtschaftliche Sicherung bei Arbeitslosigkeit und bei Zahlungsunfähigkeit des Arbeitgebers.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Sozialversicherung</titel>
+      <text>
+        <absatz zahl="(1)">Jeder hat im Rahmen dieses Gesetzbuchs ein Recht auf Zugang zur Sozialversicherung.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wer in der Sozialversicherung versichert ist, hat im Rahmen der gesetzlichen Kranken-, Pflege-, Unfall- und Rentenversicherung einschließlich der Alterssicherung der Landwirte ein Recht auf
+            <nummer zahl="1.">die notwendigen Maßnahmen zum Schutz, zur Erhaltung, zur Besserung und zur Wiederherstellung der Gesundheit und der Leistungsfähigkeit und</nummer>
+            <nummer zahl="2.">wirtschaftliche Sicherung bei Krankheit, Mutterschaft, Minderung der Erwerbsfähigkeit und Alter.</nummer>
+          </satz>
+          <satz zahl="2">Ein Recht auf wirtschaftliche Sicherung haben auch die Hinterbliebenen eines Versicherten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Soziale Entschädigung</titel>
+      <text>
+        <satz zahl="1">Wer einen Gesundheitsschaden erleidet, für dessen Folgen die staatliche Gemeinschaft in Abgeltung eines besonderen Opfers oder aus anderen Gründen nach Grundsätzen des Sozialen Entschädigungsrechts einsteht, hat ein Recht auf
+          <nummer zahl="1.">die notwendigen Maßnahmen zur Erhaltung, zur Besserung und zur Wiederherstellung der Gesundheit und der Leistungsfähigkeit und</nummer>
+          <nummer zahl="2.">angemessene wirtschaftliche Versorgung.</nummer>
+        </satz>
+        <satz zahl="2">Ein Recht auf angemessene Leistungen der Sozialen Entschädigung haben auch die Hinterbliebenen eines Geschädigten.</satz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Minderung des Familienaufwands</titel>
+      <text>Wer Kindern Unterhalt zu leisten hat oder leistet, hat ein Recht auf Minderung der dadurch entstehenden wirtschaftlichen Belastungen.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Zuschuß für eine angemessene Wohnung</titel>
+      <text>Wer für eine angemessene Wohnung Aufwendungen erbringen muß, die ihm nicht zugemutet werden können, hat ein Recht auf Zuschuß zur Miete oder zu vergleichbaren Aufwendungen.</text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Kinder- und Jugendhilfe</titel>
+      <text>
+        <satz zahl="1">Junge Menschen und Personensorgeberechtigte haben im Rahmen dieses Gesetzbuchs ein Recht, Leistungen der öffentlichen Jugendhilfe in Anspruch zu nehmen.</satz>
+        <satz zahl="2">Sie sollen die Entwicklung junger Menschen fördern und die Erziehung in der Familie unterstützen und ergänzen.</satz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Sozialhilfe</titel>
+      <text>
+        <satz zahl="1">Wer nicht in der Lage ist, aus eigenen Kräften seinen Lebensunterhalt zu bestreiten oder in besonderen Lebenslagen sich selbst zu helfen, und auch von anderer Seite keine ausreichende Hilfe erhält, hat ein Recht auf persönliche und wirtschaftliche Hilfe, die seinem besonderen Bedarf entspricht, ihn zur Selbsthilfe befähigt, die Teilnahme am Leben in der Gemeinschaft ermöglicht und die Führung eines menschenwürdigen Lebens sichert.</satz>
+        <satz zahl="2">Hierbei müssen Leistungsberechtigte nach ihren Kräften mitwirken.</satz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Teilhabe behinderter Menschen</titel>
+      <text>Menschen, die körperlich, geistig oder seelisch behindert sind oder denen eine solche Behinderung droht, haben unabhängig von der Ursache der Behinderung zur Förderung ihrer Selbstbestimmung und gleichberechtigten Teilhabe ein Recht auf Hilfe, die notwendig ist, um
+        <nummer zahl="1.">die Behinderung abzuwenden, zu beseitigen, zu mindern, ihre Verschlimmerung zu verhüten oder ihre Folgen zu mildern,</nummer>
+        <nummer zahl="2.">Einschränkungen der Erwerbsfähigkeit oder Pflegebedürftigkeit zu vermeiden, zu überwinden, zu mindern oder eine Verschlimmerung zu verhüten sowie den vorzeitigen Bezug von Sozialleistungen zu vermeiden oder laufende Sozialleistungen zu mindern,</nummer>
+        <nummer zahl="3.">ihnen einen ihren Neigungen und Fähigkeiten entsprechenden Platz im Arbeitsleben zu sichern,</nummer>
+        <nummer zahl="4.">ihre Entwicklung zu fördern und ihre Teilhabe am Leben in der Gesellschaft und eine möglichst selbständige und selbstbestimmte Lebensführung zu ermöglichen oder zu erleichtern sowie</nummer>
+        <nummer zahl="5.">Benachteiligungen auf Grund der Behinderung entgegenzuwirken.</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Zweiter Abschnitt</bezeichnung>
+      <titel>Einweisungsvorschriften</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020010">
+      <bezeichnung>Erster Titel</bezeichnung>
+      <titel>Allgemeines über
+Sozialleistungen und Leistungsträger</titel>
+    </gliederung>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Leistungsarten</titel>
+      <text>
+        <satz zahl="1">Gegenstand der sozialen Rechte sind die in diesem Gesetzbuch vorgesehenen Dienst-, Sach- und Geldleistungen (Sozialleistungen).</satz>
+        <satz zahl="2">Die persönliche und erzieherische Hilfe gehört zu den Dienstleistungen.</satz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Leistungsträger</titel>
+      <text>
+        <satz zahl="1">Zuständig für die Sozialleistungen sind die in den §§ <verweis norm="§ 18">18</verweis> bis <verweis norm="§ 29">29</verweis> genannten Körperschaften, Anstalten und Behörden (Leistungsträger).</satz>
+        <satz zahl="2">Die Abgrenzung ihrer Zuständigkeit ergibt sich aus den besonderen Teilen dieses Gesetzbuchs.</satz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Aufklärung</titel>
+      <text>Die Leistungsträger, ihre Verbände und die sonstigen in diesem Gesetzbuch genannten öffentlich-rechtlichen Vereinigungen sind verpflichtet, im Rahmen ihrer Zuständigkeit die Bevölkerung über die Rechte und Pflichten nach diesem Gesetzbuch aufzuklären.</text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Beratung</titel>
+      <text>
+        <satz zahl="1">Jeder hat Anspruch auf Beratung über seine Rechte und Pflichten nach diesem Gesetzbuch.</satz>
+        <satz zahl="2">Zuständig für die Beratung sind die Leistungsträger, denen gegenüber die Rechte geltend zu machen oder die Pflichten zu erfüllen sind.</satz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Auskunft</titel>
+      <text>
+        <absatz zahl="(1)">Die nach Landesrecht zuständigen Stellen, die Träger der gesetzlichen Krankenversicherung und der sozialen Pflegeversicherung sind verpflichtet, über alle sozialen Angelegenheiten nach diesem Gesetzbuch Auskünfte zu erteilen.</absatz>
+        <absatz zahl="(2)">Die Auskunftspflicht erstreckt sich auf die Benennung der für die Sozialleistungen zuständigen Leistungsträger sowie auf alle Sach- und Rechtsfragen, die für die Auskunftsuchenden von Bedeutung sein können und zu deren Beantwortung die Auskunftsstelle imstande ist.</absatz>
+        <absatz zahl="(3)">Die Auskunftsstellen sind verpflichtet, untereinander und mit den anderen Leistungsträgern mit dem Ziel zusammenzuarbeiten, eine möglichst umfassende Auskunftserteilung durch eine Stelle sicherzustellen.</absatz>
+        <absatz zahl="(4)">Die Träger der gesetzlichen Rentenversicherung sollen über Möglichkeiten zum Aufbau einer staatlich geförderten zusätzlichen Altersvorsorge produkt- und anbieterneutral Auskünfte erteilen.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Antragstellung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Anträge auf Sozialleistungen sind beim zuständigen Leistungsträger zu stellen.</satz>
+          <satz zahl="2">Sie werden auch von allen anderen Leistungsträgern, von allen Gemeinden und bei Personen, die sich im Ausland aufhalten, auch von den amtlichen Vertretungen der Bundesrepublik Deutschland im Ausland entgegengenommen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Anträge, die bei einem unzuständigen Leistungsträger, bei einer für die Sozialleistung nicht zuständigen Gemeinde oder bei einer amtlichen Vertretung der Bundesrepublik Deutschland im Ausland gestellt werden, sind unverzüglich an den zuständigen Leistungsträger weiterzuleiten.</satz>
+          <satz zahl="2">Ist die Sozialleistung von einem Antrag abhängig, gilt der Antrag als zu dem Zeitpunkt gestellt, in dem er bei einer der in Satz 1 genannten Stellen eingegangen ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Leistungsträger sind verpflichtet, darauf hinzuwirken, daß unverzüglich klare und sachdienliche Anträge gestellt und unvollständige Angaben ergänzt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Ausführung der Sozialleistungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Leistungsträger sind verpflichtet, darauf hinzuwirken, daß
+          <nummer zahl="1.">jeder Berechtigte die ihm zustehenden Sozialleistungen in zeitgemäßer Weise, umfassend und zügig erhält,</nummer>
+          <nummer zahl="2.">die zur Ausführung von Sozialleistungen erforderlichen sozialen Dienste und Einrichtungen rechtzeitig und ausreichend zur Verfügung stehen,</nummer>
+          <nummer zahl="3.">der Zugang zu den Sozialleistungen möglichst einfach gestaltet wird, insbesondere durch Verwendung allgemein verständlicher Antragsvordrucke und</nummer>
+          <nummer zahl="4.">ihre Verwaltungs- und Dienstgebäude frei von Zugangs- und Kommunikationsbarrieren sind und Sozialleistungen in barrierefreien Räumen und Anlagen ausgeführt werden.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Menschen mit Hörbehinderungen und Menschen mit Sprachbehinderungen haben das Recht, bei der Ausführung von Sozialleistungen, insbesondere auch bei ärztlichen Untersuchungen und Behandlungen, in Deutscher Gebärdensprache, mit lautsprachbegleitenden Gebärden oder über andere geeignete Kommunikationshilfen zu kommunizieren.</satz>
+          <satz zahl="2">Die für die Sozialleistung zuständigen Leistungsträger sind verpflichtet, die durch die Verwendung der Kommunikationshilfen entstehenden Kosten zu tragen. § <verweis norm="§ 5">5</verweis> der Kommunikationshilfenverordnung in der jeweils geltenden Fassung gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2a)">§ <verweis norm="§ 11">11</verweis> des Behindertengleichstellungsgesetzes gilt in seiner jeweils geltenden Fassung bei der Ausführung von Sozialleistungen entsprechend.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">In der Zusammenarbeit mit gemeinnützigen und freien Einrichtungen und Organisationen wirken die Leistungsträger darauf hin, daß sich ihre Tätigkeit und die der genannten Einrichtungen und Organisationen zum Wohl der Leistungsempfänger wirksam ergänzen.</satz>
+          <satz zahl="2">Sie haben dabei deren Selbständigkeit in Zielsetzung und Durchführung ihrer Aufgaben zu achten.</satz>
+          <satz zahl="3">Die Nachprüfung zweckentsprechender Verwendung bei der Inanspruchnahme öffentlicher Mittel bleibt unberührt.</satz>
+          <satz zahl="4">Im übrigen ergibt sich ihr Verhältnis zueinander aus den besonderen Teilen dieses Gesetzbuchs; § <verweis norm="§ 97">97</verweis> Abs. 1 Satz 1 bis 4 und Abs. 2 des Zehnten Buches findet keine Anwendung.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Leistungsträger arbeiten mit den Betreuungsbehörden bei der Erfüllung ihrer Aufgaben zur Vermittlung geeigneter Hilfen zur Betreuungsvermeidung zusammen.</satz>
+          <satz zahl="2">Soziale Rechte dürfen nicht deshalb abgelehnt, versagt oder eingeschränkt werden, weil ein rechtlicher Betreuer nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1814">1814</verweis> Absatz 1 des Bürgerlichen Gesetzbuchs bestellt worden ist oder bestellt werden könnte.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020">
+      <bezeichnung>Zweiter Titel</bezeichnung>
+      <titel>Einzelne Sozialleistungen
+und zuständige Leistungsträger</titel>
+    </gliederung>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Leistungen der Ausbildungsförderung</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Ausbildungsförderung können Zuschüsse und Darlehen für den Lebensunterhalt und die Ausbildung in Anspruch genommen werden.</absatz>
+        <absatz zahl="(2)">Zuständig sind die Ämter und die Landesämter für Ausbildungsförderung nach Maßgabe der §§ <verweis norm="§ 39">39</verweis>, <verweis norm="§ 40">40</verweis>, <verweis norm="§ 40a">40a</verweis> und <verweis norm="§ 45">45</verweis> des Bundesausbildungsförderungsgesetzes.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Leistungen der Arbeitsförderung</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Arbeitsförderung können in Anspruch genommen werden:
+          <nummer zahl="1.">Berufsberatung und Arbeitsmarktberatung,</nummer>
+          <nummer zahl="2.">Ausbildungsvermittlung und Arbeitsvermittlung,</nummer>
+          <nummer zahl="3.">Leistungen
+            <litera buchstabe="a)">zur Aktivierung und beruflichen Eingliederung,</litera>
+            <litera buchstabe="b)">zur Berufswahl und Berufsausbildung,</litera>
+            <litera buchstabe="c)">zur beruflichen Weiterbildung,</litera>
+            <litera buchstabe="d)">zur Aufnahme einer Erwerbstätigkeit,</litera>
+            <litera buchstabe="e)">zum Verbleib in Beschäftigung,</litera>
+            <litera buchstabe="f)">der Teilhabe behinderter Menschen am Arbeitsleben,</litera>
+          </nummer>
+          <nummer zahl="4.">Arbeitslosengeld, Teilarbeitslosengeld, Arbeitslosengeld bei Weiterbildung und Insolvenzgeld.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die Agenturen für Arbeit und die sonstigen Dienststellen der Bundesagentur für Arbeit.</absatz>
+      </text>
+    </norm>
+    <norm id="19a">
+      <bezeichnung>§ 19a</bezeichnung>
+      <titel>Leistungen der Grundsicherung für Arbeitsuchende</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Grundsicherung für Arbeitsuchende können in Anspruch genommen werden
+          <nummer zahl="1.">Leistungen zur Eingliederung in Arbeit,</nummer>
+          <nummer zahl="2.">Leistungen zur Sicherung des Lebensunterhalts.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zuständig sind die Agenturen für Arbeit und die sonstigen Dienststellen der Bundesagentur für Arbeit, sowie die kreisfreien Städte und Kreise, soweit durch Landesrecht nicht andere Träger bestimmt sind.</satz>
+          <satz zahl="2">In den Fällen des § <verweis norm="§ 6a">6a</verweis> des Zweiten Buches ist abweichend von Satz 1 der zugelassene kommunale Träger zuständig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19b">
+      <bezeichnung>§ 19b</bezeichnung>
+      <titel>Leistungen bei gleitendem Übergang älterer Arbeitnehmer in den Ruhestand</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Förderung eines gleitenden Übergangs älterer Arbeitnehmer in den Ruhestand können in Anspruch genommen werden:
+          <nummer zahl="1.">Erstattung der Beiträge zur Höherversicherung in der gesetzlichen Rentenversicherung und der nicht auf das Arbeitsentgelt entfallenden Beiträge zur gesetzlichen Rentenversicherung für ältere Arbeitnehmer, die ihre Arbeitszeit verkürzt haben.</nummer>
+          <nummer zahl="2.">Erstattung der Aufstockungsbeträge zum Arbeitsentgelt für die Altersteilzeitarbeit.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die Agenturen für Arbeit und die sonstigen Dienststellen der Bundesagentur für Arbeit.</absatz>
+      </text>
+    </norm>
+    <norm id="20" status="weggefallen">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Leistungen der gesetzlichen Krankenversicherung</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der gesetzlichen Krankenversicherung können in Anspruch genommen werden:
+          <nummer zahl="1.">Leistungen zur Förderung der Gesundheit, zur Verhütung und zur Früherkennung von Krankheiten,</nummer>
+          <nummer zahl="2.">bei Krankheit Krankenbehandlung, insbesondere
+            <litera buchstabe="a)">ärztliche und zahnärztliche Behandlung,</litera>
+            <litera buchstabe="b)">Versorgung mit Arznei-, Verband-, Heil- und Hilfsmitteln,</litera>
+            <litera buchstabe="c)">häusliche Krankenpflege und Haushaltshilfe,</litera>
+            <litera buchstabe="d)">Krankenhausbehandlung,</litera>
+            <litera buchstabe="e)">medizinische und ergänzende Leistungen zur Rehabilitation,</litera>
+            <litera buchstabe="f)">Betriebshilfe für Landwirte,</litera>
+            <litera buchstabe="g)">Krankengeld,</litera>
+          </nummer>
+          <nummer zahl="3.">bei Schwangerschaft und Mutterschaft ärztliche Betreuung, Hebammenhilfe, stationäre Entbindung, häusliche Pflege, Haushaltshilfe, Betriebshilfe für Landwirte, Mutterschaftsgeld,</nummer>
+          <nummer zahl="4.">Hilfe zur Familienplanung und Leistungen bei durch Krankheit erforderlicher Sterilisation und bei nicht rechtswidrigem Schwangerschaftsabbruch.</nummer>
+          <nummer zahl="5.">(weggefallen)</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die Orts-, Betriebs- und Innungskrankenkassen, die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau als landwirtschaftliche Krankenkasse, die Deutsche Rentenversicherung Knappschaft-Bahn-See und die Ersatzkassen.</absatz>
+      </text>
+    </norm>
+    <norm id="21a">
+      <bezeichnung>§ 21a</bezeichnung>
+      <titel>Leistungen der sozialen Pflegeversicherung</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der sozialen Pflegeversicherung können in Anspruch genommen werden:
+          <nummer zahl="1.">Leistungen bei häuslicher Pflege:
+            <litera buchstabe="a)">Pflegesachleistung,</litera>
+            <litera buchstabe="b)">Pflegegeld für selbst beschaffte Pflegehilfen,</litera>
+            <litera buchstabe="c)">häusliche Pflege bei Verhinderung der Pflegeperson,</litera>
+            <litera buchstabe="d)">Pflegehilfsmittel und technische Hilfen,</litera>
+          </nummer>
+          <nummer zahl="2.">teilstationäre Pflege und Kurzzeitpflege,</nummer>
+          <nummer zahl="3.">Leistungen für Pflegepersonen, insbesondere
+            <litera buchstabe="a)">soziale Sicherung und</litera>
+            <litera buchstabe="b)">Pflegekurse,</litera>
+          </nummer>
+          <nummer zahl="4.">vollstationäre Pflege.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die bei den Krankenkassen errichteten Pflegekassen.</absatz>
+      </text>
+    </norm>
+    <norm id="21b">
+      <bezeichnung>§ 21b</bezeichnung>
+      <titel>Leistungen bei Schwangerschaftsabbrüchen</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Fünften Abschnitt des Schwangerschaftskonfliktgesetzes können bei einem nicht rechtswidrigen oder unter den Voraussetzungen des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 218a">218a</verweis> Abs. 1 des Strafgesetzbuches vorgenommenen Abbruch einer Schwangerschaft Leistungen in Anspruch genommen werden.</absatz>
+        <absatz zahl="(2)">Zuständig sind die Orts-, Betriebs- und Innungskrankenkassen, die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau als landwirtschaftliche Krankenkasse, die Deutsche Rentenversicherung Knappschaft-Bahn-See und die Ersatzkassen.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Leistungen der gesetzlichen Unfallversicherung</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der gesetzlichen Unfallversicherung können in Anspruch genommen werden:
+          <nummer zahl="1.">Maßnahmen zur Verhütung von Arbeitsunfällen, Berufskrankheiten und arbeitsbedingten Gesundheitsgefahren und zur Ersten Hilfe sowie Maßnahmen zur Früherkennung von Berufskrankheiten und arbeitsbedingten Gesundheitsgefahren,</nummer>
+          <nummer zahl="2.">Heilbehandlung, Leistungen zur Teilhabe am Arbeitsleben und andere Leistungen zur Erhaltung, Besserung und Wiederherstellung der Erwerbsfähigkeit sowie zur Erleichterung der Verletzungsfolgen einschließlich wirtschaftlicher Hilfen,</nummer>
+          <nummer zahl="3.">Renten wegen Minderung der Erwerbsfähigkeit,</nummer>
+          <nummer zahl="4.">Renten an Hinterbliebene, Sterbegeld und Beihilfen,</nummer>
+          <nummer zahl="5.">Rentenabfindungen,</nummer>
+          <nummer zahl="6.">Haushaltshilfe,</nummer>
+          <nummer zahl="7.">Betriebshilfe für Landwirte.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die gewerblichen Berufsgenossenschaften, die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau als landwirtschaftliche Berufsgenossenschaft, die Gemeindeunfallversicherungsverbände, die Feuerwehr-Unfallkassen, die Unfallkassen der Länder und Gemeinden, die gemeinsamen Unfallkassen für den Landes- und kommunalen Bereich und die Unfallversicherung Bund und Bahn.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Leistungen der gesetzlichen Rentenversicherung einschließlich der Alterssicherung der Landwirte</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der gesetzlichen Rentenversicherung einschließlich der Alterssicherung der Landwirte können in Anspruch genommen werden:
+          <nummer zahl="1.">in der gesetzlichen Rentenversicherung:
+            <litera buchstabe="a)">Leistungen zur Prävention, Leistungen zur medizinischen Rehabilitation, Leistungen zur Teilhabe am Arbeitsleben, Leistungen zur Nachsorge sowie sonstige Leistungen zur Teilhabe einschließlich wirtschaftlicher Hilfen,</litera>
+            <litera buchstabe="b)">Renten wegen Alters, Renten wegen verminderter Erwerbsfähigkeit und Knappschaftsausgleichsleistung,</litera>
+            <litera buchstabe="c)">Renten wegen Todes,</litera>
+            <litera buchstabe="d)">Witwen- und Witwerrentenabfindungen sowie Beitragserstattungen,</litera>
+            <litera buchstabe="e)">Zuschüsse zu den Aufwendungen für die Krankenversicherung,</litera>
+            <litera buchstabe="f)">Leistungen für Kindererziehung,</litera>
+          </nummer>
+          <nummer zahl="2.">in der Alterssicherung der Landwirte:
+            <litera buchstabe="a)">Leistungen zur Prävention, Leistungen zur medizinischen Rehabilitation, Leistungen zur Nachsorge sowie ergänzende und sonstige Leistungen zur Teilhabe einschließlich Betriebs- oder Haushaltshilfe,</litera>
+            <litera buchstabe="b)">Renten wegen Erwerbsminderung und Alters,</litera>
+            <litera buchstabe="c)">Renten wegen Todes,</litera>
+            <litera buchstabe="d)">Beitragszuschüsse,</litera>
+            <litera buchstabe="e)">Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind
+          <nummer zahl="1.">in der allgemeinen Rentenversicherung die Regionalträger, die Deutsche Rentenversicherung Bund und die Deutsche Rentenversicherung Knappschaft-Bahn-See,</nummer>
+          <nummer zahl="2.">in der knappschaftlichen Rentenversicherung die Deutsche Rentenversicherung Knappschaft-Bahn-See,</nummer>
+          <nummer zahl="3.">in der Alterssicherung der Landwirte die Sozialversicherung für Landwirtschaft, Forsten und Gartenbau als landwirtschaftliche Alterskasse.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Leistungen der Sozialen Entschädigung</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Sozialen Entschädigung können in Anspruch genommen werden:
+          <nummer zahl="1.">Leistungen des Fallmanagements und Leistungen in einer Traumaambulanz als Schnelle Hilfen,</nummer>
+          <nummer zahl="2.">Krankenbehandlung,</nummer>
+          <nummer zahl="3.">Leistungen zur Teilhabe,</nummer>
+          <nummer zahl="4.">Leistungen bei Pflegebedürftigkeit,</nummer>
+          <nummer zahl="5.">Leistungen bei Blindheit,</nummer>
+          <nummer zahl="6.">Entschädigungszahlungen,</nummer>
+          <nummer zahl="7.">Berufsschadensausgleich,</nummer>
+          <nummer zahl="8.">Besondere Leistungen im Einzelfall,</nummer>
+          <nummer zahl="9.">Leistungen bei Überführung und Bestattung,</nummer>
+          <nummer zahl="10.">Ausgleich in Härtefällen,</nummer>
+          <nummer zahl="11.">Leistungen bei Wohnsitz oder gewöhnlichem Aufenthalt im Ausland sowie</nummer>
+          <nummer zahl="12.">Leistungen nach den Vorschriften zu Besitzständen.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zuständig sind die nach Bundesrecht oder Landesrecht bestimmten Träger der Sozialen Entschädigung.</satz>
+          <satz zahl="2">Bei der Durchführung der Krankenbehandlung wirken die Träger der gesetzlichen Krankenversicherung und bei der Durchführung der Hilfsmittelversorgung die Träger der gesetzlichen Unfallversicherung mit.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24a">
+      <bezeichnung>§ 24a</bezeichnung>
+      <titel>Leistungen der Soldatenentschädigung</titel>
+      <text>
+        <satz zahl="1">Die Entschädigung für Soldatinnen und Soldaten sowie frühere Soldatinnen und Soldaten richtet sich nach dem Soldatenentschädigungsgesetz.</satz>
+        <satz zahl="2">Zuständig für die Durchführung ist die Bundeswehrverwaltung.</satz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Kindergeld, Kinderzuschlag, Elterngeld und Leistungen für Bildung und Teilhabe</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Nach dem Bundeskindergeldgesetz kann nur dann Kindergeld in Anspruch genommen werden, wenn nicht der Familienleistungsausgleich nach § <verweis gesetz="EStG" normgeber="de-bund" norm="§ 31">31</verweis> des Einkommensteuergesetzes zur Anwendung kommt.</satz>
+          <satz zahl="2">Nach dem Bundeskindergeldgesetz können auch der Kinderzuschlag und Leistungen für Bildung und Teilhabe in Anspruch genommen werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Nach dem Recht des Bundeselterngeld- und Elternzeitgesetzes kann Elterngeld in Anspruch genommen werden.</absatz>
+        <absatz zahl="(3)">Für die Ausführung des Absatzes 1 sind die nach § <verweis gesetz="BKGG" normgeber="de-bund" norm="§ 7">7</verweis> des Bundeskindergeldgesetzes bestimmten Stellen und für die Ausführung des Absatzes 2 die nach § <verweis norm="§ 12">12</verweis> des Bundeselterngeld- und Elternzeitgesetzes bestimmten Stellen zuständig.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Wohngeld</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Wohngeldrecht kann als Zuschuß zur Miete oder als Zuschuß zu den Aufwendungen für den eigengenutzten Wohnraum Wohngeld in Anspruch genommen werden.</absatz>
+        <absatz zahl="(2)">Zuständig sind die durch Landesrecht bestimmten Behörden.</absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Leistungen der Kinder- und Jugendhilfe</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Kinder- und Jugendhilfe können in Anspruch genommen werden:
+          <nummer zahl="1.">Angebote der Jugendarbeit, der Jugendsozialarbeit und des erzieherischen Jugendschutzes,</nummer>
+          <nummer zahl="2.">Angebote zur Förderung der Erziehung in der Familie,</nummer>
+          <nummer zahl="3.">Angebote zur Förderung von Kindern in Tageseinrichtungen und in Tagespflege,</nummer>
+          <nummer zahl="4.">Hilfe zur Erziehung, Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche sowie Hilfe für junge Volljährige.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die Kreise und die kreisfreien Städte, nach Maßgabe des Landesrechts auch kreisangehörige Gemeinden; sie arbeiten mit der freien Jugendhilfe zusammen.</absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Leistungen der Sozialhilfe</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Sozialhilfe können in Anspruch genommen werden:
+          <nummer zahl="1.">Hilfe zum Lebensunterhalt,</nummer>
+          <nummer zahl="1a.">Grundsicherung im Alter und bei Erwerbsminderung,</nummer>
+          <nummer zahl="2.">Hilfen zur Gesundheit,</nummer>
+          <nummer zahl="3.">(weggefallen)</nummer>
+          <nummer zahl="4.">Hilfe zur Pflege,</nummer>
+          <nummer zahl="5.">Hilfe zur Überwindung besonderer sozialer Schwierigkeiten,</nummer>
+          <nummer zahl="6.">Hilfe in anderen Lebenslagen</nummer>
+sowie die jeweils gebotene Beratung und Unterstützung.
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die Kreise und kreisfreien Städte, die überörtlichen Träger der Sozialhilfe und für besondere Aufgaben die Gesundheitsämter; sie arbeiten mit den Trägern der freien Wohlfahrtspflege zusammen.</absatz>
+      </text>
+    </norm>
+    <norm id="28a">
+      <bezeichnung>§ 28a</bezeichnung>
+      <titel>Leistungen der Eingliederungshilfe</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Eingliederungshilfe können in Anspruch genommen werden:
+          <nummer zahl="1.">Leistungen zur medizinischen Rehabilitation,</nummer>
+          <nummer zahl="2.">Leistungen zur Teilhabe am Arbeitsleben,</nummer>
+          <nummer zahl="3.">Leistungen zur Teilhabe an Bildung,</nummer>
+          <nummer zahl="4.">Leistungen zur Sozialen Teilhabe.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die durch Landesrecht bestimmten Behörden.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Leistungen zur Rehabilitation und Teilhabe behinderter Menschen</titel>
+      <text>
+        <absatz zahl="(1)">Nach dem Recht der Rehabilitation und Teilhabe behinderter Menschen können in Anspruch genommen werden
+          <nummer zahl="1.">Leistungen zur medizinischen Rehabilitation, insbesondere
+            <litera buchstabe="a)">Frühförderung behinderter und von Behinderung bedrohter Kinder,</litera>
+            <litera buchstabe="b)">ärztliche und zahnärztliche Behandlung,</litera>
+            <litera buchstabe="c)">Arznei- und Verbandmittel sowie Heilmittel einschließlich physikalischer, Sprach- und Beschäftigungstherapie,</litera>
+            <litera buchstabe="d)">Körperersatzstücke, orthopädische und andere Hilfsmittel,</litera>
+            <litera buchstabe="e)">Belastungserprobung und Arbeitstherapie,</litera>
+          </nummer>
+          <nummer zahl="2.">Leistungen zur Teilhabe am Arbeitsleben, insbesondere
+            <litera buchstabe="a)">Hilfen zum Erhalten oder Erlangen eines Arbeitsplatzes,</litera>
+            <litera buchstabe="b)">Berufsvorbereitung, berufliche Anpassung, Ausbildung und Weiterbildung,</litera>
+            <litera buchstabe="c)">sonstige Hilfen zur Förderung der Teilhabe am Arbeitsleben,</litera>
+          </nummer>
+          <nummer zahl="2a.">Leistungen zur Teilhabe an Bildung, insbesondere
+            <litera buchstabe="a)">Hilfen zur Schulbildung, insbesondere im Rahmen der allgemeinen Schulpflicht und zum Besuch weiterführender Schulen einschließlich der Vorbereitung hierzu,</litera>
+            <litera buchstabe="b)">Hilfen zur schulischen Berufsausbildung,</litera>
+            <litera buchstabe="c)">Hilfen zur Hochschulbildung,</litera>
+            <litera buchstabe="d)">Hilfen zur schulischen beruflichen Weiterbildung,</litera>
+          </nummer>
+          <nummer zahl="3.">Leistungen zur Sozialen Teilhabe, insbesondere
+            <litera buchstabe="a)">Leistungen für Wohnraum,</litera>
+            <litera buchstabe="b)">Assistenzleistungen,</litera>
+            <litera buchstabe="c)">heilpädagogische Leistungen,</litera>
+            <litera buchstabe="d)">Leistungen zur Betreuung in einer Pflegefamilie,</litera>
+            <litera buchstabe="e)">Leistungen zum Erwerb und Erhalt praktischer Kenntnisse und Fähigkeiten,</litera>
+            <litera buchstabe="f)">Leistungen zur Förderung der Verständigung,</litera>
+            <litera buchstabe="g)">Leistungen zur Mobilität,</litera>
+            <litera buchstabe="h)">Hilfsmittel,</litera>
+          </nummer>
+          <nummer zahl="4.">unterhaltssichernde und andere ergänzende Leistungen, insbesondere
+            <litera buchstabe="a)">Krankengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Verletztengeld, Übergangsgeld, Ausbildungsgeld oder Unterhaltsbeihilfe,</litera>
+            <litera buchstabe="b)">Beiträge zur gesetzlichen Kranken-, Unfall-, Renten- und Pflegeversicherung sowie zur Bundesagentur für Arbeit,</litera>
+            <litera buchstabe="c)">Reisekosten,</litera>
+            <litera buchstabe="d)">Haushalts- oder Betriebshilfe und Kinderbetreuungskosten,</litera>
+            <litera buchstabe="e)">Rehabilitationssport und Funktionstraining,</litera>
+          </nummer>
+          <nummer zahl="5.">besondere Leistungen und sonstige Hilfen zur Teilhabe schwerbehinderter Menschen am Leben in der Gesellschaft, insbesondere am Arbeitsleben.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zuständig sind die in den §§ <verweis norm="§ 19">19</verweis> bis <verweis norm="§ 24a">24a</verweis>, <verweis norm="§ 27">27</verweis> und <verweis norm="§ 28">28</verweis> genannten Leistungsträger und die Integrationsämter.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Dritter Abschnitt</bezeichnung>
+      <titel>Gemeinsame Vorschriften
+für alle Sozialleistungsbereiche dieses Gesetzbuchs</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="030010">
+      <bezeichnung>Erster Titel</bezeichnung>
+      <titel>Allgemeine Grundsätze</titel>
+    </gliederung>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften dieses Gesetzbuchs gelten für alle Personen, die ihren Wohnsitz oder gewöhnlichen Aufenthalt in seinem Geltungsbereich haben.</absatz>
+        <absatz zahl="(2)">Regelungen des über- und zwischenstaatlichen Rechts bleiben unberührt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Einen Wohnsitz hat jemand dort, wo er eine Wohnung unter Umständen innehat, die darauf schließen lassen, daß er die Wohnung beibehalten und benutzen wird.</satz>
+          <satz zahl="2">Den gewöhnlichen Aufenthalt hat jemand dort, wo er sich unter Umständen aufhält, die erkennen lassen, daß er an diesem Ort oder in diesem Gebiet nicht nur vorübergehend verweilt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Vorbehalt des Gesetzes</titel>
+      <text>Rechte und Pflichten in den Sozialleistungsbereichen dieses Gesetzbuchs dürfen nur begründet, festgestellt, geändert oder aufgehoben werden, soweit ein Gesetz es vorschreibt oder zuläßt.</text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Verbot nachteiliger Vereinbarungen</titel>
+      <text>Privatrechtliche Vereinbarungen, die zum Nachteil des Sozialleistungsberechtigten von Vorschriften dieses Gesetzbuchs abweichen, sind nichtig.</text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Ausgestaltung von Rechten und Pflichten</titel>
+      <text>
+        <satz zahl="1">Ist der Inhalt von Rechten oder Pflichten nach Art oder Umfang nicht im einzelnen bestimmt, sind bei ihrer Ausgestaltung die persönlichen Verhältnisse des Berechtigten oder Verpflichteten, sein Bedarf und seine Leistungsfähigkeit sowie die örtlichen Verhältnisse zu berücksichtigen, soweit Rechtsvorschriften nicht entgegenstehen.</satz>
+        <satz zahl="2">Dabei soll den Wünschen des Berechtigten oder Verpflichteten entsprochen werden, soweit sie angemessen sind.</satz>
+      </text>
+    </norm>
+    <norm id="33a">
+      <bezeichnung>§ 33a</bezeichnung>
+      <titel>Altersabhängige Rechte und Pflichten</titel>
+      <text>
+        <absatz zahl="(1)">Sind Rechte oder Pflichten davon abhängig, daß eine bestimmte Altersgrenze erreicht oder nicht überschritten ist, ist das Geburtsdatum maßgebend, das sich aus der ersten Angabe des Berechtigten oder Verpflichteten oder seiner Angehörigen gegenüber einem Sozialleistungsträger oder, soweit es sich um eine Angabe im Rahmen des Dritten oder Sechsten Abschnitts des Vierten Buches handelt, gegenüber dem Arbeitgeber ergibt.</absatz>
+        <absatz zahl="(2)">Von einem nach Absatz 1 maßgebenden Geburtsdatum darf nur abgewichen werden, wenn der zuständige Leistungsträger feststellt, daß
+          <nummer zahl="1.">ein Schreibfehler vorliegt oder</nummer>
+          <nummer zahl="2.">sich aus einer Urkunde, deren Original vor dem Zeitpunkt der Angabe nach Absatz 1 ausgestellt worden ist, ein anderes Geburtsdatum ergibt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 gelten für Geburtsdaten, die Bestandteil der Versicherungsnummer oder eines anderen in den Sozialleistungsbereichen dieses Gesetzbuchs verwendeten Kennzeichens sind, entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="33b">
+      <bezeichnung>§ 33b</bezeichnung>
+      <titel>Lebenspartnerschaften</titel>
+      <text>Lebenspartnerschaften im Sinne dieses Gesetzbuches sind Lebenspartnerschaften nach dem Lebenspartnerschaftsgesetz.</text>
+    </norm>
+    <norm id="33c">
+      <bezeichnung>§ 33c</bezeichnung>
+      <titel>Benachteiligungsverbot</titel>
+      <text>
+        <satz zahl="1">Bei der Inanspruchnahme sozialer Rechte darf niemand aus Gründen der Rasse, wegen der ethnischen Herkunft oder einer Behinderung benachteiligt werden.</satz>
+        <satz zahl="2">Ansprüche können nur insoweit geltend gemacht oder hergeleitet werden, als deren Voraussetzungen und Inhalt durch die Vorschriften der besonderen Teile dieses Gesetzbuchs im Einzelnen bestimmt sind.</satz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Begrenzung von Rechten und Pflichten</titel>
+      <text>
+        <absatz zahl="(1)">Soweit Rechte und Pflichten nach diesem Gesetzbuch ein familienrechtliches Rechtsverhältnis voraussetzen, reicht ein Rechtsverhältnis, das gemäß Internationalem Privatrecht dem Recht eines anderen Staats unterliegt und nach diesem Recht besteht, nur aus, wenn es dem Rechtsverhältnis im Geltungsbereich dieses Gesetzbuchs entspricht.</absatz>
+        <absatz zahl="(2)">Ansprüche mehrerer Ehegatten auf Witwenrente oder Witwerrente werden anteilig und endgültig aufgeteilt.</absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Sozialgeheimnis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder hat Anspruch darauf, dass die ihn betreffenden Sozialdaten (§ <verweis norm="§ 67">67</verweis> Absatz 2 Zehntes Buch) von den Leistungsträgern nicht unbefugt verarbeitet werden (Sozialgeheimnis).</satz>
+          <satz zahl="2">Die Wahrung des Sozialgeheimnisses umfasst die Verpflichtung, auch innerhalb des Leistungsträgers sicherzustellen, dass die Sozialdaten nur Befugten zugänglich sind oder nur an diese weitergegeben werden.</satz>
+          <satz zahl="3">Sozialdaten der Beschäftigten und ihrer Angehörigen dürfen Personen, die Personalentscheidungen treffen oder daran mitwirken können, weder zugänglich sein noch von Zugriffsberechtigten weitergegeben werden.</satz>
+          <satz zahl="4">Der Anspruch richtet sich auch gegen die Verbände der Leistungsträger, die Arbeitsgemeinschaften der Leistungsträger und ihrer Verbände, die Datenstelle der Rentenversicherung, die in diesem Gesetzbuch genannten öffentlich-rechtlichen Vereinigungen, Integrationsfachdienste, die Künstlersozialkasse, die Deutsche Post AG, soweit sie mit der Berechnung oder Auszahlung von Sozialleistungen betraut ist, die Behörden der Zollverwaltung, soweit sie Aufgaben nach § <verweis norm="§ 2">2</verweis> oder § <verweis norm="§ 25">25</verweis> des Schwarzarbeitsbekämpfungsgesetzes und § <verweis norm="§ 66">66</verweis> des Zehnten Buches durchführen, die Versicherungsämter und Gemeindebehörden sowie die anerkannten Adoptionsvermittlungsstellen (§ <verweis norm="§ 2">2</verweis> Absatz 3 des Adoptionsvermittlungsgesetzes), soweit sie Aufgaben nach diesem Gesetzbuch wahrnehmen, und die Stellen, die Aufgaben nach § <verweis norm="§ 67c">67c</verweis> Absatz 4 des Zehnten Buches wahrnehmen.</satz>
+          <satz zahl="5">Die Beschäftigten haben auch nach Beendigung ihrer Tätigkeit bei den genannten Stellen das Sozialgeheimnis zu wahren.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Vorschriften des Zweiten Kapitels des Zehnten Buches und der übrigen Bücher des Sozialgesetzbuches regeln die Verarbeitung von Sozialdaten abschließend, soweit nicht
+            <nummer zahl="1.">die Verordnung (EU) 2016/679 in der jeweils geltenden Fassung unmittelbar gilt oder</nummer>
+            <nummer zahl="2.">die Verordnung (EU) 2024/1689 in der jeweils geltenden Fassung unmittelbar geltende Rechtsvorschriften zum Schutz personenbezogener Daten bei deren Verarbeitung enthält.</nummer>
+          </satz>
+          <satz zahl="2">Für die Verarbeitungen von Sozialdaten im Rahmen von nicht in den Anwendungsbereich der Verordnung (EU) 2016/679 fallenden Tätigkeiten finden die Verordnung (EU) 2016/679 und dieses Gesetz entsprechende Anwendung, soweit nicht in diesem oder einem anderen Gesetz Abweichendes geregelt ist.</satz>
+        </absatz>
+        <absatz zahl="(2a)">Die Verpflichtung zur Wahrung gesetzlicher Geheimhaltungspflichten oder von Berufs- oder besonderen Amtsgeheimnissen, die nicht auf gesetzlichen Vorschriften beruhen, bleibt unberührt.</absatz>
+        <absatz zahl="(3)">Soweit eine Übermittlung von Sozialdaten nicht zulässig ist, besteht keine Auskunftspflicht, keine Zeugnispflicht und keine Pflicht zur Vorlegung oder Auslieferung von Schriftstücken, nicht automatisierten Dateisystemen und automatisiert verarbeiteten Sozialdaten.</absatz>
+        <absatz zahl="(4)">Betriebs- und Geschäftsgeheimnisse stehen Sozialdaten gleich.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Sozialdaten Verstorbener dürfen nach Maßgabe des Zweiten Kapitels des Zehnten Buches verarbeitet werden.</satz>
+          <satz zahl="2">Sie dürfen außerdem verarbeitet werden, wenn schutzwürdige Interessen des Verstorbenen oder seiner Angehörigen dadurch nicht beeinträchtigt werden können.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Absätze 1 bis 5 finden neben den in Absatz 1 genannten Stellen auch Anwendung auf solche Verantwortliche oder deren Auftragsverarbeiter,
+            <nummer zahl="1.">die Sozialdaten im Inland verarbeiten, sofern die Verarbeitung nicht im Rahmen einer Niederlassung in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum erfolgt, oder</nummer>
+            <nummer zahl="2.">die Sozialdaten im Rahmen der Tätigkeiten einer inländischen Niederlassung verarbeiten.</nummer>
+          </satz>
+          <satz zahl="2">Sofern die Absätze 1 bis 5 nicht gemäß Satz 1 anzuwenden sind, gelten für den Verantwortlichen oder dessen Auftragsverarbeiter nur die §§ <verweis norm="§ 81">81</verweis> bis <verweis norm="§ 81c">81c</verweis> des Zehnten Buches.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Bei der Verarbeitung zu Zwecken gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 2">2</verweis> der Verordnung (EU) 2016/679 stehen die Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und die Schweiz den Mitgliedstaaten der Europäischen Union gleich.</satz>
+          <satz zahl="2">Andere Staaten gelten insoweit als Drittstaaten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Handlungsfähigkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wer das fünfzehnte Lebensjahr vollendet hat, kann Anträge auf Sozialleistungen stellen und verfolgen sowie Sozialleistungen entgegennehmen.</satz>
+          <satz zahl="2">Der Leistungsträger soll den gesetzlichen Vertreter über die Antragstellung und die erbrachten Sozialleistungen unterrichten.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Handlungsfähigkeit nach Absatz 1 Satz 1 kann vom gesetzlichen Vertreter durch schriftliche Erklärung gegenüber dem Leistungsträger eingeschränkt werden.</satz>
+          <satz zahl="2">Die Rücknahme von Anträgen, der Verzicht auf Sozialleistungen und die Entgegennahme von Darlehen bedürfen der Zustimmung des gesetzlichen Vertreters.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="36a">
+      <bezeichnung>§ 36a</bezeichnung>
+      <titel>Elektronische Kommunikation</titel>
+      <text>
+        <absatz zahl="(1)">Die Übermittlung elektronischer Dokumente ist zulässig, soweit der Empfänger hierfür einen Zugang eröffnet.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eine durch Rechtsvorschrift angeordnete Schriftform kann, soweit nicht durch Rechtsvorschrift etwas anderes bestimmt ist, durch die elektronische Form ersetzt werden.</satz>
+          <satz zahl="2">Der elektronischen Form genügt ein elektronisches Dokument, das mit einer qualifizierten elektronischen Signatur versehen ist.</satz>
+          <satz zahl="3">Die Signierung mit einem Pseudonym, das die Identifizierung der Person des Signaturschlüsselinhabers nicht unmittelbar durch die Behörde ermöglicht, ist nicht zulässig.</satz>
+        </absatz>
+        <absatz zahl="(2a)">Die Schriftform kann auch ersetzt werden
+          <nummer zahl="1.">durch unmittelbare Abgabe der Erklärung in einem elektronischen Formular, das von der Behörde in einem Eingabegerät oder über öffentlich zugängliche Netze zur Verfügung gestellt wird, wenn
+            <litera buchstabe="a)">bei einer Eingabe über öffentlich zugängliche Netze ein elektronischer Identitätsnachweis nach § <verweis norm="§ 18">18</verweis> des Personalausweisgesetzes, nach § <verweis norm="§ 12">12</verweis> des eID-Karte-Gesetzes oder nach § <verweis norm="§ 78">78</verweis> Absatz 5 des Aufenthaltsgesetzes erfolgt;</litera>
+            <litera buchstabe="b)">bei der Kommunikation zwischen dem Versicherten und seiner Krankenkasse die Identität mit der elektronischen Gesundheitskarte nach § <verweis norm="§ 291a">291a</verweis> des Fünften Buches oder mit der digitalen Identität nach § <verweis norm="§ 291">291</verweis> Absatz 8 des Fünften Buches elektronisch nachgewiesen wird;</litera>
+            <litera buchstabe="c)">die Voraussetzungen nach § <verweis norm="§ 9a">9a</verweis> Absatz 5 des Onlinezugangsgesetzes vorliegen;</litera>
+          </nummer>
+          <nummer zahl="2.">durch Übermittlung einer von dem Erklärenden elektronisch signierten Erklärung an die Behörde
+            <litera buchstabe="a)">aus einem besonderen elektronischen Anwaltspostfach nach den §§ <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 31a">31a</verweis> und <verweis gesetz="BRAO" normgeber="de-bund" norm="§ 31b">31b</verweis> der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach;</litera>
+            <litera buchstabe="b)">aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 130a">130a</verweis> Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;</litera>
+            <litera buchstabe="c)">aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 130a">130a</verweis> Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;</litera>
+          </nummer>
+          <nummer zahl="3.">bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde, indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden.</nummer>
+        </absatz>
+        <absatz zahl="(2b)">
+          <satz zahl="1">Ermöglicht die Behörde die unmittelbare Abgabe einer Erklärung in einem elektronischen Formular, das von der Behörde in einem Eingabegerät oder über öffentlich zugängliche Netze zur Verfügung gestellt wird, so hat sie dem Erklärenden vor Abgabe der Erklärung Gelegenheit zu geben, die gesamte Erklärung auf Vollständigkeit und Richtigkeit zu prüfen.</satz>
+          <satz zahl="2">Nach der Abgabe ist dem Erklärenden eine Kopie der Erklärung zur Verfügung zu stellen.</satz>
+          <satz zahl="3">Die Sätze 1 und 2 gelten nicht für Absatz 2a Nummer 1 Buchstabe c.</satz>
+        </absatz>
+        <absatz zahl="(2c)">
+          <satz zahl="1">Ist durch Rechtsvorschrift die Verwendung eines bestimmten Formulars vorgeschrieben, das ein Unterschriftsfeld vorsieht, wird allein dadurch nicht die Anordnung der Schriftform bewirkt.</satz>
+          <satz zahl="2">Bei einer für die elektronische Versendung an die Behörde bestimmten Fassung des Formulars entfällt das Unterschriftsfeld.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist ein der Behörde übermitteltes elektronisches Dokument für sie zur Bearbeitung nicht geeignet, teilt sie dies dem Absender unter Angabe der für sie geltenden technischen Rahmenbedingungen unverzüglich mit.</satz>
+          <satz zahl="2">Macht ein Empfänger geltend, er könne das von der Behörde übermittelte elektronische Dokument nicht bearbeiten, übermittelt sie es ihm erneut in einem geeigneten elektronischen Format oder als Schriftstück.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Träger der Sozialversicherung einschließlich der Bundesagentur für Arbeit, ihre Verbände und Arbeitsgemeinschaften verwenden unter Beachtung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit im jeweiligen Sozialleistungsbereich Vertrauensdienste, die eine gemeinsame und bundeseinheitliche Kommunikation und Übermittlung der Daten und die Überprüfbarkeit der qualifizierten elektronischen Signatur auf Dauer sicherstellen.</satz>
+          <satz zahl="2">Diese Träger sollen über ihren jeweiligen Bereich hinaus Vertrauensdienste im Sinne des Satzes 1 verwenden.</satz>
+          <satz zahl="3">Die Sätze 1 und 2 gelten entsprechend für die Leistungserbringer nach dem Fünften und dem Elften Buch und die von ihnen gebildeten Organisationen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Identifizierung und Authentifizierung der Nutzer im Sinne des § <verweis norm="§ 2">2</verweis> Absatz 4 Nummer 1 des Onlinezugangsgesetzes für die Inanspruchnahme elektronischer Verwaltungsleistungen nach dem Sozialgesetzbuch kann in Ergänzung zum zentralen Bürgerkonto nach § <verweis norm="§ 3">3</verweis> Absatz 1 Satz 1 des Onlinezugangsgesetzes auch über die Nutzerkonten der Leistungsträger erfolgen.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Vorbehalt abweichender Regelungen</titel>
+      <text>
+        <satz zahl="1">Das Erste und Zehnte Buch gelten für alle Sozialleistungsbereiche dieses Gesetzbuchs, soweit sich aus den übrigen Büchern nichts Abweichendes ergibt; § <verweis norm="§ 68">68</verweis> bleibt unberührt.</satz>
+        <satz zahl="2">Der Vorbehalt gilt nicht für die §§ <verweis norm="§ 1">1</verweis> bis <verweis norm="§ 17">17</verweis> und <verweis norm="§ 31">31</verweis> bis <verweis norm="§ 36">36</verweis>. Das Zweite Kapitel des Zehnten Buches geht dessen Erstem Kapitel vor, soweit sich die Ermittlung des Sachverhaltes auf Sozialdaten erstreckt.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030020">
+      <bezeichnung>Zweiter Titel</bezeichnung>
+      <titel>Grundsätze des
+Leistungsrechts</titel>
+    </gliederung>
+    <norm id="38">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>Rechtsanspruch</titel>
+      <text>Auf Sozialleistungen besteht ein Anspruch, soweit nicht nach den besonderen Teilen dieses Gesetzbuchs die Leistungsträger ermächtigt sind, bei der Entscheidung über die Leistung nach ihrem Ermessen zu handeln.</text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Ermessensleistungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Sind die Leistungsträger ermächtigt, bei der Entscheidung über Sozialleistungen nach ihrem Ermessen zu handeln, haben sie ihr Ermessen entsprechend dem Zweck der Ermächtigung auszuüben und die gesetzlichen Grenzen des Ermessens einzuhalten.</satz>
+          <satz zahl="2">Auf pflichtgemäße Ausübung des Ermessens besteht ein Anspruch.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für Ermessensleistungen gelten die Vorschriften über Sozialleistungen, auf die ein Anspruch besteht, entsprechend, soweit sich aus den Vorschriften dieses Gesetzbuchs nichts Abweichendes ergibt.</absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Entstehen der Ansprüche</titel>
+      <text>
+        <absatz zahl="(1)">Ansprüche auf Sozialleistungen entstehen, sobald ihre im Gesetz oder auf Grund eines Gesetzes bestimmten Voraussetzungen vorliegen.</absatz>
+        <absatz zahl="(2)">Bei Ermessensleistungen ist der Zeitpunkt maßgebend, in dem die Entscheidung über die Leistung bekanntgegeben wird, es sei denn, daß in der Entscheidung ein anderer Zeitpunkt bestimmt ist.</absatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Fälligkeit</titel>
+      <text>Soweit die besonderen Teile dieses Gesetzbuchs keine Regelung enthalten, werden Ansprüche auf Sozialleistungen mit ihrem Entstehen fällig.</text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>Vorschüsse</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Besteht ein Anspruch auf Geldleistungen dem Grunde nach und ist zur Feststellung seiner Höhe voraussichtlich längere Zeit erforderlich, kann der zuständige Leistungsträger Vorschüsse zahlen, deren Höhe er nach pflichtgemäßem Ermessen bestimmt.</satz>
+          <satz zahl="2">Er hat Vorschüsse nach Satz 1 zu zahlen, wenn der Berechtigte es beantragt; die Vorschußzahlung beginnt spätestens nach Ablauf eines Kalendermonats nach Eingang des Antrags.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Vorschüsse sind auf die zustehende Leistung anzurechnen.</satz>
+          <satz zahl="2">Soweit sie diese übersteigen, sind sie vom Empfänger zu erstatten. § <verweis norm="§ 50">50</verweis> Abs. 4 des Zehnten Buches gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">Für die Stundung, Niederschlagung und den Erlaß des Erstattungsanspruchs gilt § <verweis norm="§ 76">76</verweis> Abs. 2 des Vierten Buches entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>Vorläufige Leistungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Besteht ein Anspruch auf Sozialleistungen und ist zwischen mehreren Leistungsträgern streitig, wer zur Leistung verpflichtet ist, kann der unter ihnen zuerst angegangene Leistungsträger vorläufig Leistungen erbringen, deren Umfang er nach pflichtgemäßen Ermessen bestimmt.</satz>
+          <satz zahl="2">Er hat Leistungen nach Satz 1 zu erbringen, wenn der Berechtigte es beantragt; die vorläufigen Leistungen beginnen spätestens nach Ablauf eines Kalendermonats nach Eingang des Antrags.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Leistungen nach Absatz 1 gilt § <verweis norm="§ 42">42</verweis> Abs. 2 und 3 entsprechend.</satz>
+          <satz zahl="2">Ein Erstattungsanspruch gegen den Empfänger steht nur dem zur Leistung verpflichteten Leistungsträger zu.</satz>
+        </absatz>
+        <absatz zahl="(3)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Verzinsung</titel>
+      <text>
+        <absatz zahl="(1)">Ansprüche auf Geldleistungen sind nach Ablauf eines Kalendermonats nach dem Eintritt ihrer Fälligkeit bis zum Ablauf des Kalendermonats vor der Zahlung mit vier vom Hundert zu verzinsen.</absatz>
+        <absatz zahl="(2)">Die Verzinsung beginnt frühestens nach Ablauf von sechs Kalendermonaten nach Eingang des vollständigen Leistungsantrags beim zuständigen Leistungsträger, beim Fehlen eines Antrags nach Ablauf eines Kalendermonats nach der Bekanntgabe der Entscheidung über die Leistung.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Verzinst werden volle Euro-Beträge.</satz>
+          <satz zahl="2">Dabei ist der Kalendermonat mit dreißig Tagen zugrunde zu legen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>§ 45</bezeichnung>
+      <titel>Verjährung</titel>
+      <text>
+        <absatz zahl="(1)">Ansprüche auf Sozialleistungen verjähren in vier Jahren nach Ablauf des Kalenderjahrs, in dem sie entstanden sind.</absatz>
+        <absatz zahl="(2)">Für die Hemmung, die Ablaufhemmung, den Neubeginn und die Wirkung der Verjährung gelten die Vorschriften des Bürgerlichen Gesetzbuchs sinngemäß.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Verjährung wird auch durch schriftlichen Antrag auf die Sozialleistung oder durch Erhebung eines Widerspruchs gehemmt.</satz>
+          <satz zahl="2">Die Hemmung endet sechs Monate nach Bekanntgabe der Entscheidung über den Antrag oder den Widerspruch.</satz>
+        </absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="46">
+      <bezeichnung>§ 46</bezeichnung>
+      <titel>Verzicht</titel>
+      <text>
+        <absatz zahl="(1)">Auf Ansprüche auf Sozialleistungen kann durch schriftliche Erklärung gegenüber dem Leistungsträger verzichtet werden; der Verzicht kann jederzeit mit Wirkung für die Zukunft widerrufen werden.</absatz>
+        <absatz zahl="(2)">Der Verzicht ist unwirksam, soweit durch ihn andere Personen oder Leistungsträger belastet oder Rechtsvorschriften umgangen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="47">
+      <bezeichnung>§ 47</bezeichnung>
+      <titel>Auszahlung von Geldleistungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Soweit die besonderen Teile dieses Gesetzbuchs keine Regelung enthalten, werden Geldleistungen kostenfrei auf das angegebene Konto bei einem Geldinstitut, für das die Verordnung (EU) Nr. 260/2012 des Europäischen Parlaments und des Rates vom 14. März 2012 zur Festlegung der technischen Vorschriften und der Geschäftsanforderungen für Überweisungen und Lastschriften in Euro und zur Änderung der Verordnung (EG) Nr. 924/2009 (ABl. L 94 vom 30.3.2012, S. 22), die zuletzt durch die Verordnung (EU) 2024/886 (ABl. L, 2024/886, 19.3.2024) geändert worden ist, gilt, überwiesen.</satz>
+          <satz zahl="2">Abweichend von Satz 1 werden Geldleistungen kostenfrei an den Wohnsitz oder gewöhnlichen Aufenthalt des Empfängers innerhalb des Geltungsbereiches der in Satz 1 genannten Verordnung übermittelt, wenn
+            <nummer zahl="1.">der Empfänger nachweist, dass ihm die Einrichtung eines Kontos bei einem Geldinstitut ohne eigenes Verschulden nicht möglich ist, oder</nummer>
+            <nummer zahl="2.">die Auszahlung im Einzelfall keinen Aufschub duldet.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Bei Zahlungen außerhalb des Geltungsbereiches der in Absatz 1 genannten Verordnung trägt der Leistungsträger die Kosten bis zu dem von ihm mit der Zahlung beauftragten Geldinstitut.</absatz>
+      </text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>§ 48</bezeichnung>
+      <titel>Auszahlung bei Verletzung der Unterhaltspflicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Laufende Geldleistungen, die der Sicherung des Lebensunterhalts zu dienen bestimmt sind, können in angemessener Höhe an den Ehegatten, den Lebenspartner oder die Kinder des Leistungsberechtigten ausgezahlt werden, wenn er ihnen gegenüber seiner gesetzlichen Unterhaltspflicht nicht nachkommt.</satz>
+          <satz zahl="2">Kindergeld, Kinderzuschläge und vergleichbare Rentenbestandteile (Geldleistungen für Kinder) können an Kinder, die bei der Festsetzung der Geldleistungen berücksichtigt werden, bis zur Höhe des Betrages, der sich bei entsprechender Anwendung des § <verweis norm="§ 54">54</verweis> Abs. 5 Satz 2 ergibt, ausgezahlt werden.</satz>
+          <satz zahl="3">Für das Kindergeld gilt dies auch dann, wenn der Kindergeldberechtigte mangels Leistungsfähigkeit nicht unterhaltspflichtig ist oder nur Unterhalt in Höhe eines Betrages zu leisten braucht, der geringer ist als das für die Auszahlung in Betracht kommende Kindergeld.</satz>
+          <satz zahl="4">Die Auszahlung kann auch an die Person oder Stelle erfolgen, die dem Ehegatten, dem Lebenspartner oder den Kindern Unterhalt gewährt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 Satz 1, 2 und 4 gilt entsprechend, wenn unter Berücksichtigung von Kindern, denen gegenüber der Leistungsberechtigte nicht kraft Gesetzes unterhaltspflichtig ist, Geldleistungen erbracht werden und der Leistungsberechtigte diese Kinder nicht unterhält.</absatz>
+      </text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>§ 49</bezeichnung>
+      <titel>Auszahlung bei Unterbringung</titel>
+      <text>
+        <absatz zahl="(1)">Ist ein Leistungsberechtigter auf Grund richterlicher Anordnung länger als einen Kalendermonat in einer Anstalt oder Einrichtung untergebracht, sind laufende Geldleistungen, die der Sicherung des Lebensunterhalts zu dienen bestimmt sind, an die Unterhaltsberechtigten auszuzahlen, soweit der Leistungsberechtigte kraft Gesetzes unterhaltspflichtig ist und er oder die Unterhaltsberechtigten es beantragen.</absatz>
+        <absatz zahl="(2)">Absatz 1 gilt entsprechend, wenn für Kinder, denen gegenüber der Leistungsberechtigte nicht kraft Gesetzes unterhaltspflichtig ist, Geldleistungen erbracht werden.</absatz>
+        <absatz zahl="(3)">§ <verweis norm="§ 48">48</verweis> Abs. 1 Satz 4 bleibt unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>§ 50</bezeichnung>
+      <titel>Überleitung bei Unterbringung</titel>
+      <text>
+        <absatz zahl="(1)">Ist der Leistungsberechtigte untergebracht (§ <verweis norm="§ 49">49</verweis> Abs. 1), kann die Stelle, der die Kosten der Unterbringung zur Last fallen, seine Ansprüche auf laufende Geldleistungen, die der Sicherung des Lebensunterhalts zu dienen bestimmt sind, durch schriftliche Anzeige an den zuständigen Leistungsträger auf sich überleiten.</absatz>
+        <absatz zahl="(2)">Die Anzeige bewirkt den Anspruchsübergang nur insoweit, als die Leistung nicht an Unterhaltsberechtigte oder die in § <verweis norm="§ 49">49</verweis> Abs. 2 genannten Kinder zu zahlen ist, der Leistungsberechtigte die Kosten der Unterbringung zu erstatten hat und die Leistung auf den für die Erstattung maßgebenden Zeitraum entfällt.</absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 gelten entsprechend, wenn für ein Kind (§ <verweis norm="§ 56">56</verweis> Abs. 1 Satz 1 Nr. 2, Abs. 2), das untergebracht ist (§ <verweis norm="§ 49">49</verweis> Abs. 1), ein Anspruch auf eine laufende Geldleistung besteht.</absatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>§ 51</bezeichnung>
+      <titel>Aufrechnung</titel>
+      <text>
+        <absatz zahl="(1)">Gegen Ansprüche auf Geldleistungen kann der zuständige Leistungsträger mit Ansprüchen gegen den Berechtigten aufrechnen, soweit die Ansprüche auf Geldleistungen nach § <verweis norm="§ 54">54</verweis> Abs. 2 und 4 pfändbar sind.</absatz>
+        <absatz zahl="(2)">Mit Ansprüchen auf Erstattung zu Unrecht erbrachter Sozialleistungen und mit Beitragsansprüchen nach diesem Gesetzbuch kann der zuständige Leistungsträger gegen Ansprüche auf laufende Geldleistungen bis zu deren Hälfte aufrechnen, wenn der Leistungsberechtigte nicht nachweist, dass er dadurch hilfebedürftig im Sinne der Vorschriften des Zwölften Buches über die Hilfe zum Lebensunterhalt oder der Grundsicherung für Arbeitsuchende nach dem Zweiten Buch wird.</absatz>
+      </text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>§ 52</bezeichnung>
+      <titel>Verrechnung</titel>
+      <text>Der für eine Geldleistung zuständige Leistungsträger kann mit Ermächtigung eines anderen Leistungsträgers dessen Ansprüche gegen den Berechtigten mit der ihm obliegenden Geldleistung verrechnen, soweit nach § <verweis norm="§ 51">51</verweis> die Aufrechnung zulässig ist.</text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>§ 53</bezeichnung>
+      <titel>Übertragung und Verpfändung</titel>
+      <text>
+        <absatz zahl="(1)">Ansprüche auf Dienst- und Sachleistungen können weder übertragen noch verpfändet werden.</absatz>
+        <absatz zahl="(2)">Ansprüche auf Geldleistungen können übertragen und verpfändet werden
+          <nummer zahl="1.">zur Erfüllung oder zur Sicherung von Ansprüchen auf Rückzahlung von Darlehen und auf Erstattung von Aufwendungen, die im Vorgriff auf fällig gewordene Sozialleistungen zu einer angemessenen Lebensführung gegeben oder gemacht worden sind oder,</nummer>
+          <nummer zahl="2.">wenn der zuständige Leistungsträger feststellt, daß die Übertragung oder Verpfändung im wohlverstandenen Interesse des Berechtigten liegt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Ansprüche auf laufende Geldleistungen, die der Sicherung des Lebensunterhalts zu dienen bestimmt sind, können in anderen Fällen übertragen und verpfändet werden, soweit sie den für Arbeitseinkommen geltenden unpfändbaren Betrag übersteigen.</absatz>
+        <absatz zahl="(4)">Der Leistungsträger ist zur Auszahlung an den neuen Gläubiger nicht vor Ablauf des Monats verpflichtet, der dem Monat folgt, in dem er von der Übertragung oder Verpfändung Kenntnis erlangt hat.</absatz>
+        <absatz zahl="(5)">Eine Übertragung oder Verpfändung von Ansprüchen auf Geldleistungen steht einer Aufrechnung oder Verrechnung auch dann nicht entgegen, wenn der Leistungsträger beim Erwerb des Anspruchs von der Übertragung oder Verpfändung Kenntnis hatte.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Soweit bei einer Übertragung oder Verpfändung Geldleistungen zu Unrecht erbracht worden sind, sind sowohl der Leistungsberechtigte als auch der neue Gläubiger als Gesamtschuldner dem Leistungsträger zur Erstattung des entsprechenden Betrages verpflichtet.</satz>
+          <satz zahl="2">Der Leistungsträger hat den Erstattungsanspruch durch Verwaltungsakt geltend zu machen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>§ 54</bezeichnung>
+      <titel>Pfändung</titel>
+      <text>
+        <absatz zahl="(1)">Ansprüche auf Dienst- und Sachleistungen können nicht gepfändet werden.</absatz>
+        <absatz zahl="(2)">Ansprüche auf einmalige Geldleistungen können nur gepfändet werden, soweit nach den Umständen des Falles, insbesondere nach den Einkommens- und Vermögensverhältnissen des Leistungsberechtigten, der Art des beizutreibenden Anspruchs sowie der Höhe und der Zweckbestimmung der Geldleistung, die Pfändung der Billigkeit entspricht.</absatz>
+        <absatz zahl="(3)">Unpfändbar sind Ansprüche auf
+          <nummer zahl="1.">Elterngeld bis zur Höhe der nach § <verweis norm="§ 10">10</verweis> des Bundeselterngeld- und Elternzeitgesetzes anrechnungsfreien Beträge sowie dem Erziehungsgeld vergleichbare Leistungen der Länder,</nummer>
+          <nummer zahl="2.">Mutterschaftsgeld nach § <verweis norm="§ 19">19</verweis> Absatz 1 des Mutterschutzgesetzes, soweit das Mutterschaftsgeld nicht aus einer Teilzeitbeschäftigung während der Elternzeit herrührt, bis zur Höhe des Elterngeldes nach § <verweis norm="§ 2">2</verweis> des Bundeselterngeld- und Elternzeitgesetzes, soweit es die anrechnungsfreien Beträge nach § <verweis norm="§ 10">10</verweis> des Bundeselterngeld- und Elternzeitgesetzes nicht übersteigt,</nummer>
+          <nummer zahl="2a.">Wohngeld, soweit nicht die Pfändung wegen Ansprüchen erfolgt, die Gegenstand der §§ <verweis gesetz="WoGG" normgeber="de-bund" norm="§ 9">9</verweis> und <verweis gesetz="WoGG" normgeber="de-bund" norm="§ 10">10</verweis> des Wohngeldgesetzes sind,</nummer>
+          <nummer zahl="3.">Geldleistungen, die dafür bestimmt sind, den durch einen Körper- oder Gesundheitsschaden bedingten Mehraufwand auszugleichen.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Im übrigen können Ansprüche auf laufende Geldleistungen wie Arbeitseinkommen gepfändet werden.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein Anspruch des Leistungsberechtigten auf Geldleistungen für Kinder (§ <verweis norm="§ 48">48</verweis> Abs. 1 Satz 2) kann nur wegen gesetzlicher Unterhaltsansprüche eines Kindes, das bei der Festsetzung der Geldleistungen berücksichtigt wird, gepfändet werden.</satz>
+          <satz zahl="2">Für die Höhe des pfändbaren Betrages bei Kindergeld gilt:
+            <nummer zahl="1.">
+              <satz zahl="1">Gehört das unterhaltsberechtigte Kind zum Kreis der Kinder, für die dem Leistungsberechtigten Kindergeld gezahlt wird, so ist eine Pfändung bis zu dem Betrag möglich, der bei gleichmäßiger Verteilung des Kindergeldes auf jedes dieser Kinder entfällt.</satz>
+              <satz zahl="2">Ist das Kindergeld durch die Berücksichtigung eines weiteren Kindes erhöht, für das einer dritten Person Kindergeld oder dieser oder dem Leistungsberechtigten eine andere Geldleistung für Kinder zusteht, so bleibt der Erhöhungsbetrag bei der Bestimmung des pfändbaren Betrages des Kindergeldes nach Satz 1 außer Betracht.</satz>
+            </nummer>
+            <nummer zahl="2.">Der Erhöhungsbetrag (Nummer 1 Satz 2) ist zugunsten jedes bei der Festsetzung des Kindergeldes berücksichtigten unterhaltsberechtigten Kindes zu dem Anteil pfändbar, der sich bei gleichmäßiger Verteilung auf alle Kinder, die bei der Festsetzung des Kindergeldes zugunsten des Leistungsberechtigten berücksichtigt werden, ergibt.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(6)">In den Fällen der Absätze 2, 4 und 5 gilt § <verweis norm="§ 53">53</verweis> Abs. 6 entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="55" status="weggefallen">
+      <bezeichnung>§ 55</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="56">
+      <bezeichnung>§ 56</bezeichnung>
+      <titel>Sonderrechtsnachfolge</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Fällige Ansprüche auf laufende Geldleistungen stehen beim Tod des Berechtigten nacheinander
+            <nummer zahl="1.">dem Ehegatten,</nummer>
+            <nummer zahl="1a.">dem Lebenspartner,</nummer>
+            <nummer zahl="2.">den Kindern,</nummer>
+            <nummer zahl="3.">den Eltern,</nummer>
+            <nummer zahl="4.">dem Haushaltsführer</nummer>
+zu, wenn diese mit dem Berechtigten zur Zeit seines Todes in einem gemeinsamen Haushalt gelebt haben oder von ihm wesentlich unterhalten worden sind.
+          </satz>
+          <satz zahl="2">Mehreren Personen einer Gruppe stehen die Ansprüche zu gleichen Teilen zu.</satz>
+        </absatz>
+        <absatz zahl="(2)">Als Kinder im Sinne des Absatzes 1 Satz 1 Nr. 2 gelten auch
+          <nummer zahl="1.">Stiefkinder und Enkel, die in den Haushalt des Berechtigten aufgenommen sind,</nummer>
+          <nummer zahl="2.">Pflegekinder (Personen, die mit dem Berechtigten durch ein auf längere Dauer angelegtes Pflegeverhältnis mit häuslicher Gemeinschaft wie Kinder mit Eltern verbunden sind),</nummer>
+          <nummer zahl="3.">Geschwister des Berechtigten, die in seinen Haushalt aufgenommen worden sind.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Als Eltern im Sinne des Absatzes 1 Satz 1 Nr. 3 gelten auch
+          <nummer zahl="1.">sonstige Verwandte der geraden aufsteigenden Linie,</nummer>
+          <nummer zahl="2.">Stiefeltern,</nummer>
+          <nummer zahl="3.">Pflegeeltern (Personen, die den Berechtigten als Pflegekind aufgenommen haben).</nummer>
+        </absatz>
+        <absatz zahl="(4)">Haushaltsführer im Sinne des Absatzes 1 Satz 1 Nr. 4 ist derjenige Verwandte oder Verschwägerte, der an Stelle des verstorbenen oder geschiedenen oder an der Führung des Haushalts aus gesundheitlichen Gründen dauernd gehinderten Ehegatten oder Lebenspartners den Haushalt des Berechtigten mindestens ein Jahr lang vor dessen Tod geführt hat und von diesem überwiegend unterhalten worden ist.</absatz>
+      </text>
+    </norm>
+    <norm id="57">
+      <bezeichnung>§ 57</bezeichnung>
+      <titel>Verzicht und Haftung des Sonderrechtsnachfolgers</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der nach § <verweis norm="§ 56">56</verweis> Berechtigte kann auf die Sonderrechtsnachfolge innerhalb von sechs Wochen nach ihrer Kenntnis durch schriftliche Erklärung gegenüber dem Leistungsträger verzichten.</satz>
+          <satz zahl="2">Verzichtet er innerhalb dieser Frist, gelten die Ansprüche als auf ihn nicht übergegangen.</satz>
+          <satz zahl="3">Sie stehen den Personen zu, die ohne den Verzichtenden nach § <verweis norm="§ 56">56</verweis> berechtigt wären.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Soweit Ansprüche auf den Sonderrechtsnachfolger übergegangen sind, haftet er für die nach diesem Gesetzbuch bestehenden Verbindlichkeiten des Verstorbenen gegenüber dem für die Ansprüche zuständigen Leistungsträger.</satz>
+          <satz zahl="2">Insoweit entfällt eine Haftung des Erben.</satz>
+          <satz zahl="3">Eine Aufrechnung und Verrechnung nach den §§ <verweis norm="§ 51">51</verweis> und <verweis norm="§ 52">52</verweis> ist ohne die dort genannten Beschränkungen der Höhe zulässig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="58">
+      <bezeichnung>§ 58</bezeichnung>
+      <titel>Vererbung</titel>
+      <text>
+        <satz zahl="1">Soweit fällige Ansprüche auf Geldleistungen nicht nach den §§ <verweis norm="§ 56">56</verweis> und <verweis norm="§ 57">57</verweis> einem Sonderrechtsnachfolger zustehen, werden sie nach den Vorschriften des Bürgerlichen Gesetzbuchs vererbt.</satz>
+        <satz zahl="2">Der Fiskus als gesetzlicher Erbe kann die Ansprüche nicht geltend machen.</satz>
+      </text>
+    </norm>
+    <norm id="59">
+      <bezeichnung>§ 59</bezeichnung>
+      <titel>Ausschluß der Rechtsnachfolge</titel>
+      <text>
+        <satz zahl="1">Ansprüche auf Dienst- und Sachleistungen erlöschen mit dem Tod des Berechtigten.</satz>
+        <satz zahl="2">Ansprüche auf Geldleistungen erlöschen nur, wenn sie im Zeitpunkt des Todes des Berechtigten weder festgestellt sind noch ein Verwaltungsverfahren über sie anhängig ist.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030030">
+      <bezeichnung>Dritter Titel</bezeichnung>
+      <titel>Mitwirkung des
+Leistungsberechtigten</titel>
+    </gliederung>
+    <norm id="60">
+      <bezeichnung>§ 60</bezeichnung>
+      <titel>Angabe von Tatsachen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wer Sozialleistungen beantragt oder erhält, hat
+            <nummer zahl="1.">alle Tatsachen anzugeben, die für die Leistung erheblich sind, und auf Verlangen des zuständigen Leistungsträgers der Erteilung der erforderlichen Auskünfte durch Dritte zuzustimmen,</nummer>
+            <nummer zahl="2.">Änderungen in den Verhältnissen, die für die Leistung erheblich sind oder über die im Zusammenhang mit der Leistung Erklärungen abgegeben worden sind, unverzüglich mitzuteilen,</nummer>
+            <nummer zahl="3.">Beweismittel zu bezeichnen und auf Verlangen des zuständigen Leistungsträgers Beweisurkunden vorzulegen oder ihrer Vorlage zuzustimmen.</nummer>
+          </satz>
+          <satz zahl="2">Satz 1 gilt entsprechend für denjenigen, der Leistungen zu erstatten hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden.</satz>
+          <satz zahl="2">Soweit diese Vordrucke als elektronische Formulare über öffentlich zugängliche Netze oder in einem Eingabegerät zur Verfügung stehen, sollen diese vorrangig benutzt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="61">
+      <bezeichnung>§ 61</bezeichnung>
+      <titel>Persönliches Erscheinen</titel>
+      <text>Wer Sozialleistungen beantragt oder erhält, soll auf Verlangen des zuständigen Leistungsträgers zur mündlichen Erörterung des Antrags oder zur Vornahme anderer für die Entscheidung über die Leistung notwendiger Maßnahmen persönlich erscheinen.</text>
+    </norm>
+    <norm id="62">
+      <bezeichnung>§ 62</bezeichnung>
+      <titel>Untersuchungen</titel>
+      <text>Wer Sozialleistungen beantragt oder erhält, soll sich auf Verlangen des zuständigen Leistungsträgers ärztlichen und psychologischen Untersuchungsmaßnahmen unterziehen, soweit diese für die Entscheidung über die Leistung erforderlich sind.</text>
+      <fussnoten>(+++ § 62: Zur Anwendung vgl. § 42f Abs. 2 SGB 8 +++)</fussnoten>
+    </norm>
+    <norm id="63">
+      <bezeichnung>§ 63</bezeichnung>
+      <titel>Heilbehandlung</titel>
+      <text>Wer wegen Krankheit oder Behinderung Sozialleistungen beantragt oder erhält, soll sich auf Verlangen des zuständigen Leistungsträgers einer Heilbehandlung unterziehen, wenn zu erwarten ist, daß sie eine Besserung seines Gesundheitszustands herbeiführen oder eine Verschlechterung verhindern wird.</text>
+    </norm>
+    <norm id="64">
+      <bezeichnung>§ 64</bezeichnung>
+      <titel>Leistungen zur Teilhabe am Arbeitsleben</titel>
+      <text>Wer wegen Minderung der Erwerbsfähigkeit, anerkannten Schädigungsfolgen oder wegen Arbeitslosigkeit Sozialleistungen beantragt oder erhält, soll auf Verlangen des zuständigen Leistungsträgers an Leistungen zur Teilhabe am Arbeitsleben teilnehmen, wenn bei angemessener Berücksichtigung seiner beruflichen Neigung und seiner Leistungsfähigkeit zu erwarten ist, daß sie seine Erwerbs- oder Vermittlungsfähigkeit auf Dauer fördern oder erhalten werden.</text>
+    </norm>
+    <norm id="65">
+      <bezeichnung>§ 65</bezeichnung>
+      <titel>Grenzen der Mitwirkung</titel>
+      <text>
+        <absatz zahl="(1)">Die Mitwirkungspflichten nach den §§ <verweis norm="§ 60">60</verweis> bis <verweis norm="§ 64">64</verweis> bestehen nicht, soweit
+          <nummer zahl="1.">ihre Erfüllung nicht in einem angemessenen Verhältnis zu der in Anspruch genommenen Sozialleistung oder ihrer Erstattung steht oder</nummer>
+          <nummer zahl="2.">ihre Erfüllung dem Betroffenen aus einem wichtigen Grund nicht zugemutet werden kann oder</nummer>
+          <nummer zahl="3.">der Leistungsträger sich durch einen geringeren Aufwand als der Antragsteller oder Leistungsberechtigte die erforderlichen Kenntnisse selbst beschaffen kann.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Behandlungen und Untersuchungen,
+          <nummer zahl="1.">bei denen im Einzelfall ein Schaden für Leben oder Gesundheit nicht mit hoher Wahrscheinlichkeit ausgeschlossen werden kann,</nummer>
+          <nummer zahl="2.">die mit erheblichen Schmerzen verbunden sind oder</nummer>
+          <nummer zahl="3.">die einen erheblichen Eingriff in die körperliche Unversehrtheit bedeuten,</nummer>
+können abgelehnt werden.
+        </absatz>
+        <absatz zahl="(3)">Angaben, die dem Antragsteller, dem Leistungsberechtigten oder ihnen nahestehende Personen (§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 383">383</verweis> Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung) die Gefahr zuziehen würde, wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden, können verweigert werden.</absatz>
+      </text>
+      <fussnoten>(+++ § 65: Zur Anwendung vgl. § 42f Abs. SGB 8 +++) (+++ § 65 Abs. 1 u. 3: Zur Anwendung vgl. § 8 Abs. 1a BEEG F. v. 18.12.2014 +++)</fussnoten>
+    </norm>
+    <norm id="65a">
+      <bezeichnung>§ 65a</bezeichnung>
+      <titel>Aufwendungsersatz</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wer einem Verlangen des zuständigen Leistungsträgers nach den §§ <verweis norm="§ 61">61</verweis> oder <verweis norm="§ 62">62</verweis> nachkommt, kann auf Antrag Ersatz seiner notwendigen Auslagen und seines Verdienstausfalls in angemessenem Umfang erhalten.</satz>
+          <satz zahl="2">Bei einem Verlangen des zuständigen Leistungsträgers nach § <verweis norm="§ 61">61</verweis> sollen Aufwendungen nur in Härtefällen ersetzt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt auch, wenn der zuständige Leistungsträger ein persönliches Erscheinen oder eine Untersuchung nachträglich als notwendig anerkennt.</absatz>
+      </text>
+    </norm>
+    <norm id="66">
+      <bezeichnung>§ 66</bezeichnung>
+      <titel>Folgen fehlender Mitwirkung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Kommt derjenige, der eine Sozialleistung beantragt oder erhält, seinen Mitwirkungspflichten nach § <verweis norm="§ 60">60</verweis> Absatz 1, den §§ <verweis norm="§ 61">61</verweis>, <verweis norm="§ 62">62</verweis> und <verweis norm="§ 65">65</verweis> nicht nach und wird hierdurch die Aufklärung des Sachverhalts erheblich erschwert, kann der Leistungsträger ohne weitere Ermittlungen die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen, soweit die Voraussetzungen der Leistung nicht nachgewiesen sind.</satz>
+          <satz zahl="2">Dies gilt entsprechend, wenn der Antragsteller oder Leistungsberechtigte in anderer Weise absichtlich die Aufklärung des Sachverhalts erheblich erschwert.</satz>
+        </absatz>
+        <absatz zahl="(2)">Kommt derjenige, der eine Sozialleistung wegen Pflegebedürftigkeit, wegen Arbeitsunfähigkeit, wegen Gefährdung oder Minderung der Erwerbsfähigkeit, anerkannten Schädigungsfolgen oder wegen Arbeitslosigkeit beantragt oder erhält, seinen Mitwirkungspflichten nach den §§ <verweis norm="§ 62">62</verweis> bis <verweis norm="§ 65">65</verweis> nicht nach und ist unter Würdigung aller Umstände mit Wahrscheinlichkeit anzunehmen, daß deshalb die Fähigkeit zur selbständigen Lebensführung, die Arbeits-, Erwerbs- oder Vermittlungsfähigkeit beeinträchtigt oder nicht verbessert wird, kann der Leistungsträger die Leistung bis zur Nachholung der Mitwirkung ganz oder teilweise versagen oder entziehen.</absatz>
+        <absatz zahl="(3)">Sozialleistungen dürfen wegen fehlender Mitwirkung nur versagt oder entzogen werden, nachdem der Leistungsberechtigte auf diese Folge schriftlich hingewiesen worden ist und seiner Mitwirkungspflicht nicht innerhalb einer ihm gesetzten angemessenen Frist nachgekommen ist.</absatz>
+      </text>
+    </norm>
+    <norm id="67">
+      <bezeichnung>§ 67</bezeichnung>
+      <titel>Nachholung der Mitwirkung</titel>
+      <text>Wird die Mitwirkung nachgeholt und liegen die Leistungsvoraussetzungen vor, kann der Leistungsträger Sozialleistungen, die er nach § <verweis norm="§ 66">66</verweis> versagt oder entzogen hat, nachträglich ganz oder teilweise erbringen.</text>
+      <fussnoten>(+++ § 67: Zur Anwendung vgl. § 42f Abs. 2 SGB 8 +++)</fussnoten>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Vierter Abschnitt</bezeichnung>
+      <titel>Übergangs- und Schlussvorschriften</titel>
+    </gliederung>
+    <norm id="68">
+      <bezeichnung>§ 68</bezeichnung>
+      <titel>Besondere Teile dieses Gesetzbuches</titel>
+      <text>Bis zu ihrer Einordnung in dieses Gesetzbuch gelten die nachfolgenden Gesetze mit den zu ihrer Ergänzung und Änderung erlassenen Gesetzen als dessen besondere Teile:
+        <nummer zahl="1.">das Bundesausbildungsförderungsgesetz,</nummer>
+        <nummer zahl="2.">(aufgehoben)</nummer>
+        <nummer zahl="3.">die Reichsversicherungsordnung,</nummer>
+        <nummer zahl="4.">das Gesetz über die Alterssicherung der Landwirte,</nummer>
+        <nummer zahl="5.">(weggefallen)</nummer>
+        <nummer zahl="6.">das Zweite Gesetz über die Krankenversicherung der Landwirte,</nummer>
+        <nummer zahl="7.">Gesetze, die eine entsprechende Anwendung der Leistungsvorschriften des Vierzehnten Buches vorsehen, insbesondere
+          <litera buchstabe="a)">§ <verweis norm="§ 59">59</verweis> Absatz 1 des Bundesgrenzschutzgesetzes,</litera>
+          <litera buchstabe="b)">die §§ <verweis norm="§ 4">4</verweis> und <verweis norm="§ 5">5</verweis> des Häftlingshilfegesetzes,</litera>
+          <litera buchstabe="c)">die §§ <verweis norm="§ 21">21</verweis> und <verweis norm="§ 22">22</verweis> des Strafrechtlichen Rehabilitierungsgesetzes sowie</litera>
+          <litera buchstabe="d)">die §§ <verweis norm="§ 3">3</verweis> und <verweis norm="§ 4">4</verweis> des Verwaltungsrechtlichen Rehabilitierungsgesetzes,</litera>
+        </nummer>
+        <nummer zahl="8.">(weggefallen)</nummer>
+        <nummer zahl="9.">das Bundeskindergeldgesetz,</nummer>
+        <nummer zahl="10.">das Wohngeldgesetz,</nummer>
+        <nummer zahl="11.">(weggefallen)</nummer>
+        <nummer zahl="12.">das Adoptionsvermittlungsgesetz,</nummer>
+        <nummer zahl="13.">(aufgehoben)</nummer>
+        <nummer zahl="14.">das Unterhaltsvorschussgesetz,</nummer>
+        <nummer zahl="15.">der Erste und Zweite Abschnitt des Bundeselterngeld- und Elternzeitgesetzes,</nummer>
+        <nummer zahl="16.">das Altersteilzeitgesetz,</nummer>
+        <nummer zahl="17.">der Fünfte Abschnitt des Schwangerschaftskonfliktgesetzes,</nummer>
+        <nummer zahl="18.">das Soldatenentschädigungsgesetz.</nummer>
+      </text>
+    </norm>
+    <norm id="69">
+      <bezeichnung>§ 69</bezeichnung>
+      <titel>Stadtstaaten-Klausel</titel>
+      <text>Die Senate der Länder Berlin, Bremen und Hamburg werden ermächtigt, die Vorschriften dieses Buches über die Zuständigkeit von Behörden dem besonderen Verwaltungsaufbau ihrer Länder anzupassen.</text>
+    </norm>
+    <norm id="70">
+      <bezeichnung>§ 70</bezeichnung>
+      <titel>Überleitungsvorschrift zum Verjährungsrecht</titel>
+      <text>Artikel <verweis gesetz="EGBGB" normgeber="de-bund" norm="Art. 229">229</verweis> § <verweis gesetz="EGBGB" normgeber="de-bund" norm="Art. 229 § 6">6</verweis> Abs. 1 und 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche gilt entsprechend bei der Anwendung des § <verweis norm="§ 45">45</verweis> Abs. 2 und 3 in der seit dem 1. Januar 2002 geltenden Fassung.</text>
+    </norm>
+    <norm id="71">
+      <bezeichnung>§ 71</bezeichnung>
+      <titel>Überleitungsvorschrift zur Übertragung, Verpfändung und Pfändung</titel>
+      <text>§ <verweis norm="§ 53">53</verweis> Abs. 6 und § <verweis norm="§ 54">54</verweis> Abs. 6 sind nur auf Geldleistungen anzuwenden, soweit diese nach dem 30. März 2005 ganz oder teilweise zu Unrecht erbracht werden.</text>
+    </norm>
+    <norm id="72" status="weggefallen">
+      <bezeichnung>§ 72</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+  </inhalt>
+</gesetz>

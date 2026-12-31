@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung über die Führung des Schuldnerverzeichnisses</langtitel>
+    <kurztitel>SchuFV</kurztitel>
+    <fundstelle>BGBl I 2012, 1654</fundstelle>
+    <ausfertigung>2012-07-26</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 11 G v. 20.11.2019 I 1724</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2026-12-31T04:01:12Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="Eingangsformel">
+      <bezeichnung>Eingangsformel</bezeichnung>
+      <text>Auf Grund des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882h">882h</verweis> Absatz 3 der Zivilprozessordnung, der durch Artikel <verweis norm="Art. 1">1</verweis> Nummer 17 des Gesetzes vom 29. Juli 2009 (BGBl. I S. 2258) eingefügt worden ist, verordnet das Bundesministerium der Justiz:</text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Das Schuldnerverzeichnis</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Inhalt des Schuldnerverzeichnisses</titel>
+      <text>
+        <absatz zahl="(1)">In das Schuldnerverzeichnis werden die in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> Absatz 2 und 3 der Zivilprozessordnung angegebenen Daten eingetragen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Offenbare Unrichtigkeiten der Bezeichnung des Schuldners in den Eintragungsanordnungen nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> Absatz 3 Nummer 2 bis 4 der Zivilprozessordnung können bei Eintragung im Schuldnerverzeichnis berichtigt werden.</satz>
+          <satz zahl="2">Ist dem zentralen Vollstreckungsgericht bekannt, dass die Eintragungsanordnung fehlerbehaftet ist, berichtigt es den Inhalt der Eintragung von Amts wegen und benachrichtigt den Einsender von der Berichtigung.</satz>
+          <satz zahl="3">Im Übrigen nimmt das zentrale Vollstreckungsgericht die Eintragung ohne inhaltliche Überprüfung vor.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Form und Übermittlung von Eintragungsanordnungen und Entscheidungen</titel>
+    </gliederung>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Übermittlung von Eintragungsanordnungen und Entscheidungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Eintragungsanordnung erfolgt durch die in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung genannten Stellen.</satz>
+          <satz zahl="2">Die Eintragungsanordnung ist dem zentralen Vollstreckungsgericht elektronisch zu übermitteln.</satz>
+          <satz zahl="3">Die Übermittlung der Daten erfolgt bundesweit einheitlich durch ein geeignetes Transportprotokoll sowie in einheitlich strukturierten Datensätzen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei der Datenübermittlung an das zentrale Vollstreckungsgericht und bei der Weitergabe an eine andere Stelle im Sinne des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882h">882h</verweis> Absatz 2 der Zivilprozessordnung sind geeignete technische und organisatorische Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen, die insbesondere gewährleisten, dass
+            <nummer zahl="1.">nur Befugte personenbezogene Daten zur Kenntnis nehmen können (Vertraulichkeit),</nummer>
+            <nummer zahl="2.">personenbezogene Daten während der Verarbeitung unversehrt, vollständig und aktuell bleiben (Integrität),</nummer>
+            <nummer zahl="3.">personenbezogene Daten zeitgerecht zur Verfügung stehen und ordnungsgemäß verarbeitet werden können (Verfügbarkeit),</nummer>
+            <nummer zahl="4.">personenbezogene Daten jederzeit ihrem Ursprung zugeordnet werden können (Authentizität),</nummer>
+            <nummer zahl="5.">festgestellt werden kann, wer wann welche personenbezogenen Daten in welcher Weise verarbeitet hat (Revisionsfähigkeit), und</nummer>
+            <nummer zahl="6.">die Verfahrensweisen bei der Verarbeitung personenbezogener Daten vollständig, aktuell und in einer Weise dokumentiert sind, dass sie in zumutbarer Zeit nachvollzogen werden können (Transparenz).</nummer>
+          </satz>
+          <satz zahl="2">Werden zur Übermittlung öffentliche Telekommunikationsnetze genutzt, ist ein geeignetes Verschlüsselungsverfahren zu verwenden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Vor der elektronischen Übermittlung von Eintragungsanordnungen ist durch geeignete technische Maßnahmen zu gewährleisten, dass überprüfbar ist, wer die Daten übermittelt und empfängt.</absatz>
+        <absatz zahl="(4)">Absatz 1 Satz 2 und 3 sowie die Absätze 2 und 3 gelten entsprechend für die elektronische Übermittlung von Entscheidungen im Sinne des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882h">882h</verweis> Absatz 3 Satz 1 der Zivilprozessordnung.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Vollziehung von Eintragungsanordnungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das zentrale Vollstreckungsgericht prüft elektronisch übermittelte Eintragungsanordnungen daraufhin, ob die elektronische Übermittlung die Anforderungen des § <verweis norm="§ 2">2</verweis> Absatz 2 und 3 erfüllt.</satz>
+          <satz zahl="2">Das Ergebnis der Prüfung ist zu protokollieren.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Erfüllt die elektronische Übermittlung der Eintragungsanordnung die Anforderungen des § <verweis norm="§ 2">2</verweis> Absatz 2 und 3, trägt das zentrale Vollstreckungsgericht die in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> Absatz 2 und 3 der Zivilprozessordnung angegebenen Daten in das Schuldnerverzeichnis ein.</satz>
+          <satz zahl="2">Das zentrale Vollstreckungsgericht informiert den Einsender unverzüglich über die Eintragung.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Erfüllt die elektronische Übermittlung der Eintragungsanordnung die Anforderungen des § <verweis norm="§ 2">2</verweis> Absatz 2 und 3 nicht, trägt das zentrale Vollstreckungsgericht die in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> Absatz 2 und 3 der Zivilprozessordnung angegebenen Daten nicht in das Schuldnerverzeichnis ein und teilt dem Einsender dies unter Angabe der Gründe mit.</satz>
+          <satz zahl="2">Der Einsender veranlasst eine erneute elektronische Übermittlung einer Eintragungsanordnung, die den Anforderungen des § <verweis norm="§ 2">2</verweis> Absatz 2 und 3 entspricht.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Absätze 1 bis 3 gelten entsprechend für die elektronische Übermittlung von Entscheidungen im Sinne des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882h">882h</verweis> Absatz 3 Satz 1 der Zivilprozessordnung.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Löschung von Eintragungen</titel>
+      <text>
+        <absatz zahl="(1)">Das zentrale Vollstreckungsgericht löscht eine Eintragung im Schuldnerverzeichnis nach dem Ablauf von drei Jahren seit dem Tag der Eintragungsanordnung.</absatz>
+        <absatz zahl="(2)">Das zentrale Vollstreckungsgericht löscht eine Eintragung im Schuldnerverzeichnis außerdem, wenn
+          <nummer zahl="1.">die vollständige Befriedigung des Gläubigers nachgewiesen ist,</nummer>
+          <nummer zahl="2.">das Fehlen oder der Wegfall des Eintragungsgrundes bekannt ist oder</nummer>
+          <nummer zahl="3.">die Ausfertigung einer vollstreckbaren Entscheidung vorgelegt wird, aus der sich ergibt, dass die Eintragungsanordnung aufgehoben oder einstweilen ausgesetzt ist.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Einsicht in das Schuldnerverzeichnis</titel>
+    </gliederung>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Einsichtsberechtigung</titel>
+      <text>Einsichtsberechtigt ist jeder, der darlegt, Angaben nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> der Zivilprozessordnung zu benötigen
+        <nummer zahl="1.">für Zwecke der Zwangsvollstreckung;</nummer>
+        <nummer zahl="2.">um gesetzliche Pflichten zur Prüfung der wirtschaftlichen Zuverlässigkeit zu erfüllen;</nummer>
+        <nummer zahl="3.">um Voraussetzungen für die Gewährung von öffentlichen Leistungen zu prüfen;</nummer>
+        <nummer zahl="4.">um wirtschaftliche Nachteile abzuwenden, die daraus entstehen können, dass Schuldner ihren Zahlungsverpflichtungen nicht nachkommen;</nummer>
+        <nummer zahl="5.">für Zwecke der Strafverfolgung und der Strafvollstreckung;</nummer>
+        <nummer zahl="6.">zur Auskunft über ihn selbst betreffende Eintragungen;</nummer>
+        <nummer zahl="7.">für Zwecke der Dienstaufsicht über Justizbedienstete, die mit dem Schuldnerverzeichnis befasst sind.</nummer>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Einsichtnahme</titel>
+      <text>
+        <absatz zahl="(1)">Die Einsichtnahme in das Schuldnerverzeichnis erfolgt über ein zentrales und länderübergreifendes elektronisches Informations- und Kommunikationssystem der Länder im Internet.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Einsichtnahme in das Schuldnerverzeichnis wird nur registrierten Nutzern gewährt.</satz>
+          <satz zahl="2">Die jeweilige Einsichtnahme ist erst nach Darlegung des Verwendungszwecks nach § <verweis norm="§ 5">5</verweis> Nummer 1 bis 7 zu ermöglichen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bei jeder Einsichtnahme ist der Abrufvorgang so zu protokollieren, dass feststellbar ist, ob das Datenverarbeitungssystem befugt genutzt worden ist.</satz>
+          <satz zahl="2">Zu protokollieren sind:
+            <nummer zahl="1.">die zur Abfrage verwendeten Daten nach Absatz 2 Satz 2,</nummer>
+            <nummer zahl="2.">das Datum und die Uhrzeit der Einsichtnahme,</nummer>
+            <nummer zahl="3.">die Identität der abfragenden Person,</nummer>
+            <nummer zahl="4.">welche Datensätze nach § <verweis norm="§ 3">3</verweis> Absatz 2 betroffen sind.</nummer>
+          </satz>
+          <satz zahl="3">Die protokollierten Daten nach Satz 2 dürfen nur zu Datenschutzzwecken, für gerichtliche Verfahren oder Strafverfahren verwendet werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die gespeicherten Abrufprotokolle werden nach sechs Monaten gelöscht.</satz>
+          <satz zahl="2">Ausgenommen von der Löschung nach sechs Monaten sind gespeicherte Daten, die in einem eingeleiteten Verfahren zur Datenschutzaufsicht, einem gerichtlichen Verfahren oder Strafverfahren benötigt werden.</satz>
+          <satz zahl="3">Diese Daten sind nach dem endgültigen Abschluss dieser Verfahren zu löschen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Registrierung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Identifikation der Nutzungsberechtigten ist durch geeignete Registrierungsverfahren sicherzustellen.</satz>
+          <satz zahl="2">Sie erfolgt durch das für den Wohnsitz oder Sitz des Einsichtsberechtigten zuständige zentrale Vollstreckungsgericht oder über die nach § <verweis norm="§ 802k">802k</verweis> Absatz 3 Satz 3 in Verbindung mit § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882h">882h</verweis> Absatz 2 der Zivilprozessordnung beauftragte Stelle.</satz>
+          <satz zahl="3">Hat ein Nutzungsberechtigter im Inland keinen Wohnsitz oder Sitz, erfolgt die Registrierung durch ein zentrales Vollstreckungsgericht nach Wahl des Nutzungsberechtigten.</satz>
+          <satz zahl="4">Juristische Personen werden zusammen mit den für sie handelnden natürlichen Personen registriert.</satz>
+          <satz zahl="5">Bei der Registrierung von natürlichen Personen nach Satz 4 ist das Identifikationsmerkmal der juristischen Person zu ergänzen.</satz>
+          <satz zahl="6">Behörden und Gerichte können gesondert registriert werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das elektronische Registrierungsverfahren hat insbesondere die Identifikationsmöglichkeit durch Angabe und Überprüfung der Personendaten mittels elektronischen Identitätsnachweises nach § <verweis norm="§ 18">18</verweis> des Personalausweisgesetzes, nach § <verweis norm="§ 12">12</verweis> des eID-Karte-Gesetzes oder nach § <verweis norm="§ 78">78</verweis> Absatz 5 des Aufenthaltsgesetzes bereitzustellen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Registrierung erfolgt nur, wenn der Nutzungsberechtigte zuvor sein Einverständnis erklärt hat, dass sämtliche Abrufvorgänge gemäß § <verweis norm="§ 6">6</verweis> Absatz 3 gespeichert und verwendet werden dürfen.</satz>
+          <satz zahl="2">Satz 1 gilt nicht für Behörden und Gerichte.</satz>
+          <satz zahl="3">Die Registrierung ist abgeschlossen, wenn das zentrale Vollstreckungsgericht dem Nutzungsberechtigten die Zugangsdaten für das zentrale und länderübergreifende elektronische Informations- und Kommunikationssystem nach § <verweis norm="§ 6">6</verweis> Absatz 1 übermittelt.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Das Registrierungsverfahren für die nach § <verweis norm="§ 5">5</verweis> Nutzungsberechtigten kann über ein zentrales und länderübergreifendes elektronisches Informations- und Kommunikationssystem im Internet oder ein anderes System, das die Identifikation des Nutzungsberechtigten sicherstellt, erfolgen.</satz>
+          <satz zahl="2">Die zentralen Vollstreckungsgerichte veröffentlichen, unter welcher elektronischen Adresse das zentrale länderübergreifende elektronische Informations- und Kommunikationssystem zur Verfügung steht.</satz>
+        </absatz>
+        <absatz zahl="(5)">Ist es dem Nutzungsberechtigten nicht möglich, ein elektronisches Registrierungsverfahren nach Absatz 4 zu nutzen, kann die Registrierung durch ein geeignetes nichtelektronisches Registrierungsverfahren bei dem zuständigen zentralen Vollstreckungsgericht erfolgen.</absatz>
+      </text>
+      <fussnoten>(+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 (Verschiebung d. Inkrafttretens zum 1.11.2020) durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 mWv 26.11.2019 ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)</fussnoten>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Abfragedatenübermittlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei der Einsichtnahme in das Schuldnerverzeichnis erfolgt die elektronische Übermittlung der Daten bundesweit einheitlich durch ein geeignetes Transportprotokoll sowie in einheitlich strukturierten Datensätzen.</satz>
+          <satz zahl="2">Bei der elektronischen Übermittlung sind durch geeignete technische und organisatorische Maßnahmen der Datenschutz und die Datensicherheit zu gewährleisten. § <verweis norm="§ 2">2</verweis> Absatz 2 und 3 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eine Übermittlung von Daten an den Nutzer erfolgt, wenn dieser mindestens folgende Suchkriterien angibt:
+            <nummer zahl="1.">den Namen und Vornamen des Schuldners oder die Firma des Schuldners und</nummer>
+            <nummer zahl="2.">den Wohnsitz des Schuldners oder den Ort, an dem der Schuldner seinen Sitz hat.</nummer>
+          </satz>
+          <satz zahl="2">Vorbehaltlich der Absätze 3 und 4 wird nicht mehr als ein Datensatz übermittelt.</satz>
+          <satz zahl="3">Der Datensatz enthält die in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882b">882b</verweis> Absatz 2 und 3 der Zivilprozessordnung angegebenen personenbezogenen Daten des Schuldners.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Sind zu einer Abfrage gemäß Absatz 2 mehrere Datensätze vorhanden, hat der Nutzer zusätzlich das Geburtsdatum des Schuldners einzugeben.</satz>
+          <satz zahl="2">Sind dann weiterhin mehrere Treffer vorhanden, sind diese gemeinsam zu übermitteln (übermittelter Datensatz).</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Kann der Nutzer abweichend von der Abfrage gemäß den Absätzen 2 und 3 Familiennamen, Vornamen und Geburtsdatum des Schuldners sofort angeben, werden ihm sämtliche zu einem Schuldner vorhandene Datensätze übermittelt.</satz>
+          <satz zahl="2">Das Gleiche gilt, wenn der Schuldner keine natürliche Person ist und bei der Abfrage Name oder Firma und Sitz des Schuldners angegeben werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Absätze 2 bis 4 sind nicht anzuwenden auf die Einsichtnahme in das Schuldnerverzeichnis durch Gerichte und Behörden aus den Mitgliedstaaten der Europäischen Union.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Informationsverwendung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Daten aus der Einsichtnahme in das Schuldnerverzeichnis dürfen nur zu dem Zweck verarbeitet werden, für den sie übermittelt werden.</satz>
+          <satz zahl="2">Die Zweckbestimmung richtet sich nach § <verweis norm="§ 5">5</verweis> in Verbindung mit § <verweis norm="§ 6">6</verweis> Absatz 2 Satz 2.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Daten aus der Einsichtnahme in das Schuldnerverzeichnis sind zu löschen, sobald der Zweck erreicht wurde.</satz>
+          <satz zahl="2">Nichtöffentliche Stellen sind darauf bei der Übermittlung hinzuweisen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Ausschluss von der Einsichtnahme</titel>
+      <text>
+        <absatz zahl="(1)">Ein nach § <verweis norm="§ 7">7</verweis> registrierter Nutzer kann bei missbräuchlicher Datenverarbeitung oder missbräuchlichen Datenabrufen von der Einsichtnahme in das Schuldnerverzeichnis ganz oder bis zu drei Jahre ausgeschlossen werden.</absatz>
+        <absatz zahl="(2)">Handelt es sich bei dem nach § <verweis norm="§ 7">7</verweis> registrierten Nutzer um eine juristische Person, für die nach § <verweis norm="§ 7">7</verweis> Absatz 1 Satz 4 und 5 mehrere natürliche Personen registriert sind, können bei missbräuchlicher Datenverarbeitung oder missbräuchlichen Datenabrufen alle nach § <verweis norm="§ 7">7</verweis> Absatz 1 Satz 4 und 5 für die juristische Person handelnden Personen von der Einsichtnahme in das Schuldnerportal ganz oder bis zu drei Jahre ausgeschlossen werden.</absatz>
+        <absatz zahl="(3)">Auf den Ausschluss von der Einsichtnahme sind § <verweis norm="§ 49">49</verweis> Absatz 2, 3 und 6 Satz 1 und 2 sowie § <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 48">48</verweis> Absatz 1, 3 und 4 des Verwaltungsverfahrensgesetzes entsprechend anzuwenden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Mit dem Ausschluss von der Einsichtnahme bestimmt die zuständige Stelle den Zeitraum, für den der Nutzer keine neue Registrierung erhalten kann.</satz>
+          <satz zahl="2">Zuständig für die Entscheidung ist die Stelle, die die Registrierung nach § <verweis norm="§ 7">7</verweis> vorgenommen hat.</satz>
+          <satz zahl="3">Die Entscheidung ist dem ehemaligen Inhaber der Registrierung mit Rechtsmittelbelehrung zuzustellen.</satz>
+          <satz zahl="4">Die zuständige Stelle veranlasst die Einschränkung der Verarbeitung der nach § <verweis norm="§ 7">7</verweis> Absatz 3 Satz 3 übermittelten Zugangsdaten.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Sperrfrist für eine erneute Registrierung des Nutzers nach Absatz 4 Satz 1 darf zur Registrierungsverwaltung nach den §§ <verweis norm="§ 6">6</verweis> und <verweis norm="§ 7">7</verweis> gespeichert und an andere zentrale Vollstreckungsgerichte übermittelt werden.</satz>
+          <satz zahl="2">Die gespeicherten Daten sind mit dem Ablauf der Sperrfrist zu löschen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Zugang zur Einsicht in das Schuldnerverzeichnis</titel>
+      <text>
+        <absatz zahl="(1)">Die Landesregierungen stellen sicher, dass nach § <verweis norm="§ 5">5</verweis> Einsichtsberechtigte eine Registrierung nach § <verweis norm="§ 7">7</verweis> Absatz 5 bei jedem Amtsgericht veranlassen können.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Landesregierungen ermöglichen durch geeignete technische und organisatorische Maßnahmen, dass registrierte Nutzer in jedem Amtsgericht Einsicht in das elektronische Schuldnerverzeichnis nehmen können.</satz>
+          <satz zahl="2">Die Einsichtsberechtigten können verlangen, dass ihnen ein Ausdruck ihrer Datenabfrage überlassen wird.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Abschnitt 4</bezeichnung>
+      <titel>Schlussvorschriften</titel>
+    </gliederung>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Rechtsweg</titel>
+      <text>Auf Entscheidungen des zentralen Vollstreckungsgerichts sind, soweit es sich um Angelegenheiten der Justizverwaltungen im Sinne des § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 882h">882h</verweis> Absatz 2 Satz 3 der Zivilprozessordnung handelt, die §§ <verweis gesetz="EGGVG" normgeber="de-bund" norm="§ 23">23</verweis> bis <verweis gesetz="EGGVG" normgeber="de-bund" norm="§ 30">30</verweis> des Einführungsgesetzes zum Gerichtsverfassungsgesetz anzuwenden.</text>
+    </norm>
+    <norm id="12a">
+      <bezeichnung>§ 12a</bezeichnung>
+      <titel>Evaluierung</titel>
+      <text>Die in § <verweis norm="§ 8">8</verweis> Absatz 2 bis 4 festgesetzten Suchkriterien zur Übermittlung von Datensätzen sind drei Jahre nach dem 1. Oktober 2015 durch das Bundesministerium der Justiz und für Verbraucherschutz im Zusammenwirken mit den Landesjustizverwaltungen sowie der Bundesbeauftragten für den Datenschutz und die Informationsfreiheit zu überprüfen.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Inkrafttreten, Außerkrafttreten</titel>
+      <text>
+        <absatz zahl="(1)">Diese Verordnung tritt am 1. Januar 2013 in Kraft.</absatz>
+        <absatz zahl="(2)">Die Schuldnerverzeichnisverordnung vom 15. Dezember 1994 (BGBl. I S. 3822), die zuletzt durch Artikel <verweis norm="Art. 3">3</verweis> des Gesetzes vom 13. Dezember 2001 (BGBl. I S. 3638) geändert worden ist, tritt am 31. Dezember 2017 außer Kraft.</absatz>
+      </text>
+    </norm>
+    <norm id="Schlussformel">
+      <bezeichnung>Schlussformel</bezeichnung>
+      <text>Der Bundesrat hat zugestimmt.</text>
+    </norm>
+  </inhalt>
+</gesetz>

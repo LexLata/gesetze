@@ -5,9 +5,9 @@
     <kurztitel>MwStSystRL</kurztitel>
     <fundstelle>ABl. L 347 vom 11.12.2006, S. 1</fundstelle>
     <ausfertigung>2006-11-28</ausfertigung>
-    <fassung art="konsolidiert" stichtag="2025-04-14" erwaegungsgruendeErgaenzt="true"/>
-    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02006L0112-20250414"/>
-    <normgeber>eu</normgeber><letzteNeuerung>2026-12-16T14:50:13Z</letzteNeuerung>
+    <fassung art="konsolidiert" stichtag="2027-01-01" erwaegungsgruendeErgaenzt="true"/>
+    <datenquelle name="EUR-Lex" url="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02006L0112-20270101"/>
+    <normgeber>eu</normgeber><letzteNeuerung>2027-01-01T10:01:00Z</letzteNeuerung>
   </infos>
   <inhalt>
     <gliederung gliederungskennzahl="000">
@@ -576,7 +576,10 @@
       <bezeichnung>Artikel 14a</bezeichnung>
       <text>
         <absatz zahl="(1)">Steuerpflichtige, die Fernverkäufe von aus Drittgebieten oder Drittländern eingeführten Gegenständen in Sendungen mit einem Sachwert von höchstens 150 EUR durch die Nutzung einer elektronischen Schnittstelle, beispielsweise eines Marktplatzes, einer Plattform, eines Portals oder Ähnlichem, unterstützen, werden behandelt, als ob sie diese Gegenstände selbst erhalten und geliefert hätten.</absatz>
-        <absatz zahl="(2)">Steuerpflichtige, die die Lieferung von Gegenständen innerhalb der Gemeinschaft durch einen nicht in der Gemeinschaft ansässigen Steuerpflichtigen an eine nicht steuerpflichtige Person durch die Nutzung einer elektronischen Schnittstelle, beispielsweise eines Marktplatzes, einer Plattform, eines Portals oder Ähnlichem, unterstützen, werden behandelt, als ob sie diese Gegenstände selbst erhalten und geliefert hätten.</absatz>
+        <absatz zahl="(2)">
+          <unterabsatz zahl="[1]">Steuerpflichtige, die die Lieferung von Gegenständen innerhalb der Gemeinschaft durch einen nicht in der Gemeinschaft ansässigen Steuerpflichtigen an einen Steuerpflichtigen oder eine nichtsteuerpflichtige juristische Person, dessen bzw. deren innergemeinschaftliche Erwerbe von Gegenständen gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 nicht der Mehrwertsteuer unterliegen, oder an eine andere nicht steuerpflichtige Person durch die Nutzung einer elektronischen Schnittstelle, beispielsweise eines Marktplatzes, einer Plattform, eines Portals oder Ähnlichem, unterstützen, werden behandelt, als ob sie diese Gegenstände selbst erhalten und geliefert hätten.</unterabsatz>
+          <unterabsatz zahl="[2]">Die Kommission legt dem Europäischen Parlament und dem Rat bis zum 1. Juli 2027 auf der Grundlage der von den Mitgliedstaaten erhaltenen Informationen einen Bewertungsbericht über das Funktionieren der Regel des „fiktiven Lieferers“ gemäß Unterabsatz 1 sowie gegebenenfalls einen Gesetzgebungsvorschlag für ihre weitere Verlängerung vor.</unterabsatz>
+        </absatz>
       </text>
     </norm>
     <norm id="15">
@@ -625,7 +628,7 @@
       <text>
         <absatz zahl="(1)">Die Verbringung von Gegenständen seines Unternehmens durch einen Steuerpflichtigen in einen anderen Mitgliedstaat im Rahmen einer Konsignationslagerregelung gilt nicht als einer Lieferung von Gegenständen gegen Entgelt gleichgestellt.</absatz>
         <absatz zahl="(2)">Für den Zweck dieses Artikels wird davon ausgegangen, dass eine Konsignationslagerregelung vorliegt, wenn folgende Voraussetzungen erfüllt sind:
-          <litera buchstabe="a)">Gegenstände werden von einem Steuerpflichtigen oder auf seine Rechnung von einem Dritten in einen anderen Mitgliedstaat im Hinblick darauf versandt oder befördert, zu einem späteren Zeitpunkt und nach der Ankunft an einen anderen Steuerpflichtigen geliefert zu werden, der gemäß einer bestehenden Vereinbarung zwischen den beiden Steuerpflichtigen zur Übernahme des Eigentums an diesen Gegenständen berechtigt ist;</litera>
+          <litera buchstabe="a)">Gegenstände werden am oder vor dem 30. Juni 2028 von einem Steuerpflichtigen oder auf seine Rechnung von einem Dritten in einen anderen Mitgliedstaat im Hinblick darauf versandt oder befördert, zu einem späteren Zeitpunkt und nach der Ankunft an einen anderen Steuerpflichtigen geliefert zu werden, der gemäß einer bestehenden Vereinbarung zwischen den beiden Steuerpflichtigen zur Übernahme des Eigentums an diesen Gegenständen berechtigt ist;</litera>
           <litera buchstabe="b)">der Steuerpflichtige, der die Gegenstände versendet oder befördert, hat in dem Mitgliedstaat, in den die Gegenstände versandt oder befördert werden, weder den Sitz seiner wirtschaftlichen Tätigkeit noch eine feste Niederlassung;</litera>
           <litera buchstabe="c)">der Steuerpflichtige, an den die Gegenstände geliefert werden sollen, hat eine Mehrwertsteuer-Identifikationsnummer in dem Mitgliedstaat, in den die Gegenstände versandt oder befördert werden, und sowohl seine Identität als auch die ihm von diesem Mitgliedstaat zugewiesene Mehrwertsteuer-Identifikationsnummer sind dem unter Buchstabe b genannten Steuerpflichtigen zum Zeitpunkt des Beginns der Versendung oder Beförderung bekannt;</litera>
           <litera buchstabe="d)">der Steuerpflichtige, der die Gegenstände versendet oder befördert, trägt die Verbringung der Gegenstände in das in Artikel <verweis norm="Art. 243">243</verweis> Absatz 3 vorgesehene Register ein und nimmt die Identität des Steuerpflichtigen, der die Gegenstände erwirbt, sowie die Mehrwertsteuer-Identifikationsnummer, die ihm von dem Mitgliedstaat, in den die Gegenstände versandt oder befördert werden, zugewiesen wurde, gemäß Artikel <verweis norm="Art. 262">262</verweis> Absatz 2 in die zusammenfassende Meldung auf.</litera>
@@ -649,6 +652,7 @@
           <unterabsatz zahl="[3]">Werden die Gegenstände in ein anderes Land als den Mitgliedstaat, aus dem sie ursprünglich verbracht wurden, versandt oder befördert, so gelten die Voraussetzungen gemäß den Absätzen 2 und 6 unmittelbar vor dem Beginn einer solchen Versendung oder Beförderung als nicht mehr erfüllt.</unterabsatz>
           <unterabsatz zahl="[4]">Im Falle von Zerstörung, Verlust oder Diebstahl gelten die Voraussetzungen gemäß den Absätzen 2 und 6 an dem Tag, an dem die Gegenstände tatsächlich abhandenkamen oder zerstört wurden, oder — falls ein solcher Tag nicht bestimmt werden kann — an dem Tag, an dem die Zerstörung oder das Fehlen der Gegenstände festgestellt wurde, als nicht mehr erfüllt.</unterabsatz>
         </absatz>
+        <absatz zahl="(8)">Die Geltungsdauer dieses Artikels endet am 30. Juni 2029.</absatz>
       </text>
     </norm>
     <norm id="18">
@@ -1131,18 +1135,21 @@
     </norm>
     <gliederung gliederungskennzahl="050040">
       <bezeichnung>KAPITEL 3a</bezeichnung>
-      <titel>Schwellenwert für Steuerpflichtige, die Lieferungen von Gegenständen gemäß Artikel 33 Buchstabe a tätigen und Dienstleistungen gemäß Artikel 58 erbringen</titel>
+      <titel>Schwellenwert für Steuerpflichtige, die bestimmte Lieferungen von Gegenständen gemäß Artikel 33 Buchstabe a tätigen und bestimmte Dienstleistungen gemäß Artikel 58 erbringen</titel>
     </gliederung>
     <norm id="59c">
       <bezeichnung>Artikel 59c</bezeichnung>
       <text>
         <absatz zahl="(1)">Artikel <verweis norm="Art. 33">33</verweis> Buchstabe a und Artikel <verweis norm="Art. 58">58</verweis> gelten nicht in den Fällen, in denen die folgenden Voraussetzungen erfüllt sind:
           <litera buchstabe="a)">Der Lieferer oder Dienstleistungserbringer ist in nur einem Mitgliedstaat ansässig oder hat, in Ermangelung eines Sitzes der wirtschaftlichen Tätigkeit oder einer festen Niederlassung, seinen Wohnsitz oder seinen gewöhnlichen Aufenthaltsort in nur einem Mitgliedstaat;</litera>
-          <litera buchstabe="b)">die Dienstleistungen werden an nichtsteuerpflichtige Personen erbracht, die in einem anderen als dem unter Buchstabe a genannten Mitgliedstaat ansässig sind, dort ihren Wohnsitz oder gewöhnlichen Aufenthaltsort haben, oder die Gegenstände werden in einen anderen als den unter Buchstabe a genannten Mitgliedstaat geliefert und</litera>
+          <litera buchstabe="b)">die Dienstleistungen werden an eine nichtsteuerpflichtige Person erbracht, die in einem anderen als dem unter Buchstabe a genannten Mitgliedstaat ansässig ist, dort einen Wohnsitz oder ihren gewöhnlichen Aufenthaltsort hat, oder die Gegenstände werden von dem unter Buchstabe a genannten Mitgliedstaat in einen anderen Mitgliedstaat versandt oder befördert und</litera>
           <litera buchstabe="c)">der Gesamtbetrag — ohne Mehrwertsteuer — der Dienstleistungen und Lieferungen nach Buchstabe b überschreitet im laufenden Kalenderjahr nicht 10000 EUR bzw. den Gegenwert in Landeswährung und hat dies auch im vorangegangenen Kalenderjahr nicht getan.</litera>
         </absatz>
         <absatz zahl="(2)">Wird in einem Kalenderjahr der Schwellenwert gemäß Absatz 1 Buchstabe c überschritten, so gelten ab diesem Zeitpunkt Artikel <verweis norm="Art. 33">33</verweis> Buchstabe a und Artikel <verweis norm="Art. 58">58</verweis>.</absatz>
-        <absatz zahl="(3)">Der Mitgliedstaat, in dessen Gebiet sich die Gegenstände bei Beginn der Versendung oder Beförderung befinden oder in dem die Steuerpflichtigen, die Telekommunikationsdienstleistungen, Rundfunk- und Fernsehdienstleistungen und elektronische Dienstleistungen erbringen, ansässig sind, gewährt den Steuerpflichtigen, auf deren Lieferungen oder Dienstleistungen Absatz 1 gegebenenfalls Anwendung findet, das Recht, sich dafür zu entscheiden, dass der Ort dieser Lieferungen oder Dienstleistungen gemäß Artikel <verweis norm="Art. 33">33</verweis> Buchstabe a bzw. Artikel <verweis norm="Art. 58">58</verweis> bestimmt wird; diese Entscheidung erstreckt sich in jedem Fall auf zwei Kalenderjahre.</absatz>
+        <absatz zahl="(3)">
+          <unterabsatz zahl="[1]">Der in Absatz 1 Buchstabe a dieses Artikels genannte Mitgliedstaat gewährt den Steuerpflichtigen, auf deren Lieferungen oder Dienstleistungen der genannte Absatz Anwendung findet, das Recht, sich dafür zu entscheiden, dass der Ort dieser Lieferungen oder Dienstleistungen gemäß Artikel <verweis norm="Art. 33">33</verweis> Buchstabe a bzw. Artikel <verweis norm="Art. 58">58</verweis> bestimmt wird; diese Entscheidung erstreckt sich in jedem Fall auf zwei Kalenderjahre.</unterabsatz>
+          <unterabsatz zahl="[2]">Die in Unterabsatz 1 des vorliegenden Absatzes genannte Möglichkeit gilt als von Steuerpflichtigen ausgeübt, die für die Sonderregelung nach Titel XII Kapitel 6 Abschnitt 3 registriert sind.</unterabsatz>
+        </absatz>
         <absatz zahl="(4)">Die Mitgliedstaaten treffen zweckdienliche Maßnahmen, um die Einhaltung der in den Absätzen 1, 2 und 3 genannten Bedingungen durch den Steuerpflichtigen zu überprüfen.</absatz>
         <absatz zahl="(5)">Der Gegenwert in Landeswährung des in Absatz 1 Buchstabe c genannten Betrags wird unter Anwendung des von der Europäischen Zentralbank am Tag der Annahme der Richtlinie (EU) 2017/2455 veröffentlichten Wechselkurses berechnet.</absatz>
       </text>
@@ -1203,12 +1210,17 @@
     <norm id="66">
       <bezeichnung>Artikel 66</bezeichnung>
       <text>
-        <unterabsatz zahl="[1]">Abweichend von den Artikeln <verweis norm="Art. 63">63</verweis>, <verweis norm="Art. 64">64</verweis> und <verweis norm="Art. 65">65</verweis> können die Mitgliedstaaten vorsehen, dass der Steueranspruch für bestimmte Umsätze oder Gruppen von Steuerpflichtigen zu einem der folgenden Zeitpunkte entsteht:
+        <absatz zahl="(1)">Abweichend von den Artikeln <verweis norm="Art. 63">63</verweis>, <verweis norm="Art. 64">64</verweis> und <verweis norm="Art. 65">65</verweis> können die Mitgliedstaaten vorsehen, dass der Steueranspruch für bestimmte Umsätze oder Gruppen von Steuerpflichtigen zu einem der folgenden Zeitpunkte entsteht:
           <litera buchstabe="a)">spätestens bei der Ausstellung der Rechnung;</litera>
           <litera buchstabe="b)">spätestens bei der Vereinnahmung des Preises;</litera>
           <litera buchstabe="c)">im Falle der Nichtausstellung oder verspäteten Ausstellung der Rechnung binnen einer bestimmten Frist spätestens nach Ablauf der von den Mitgliedstaaten gemäß Artikel <verweis norm="Art. 222">222</verweis> Absatz 2 gesetzten Frist für die Ausstellung der Rechnung oder, falls von den Mitgliedstaaten eine solche Frist nicht gesetzt wurde, binnen einer bestimmten Frist nach dem Eintreten des Steuertatbestands.</litera>
-        </unterabsatz>
-        <unterabsatz zahl="[2]">Die Ausnahme nach Absatz 1 gilt jedoch nicht für Dienstleistungen, für die der Dienstleistungsempfänger nach Artikel <verweis norm="Art. 196">196</verweis> die Mehrwertsteuer schuldet, und für Lieferungen oder Verbringungen von Gegenständen gemäß Artikel <verweis norm="Art. 67">67</verweis>.</unterabsatz>
+        </absatz>
+        <absatz zahl="(2)">Die Ausnahme nach Absatz 1 gilt nicht für die folgenden Lieferungen und Dienstleistungen:
+          <litera buchstabe="a)">Dienstleistungen, die unter die Sonderregelung nach Titel XII Kapitel 6 Abschnitt 2 fallen, wenn diese Dienstleistungen von einem Steuerpflichtigen erbracht werden, der diese Sonderregelung gemäß Artikel <verweis norm="Art. 359">359</verweis> in Anspruch nehmen darf;</litera>
+          <litera buchstabe="b)">Lieferungen und Dienstleistungen, die unter die Sonderregelung nach Titel XII Kapitel 6 Abschnitt 3 fallen, sofern diese Lieferungen bzw. Dienstleistungen von einem Steuerpflichtigen bewirkt bzw. erbracht werden, der diese Sonderregelung gemäß Artikel <verweis norm="Art. 369b">369b</verweis> in Anspruch nehmen darf;</litera>
+          <litera buchstabe="c)">Dienstleistungen, für die der Dienstleistungsempfänger die Mehrwertsteuer gemäß Artikel <verweis norm="Art. 196">196</verweis> schuldet;</litera>
+          <litera buchstabe="d)">in Artikel <verweis norm="Art. 67">67</verweis> Absatz 1 genannte Lieferungen oder Verbringungen von Gegenständen.</litera>
+        </absatz>
       </text>
     </norm>
     <norm id="66a">
@@ -2347,7 +2359,7 @@
     <norm id="167a">
       <bezeichnung>Artikel 167a</bezeichnung>
       <text>
-        <unterabsatz zahl="[1]">Die Mitgliedstaaten können im Rahmen einer fakultativen Regelung vorsehen, dass das Recht auf Vorsteuerabzug eines Steuerpflichtigen, bei dem ausschließlich ein Steueranspruch gemäß Artikel <verweis norm="Art. 66">66</verweis> Buchstabe b eintritt, erst dann ausgeübt werden darf, wenn der entsprechende Lieferer oder Dienstleistungserbringer die Mehrwertsteuer auf die dem Steuerpflichtigen gelieferten Gegenstände oder erbrachten Dienstleistungen erhalten hat.</unterabsatz>
+        <unterabsatz zahl="[1]">Die Mitgliedstaaten können im Rahmen einer fakultativen Regelung vorsehen, dass das Recht auf Vorsteuerabzug eines Steuerpflichtigen, bei dem ausschließlich ein Steueranspruch gemäß Artikel <verweis norm="Art. 66">66</verweis> Absatz 1 Buchstabe b eintritt, erst dann ausgeübt werden darf, wenn der entsprechende Lieferer oder Dienstleistungserbringer die Mehrwertsteuer auf die diesem Steuerpflichtigen gelieferten Gegenstände oder erbrachten Dienstleistungen erhalten hat.</unterabsatz>
         <unterabsatz zahl="[2]">
           <satz zahl="1">Mitgliedstaaten, die die in Absatz 1 genannte fakultative Regelung anwenden, legen für Steuerpflichtige, die innerhalb ihres Gebiets von dieser Regelung Gebrauch machen, einen Schwellenwert fest, der sich auf den gemäß Artikel <verweis norm="Art. 288">288</verweis> berechneten Jahresumsatz des Steuerpflichtigen stützt.</satz>
           <satz zahl="2">Dieser Schwellenwert darf 2000000 EUR oder den Gegenwert in Landeswährung nicht übersteigen.</satz>
@@ -2692,7 +2704,7 @@
     <norm id="199a">
       <bezeichnung>Artikel 199a</bezeichnung>
       <text>
-        <absatz zahl="(1)">Die Mitgliedstaaten können bis zum 31. Dezember 2026 vorsehen, dass die Mehrwertsteuer von dem steuerpflichtigen Empfänger der folgenden Leistungen geschuldet wird:
+        <absatz zahl="(1)">Die Mitgliedstaaten können bis zum 31. Dezember 2030 vorsehen, dass die Mehrwertsteuer von dem steuerpflichtigen Empfänger der folgenden Leistungen geschuldet wird:
           <litera buchstabe="a)">Übertragung von Treibhausgasemissionszertifikaten entsprechend der Definition in Artikel <verweis norm="Art. 3">3</verweis> der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft, die gemäß Artikel <verweis norm="Art. 12">12</verweis> der genannten Richtlinie übertragen werden können,</litera>
           <litera buchstabe="b)">Übertragung von anderen Einheiten, die von den Wirtschaftsbeteiligten genutzt werden können, um den Auflagen der Richtlinie nachzukommen,</litera>
           <litera buchstabe="c)">Lieferungen von Mobilfunkgeräten, d. h. Geräten, die zum Gebrauch mittels eines zugelassenen Netzes und auf bestimmten Frequenzen hergestellt oder hergerichtet wurden, unabhängig von etwaigen weiteren Nutzungsmöglichkeiten,</litera>
@@ -2754,7 +2766,7 @@
         </absatz>
         <absatz zahl="(4)">Die Kommission erlässt einen Durchführungsrechtsakt zur Erstellung eines Standardformblatts für die Einreichung der Mitteilung einer Sondermaßnahme des Schnellreaktionsmechanismus nach Absatz 2 sowie für die Übermittlung von Angaben gemäß Absatz 2 Unterabsatz 1. Dieser Durchführungsrechtsakt wird nach dem Prüfverfahren gemäß Absatz 5 erlassen.</absatz>
         <absatz zahl="(5)">Wird auf diesen Absatz Bezug genommen, so gilt Artikel <verweis norm="Art. 5">5</verweis> der Verordnung (EU) Nr. 182/2011 des Europäischen Parlaments und des Rates, und für diesen Zweck ist der durch Artikel <verweis norm="Art. 58">58</verweis> der Verordnung (EU) Nr. 904/2010 des Rates eingesetzte Ausschuss zuständig.</absatz>
-        <absatz zahl="(6)">Die in Absatz 1 vorgesehene Sondermaßnahme des Schnellreaktionsmechanismus gilt bis zum 31. Dezember 2026.</absatz>
+        <absatz zahl="(6)">Die in Absatz 1 vorgesehene Sondermaßnahme des Schnellreaktionsmechanismus gilt bis zum 31. Dezember 2030.</absatz>
       </text>
     </norm>
     <norm id="200">
@@ -2984,7 +2996,7 @@
         <nummer zahl="5.">den vollständigen Namen und die vollständige Anschrift des Steuerpflichtigen und des Erwerbers oder Dienstleistungsempfängers;</nummer>
         <nummer zahl="6.">Menge und Art der gelieferten Gegenstände beziehungsweise Umfang und Art der erbrachten Dienstleistungen;</nummer>
         <nummer zahl="7.">das Datum, an dem die Gegenstände geliefert werden oder die Dienstleistung erbracht bzw. abgeschlossen wird, oder das Datum, an dem die Vorauszahlung im Sinne des Artikels <verweis norm="Art. 220">220</verweis> Nummern 4 und 5 geleistet wird, sofern dieses Datum feststeht und nicht mit dem Ausstellungsdatum der Rechnung identisch ist;</nummer>
-        <nummer zahl="7a.">die Angabe „Besteuerung nach vereinnahmten Entgelten“ (Kassenbuchführung), sofern der Steueranspruch gemäß Artikel <verweis norm="Art. 66">66</verweis> Buchstabe b zum Zeitpunkt des Eingangs der Zahlung entsteht und das Recht auf Vorsteuerabzug entsteht, wenn der Anspruch auf die abziehbare Steuer entsteht;</nummer>
+        <nummer zahl="7a.">die Angabe „Besteuerung nach vereinnahmten Entgelten“ (Kassenbuchführung), sofern der Steueranspruch gemäß Artikel <verweis norm="Art. 66">66</verweis> Absatz 1 Buchstabe b zum Zeitpunkt des Eingangs der Zahlung entsteht und das Recht auf Vorsteuerabzug entsteht, wenn der Anspruch auf die abziehbare Steuer entsteht;</nummer>
         <nummer zahl="8.">die Steuerbemessungsgrundlage für die einzelnen Steuersätze beziehungsweise die Befreiung, den Preis je Einheit ohne Mehrwertsteuer sowie jede Preisminderung oder Rückerstattung, sofern sie nicht im Preis je Einheit enthalten sind;</nummer>
         <nummer zahl="9.">den anzuwendenden Mehrwertsteuersatz;</nummer>
         <nummer zahl="10.">den zu entrichtenden Mehrwertsteuerbetrag, außer bei Anwendung einer Sonderregelung, bei der nach dieser Richtlinie eine solche Angabe ausgeschlossen wird;</nummer>
@@ -4364,8 +4376,8 @@
     <norm id="359">
       <bezeichnung>Artikel 359</bezeichnung>
       <text>
-        <satz zahl="1">Die Mitgliedstaaten gestatten nicht in der Gemeinschaft ansässigen Steuerpflichtigen, die Dienstleistungen an Nichtsteuerpflichtige erbringen, die in einem Mitgliedstaat ansässig sind oder dort ihren Wohnsitz oder ihren gewöhnlichen Aufenthaltsort haben, diese Sonderregelung in Anspruch zu nehmen.</satz>
-        <satz zahl="2">Diese Regelung gilt für alle derartigen Dienstleistungen, die in der Gemeinschaft erbracht werden.</satz>
+        <satz zahl="1">Die Mitgliedstaaten gestatten nicht in der Gemeinschaft ansässigen Steuerpflichtigen, die Dienstleistungen an Nichtsteuerpflichtige erbringen, diese Sonderregelung in Anspruch zu nehmen.</satz>
+        <satz zahl="2">Diese Sonderregelung gilt für alle derartigen Dienstleistungen, die in der Gemeinschaft erbracht werden.</satz>
       </text>
     </norm>
     <norm id="360">
@@ -4381,7 +4393,7 @@
         <absatz zahl="(1)">Der nicht in der Gemeinschaft ansässige Steuerpflichtige macht dem Mitgliedstaat der Identifizierung bei der Aufnahme seiner steuerpflichtigen Tätigkeit folgende Angaben zu seiner Identität:
           <litera buchstabe="a)">Name;</litera>
           <litera buchstabe="b)">Postanschrift;</litera>
-          <litera buchstabe="c)">elektronische Anschriften einschließlich Websites;</litera>
+          <litera buchstabe="c)">elektronische Anschrift einschließlich, soweit verfügbar, Websites;</litera>
           <litera buchstabe="d)">nationale Steuernummer, falls vorhanden;</litera>
           <litera buchstabe="e)">Erklärung, dass er im Gebiet der Gemeinschaft weder den Sitz seiner wirtschaftlichen Tätigkeit noch eine feste Niederlassung hat.</litera>
         </absatz>
@@ -4451,11 +4463,11 @@
       <bezeichnung>Artikel 368</bezeichnung>
       <text>
         <unterabsatz zahl="[1]">
-          <satz zahl="1">Der nicht in der Gemeinschaft ansässige Steuerpflichtige, der diese Sonderregelung in Anspruch nimmt, darf keinen Vorsteuerabzug gemäß Artikel <verweis norm="Art. 168">168</verweis> der vorliegenden Richtlinie vornehmen.</satz>
+          <satz zahl="1">Der diese Sonderregelung in Anspruch nehmende nicht in der Gemeinschaft ansässige Steuerpflichtige nimmt in Bezug auf seine dieser Sonderregelung unterliegenden Dienstleistungen keinen Vorsteuerabzug für in den Mitgliedstaaten des Verbrauchs angefallene Mehrwertsteuer gemäß Artikel <verweis norm="Art. 168">168</verweis> dieser Richtlinie vor.</satz>
           <satz zahl="2">Unbeschadet des Artikels <verweis norm="Art. 1">1</verweis> Nummer 1 der Richtlinie 86/560/EWG wird diesem Steuerpflichtigen eine Mehrwertsteuererstattung gemäß der genannten Richtlinie gewährt.</satz>
-          <satz zahl="3">Artikel <verweis norm="Art. 2">2</verweis> Absätze 2 und 3 sowie Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 der Richtlinie 86/560/EWG gelten nicht für Erstattungen im Zusammenhang mit Dienstleistungen, die unter diese Sonderregelung fallen.</satz>
+          <satz zahl="3">Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 und Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 der Richtlinie 86/560/EWG gelten nicht für Erstattungen im Zusammenhang mit Gegenständen oder Dienstleistungen, die für die Zwecke der unter diese Sonderregelung fallenden Dienstleistungen verwendet werden.</satz>
         </unterabsatz>
-        <unterabsatz zahl="[2]">Ist der Steuerpflichtige, der diese Sonderregelung in Anspruch nimmt, zur Registrierung in einem Mitgliedstaat in Bezug auf nicht dieser Sonderregelung unterliegende Tätigkeiten verpflichtet, so zieht er die in diesem Mitgliedstaat angefallene Vorsteuer in Bezug auf seine dieser Sonderregelung unterliegenden steuerbaren Tätigkeiten in der nach Artikel <verweis norm="Art. 250">250</verweis> der vorliegenden Richtlinie abzugebenden Mehrwertsteuererklärung ab.</unterabsatz>
+        <unterabsatz zahl="[2]">Ist der diese Sonderregelung in Anspruch nehmende Steuerpflichtige zur Registrierung in einem Mitgliedstaat in Bezug auf nicht der Sonderregelung unterliegende Tätigkeiten verpflichtet, so zieht er die in diesem Mitgliedstaat angefallene Vorsteuer in Bezug auf seine dieser Sonderregelung unterliegenden steuerbaren Tätigkeiten im Rahmen der nach Artikel <verweis norm="Art. 250">250</verweis> abzugebenden Mehrwertsteuererklärung ab.</unterabsatz>
       </text>
     </norm>
     <norm id="369">
@@ -4470,6 +4482,10 @@
           <unterabsatz zahl="[2]">Die Aufzeichnungen sind vom 31. Dezember des Jahres an, in dem der Umsatz bewirkt wurde, zehn Jahre lang aufzubewahren.</unterabsatz>
         </absatz>
       </text>
+    </norm>
+    <norm id="369aa">
+      <bezeichnung>Artikel 369aa</bezeichnung>
+      <text>Für die Zwecke der Anwendung des Artikels <verweis norm="Art. 369b">369b</verweis> gelten die Lieferung von Gas über ein Erdgasnetz im Gebiet der Gemeinschaft oder ein an ein solches Netz angeschlossenes Netz, die Lieferung von Elektrizität oder die Lieferung von Wärme oder Kälte über Wärme- oder Kältenetze unter den in Artikel <verweis norm="Art. 39">39</verweis> festgelegten Bedingungen, sofern diese Lieferungen an einen Steuerpflichtigen oder an eine nichtsteuerpflichtige juristische Person, dessen bzw. deren innergemeinschaftliche Erwerbe von Gegenständen gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 nicht der Mehrwertsteuer unterliegen, oder an einen anderen Nichtsteuerpflichtigen durch einen Steuerpflichtigen, der nicht in dem Mitgliedstaat ansässig ist, in dem die Gegenstände der Mehrwertsteuer unterliegen, erfolgen, bis zum 30. Juni 2028 als innergemeinschaftliche Fernverkäufe von Gegenständen.</text>
     </norm>
     <gliederung gliederungskennzahl="120060030">
       <bezeichnung>Abschnitt 3</bezeichnung>
@@ -4593,7 +4609,8 @@
       <text>
         <unterabsatz zahl="[1]">
           <satz zahl="1">Der diese Sonderregelung in Anspruch nehmende Steuerpflichtige nimmt in Bezug auf seine dieser Sonderregelung unterliegenden steuerbaren Tätigkeiten keinen Vorsteuerabzug für im Mitgliedstaat des Verbrauchs angefallene Mehrwertsteuer gemäß Artikel <verweis norm="Art. 168">168</verweis> dieser Richtlinie vor.</satz>
-          <satz zahl="2">Unbeschadet des Artikels <verweis norm="Art. 2">2</verweis> Nummer 1, des Artikels <verweis norm="Art. 3">3</verweis> und des Artikels <verweis norm="Art. 8">8</verweis> Absatz 1 Buchstabe e der Richtlinie 2008/9/EG wird diesem Steuerpflichtigen insoweit eine Mehrwertsteuererstattung gemäß der genannten Richtlinie gewährt.</satz>
+          <satz zahl="2">Unbeschadet des Artikels <verweis norm="Art. 1">1</verweis> Nummer 1 der Richtlinie 86/560/EWG sowie des Artikels <verweis norm="Art. 2">2</verweis> Nummer 1, des Artikels <verweis norm="Art. 3">3</verweis> und des Artikels <verweis norm="Art. 8">8</verweis> Absatz 1 Buchstabe e der Richtlinie 2008/9/EG wird diesem Steuerpflichtigen eine Mehrwertsteuererstattung gemäß den genannten Richtlinien gewährt.</satz>
+          <satz zahl="3">Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 und Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 der Richtlinie 86/560/EWG gelten nicht für Erstattungen im Zusammenhang mit Gegenständen oder Dienstleistungen, die für die Zwecke der unter diese Sonderregelung fallenden Lieferungen von Gegenständen verwendet werden.</satz>
         </unterabsatz>
         <unterabsatz zahl="[2]">Ist der diese Sonderregelung in Anspruch nehmende Steuerpflichtige bei nicht dieser Sonderregelung unterliegenden Tätigkeiten zur Registrierung in einem Mitgliedstaat verpflichtet, so zieht er die in diesem Mitgliedstaat angefallene Vorsteuer in Bezug auf seine dieser Sonderregelung unterliegenden steuerbaren Tätigkeiten in der nach Artikel <verweis norm="Art. 250">250</verweis> der vorliegenden Richtlinie abzugebenden Mehrwertsteuererklärung ab.</unterabsatz>
       </text>
@@ -4642,6 +4659,7 @@
           </unterabsatz>
           <unterabsatz zahl="[2]">Diese Steuerpflichtigen wenden diese Sonderregelung auf alle ihre Fernverkäufe von aus Drittgebieten oder Drittländern eingeführten Gegenständen an.</unterabsatz>
         </absatz>
+        <absatz zahl="(1a)">Absatz 1 dieses Artikels gilt nicht für Steuerpflichtige, die der Sonderregelung nach Titel XII Kapitel 1 Abschnitt 2 unterliegen.</absatz>
         <absatz zahl="(2)">Für die Zwecke des Absatzes 1 Buchstabe b können Steuerpflichtige nicht mehr als einen Vermittler gleichzeitig benennen.</absatz>
         <absatz zahl="(3)">
           <satz zahl="1">Die Kommission erlässt einen Durchführungsrechtsakt, um die Liste der Drittländer gemäß Absatz 1 Buchstabe c des vorliegenden Artikels festzulegen.</satz>
@@ -4669,7 +4687,7 @@
         <absatz zahl="(1)">Der ohne Vermittler tätige Steuerpflichtige macht dem Mitgliedstaat der Identifizierung vor der Inanspruchnahme dieser Sonderregelung folgende Angaben zu seiner Identität:
           <litera buchstabe="a)">Name;</litera>
           <litera buchstabe="b)">Postanschrift;</litera>
-          <litera buchstabe="c)">E-Mail-Adresse und Websites;</litera>
+          <litera buchstabe="c)">elektronische Anschrift und, soweit verfügbar, Websites;</litera>
           <litera buchstabe="d)">Mehrwertsteuer-Identifikationsnummer oder nationale Steuernummer.</litera>
         </absatz>
         <absatz zahl="(2)">Der Vermittler macht dem Mitgliedstaat der Identifizierung vor der Inanspruchnahme dieser Sonderregelung im Auftrag eines Steuerpflichtigen folgende Angaben zu seiner Identität:
@@ -4681,7 +4699,7 @@
         <absatz zahl="(3)">Der Vermittler macht dem Mitgliedstaat der Identifizierung in Bezug auf jeden Steuerpflichtigen, den er vertritt, vor der Inanspruchnahme dieser Sonderregelung durch den jeweiligen Steuerpflichtigen folgende Angaben zu dessen Identität:
           <litera buchstabe="a)">Name;</litera>
           <litera buchstabe="b)">Postanschrift;</litera>
-          <litera buchstabe="c)">E-Mail-Adresse und Websites;</litera>
+          <litera buchstabe="c)">elektronische Anschrift und, soweit verfügbar, Websites;</litera>
           <litera buchstabe="d)">Mehrwertsteuer-Identifikationsnummer oder nationale Steuernummer;</litera>
           <litera buchstabe="e)">Seine individuelle Identifikationsnummer, die gemäß Artikel <verweis norm="Art. 369q">369q</verweis> Absatz 2 erteilt wurde.</litera>
         </absatz>
@@ -4771,8 +4789,8 @@
       <text>
         <unterabsatz zahl="[1]">
           <satz zahl="1">Der diese Sonderregelung in Anspruch nehmende Steuerpflichtige nimmt in Bezug auf seine dieser Sonderregelung unterliegenden steuerbaren Tätigkeiten keinen Vorsteuerabzug für im Mitgliedstaat des Verbrauchs angefallene Mehrwertsteuer gemäß Artikel <verweis norm="Art. 168">168</verweis> dieser Richtlinie vor.</satz>
-          <satz zahl="2">Unbeschadet des Artikels <verweis norm="Art. 1">1</verweis> Nummer 1 der Richtlinie 86/560/EWG und des Artikels <verweis norm="Art. 2">2</verweis> Nummer 1 sowie des Artikels <verweis norm="Art. 3">3</verweis> der Richtlinie 2008/9/EG wird diesem Steuerpflichtigen eine Mehrwertsteuererstattung gemäß den genannten Richtlinien gewährt.</satz>
-          <satz zahl="3">Artikel <verweis norm="Art. 2">2</verweis> Absätze 2 und 3 sowie Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 der Richtlinie 86/560/EWG gelten nicht für Erstattungen im Zusammenhang mit Gegenständen, die unter die vorliegende Sonderregelung fallen.</satz>
+          <satz zahl="2">Unbeschadet des Artikels <verweis norm="Art. 1">1</verweis> Nummer 1 der Richtlinie 86/560/EWG sowie des Artikels <verweis norm="Art. 2">2</verweis> Nummer 1, des Artikels <verweis norm="Art. 3">3</verweis> und des Artikels <verweis norm="Art. 8">8</verweis> Absatz 1 Buchstabe e der Richtlinie 2008/9/EG wird diesem Steuerpflichtigen eine Mehrwertsteuererstattung gemäß den genannten Richtlinien gewährt.</satz>
+          <satz zahl="3">Artikel <verweis norm="Art. 2">2</verweis> Absatz 2 und Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 der Richtlinie 86/560/EWG gelten nicht für Erstattungen im Zusammenhang mit Gegenständen oder Dienstleistungen, die für die Zwecke der unter diese Sonderregelung fallenden Lieferungen von Gegenständen verwendet werden.</satz>
         </unterabsatz>
         <unterabsatz zahl="[2]">Ist der diese Sonderregelung in Anspruch nehmende Steuerpflichtige zur Registrierung in einem Mitgliedstaat in Bezug auf nicht der Sonderregelung unterliegende Tätigkeiten verpflichtet, so zieht er die in diesem Mitgliedstaat angefallene Vorsteuer in Bezug auf seine dieser Sonderregelung unterliegenden steuerbaren Tätigkeiten im Rahmen der nach Artikel <verweis norm="Art. 250">250</verweis> der vorliegenden Richtlinie abzugebenden Mehrwertsteuererklärung ab.</unterabsatz>
       </text>

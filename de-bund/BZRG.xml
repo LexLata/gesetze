@@ -1,0 +1,1448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über das Zentralregister und das Erziehungsregister</langtitel>
+    <kurztitel>BZRG</kurztitel>
+    <fundstelle>BGBl I 1971, 243</fundstelle>
+    <ausfertigung>1971-03-18</ausfertigung>
+    <stand>
+      <neugefasst>Neugefasst durch Bek. v. 21.9.1984 I 1229, 1985 I 195;</neugefasst>
+      <aenderungsvermerk>zuletzt geändert durch Art. 15 Abs. 15 G v. 3.7.2026 I Nr. 199</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Erster Teil</bezeichnung>
+      <titel>Registerbehörde</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Bundeszentralregister</titel>
+      <text>
+        <absatz zahl="(1)">Für den Geltungsbereich dieses Gesetzes führt das Bundesamt für Justiz ein Zentralregister und ein Erziehungsregister (Bundeszentralregister).</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die näheren Bestimmungen trifft das Bundesministerium der Justiz und für Verbraucherschutz.</satz>
+          <satz zahl="2">Soweit die Bestimmungen die Erfassung und Aufbereitung der Daten sowie die Auskunftserteilung betreffen, werden sie von der Bundesregierung mit Zustimmung des Bundesrates erlassen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2" status="weggefallen">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Zweiter Teil</bezeichnung>
+      <titel>Das Zentralregister</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020010">
+      <bezeichnung>Erster Abschnitt</bezeichnung>
+      <titel>Inhalt und Führung des
+Registers</titel>
+    </gliederung>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Inhalt des Registers</titel>
+      <text>In das Register werden eingetragen
+        <nummer zahl="1.">strafgerichtliche Verurteilungen (§§ <verweis norm="§ 4">4</verweis> bis <verweis norm="§ 7">7</verweis>),</nummer>
+        <nummer zahl="2.">(weggefallen)</nummer>
+        <nummer zahl="3.">Entscheidungen von Verwaltungsbehörden und Gerichten (§ <verweis norm="§ 10">10</verweis>),</nummer>
+        <nummer zahl="4.">gerichtliche Entscheidungen und Verfügungen von Strafverfolgungsbehörden wegen Schuldunfähigkeit (§ <verweis norm="§ 11">11</verweis>),</nummer>
+        <nummer zahl="5.">gerichtliche Feststellungen nach § <verweis norm="§ 17">17</verweis> Abs. 2, § <verweis norm="§ 18">18</verweis>,</nummer>
+        <nummer zahl="6.">nachträgliche Entscheidungen und Tatsachen, die sich auf eine der in den Nummern 1 bis 4 genannten Eintragungen beziehen (§§ <verweis norm="§ 12">12</verweis> bis <verweis norm="§ 16">16</verweis>, § <verweis norm="§ 17">17</verweis> Abs. 1).</nummer>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Verurteilungen</titel>
+      <text>In das Register sind die rechtskräftigen Entscheidungen einzutragen, durch die ein deutsches Gericht im Geltungsbereich dieses Gesetzes wegen einer rechtswidrigen Tat
+        <nummer zahl="1.">auf Strafe erkannt,</nummer>
+        <nummer zahl="2.">eine Maßregel der Besserung und Sicherung angeordnet,</nummer>
+        <nummer zahl="3.">jemanden nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 59">59</verweis> des Strafgesetzbuchs mit Strafvorbehalt verwarnt oder</nummer>
+        <nummer zahl="4.">nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 27">27</verweis> des Jugendgerichtsgesetzes die Schuld eines Jugendlichen oder Heranwachsenden festgestellt</nummer>
+hat.
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Inhalt der Eintragung</titel>
+      <text>
+        <absatz zahl="(1)">Einzutragen sind
+          <nummer zahl="1.">die Personendaten der betroffenen Person; dazu gehören der Geburtsname, ein hiervon abweichender Familienname, die Vornamen, das Geschlecht, das Geburtsdatum, der Geburtsort, der Geburtsstaat, die Staatsangehörigkeit und die Anschrift sowie abweichende Personendaten,</nummer>
+          <nummer zahl="2.">die entscheidende Stelle samt Geschäftsnummer,</nummer>
+          <nummer zahl="3.">der Tag der (letzten) Tat,</nummer>
+          <nummer zahl="4.">der Tag des ersten Urteils; bei Strafbefehlen gilt als Tag des ersten Urteils der Tag der Unterzeichnung durch den Richter; ist gegen den Strafbefehl Einspruch eingelegt worden, so ist der Tag der auf den Einspruch ergehenden Entscheidung Tag des ersten Urteils, außer wenn der Einspruch verworfen wurde,</nummer>
+          <nummer zahl="5.">der Tag der Rechtskraft,</nummer>
+          <nummer zahl="6.">die rechtliche Bezeichnung der Tat, deren die verurteilte Person schuldig gesprochen worden ist, unter Angabe der angewendeten Strafvorschriften,</nummer>
+          <nummer zahl="7.">die verhängten Strafen, die nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 59">59</verweis> des Strafgesetzbuchs vorbehaltene Strafe sowie alle kraft Gesetzes eintretenden oder in der Entscheidung neben einer Strafe oder neben Freisprechung oder selbständig angeordneten oder vorbehaltenen Maßnahmen (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 11">11</verweis> Abs. 1 Nr. 8 des Strafgesetzbuchs) und Nebenfolgen,</nummer>
+          <nummer zahl="8.">bei Drittstaatsangehörigen im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Nummer 7 der Verordnung (EU) 2019/816 des Europäischen Parlaments und des Rates vom 17. April 2019 zur Einrichtung eines zentralisierten Systems für die Ermittlung der Mitgliedstaaten, in denen Informationen zu Verurteilungen von Drittstaatsangehörigen und Staatenlosen (ECRIS-TCN) vorliegen, zur Ergänzung des Europäischen Strafregisterinformationssystems und zur Änderung der Verordnung (EU) 2018/1726 (ABl. L 135 vom 22.5.2019, S. 1), die zuletzt durch die Verordnung (EU) 2021/1151 (ABl. L 249 vom 14.7.2021, S. 7) geändert worden ist, oder Personen, die neben einer Unionsstaatsangehörigkeit auch die Staatsangehörigkeit eines Drittstaats besitzen, die daktyloskopische Nummer, wenn sie für die Erstellung eines Datensatzes gemäß Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2019/816 erforderlich ist.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Anordnung von Erziehungsmaßregeln und Zuchtmitteln sowie von Nebenstrafen und Nebenfolgen, auf die bei Anwendung von Jugendstrafrecht erkannt worden ist, wird in das Register eingetragen, wenn sie mit einem Schuldspruch nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 27">27</verweis> des Jugendgerichtsgesetzes, einer Verurteilung zu Jugendstrafe oder der Anordnung einer Maßregel der Besserung und Sicherung verbunden ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist auf Geldstrafe erkannt, so sind die Zahl der Tagessätze und die Höhe eines Tagessatzes einzutragen.</satz>
+          <satz zahl="2">Ist auf Vermögensstrafe erkannt, so sind deren Höhe und die Dauer der Ersatzfreiheitsstrafe einzutragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Gesamtstrafe und Einheitsstrafe</titel>
+      <text>Wird aus mehreren Einzelstrafen nachträglich eine Gesamtstrafe gebildet oder eine einheitliche Jugendstrafe festgesetzt, so ist auch diese in das Register einzutragen.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Aussetzung zur Bewährung; Vorbehalt der Entscheidung über die Aussetzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wird die Vollstreckung einer Strafe oder eine Maßregel der Besserung und Sicherung zur Bewährung ausgesetzt oder wird die Entscheidung über die Aussetzung einer Jugendstrafe zur Bewährung im Urteil einem nachträglichen Beschluss vorbehalten, so ist dies in das Register einzutragen.</satz>
+          <satz zahl="2">Dabei ist das Ende der Bewährungszeit, der Führungsaufsicht oder einer vom Gericht für die Entscheidung über die Aussetzung einer Jugendstrafe zur Bewährung gesetzten Frist zu vermerken.</satz>
+        </absatz>
+        <absatz zahl="(2)">Hat das Gericht den Verurteilten nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 56d">56d</verweis> des Strafgesetzbuchs oder nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 61b">61b</verweis> Absatz 1 Satz 2 des Jugendgerichtsgesetzes der Aufsicht und Leitung eines Bewährungshelfers unterstellt, so ist auch diese Entscheidung einzutragen.</absatz>
+        <absatz zahl="(3)">Wird jemand mit Strafvorbehalt verwarnt (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 59">59</verweis> des Strafgesetzbuchs) oder wird die Entscheidung über die Verhängung einer Jugendstrafe zur Bewährung ausgesetzt (§ <verweis gesetz="JGG" normgeber="de-bund" norm="§ 27">27</verweis> des Jugendgerichtsgesetzes), so ist das Ende der Bewährungszeit einzutragen.</absatz>
+      </text>
+    </norm>
+    <norm id="8" status="weggefallen">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="9" status="weggefallen">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Entscheidungen von Verwaltungsbehörden und Gerichten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In das Register sind die vollziehbaren und die nicht mehr anfechtbaren Entscheidungen einer Verwaltungsbehörde einzutragen, durch die
+            <nummer zahl="1.">von einer deutschen Behörde die Entfernung eines Mitgliedes einer Truppe oder eines zivilen Gefolges der Stationierungsstreitkräfte nach Artikel III Abs. 5 des NATO-Truppenstatuts verlangt wird,</nummer>
+            <nummer zahl="2.">ein Paß versagt, entzogen oder in seinem Geltungsbereich beschränkt oder angeordnet wird, daß ein Personalausweis nicht zum Verlassen des Gebiets des Geltungsbereichs des Grundgesetzes über eine Auslandsgrenze berechtigt,</nummer>
+            <nummer zahl="3.">
+              <litera buchstabe="a)">nach dem Waffengesetz der Besitz und Erwerb von Waffen und Munition untersagt wird,</litera>
+              <litera buchstabe="b)">die Erteilung einer Waffenbesitzkarte, eines Munitionserwerbsscheins, eines Waffenscheins, eines Jagdscheins oder einer Erlaubnis nach § <verweis norm="§ 27">27</verweis> des Sprengstoffgesetzes wegen Unzuverlässigkeit oder fehlender persönlicher Eignung abgelehnt oder nach § <verweis norm="§ 34">34</verweis> des Sprengstoffgesetzes, zurückgenommen oder widerrufen wird.</litera>
+            </nummer>
+          </satz>
+          <satz zahl="2">Einzutragen sind auch der Verzicht auf die Erlaubnis zum Erwerb und Besitz von Waffen (§ <verweis gesetz="WaffG" normgeber="de-bund" norm="§ 10">10</verweis> Absatz 1 des Waffengesetzes) oder Munition (§ <verweis gesetz="WaffG" normgeber="de-bund" norm="§ 10">10</verweis> Absatz 3 des Waffengesetzes), zum Führen einer Waffe (§ <verweis gesetz="WaffG" normgeber="de-bund" norm="§ 10">10</verweis> Absatz 4 des Waffengesetzes), zur Ausübung der Jagd (§ <verweis gesetz="BJagdG" normgeber="de-bund" norm="§ 15">15</verweis> des Bundesjagdgesetzes) sowie der Verzicht auf die Erlaubnis nach § <verweis norm="§ 27">27</verweis> des Sprengstoffgesetzes, wenn der jeweilige Verzicht während eines Rücknahme- oder Widerrufsverfahrens wegen Unzuverlässigkeit oder fehlender persönlicher Eignung oder nach § <verweis norm="§ 34">34</verweis> des Sprengstoffgesetzes erfolgt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In das Register sind auch die vollziehbaren und die nicht mehr anfechtbaren Entscheidungen einer Verwaltungsbehörde sowie rechtskräftige gerichtliche Entscheidungen einzutragen, durch die wegen Unzuverlässigkeit, Ungeeignetheit oder Unwürdigkeit
+            <nummer zahl="1.">ein Antrag auf Zulassung zu einem Beruf abgelehnt oder eine erteilte Erlaubnis zurückgenommen oder widerrufen,</nummer>
+            <nummer zahl="2.">die Ausübung eines Berufes untersagt,</nummer>
+            <nummer zahl="3.">die Befugnis zur Einstellung oder Ausbildung von Auszubildenden entzogen oder</nummer>
+            <nummer zahl="4.">die Beschäftigung, Beaufsichtigung, Anweisung oder Ausbildung von Kindern und Jugendlichen verboten</nummer>
+wird; richtet sich die Entscheidung nicht gegen eine natürliche Person, so ist die Eintragung bei der vertretungsberechtigten natürlichen Person vorzunehmen, die unzuverlässig, ungeeignet oder unwürdig ist.
+          </satz>
+          <satz zahl="2">Einzutragen sind auch Verzichte auf eine Zulassung zu einem Beruf während eines Rücknahme- oder Widerrufsverfahrens wegen Unzuverlässigkeit, Ungeeignetheit oder Unwürdigkeit.</satz>
+        </absatz>
+        <absatz zahl="(3)">Wird eine nach Absatz 1 oder 2 eingetragene vollziehbare Entscheidung unanfechtbar, so ist dies in das Register einzutragen.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Schuldunfähigkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In das Register sind einzutragen
+            <nummer zahl="1.">gerichtliche Entscheidungen und Verfügungen einer Strafverfolgungsbehörde, durch die ein Strafverfahren wegen erwiesener oder nicht auszuschließender Schuldunfähigkeit oder auf psychischer Krankheit beruhender Verhandlungsunfähigkeit ohne Verurteilung abgeschlossen wird,</nummer>
+            <nummer zahl="2.">gerichtliche Entscheidungen, durch die der Antrag der Staatsanwaltschaft, eine Maßregel der Besserung und Sicherung selbständig anzuordnen (§ <verweis gesetz="StPO" normgeber="de-bund" norm="§ 413">413</verweis> der Strafprozessordnung), mit der Begründung abgelehnt wird, dass von dem Beschuldigten erhebliche rechtswidrige Taten nicht zu erwarten seien oder dass er für die Allgemeinheit trotzdem nicht gefährlich sei,</nummer>
+sofern die Entscheidung oder Verfügung auf Grund eines medizinischen Sachverständigengutachtens in einem Strafverfahren ergangen ist und das Gutachten bei der Entscheidung nicht älter als fünf Jahre ist.
+          </satz>
+          <satz zahl="2">Das Datum des Gutachtens ist einzutragen.</satz>
+          <satz zahl="3">Verfügungen der Staatsanwaltschaft werden eingetragen, wenn auf Grund bestimmter Tatsachen davon auszugehen ist, dass weitere Ermittlungen zur Erhebung der öffentlichen Klage führen würden. § <verweis norm="§ 5">5</verweis> findet entsprechende Anwendung.</satz>
+          <satz zahl="4">Ferner ist einzutragen, ob es sich bei der Tat um ein Vergehen oder ein Verbrechen handelt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Registerbehörde unterrichtet die betroffene Person von der Eintragung.</absatz>
+        <absatz zahl="(3)">Absatz 1 gilt nicht, wenn lediglich die fehlende Verantwortlichkeit eines Jugendlichen (§ <verweis gesetz="JGG" normgeber="de-bund" norm="§ 3">3</verweis> des Jugendgerichtsgesetzes) festgestellt wird oder nicht ausgeschlossen werden kann.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Nachträgliche Entscheidungen nach allgemeinem Strafrecht</titel>
+      <text>
+        <absatz zahl="(1)">In das Register sind einzutragen
+          <nummer zahl="1.">die nachträgliche Aussetzung der Strafe, eines Strafrestes oder einer Maßregel der Besserung und Sicherung; dabei ist das Ende der Bewährungszeit oder der Führungsaufsicht zu vermerken,</nummer>
+          <nummer zahl="2.">die nachträgliche Unterstellung des Verurteilten unter die Aufsicht und Leitung eines Bewährungshelfers sowie die Abkürzung oder Verlängerung der Bewährungszeit oder der Führungsaufsicht,</nummer>
+          <nummer zahl="3.">der Erlaß oder Teilerlaß der Strafe,</nummer>
+          <nummer zahl="4.">die Überweisung des Täters in den Vollzug einer anderen Maßregel der Besserung und Sicherung,</nummer>
+          <nummer zahl="5.">der Widerruf der Aussetzung einer Strafe, eines Strafrestes oder einer Maßregel der Besserung und Sicherung zur Bewährung und der Widerruf des Straferlasses,</nummer>
+          <nummer zahl="6.">die Aufhebung der Unterstellung unter die Aufsicht und Leitung eines Bewährungshelfers,</nummer>
+          <nummer zahl="7.">der Tag des Ablaufs des Verlustes der Amtsfähigkeit, der Wählbarkeit und des Wahl- und Stimmrechts,</nummer>
+          <nummer zahl="8.">die vorzeitige Aufhebung der Sperre für die Erteilung der Fahrerlaubnis,</nummer>
+          <nummer zahl="9.">Entscheidungen über eine vorbehaltene Sicherungsverwahrung,</nummer>
+          <nummer zahl="10.">die nachträgliche Anordnung der Unterbringung in der Sicherungsverwahrung.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird nach einer Verwarnung mit Strafvorbehalt auf die vorbehaltene Strafe erkannt, so ist diese Entscheidung in das Register einzutragen.</satz>
+          <satz zahl="2">Stellt das Gericht nach Ablauf der Bewährungszeit fest, daß es bei der Verwarnung sein Bewenden hat (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 59b">59b</verweis> Abs. 2 des Strafgesetzbuchs), so wird die Eintragung über die Verwarnung mit Strafvorbehalt aus dem Register entfernt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Nachträgliche Entscheidungen nach Jugendstrafrecht</titel>
+      <text>
+        <absatz zahl="(1)">In das Register sind einzutragen
+          <nummer zahl="1.">die Aussetzung der Jugendstrafe zur Bewährung durch Beschluß; dabei ist das Ende der Bewährungszeit zu vermerken,</nummer>
+          <nummer zahl="2.">die Aussetzung des Strafrestes; dabei ist das Ende der Bewährungszeit zu vermerken,</nummer>
+          <nummer zahl="3.">die Abkürzung oder Verlängerung der Bewährungszeit,</nummer>
+          <nummer zahl="4.">der Erlaß oder Teilerlaß der Jugendstrafe,</nummer>
+          <nummer zahl="5.">die Beseitigung des Strafmakels,</nummer>
+          <nummer zahl="6.">der Widerruf der Aussetzung einer Jugendstrafe oder eines Strafrestes und der Beseitigung des Strafmakels,</nummer>
+          <nummer zahl="7.">Entscheidungen über eine vorbehaltene Sicherungsverwahrung,</nummer>
+          <nummer zahl="8.">die nachträgliche Anordnung der Unterbringung in der Sicherungsverwahrung.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 30">30</verweis> Abs. 1 des Jugendgerichtsgesetzes auf Jugendstrafe erkannt, so ist auch diese in das Register einzutragen; § <verweis norm="§ 7">7</verweis> Abs. 1 gilt entsprechend.</satz>
+          <satz zahl="2">Die Eintragung über einen Schuldspruch wird aus dem Register entfernt, wenn der Schuldspruch
+            <nummer zahl="1.">nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 30">30</verweis> Abs. 2 des Jugendgerichtsgesetzes getilgt wird oder</nummer>
+            <nummer zahl="2.">nach § <verweis norm="§ 31">31</verweis> Abs. 2, § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 66">66</verweis> des Jugendgerichtsgesetzes in eine Entscheidung einbezogen wird, die in das Erziehungsregister einzutragen ist.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">Die Eintragung über eine Verurteilung wird aus dem Register entfernt, wenn diese in eine Entscheidung einbezogen wird, die in das Erziehungsregister einzutragen ist.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Gnadenerweise und Amnestien</titel>
+      <text>In das Register sind einzutragen
+        <nummer zahl="1.">die Aussetzung einer im Register eingetragenen Strafe oder einer Maßregel der Besserung und Sicherung sowie deren Widerruf; wird eine Bewährungszeit festgesetzt, so ist auch deren Ende zu vermerken,</nummer>
+        <nummer zahl="2.">die Unterstellung des Verurteilten unter die Aufsicht und Leitung eines Bewährungshelfers sowie die Abkürzung oder Verlängerung der Bewährungszeit,</nummer>
+        <nummer zahl="3.">der Erlaß, der Teilerlaß, die Ermäßigung oder die Umwandlung einer im Register eingetragenen Strafe oder einer Maßregel der Besserung und Sicherung sowie die Wiederverleihung von Fähigkeiten und Rechten, die der Verurteilte nach dem Strafgesetz infolge der Verurteilung verloren hatte,</nummer>
+        <nummer zahl="4.">die Aufhebung der Unterstellung unter die Aufsicht und Leitung eines Bewährungshelfers.</nummer>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Eintragung der Vollstreckung und des Freiheitsentzugs</titel>
+      <text>Ist eine Freiheitsstrafe, ein Strafarrest, eine Jugendstrafe oder eine Maßregel der Besserung und Sicherung zu vollstrecken, sind in das Register das Datum einzutragen,
+        <nummer zahl="1.">an dem die Vollstreckung der Freiheitsstrafe, des Strafarrests, der Jugendstrafe oder der Maßregel der Besserung und Sicherung endet oder in sonstiger Weise erledigt ist,</nummer>
+        <nummer zahl="2.">an dem nach einer Aussetzung zur Bewährung der Freiheitsentzug tatsächlich endet,</nummer>
+        <nummer zahl="3.">an dem eine Freiheitsstrafe und eine freiheitsentziehende Maßregel der Besserung und Sicherung, die auf Grund einer Entscheidung zu vollstrecken sind, jeweils beginnt oder endet und</nummer>
+        <nummer zahl="4.">an dem bei Anordnung einer Sperre für die Erteilung einer Fahrerlaubnis (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 69a">69a</verweis> des Strafgesetzbuchs) deren Ablauf der Sperre eintritt.</nummer>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Wiederaufnahme des Verfahrens</titel>
+      <text>
+        <absatz zahl="(1)">In das Register ist der rechtskräftige Beschluß einzutragen, durch den das Gericht wegen einer registerpflichtigen Verurteilung die Wiederaufnahme des Verfahrens anordnet (§ <verweis gesetz="StPO" normgeber="de-bund" norm="§ 370">370</verweis> Abs. 2 der Strafprozeßordnung).</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist die endgültige Entscheidung in dem Wiederaufnahmeverfahren (§§ <verweis gesetz="StPO" normgeber="de-bund" norm="§ 371">371</verweis>, <verweis gesetz="StPO" normgeber="de-bund" norm="§ 373">373</verweis> der Strafprozeßordnung) rechtskräftig geworden, so wird die Eintragung nach Absatz 1 aus dem Register entfernt.</satz>
+          <satz zahl="2">Wird durch die Entscheidung das frühere Urteil aufrechterhalten, so wird dies im Register vermerkt.</satz>
+          <satz zahl="3">Andernfalls wird die auf die erneute Hauptverhandlung ergangene Entscheidung in das Register eingetragen, wenn sie eine registerpflichtige Verurteilung enthält, die frühere Eintragung wird aus dem Register entfernt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Sonstige Entscheidungen und gerichtliche Feststellungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wird die Vollstreckung einer Strafe, eines Strafrestes oder der Unterbringung in einer Entziehungsanstalt nach § <verweis norm="§ 35">35</verweis> des Betäubungsmittelgesetzes – auch in Verbindung mit § <verweis norm="§ 38">38</verweis> des Betäubungsmittelgesetzes, § <verweis norm="§ 39">39</verweis> des Konsumcannabisgesetzes oder § <verweis norm="§ 30">30</verweis> des Medizinal-Cannabisgesetzes – zurückgestellt, so ist dies in das Register einzutragen.</satz>
+          <satz zahl="2">Dabei ist zu vermerken, bis zu welchem Tag die Vollstreckung zurückgestellt worden ist.</satz>
+          <satz zahl="3">Wird nachträglich ein anderer Tag festgesetzt oder die Zurückstellung der Vollstreckung widerrufen, so ist auch dies mitzuteilen.</satz>
+          <satz zahl="4">Wird die Vollstreckung der Strafe, des Strafrestes oder die Unterbringung in einer Entziehungsanstalt ohne Widerruf der Zurückstellung begonnen oder fortgesetzt, so ist dies im Register zu vermerken.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird auf Freiheitsstrafe von nicht mehr als zwei Jahren erkannt und hat das Gericht festgestellt, daß der Verurteilte die Tat auf Grund einer Betäubungsmittelabhängigkeit begangen hat, so ist diese Feststellung in das Register einzutragen; dies gilt auch bei einer Gesamtstrafe von nicht mehr als zwei Jahren, wenn der Verurteilte alle oder den ihrer Bedeutung nach überwiegenden Teil der abgeurteilten Straftaten auf Grund einer Betäubungsmittelabhängigkeit begangen hat.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Straftaten im Zusammenhang mit der Ausübung eines
+Gewerbes</titel>
+      <text>Ist eine Verurteilung im Falle des § <verweis norm="§ 32">32</verweis> Abs. 4 in ein Führungszeugnis aufzunehmen, so ist dies in das Register einzutragen.</text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Aufhebung von Entscheidungen</titel>
+      <text>
+        <absatz zahl="(1)">Wird eine nach § <verweis norm="§ 10">10</verweis> eingetragene Entscheidung aufgehoben oder durch eine neue Entscheidung gegenstandslos, so wird die Eintragung aus dem Register entfernt.</absatz>
+        <absatz zahl="(2)">Entsprechend wird verfahren, wenn
+          <nummer zahl="1.">die Vollziehbarkeit einer nach § <verweis norm="§ 10">10</verweis> eingetragenen Entscheidung aufgrund behördlicher oder gerichtlicher Entscheidung entfällt,</nummer>
+          <nummer zahl="2.">die Verwaltungsbehörde eine befristete Entscheidung erlassen oder in der Mitteilung an das Register bestimmt hat, daß die Entscheidung nur für eine bestimmte Frist eingetragen werden soll, und diese Frist abgelaufen ist,</nummer>
+          <nummer zahl="3.">ein nach § <verweis norm="§ 10">10</verweis> Absatz 1 Satz 1 Nummer 3 Buchstabe b oder Absatz 2 Satz 2 eingetragener Verzicht durch eine spätere Entscheidung gegenstandslos wird.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Mitteilungen, Berichtigungen, Sperrvermerke</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Gerichte und Behörden teilen der Registerbehörde die in den §§ <verweis norm="§ 4">4</verweis> bis <verweis norm="§ 19">19</verweis> bezeichneten Entscheidungen, Feststellungen und Tatsachen mit.</satz>
+          <satz zahl="2">Stellen sie fest, dass die mitgeteilten Daten unrichtig sind, haben sie der Registerbehörde dies und, soweit und sobald sie bekannt sind, die richtigen Daten unverzüglich anzugeben.</satz>
+          <satz zahl="3">Stellt die Registerbehörde eine Unrichtigkeit fest, hat sie die mitteilende Stelle zu ersuchen, die richtigen Daten mitzuteilen.</satz>
+          <satz zahl="4">In beiden Fällen hat die Registerbehörde die unrichtige Eintragung zu berichtigen.</satz>
+          <satz zahl="5">Die mitteilende Stelle sowie Stellen, denen nachweisbar eine unrichtige Auskunft erteilt worden ist, sind hiervon zu unterrichten, sofern es sich nicht um eine offenbare Unrichtigkeit handelt.</satz>
+          <satz zahl="6">Die Unterrichtung der mitteilenden Stelle unterbleibt, wenn seit Eingang der Mitteilung nach Satz 1 mehr als zehn Jahre verstrichen sind.</satz>
+          <satz zahl="7">Dies gilt nicht bei Verurteilung zu lebenslanger Freiheitsstrafe sowie bei Anordnung der Unterbringung in der Sicherungsverwahrung oder in einem psychiatrischen Krankenhaus.</satz>
+          <satz zahl="8">Die Frist verlängert sich bei Verurteilung zu Freiheitsstrafe, Strafarrest oder Jugendstrafe um deren Dauer.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Legt die betroffene Person schlüssig dar, dass eine Eintragung unrichtig ist, so hat die Registerbehörde die Eintragung mit einem Sperrvermerk zu versehen, solange sich weder die Richtigkeit noch die Unrichtigkeit der Eintragung feststellen lässt.</satz>
+          <satz zahl="2">Die betroffene Person kann nur in diesem Fall abweichend von Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 18">18</verweis> Absatz 1 Buchstabe a der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung die Einschränkung der Verarbeitung der gespeicherten Daten von der Registerbehörde verlangen.</satz>
+          <satz zahl="3">Die Daten dürfen außer zur Prüfung der Richtigkeit und außer in den Fällen des Absatzes 3 Satz 1 ohne Einwilligung der betroffenen Person nicht verarbeitet werden.</satz>
+          <satz zahl="4">Absatz 1 Satz 5 bis 8 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Sind Eintragungen mit einem Sperrvermerk versehen, wird eine Auskunft über sie nur den in § <verweis norm="§ 41">41</verweis> Abs. 1 Nr. 1, 3 bis 5 genannten Stellen erteilt.</satz>
+          <satz zahl="2">In der Auskunft ist auf den Sperrvermerk hinzuweisen.</satz>
+          <satz zahl="3">Im Übrigen wird nur auf den Sperrvermerk hingewiesen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20a">
+      <bezeichnung>§ 20a</bezeichnung>
+      <titel>Änderung von Personendaten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Meldebehörden haben der Registerbehörde bei Änderung des Geburtsnamens, Familiennamens, Vornamens oder Geburtsdatums einer Person für die in den Absätzen 2 und 3 genannten Zwecke neben dem bisherigen Namen oder Geburtsdatum folgende weitere Daten zu übermitteln:
+            <nummer zahl="1.">Geburtsname,</nummer>
+            <nummer zahl="2.">Familienname,</nummer>
+            <nummer zahl="3.">Vorname,</nummer>
+            <nummer zahl="4.">Geburtsdatum,</nummer>
+            <nummer zahl="5.">Geburtsort,</nummer>
+            <nummer zahl="6.">Anschrift,</nummer>
+            <nummer zahl="7.">Bezeichnung der Behörde, die die Änderung im Melderegister veranlaßt hat, sowie</nummer>
+            <nummer zahl="8.">Datum und Aktenzeichen des zugrundeliegenden Rechtsaktes.</nummer>
+          </satz>
+          <satz zahl="2">Die Mitteilung ist ungeachtet des Offenbarungsverbots nach § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 13">13</verweis> Absatz 1 Satz 1 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag und des Adoptionsgeheimnisses nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1758">1758</verweis> Abs. 1 des Bürgerlichen Gesetzbuchs zulässig.</satz>
+        </absatz>
+        <absatz zahl="(2)">Enthält das Register eine Eintragung oder einen Suchvermerk über diejenige Person, deren Geburtsname, Familienname, Vorname oder Geburtsdatum sich geändert hat, ist der geänderte Name oder das geänderte Geburtsdatum in den Eintrag oder den Suchvermerk aufzunehmen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eine Mitteilung nach Absatz 1 darf nur für die in Absatz 2, § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 494">494</verweis> Absatz 1 der Strafprozeßordnung oder in § <verweis gesetz="GewO" normgeber="de-bund" norm="§ 153a">153a</verweis> Abs. 2 der Gewerbeordnung genannten Zwecke verwendet werden.</satz>
+          <satz zahl="2">Liegen diese Voraussetzungen nicht vor, so ist die Mitteilung von der Registerbehörde unverzüglich zu vernichten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20b">
+      <bezeichnung>§ 20b</bezeichnung>
+      <titel>Identifizierungsverfahren</titel>
+      <text>
+        <satz zahl="1">Soweit dies zur Durchführung der Aufgaben der Registerbehörde, insbesondere nach diesem Gesetz erforderlich ist, darf die Registerbehörde bei Zweifeln an der Identität einer Person, für die eine Eintragung im Bundeszentralregister gespeichert ist, ausschließlich zur Feststellung der Identität dieser Person, allein oder nebeneinander, insbesondere Auskünfte von den folgenden öffentlichen Stellen einholen:
+          <nummer zahl="1.">aus dem Melderegister,</nummer>
+          <nummer zahl="2.">aus dem Ausländerzentralregister sowie</nummer>
+          <nummer zahl="3.">von Ausländerbehörden und Standesämtern.</nummer>
+        </satz>
+        <satz zahl="2">Im Rahmen eines solchen Auskunftsersuchens darf die Registerbehörde den ersuchten öffentlichen Stellen die hierzu erforderlichen personenbezogenen Daten übermitteln.</satz>
+        <satz zahl="3">Die ersuchten öffentlichen Stellen haben die von der Registerbehörde übermittelten personenbezogenen Daten spätestens nach Erteilung der Auskunft unverzüglich zu löschen.</satz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Automatisiertes Auskunftsverfahren</titel>
+      <text>Die Einrichtung eines automatisierten Anfrage- und Auskunftsverfahrens für die Übermittlung personenbezogener Daten ist zulässig, soweit diese Form der Datenübermittlung unter Berücksichtigung der schutzwürdigen Interessen der betroffenen Personen wegen der Vielzahl der Übermittlungen oder wegen ihrer besonderen Eilbedürftigkeit angemessen ist und wenn gewährleistet ist, dass die Daten gegen den unbefugten Zugriff Dritter bei der Übermittlung wirksam geschützt werden. § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 493">493</verweis> Absatz 2 und 3 Satz 1 und 2 der Strafprozessordnung gilt entsprechend; für Auskunftsersuchen der Verfassungsschutzbehörden des Bundes und der Länder, des Bundesnachrichtendienstes und des Militärischen Abschirmdienstes gelten darüber hinaus § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 492">492</verweis> Absatz 4a der Strafprozessordnung und § <verweis gesetz="ZStVBetrV" normgeber="de-bund" norm="§ 8">8</verweis> der Verordnung über den Betrieb des Zentralen Staatsanwaltschaftlichen Verfahrensregisters entsprechend.</text>
+    </norm>
+    <norm id="21a">
+      <bezeichnung>§ 21a</bezeichnung>
+      <titel>Protokollierungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Registerbehörde fertigt zu den von ihr erteilten Auskünften, Mitteilungen und Hinweisen Protokolle, die folgende Daten enthalten:
+          <nummer zahl="1.">die Vorschrift, auf der die Auskunft oder der Hinweis beruht,</nummer>
+          <nummer zahl="2.">den Zweck der Auskunft,</nummer>
+          <nummer zahl="3.">die in der Anfrage und der Auskunft verarbeiteten Personendaten,</nummer>
+          <nummer zahl="4.">die Person oder Stelle, die um Erteilung der Auskunft ersucht hat, den Empfänger eines Hinweises sowie die Behörde in den Fällen des § <verweis norm="§ 30">30</verweis> Absatz 5 oder deren Kennung,</nummer>
+          <nummer zahl="5.">den Zeitpunkt der Übermittlung,</nummer>
+          <nummer zahl="6.">die Namen der Bediensteten, die die Mitteilung gemacht haben, oder eine Kennung, außer bei Abrufen im automatisierten Verfahren,</nummer>
+          <nummer zahl="7.">das Aktenzeichen, außer bei Führungszeugnissen nach § <verweis norm="§ 30">30</verweis> Absatz 1, den §§ <verweis norm="§ 30a">30a</verweis> und <verweis norm="§ 30b">30b</verweis>,</nummer>
+          <nummer zahl="8.">die Angabe, ob die Auskunft mit Eintragungen erteilt worden ist.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Protokolldaten nach Absatz 1 dürfen nur für Mitteilungen über Berichtigungen nach § <verweis norm="§ 20">20</verweis>, zu internen Prüfzwecken, zur Datenschutzkontrolle und zur Auskunft aus Protokolldaten entsprechend Absatz 3 verarbeitet werden.</satz>
+          <satz zahl="2">Sie sind durch geeignete Vorkehrungen gegen Missbrauch zu schützen.</satz>
+          <satz zahl="3">Protokolldaten, soweit sie sich nicht auf Datenverarbeitungsvorgänge nach Artikel <verweis norm="Art. 31">31</verweis> der Verordnung (EU) 2019/816 beziehen, sowie Nachweise nach § <verweis norm="§ 30c">30c</verweis> Absatz 3 sind nach einem Jahr zu löschen, es sei denn, sie werden für Zwecke nach Satz 1 benötigt.</satz>
+          <satz zahl="4">Danach sind sie unverzüglich zu löschen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Soweit sich das Auskunftsrecht der betroffenen Person nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> der Verordnung (EU) 2016/679 auf Auskünfte bezieht, die einer Stelle nach den §§ <verweis norm="§ 31">31</verweis> und <verweis norm="§ 41">41</verweis> erteilt wurden, entscheidet die Registerbehörde über die Beschränkung des Auskunftsrechts nach Maßgabe des Bundesdatenschutzgesetzes im Einvernehmen mit dieser Stelle.</satz>
+          <satz zahl="2">Für die Antragsberechtigung und das Verfahren gilt § <verweis norm="§ 30">30</verweis> entsprechend.</satz>
+          <satz zahl="3">Wird mit der Protokolldatenauskunft eine Selbstauskunft nach § <verweis norm="§ 42">42</verweis> beantragt, gilt § <verweis norm="§ 42">42</verweis> Satz 2 bis 5 entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Hinweispflicht der Registerbehörde</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Erhält das Register eine Mitteilung über
+            <nummer zahl="1.">eine Verwarnung mit Strafvorbehalt,</nummer>
+            <nummer zahl="2.">die Aussetzung der Verhängung einer Jugendstrafe,</nummer>
+            <nummer zahl="3.">die Zurückstellung der Vollstreckung oder die Aussetzung einer Strafe, eines Strafrestes oder einer Maßregel der Besserung und Sicherung zur Bewährung,</nummer>
+            <nummer zahl="4.">den Erlaß oder Teilerlaß der Strafe,</nummer>
+so wird die Behörde, welche die Mitteilung gemacht hat, von der Registerbehörde unterrichtet, wenn eine Mitteilung über eine weitere Verurteilung eingeht, bevor sich aus dem Register ergibt, daß die Entscheidung nicht mehr widerrufen werden kann.
+          </satz>
+          <satz zahl="2">Ist eine Maßregel der Besserung und Sicherung ausgesetzt, so stehen in den Fällen der Nummer 3 Mitteilungen nach § <verweis norm="§ 11">11</verweis> einer Mitteilung über eine Verurteilung gleich.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das gleiche gilt, wenn eine Mitteilung über die Bewilligung einer weiteren in Absatz 1 bezeichneten Anordnung oder ein Suchvermerk eingeht.</absatz>
+        <absatz zahl="(3)">Wird eine in Absatz 1 bezeichnete Entscheidung widerrufen und ist im Register eine weitere Entscheidung nach Absatz 1 eingetragen, so hat die Registerbehörde die Behörde, welche die weitere Entscheidung mitgeteilt hat, von dem Widerruf zu benachrichtigen.</absatz>
+        <absatz zahl="(4)">Ist im Register eine Führungsaufsicht, aber noch nicht deren Beendigung eingetragen, unterrichtet die Registerbehörde, sobald sie eine Mitteilung über die Anordnung oder den Eintritt einer neuen Führungsaufsicht erhält, die Behörde, welche die bereits eingetragene Führungsaufsicht mitgeteilt hat, über die neue Eintragung.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Hinweis auf Gesamtstrafenbildung</titel>
+      <text>Ist bei Eintragung einer Verurteilung in das Register ersichtlich, daß im Register eine weitere Verurteilung eingetragen ist, bei der die Bildung einer Gesamtstrafe mit der neu einzutragenden Verurteilung in Betracht kommt, so weist die Registerbehörde die Behörde, welche die letzte Mitteilung gemacht hat, auf die Möglichkeit einer Gesamtstrafenbildung hin.</text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Entfernung von Eintragungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Eintragungen über Personen, deren Tod der Registerbehörde amtlich mitgeteilt worden ist, werden drei Jahre nach dem Eingang der Mitteilung aus dem Register entfernt.</satz>
+          <satz zahl="2">Während dieser Zeit darf nur den Gerichten und Staatsanwaltschaften Auskunft erteilt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Eintragungen, die eine über 90 Jahre alte Person betreffen, werden ebenfalls aus dem Register entfernt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eintragungen nach § <verweis norm="§ 11">11</verweis> werden bei Verfahren wegen eines Vergehens nach zehn Jahren, bei Verfahren wegen eines Verbrechens nach 20 Jahren aus dem Register entfernt.</satz>
+          <satz zahl="2">Bei Straftaten nach den §§ <verweis norm="§ 174">174</verweis> bis <verweis norm="§ 180">180</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 182">182</verweis> des Strafgesetzbuches beträgt die Frist 20 Jahre.</satz>
+          <satz zahl="3">Die Frist beginnt mit dem Tag der Entscheidung oder Verfügung.</satz>
+        </absatz>
+        <absatz zahl="(4)">Sind im Register mehrere Eintragungen nach § <verweis norm="§ 11">11</verweis> vorhanden, so ist die Entfernung einer Eintragung erst zulässig, wenn für alle Eintragungen die Voraussetzungen der Entfernung vorliegen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Eine zu entfernende Eintragung nach § <verweis norm="§ 11">11</verweis> wird ein Jahr nach Eintritt der Entfernungsreife aus dem Register gelöscht.</satz>
+          <satz zahl="2">Während dieser Frist darf über die Eintragung nur der betroffenen Person Auskunft erteilt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Anordnung der Entfernung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registerbehörde kann auf Antrag oder von Amts wegen im Benehmen mit der Stelle, welche die Entscheidung getroffen hat, insbesondere im Interesse der Rehabilitierung der betroffenen Person anordnen, daß Eintragungen nach den §§ <verweis norm="§ 10">10</verweis> und <verweis norm="§ 11">11</verweis> vorzeitig aus dem Register entfernt werden, soweit nicht das öffentliche Interesse einer solchen Anordnung entgegensteht.</satz>
+          <satz zahl="2">Vor ihrer Entscheidung soll sie in den Fällen des § <verweis norm="§ 11">11</verweis> die Anhörung einer oder eines in der Psychiatrie erfahrenen medizinischen Sachverständigen durchführen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Gegen die Ablehnung eines Antrags auf Entfernung einer Eintragung steht der antragstellenden Person innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu.</satz>
+          <satz zahl="2">Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz und für Verbraucherschutz.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Zu Unrecht entfernte Eintragungen</titel>
+      <text>Die Registerbehörde hat vor ihrer Entscheidung darüber, ob eine zu Unrecht aus dem Register entfernte Eintragung wieder in das Register aufgenommen wird, der betroffenen Person Gelegenheit zur Stellungnahme zu geben.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020020">
+      <bezeichnung>Zweiter Abschnitt</bezeichnung>
+      <titel>Suchvermerke</titel>
+    </gliederung>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Speicherung</titel>
+      <text>Auf Grund einer Ausschreibung zur Festnahme oder zur Feststellung des Aufenthalts einer Person wird auf Ersuchen einer Behörde ein Suchvermerk im Register gespeichert, wenn der Suchvermerk der Erfüllung hoheitlicher Aufgaben oder der Durchführung von Maßnahmen der Zentralen Behörde nach § <verweis norm="§ 7">7</verweis> des Internationalen Familienrechtsverfahrensgesetzes vom 26. Januar 2005 (BGBl. I S. 162), § <verweis norm="§ 4">4</verweis> Abs. 3 des Erwachsenenschutzübereinkommens-Ausführungsgesetzes vom 17. März 2007 (BGBl. I S. 314) oder nach den §§ <verweis norm="§ 16">16</verweis> und <verweis norm="§ 17">17</verweis> des Auslandsunterhaltsgesetzes vom 23. Mai 2011 (BGBl. I S. 898) dient und der Aufenthaltsort der betroffenen Person zum Zeitpunkt des Ersuchens unbekannt ist.</text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Behandlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Enthält das Register eine Eintragung oder erhält es eine Mitteilung über die gesuchte Person, gibt die Registerbehörde der suchenden Behörde bekannt
+            <nummer zahl="1.">das Datum und die Geschäftsnummer der Entscheidung,</nummer>
+            <nummer zahl="2.">die Behörde, die mitgeteilt hat, sowie</nummer>
+            <nummer zahl="3.">die letzte mitgeteilte Anschrift der gesuchten Person.</nummer>
+          </satz>
+          <satz zahl="2">Entsprechend ist zu verfahren, wenn ein Antrag auf Erteilung eines Führungszeugnisses oder auf Auskunft aus dem Register eingeht.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Liegen von verschiedenen Behörden Anfragen vor, welche dieselbe Person betreffen, so ist jeder Behörde von der Anfrage der anderen Behörde Mitteilung zu machen.</satz>
+          <satz zahl="2">Entsprechendes gilt, wenn Anfragen von derselben Behörde unter verschiedenen Geschäftsnummern vorliegen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Erledigung</titel>
+      <text>
+        <absatz zahl="(1)">Erledigt sich ein Suchvermerk vor Ablauf von drei Jahren seit der Speicherung, so ist dies der Registerbehörde mitzuteilen.</absatz>
+        <absatz zahl="(2)">Der Suchvermerk wird entfernt, wenn seine Erledigung mitgeteilt wird, spätestens jedoch nach Ablauf von drei Jahren seit der Speicherung.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020030">
+      <bezeichnung>Dritter Abschnitt</bezeichnung>
+      <titel>Auskunft aus dem Register</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020030010">
+      <bezeichnung>1.</bezeichnung>
+      <titel>Führungszeugnis</titel>
+    </gliederung>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Antrag</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder Person, die das 14. Lebensjahr vollendet hat, wird auf Antrag ein Zeugnis über den sie betreffenden Inhalt des Registers erteilt (Führungszeugnis).</satz>
+          <satz zahl="2">Hat sie eine gesetzliche Vertretung, ist auch diese antragsberechtigt.</satz>
+          <satz zahl="3">Ist die Person geschäftsunfähig, ist nur ihre gesetzliche Vertretung antragsberechtigt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wohnt die antragstellende Person innerhalb des Geltungsbereichs dieses Gesetzes, ist der Antrag persönlich oder mit amtlich oder öffentlich beglaubigter Unterschrift schriftlich bei der Meldebehörde zu stellen.</satz>
+          <satz zahl="2">Bei der Antragstellung sind die Identität und im Fall der gesetzlichen Vertretung die Vertretungsmacht nachzuweisen.</satz>
+          <satz zahl="3">Die antragstellende Person und ihre gesetzliche Vertretung können sich bei der Antragstellung nicht durch Bevollmächtigte vertreten lassen.</satz>
+          <satz zahl="4">Die Meldebehörde nimmt die Gebühr für das Führungszeugnis entgegen, behält davon zwei Fünftel ein und führt den Restbetrag an die Bundeskasse ab.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wohnt die antragstellende Person außerhalb des Geltungsbereichs dieses Gesetzes, so kann sie den Antrag unmittelbar bei der Registerbehörde stellen.</satz>
+          <satz zahl="2">Absatz 2 Satz 2 und 3 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Übersendung des Führungszeugnisses ist nur an die antragstellende Person zulässig.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Wird das Führungszeugnis zur Vorlage bei einer Behörde beantragt, so ist es der Behörde unmittelbar zu übersenden.</satz>
+          <satz zahl="2">Die Behörde hat der antragstellenden Person auf Verlangen Einsicht in das Führungszeugnis zu gewähren.</satz>
+          <satz zahl="3">Die antragstellende Person kann verlangen, daß das Führungszeugnis, wenn es Eintragungen enthält, zunächst an ein von ihr benanntes Amtsgericht zur Einsichtnahme durch sie übersandt wird.</satz>
+          <satz zahl="4">Die Meldebehörde hat die antragstellende Person in den Fällen, in denen der Antrag bei ihr gestellt wird, auf diese Möglichkeit hinzuweisen.</satz>
+          <satz zahl="5">Das Amtsgericht darf die Einsicht nur der antragstellenden Person persönlich gewähren.</satz>
+          <satz zahl="6">Nach Einsichtnahme ist das Führungszeugnis an die Behörde weiterzuleiten oder, falls die antragstellende Person dem widerspricht, vom Amtsgericht zu vernichten.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Wohnt die antragstellende Person außerhalb des Geltungsbereichs dieses Gesetzes, so kann sie verlangen, dass das Führungszeugnis, wenn es Eintragungen enthält, zunächst an eine von ihr benannte amtliche Vertretung der Bundesrepublik Deutschland zur Einsichtnahme durch sie übersandt wird.</satz>
+          <satz zahl="2">Absatz 5 Satz 5 und 6 gilt für die amtliche Vertretung der Bundesrepublik Deutschland entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="30a">
+      <bezeichnung>§ 30a</bezeichnung>
+      <titel>Antrag auf ein erweitertes Führungszeugnis</titel>
+      <text>
+        <absatz zahl="(1)">Einer Person wird auf Antrag ein erweitertes Führungszeugnis erteilt,
+          <nummer zahl="1.">wenn die Erteilung in gesetzlichen Bestimmungen unter Bezugnahme auf diese Vorschrift vorgesehen ist oder</nummer>
+          <nummer zahl="2.">wenn dieses Führungszeugnis benötigt wird für
+            <litera buchstabe="a)">eine berufliche oder ehrenamtliche Beaufsichtigung, Betreuung, Erziehung oder Ausbildung Minderjähriger oder</litera>
+            <litera buchstabe="b)">eine Tätigkeit, die in einer Buchstabe a vergleichbaren Weise geeignet ist, Kontakt zu Minderjährigen aufzunehmen.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wer einen Antrag auf Erteilung eines erweiterten Führungszeugnisses stellt, hat eine schriftliche Aufforderung vorzulegen, in der die Person, die das erweiterte Führungszeugnis von der antragstellenden Person verlangt, bestätigt, dass die Voraussetzungen nach Absatz 1 vorliegen.</satz>
+          <satz zahl="2">Im Übrigen gilt § <verweis norm="§ 30">30</verweis> entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Daten aus einem erweiterten Führungszeugnis dürfen von der entgegennehmenden Stelle nur verarbeitet werden, soweit dies zur Prüfung der Eignung der Person für eine Tätigkeit, die Anlass zu der Vorlage des Führungszeugnisses gewesen ist, erforderlich ist.</satz>
+          <satz zahl="2">Die Daten sind vor dem Zugriff Unbefugter zu schützen.</satz>
+          <satz zahl="3">Sie sind unverzüglich zu löschen, wenn die Person die Tätigkeit, die Anlass zu der Vorlage des Führungszeugnisses gewesen ist, nicht ausübt.</satz>
+          <satz zahl="4">Die Daten sind spätestens sechs Monate nach der letztmaligen Ausübung der Tätigkeit zu löschen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="30b">
+      <bezeichnung>§ 30b</bezeichnung>
+      <titel>Europäisches Führungszeugnis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Sofern der Mitgliedstaat eine Übermittlung nach seinem Recht vorsieht, wird in das Führungszeugnis nach § <verweis norm="§ 30">30</verweis> oder § <verweis norm="§ 30a">30a</verweis> Absatz 1 die Mitteilung über Eintragungen in den Strafregistern anderer Mitgliedstaaten der Europäischen Union vollständig und in der übermittelten Sprache (Europäisches Führungszeugnis) für die folgenden Personen aufgenommen:
+            <nummer zahl="1.">für Personen, die die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen, sowie</nummer>
+            <nummer zahl="2.">für Drittstaatsangehörige.</nummer>
+          </satz>
+          <satz zahl="2">Nicht aufgenommen werden Entscheidungen deutscher Gerichte. § <verweis norm="§ 30">30</verweis> gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(1a)">
+          <satz zahl="1">Absatz 1 gilt entsprechend für die Mitteilung über Eintragungen im Strafregister eines Partnerstaates zu dessen Staatsangehörigen.</satz>
+          <satz zahl="2">Partnerstaat nach Satz 1 ist ein Drittstaat, mit dem die Europäische Union in einem Abkommen den elektronischen Austausch von Strafregisterinformationen vereinbart hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ersuchen der Registerbehörde um Übermittlung der nach Absatz 1 in das Führungszeugnis zusätzlich aufzunehmenden Eintragungen für ein Europäisches Führungszeugnis von Personen, die die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen, sind an den Herkunftsmitgliedstaat zu richten.</absatz>
+        <absatz zahl="(3)">Ersuchen der Registerbehörde um Übermittlung der nach Absatz 1 oder Absatz 1a in das Führungszeugnis zusätzlich aufzunehmenden Eintragungen für ein Führungszeugnis von Drittstaatsangehörigen sind zu richten
+          <nummer zahl="1.">im Fall des Absatzes 1 unter Nutzung von ECRIS-TCN an die in diesem System ausgewiesenen Mitgliedstaaten der Europäischen Union und</nummer>
+          <nummer zahl="2.">im Fall des Absatzes 1a an den jeweiligen Partnerstaat, dessen Staatsangehörigkeit die Person besitzt.</nummer>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Das Führungszeugnis soll spätestens 20 Werktage nach der Übermittlung der Ersuchen der Registerbehörde erteilt werden.</satz>
+          <satz zahl="2">Haben die Mitgliedstaaten oder hat der Partnerstaat keine Auskunft aus ihrem Strafregister erteilt, ist hierauf im Führungszeugnis hinzuweisen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="30c">
+      <bezeichnung>§ 30c</bezeichnung>
+      <titel>Elektronische Antragstellung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Erfolgt die Antragstellung abweichend von § <verweis norm="§ 30">30</verweis> Absatz 2 oder Absatz 3 elektronisch, ist der Antrag unter Nutzung des im Internet angebotenen Zugangs unmittelbar bei der Registerbehörde oder über das Nutzerkonto nach § <verweis norm="§ 3">3</verweis> Absatz 1 Satz 1 des Onlinezugangsgesetzes zu stellen.</satz>
+          <satz zahl="2">Die antragstellende Person kann sich nicht durch Bevollmächtigte vertreten lassen.</satz>
+          <satz zahl="3">Handelt sie in gesetzlicher Vertretung, hat sie ihre Vertretungsmacht nachzuweisen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der elektronische Identitätsnachweis nach § <verweis norm="§ 18">18</verweis> des Personalausweisgesetzes, nach § <verweis norm="§ 12">12</verweis> des eID-Karte-Gesetzes oder nach § <verweis norm="§ 78">78</verweis> Absatz 5 des Aufenthaltsgesetzes ist zu führen.</satz>
+          <satz zahl="2">Der Nachweis ist ausschließlich über elektronische Identifizierungssysteme zulässig, die mit dem Vertrauensniveau „hoch“ im Sinne des Artikels <verweis gesetz="eIDAS-VO" normgeber="eu" norm="Art. 8">8</verweis> Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44) notifiziert sind.</satz>
+          <satz zahl="3">Um den elektronischen Identitätsnachweis führen zu können, müssen aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises, der eID-Karte oder des elektronischen Aufenthaltstitels oder aus einem elektronischen Speicher- und Verarbeitungsmedium eines mobilen Endgeräts an die Registerbehörde übermittelt werden:
+            <nummer zahl="1.">die Daten nach § <verweis norm="§ 18">18</verweis> Absatz 3 Satz 1 des Personalausweisgesetzes, nach § <verweis norm="§ 12">12</verweis> Absatz 3 Satz 2 des eID-Karte-Gesetzes in Verbindung mit § <verweis norm="§ 18">18</verweis> Absatz 3 Satz 1 des Personalausweisgesetzes oder nach § <verweis norm="§ 78">78</verweis> Absatz 5 Satz 2 des Aufenthaltsgesetzes in Verbindung mit § <verweis norm="§ 18">18</verweis> Absatz 3 Satz 1 des Personalausweisgesetzes und</nummer>
+            <nummer zahl="2.">Familienname, Geburtsname, Vornamen, Geburtsort sowie Geburtsdatum, Staatsangehörigkeit und Anschrift.</nummer>
+          </satz>
+          <satz zahl="4">Lässt das elektronische Speicher- und Verarbeitungsmedium die Übermittlung des Geburtsnamens nicht zu, ist der Geburtsname im Antrag anzugeben und nachzuweisen.</satz>
+          <satz zahl="5">Bei der Datenübermittlung ist ein dem jeweiligen Stand der Technik entsprechendes sicheres Verfahren zu verwenden, das die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Vorzulegende Nachweise sind gleichzeitig mit dem Antrag elektronisch einzureichen und ihre Echtheit sowie inhaltliche Richtigkeit sind an Eides statt zu versichern.</satz>
+          <satz zahl="2">Bei vorzulegenden Schriftstücken kann die Registerbehörde im Einzelfall die Vorlage des Originals verlangen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die näheren Einzelheiten des elektronischen Verfahrens regelt die Registerbehörde.</satz>
+          <satz zahl="2">Im Übrigen gilt § <verweis norm="§ 30">30</verweis> entsprechend.</satz>
+        </absatz>
+      </text>
+      <fussnoten>(+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 (Verschiebung d. Inkrafttretens zum 1.11.2020) durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 mWv 26.11.2019 ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)</fussnoten>
+    </norm>
+    <norm id="30d">
+      <bezeichnung>§ 30d</bezeichnung>
+      <titel>Digitales Führungszeugnis</titel>
+      <text>
+        <absatz zahl="(1)">Wird das Führungszeugnis elektronisch beantragt (§ <verweis norm="§ 30c">30c</verweis>), so wird es in digitaler Form erteilt (Digitales Führungszeugnis), wenn
+          <nummer zahl="1.">die antragstellende Person dies verlangt und</nummer>
+          <nummer zahl="2.">es sich nicht um ein Führungszeugnis zur Vorlage bei einer Behörde (§ <verweis norm="§ 30">30</verweis> Absatz 5) handelt.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Digitale Führungszeugnis wird erteilt, indem es über das Nutzerkonto der antragstellenden Person nach § <verweis norm="§ 3">3</verweis> Absatz 1 Satz 1 des Onlinezugangsgesetzes zum Abruf bereitgestellt wird.</satz>
+          <satz zahl="2">Die Erteilung auf anderem Wege ist unzulässig.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Ausstellung durch die Registerbehörde, das Erteilungsdatum sowie die Unverändertheit des Digitalen Führungszeugnisses können elektronisch verifiziert werden.</absatz>
+        <absatz zahl="(4)">Die näheren Einzelheiten der Bereitstellung nach Absatz 2 Satz 1 und der Verifizierung nach Absatz 3 regelt die Registerbehörde.</absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Erteilung des Führungszeugnisses und des erweiterten Führungszeugnisses an Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Behörden erhalten über eine bestimmte Person ein Führungszeugnis, soweit sie es zur Erledigung ihrer hoheitlichen Aufgaben benötigen und eine Aufforderung an die betroffene Person, ein Führungszeugnis vorzulegen, nicht sachgemäß ist oder erfolglos bleibt.</satz>
+          <satz zahl="2">Die Behörde hat der betroffenen Person auf Verlangen Einsicht in das Führungszeugnis zu gewähren.</satz>
+        </absatz>
+        <absatz zahl="(2)">Behörden erhalten zum Zweck des Schutzes Minderjähriger ein erweitertes Führungszeugnis unter den Voraussetzungen des Absatzes 1. Absatz 1 Satz 2 gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Inhalt des Führungszeugnisses</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In das Führungszeugnis werden die in den §§ <verweis norm="§ 4">4</verweis> bis <verweis norm="§ 16">16</verweis> bezeichneten Eintragungen aufgenommen.</satz>
+          <satz zahl="2">Soweit in Absatz 2 Nr. 3 bis 9 hiervon Ausnahmen zugelassen werden, gelten diese nicht bei Verurteilungen wegen einer Straftat nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 174">174</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 180">180</verweis> oder <verweis gesetz="StGB" normgeber="de-bund" norm="§ 182">182</verweis> des Strafgesetzbuches.</satz>
+        </absatz>
+        <absatz zahl="(2)">Nicht aufgenommen werden
+          <nummer zahl="1.">die Verwarnung mit Strafvorbehalt nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 59">59</verweis> des Strafgesetzbuchs,</nummer>
+          <nummer zahl="2.">der Schuldspruch nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 27">27</verweis> des Jugendgerichtsgesetzes,</nummer>
+          <nummer zahl="3.">Verurteilungen, durch die auf Jugendstrafe von nicht mehr als zwei Jahren erkannt worden ist, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt oder nach § <verweis norm="§ 35">35</verweis> des Betäubungsmittelgesetzes – auch in Verbindung mit § <verweis norm="§ 39">39</verweis> des Konsumcannabisgesetzes oder § <verweis norm="§ 30">30</verweis> des Medizinal-Cannabisgesetzes – zurückgestellt und diese Entscheidung nicht widerrufen worden ist,</nummer>
+          <nummer zahl="4.">Verurteilungen, durch die auf Jugendstrafe erkannt worden ist, wenn der Strafmakel gerichtlich oder im Gnadenweg als beseitigt erklärt und die Beseitigung nicht widerrufen worden ist,</nummer>
+          <nummer zahl="5.">Verurteilungen, durch die auf
+            <litera buchstabe="a)">Geldstrafe von nicht mehr als neunzig Tagessätzen,</litera>
+            <litera buchstabe="b)">Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten</litera>
+            <zeilenumbruch/>erkannt worden ist, wenn im Register keine weitere Strafe eingetragen ist,
+          </nummer>
+          <nummer zahl="6.">Verurteilungen, durch die auf Freiheitsstrafe von nicht mehr als zwei Jahren erkannt worden ist, wenn die Vollstreckung der Strafe oder eines Strafrestes
+            <litera buchstabe="a)">nach § <verweis norm="§ 35">35</verweis> oder § <verweis norm="§ 36">36</verweis> des Betäubungsmittelgesetzes – auch in Verbindung mit § <verweis norm="§ 39">39</verweis> des Konsumcannabisgesetzes oder § <verweis norm="§ 30">30</verweis> des Medizinal-Cannabisgesetzes – zurückgestellt oder zur Bewährung ausgesetzt oder</litera>
+            <litera buchstabe="b)">nach § <verweis norm="§ 56">56</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 57">57</verweis> des Strafgesetzbuchs zur Bewährung ausgesetzt worden ist und sich aus dem Register ergibt, daß der Verurteilte die Tat oder bei Gesamtstrafen alle oder den ihrer Bedeutung nach überwiegenden Teil der Taten auf Grund einer Betäubungsmittelabhängigkeit begangen hat,</litera>
+            <zeilenumbruch/>diese Entscheidungen nicht widerrufen worden sind und im Register keine weitere Strafe eingetragen ist,
+          </nummer>
+          <nummer zahl="7.">Verurteilungen, durch die neben Jugendstrafe oder Freiheitsstrafe von nicht mehr als zwei Jahren die Unterbringung in einer Entziehungsanstalt angeordnet worden ist, wenn die Vollstreckung der Strafe, des Strafrestes oder der Maßregel nach § <verweis norm="§ 35">35</verweis> des Betäubungsmittelgesetzes – auch in Verbindung mit § <verweis norm="§ 39">39</verweis> des Konsumcannabisgesetzes oder § <verweis norm="§ 30">30</verweis> des Medizinal-Cannabisgesetzes – zurückgestellt worden ist und im übrigen die Voraussetzungen der Nummer 3 oder 6 erfüllt sind,</nummer>
+          <nummer zahl="8.">Verurteilungen, durch die Maßregeln der Besserung und Sicherung, Nebenstrafen oder Nebenfolgen allein oder in Verbindung miteinander oder in Verbindung mit Erziehungsmaßregeln oder Zuchtmitteln angeordnet worden sind,</nummer>
+          <nummer zahl="9.">Verurteilungen, bei denen die Wiederaufnahme des gesamten Verfahrens vermerkt ist; ist die Wiederaufnahme nur eines Teils des Verfahrens angeordnet, so ist im Führungszeugnis darauf hinzuweisen,</nummer>
+          <nummer zahl="10.">abweichende Personendaten gemäß § <verweis norm="§ 5">5</verweis> Abs. 1 Nr. 1 und die Angabe nach § <verweis norm="§ 5">5</verweis> Absatz 1 Nummer 8,</nummer>
+          <nummer zahl="11.">Eintragungen nach den §§ <verweis norm="§ 10">10</verweis> und <verweis norm="§ 11">11</verweis>,</nummer>
+          <nummer zahl="12.">die vorbehaltene Sicherungsverwahrung, falls von der Anordnung der Sicherungsverwahrung rechtskräftig abgesehen worden ist.</nummer>
+        </absatz>
+        <absatz zahl="(3)">In ein Führungszeugnis für Behörden (§ <verweis norm="§ 30">30</verweis> Abs. 5, § <verweis norm="§ 31">31</verweis>) sind entgegen Absatz 2 auch aufzunehmen
+          <nummer zahl="1.">Verurteilungen, durch die eine freiheitsentziehende Maßregel der Besserung und Sicherung angeordnet worden ist,</nummer>
+          <nummer zahl="2.">Eintragungen nach § <verweis norm="§ 10">10</verweis>, wenn die Entscheidung oder der Verzicht nicht länger als zehn Jahre zurückliegt,</nummer>
+          <nummer zahl="3.">Eintragungen nach § <verweis norm="§ 11">11</verweis>, wenn die Entscheidung oder Verfügung nicht länger als fünf Jahre zurückliegt,</nummer>
+          <nummer zahl="4.">abweichende Personendaten gemäß § <verweis norm="§ 5">5</verweis> Abs. 1 Nr. 1, sofern unter diesen Daten Eintragungen erfolgt sind, die in ein Führungszeugnis für Behörden aufzunehmen sind.</nummer>
+        </absatz>
+        <absatz zahl="(4)">In ein Führungszeugnis für Behörden (§ <verweis norm="§ 30">30</verweis> Abs. 5, § <verweis norm="§ 31">31</verweis>) sind ferner die in Absatz 2 Nr. 5 bis 9 bezeichneten Verurteilungen wegen Straftaten aufzunehmen, die
+          <nummer zahl="1.">bei oder in Zusammenhang mit der Ausübung eines Gewerbes oder dem Betrieb einer sonstigen wirtschaftlichen Unternehmung oder</nummer>
+          <nummer zahl="2.">bei der Tätigkeit in einem Gewerbe oder einer sonstigen wirtschaftlichen Unternehmung
+            <litera buchstabe="a)">von einem Vertreter oder Beauftragten im Sinne des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 14">14</verweis> des Strafgesetzbuchs oder</litera>
+            <litera buchstabe="b)">von einer Person, die in einer Rechtsvorschrift ausdrücklich als verantwortlich bezeichnet ist,</litera>
+          </nummer>
+begangen worden sind, wenn das Führungszeugnis für die in § <verweis gesetz="GewO" normgeber="de-bund" norm="§ 149">149</verweis> Abs. 2 Satz 1 Nr. 1 der Gewerbeordnung bezeichneten Entscheidungen bestimmt ist.
+        </absatz>
+        <absatz zahl="(5)">Soweit in Absatz 2 Nummer 3 bis 9 Ausnahmen für die Aufnahme von Eintragungen zugelassen werden, gelten diese nicht bei einer Verurteilung wegen einer Straftat nach den §§ <verweis norm="§ 171">171</verweis>, <verweis norm="§ 180a">180a</verweis>, <verweis norm="§ 181a">181a</verweis>, <verweis norm="§ 183">183</verweis> bis <verweis norm="§ 184g">184g</verweis>, <verweis norm="§ 184i">184i</verweis> bis <verweis norm="§ 184l">184l</verweis>, <verweis norm="§ 201a">201a</verweis> Absatz 3, den §§ <verweis norm="§ 225">225</verweis>, <verweis norm="§ 232">232</verweis> bis <verweis norm="§ 233a">233a</verweis>, <verweis norm="§ 234">234</verweis>, <verweis norm="§ 235">235</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 236">236</verweis> des Strafgesetzbuchs, wenn ein erweitertes Führungszeugnis nach § <verweis norm="§ 30a">30a</verweis> oder § <verweis norm="§ 31">31</verweis> Absatz 2 erteilt wird.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Nichtaufnahme von Verurteilungen nach Fristablauf</titel>
+      <text>
+        <absatz zahl="(1)">Nach Ablauf einer bestimmten Frist werden Verurteilungen nicht mehr in das Führungszeugnis aufgenommen.</absatz>
+        <absatz zahl="(2)">Dies gilt nicht bei Verurteilungen, durch die
+          <nummer zahl="1.">auf lebenslange Freiheitsstrafe erkannt worden ist, wenn der Strafrest nicht nach § <verweis norm="§ 57a">57a</verweis> Abs. 3 Satz 2 in Verbindung mit § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 56g">56g</verweis> des Strafgesetzbuchs oder im Gnadenweg erlassen ist,</nummer>
+          <nummer zahl="2.">Sicherungsverwahrung angeordnet worden ist,</nummer>
+          <nummer zahl="3.">die Unterbringung in einem psychiatrischen Krankenhaus angeordnet worden ist, wenn ein Führungszeugnis für Behörden (§ <verweis norm="§ 30">30</verweis> Abs. 5, § <verweis norm="§ 31">31</verweis>) beantragt wird oder</nummer>
+          <nummer zahl="4.">wegen einer Straftat nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176c">176c</verweis> oder <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176d">176d</verweis> des Strafgesetzbuches erkannt worden ist
+            <litera buchstabe="a)">auf Freiheitsstrafe von mindestens fünf Jahren oder</litera>
+            <litera buchstabe="b)">auf Freiheitsstrafe von mindestens drei Jahren bei zwei oder mehr im Register eingetragenen Verurteilungen nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176c">176c</verweis> oder <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176d">176d</verweis> des Strafgesetzbuches,</litera>
+            <zeilenumbruch/>wenn ein erweitertes Führungszeugnis oder ein erweitertes Führungszeugnis für Behörden (§ <verweis norm="§ 30">30</verweis> Absatz 5, § <verweis norm="§ 31">31</verweis>) beantragt wird.
+          </nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Länge der Frist</titel>
+      <text>
+        <absatz zahl="(1)">Die Frist, nach deren Ablauf eine Verurteilung nicht mehr in das Führungszeugnis aufgenommen wird, beträgt
+          <nummer zahl="1.">drei Jahre bei
+            <litera buchstabe="a)">Verurteilungen zu
+              <litera buchstabe="aa)">Geldstrafe und</litera>
+              <litera buchstabe="bb)">Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten,</litera>
+              <zeilenumbruch/>wenn die Voraussetzungen des § <verweis norm="§ 32">32</verweis> Absatz 2 nicht vorliegen,
+            </litera>
+            <litera buchstabe="b)">Verurteilungen zu Freiheitsstrafe oder Strafarrest von mehr als drei Monaten, aber nicht mehr als einem Jahr, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt, diese Entscheidung nicht widerrufen worden und im Register nicht außerdem Freiheitsstrafe, Strafarrest oder Jugendstrafe eingetragen ist,</litera>
+            <litera buchstabe="c)">Verurteilungen zu Jugendstrafe von nicht mehr als einem Jahr, wenn die Voraussetzungen des § <verweis norm="§ 32">32</verweis> Absatz 2 nicht vorliegen,</litera>
+            <litera buchstabe="d)">Verurteilungen zu Jugendstrafe von mehr als zwei Jahren, wenn ein Strafrest nach Ablauf der Bewährungszeit gerichtlich oder im Gnadenweg erlassen worden ist,</litera>
+          </nummer>
+          <nummer zahl="2.">zehn Jahre bei Verurteilungen wegen einer Straftat nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 174">174</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 180">180</verweis> oder <verweis gesetz="StGB" normgeber="de-bund" norm="§ 182">182</verweis> des Strafgesetzbuches zu einer Freiheitsstrafe oder Jugendstrafe von mehr als einem Jahr,</nummer>
+          <nummer zahl="3.">fünf Jahre in den übrigen Fällen.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Frist, nach deren Ablauf eine Verurteilung wegen einer Straftat nach den §§ <verweis norm="§ 171">171</verweis>, <verweis norm="§ 174">174</verweis> bis <verweis norm="§ 180a">180a</verweis>, <verweis norm="§ 181a">181a</verweis>, <verweis norm="§ 182">182</verweis> bis <verweis norm="§ 184g">184g</verweis>, <verweis norm="§ 184i">184i</verweis> bis <verweis norm="§ 184l">184l</verweis>, <verweis norm="§ 201a">201a</verweis> Absatz 3, den §§ <verweis norm="§ 225">225</verweis>, <verweis norm="§ 232">232</verweis> bis <verweis norm="§ 233a">233a</verweis>, <verweis norm="§ 234">234</verweis>, <verweis norm="§ 235">235</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 236">236</verweis> des Strafgesetzbuches nicht mehr in ein erweitertes Führungszeugnis aufgenommen wird, beträgt
+          <nummer zahl="1.">zehn Jahre
+            <litera buchstabe="a)">bei Verurteilungen zu Geldstrafe oder Freiheitsstrafe oder Strafarrest oder Jugendstrafe,</litera>
+            <litera buchstabe="b)">bei einer Verurteilung, durch die eine freiheitsentziehende Maßregel der Besserung und Sicherung allein angeordnet worden ist,</litera>
+          </nummer>
+          <nummer zahl="2.">zwanzig Jahre bei einer Verurteilung wegen einer Straftat nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176">176</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176d">176d</verweis> des Strafgesetzbuches zu Freiheitsstrafe oder Jugendstrafe von mehr als einem Jahr.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">In den Fällen des Absatzes 1 Nummer 1 Buchstabe d, Nummer 2 und 3 verlängert sich die Frist um die Dauer der Freiheitsstrafe, des Strafarrests oder der Jugendstrafe.</satz>
+          <satz zahl="2">In den Fällen des Absatzes 2 verlängert sich die Frist bei einer Verurteilung zu einer Freiheitsstrafe oder Jugendstrafe von mehr als einem Jahr um die Dauer der Freiheitsstrafe oder der Jugendstrafe.</satz>
+          <satz zahl="3">Bei Erlaß des Restes einer lebenslangen Freiheitsstrafe verlängert sich die Frist um den zwischen dem Tag des ersten Urteils und dem Ende der Bewährungszeit liegenden Zeitraum, mindestens jedoch um zwanzig Jahre.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Gesamtstrafe, Einheitsstrafe und Nebenentscheidungen</titel>
+      <text>
+        <absatz zahl="(1)">Ist eine Gesamtstrafe oder eine einheitliche Jugendstrafe gebildet oder ist nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 30">30</verweis> Abs. 1 des Jugendgerichtsgesetzes auf Jugendstrafe erkannt worden, so ist allein die neue Entscheidung für § <verweis norm="§ 32">32</verweis> Abs. 2 und § <verweis norm="§ 34">34</verweis> maßgebend.</absatz>
+        <absatz zahl="(2)">Bei der Feststellung der Frist nach § <verweis norm="§ 34">34</verweis> bleiben Nebenstrafen, Nebenfolgen und neben Freiheitsstrafe oder Strafarrest ausgesprochene Geldstrafen sowie Maßregeln der Besserung und Sicherung unberücksichtigt.</absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Beginn der Frist</titel>
+      <text>
+        <satz zahl="1">Die Frist beginnt mit dem Tag des ersten Urteils (§ <verweis norm="§ 5">5</verweis> Abs. 1 Nr. 4).</satz>
+        <satz zahl="2">Dieser Tag bleibt auch maßgebend, wenn
+          <nummer zahl="1.">eine Gesamtstrafe oder eine einheitliche Jugendstrafe gebildet,</nummer>
+          <nummer zahl="2.">nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 30">30</verweis> Abs. 1 des Jugendgerichtsgesetzes auf Jugendstrafe erkannt wird oder</nummer>
+          <nummer zahl="3.">eine Entscheidung im Wiederaufnahmeverfahren ergeht, die eine registerpflichtige Verurteilung enthält.</nummer>
+        </satz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Ablaufhemmung</titel>
+      <text>
+        <absatz zahl="(1)">Haben Verurteilte infolge der Verurteilung die Fähigkeit, öffentliche Ämter zu bekleiden und Rechte aus öffentlichen Wahlen zu erlangen, oder das Recht, in öffentlichen Angelegenheiten zu wählen oder zu stimmen, verloren, so läuft die Frist nicht ab, solange sie diese Fähigkeit oder dieses Recht nicht wiedererlangt haben.</absatz>
+        <absatz zahl="(2)">Die Frist läuft ferner nicht ab, solange sich aus dem Register ergibt, daß die Vollstreckung einer Strafe oder eine der in § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 61">61</verweis> des Strafgesetzbuchs aufgeführten Maßregeln der Besserung und Sicherung mit Ausnahme der Sperre für die Erteilung einer Fahrerlaubnis noch nicht erledigt oder die Strafe noch nicht erlassen ist.</absatz>
+      </text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>Mehrere Verurteilungen</titel>
+      <text>
+        <absatz zahl="(1)">Sind im Register mehrere Verurteilungen eingetragen, so sind sie alle in das Führungszeugnis aufzunehmen, solange eine von ihnen in das Zeugnis aufzunehmen ist.</absatz>
+        <absatz zahl="(2)">Außer Betracht bleiben
+          <nummer zahl="1.">Verurteilungen, die nur in ein Führungszeugnis für Behörden aufzunehmen sind (§ <verweis norm="§ 32">32</verweis> Abs. 3, 4, § <verweis norm="§ 33">33</verweis> Abs. 2 Nr. 3),</nummer>
+          <nummer zahl="2.">Verurteilungen in den Fällen des § <verweis norm="§ 32">32</verweis> Abs. 2 Nr. 1 bis 4,</nummer>
+          <nummer zahl="3.">Verurteilungen, durch die auf Geldstrafe von nicht mehr als neunzig Tagessätzen oder auf Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten erkannt worden ist.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Anordnung der Nichtaufnahme</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registerbehörde kann auf Antrag oder von Amts wegen anordnen, daß Verurteilungen und Eintragungen nach § <verweis norm="§ 11">11</verweis> entgegen diesem Gesetz nicht in das Führungszeugnis aufgenommen werden.</satz>
+          <satz zahl="2">Dies gilt nicht, soweit das öffentliche Interesse der Anordnung entgegensteht.</satz>
+          <satz zahl="3">Die Anordnung kann auf Führungszeugnisse ohne Einbeziehung der Führungszeugnisse für Behörden, auf Führungszeugnisse ohne Einbeziehung der erweiterten Führungszeugnisse, auf Führungszeugnisse ohne Einbeziehung der erweiterten Führungszeugnisse für Behörden oder auf die einmalige Erteilung eines Führungszeugnisses beschränkt werden.</satz>
+          <satz zahl="4">Die Registerbehörde soll das erkennende Gericht und die sonst zuständige Behörde hören.</satz>
+          <satz zahl="5">Betrifft die Eintragung eine solche der in § <verweis norm="§ 11">11</verweis> bezeichneten Art oder eine Verurteilung, durch die eine freiheitsentziehende Maßregel der Besserung und Sicherung angeordnet worden ist, soll sie auch die Stellungnahme eines oder einer in der Psychiatrie erfahrenen medizinischen Sachverständigen einholen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Haben Verurteilte infolge der Verurteilung durch ein Gericht im Geltungsbereich dieses Gesetzes die Fähigkeit, öffentliche Ämter zu bekleiden und Rechte aus öffentlichen Wahlen zu erlangen, oder das Recht, in öffentlichen Angelegenheiten zu wählen oder zu stimmen, verloren, so darf eine Anordnung nach Absatz 1 nicht ergehen, solange sie diese Fähigkeit oder dieses Recht nicht wiedererlangt haben.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Gegen die Ablehnung einer Anordnung nach Absatz 1 steht der antragstellenden Person innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu.</satz>
+          <satz zahl="2">Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz und für Verbraucherschutz.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Nachträgliche Eintragung</titel>
+      <text>Wird eine weitere Verurteilung im Register eingetragen oder erfolgt eine weitere Eintragung nach § <verweis norm="§ 11">11</verweis>, so kommt der betroffenen Person eine Anordnung nach § <verweis norm="§ 39">39</verweis> nicht zugute, solange die spätere Eintragung in das Führungszeugnis aufzunehmen ist. § <verweis norm="§ 38">38</verweis> Abs. 2 gilt entsprechend.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020030020">
+      <bezeichnung>2.</bezeichnung>
+      <titel>Unbeschränkte Auskunft aus dem Register</titel>
+    </gliederung>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Umfang der Auskunft</titel>
+      <text>
+        <absatz zahl="(1)">Eintragungen, die in ein Führungszeugnis nicht aufgenommen werden, sowie Suchvermerke dürfen, unbeschadet der §§ <verweis norm="§ 42">42</verweis> und <verweis norm="§ 57">57</verweis>, nur zur Kenntnis gegeben werden
+          <nummer zahl="1.">den Gerichten, Gerichtsvorständen, Staatsanwaltschaften, dem nationalen Mitglied nach Maßgabe des § <verweis norm="§ 5">5</verweis> Absatz 1 Nummer 2 des Eurojust-Gesetzes, den Aufsichtsstellen nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 68a">68a</verweis> des Strafgesetzbuchs sowie der Bewährungshilfe für Zwecke der Rechtspflege sowie den Justizvollzugsbehörden für Zwecke des Strafvollzugs einschließlich der Überprüfung aller im Strafvollzug tätigen Personen,</nummer>
+          <nummer zahl="2.">den obersten Bundes- und Landesbehörden,</nummer>
+          <nummer zahl="3.">den Verfassungsschutzbehörden des Bundes und der Länder, dem Bundesnachrichtendienst und dem Militärischen Abschirmdienst für die diesen Behörden übertragenen Sicherheitsaufgaben,</nummer>
+          <nummer zahl="4.">den Finanzbehörden für die Verfolgung von Straftaten, die zu ihrer Zuständigkeit gehören, und den Behörden der Zollverwaltung für Zwecke der Vertrauenswürdigkeitsprüfung nach § <verweis norm="§ 63">63</verweis> des Zollkriminalitätsbekämpfungsgesetzes,</nummer>
+          <nummer zahl="5.">den Kriminaldienst verrichtenden Dienststellen der Polizei für Zwecke der Verhütung und Verfolgung von Straftaten,</nummer>
+          <nummer zahl="6.">den Einbürgerungsbehörden für Einbürgerungsverfahren,</nummer>
+          <nummer zahl="7.">den Ausländerbehörden, den mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden, den für die Überprüfung nach § <verweis norm="§ 15b">15b</verweis> des Aufenthaltsgesetzes zuständigen Behörden des Bundes und der Länder und dem Bundesamt für Migration und Flüchtlinge, wenn sich die Auskunft auf einen Ausländer bezieht,</nummer>
+          <nummer zahl="8.">den Gnadenbehörden für Gnadensachen,</nummer>
+          <nummer zahl="9.">den für waffenrechtliche oder sprengstoffrechtliche Erlaubnisse, für die Erteilung von Jagdscheinen, für Erlaubnisse zum Halten eines gefährlichen Hundes oder für Erlaubnisse für das Bewachungsgewerbe und die Überprüfung des Bewachungspersonals zuständigen Behörden,</nummer>
+          <nummer zahl="10.">dem Bundesinstitut für Arzneimittel und Medizinprodukte im Rahmen des Erlaubnisverfahrens nach dem Betäubungsmittelgesetz,</nummer>
+          <nummer zahl="11.">den Rechtsanwaltskammern oder der Patentanwaltskammer für Entscheidungen in Zulassungs-, Aufnahme- und Aufsichtsverfahren nach der Bundesrechtsanwaltsordnung, der Patentanwaltsordnung, dem Gesetz über die Tätigkeit europäischer Rechtsanwälte in Deutschland oder dem Gesetz über die Tätigkeit europäischer Patentanwälte in Deutschland,</nummer>
+          <nummer zahl="12.">dem Bundesamt für die Sicherheit der nuklearen Entsorgung, dem Eisenbahn-Bundesamt und den zuständigen Landesbehörden im Rahmen der atom- und strahlenschutzrechtlichen Zuverlässigkeitsüberprüfung nach dem Atomgesetz und dem Strahlenschutzgesetz,</nummer>
+          <nummer zahl="13.">den Luftsicherheitsbehörden für Zwecke der Zuverlässigkeitsüberprüfung nach § <verweis gesetz="LuftSiG" normgeber="de-bund" norm="§ 7">7</verweis> des Luftsicherheitsgesetzes,</nummer>
+          <nummer zahl="14.">der Zentralstelle für Finanztransaktionsuntersuchungen zur Erfüllung ihrer Aufgaben nach dem Geldwäschegesetz,</nummer>
+          <nummer zahl="15.">dem Bundeskriminalamt für Zwecke der Vertrauenswürdigkeitsprüfung nach den §§ <verweis norm="§ 68">68</verweis> und <verweis norm="§ 68a">68a</verweis> des Bundeskriminalamtgesetzes.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eintragungen nach § <verweis norm="§ 17">17</verweis> und Verurteilungen zu Jugendstrafe, bei denen der Strafmakel als beseitigt erklärt ist, dürfen nicht nach Absatz 1 mitgeteilt werden; über sie wird nur noch den Strafgerichten und Staatsanwaltschaften für ein Strafverfahren gegen die betroffene Person Auskunft erteilt.</satz>
+          <satz zahl="2">Dies gilt nicht für Verurteilungen wegen einer Straftat nach den §§ <verweis norm="§ 171">171</verweis>, <verweis norm="§ 174">174</verweis> bis <verweis norm="§ 180a">180a</verweis>, <verweis norm="§ 181a">181a</verweis>, <verweis norm="§ 182">182</verweis> bis <verweis norm="§ 184g">184g</verweis>, <verweis norm="§ 184i">184i</verweis> bis <verweis norm="§ 184l">184l</verweis>, <verweis norm="§ 201a">201a</verweis> Absatz 3, den §§ <verweis norm="§ 225">225</verweis>, <verweis norm="§ 232">232</verweis> bis <verweis norm="§ 233a">233a</verweis>, <verweis norm="§ 234">234</verweis>, <verweis norm="§ 235">235</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 236">236</verweis> des Strafgesetzbuchs.</satz>
+          <satz zahl="3">Die Angabe nach § <verweis norm="§ 5">5</verweis> Absatz 1 Nummer 8 darf nicht nach Absatz 1 mitgeteilt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Auskunft nach den Absätzen 1 und 2 wird nur auf ausdrückliches Ersuchen erteilt.</satz>
+          <satz zahl="2">Die in Absatz 1 genannten Stellen haben den Zweck anzugeben, für den die Auskunft benötigt wird; sie darf nur für diesen Zweck verwertet werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>Auskunft an die betroffene Person</titel>
+      <text>
+        <satz zahl="1">Das Auskunftsrecht nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> Absatz 1 der Verordnung (EU) 2016/679 wird dadurch gewährleistet, dass der betroffenen Person mitgeteilt wird, welche Eintragungen über sie im Register enthalten sind.</satz>
+        <satz zahl="2">Für die Antragsberechtigung und das Verfahren gilt § <verweis norm="§ 30">30</verweis> Absatz 1 entsprechend.</satz>
+        <satz zahl="3">Erfolgt die Mitteilung nicht durch Einsichtnahme bei der Registerbehörde, so ist sie an ein von ihr benanntes Amtsgericht zu senden, bei dem sie die Mitteilung persönlich einsehen kann.</satz>
+        <satz zahl="4">Befindet sich die betroffene Person in amtlichem Gewahrsam einer Justizbehörde, so tritt die Anstaltsleitung an die Stelle des Amtsgerichts.</satz>
+        <satz zahl="5">Wohnt die antragstellende Person außerhalb des Geltungsbereichs dieses Gesetzes, so kann sie die Mitteilung auch an eine von ihr benannte amtliche Vertretung der Bundesrepublik Deutschland senden lassen, bei der sie die Mitteilung persönlich einsehen kann.</satz>
+        <satz zahl="6">Nach Einsichtnahme ist die Mitteilung vom Amtsgericht, der Anstaltsleitung oder der amtlichen Vertretung der Bundesrepublik Deutschland zu vernichten.</satz>
+        <satz zahl="7">Zum Schutz der betroffenen Personen ist die Aushändigung der Mitteilung oder einer Kopie unzulässig.</satz>
+      </text>
+    </norm>
+    <norm id="42a">
+      <bezeichnung>§ 42a</bezeichnung>
+      <titel>Auskunft für wissenschaftliche Zwecke</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Übermittlung personenbezogener Daten aus dem Register an Hochschulen, andere Einrichtungen, die wissenschaftliche Forschung betreiben, und öffentliche Stellen ist zulässig, soweit
+            <nummer zahl="1.">dies für die Durchführung bestimmter wissenschaftlicher Forschungsarbeiten erforderlich ist,</nummer>
+            <nummer zahl="2.">eine Nutzung anonymisierter Daten zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und</nummer>
+            <nummer zahl="3.">das öffentliche Interesse an der Forschungsarbeit das schutzwürdige Interesse der betroffenen Person an dem Ausschluss der Übermittlung erheblich überwiegt.</nummer>
+          </satz>
+          <satz zahl="2">Bei der Abwägung nach Satz 1 Nr. 3 ist im Rahmen des öffentlichen Interesses das wissenschaftliche Interesse an dem Forschungsvorhaben besonders zu berücksichtigen.</satz>
+        </absatz>
+        <absatz zahl="(1a)">
+          <satz zahl="1">Die mehrfache Übermittlung von personenbezogenen Daten für eine wissenschaftliche Forschungsarbeit kann für einen angemessenen Zeitraum nach Anhörung des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit mit Zustimmung des Bundesministeriums der Justiz und für Verbraucherschutz zugelassen werden, wenn
+            <nummer zahl="1.">die Voraussetzungen von Absatz 1 Nummer 1 und 2 vorliegen,</nummer>
+            <nummer zahl="2.">ein bedeutendes öffentliches Interesse an der Forschungsarbeit besteht und</nummer>
+            <nummer zahl="3.">das bedeutende öffentliche Interesse an der Forschungsarbeit das schutzwürdige Interesse der betroffenen Personen an dem Ausschluss der Übermittlung erheblich überwiegt.</nummer>
+          </satz>
+          <satz zahl="2">Die übermittelten Daten sollen pseudonymisiert werden; ein Verzicht auf eine Pseudonymisierung ist nur zulässig, wenn dies zur Erreichung des Forschungszweckes unerlässlich ist.</satz>
+          <satz zahl="3">Absatz 1 Satz 2 gilt entsprechend.</satz>
+          <satz zahl="4">Der Zeitraum ist insbesondere unter Berücksichtigung des Forschungszweckes, einer beabsichtigten Pseudonymisierung der Daten, der Schwere der untersuchten Straftaten und der Länge der gesetzlichen Tilgungsfristen festzusetzen; ein Übermittlungszeitraum, der im Ergebnis die Tilgungsfristen mehr als verdoppelt, ist in der Regel nicht mehr angemessen.</satz>
+          <satz zahl="5">Die Sätze 1 bis 4 gelten entsprechend, wenn bei einmaliger Übermittlung personenbezogene Daten mit früher übermittelten, noch nicht anonymisierten Daten eines anderen Forschungsvorhabens zusammengeführt werden sollen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Personenbezogene Daten werden nur an solche Personen übermittelt, die Amtsträger oder für den öffentlichen Dienst besonders Verpflichtete sind oder die zur Geheimhaltung verpflichtet worden sind. § <verweis norm="§ 1">1</verweis> Abs. 2, <verweis norm="§ 3">3</verweis> und Abs. 4 Nr. 2 des Verpflichtungsgesetzes findet auf die Verpflichtung zur Geheimhaltung entsprechende Anwendung.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die personenbezogenen Daten dürfen nur für den Zweck verarbeitet werden, für den sie übermittelt worden sind.</satz>
+          <satz zahl="2">Die Verarbeitung für andere Forschungsvorhaben oder die Weitergabe richtet sich nach den Absätzen 1 und 2 und bedarf der Zustimmung der Registerbehörde; Absatz 1a gilt entsprechend, wenn mehrfach von der Registerbehörde übermittelte personenbezogene Daten verknüpft werden sollen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Daten sind gegen unbefugte Kenntnisnahme durch Dritte zu schützen.</satz>
+          <satz zahl="2">Die wissenschaftliche Forschung betreibende Stelle hat dafür zu sorgen, dass die Verarbeitung der personenbezogenen Daten räumlich und organisatorisch getrennt von der Erfüllung solcher Verwaltungsaufgaben oder Geschäftszwecke erfolgt, für die diese Daten gleichfalls von Bedeutung sein können.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Sobald der Forschungszweck es erlaubt, sind die personenbezogenen Daten zu anonymisieren.</satz>
+          <satz zahl="2">Solange dies noch nicht möglich ist, sind die Merkmale gesondert aufzubewahren, mit denen Einzelangaben über persönliche oder sachliche Verhältnisse einer bestimmten oder bestimmbaren Person zugeordnet werden können.</satz>
+          <satz zahl="3">Sie dürfen mit den Einzelangaben nur zusammengeführt werden, soweit der Forschungszweck dies erfordert.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Wer nach den Absätzen 1 und 2 personenbezogene Daten erhalten hat, darf diese nur veröffentlichen, wenn dies für die Darstellung von Forschungsergebnissen über Ereignisse der Zeitgeschichte unerlässlich ist.</satz>
+          <satz zahl="2">Die Veröffentlichung bedarf der Zustimmung der Registerbehörde.</satz>
+        </absatz>
+        <absatz zahl="(7)">Ist der Empfänger eine nichtöffentliche Stelle, finden die Vorschriften der Verordnung (EU) 2016/679 auch Anwendung für die nichtautomatisierte Verarbeitung personenbezogener Daten, die nicht in einem Dateisystem gespeichert sind oder gespeichert werden sollen.</absatz>
+        <absatz zahl="(8)">Ist es der Registerbehörde mit vertretbarem Aufwand möglich, kann sie mit den Registerdaten vorbereitende Analysen durchführen.</absatz>
+      </text>
+    </norm>
+    <norm id="42b">
+      <bezeichnung>§ 42b</bezeichnung>
+      <titel>Auskünfte zur Vorbereitung von Rechtsvorschriften
+und allgemeinen Verwaltungsvorschriften</titel>
+      <text>Die Registerbehörde kann öffentlichen Stellen zur Vorbereitung und Überprüfung von Rechtsvorschriften und allgemeinen Verwaltungsvorschriften Auskünfte in anonymisierter Form erteilen. § <verweis norm="§ 42a">42a</verweis> Abs. 8 gilt entsprechend.</text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>Weiterleitung von Auskünften</titel>
+      <text>Oberste Bundes- oder Landesbehörden dürfen Eintragungen, die in ein Führungszeugnis nicht aufgenommen werden, einer nachgeordneten oder ihrer Aufsicht unterstehenden Behörde nur mitteilen, wenn dies zur Vermeidung von Nachteilen für den Bund oder ein Land unerläßlich ist oder wenn andernfalls die Erfüllung öffentlicher Aufgaben erheblich gefährdet oder erschwert würde.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020030030">
+      <bezeichnung>3.</bezeichnung>
+      <titel>Auskünfte an Behörden</titel>
+    </gliederung>
+    <norm id="43a">
+      <bezeichnung>§ 43a</bezeichnung>
+      <titel>Verfahrensübergreifende Mitteilungen von Amts wegen</titel>
+      <text>
+        <absatz zahl="(1)">In Verfahren nach den §§ <verweis norm="§ 25">25</verweis>, <verweis norm="§ 39">39</verweis>, <verweis norm="§ 49">49</verweis>, <verweis norm="§ 55">55</verweis> Absatz 2 und § <verweis norm="§ 63">63</verweis> Absatz 3 ist die Übermittlung personenbezogener Daten zulässig, wenn die Kenntnis der Daten aus der Sicht der übermittelnden Stelle
+          <nummer zahl="1.">zur Verfolgung einer Straftat,</nummer>
+          <nummer zahl="2.">zur Abwehr eines erheblichen Nachteils für das Gemeinwohl oder einer Gefahr für die öffentliche Sicherheit,</nummer>
+          <nummer zahl="3.">zur Abwehr einer schwerwiegenden Beeinträchtigung der Rechte einer anderen Person,</nummer>
+          <nummer zahl="4.">zur Abwehr einer erheblichen Gefährdung des Wohls einer minderjährigen Person oder</nummer>
+          <nummer zahl="5.">zur Erledigung eines Suchvermerks</nummer>
+erforderlich ist.
+        </absatz>
+        <absatz zahl="(2)">Die §§ <verweis gesetz="EGGVG" normgeber="de-bund" norm="§ 18">18</verweis> bis <verweis gesetz="EGGVG" normgeber="de-bund" norm="§ 22">22</verweis> des Einführungsgesetzes zum Gerichtsverfassungsgesetz gelten entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Vertrauliche Behandlung der Auskünfte</titel>
+      <text>Auskünfte aus dem Register an Behörden (§ <verweis norm="§ 30">30</verweis> Abs. 5, §§ <verweis norm="§ 31">31</verweis>, <verweis norm="§ 41">41</verweis>, <verweis norm="§ 43">43</verweis>) dürfen nur den mit der Entgegennahme oder Bearbeitung betrauten Bediensteten zur Kenntnis gebracht werden.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020030040">
+      <bezeichnung>4.</bezeichnung>
+      <titel>Versagung der Auskunft zu Zwecken des
+Zeugenschutzes</titel>
+    </gliederung>
+    <norm id="44a">
+      <bezeichnung>§ 44a</bezeichnung>
+      <titel>Maßnahmen zu Zwecken des Zeugenschutzes</titel>
+      <text>
+        <absatz zahl="(1)">Die Registerbehörde sperrt den Datensatz einer im Register eingetragenen Person für die Auskunftserteilung, wenn eine Zeugenschutzdienststelle mitteilt, dass dies zum Schutz der Person als Zeuge oder Zeugin erforderlich ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Registerbehörde soll die Erteilung einer Auskunft aus dem Register über die gesperrten Personendaten versagen, soweit entgegenstehende öffentliche Interessen oder schutzwürdige Interessen Dritter nicht überwiegen.</satz>
+          <satz zahl="2">Sie gibt der Zeugenschutzdienststelle zuvor Gelegenheit zur Stellungnahme; die Beurteilung der Zeugenschutzdienststelle, dass die Versagung der Auskunft für Zwecke des Zeugenschutzes erforderlich ist, ist für die Registerbehörde bindend.</satz>
+          <satz zahl="3">Die Versagung der Auskunft bedarf keiner Begründung.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Registerbehörde legt über eine Person, über die keine Eintragung vorhanden ist, einen besonders gekennzeichneten Personendatensatz an, wenn die Zeugenschutzdienststelle darlegt, dass dies zum Schutze dieser Person als Zeuge oder Zeugin vor Ausforschung durch missbräuchliche Auskunftsersuchen erforderlich ist.</satz>
+          <satz zahl="2">Über diesen Datensatz werden Auskünfte nicht erteilt.</satz>
+          <satz zahl="3">Die Registerbehörde unterrichtet die Zeugenschutzdienststelle über jeden Antrag auf Erteilung einer Auskunft, der zu dieser Person oder zu sonst von der Zeugenschutzdienststelle bestimmten Daten eingeht.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Registerbehörde darf auf Ersuchen einer Zeugenschutzdienststelle Eintragungen zu einer zu schützenden Person zum Aufbau oder zur Aufrechterhaltung einer vorübergehend geänderten Identität mit den von der Zeugenschutzdienststelle mitgeteilten Daten vorübergehend verändern sowie die veränderten Daten verarbeiten, wenn die Zeugenschutzdienststelle mitteilt, dass dies zum Schutz der Person als Zeuge oder Zeugin erforderlich ist.</satz>
+          <satz zahl="2">Die Beurteilung der Erforderlichkeit der Maßnahme durch die Zeugenschutzdienststelle ist für die Registerbehörde bindend.</satz>
+          <satz zahl="3">Die Registerbehörde soll dem Ersuchen entsprechen, soweit entgegenstehende öffentliche Interessen oder schutzwürdige Interessen Dritter nicht überwiegen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die §§ <verweis gesetz="StPO" normgeber="de-bund" norm="§ 161">161</verweis>, <verweis gesetz="StPO" normgeber="de-bund" norm="§ 161a">161a</verweis> der Strafprozessordnung bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020040">
+      <bezeichnung>Vierter Abschnitt</bezeichnung>
+      <titel>Tilgung</titel>
+    </gliederung>
+    <norm id="45">
+      <bezeichnung>§ 45</bezeichnung>
+      <titel>Tilgung nach Fristablauf</titel>
+      <text>
+        <absatz zahl="(1)">Eintragungen über Verurteilungen (§ <verweis norm="§ 4">4</verweis>) werden nach Ablauf einer bestimmten Frist getilgt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eine zu tilgende Eintragung wird ein Jahr nach Eintritt der Tilgungsreife aus dem Register entfernt.</satz>
+          <satz zahl="2">Während dieser Zeit darf über die Eintragung nur der betroffenen Person Auskunft erteilt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Absatz 1 gilt nicht
+          <nummer zahl="1.">bei Verurteilungen zu lebenslanger Freiheitsstrafe,</nummer>
+          <nummer zahl="2.">bei Anordnung der Unterbringung in der Sicherungsverwahrung oder in einem psychiatrischen Krankenhaus oder</nummer>
+          <nummer zahl="3.">bei Verurteilungen wegen einer Straftat nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176c">176c</verweis> oder <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176d">176d</verweis> des Strafgesetzbuches, durch die erkannt worden ist
+            <litera buchstabe="a)">auf Freiheitsstrafe von mindestens fünf Jahren oder</litera>
+            <litera buchstabe="b)">auf Freiheitsstrafe von mindestens drei Jahren bei zwei oder mehr im Register eingetragenen Verurteilungen nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176c">176c</verweis> oder <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176d">176d</verweis> des Strafgesetzbuches.</litera>
+          </nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="46">
+      <bezeichnung>§ 46</bezeichnung>
+      <titel>Länge der Tilgungsfrist</titel>
+      <text>
+        <absatz zahl="(1)">Die Tilgungsfrist beträgt
+          <nummer zahl="1.">fünf Jahre<zeilenumbruch/>bei Verurteilungen
+            <litera buchstabe="a)">zu Geldstrafe von nicht mehr als neunzig Tagessätzen, wenn keine Freiheitsstrafe, kein Strafarrest und keine Jugendstrafe im Register eingetragen ist,</litera>
+            <litera buchstabe="b)">zu Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, wenn im Register keine weitere Strafe eingetragen ist,</litera>
+            <litera buchstabe="c)">zu Jugendstrafe von nicht mehr als einem Jahr,</litera>
+            <litera buchstabe="d)">zu Jugendstrafe von nicht mehr als zwei Jahren, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt worden ist,</litera>
+            <litera buchstabe="e)">zu Jugendstrafe von mehr als zwei Jahren, wenn ein Strafrest nach Ablauf der Bewährungszeit gerichtlich oder im Gnadenweg erlassen worden ist,</litera>
+            <litera buchstabe="f)">zu Jugendstrafe, wenn der Strafmakel gerichtlich oder im Gnadenweg als beseitigt erklärt worden ist,</litera>
+            <litera buchstabe="g)">durch welche eine Maßnahme (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 11">11</verweis> Abs. 1 Nr. 8 des Strafgesetzbuchs) mit Ausnahme der Sperre für die Erteilung einer Fahrerlaubnis für immer und des Berufsverbots für immer, eine Nebenstrafe oder eine Nebenfolge allein oder in Verbindung miteinander oder in Verbindung mit Erziehungsmaßregeln oder Zuchtmitteln angeordnet worden ist,</litera>
+          </nummer>
+          <nummer zahl="1a.">zehn Jahre<zeilenumbruch/>bei Verurteilungen wegen einer Straftat nach den §§ <verweis norm="§ 171">171</verweis>, <verweis norm="§ 174">174</verweis> bis <verweis norm="§ 180a">180a</verweis>, <verweis norm="§ 181a">181a</verweis>, <verweis norm="§ 182">182</verweis> bis <verweis norm="§ 184g">184g</verweis>, <verweis norm="§ 184i">184i</verweis> bis <verweis norm="§ 184l">184l</verweis>, <verweis norm="§ 201a">201a</verweis> Absatz 3, den §§ <verweis norm="§ 225">225</verweis>, <verweis norm="§ 232">232</verweis> bis <verweis norm="§ 233a">233a</verweis>, <verweis norm="§ 234">234</verweis>, <verweis norm="§ 235">235</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 236">236</verweis> des Strafgesetzbuches, wenn
+            <litera buchstabe="a)">es sich um Fälle der Nummer 1 Buchstabe a bis f handelt,</litera>
+            <litera buchstabe="b)">durch sie allein die Unterbringung in einer Entziehungsanstalt angeordnet worden ist,</litera>
+          </nummer>
+          <nummer zahl="2.">zehn Jahre<zeilenumbruch/>bei Verurteilungen zu
+            <litera buchstabe="a)">Geldstrafe und Freiheitsstrafe oder Strafarrest von nicht mehr als drei Monaten, wenn die Voraussetzungen der Nummer 1 Buchstabe a und b nicht vorliegen,</litera>
+            <litera buchstabe="b)">Freiheitsstrafe oder Strafarrest von mehr als drei Monaten, aber nicht mehr als einem Jahr, wenn die Vollstreckung der Strafe oder eines Strafrestes gerichtlich oder im Gnadenweg zur Bewährung ausgesetzt worden und im Register nicht außerdem Freiheitsstrafe, Strafarrest oder Jugendstrafe eingetragen ist,</litera>
+            <litera buchstabe="c)">Jugendstrafe von mehr als einem Jahr, außer in den Fällen der Nummer 1 Buchstabe d bis f,</litera>
+            <litera buchstabe="d)">(weggefallen)</litera>
+          </nummer>
+          <nummer zahl="3.">zwanzig Jahre bei Verurteilungen wegen einer Straftat nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 174">174</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 180">180</verweis> oder <verweis gesetz="StGB" normgeber="de-bund" norm="§ 182">182</verweis> des Strafgesetzbuches zu einer Freiheitsstrafe oder Jugendstrafe von mehr als einem Jahr,</nummer>
+          <nummer zahl="4.">fünfzehn Jahre<zeilenumbruch/>in allen übrigen Fällen.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Aussetzung der Strafe oder eines Strafrestes zur Bewährung oder die Beseitigung des Strafmakels bleiben bei der Berechnung der Frist unberücksichtigt, wenn diese Entscheidungen widerrufen worden sind.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">In den Fällen des Absatzes 1 Nr. 1 Buchstabe e, Nr. 2 Buchstabe c sowie Nummer 3 und 4 verlängert sich die Frist um die Dauer der Freiheitsstrafe, des Strafarrestes oder der Jugendstrafe.</satz>
+          <satz zahl="2">In den Fällen des Absatzes 1 Nummer 1a verlängert sich die Frist bei einer Verurteilung zu einer Jugendstrafe von mehr als einem Jahr um die Dauer der Jugendstrafe.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="47">
+      <bezeichnung>§ 47</bezeichnung>
+      <titel>Feststellung der Frist und Ablaufhemmung</titel>
+      <text>
+        <absatz zahl="(1)">Für die Feststellung und Berechnung der Frist gelten die §§ <verweis norm="§ 35">35</verweis>, <verweis norm="§ 36">36</verweis> entsprechend.</absatz>
+        <absatz zahl="(2)">Die Tilgungsfrist läuft nicht ab, solange sich aus dem Register ergibt, daß die Vollstreckung einer Strafe oder eine der in § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 61">61</verweis> des Strafgesetzbuchs aufgeführten Maßregeln der Besserung und Sicherung noch nicht erledigt oder die Strafe noch nicht erlassen ist. § <verweis norm="§ 37">37</verweis> Abs. 1 gilt entsprechend.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Sind im Register mehrere Verurteilungen eingetragen, so ist die Tilgung einer Eintragung erst zulässig, wenn für alle Verurteilungen die Voraussetzungen der Tilgung vorliegen.</satz>
+          <satz zahl="2">Die Eintragung einer Verurteilung, durch die eine Sperre für die Erteilung der Fahrerlaubnis für immer angeordnet worden ist, hindert die Tilgung anderer Verurteilungen nur, wenn zugleich auf eine Strafe erkannt worden ist, für die allein die Tilgungsfrist nach § <verweis norm="§ 46">46</verweis> noch nicht abgelaufen wäre.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>§ 48</bezeichnung>
+      <titel>Anordnung der Tilgung wegen Gesetzesänderung</titel>
+      <text>
+        <satz zahl="1">Ist die Verurteilung ausschließlich wegen einer Handlung eingetragen, für die das nach der Verurteilung geltende Gesetz keine Strafe mehr vorsieht, oder droht das neue Gesetz für die Handlung nur noch Geldbuße allein oder Geldbuße in Verbindung mit einer Nebenfolge an, wird die Eintragung auf Antrag der betroffenen Person getilgt.</satz>
+        <satz zahl="2">Die Tilgung erfolgt nur, wenn sich die Voraussetzungen des Satzes 1 anhand der nach § <verweis norm="§ 5">5</verweis> eingetragenen Daten feststellen lassen.</satz>
+        <satz zahl="3">Andere gesetzliche Bestimmungen über die Tilgung von Eintragungen wegen Rechtsänderungen bleiben unberührt.</satz>
+      </text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>§ 49</bezeichnung>
+      <titel>Anordnung der Tilgung in besonderen Fällen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registerbehörde kann auf Antrag oder von Amts wegen anordnen, daß Eintragungen entgegen den §§ <verweis norm="§ 45">45</verweis>, <verweis norm="§ 46">46</verweis> zu tilgen sind, falls die Vollstreckung erledigt ist und das öffentliche Interesse der Anordnung nicht entgegensteht.</satz>
+          <satz zahl="2">Die Registerbehörde soll das erkennende Gericht und die sonst zuständige Behörde hören.</satz>
+          <satz zahl="3">Betrifft die Eintragung eine Verurteilung, durch welche eine freiheitsentziehende Maßregel der Besserung und Sicherung angeordnet worden ist, so soll sie auch die Stellungnahme eines oder einer in der Psychiatrie erfahrenen medizinischen Sachverständigen einholen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Hat der Verurteilte infolge der Verurteilung durch ein Gericht im Geltungsbereich dieses Gesetzes die Fähigkeit, öffentliche Ämter zu bekleiden und Rechte aus öffentlichen Wahlen zu erlangen, oder das Recht, in öffentlichen Angelegenheiten zu wählen oder zu stimmen, verloren, so darf eine Anordnung nach Absatz 1 nicht ergehen, solange er diese Fähigkeit oder dieses Recht nicht wiedererlangt hat.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Gegen die Ablehnung einer Anordnung nach Absatz 1 steht dem Antragsteller innerhalb zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu.</satz>
+          <satz zahl="2">Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz und für Verbraucherschutz.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>§ 50</bezeichnung>
+      <titel>Zu Unrecht getilgte Eintragungen</titel>
+      <text>Die Registerbehörde hat vor ihrer Entscheidung darüber, ob eine zu Unrecht im Register getilgte Eintragung wieder in das Register aufgenommen wird, der betroffenen Person Gelegenheit zur Stellungnahme zu geben.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020050">
+      <bezeichnung>Fünfter Abschnitt</bezeichnung>
+      <titel>Rechtswirkungen der Tilgung</titel>
+    </gliederung>
+    <norm id="51">
+      <bezeichnung>§ 51</bezeichnung>
+      <titel>Verwertungsverbot</titel>
+      <text>
+        <absatz zahl="(1)">Ist die Eintragung über eine Verurteilung im Register getilgt worden oder ist sie zu tilgen, so dürfen die Tat und die Verurteilung der betroffenen Person im Rechtsverkehr nicht mehr vorgehalten und nicht zu ihrem Nachteil verwertet werden.</absatz>
+        <absatz zahl="(2)">Aus der Tat oder der Verurteilung entstandene Rechte Dritter, gesetzliche Rechtsfolgen der Tat oder der Verurteilung und Entscheidungen von Gerichten oder Verwaltungsbehörden, die im Zusammenhang mit der Tat oder der Verurteilung ergangen sind, bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>§ 52</bezeichnung>
+      <titel>Ausnahmen</titel>
+      <text>
+        <absatz zahl="(1)">Die frühere Tat darf abweichend von § <verweis norm="§ 51">51</verweis> Abs. 1 nur berücksichtigt werden, wenn
+          <nummer zahl="1.">die Sicherheit der Bundesrepublik Deutschland oder eines ihrer Länder eine Ausnahme zwingend gebietet,</nummer>
+          <nummer zahl="2.">in einem erneuten Strafverfahren ein Gutachten über die Voraussetzungen der §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 20">20</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 21">21</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 63">63</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 64">64</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66a">66a</verweis> oder <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66b">66b</verweis> des Strafgesetzbuchs zu erstatten ist, falls die Umstände der früheren Tat für die Beurteilung der Schuldfähigkeit oder Gefährlichkeit der betroffenen Person von Bedeutung sind,</nummer>
+          <nummer zahl="3.">die Wiederaufnahme des früheren Verfahrens beantragt wird,</nummer>
+          <nummer zahl="4.">die betroffene Person die Zulassung zu einem Beruf oder einem Gewerbe, die Einstellung in den öffentlichen Dienst oder die Erteilung einer Waffenbesitzkarte, eines Munitionserwerbscheins, Waffenscheins, Jagdscheins oder einer Erlaubnis nach § <verweis norm="§ 27">27</verweis> des Sprengstoffgesetzes beantragt, falls die Zulassung, Einstellung oder Erteilung der Erlaubnis sonst zu einer erheblichen Gefährdung der Allgemeinheit führen würde; das gleiche gilt, wenn die betroffene Person die Aufhebung einer die Ausübung eines Berufes oder Gewerbes untersagenden Entscheidung beantragt oder</nummer>
+          <nummer zahl="5.">dies in gesetzlichen Bestimmungen unter Bezugnahme auf diese Vorschrift vorgesehen ist.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Abweichend von § <verweis norm="§ 51">51</verweis> Absatz 1 darf eine frühere Tat ferner
+            <nummer zahl="1.">in einem Verfahren, das die Erteilung oder Entziehung einer Fahrerlaubnis zum Gegenstand hat,</nummer>
+            <nummer zahl="2.">zur Ergreifung von Maßnahmen nach dem Fahreignungs-Bewertungssystem nach § <verweis gesetz="StVG" normgeber="de-bund" norm="§ 4">4</verweis> Absatz 5 des Straßenverkehrsgesetzes</nummer>
+berücksichtigt werden, solange die Verurteilung nach den Vorschriften der §§ <verweis gesetz="StVG" normgeber="de-bund" norm="§ 28">28</verweis> bis <verweis gesetz="StVG" normgeber="de-bund" norm="§ 30b">30b</verweis> des Straßenverkehrsgesetzes verwertet werden darf.
+          </satz>
+          <satz zahl="2">Außerdem dürfen für die Prüfung der Berechtigung zum Führen von Kraftfahrzeugen Entscheidungen der Gerichte nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 69">69</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 69b">69b</verweis> des Strafgesetzbuches verwertet werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020060">
+      <bezeichnung>Sechster Abschnitt</bezeichnung>
+      <titel>Begrenzung von Offenbarungspflichten
+des Verurteilten</titel>
+    </gliederung>
+    <norm id="53">
+      <bezeichnung>§ 53</bezeichnung>
+      <titel>Offenbarungspflicht bei Verurteilungen</titel>
+      <text>
+        <absatz zahl="(1)">Verurteilte dürfen sich als unbestraft bezeichnen und brauchen den der Verurteilung zugrunde liegenden Sachverhalt nicht zu offenbaren, wenn die Verurteilung
+          <nummer zahl="1.">nicht in das Führungszeugnis oder nur in ein Führungszeugnis für Behörden (§ <verweis norm="§ 30">30</verweis> Absatz 5, § <verweis norm="§ 31">31</verweis>) aufzunehmen ist oder</nummer>
+          <nummer zahl="2.">zu tilgen ist.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Soweit Gerichte oder Behörden ein Recht auf unbeschränkte Auskunft haben, können Verurteilte ihnen gegenüber keine Rechte aus Absatz 1 Nr. 1 herleiten, falls sie hierüber belehrt werden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020070">
+      <bezeichnung>Siebter Abschnitt</bezeichnung>
+      <titel>Internationaler Austausch von Registerinformationen</titel>
+    </gliederung>
+    <norm id="53a">
+      <bezeichnung>§ 53a</bezeichnung>
+      <titel>Grenzen der internationalen Zusammenarbeit</titel>
+      <text>
+        <satz zahl="1">Die Eintragung einer Verurteilung, die nicht durch ein deutsches Gericht im Geltungsbereich dieses Gesetzes ergangen ist, in das Register oder die Erteilung einer Auskunft aus dem Register an eine Stelle eines anderen Staates oder an eine über- und zwischenstaatliche Stelle ist unzulässig, wenn die Verurteilung oder die Erteilung der Auskunft wesentlichen Grundsätzen der deutschen Rechtsordnung widerspricht.</satz>
+        <satz zahl="2">Liegt eine Verurteilung oder ein Ersuchen eines Mitgliedstaates der Europäischen Union vor, ist die Eintragung der Verurteilung oder die Erledigung des Ersuchens unzulässig, wenn die Verurteilung oder die Erledigung des Ersuchens im Widerspruch zur Charta der Grundrechte der Europäischen Union steht.</satz>
+      </text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>§ 54</bezeichnung>
+      <titel>Eintragungen in das Register</titel>
+      <text>
+        <absatz zahl="(1)">Strafrechtliche Verurteilungen, die nicht durch deutsche Gerichte im Geltungsbereich dieses Gesetzes ergangen sind, werden in das Register eingetragen, wenn
+          <nummer zahl="1.">die verurteilte Person die deutsche Staatsangehörigkeit besitzt oder im Geltungsbereich dieses Gesetzes geboren oder wohnhaft ist,</nummer>
+          <nummer zahl="2.">wegen des der Verurteilung zugrunde liegenden oder sinngemäß umgestellten Sachverhalts auch nach dem im Geltungsbereich dieses Gesetzes geltenden Recht, ungeachtet etwaiger Verfahrenshindernisse, eine Strafe oder eine Maßregel der Besserung und Sicherung hätte verhängt werden können,</nummer>
+          <nummer zahl="3.">die Entscheidung rechtskräftig ist.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Erfüllt eine Verurteilung die Voraussetzungen des Absatzes 1 Nr. 2 nur hinsichtlich eines Teils der abgeurteilten Tat oder Taten, so wird die ganze Verurteilung eingetragen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist eine Verurteilung einzutragen oder ist sie bereits eingetragen, wird auch Folgendes eingetragen:
+            <nummer zahl="1.">als Folgemaßnahmen spätere Entscheidungen oder sonstige Tatsachen, die sich auf die Verurteilung beziehen,</nummer>
+            <nummer zahl="2.">bei der Übermittlung einer Strafnachricht mitgeteilte Bedingungen, die die Verwendung des Mitgeteilten beschränken,</nummer>
+            <nummer zahl="3.">soweit es sich um eine Verurteilung aus einem Mitgliedstaat der Europäischen Union handelt, Mitteilungen zu
+              <litera buchstabe="a)">der Tilgung,</litera>
+              <litera buchstabe="b)">dem Ort der Tatbegehung und</litera>
+              <litera buchstabe="c)">den Rechtsverlusten, die sich aus der Verurteilung ergeben,</litera>
+            </nummer>
+            <nummer zahl="4.">eine deutsche Entscheidung, durch die die ausländische Freiheitsstrafe oder Maßregel der Besserung und Sicherung für vollstreckbar erklärt wurde.</nummer>
+          </satz>
+          <satz zahl="2">Wird eine eingetragene Verurteilung durch die Eintragung einer Folgemaßnahme ergänzt, ist § <verweis norm="§ 55">55</verweis> Absatz 2 nicht anzuwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="55">
+      <bezeichnung>§ 55</bezeichnung>
+      <titel>Verfahren bei der Eintragung</titel>
+      <text>
+        <absatz zahl="(1)">Die Registerbehörde trägt eine Verurteilung, die nicht durch ein deutsches Gericht im Geltungsbereich dieses Gesetzes ergangen ist, ein, wenn ihr die Verurteilung von einer Behörde des Staates, der sie ausgesprochen hat, mitgeteilt worden ist und sich aus der Mitteilung nicht ergibt, daß die Voraussetzungen des § <verweis norm="§ 54">54</verweis> nicht vorliegen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die betroffene Person soll unverzüglich zu der Eintragung gehört werden, wenn ihr Aufenthalt feststellbar ist.</satz>
+          <satz zahl="2">Ergibt sich, daß bei einer Verurteilung oder einem abtrennbaren Teil einer Verurteilung die Voraussetzungen des § <verweis norm="§ 54">54</verweis> Abs. 1 nicht vorliegen, so ist die Eintragung insoweit zu entfernen.</satz>
+          <satz zahl="3">Lehnt die Registerbehörde einen Antrag der betroffenen Person auf Entfernung der Eintragung ab, so steht der betroffenen Person innerhalb von zwei Wochen nach der Bekanntgabe der Entscheidung die Beschwerde zu.</satz>
+          <satz zahl="4">Hilft die Registerbehörde der Beschwerde nicht ab, so entscheidet das Bundesministerium der Justiz und für Verbraucherschutz.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="56">
+      <bezeichnung>§ 56</bezeichnung>
+      <titel>Behandlung von Eintragungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Eintragungen nach § <verweis norm="§ 54">54</verweis> werden bei der Anwendung dieses Gesetzes wie Eintragungen von Verurteilungen durch deutsche Gerichte im Geltungsbereich dieses Gesetzes behandelt.</satz>
+          <satz zahl="2">Hierbei steht eine Rechtsfolge der im Geltungsbereich dieses Gesetzes geltenden Rechtsfolge gleich, der sie am meisten entspricht; Nebenstrafen und Nebenfolgen haben für die Anwendung dieses Gesetzes keine Rechtswirkung.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Nichtaufnahme einer nach § <verweis norm="§ 54">54</verweis> eingetragenen Verurteilung in das Führungszeugnis und für die Tilgung der Eintragung bedarf es nicht der Erledigung der Vollstreckung.</satz>
+          <satz zahl="2">Satz 1 gilt nicht, soweit die Verurteilung im Geltungsbereich dieses Gesetzes vollstreckt wird.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die §§ <verweis norm="§ 39">39</verweis> und <verweis norm="§ 49">49</verweis> gelten entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="56a" status="weggefallen">
+      <bezeichnung>§ 56a</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="56b">
+      <bezeichnung>§ 56b</bezeichnung>
+      <titel>Speicherung zum Zweck der Auskunftserteilung an Mitgliedstaaten der Europäischen Union</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Übermittelt eine Zentralbehörde eines anderen Mitgliedstaates eine strafrechtliche Verurteilung über eine Person, die die deutsche Staatsangehörigkeit besitzt, und ist die Eintragung der Verurteilung nicht zulässig, weil die Voraussetzungen des § <verweis norm="§ 54">54</verweis> Absatz 1 Nummer 2 nicht vorliegen, werden die Verurteilung sowie eintragungsfähige Folgemaßnahmen im Register gesondert gespeichert.</satz>
+          <satz zahl="2">Speicherungen nach dieser Vorschrift dürfen an einen anderen Mitgliedstaat nur zur Unterstützung eines strafrechtlichen Verfahrens in diesem Staat auf Grund eines Ersuchens übermittelt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die §§ <verweis norm="§ 42">42</verweis> und <verweis norm="§ 55">55</verweis> Absatz 2 gelten entsprechend.</absatz>
+        <absatz zahl="(3)">Die Speicherung wird im Register gelöscht, wenn
+          <nummer zahl="1.">mitgeteilt wird, dass eine Tilgung durch den Urteilsmitgliedstaat erfolgt ist, oder</nummer>
+          <nummer zahl="2.">fünf Jahre abgelaufen sind; § <verweis norm="§ 47">47</verweis> Absatz 1 gilt bei der Fristberechnung entsprechend.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="57">
+      <bezeichnung>§ 57</bezeichnung>
+      <titel>Auskunft an ausländische sowie über- und zwischenstaatliche Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Ersuchen von Stellen eines anderen Staates sowie von über- und zwischenstaatlichen Stellen um Erteilung einer unbeschränkten Auskunft aus dem Register oder um Erteilung eines Führungszeugnisses an Behörden werden nach den hierfür geltenden völkerrechtlichen Verträgen, soweit an ihnen nach Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 59">59</verweis> Absatz 2 Satz 1 des Grundgesetzes die gesetzgebenden Körperschaften mitgewirkt haben, von der Registerbehörde ausgeführt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Soweit kein völkerrechtlicher Vertrag im Sinne des Absatzes 1 vorliegt, kann die Registerbehörde als ausführende Behörde den in Absatz 1 genannten Stellen für die gleichen Zwecke und in gleichem Umfang eine unbeschränkte Auskunft aus dem Register oder ein Führungszeugnis an Behörden erteilen wie vergleichbaren deutschen Stellen.</satz>
+          <satz zahl="2">Die empfangende Stelle ist darauf hinzuweisen, dass sie die Auskunft nur zu dem Zweck verwenden darf, für den sie erteilt worden ist.</satz>
+          <satz zahl="3">Die Übermittlung personenbezogener Daten muss im Einklang mit Kapitel V der Verordnung (EU) 2016/679 und den sonstigen allgemeinen datenschutzrechtlichen Vorschriften stehen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Regelmäßige Benachrichtigungen über strafrechtliche Verurteilungen und nachfolgende Maßnahmen, die im Register eingetragen werden (Strafnachrichten), werden nach den hierfür geltenden völkerrechtlichen Verträgen, die der Mitwirkung der gesetzgebenden Körperschaften nach Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 59">59</verweis> Abs. 2 des Grundgesetzes bedurften, erstellt und übermittelt.</satz>
+          <satz zahl="2">Absatz 2 Satz 2 gilt entsprechend.</satz>
+          <satz zahl="3">Ist eine Strafnachricht übermittelt worden, wird der empfangenden Stelle auch die Entfernung der Eintragung aus dem Register mitgeteilt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Verantwortung für die Zulässigkeit der Übermittlung trägt die übermittelnde Stelle.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Eine nach § <verweis norm="§ 54">54</verweis> Absatz 3 Satz 1 Nummer 2 eingetragene Bedingung ist bei der Ausführung von Ersuchen nach den Absätzen 1 und 2 zu beachten.</satz>
+          <satz zahl="2">Ist im Register zu einer nach § <verweis norm="§ 54">54</verweis> eingetragenen Verurteilung eines anderen Mitgliedstaates die Tilgung der Verurteilung im Urteilsmitgliedstaat eingetragen, unterbleibt eine Auskunft aus dem Register über diese Verurteilung.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die Registerbehörde erteilt Eurojust die Zustimmung gemäß Artikel <verweis norm="Art. 17">17</verweis> Absatz 3 der Verordnung (EU) 2019/816, wenn ein Ersuchen des anfragenden Drittstaates oder einer internationalen Organisation nach den Absätzen 1 bis 5 voraussichtlich beantwortet werden würde.</absatz>
+      </text>
+    </norm>
+    <norm id="57a">
+      <bezeichnung>§ 57a</bezeichnung>
+      <titel>Austausch von Registerinformationen mit Mitgliedstaaten der Europäischen Union</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Strafnachrichten über Personen, die die Staatsangehörigkeit eines anderen Mitgliedstaates der Europäischen Union besitzen, werden erstellt und der Registerbehörde des Mitgliedstaates übermittelt, dessen Staatsangehörigkeit die verurteilte Person besitzt.</satz>
+          <satz zahl="2">Besitzt die Person die Staatsangehörigkeit mehrerer Mitgliedstaaten, ist jedem betroffenen Mitgliedstaat eine Strafnachricht zu übermitteln.</satz>
+          <satz zahl="3">Die Sätze 1 und 2 sind auch anzuwenden, wenn die verurteilte Person zugleich die deutsche Staatsangehörigkeit besitzt. § <verweis norm="§ 57">57</verweis> Absatz 3 Satz 3 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ersuchen eines anderen Mitgliedstaates um Erteilung einer unbeschränkten Auskunft aus dem Register zur Unterstützung eines strafrechtlichen Verfahrens werden von der Registerbehörde erledigt; in die Auskunft sind auch die Eintragungen nach § <verweis norm="§ 56b">56b</verweis> aufzunehmen. § <verweis norm="§ 57">57</verweis> Absatz 5 gilt entsprechend.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Für Ersuchen eines anderen Mitgliedstaates um Erteilung einer unbeschränkten Auskunft aus dem Register oder um Erteilung eines Führungszeugnisses an Behörden zur Unterstützung eines nichtstrafrechtlichen Verfahrens oder eines Verfahrens wegen einer Ordnungswidrigkeit gilt § <verweis norm="§ 57">57</verweis> Absatz 1, 2 und 5 entsprechend.</satz>
+          <satz zahl="2">Enthält die im Register eingetragene Verurteilung eines anderen Mitgliedstaates eine nach § <verweis norm="§ 54">54</verweis> Absatz 3 Satz 1 Nummer 2 eingetragene Bedingung, die die Verwendung der Mitteilung der Verurteilung auf strafrechtliche Verfahren beschränkt, wird dem ersuchenden Mitgliedstaat, falls dem Ersuchen stattgegeben wird, nur mitgeteilt,
+            <nummer zahl="1.">dass eine strafrechtliche Verurteilung eines anderen Mitgliedstaates vorhanden ist, deren Verwendung auf strafrechtliche Verfahren beschränkt ist, und</nummer>
+            <nummer zahl="2.">in welchem Mitgliedstaat die Verurteilung ergangen ist.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ersuchen eines Mitgliedstaates der Europäischen Union um Erteilung einer Auskunft aus dem Register für nichtstrafrechtliche Zwecke, deren Art oder Umfang in diesem Gesetz nicht vorgesehen ist, erledigt die Registerbehörde, soweit die Erteilung nach Maßgabe von Rechtsakten der Europäischen Union geboten ist, es sei denn, dass eine besondere fachliche Bewertung zur Beschränkung der Auskunft erforderlich ist.</satz>
+          <satz zahl="2">Ist eine solche Bewertung erforderlich, erhält die für die internationale Amtshilfe zuständige Behörde eine Auskunft aus dem Register. § <verweis norm="§ 57">57</verweis> Absatz 1, 2 und 4 sowie § <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 8e">8e</verweis> des Verwaltungsverfahrensgesetzes gelten entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Zur Aufnahme von deutschen Registerinformationen in das Führungszeugnis eines anderen Mitgliedstaates ist diesem auf sein Ersuchen ein Führungszeugnis für Private oder zur Vorlage bei einer Behörde nach § <verweis norm="§ 30">30</verweis> über eine Person zu erteilen.</satz>
+          <satz zahl="2">Aus dem Ersuchen muss hervorgehen, dass ein entsprechender Antrag der Person im ersuchenden Mitgliedstaat vorliegt.</satz>
+          <satz zahl="3">Ein Führungszeugnis nach § <verweis norm="§ 30a">30a</verweis> wird zu dem in Satz 1 genannten Zweck erteilt, wenn die Voraussetzungen nach § <verweis norm="§ 30a">30a</verweis> Absatz 1 und 2 Satz 2 vorliegen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die Verantwortung für die Zulässigkeit der Übermittlung trägt die übermittelnde Stelle.</absatz>
+        <absatz zahl="(7)">Ersuchen, die ausschließlich die Erteilung einer Auskunft aus dem Strafregister eines anderen Mitgliedstaates der Europäischen Union zum Inhalt haben und ihrem Umfang nach einer unbeschränkten Auskunft nach § <verweis norm="§ 41">41</verweis> oder einem Behördenführungszeugnis nach § <verweis norm="§ 31">31</verweis> vergleichbar sind, werden über die Registerbehörde an die Zentralbehörde des ersuchten Mitgliedstaates gerichtet.</absatz>
+      </text>
+    </norm>
+    <norm id="57b">
+      <bezeichnung>§ 57b</bezeichnung>
+      <titel>Speicherung und Austausch von Registerinformationen im Zusammenhang mit einem Partnerstaat</titel>
+      <text>Die §§ <verweis norm="§ 56b">56b</verweis> und <verweis norm="§ 57a">57a</verweis> Absatz 1 bis 3 und 5 bis <verweis norm="§ 7">7</verweis> gelten entsprechend für die Speicherung und den Austausch von Registerinformationen im Zusammenhang mit einem Partnerstaat.</text>
+    </norm>
+    <norm id="58">
+      <bezeichnung>§ 58</bezeichnung>
+      <titel>Berücksichtigung von Verurteilungen</titel>
+      <text>Eine strafrechtliche Verurteilung gilt, auch wenn sie nicht nach § <verweis norm="§ 54">54</verweis> in das Register eingetragen ist, als tilgungsreif, sobald eine ihr vergleichbare Verurteilung im Geltungsbereich dieses Gesetzes tilgungsreif wäre. § <verweis norm="§ 53">53</verweis> gilt auch zugunsten der außerhalb des Geltungsbereichs dieses Gesetzes Verurteilten.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020080">
+      <bezeichnung>Achter Abschnitt</bezeichnung>
+      <titel>Verarbeitung personenbezogener Daten zu den Zwecken der Verordnung (EU) 2019/816 und der Verordnung (EU) 2019/818</titel>
+    </gliederung>
+    <norm id="58a">
+      <bezeichnung>§ 58a</bezeichnung>
+      <titel>Ersuchen um Übermittlung personenbezogener Daten von ECRIS-TCN</titel>
+      <text>Die Registerbehörde darf das zentralisierte System zur Ermittlung der Mitgliedstaaten, in denen Informationen zu Verurteilungen von Drittstaatsangehörigen und Staatenlosen vorliegen (ECRIS-TCN), um Übermittlung der erforderlichen personenbezogenen Daten ersuchen und die empfangenen personenbezogenen Daten verarbeiten, soweit dies neben den Zwecken der Verordnung (EU) 2019/816 erforderlich ist
+        <nummer zahl="1.">für die Erteilung einer Auskunft aus dem Register für nichtstrafrechtliche Zwecke oder</nummer>
+        <nummer zahl="2.">für die Erteilung eines Führungszeugnisses.</nummer>
+      </text>
+    </norm>
+    <norm id="58b">
+      <bezeichnung>§ 58b</bezeichnung>
+      <titel>Austausch von personenbezogenen Daten zwischen der Registerbehörde und dem Bundeskriminalamt</titel>
+      <text>
+        <absatz zahl="(1)">Die Registerbehörde darf das Bundeskriminalamt zu Zwecken der Verordnung (EU) 2019/816 um Übermittlung der nach § <verweis norm="§ 81b">81b</verweis> oder § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 163b">163b</verweis> Absatz 1 Satz 3 der Strafprozessordnung aufgenommenen Fingerabdrücke ersuchen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Registerbehörde darf die auf Ersuchen nach Absatz 1 übermittelten Fingerabdrücke erheben, speichern und verwenden, soweit dies zu Zwecken der Verordnung (EU) 2019/816 erforderlich ist.</satz>
+          <satz zahl="2">Ist eine Verwendung zu diesen Zwecken nicht mehr erforderlich, so sind die Fingerabdrücke unverzüglich zu löschen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Werden der Registerbehörde bei Ersuchen nach § <verweis norm="§ 57a">57a</verweis> Absatz 2 bis 4 infolge eines Treffers in ECRIS-TCN Fingerabdrücke der betroffenen Person übermittelt, darf die Registerbehörde dem Bundeskriminalamt die erforderlichen personenbezogenen Daten einschließlich der Fingerabdrücke übermitteln und um einen Abgleich der Identität ersuchen.</satz>
+          <satz zahl="2">Dies gilt auch zur Prüfung von Mehrfachidentitäten nach Artikel <verweis norm="Art. 29">29</verweis> der Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU-Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816 (ABl. L 135 vom 22.5.2019, S. 85; L 10 vom 15.1.2020, S. 5).</satz>
+        </absatz>
+        <absatz zahl="(4)">Das Bundeskriminalamt darf
+          <nummer zahl="1.">auf Ersuchen nach Absatz 1 zu Zwecken der Verordnung (EU) 2019/816 die nach § <verweis norm="§ 81b">81b</verweis> oder § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 163b">163b</verweis> Absatz 1 Satz 3 der Strafprozessordnung aufgenommenen Fingerabdrücke an die Registerbehörde übermitteln,</nummer>
+          <nummer zahl="2.">auf Ersuchen nach Absatz 3 Amtshilfe bei der Auswertung der in Absatz 3 genannten Daten zur Identitätsfeststellung leisten und das Ergebnis der Auswertung der Registerbehörde übermitteln.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="58c">
+      <bezeichnung>§ 58c</bezeichnung>
+      <titel>Ablauf der Speicherfrist in ECRIS-TCN</titel>
+      <text>Die Speicherfrist nach Artikel <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2019/816 endet mit dem Eintritt der Tilgungsreife.</text>
+    </norm>
+    <norm id="58d">
+      <bezeichnung>§ 58d</bezeichnung>
+      <titel>Kennzeichnung eines Datensatzes</titel>
+      <text>
+        <absatz zahl="(1)">Zur Kennzeichnung eines Datensatzes in ECRIS-TCN nach Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 Buchstabe c der Verordnung (EU) 2019/816 unterrichtet die für die Mitteilung nach § <verweis norm="§ 20">20</verweis> Absatz 1 Satz 1 zuständige Stelle die Registerbehörde darüber, ob eine strafgerichtliche Verurteilung aufgrund einer terroristischen oder aufgrund einer sonstigen Straftat erfolgt ist, die
+          <nummer zahl="1.">mit einer Freiheitsstrafe im Höchstmaß von mindestens drei Jahren bedroht ist und</nummer>
+          <nummer zahl="2.">zu einer der im Anhang zur Verordnung (EU) 2018/1240 des Europäischen Parlaments und des Rates vom 12. September 2018 über die Einrichtung eines Europäischen Reiseinformations- und -genehmigungssystems (ETIAS) und zur Änderung der Verordnungen (EU) Nr. 1077/2011, (EU) Nr. 515/2014, (EU) 2016/399, (EU) 2016/1624 und (EU) 2017/2226 (ABl. L 236 vom 19.9.2018, S. 1; L 323 vom 19.12.2018, S. 37; L 193 vom 17.6.2020, S. 16), die zuletzt durch die Verordnung (EU) 2021/1152 (ABl. L 249 vom 14.7.2021, S. 15) geändert worden ist, aufgeführten Deliktsgruppen gehört.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Registerbehörde darf die nach Absatz 1 übermittelten personenbezogenen Daten erheben, speichern und verwenden, soweit dies zu Zwecken der Verordnung (EU) 2019/816 erforderlich ist.</satz>
+          <satz zahl="2">Ist eine Verwendung zu diesen Zwecken nicht mehr erforderlich, so sind die personenbezogenen Daten unverzüglich zu löschen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Dritter Teil</bezeichnung>
+      <titel>Das Erziehungsregister</titel>
+    </gliederung>
+    <norm id="59">
+      <bezeichnung>§ 59</bezeichnung>
+      <titel>Führung des Erziehungsregisters</titel>
+      <text>Für das Erziehungsregister gelten die Vorschriften des Zweiten Teils, soweit die §§ <verweis norm="§ 60">60</verweis> bis <verweis norm="§ 64">64</verweis> nicht etwas anderes bestimmen.</text>
+    </norm>
+    <norm id="60">
+      <bezeichnung>§ 60</bezeichnung>
+      <titel>Eintragungen in das Erziehungsregister</titel>
+      <text>
+        <absatz zahl="(1)">In das Erziehungsregister werden die folgenden Entscheidungen und Anordnungen eingetragen, soweit sie nicht nach § <verweis norm="§ 5">5</verweis> Abs. 2 in das Zentralregister einzutragen sind:
+          <nummer zahl="1.">die Anordnung von Maßnahmen nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 3">3</verweis> Satz 2 des Jugendgerichtsgesetzes,</nummer>
+          <nummer zahl="2.">die Anordnung von Erziehungsmaßregeln oder Zuchtmitteln sowie eines diesbezüglich verhängten Ungehorsamsarrestes (§§ <verweis gesetz="JGG" normgeber="de-bund" norm="§ 9">9</verweis> bis <verweis gesetz="JGG" normgeber="de-bund" norm="§ 16">16</verweis> des Jugendgerichtsgesetzes), Nebenstrafen oder Nebenfolgen (§ <verweis norm="§ 8">8</verweis> Abs. 3, § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 76">76</verweis> des Jugendgerichtsgesetzes) allein oder in Verbindung miteinander,</nummer>
+          <nummer zahl="3.">der Schuldspruch, der nach § <verweis norm="§ 13">13</verweis> Absatz 2 Satz 2 aus dem Zentralregister entfernt worden ist, sowie die Entscheidung, die nach § <verweis norm="§ 13">13</verweis> Absatz 3 aus dem Zentralregister entfernt worden ist,</nummer>
+          <nummer zahl="4.">Entscheidungen, in denen das Gericht die Auswahl und Anordnung von Erziehungsmaßregeln dem Familiengericht überläßt (§§ <verweis gesetz="JGG" normgeber="de-bund" norm="§ 53">53</verweis>, <verweis gesetz="JGG" normgeber="de-bund" norm="§ 104">104</verweis> Abs. 4 des Jugendgerichtsgesetzes),</nummer>
+          <nummer zahl="5.">Anordnungen des Familiengerichts, die auf Grund einer Entscheidung nach Nummer 4 ergehen,</nummer>
+          <nummer zahl="6.">der Freispruch wegen mangelnder Reife und die Einstellung des Verfahrens aus diesem Grund (§ <verweis gesetz="JGG" normgeber="de-bund" norm="§ 3">3</verweis> Satz 1 des Jugendgerichtsgesetzes),</nummer>
+          <nummer zahl="7.">das Absehen von der Verfolgung nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 45">45</verweis> des Jugendgerichtsgesetzes und die Einstellung des Verfahrens nach § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 47">47</verweis> des Jugendgerichtsgesetzes,</nummer>
+          <nummer zahl="8.">(weggefallen)</nummer>
+          <nummer zahl="9.">vorläufige und endgültige Entscheidungen des Familiengerichts nach § <verweis norm="§ 1666">1666</verweis> Abs. 1 und § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1666a">1666a</verweis> des Bürgerlichen Gesetzbuchs sowie Entscheidungen des Familiengerichts nach § <verweis norm="§ 1802">1802</verweis> Absatz 2 Satz 3 in Verbindung mit § <verweis norm="§ 1666">1666</verweis> Abs. 1 und § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1666a">1666a</verweis> des Bürgerlichen Gesetzbuchs, welche die Sorge für die Person des Minderjährigen betreffen; ferner die Entscheidungen, durch welche die vorgenannten Entscheidungen aufgehoben oder geändert werden.</nummer>
+        </absatz>
+        <absatz zahl="(2)">In den Fällen des Absatzes 1 Nr. 7 ist zugleich die vom Gericht nach § <verweis norm="§ 45">45</verweis> Abs. 3 oder § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 47">47</verweis> Abs. 1 Satz 1 Nr. 3 des Jugendgerichtsgesetzes getroffene Maßnahme einzutragen.</absatz>
+        <absatz zahl="(3)">Ist ein Jugendarrest angeordnet worden, wird auch seine vollständige Nichtvollstreckung eingetragen.</absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="61">
+      <bezeichnung>§ 61</bezeichnung>
+      <titel>Auskunft aus dem Erziehungsregister</titel>
+      <text>
+        <absatz zahl="(1)">Eintragungen im Erziehungsregister dürfen - unbeschadet der §§ <verweis norm="§ 21a">21a</verweis>, <verweis norm="§ 42a">42a</verweis> - nur mitgeteilt werden
+          <nummer zahl="1.">den Strafgerichten und Staatsanwaltschaften für Zwecke der Rechtspflege sowie den Justizvollzugsbehörden für Zwecke des Strafvollzugs einschließlich der Überprüfung aller im Strafvollzug tätigen Personen,</nummer>
+          <nummer zahl="2.">den Familiengerichten für Verfahren, welche die Sorge für die Person des im Register Geführten betreffen,</nummer>
+          <nummer zahl="3.">den Jugendämtern und den Landesjugendämtern für die Wahrnehmung von Erziehungsaufgaben der Jugendhilfe,</nummer>
+          <nummer zahl="4.">den Gnadenbehörden für Gnadensachen,</nummer>
+          <nummer zahl="5.">den für waffen- und sprengstoffrechtliche Erlaubnisse sowie den für luftsicherheitsrechtliche Zuverlässigkeitsüberprüfungen zuständigen Behörden mit der Maßgabe, dass nur Entscheidungen und Anordnungen nach § <verweis norm="§ 60">60</verweis> Abs. 1 Nr. 1 bis 7 mitgeteilt werden dürfen,</nummer>
+          <nummer zahl="6.">den Verfassungsschutzbehörden des Bundes und der Länder, dem Bundesnachrichtendienst und dem Militärischen Abschirmdienst für die diesen Behörden übertragenen Sicherheitsaufgaben, wenn eine Auskunft nach § <verweis norm="§ 41">41</verweis> Absatz 1 Nummer 3 im Einzelfall nicht ausreicht, und mit der Maßgabe, dass nur Entscheidungen und Anordnungen nach § <verweis norm="§ 60">60</verweis> Absatz 1 Nummer 1 bis 7 mitgeteilt werden dürfen.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Soweit Behörden sowohl aus dem Zentralregister als auch aus dem Erziehungsregister Auskunft zu erteilen ist, werden auf ein Ersuchen um Auskunft aus dem Zentralregister (§ <verweis norm="§ 41">41</verweis> Absatz 3) auch die in das Erziehungsregister aufgenommenen Eintragungen mitgeteilt.</absatz>
+        <absatz zahl="(3)">Auskünfte aus dem Erziehungsregister dürfen nicht an andere als die in Absatz 1 genannten Behörden weitergeleitet werden.</absatz>
+      </text>
+    </norm>
+    <norm id="62">
+      <bezeichnung>§ 62</bezeichnung>
+      <titel>Suchvermerke</titel>
+      <text>Im Erziehungsregister können Suchvermerke unter den Voraussetzungen des § <verweis norm="§ 27">27</verweis> nur von den Behörden gespeichert werden, denen Auskunft aus dem Erziehungsregister erteilt wird.</text>
+    </norm>
+    <norm id="63">
+      <bezeichnung>§ 63</bezeichnung>
+      <titel>Entfernung von Eintragungen</titel>
+      <text>
+        <absatz zahl="(1)">Eintragungen im Erziehungsregister werden entfernt, sobald die betroffene Person das 24. Lebensjahr vollendet hat.</absatz>
+        <absatz zahl="(2)">Die Entfernung unterbleibt, solange im Zentralregister eine Verurteilung zu Freiheitsstrafe, Strafarrest oder Jugendstrafe oder eine freiheitsentziehende Maßregel der Besserung und Sicherung eingetragen ist.</absatz>
+        <absatz zahl="(3)">Die Registerbehörde kann auf Antrag oder von Amts wegen anordnen, daß Eintragungen vorzeitig entfernt werden, wenn die Vollstreckung erledigt ist und das öffentliche Interesse einer solchen Anordnung nicht entgegensteht. § <verweis norm="§ 49">49</verweis> Abs. 3 ist anzuwenden.</absatz>
+        <absatz zahl="(4)">Die §§ <verweis norm="§ 51">51</verweis>, <verweis norm="§ 52">52</verweis> gelten entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="64">
+      <bezeichnung>§ 64</bezeichnung>
+      <titel>Begrenzung von Offenbarungspflichten der betroffenen Person</titel>
+      <text>
+        <absatz zahl="(1)">Eintragungen in das Erziehungsregister und die ihnen zugrunde liegenden Sachverhalte braucht die betroffene Person nicht zu offenbaren.</absatz>
+        <absatz zahl="(2)">Soweit Gerichte oder Behörden ein Recht auf Auskunft aus dem Erziehungsregister haben, kann die betroffene Person ihnen gegenüber keine Rechte aus Absatz 1 herleiten, falls sie hierüber belehrt wird.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Vierter Teil</bezeichnung>
+      <titel>Übernahme des Strafregisters beim
+Generalstaatsanwalt der Deutschen Demokratischen Republik</titel>
+    </gliederung>
+    <norm id="64a">
+      <bezeichnung>§ 64a</bezeichnung>
+      <titel>Strafregister der Deutschen Demokratischen Republik</titel>
+      <text>
+        <absatz zahl="(1)">Die Registerbehörde ist für das Speichern, Verändern, Übermitteln, Sperren und Löschen der Eintragungen und der zugrunde liegenden Unterlagen des bisher beim Generalstaatsanwalt der Deutschen Demokratischen Republik geführten Strafregisters zuständig; sie trägt als speichernde Stelle insoweit die datenschutzrechtliche Verantwortung.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eintragungen des bisher beim Generalstaatsanwalt der Deutschen Demokratischen Republik geführten Strafregisters werden in das Zentralregister oder das Erziehungsregister übernommen.</satz>
+          <satz zahl="2">Die Übernahme der Eintragungen in das Zentralregister oder das Erziehungsregister erfolgt spätestens anlässlich der Bearbeitung einer Auskunft aus dem Zentralregister oder dem Erziehungsregister nach Prüfung durch die Registerbehörde unter Beachtung von Absatz 3. Die Entscheidung über die Übernahme aller Eintragungen hat innerhalb von drei Jahren zu erfolgen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Nicht übernommen werden Eintragungen
+            <nummer zahl="1.">über Verurteilungen oder Erkenntnisse, bei denen der zugrunde liegende Sachverhalt im Zeitpunkt der Übernahme dieses Gesetzes nicht mehr mit Strafe bedroht oder mit Ordnungsmitteln belegt ist,</nummer>
+            <nummer zahl="2.">über Verurteilungen oder Erkenntnisse, bei denen sich ergibt, daß diese mit rechtsstaatlichen Maßstäben nicht vereinbar sind,</nummer>
+            <nummer zahl="3.">von Untersuchungsorganen und von Staatsanwaltschaften im Sinne des Strafregistergesetzes der Deutschen Demokratischen Republik.</nummer>
+          </satz>
+          <satz zahl="2">Für Verurteilungen, die nicht übernommen wurden, gelten die §§ <verweis norm="§ 51">51</verweis> bis <verweis norm="§ 53">53</verweis>.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Bis zur Entscheidung über die Übernahme sind die Eintragungen nach Absatz 1 außerhalb des Zentralregisters oder des Erziehungsregisters zu speichern und für Auskünfte nach diesem Gesetz zu sperren.</satz>
+          <satz zahl="2">Dies gilt auch für Eintragungen, deren Übernahme abgelehnt worden ist.</satz>
+          <satz zahl="3">Die in das Zentralregister oder das Erziehungsregister zu übernehmenden Eintragungen werden vom Zeitpunkt der Übernahmeentscheidung an nach den Vorschriften dieses Gesetzes behandelt.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Tilgungsfrist berechnet sich weiterhin nach den bisherigen Bestimmungen (§§ <verweis norm="§ 26">26</verweis> bis <verweis norm="§ 34">34</verweis> des Strafregistergesetzes der Deutschen Demokratischen Republik).</satz>
+          <satz zahl="2">Erfolgt eine Neueintragung nach Übernahme des Bundeszentralregistergesetzes, gelten für die Feststellung und Berechnung der Tilgungsfrist die Vorschriften dieses Gesetzes.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="64b">
+      <bezeichnung>§ 64b</bezeichnung>
+      <titel>Eintragungen und Eintragungsunterlagen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die nach § <verweis norm="§ 64a">64a</verweis> Absatz 1 gespeicherten Eintragungen und Eintragungsunterlagen aus dem ehemaligen Strafregister der Deutschen Demokratischen Republik dürfen den für die Rehabilitierung zuständigen Stellen für Zwecke der Rehabilitierung übermittelt werden.</satz>
+          <satz zahl="2">Eine Verarbeitung für andere Zwecke ist nur mit Einwilligung der betroffenen Person zulässig.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Auf Anforderung darf den zuständigen Stellen mitgeteilt werden, welche Eintragungen gemäß § <verweis norm="§ 64a">64a</verweis> Abs. 3 nicht in das Zentralregister oder das Erziehungsregister übernommen worden sind, soweit dies bei Richtern und Staatsanwälten wegen ihrer dienstlichen Tätigkeit in der Deutschen Demokratischen Republik für dienstrechtliche Maßnahmen oder zur Rehabilitierung betroffener Personen erforderlich ist.</satz>
+          <satz zahl="2">Die Mitteilung kann alle Eintragungen, die die anfordernde Stelle für ihre Entscheidung nach Satz 1 benötigt, oder nur solche Eintragungen umfassen, die bestimmte, von der anfordernden Stelle vorgegebene Eintragungsmerkmale erfüllen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Fünfter Teil</bezeichnung>
+      <titel>Übergangs- und Schlußvorschriften</titel>
+    </gliederung>
+    <norm id="65">
+      <bezeichnung>§ 65</bezeichnung>
+      <titel>Übernahme von Eintragungen in das Zentralregister</titel>
+      <text>
+        <absatz zahl="(1)">Eintragungen, die vor dem Inkrafttreten dieses Gesetzes in das Strafregister aufgenommen worden sind, werden in das Zentralregister übernommen.</absatz>
+        <absatz zahl="(2)">Nicht übernommen werden Eintragungen über Verurteilungen zu
+          <nummer zahl="1.">Geldstrafe, die mehr als zwei Jahre vor dem Inkrafttreten dieses Gesetzes ausgesprochen worden ist, wenn die Ersatzfreiheitsstrafe nicht mehr als drei Monate beträgt und keine weitere Eintragung im Register enthalten ist,</nummer>
+          <nummer zahl="2.">Geldstrafe, bei der die Voraussetzungen der Nummer 1 nicht vorliegen, Freiheitsstrafe und Jugendstrafe von nicht mehr als neun Monaten sowie Strafarrest, wenn die Strafe mehr als fünf Jahre vor dem Inkrafttreten dieses Gesetzes ausgesprochen worden ist,</nummer>
+          <nummer zahl="3.">Freiheitsstrafe und Jugendstrafe von mehr als neun Monaten, aber nicht mehr als drei Jahren, die mehr als zehn Jahre vor dem Inkrafttreten dieses Gesetzes ausgesprochen worden ist,</nummer>
+          <nummer zahl="4.">Freiheitsstrafe und Jugendstrafe von mehr als drei, aber nicht mehr als fünf Jahren, die mehr als fünfzehn Jahre vor dem Inkrafttreten dieses Gesetzes ausgesprochen worden ist.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Absatz 2 gilt nicht, wenn
+          <nummer zahl="1.">die betroffene Person als gefährlicher Gewohnheitsverbrecher oder innerhalb der letzten zehn Jahre vor dem Inkrafttreten dieses Gesetzes zu Freiheitsstrafe oder Jugendstrafe von mehr als neun Monaten verurteilt worden ist,</nummer>
+          <nummer zahl="2.">gegen die betroffene Person auf Unterbringung in einer Heil- oder Pflegeanstalt oder auf Untersagung der Erteilung der Fahrerlaubnis für immer erkannt worden ist.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Nicht übernommen werden ferner Eintragungen über Entscheidungen von Verwaltungsbehörden aus der Zeit bis zum 23. Mai 1945.</absatz>
+        <absatz zahl="(5)">Die in das Zentralregister zu übernehmenden Eintragungen werden nach den Vorschriften dieses Gesetzes behandelt.</absatz>
+      </text>
+    </norm>
+    <norm id="66">
+      <bezeichnung>§ 66</bezeichnung>
+      <titel>Bei Inkrafttreten dieses Gesetzes getilgte oder tilgungsreife
+Eintragungen</titel>
+      <text>Für die Verurteilungen, die bei dem Inkrafttreten dieses Gesetzes im Strafregister getilgt oder tilgungsreif sind oder die nach § <verweis norm="§ 65">65</verweis> Abs. 2 nicht in das Zentralregister übernommen werden, gelten die §§ <verweis norm="§ 51">51</verweis> bis <verweis norm="§ 53">53</verweis>.</text>
+    </norm>
+    <norm id="67">
+      <bezeichnung>§ 67</bezeichnung>
+      <titel>Eintragungen in der Erziehungskartei</titel>
+      <text>Die bei dem Inkrafttreten dieses Gesetzes vorhandenen Eintragungen in der gerichtlichen Erziehungskartei sind in das Erziehungsregister zu übernehmen.</text>
+    </norm>
+    <norm id="68">
+      <bezeichnung>§ 68</bezeichnung>
+      <titel>Bestimmungen und Bezeichnungen in anderen Vorschriften</titel>
+      <text>Soweit in anderen Vorschriften auf das Gesetz über beschränkte Auskunft aus dem Strafregister und die Tilgung von Strafvermerken oder auf Bestimmungen des Jugendgerichtsgesetzes, welche die Behandlung von Verurteilungen nach Jugendstrafrecht im Strafregister betreffen, verwiesen wird oder Bezeichnungen verwendet werden, die durch dieses Gesetz aufgehoben oder geändert werden, treten an ihre Stelle die entsprechenden Bestimmungen und Bezeichnungen dieses Gesetzes.</text>
+    </norm>
+    <norm id="69">
+      <bezeichnung>§ 69</bezeichnung>
+      <titel>Übergangsvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Sind strafrechtliche Verurteilungen, die nicht durch deutsche Gerichte im Geltungsbereich dieses Gesetzes ergangen sind, vor dem 1. August 1984 in das Zentralregister oder das Erziehungsregister eingetragen worden, so ist die Eintragung nach den bis zum Inkrafttreten des Zweiten Gesetzes zur Änderung des Bundeszentralregistergesetzes vom 17. Juli 1984 (BGBl. I S. 990) geltenden Vorschriften zu behandeln.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Verurteilungen wegen einer Straftat nach den §§ <verweis norm="§ 174">174</verweis> bis <verweis norm="§ 180">180</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 182">182</verweis> des Strafgesetzbuches zu einer Freiheitsstrafe oder Jugendstrafe, die vor dem 1. Juli 1998 in das Zentralregister eingetragen wurden, werden nach den Vorschriften dieses Gesetzes in der ab dem 1. Juli 1998 gültigen Fassung behandelt.</satz>
+          <satz zahl="2">In ein Führungszeugnis oder eine unbeschränkte Auskunft werden vor dem 30. Januar 1998 erfolgte Verurteilungen nur aufgenommen, soweit sie zu diesem Zeitpunkt in ein Führungszeugnis oder eine unbeschränkte Auskunft aufzunehmen waren.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eintragungen nach § <verweis norm="§ 11">11</verweis>, die vor dem 1. Oktober 2002 erfolgt sind, werden nach 20 Jahren aus dem Zentralregister entfernt.</satz>
+          <satz zahl="2">Die Frist beginnt mit dem Tag der Entscheidung oder Verfügung. § <verweis norm="§ 24">24</verweis> Abs. 4 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(4)">Verurteilungen wegen einer Straftat nach den §§ <verweis norm="§ 171">171</verweis>, <verweis norm="§ 174">174</verweis> bis <verweis norm="§ 180a">180a</verweis>, <verweis norm="§ 181a">181a</verweis>, <verweis norm="§ 182">182</verweis> bis <verweis norm="§ 184g">184g</verweis>, <verweis norm="§ 184i">184i</verweis> bis <verweis norm="§ 184l">184l</verweis>, <verweis norm="§ 201a">201a</verweis> Absatz 3, den §§ <verweis norm="§ 225">225</verweis>, <verweis norm="§ 232">232</verweis> bis <verweis norm="§ 233a">233a</verweis>, <verweis norm="§ 234">234</verweis>, <verweis norm="§ 235">235</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 236">236</verweis> des Strafgesetzbuches, die vor dem 1. Juli 2022 in das Zentralregister eingetragen wurden, werden nach den Vorschriften dieses Gesetzes in der ab 1. Juli 2022 geltenden Fassung behandelt.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">§ <verweis norm="§ 21">21</verweis> Satz 2 in der ab dem 29. Juli 2017 geltenden Fassung ist erst ab dem 1. Mai 2018 anzuwenden.</satz>
+          <satz zahl="2">Bis zum 30. April 2018 ist § <verweis norm="§ 21a">21a</verweis> Satz 2 in der am 20. November 2015 geltenden Fassung weiter anzuwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

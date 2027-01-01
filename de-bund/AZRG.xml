@@ -1,0 +1,1388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über das Ausländerzentralregister</langtitel>
+    <kurztitel>AZRG</kurztitel>
+    <fundstelle>BGBl I 1994, 2265</fundstelle>
+    <ausfertigung>1994-09-02</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 23 Abs. 7 G v. 21.12.2026 I Nr. 432</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="Eingangsformel">
+      <bezeichnung>Eingangsformel</bezeichnung>
+      <text>Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Kapitel 1</bezeichnung>
+      <titel>Registerbehörde und Zweck des Registers</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Registerbehörde, Bestandteile des Registers, Zweck des Registers</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Ausländerzentralregister wird vom Bundesamt für Migration und Flüchtlinge geführt (Registerbehörde).</satz>
+          <satz zahl="2">Das Bundesverwaltungsamt verarbeitet die gespeicherten Daten im Auftrag und nach Weisung des Bundesamtes für Migration und Flüchtlinge, soweit das Bundesamt für Migration und Flüchtlinge die Daten nicht selbst verarbeitet.</satz>
+          <satz zahl="3">Das Ausländerzentralregister besteht aus einem allgemeinen Datenbestand und einer gesondert geführten Visadatei.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Registerbehörde unterstützt durch Speicherung und Übermittlung der im Register gespeicherten Daten von Ausländern sowie von natürlichen oder juristischen Personen, die eine Verpflichtungserklärung nach § <verweis norm="§ 66">66</verweis> Absatz 2 oder § <verweis norm="§ 68">68</verweis> Absatz 1 des Aufenthaltsgesetzes abgegeben haben, die mit der Durchführung ausländer- oder asylrechtlicher Vorschriften betrauten Behörden und andere öffentliche Stellen.</satz>
+          <satz zahl="2">Bei Unionsbürgern, bei denen eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, unterstützt die Registerbehörde nur die mit der Durchführung ausländer-, asyl- oder staatsangehörigkeitsrechtlicher Vorschriften betrauten Behörden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Bundeskriminalamt leistet Amtshilfe bei der Verarbeitung der nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 16">16</verweis> Absatz 1 Satz 1 des Asylgesetzes und § <verweis norm="§ 49">49</verweis> des Aufenthaltsgesetzes erhobenen Daten.</satz>
+          <satz zahl="2">Sie werden dort getrennt von anderen erkennungsdienstlichen Daten gespeichert.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Kapitel 2</bezeichnung>
+      <titel>Allgemeiner Datenbestand des Registers</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Anlaß der Speicherung, Inhalt</titel>
+    </gliederung>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Anlaß der Speicherung</titel>
+      <text>
+        <absatz zahl="(1)">Die Speicherung von Daten eines Ausländers ist zulässig, wenn er seinen Aufenthalt nicht nur vorübergehend im Geltungsbereich dieses Gesetzes hat.</absatz>
+        <absatz zahl="(1a)">Die Speicherung von Daten eines Ausländers ist zulässig, wenn ein Ausländer
+          <nummer zahl="1.">einen Asylantrag gestellt hat,</nummer>
+          <nummer zahl="2.">unerlaubt eingereist ist oder</nummer>
+          <nummer zahl="3.">sich unerlaubt im Geltungsbereich dieses Gesetzes aufhält.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Speicherung ist ferner zulässig bei Ausländern,
+          <nummer zahl="1.">die einen Asylantrag eingereicht haben oder über deren Übernahme nach den Rechtsvorschriften der Europäischen Union oder eines völkerrechtlichen Vertrages zur Durchführung eines Asylverfahrens entschieden ist,</nummer>
+          <nummer zahl="2.">die eine Aufenthaltserlaubnis nach § <verweis norm="§ 24">24</verweis> des Aufenthaltsgesetzes beantragt haben oder denen eine solche Aufenthaltserlaubnis erteilt worden ist,</nummer>
+          <nummer zahl="3.">für oder gegen die aufenthaltsrechtliche Entscheidungen getroffen worden sind, gegen die Maßnahmen zur Durchsetzung der Ausreisepflicht nach Kapitel 5 Abschnitt 2 des Aufenthaltsgesetzes erfolgt sind oder die Antrag auf einen Aufenthaltstitel oder paßrechtliche Maßnahme gestellt haben, ausgenommen Entscheidungen und Anträge im Visaverfahren,</nummer>
+          <nummer zahl="3a.">die existenzsichernde Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz oder dem Zweiten, Achten oder Zwölften Buch Sozialgesetzbuch beziehen,</nummer>
+          <nummer zahl="4.">gegen deren Einreise Bedenken bestehen, weil die Erteilungsvoraussetzungen nach § <verweis norm="§ 5">5</verweis> Abs. 1 des Aufenthaltsgesetzes nicht vorliegen oder öffentlich-rechtliche Geldforderungen aus früheren Aufenthalten oder wegen aufenthaltsbeendender Maßnahmen bestehen und denen die Einreise und der Aufenthalt nicht erlaubt werden sollen, es sei denn, es besteht ein Recht zum Aufenthalt im Geltungsbereich dieses Gesetzes,</nummer>
+          <nummer zahl="5.">die zur Zurückweisung an der Grenze ausgeschrieben sind,</nummer>
+          <nummer zahl="6.">die zur Festnahme, Aufenthaltsermittlung, Inobhutnahme oder Ingewahrsamnahme ausgeschrieben sind,</nummer>
+          <nummer zahl="7.">bei denen tatsächliche Anhaltspunkte für den Verdacht bestehen, daß sie im Geltungsbereich dieses Gesetzes Straftaten nach § <verweis norm="§ 95">95</verweis> Abs. 1 Nr. 8 des Aufenthaltsgesetzes, nach § <verweis norm="§ 30">30</verweis> Abs. 1 oder § <verweis norm="§ 30a">30a</verweis> Abs. 1 des Betäubungsmittelgesetzes oder nach § <verweis norm="§ 129">129</verweis> oder § <verweis norm="§ 129a">129a</verweis>, jeweils auch in Verbindung mit § <verweis norm="§ 129b">129b</verweis> Abs. 1, des Strafgesetzbuches oder mit terroristischer Zielsetzung andere Straftaten, insbesondere Straftaten der in § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 129a">129a</verweis> des Strafgesetzbuches bezeichneten Art, planen, begehen oder begangen haben, oder die durch Straftaten mit terroristischer Zielsetzung gefährdet sind,</nummer>
+          <nummer zahl="7a.">bei denen tatsächliche Anhaltspunkte für den Verdacht bestehen, dass sie eine Straftat nach § <verweis norm="§ 89a">89a</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 89b">89b</verweis> des Strafgesetzbuchs begehen oder begangen haben,</nummer>
+          <nummer zahl="8.">die ausgeliefert oder durch den Geltungsbereich dieses Gesetzes durchgeliefert worden sind,</nummer>
+          <nummer zahl="9.">deren Antrag auf Feststellung der deutschen Staatsangehörigkeit oder der Eigenschaft als Deutscher im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> Abs. 1 des Grundgesetzes abgelehnt worden ist,</nummer>
+          <nummer zahl="10.">bei denen die Feststellung der Aussiedlereigenschaft im Sinne des § <verweis norm="§ 1">1</verweis> Abs. 2 Nr. 3 des Bundesvertriebenengesetzes oder der Spätaussiedlereigenschaft im Sinne des § <verweis norm="§ 4">4</verweis> des Bundesvertriebenengesetzes abgelehnt oder zurückgenommen worden ist,</nummer>
+          <nummer zahl="11.">die wegen einer Straftat nach § <verweis norm="§ 95">95</verweis> Abs. 1 Nr. 3 oder Abs. 2 Nr. 1 des Aufenthaltsgesetzes verurteilt worden sind,</nummer>
+          <nummer zahl="12.">die entsprechend § <verweis norm="§ 54">54</verweis> Absatz 2 Nummer 7 des Aufenthaltsgesetzes sicherheitsrechtlich befragt wurden,</nummer>
+          <nummer zahl="13.">die ohne den erforderlichen Pass oder Passersatz oder den erforderlichen Aufenthaltstitel in das Bundesgebiet befördert und bei der Einreise nicht zurückgewiesen werden, weil sie sich auf politische Verfolgung, internationalen Schutz im Sinne der Verordnung (EU) 2024/1347 oder die in § <verweis norm="§ 60">60</verweis> Absatz 2, 3, 5 oder Absatz 7 des Aufenthaltsgesetzes bezeichneten Umstände berufen,</nummer>
+          <nummer zahl="14.">für die nach § <verweis norm="§ 66">66</verweis> Absatz 2 oder § <verweis norm="§ 68">68</verweis> Absatz 1 des Aufenthaltsgesetzes eine Verpflichtungserklärung abgegeben wurde.</nummer>
+        </absatz>
+        <absatz zahl="(2a)">Zum Zweck der Durchführung von Abgleichen nach § <verweis norm="§ 73">73</verweis> Absatz 1a Satz 3 des Aufenthaltsgesetzes ist die Speicherung von Daten ferner zulässig bei Ausländern,
+          <nummer zahl="1.">für die ein Aufnahmegesuch nach Artikel <verweis norm="Art. 39">39</verweis> Absatz 1 der Verordnung (EU) 2024/1351 oder eine Wiederaufnahmemitteilung nach Artikel <verweis norm="Art. 41">41</verweis> Absatz 1 der Verordnung (EU) 2024/1351 von einem anderen Mitgliedstaat an die Bundesrepublik Deutschland gestellt wurde,</nummer>
+          <nummer zahl="2.">die für ein Aufnahmeverfahren nach § <verweis norm="§ 23">23</verweis> des Aufenthaltsgesetzes oder für die Gewährung von vorübergehendem Schutz nach § <verweis norm="§ 24">24</verweis> des Aufenthaltsgesetzes vorgeschlagen und vom Bundesamt für Migration und Flüchtlinge in die Prüfung über die Erteilung einer Aufnahmezusage einbezogen wurden oder</nummer>
+          <nummer zahl="3.">die für ein Übernahmeverfahren nach Artikel <verweis norm="Art. 67">67</verweis> der Verordnung (EU) 2024/1351 oder ein Umverteilungsverfahren auf Grund von Maßnahmen nach Artikel <verweis gesetz="AEUV" normgeber="eu" norm="Art. 78">78</verweis> Absatz 3 des Vertrags über die Arbeitsweise der Europäischen Union vorgeschlagen und vom Bundesamt für Migration und Flüchtlinge in die Prüfung über die Bestätigung einer Übernahme oder über die Erteilung einer Aufnahmezusage einbezogen wurden.</nummer>
+        </absatz>
+        <absatz zahl="(2b)">Zum Zweck der Durchführung eines beschleunigten Fachkräfteverfahrens nach § <verweis norm="§ 81a">81a</verweis> des Aufenthaltsgesetzes ist die Speicherung von Daten ferner zulässig bei Ausländern, bei denen der Erteilung eines Visums gemäß § <verweis norm="§ 81a">81a</verweis> Absatz 3 Satz 1 Nummer 6 des Aufenthaltsgesetzes vorab zugestimmt wurde.</absatz>
+        <absatz zahl="(2c)">Zum Zweck der beschleunigten Erteilung oder Überprüfung der Rechtmäßigkeit eines Aufenthaltstitels zur Erwerbstätigkeit oder zur Ausbildung oder zur beschleunigten Erteilung oder Überprüfung der Rechtmäßigkeit einer Befreiung vom Erfordernis eines Aufenthaltstitels zur Erwerbstätigkeit ist die Speicherung von Daten ferner zulässig bei Ausländern, bei denen die Bundesagentur für Arbeit bereits vor der Beantragung eines Aufenthaltstitels eine Entscheidung über die Ausübung einer Beschäftigung getroffen hat oder sie eine solche Entscheidung getroffen hat, ohne dass ein Aufenthaltstitel für die Ausübung der Beschäftigung erforderlich ist.</absatz>
+        <absatz zahl="(3)">Die Speicherung von Daten von Unionsbürgern ist nur zulässig bei solchen Unionsbürgern,
+          <nummer zahl="1.">bei denen die Voraussetzungen des Absatzes 1 gegeben sind,</nummer>
+          <nummer zahl="2.">die einen Asylantrag gestellt oder eingereicht haben,</nummer>
+          <nummer zahl="3.">für oder gegen die aufenthaltsrechtliche Entscheidungen getroffen worden sind,</nummer>
+          <nummer zahl="4.">die einen Antrag auf einen Aufenthaltstitel gestellt haben,</nummer>
+          <nummer zahl="5.">die zur Zurückweisung an der Grenze ausgeschrieben sind,</nummer>
+          <nummer zahl="6.">die zur Festnahme oder Aufenthaltsermittlung ausgeschrieben sind,</nummer>
+          <nummer zahl="7.">bei denen die Voraussetzungen des § <verweis norm="§ 6">6</verweis> des Freizügigkeitsgesetzes/EU für den Verlust des Rechts auf Einreise und Aufenthalt gegeben sind, weil von ihnen eine terroristische Gefahr ausgeht.</nummer>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Darüber hinaus ist es in den Fällen des Absatzes 2 Nummer 14 zulässig, die Daten von denjenigen natürlichen oder juristischen Personen, die eine Verpflichtungserklärung nach § <verweis norm="§ 66">66</verweis> Absatz 2 des Aufenthaltsgesetzes oder § <verweis norm="§ 68">68</verweis> Absatz 1 des Aufenthaltsgesetzes für den gespeicherten Ausländer abgegeben haben, zum Datensatz des Ausländers hinzuzuspeichern.</satz>
+          <satz zahl="2">Dies gilt in den Fällen des Absatzes 2 Nummer 13 auch für Daten von natürlichen oder juristischen Personen, die nach § <verweis norm="§ 64">64</verweis> Absatz 2 des Aufenthaltsgesetzes dazu verpflichtet sind, Ausländer außer Landes zu bringen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Allgemeiner Inhalt</titel>
+      <text>
+        <absatz zahl="(1)">Folgende Daten werden gespeichert:
+          <nummer zahl="1.">die Bezeichnung der Stelle, die Daten übermittelt hat, und deren Geschäftszeichen,</nummer>
+          <nummer zahl="2.">das Geschäftszeichen der Registerbehörde (AZR-Nummer),</nummer>
+          <nummer zahl="3.">die Anlässe nach § <verweis norm="§ 2">2</verweis> Absatz 1 bis 2c,</nummer>
+          <nummer zahl="4.">Familienname, Geburtsname, Vornamen, Familienname nach deutschem Recht, Geburtsdatum, Geburtsort, -land und -bezirk, Geschlechtsangabe, Doktorgrad, Staatsangehörigkeiten (Grundpersonalien),</nummer>
+          <nummer zahl="5.">abweichende Namensschreibweisen, andere Namen, frühere Namen, frühere Geschlechtsangaben, Aliaspersonalien, abweichende Vornamen und Geschlechtsangaben aus den vorgelegten Ausweisdokumenten des Herkunftsstaates, Familienstand, Angaben zu Ausweisdokumenten, letzter Wohnort im Herkunftsland, freiwillig gemachte Angaben zur Religionszugehörigkeit und zu Staatsangehörigkeiten des Ehegatten oder des Lebenspartners (weitere Personalien),</nummer>
+          <nummer zahl="5a.">das Lichtbild,</nummer>
+          <nummer zahl="5b.">die ausländische Personenidentitätsnummer,</nummer>
+          <nummer zahl="5c.">die gegenwärtige Anschrift im Bundesgebiet und Einzugsdatum,</nummer>
+          <nummer zahl="5d.">die früheren Anschriften im Bundesgebiet und Auszugsdatum,</nummer>
+          <nummer zahl="5e.">Angaben zur Unterbringung zum Zweck der Übermittlung an die Asylagentur der Europäischen Union nach Artikel <verweis norm="Art. 4">4</verweis> Absatz 2 der Verordnung (EU) 2021/2303,</nummer>
+          <nummer zahl="6.">Angaben zum Zuzug oder Fortzug, zur Förderung der freiwilligen Ausreise und Reintegration, zum aufenthaltsrechtlichen Status, zu Entscheidungen der Bundesagentur für Arbeit über die Zustimmung zur Beschäftigung oder über die in einem anderen Staat erfolgte Anerkennung als Flüchtling nach dem Abkommen über die Rechtsstellung der Flüchtlinge vom 28. Juli 1951 (BGBl. 1953 II S. 559) sowie das Sterbedatum,</nummer>
+          <nummer zahl="6a.">Angaben zu Beginn und Ende von existenzsichernden Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz, dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch einschließlich der zuständigen Behörde,</nummer>
+          <nummer zahl="7.">Entscheidungen zu den in § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 bis 3, <verweis norm="§ 9">9</verweis> und <verweis norm="§ 10">10</verweis> sowie Absatz 2b und 2c bezeichneten Anlässen, Angaben zu Maßnahmen nach § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3, Angaben zu den Anlässen nach § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 4 bis 8, 11, 13 und 14 sowie Hinweise auf die Durchführung einer Befragung nach § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 12,</nummer>
+          <nummer zahl="7a.">Angaben zum Bestehen eines nationalen Visums nach § <verweis norm="§ 6">6</verweis> Absatz 3 des Aufenthaltsgesetzes,</nummer>
+          <nummer zahl="8.">Dokumente nach § <verweis norm="§ 6">6</verweis> Absatz 5,</nummer>
+          <nummer zahl="9.">zum Zweck der Arbeits- und Ausbildungsvermittlung und zur Aufgabenerfüllung nach den §§ <verweis norm="§ 43">43</verweis> bis <verweis norm="§ 44a">44a</verweis> des Aufenthaltsgesetzes die Berechtigung oder Verpflichtung zur Teilnahme an Integrationskursen, sowie dazugehörige Kursinformationen,</nummer>
+          <nummer zahl="10.">das Geschäftszeichen des Bundesverwaltungsamtes für Meldungen zu einer laufenden Beteiligungsanfrage oder einem Nachberichtsfall (BVA-Verfahrensnummer).</nummer>
+        </absatz>
+        <absatz zahl="(2)">Bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 werden zusätzlich gespeichert:
+          <nummer zahl="1.">Fingerabdruckdaten und die dazugehörigen Referenznummern,</nummer>
+          <nummer zahl="1a.">die von deutschen Behörden erzeugten Kennnummern nach Artikel <verweis norm="Art. 37">37</verweis> Absatz 3 der Verordnung (EU) 2024/1358 (Eurodac-Nummern)</nummer>
+          <nummer zahl="2.">Größe und Augenfarbe,</nummer>
+          <nummer zahl="3.">das Ausstellungsdatum und die Gültigkeitsdauer des Ankunftsnachweises nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 63a">63a</verweis> des Asylgesetzes,</nummer>
+          <nummer zahl="4.">begleitende minderjährige Kinder und Jugendliche, Elternteile, Ehegatten und Lebenspartner jeweils mit Familienname und Vornamen,</nummer>
+          <nummer zahl="5.">der Staat, aus dem die Einreise unmittelbar in das Bundesgebiet erfolgt ist,</nummer>
+          <nummer zahl="6.">Angaben zu Verteilungen nach § <verweis norm="§ 15a">15a</verweis> des Aufenthaltsgesetzes oder § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 46">46</verweis> des Asylgesetzes,</nummer>
+          <nummer zahl="6a.">Angaben zur Beschränkung der Bewegungsfreiheit im Sinne der §§ <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 68">68</verweis> und <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 68a">68a</verweis> des Asylgesetzes,</nummer>
+          <nummer zahl="7.">Angaben zu Telefonnummern und E-Mail-Adressen,</nummer>
+          <nummer zahl="8.">bei minderjährigen Kindern und Jugendlichen, deren unbegleitete Einreise nach Deutschland festgestellt wird, das Jugendamt der vorläufigen Inobhutnahme und das endgültig zuständige Jugendamt,</nummer>
+          <nummer zahl="9.">die Durchführung der Gesundheitsuntersuchung nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 62">62</verweis> Absatz 1 des Asylgesetzes, die Untersuchung auf Vorliegen einer ansteckungsfähigen Lungentuberkulose nach § <verweis norm="§ 36">36</verweis> Absatz 4 oder <verweis norm="§ 5">5</verweis> des Infektionsschutzgesetzes sowie die Durchführung der vorläufigen Gesundheitskontrolle nach Artikel <verweis norm="Art. 12">12</verweis> Absatz 1 der Verordnung (EU) 2024/1356, jeweils mit Ort und Datum,</nummer>
+          <nummer zahl="10.">die Feststellung, ob medizinische Bedenken gegen die Aufnahme in eine Einrichtung der gemeinschaftlichen Unterbringung bestehen,</nummer>
+          <nummer zahl="11.">die Durchführung von Impfungen mit Art, Ort und Datum der jeweiligen Impfung,</nummer>
+          <nummer zahl="12.">Angaben zur Durchführung und zum Ergebnis der Überprüfung nach Artikel <verweis norm="Art. 17">17</verweis> der Verordnung (EU) 2024/1356.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 1a Nummer 1 und Absatz 2 Nummer 1 werden darüber hinaus als Daten zur Durchführung von Integrationsmaßnahmen und zum Zwecke der Arbeits- und Ausbildungsvermittlung zusätzlich gespeichert:
+          <nummer zahl="1.">Schulbildung, Studium, Ausbildung, Beruf,</nummer>
+          <nummer zahl="2.">Sprachkenntnisse,</nummer>
+          <nummer zahl="3.">Teilnahme an einer Maßnahme der berufsbezogenen Deutschsprachförderung nach § <verweis norm="§ 45a">45a</verweis> des Aufenthaltsgesetzes.</nummer>
+        </absatz>
+        <absatz zahl="(3a)">Bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3, bei denen Maßnahmen gemäß § <verweis norm="§ 49">49</verweis> Absatz 5 Nummer 3 des Aufenthaltsgesetzes durchgeführt wurden, werden zusätzlich gespeichert:
+          <nummer zahl="1.">Fingerabdruckdaten und die dazugehörigen Referenznummern,</nummer>
+          <nummer zahl="2.">Größe und Augenfarbe,</nummer>
+          <nummer zahl="3.">Angaben zu Telefonnummern und E-Mail-Adressen,</nummer>
+          <nummer zahl="4.">das zuständige Bundesland und die zuständige Ausländerbehörde.</nummer>
+        </absatz>
+        <absatz zahl="(3b)">Bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 2a werden zusätzlich zu den Daten nach Absatz 1 Fingerabdrücke und die dazugehörigen Referenznummern gespeichert.</absatz>
+        <absatz zahl="(3c)">Bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 2, bei denen Maßnahmen gemäß § <verweis norm="§ 49">49</verweis> Absatz 4a des Aufenthaltsgesetzes durchgeführt wurden, werden zusätzlich zu den Daten nach Absatz 1 die Fingerabdrücke und die dazugehörigen Referenznummern sowie bei minderjährigen Kindern und Jugendlichen, deren unbegleitete Einreise nach Deutschland festgestellt wird, das endgültig zuständige Jugendamt gespeichert.</absatz>
+        <absatz zahl="(3d)">Bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 und 3, die nach Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 der Verordnung (EU) 2018/1860 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Nutzung des Schengener Informationssystems für die Rückkehr illegal aufhältiger Drittstaatsangehöriger (ABl. L 312 vom 7.12.2018, S. 1) oder nach Artikel <verweis norm="Art. 24">24</verweis> Absatz 1 der Verordnung (EU) 2018/1861 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006 (ABl. L 312 vom 7.12.2018, S. 14) ausgeschrieben sind, werden zum Zweck der Erfüllung der Verpflichtungen zum Austausch von Zusatzinformationen nach Artikel <verweis norm="Art. 7">7</verweis> oder <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2018/1860 oder nach Artikel <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2018/1861 zusätzlich gespeichert:
+          <nummer zahl="1.">die Schengen-Identifikationsnummer für die Ausschreibung im Schengener Informationssystem (Schengen-ID-Nummer),</nummer>
+          <nummer zahl="2.">die Strafvorschrift, die der Ausschreibung zugrunde liegt, die rechtliche Bezeichnung der Tat sowie Art und Höhe der Strafe.</nummer>
+        </absatz>
+        <absatz zahl="(3e)">Bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3, bei denen Maßnahmen gemäß § <verweis norm="§ 49">49</verweis> Absatz 5 Nummer 2 des Aufenthaltsgesetzes durchgeführt wurden, werden zusätzlich zu den Daten nach Absatz 1 die Fingerabdrücke und die dazugehörigen Referenznummern gespeichert.</absatz>
+        <absatz zahl="(4)">Bei Unionsbürgern werden nur folgende Daten gespeichert:
+          <nummer zahl="1.">die Bezeichnung der Stelle, die Daten übermittelt hat, und deren Geschäftszeichen,</nummer>
+          <nummer zahl="2.">AZR-Nummer,</nummer>
+          <nummer zahl="3.">die Anlässe nach § <verweis norm="§ 2">2</verweis> Absatz 3,</nummer>
+          <nummer zahl="4.">die Grundpersonalien,</nummer>
+          <nummer zahl="5.">die weiteren Personalien,</nummer>
+          <nummer zahl="6.">Angaben zum Zuzug oder Fortzug, zum aufenthaltsrechtlichen Status und das Sterbedatum,</nummer>
+          <nummer zahl="7.">Entscheidungen zu den in § <verweis norm="§ 2">2</verweis> Absatz 3 Nummer 2 bis 4 bezeichneten Anlässen sowie Angaben zu den Anlässen nach § <verweis norm="§ 2">2</verweis> Absatz 3 Nummer 5 bis 7,</nummer>
+          <nummer zahl="8.">Dokumente nach § <verweis norm="§ 6">6</verweis> Absatz 5.</nummer>
+        </absatz>
+        <absatz zahl="(5)">(zukünftig)</absatz>
+        <absatz zahl="(6)">Bei natürlichen oder juristischen Personen nach § <verweis norm="§ 2">2</verweis> Absatz 4 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 13 oder Nummer 14 werden folgende Daten gespeichert:
+          <nummer zahl="1.">die Bezeichnung der Stelle, die Daten übermittelt hat, und deren Geschäftszeichen,</nummer>
+          <nummer zahl="2.">Familienname oder Name der juristischen Person, Vornamen, Geburtsdatum, Geburtsort,</nummer>
+          <nummer zahl="3.">die gegenwärtige Anschrift,</nummer>
+          <nummer zahl="4.">erfolglose Inanspruchnahme des Verpflichtungsgebers nach Aufwendung öffentlicher Mittel.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Übermittlungssperren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Auf Antrag der betroffenen Person wird eine Übermittlungssperre gespeichert, wenn sie glaubhaft macht, daß durch eine Datenübermittlung an nichtöffentliche Stellen, an Behörden anderer Staaten oder an zwischenstaatliche Stellen ihre schutzwürdigen Interessen oder die einer anderen Person beeinträchtigt werden können.</satz>
+          <satz zahl="2">Der Antrag ist bei der Registerbehörde, der für das Asylverfahren zuständigen Organisationseinheit im Bundesamt für Migration und Flüchtlinge oder den Ausländerbehörden zu stellen.</satz>
+          <satz zahl="3">Diese entscheiden über den Antrag.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eine Übermittlungssperre ist von den in Absatz 1 Satz 2 bezeichneten Stellen von Amts wegen zu speichern, wenn Tatsachen die Annahme rechtfertigen, daß durch eine Datenübermittlung an die in Absatz 1 Satz 1 bezeichneten Stellen schutzwürdige Interessen der betroffenen Person oder einer anderen Person beeinträchtigt werden können. § <verweis gesetz="BMG" normgeber="de-bund" norm="§ 51">51</verweis> Absatz 1 und 5 des Bundesmeldegesetzes gilt entsprechend.</satz>
+          <satz zahl="2">Eine Übermittlungssperre wird ferner gespeichert, sobald die Meldebehörde eine Auskunftssperre nach § <verweis gesetz="BMG" normgeber="de-bund" norm="§ 51">51</verweis> des Bundesmeldegesetzes an die Registerbehörde übermittelt; bei Wegfall der Auskunftssperre ist die Übermittlungssperre zu löschen.</satz>
+          <satz zahl="3">Eine Übermittlungssperre wird auch gespeichert, wenn dem Ausländerzentralregister ein Ersuchen der Zeugenschutzdienststelle nach § <verweis gesetz="ZSHG" normgeber="de-bund" norm="§ 4">4</verweis> Absatz 2 des Gesetzes zur Harmonisierung des Schutzes gefährdeter Zeugen vom 11. Dezember 2001 (BGBl. I S. 3510), das zuletzt durch Artikel <verweis norm="Art. 2">2</verweis> Absatz 12 des Gesetzes vom 19. Februar 2007 (BGBl. I S. 122) geändert worden ist, in der jeweils geltenden Fassung zugeht, die Verarbeitung personenbezogener Daten einer zu schützenden Person zu sperren.</satz>
+          <satz zahl="4">Teilt die Zeugenschutzdienststelle dem Ausländerzentralregister mit, dass die Übermittlungssperre nicht mehr erforderlich ist, ist die Übermittlungssperre zu löschen.</satz>
+          <satz zahl="5">Soweit ein überwiegendes öffentliches Interesse besteht, ist auch eine gegenüber öffentlichen Stellen wirkende Übermittlungssperre zu speichern.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eine Übermittlung von Daten an die in Absatz 1 Satz 1 bezeichneten Stellen unterbleibt im Fall einer Übermittlungssperre, soweit nicht ein überwiegendes öffentliches Interesse an der Übermittlung besteht.</satz>
+          <satz zahl="2">Die betroffene Person erhält vor einer Übermittlung ihrer Daten Gelegenheit zur Stellungnahme, es sei denn, ihre Anhörung liefe dem Zweck der Datenübermittlung zuwider.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Werden die Daten ohne Anhörung der betroffenen Person oder gegen Willen der betroffenen Person übermittelt, sind die wesentlichen Gründe für die Entscheidung schriftlich oder elektronisch niederzulegen.</satz>
+          <satz zahl="2">Diese Aufzeichnungen müssen den Zweck der Datenübermittlung und den Dritten, an den Daten übermittelt worden sind, eindeutig erkennen lassen.</satz>
+          <satz zahl="3">Sie dienen der datenschutzrechtlichen Kontrolle.</satz>
+          <satz zahl="4">Die Registerbehörde hat sie gesondert aufzubewahren, durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern und nach Fristablauf zu löschen, sofern sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Suchvermerke</titel>
+      <text>
+        <absatz zahl="(1)">Auf Ersuchen einer öffentlichen Stelle wird zur Erfüllung ihrer Aufgaben ein Suchvermerk zur Feststellung des Aufenthalts eines Ausländers im Register gespeichert, wenn sich die betroffene Person zum Zeitpunkt der Anfrage nicht im Geltungsbereich dieses Gesetzes aufhält oder ihr Aufenthaltsort unbekannt ist.</absatz>
+        <absatz zahl="(1a)">Für Unionsbürger, bei denen eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, ist ein Suchvermerk nur durch die mit ausländer- oder asylrechtlichen Aufgaben betrauten Behörden und nur zur Durchführung solcher Aufgaben zulässig.</absatz>
+        <absatz zahl="(2)">Zur Feststellung anderer Sachverhalte wird auf Ersuchen der in § <verweis norm="§ 20">20</verweis> Abs. 1 bezeichneten Stellen oder des Bundeskriminalamtes ein Suchvermerk gespeichert, wenn dies zur Erfüllung ihrer Aufgaben erforderlich ist und die Daten nicht aus allgemein zugänglichen Quellen, nur mit übermäßigem Aufwand oder nur durch eine die betroffene Person stärker belastende Maßnahme erhoben werden können.</absatz>
+        <absatz zahl="(3)">Die Registerbehörde übermittelt für den Fall, daß ihr eine Mitteilung oder Anfrage zu der gesuchten Person zugeht, an die ersuchende Stelle
+          <nummer zahl="1.">bei einem Suchvermerk nach den Absätzen 1 und 1a die Bezeichnung und Anschrift der mitteilenden Stelle, deren Geschäftszeichen, das Datum der Mitteilung und die Grunddaten nach § <verweis norm="§ 14">14</verweis> Abs. 1,</nummer>
+          <nummer zahl="2.">bei einem Suchvermerk nach Absatz 2 die Bezeichnung und Anschrift der mitteilenden oder anfragenden Stelle, deren Geschäftszeichen, das Datum der Mitteilung oder der Anfrage und die mitgeteilten Daten.</nummer>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die ersuchende Stelle hat Aufzeichnungen über das Ersuchen, den Zweck des Ersuchens und das Vorliegen der in den Absätzen 1 und 2 bezeichneten Voraussetzungen zu fertigen.</satz>
+          <satz zahl="2">Die Aufzeichnungen dienen nur der datenschutzrechtlichen Kontrolle.</satz>
+          <satz zahl="3">Sie sind gesondert aufzubewahren und durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern.</satz>
+          <satz zahl="4">Sie sind am Ende des Kalenderjahres der Erledigung des Suchvermerks zu löschen, sofern sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Suchvermerke und die hierzu übermittelten Daten werden längstens zwei Jahre gespeichert, sofern sich die Suchvermerke nicht vorher erledigen.</satz>
+          <satz zahl="2">Auf Antrag sind sie für andere als die ersuchende Stelle gesperrt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Datenübermittlung an die Registerbehörde, Verantwortlichkeiten,
+Aufzeichnungspflicht</titel>
+    </gliederung>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Übermittelnde Stellen, Inhalt der Datenübermittlung</titel>
+      <text>
+        <absatz zahl="(1)">Folgende Stellen sind in den jeweils genannten Fällen zur unverzüglichen Übermittlung von Daten an die Registerbehörde verpflichtet:
+          <nummer zahl="1.">die Ausländerbehörden und die mit der Durchführung ausländerrechtlicher Vorschriften betrauten öffentlichen Stellen in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1 bis 2 Nummer 1 bis 4, 6, 11, 12 und 14, Absatz 2b sowie Absatz 3 Nummer 1, 3, 4 und 6 sowie Absatz 4, sofern nicht Absatz 2a etwas anderes regelt,</nummer>
+          <nummer zahl="1a.">die für die Aufnahmeeinrichtungen zuständigen Behörden (Aufnahmeeinrichtungen) in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 bis 3,</nummer>
+          <nummer zahl="1b.">die für die Unterbringung in Gemeinschaftsunterkünften und die für den öffentlichen Gesundheitsdienst zuständigen Behörden in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 bis 3,</nummer>
+          <nummer zahl="2.">die mit grenzpolizeilichen Aufgaben betrauten Behörden und die in der Rechtsverordnung nach § <verweis norm="§ 93">93</verweis> Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 3 bis <verweis norm="§ 6">6</verweis> und <verweis norm="§ 13">13</verweis> und, soweit es der Stand des Verfahrens zulässt, in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 7 und 7a sowie Absatz 3 Nummer 3 und 5 bis 7,</nummer>
+          <nummer zahl="3.">das Bundesamt für Migration und Flüchtlinge in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1, 3 und <verweis norm="§ 6">6</verweis>, Absatz 2a sowie Absatz 3 Nummer 2, 3 und 6, sofern nicht Absatz 2a etwas anderes regelt,</nummer>
+          <nummer zahl="4.">das Bundeskriminalamt, die Landeskriminalämter, die Generalzolldirektion in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a Nummer 2 und 3 sowie Absatz 2 Nummer 6 und, soweit es der Stand des Verfahrens zulässt, die ermittlungsführenden Polizeibehörden in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 7 und 7a sowie in den Fällen des Absatzes 3 Nummer 6 und 7,</nummer>
+          <nummer zahl="4a.">die Polizeivollzugsbehörden der Länder und die in § <verweis norm="§ 71">71</verweis> Absatz 4a des Aufenthaltsgesetzes genannten Behörden in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a sowie die Polizeivollzugsbehörden der Länder in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 6,</nummer>
+          <nummer zahl="5.">die Staatsanwaltschaften und die Gerichte im Fall des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 6 und Absatz 3 Nummer 6 sowie die Staatsanwaltschaften bei den Oberlandesgerichten im Fall des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 8,</nummer>
+          <nummer zahl="6.">die Staatsangehörigkeitsbehörden im Fall des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 9,</nummer>
+          <nummer zahl="7.">die in den Angelegenheiten der Vertriebenen, Aussiedler und Spätaussiedler zuständigen Stellen im Fall des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 10,</nummer>
+          <nummer zahl="8.">die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen, die örtlichen Träger der öffentlichen Jugendhilfe, die für den Vollzug des Unterhaltsvorschussgesetzes nach Landesrecht zuständigen Stellen (Unterhaltsvorschussstellen) und die für die Ausführung des Zwölften Buches Sozialgesetzbuch nach Landesrecht zuständigen Stellen (Träger der Sozialhilfe) in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3a und Absatz 4, die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a Nummer 1 und Absatz 2 Nummer 1 sowie die Bundesagentur für Arbeit in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2c,</nummer>
+          <nummer zahl="8a.">die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3a und Absatz 4,</nummer>
+          <nummer zahl="9.">die Meldebehörden in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1, 1a und 2 Nummer 1 bis 4 und 6 bis 14.</nummer>
+          <nummer zahl="10."/>
+          <litera buchstabe="-"/>
+          <nummer zahl="11.">die Einrichtungen, in denen Abschiebungshaft, Ausreisegewahrsam oder ergänzende Vorbereitungshaft sowie Haft gemäß Artikel <verweis norm="Art. 44">44</verweis> der Verordnung (EU) 2024/1351 vollzogen wird (Abschiebungshafteinrichtungen), in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Stellen nach Absatz 1 Nummer 1, 1a und 2 bis 7 übermitteln die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 1, 3 bis 5a und 7 sowie Absatz 4 Nummer 1, 3 bis 5 und 7. Von der Übermittlung der Daten einer gefährdeten Person im Fall des § <verweis norm="§ 2">2</verweis> Abs. 2 Nr. 7 kann im Einzelfall abgesehen werden, wenn die Speicherung ihren schutzwürdigen Interessen entgegensteht.</satz>
+          <satz zahl="2">Außerdem übermitteln
+            <nummer zahl="1.">die in Absatz 1 Nummer 1 bezeichneten Stellen die Angaben nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5b bis 6, 7a, 8 und 10, Absatz 2, 3 Nummer 1 und 2, Absatz 3c und 3d, 4 Nummer 6 und Absatz 6 sowie die Daten nach § <verweis norm="§ 4">4</verweis> Absatz 1 und 2, sofern nicht Absatz 2a etwas anderes regelt,</nummer>
+            <nummer zahl="2.">die in Absatz 1 Nummer 1a bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5b bis 6 und 8, Absatz 2, 3 Nummer 1 und 2, Absatz 3c,</nummer>
+            <nummer zahl="3.">die in Absatz 1 Nummer 1b bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5e und Absatz 2 Nummer 9 bis 11,</nummer>
+            <nummer zahl="4.">die in Absatz 1 Nummer 2 bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5b bis 5d, 6 und 8, Absatz 2 Nummer 1 bis 2, 4 bis 8, 10 und 12, Absatz 3c bis 3e,</nummer>
+            <nummer zahl="4a.">die in Absatz 1 Nummer 4a bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5b bis 5d, Absatz 2 Nummer 1 bis 2, 4 bis 8, 10 und 12,</nummer>
+            <nummer zahl="5.">die in Absatz 1 Nummer 3 bezeichnete Stelle die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5b bis 5d, 6 und 8, Absatz 2 Nummer 1 bis 8, Absatz 3 Nummer 3, Absatz 3b und 3d sowie § <verweis norm="§ 4">4</verweis> Absatz 1 und 2, sofern nicht Absatz 2a etwas anderes regelt,</nummer>
+            <nummer zahl="5a.">die in Absatz 1 Nummer 4 bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5b und zusätzlich das Bundeskriminalamt die Referenznummern nach § <verweis norm="§ 3">3</verweis> Absatz 2 Nummer 1 in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a Nummer 2 und 3, die Referenznummern nach § <verweis norm="§ 3">3</verweis> Absatz 3a Nummer 1 in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3 und die Referenznummern nach § <verweis norm="§ 3">3</verweis> Absatz 3b in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2a,</nummer>
+            <nummer zahl="6.">die Bundesagentur für Arbeit und die für die Grundsicherung für Arbeitsuchende zuständigen Stellen, die örtlichen Träger der öffentlichen Jugendhilfe, die Unterhaltsvorschussstellen und die Träger der Sozialhilfe die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 6a in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3a sowie die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 6 Nummer 4 in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 4, die örtlichen Träger der öffentlichen Jugendhilfe, die Unterhaltsvorschussstellen und die Träger der Sozialhilfe die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5e in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3a, die Bundesagentur für Arbeit und die für die Grundsicherung für Arbeitsuchende zuständigen Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 3 in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a Nummer 1 und Absatz 2 Nummer 1, die örtlichen Träger der öffentlichen Jugendhilfe die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 2 Nummer 8 in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 und die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 3c in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 2 sowie die Bundesagentur für Arbeit die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 1, 3, 4 und 7 in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2c,</nummer>
+            <nummer zahl="6a.">die in Absatz 1 Nummer 8a bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5e und 6a in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 3a sowie die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 6 Nummer 4 in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 4,</nummer>
+            <nummer zahl="7.">die in Absatz 1 Nummer 9 bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 2, 4, 5c und die frühere Anschrift im Bundesgebiet und das Auszugsdatum sowie Auskunftssperren nach § <verweis gesetz="BMG" normgeber="de-bund" norm="§ 51">51</verweis> des Bundesmeldegesetzes und deren Wegfall,</nummer>
+            <nummer zahl="8.">die in Absatz 1 Nummer 11 bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 5e und die Freiheitsentziehung nach den §§ <verweis norm="§ 62">62</verweis>, <verweis norm="§ 62b">62b</verweis> und <verweis norm="§ 62c">62c</verweis> des Aufenthaltsgesetzes oder Artikel <verweis norm="Art. 44">44</verweis> der Verordnung (EU) 2024/1351 sowie die gegenwärtige Anschrift während der Freiheitsentziehung.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2a)">
+          <satz zahl="1">Zusätzlich übermitteln die in Absatz 1 Nummer 1 bezeichneten Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 9, es sei denn, es handelt sich um einen Fall des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1, und der Ausländer hat die Berechtigung zum Integrationskurs bereits von einer der Stellen nach Absatz 1 Nummer 3 oder 8a erhalten.</satz>
+          <satz zahl="2">In diesem Fall übermittelt die Stelle nach Absatz 1 Nummer 3 die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 9 mit Ausnahme der Daten zu gemeldeten Fehlzeiten und zu Hinweisen nach § <verweis norm="§ 44a">44a</verweis> Absatz 3 Satz 1 des Aufenthaltsgesetzes, für die die in Absatz 1 Nummer 1 bezeichneten Stellen zuständig bleiben.</satz>
+          <satz zahl="3">Die Übermittlungsverpflichtung nach Satz 2 endet erst mit Beendigung der Teilnahme am Integrationskurs und nicht bereits mit Abschluss des Asylverfahrens.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Verfassungsschutzbehörden des Bundes und der Länder sowie die Staatsanwaltschaften dürfen, soweit andere Vorschriften nicht entgegenstehen, in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 7 und 7a sowie Absatz 3 Nummer 7 Daten an die Registerbehörde übermitteln.</satz>
+          <satz zahl="2">Absatz 2 Satz 2 ist zu beachten.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Für die Einstellung eines Suchvermerks nach § <verweis norm="§ 5">5</verweis> dürfen die ersuchenden öffentlichen Stellen die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 1, 2, 5b bis 5d, Absatz 2 Nummer 1, 2, 6, 7 und Absatz 4 Nummer 1 und 2 und die Grundpersonalien, die weiteren Personalien und, außer bei Unionsbürgern, ein Lichtbild an die Registerbehörde übermitteln.</satz>
+          <satz zahl="2">Kann die Registerbehörde für den Fall, daß im Register bereits Daten gespeichert sind, die Identität nicht eindeutig feststellen, gilt § <verweis norm="§ 10">10</verweis> Abs. 3 entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Betrifft die Speicherung
+            <nummer zahl="1.">eine Entscheidung des Bundesamtes für Migration und Flüchtlinge über Anerkennung, Ablehnung oder Aberkennung des Schutzstatus nach dem Asylgesetz oder nach § <verweis norm="§ 60">60</verweis> Absatz 5 oder 7 des Aufenthaltsgesetzes,</nummer>
+            <nummer zahl="2.">aufenthaltsrechtliche Entscheidungen im Zusammenhang mit einer Ausweisung, Abschiebung, Zurückweisung oder Zurückschiebung,</nummer>
+            <nummer zahl="3.">eine gerichtliche Entscheidung in asyl- oder aufenthaltsrechtlichen Verfahren,</nummer>
+            <nummer zahl="4.">die Einschränkung oder Untersagung der politischen Betätigung,</nummer>
+            <nummer zahl="5.">den Verlust des Rechts auf Einreise und Aufenthalt nach dem Freizügigkeitsgesetz/EU,</nummer>
+            <nummer zahl="6.">Einreisebedenken,</nummer>
+            <nummer zahl="7.">ausländische Ausweis- oder Identifikationsdokumente,</nummer>
+            <nummer zahl="8.">die Erteilung einer nach § <verweis norm="§ 81a">81a</verweis> Absatz 3 Satz 1 Nummer 6 des Aufenthaltsgesetzes erforderlichen Vorabzustimmung,</nummer>
+            <nummer zahl="9.">Entscheidungen der Bundesagentur für Arbeit über die Ausübung einer Beschäftigung in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2c oder</nummer>
+            <nummer zahl="10.">eine Verpflichtungserklärung nach § <verweis norm="§ 66">66</verweis> Absatz 2 des Aufenthaltsgesetzes oder § <verweis norm="§ 68">68</verweis> Absatz 1 des Aufenthaltsgesetzes,</nummer>
+sind auch die der Speicherung zugrundeliegenden Dokumente durch die übermittelnde Stelle zu übermitteln; betrifft die Speicherung Entscheidungen des Bundesamtes für Migration und Flüchtlinge oder gerichtliche Entscheidungen in asylrechtlichen Verfahren, mit denen ein Schutzstatus nach dem Asylgesetz zuerkannt oder ein Abschiebungsverbot nach § <verweis norm="§ 60">60</verweis> Absatz 5 oder 7 des Aufenthaltsgesetzes festgestellt oder jeder der vorgenannten Schutzstatus abgelehnt wird, ohne dass damit eine Rückkehrentscheidung nach dem Asyl- oder Aufenthaltsgesetz einhergeht, ist nur der Tenor der jeweiligen Entscheidung zu übermitteln.
+          </satz>
+          <satz zahl="2">Die Speicherung von Dokumenten nach Nummer 1 und von gerichtlichen Entscheidungen in asylrechtlichen Verfahren darf nur erfolgen, soweit besondere gesetzliche Verarbeitungsregelungen oder überwiegende schutzwürdige Interessen des Ausländers nicht entgegenstehen; Erkenntnisse aus dem Kernbereich privater Lebensgestaltung sind unkenntlich zu machen.</satz>
+          <satz zahl="3">Die Registerbehörde hat sicherzustellen, dass im automatisierten Verfahren Dokumente nur abgerufen werden können, wenn die abrufende Stelle das Vorliegen der Voraussetzungen des § <verweis norm="§ 10">10</verweis> Absatz 6 zuvor bestätigt.</satz>
+          <satz zahl="4">Die Dokumente sind zu löschen, wenn die dazugehörigen gespeicherten Daten gelöscht werden.</satz>
+        </absatz>
+      </text>
+      <fussnoten>§ 6 Abs. 1 Nr. 10 Kursivdruck: Änderungsanweisung d. Art. 1 Nr. 5 Buchst. a DBuchst. ee G v. 8.5.2024 I Nr. 152 mWv 1.11.2025 aufgrund textlicher Unstimmigkeiten nicht ausführbar</fussnoten>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Übermittlung und Veränderung von Daten im Wege der Direkteingabe</titel>
+      <text>
+        <satz zahl="1">Die nach § <verweis norm="§ 22">22</verweis> Abs. 1 zum Abruf von Daten im automatisierten Verfahren zugelassenen Stellen dürfen, sofern sie nicht lediglich zum Datenabruf berechtigt sind, der Registerbehörde die von ihnen zu übermittelnden Daten im Wege der Direkteingabe in das Register mit unmittelbarer Wirkung für dessen Datenbestand übermitteln.</satz>
+        <satz zahl="2">Sie sind verpflichtet, die von ihnen eingegebenen Daten, die unrichtig geworden sind oder deren Unrichtigkeit sich nachträglich herausgestellt hat, im Wege der Direkteingabe unverzüglich zu berichtigen oder zu aktualisieren.</satz>
+        <satz zahl="3">Bei einem Wechsel der Zuständigkeit gilt Satz 2 für die Stelle entsprechend, auf die die Zuständigkeit übergegangen ist, soweit sie zum automatisierten Verfahren zugelassen ist.</satz>
+        <satz zahl="4">Die Registerbehörde hat sicherzustellen, daß dabei nur die Eingabe der jeweils zur Übermittlung zugelassenen Daten technisch möglich ist und den übermittelnden Stellen nur die Daten zur Kenntnis gelangen, die für die Speicherung erforderlich sind.</satz>
+        <satz zahl="5">Die eingebende Stelle muß aus der Datei ersichtlich sein.</satz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Verantwortung für den Registerinhalt, Datenpflege</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die in § <verweis norm="§ 6">6</verweis> bezeichneten öffentlichen Stellen sind gegenüber der Registerbehörde für die Zulässigkeit der Übermittlung sowie für die Richtigkeit und Aktualität nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 5">5</verweis> Absatz 1 Buchstabe d der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung der von ihnen übermittelten Daten verantwortlich.</satz>
+          <satz zahl="2">Sie haben die Registerbehörde unverzüglich zu unterrichten, wenn
+            <nummer zahl="1.">die übermittelten Daten unrichtig werden oder sich ihre Unrichtigkeit nachträglich herausstellt und eine Berichtigung oder Aktualisierung nicht im Wege der Direkteingabe nach § <verweis norm="§ 7">7</verweis> erfolgen kann,</nummer>
+            <nummer zahl="2.">die Daten zur Aufgabenerfüllung nicht mehr benötigt werden oder</nummer>
+            <nummer zahl="3.">die betroffene Person die Richtigkeit bestreitet und sich weder die Richtigkeit noch die Unrichtigkeit feststellen läßt.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Die Registerbehörde hat programmtechnisch sicherzustellen, daß die zu speichernden Daten zuvor auf ihre Schlüssigkeit geprüft werden und gespeicherte Daten durch die Verarbeitung nicht ungewollt gelöscht oder unrichtig werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Jede öffentliche Stelle, die Daten an die Registerbehörde übermittelt hat, ist berechtigt und verpflichtet, die von ihr übermittelten Daten auf Richtigkeit und Aktualität nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 5">5</verweis> Absatz 1 Buchstabe d der Verordnung (EU) 2016/679 zu überprüfen, soweit dazu Anlaß besteht (Datenpflege).</satz>
+          <satz zahl="2">Das Bundesamt für Migration und Flüchtlinge sowie die Ausländerbehörden können zu diesem Zweck einen automatisierten Abgleich zwischen ihrem jeweiligen Datenbestand und den entsprechenden Daten der Registerbehörde veranlassen, wenn sie die eigenen Daten in einem abgleichfähigen Format bereitstellen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Bei einem Wechsel der Zuständigkeit gelten die Absätze 1 und 3 für die Stelle entsprechend, auf die die Zuständigkeit übergegangen ist.</absatz>
+      </text>
+    </norm>
+    <norm id="8a">
+      <bezeichnung>§ 8a</bezeichnung>
+      <titel>Datenabgleich</titel>
+      <text>
+        <absatz zahl="(1)">Die Registerbehörde kann einen Abgleich in automatisierter Form zwischen ihrem Datenbestand und dem entsprechenden Datenbestand der aktenführenden Behörde oder der öffentlichen Stelle, die Daten an die Registerbehörde übermittelt hat, veranlassen, wenn berechtigte Zweifel an der Richtigkeit und Aktualität des Datenbestandes vorliegen, welche die Veranlassung einer Überprüfung rechtfertigen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zum Zweck des in Absatz 1 veranlassten Abgleichs dürfen Daten zwischen der Registerbehörde und der aktenführenden Behörde oder der öffentlichen Stelle, die Daten an die Registerbehörde übermittelt hat, wechselseitig in einem von der Registerbehörde genannten abgleichfähigen Format übermittelt oder auf Anfrage der Registerbehörde bereitgestellt werden.</satz>
+          <satz zahl="2">Die wechselseitig bereit gestellten oder übermittelten Daten dürfen nur für die Durchführung des Abgleichs sowie die sich daran anschließende Datenpflege verwendet werden und sind sodann unverzüglich zu löschen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die aktenführende Behörde oder die öffentliche Stelle, die Daten an die Registerbehörde übermittelt hat, ist berechtigt und verpflichtet, die durch den Abgleich ermittelten Hinweise auf eine mögliche Unrichtigkeit, Unvollständigkeit und Aktualität zu prüfen und in eigener Verantwortung Daten zu berichtigen.</satz>
+          <satz zahl="2">Die Ergebnisse der Überprüfung sind der Registerbehörde auf einem von ihr zur Verfügung gestellten Weg zu übertragen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die in Absatz 1 genannten Stellen können sich zum Zweck der Datenpflege und des Datenabgleichs datenverarbeitender Systeme bedienen.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Aufzeichnungspflicht bei Speicherung</titel>
+      <text>
+        <absatz zahl="(1)">Die Registerbehörde hat als speichernde Stelle Aufzeichnungen zu fertigen, aus denen sich die übermittelten Daten, die übermittelnde Dienststelle, die für die Übermittlung verantwortliche Person und der Übermittlungszeitpunkt ergeben müssen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Aufzeichnungen dürfen nur für Auskünfte an die betroffene Person nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> der Verordnung (EU) 2016/679 in Verbindung mit § <verweis norm="§ 34">34</verweis> verwendet werden.</satz>
+          <satz zahl="2">Darüber hinaus dürfen sie für Zwecke der Mitteilung nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 19">19</verweis> der Verordnung (EU) 2016/679, Datenschutzkontrolle, der Datensicherung oder zur Sicherstellung eines ordnungsgemäßen Betriebes der Datenverarbeitungsanlage verwendet werden.</satz>
+          <satz zahl="3">Sie sind durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern und nach Fristablauf zu löschen, wenn sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Datenübermittlung durch die Registerbehörde, Dritte, an die Daten übermittelt
+werden</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020030010">
+      <bezeichnung>Unterabschnitt 1</bezeichnung>
+      <titel>Datenübermittlung an öffentliche Stellen</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Allgemeine Vorschriften für die Datenübermittlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Übermittlung von Daten an eine öffentliche Stelle ist nur zulässig, wenn die Kenntnis der Daten zur Erfüllung ihrer Aufgaben erforderlich ist.</satz>
+          <satz zahl="2">Bei einem Übermittlungsersuchen ist der Zweck anzugeben.</satz>
+          <satz zahl="3">Die Registerbehörde hat die Übermittlung zu versagen, wenn Anhaltspunkte dafür bestehen, daß die in Satz 1 bezeichnete Voraussetzung nicht vorliegt.</satz>
+        </absatz>
+        <absatz zahl="(1a)">
+          <satz zahl="1">Die Übermittlung der Daten von Unionsbürgern, für die eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, ist nur an die mit ausländer-, asyl- oder staatsangehörigkeitsrechtlichen Aufgaben betrauten Behörden und nur zur Durchführung solcher Aufgaben zulässig.</satz>
+          <satz zahl="2">Bei einem Übermittlungsersuchen ist der Zweck anzugeben.</satz>
+          <satz zahl="3">Die Registerbehörde hat die Übermittlung zu versagen, wenn Anhaltspunkte dafür bestehen, dass es sich um die Daten von Unionsbürgern nach Satz 1 handelt und die Übermittlung nicht an eine mit ausländer-, asyl- oder staatsangehörigkeitsrechtlichen Aufgaben betraute Behörde oder nicht zur Durchführung solcher Aufgaben erfolgen soll.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Ersuchen muss, soweit vorhanden, die AZR-Nummer, anderenfalls alle verfügbaren Grundpersonalien der betroffenen Person enthalten.</satz>
+          <satz zahl="2">Sofern keine AZR-Nummer vorhanden ist, kann das Ersuchen, außer bei Unionsbürgern, auch nur gestellt werden mit
+            <nummer zahl="1.">dem Lichtbild,</nummer>
+            <nummer zahl="2.">den Fingerabdruckdaten oder den zu den Fingerabdruckdaten gehörigen Referenznummern,</nummer>
+            <nummer zahl="3.">der Seriennummer eines Ausweisdokuments oder</nummer>
+            <nummer zahl="4.">der Nummer des Aufenthaltstitels.</nummer>
+          </satz>
+          <satz zahl="3">Das Ersuchen kann zum Zweck der Einhaltung der Verteilentscheidung bei Asylsuchenden oder unerlaubt eingereisten Ausländern durch Aufnahmeeinrichtungen, Ausländerbehörden und das Bundesamt für Migration und Flüchtlinge auch nur mit der Optionsnummer gestellt werden.</satz>
+          <satz zahl="4">Ein Ersuchen zum Zweck der Erfüllung von Verpflichtungen zum Austausch von Zusatzinformationen nach Artikel <verweis norm="Art. 7">7</verweis> oder <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2018/1860 oder nach Artikel <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2018/1861 oder zum Zweck der Datenpflege der Zusatzinformationen kann auch nur mit der Schengen-ID-Nummer gestellt werden.</satz>
+          <satz zahl="5">Ein Ersuchen zum Zweck der Erfüllung von Verpflichtungen zur Datenbereinigung nach Artikel <verweis norm="Art. 36">36</verweis> Absatz 1 Buchstabe c der Verordnung (EU) 2024/1358 kann auch nur mit der Eurodac-Nummer gestellt werden.</satz>
+          <satz zahl="6">Stimmen die in dem Übermittlungsersuchen bezeichneten Daten mit den gespeicherten Daten nicht überein, ist die Datenübermittlung unzulässig, es sei denn, Zweifel an der Identität bestehen nicht.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Kann die Registerbehörde die Identität nicht eindeutig feststellen, übermittelt sie zur Identitätsprüfung und -feststellung an die ersuchende Stelle neben Hinweisen auf die aktenführenden Ausländerbehörden die AZR-Nummer, die Grundpersonalien, die weiteren Personalien ähnlicher Personen mit Ausnahme der früheren Namen und der früheren Geschlechtsangaben sowie der abweichenden Vornamen und Geschlechtsangaben aus den vorgelegten Ausweisdokumenten des Herkunftsstaates, die nur auf besonderes Ersuchen übermittelt werden, und die Lichtbilder.</satz>
+          <satz zahl="2">Die Ausnahmen in Satz 1 gelten nicht für die Ausländerbehörden und die Aufnahmeeinrichtungen.</satz>
+          <satz zahl="3">Kann die Identität nicht allein an Hand dieser Daten festgestellt werden, dürfen den Strafverfolgungsbehörden darüber hinaus weitere Daten übermittelt werden, wenn zu erwarten ist, daß deren Kenntnis die Identitätsfeststellung ermöglicht.</satz>
+          <satz zahl="4">Die ersuchende Stelle hat alle Daten, die nicht zur betroffenen Person gehören, unverzüglich zu löschen und entsprechende Aufzeichnungen zu vernichten.</satz>
+        </absatz>
+        <absatz zahl="(3a)">
+          <satz zahl="1">Das Ersuchen einer Ausländerbehörde zur Prüfung der Person des Verpflichtungsgebers nach § <verweis norm="§ 66">66</verweis> Absatz 2 des Aufenthaltsgesetzes oder § <verweis norm="§ 68">68</verweis> Absatz 1 des Aufenthaltsgesetzes kann auch nur mit den verfügbaren Personalien des Verpflichtungsgebers nach § <verweis norm="§ 3">3</verweis> Absatz 6 Nummer 2 gestellt werden.</satz>
+          <satz zahl="2">Die Registerbehörde übermittelt daraufhin zu Personen mit übereinstimmenden oder nur geringfügig davon abweichenden Personalien
+            <nummer zahl="1.">die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 6,</nummer>
+            <nummer zahl="2.">die Angaben zu den von diesen Personen abgegebenen Verpflichtungserklärungen im Sinne des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 14 sowie</nummer>
+            <nummer zahl="3.">die Angaben zu Dokumenten nach § <verweis norm="§ 6">6</verweis> Absatz 5 Satz 1 Nummer 8.</nummer>
+          </satz>
+          <satz zahl="3">Die ersuchende Behörde hat alle Daten, die nicht zur betroffenen Person gehören, unverzüglich zu löschen und entsprechende Aufzeichnungen zu vernichten.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die AZR-Nummer darf nur im Verkehr mit dem Register genutzt werden.</satz>
+          <satz zahl="2">Darüber hinaus darf die AZR-Nummer nur zum Zweck der eindeutigen Zuordnung und nur zusätzlich zu den Grundpersonalien genutzt werden für
+            <nummer zahl="1.">Datenübermittlungen zwischen dem Bundesamt für Migration und Flüchtlinge und den Ausländerbehörden sowie Datenübermittlungen zwischen den Ausländerbehörden untereinander,</nummer>
+            <nummer zahl="2.">die in § <verweis norm="§ 73">73</verweis> Absatz 1 bis 3b des Aufenthaltsgesetzes bezeichneten Feststellungen und Prüfungen sowie sonstige Datenübermittlungen zwischen den in § <verweis norm="§ 73">73</verweis> Absatz 1a Satz 1 und Absatz 2 Satz 1 des Aufenthaltsgesetzes genannten Behörden,</nummer>
+            <nummer zahl="3.">Datenübermittlungen zwischen leistungsgewährenden Behörden untereinander nach dem Asylbewerberleistungsgesetz, dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch sowie mit den Ausländer- und den im Übrigen zuständigen Landesbehörden jeweils, soweit für den Ausländer noch keine Versicherungsnummer nach dem Vierten Buch Sozialgesetzbuch bekannt ist,</nummer>
+            <nummer zahl="3a.">Datenübermittlungen zwischen der Bundesagentur für Arbeit, den Ausländerbehörden und anderen öffentlichen Stellen im Visumverfahren in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 2c,</nummer>
+            <nummer zahl="4.">Datenübermittlungen von öffentlichen Stellen untereinander in den übrigen Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 bis zur Erteilung einer Niederlassungserlaubnis oder einer Erlaubnis zum Daueraufenthalt-EU.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(4a)">Die von der Registerbehörde übermittelte ausländische Personenidentitätsnummer darf nur zum Zweck der eindeutigen Identifizierung einer Person genutzt werden.</absatz>
+        <absatz zahl="(4b)">Die von der Registerbehörde übermittelte Schengen-ID-Nummer darf nur zu dem Zweck der eindeutigen Zuordnung der im Register gespeicherten Daten zu den Daten einer Person, die im Schengener Informationssystem ausgeschrieben ist, genutzt werden.</absatz>
+        <absatz zahl="(5)">Zur Datenpflege (§ <verweis norm="§ 8">8</verweis> Abs. 3) übermittelt die Registerbehörde die zu überprüfenden Daten an die dazu berechtigte oder verpflichtete Stelle.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Registerbehörde übermittelt auf Ersuchen im Register gespeicherte Dokumente (§ <verweis norm="§ 6">6</verweis> Absatz 5), sofern die Kenntnis des Dokuments oder die Ansicht des Ausweis- oder Identifikationsdokuments für die ersuchende Stelle unerlässlich ist, weitere Informationen nicht rechtzeitig von der aktenführenden Behörde zu erlangen sind und ihr die Daten, auf die sich die Dokumente beziehen, übermittelt werden dürfen.</satz>
+          <satz zahl="2">Handelt es sich bei dem gespeicherten Dokument um eine Entscheidung des Bundesamtes für Migration und Flüchtlinge, die mit einer Rückkehrentscheidung nach dem Asyl- oder Aufenthaltsgesetz oder einer Entscheidung zu einem Einreise- und Aufenthaltsverbot nach dem Aufenthaltsgesetz einhergeht oder um eine entsprechende gerichtliche Entscheidung in einem asylrechtlichen Verfahren, übermittelt die Registerbehörde dieses Dokument auf Ersuchen zur Durchsetzung der Rückkehrentscheidung oder des Einreise- und Aufenthaltsverbots nur an die Ausländerbehörden, die Bundespolizei und andere mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragte Behörden sowie an sonstige Polizeivollzugsbehörden des Bundes und der Länder.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Zweckbestimmung, Weiterübermittlung von Daten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die ersuchende Stelle darf die in § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 7 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 7 und 7a sowie § <verweis norm="§ 3">3</verweis> Absatz 4 Nummer 7 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 3 Nummer 7 bezeichneten Daten, die im Rahmen von Gruppenauskünften (§ <verweis norm="§ 12">12</verweis>) übermittelten Daten und Dokumente (§ <verweis norm="§ 6">6</verweis> Absatz 5) nur zu dem Zweck verwenden, zu dem sie ihr übermittelt worden sind.</satz>
+          <satz zahl="2">Sonstige Daten darf sie zu einem anderen Zweck verwenden, wenn sie ihr auch zu diesem Zweck hätten übermittelt werden dürfen.</satz>
+          <satz zahl="3">Die neue Zweckbestimmung ist der Registerbehörde mitzuteilen, soweit es sich bei den übermittelten Daten nicht lediglich um die Grunddaten von Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, handelt.</satz>
+        </absatz>
+        <absatz zahl="(1a)">Die ersuchende Stelle darf Fingerabdruckdaten nach § <verweis norm="§ 3">3</verweis> Absatz 2 Nummer 1 nur zu den in § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 16">16</verweis> des Asylgesetzes und in den §§ <verweis norm="§ 49">49</verweis> und <verweis norm="§ 89">89</verweis> Absatz 2 des Aufenthaltsgesetzes festgelegten Zwecken verwenden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die ersuchende Stelle darf die ihr übermittelten Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 4 mit Ausnahme gesperrter Daten (§ <verweis norm="§ 4">4</verweis>) an eine andere öffentliche Stelle weiterübermitteln, wenn die Daten dieser Stelle zur Erfüllung ihrer Aufgaben und zu diesem Zweck aus dem Register unmittelbar hätten übermittelt werden dürfen.</satz>
+          <satz zahl="2">Weitere Daten mit Ausnahme von gesperrten Daten und von Dokumenten (§ <verweis norm="§ 6">6</verweis> Absatz 5) dürfen unter den Voraussetzungen des Satzes 1 nur weiterübermittelt werden, wenn anderenfalls eine unvertretbare Verzögerung eintreten oder die Aufgabenerfüllung erheblich erschwert würde.</satz>
+          <satz zahl="3">Vor der Weiterübermittlung von Daten hat die ersuchende Stelle die Richtigkeit und Aktualität der Daten zu überprüfen.</satz>
+          <satz zahl="4">Für die Stelle, an die Daten weiterübermittelt worden sind, gelten die Sätze 1 bis 3 und Absatz 1 entsprechend.</satz>
+          <satz zahl="5">Die ersuchende Stelle hat der Registerbehörde den Empfang der Daten und den Verwendungszweck mitzuteilen, soweit es sich bei den übermittelten Daten nicht lediglich um die Grunddaten von Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, handelt. § <verweis norm="§ 68">68</verweis> Absatz 1 des BND-Gesetzes bleibt unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Gruppenauskunft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Übermittlung von Daten einer Mehrzahl von Ausländern, die in einem Übermittlungsersuchen nicht mit vollständigen Grundpersonalien bezeichnet sind und die auf Grund im Register gespeicherter und im Übermittlungsersuchen angegebener gemeinsamer Merkmale zu einer Gruppe gehören (Gruppenauskunft), darf nur zur Erfüllung der gesetzlichen Aufgaben der in den §§ <verweis norm="§ 15">15</verweis> bis <verweis norm="§ 17">17</verweis> und <verweis norm="§ 20">20</verweis> bezeichneten öffentlichen Stellen erfolgen.</satz>
+          <satz zahl="2">Sie ist zulässig, soweit
+            <nummer zahl="1.">sie im besonderen Interesse der betroffenen Personen liegt oder</nummer>
+            <nummer zahl="2.">sie erforderlich und angemessen ist
+              <litera buchstabe="a)">zur Abwehr von Gefahren für die öffentliche Sicherheit, für den Bestand oder die Sicherheit des Bundes oder eines Landes oder für die freiheitliche demokratische Grundordnung oder</litera>
+              <litera buchstabe="b)">zur Verfolgung eines Verbrechens oder einer anderen erheblichen Straftat, von der auf Grund tatsächlicher Anhaltspunkte anzunehmen ist, dass sie gewerbs- oder gewohnheitsmäßig, von einem Bandenmitglied oder in anderer Weise organisiert begangen wird,</litera>
+              <zeilenumbruch/>und die Daten auf andere Weise nicht, nur mit unverhältnismäßigem Aufwand oder nicht rechtzeitig erlangt werden können oder
+            </nummer>
+            <nummer zahl="3.">tatsächliche Anhaltspunkte dafür vorliegen, dass sie zur nachrichtendienstlichen Auslandsaufklärung im Sinne des § <verweis norm="§ 2">2</verweis> Absatz 1 des BND-Gesetzes oder zum Schutz der von dem Auskunftsersuchen betroffenen Ausländer erforderlich ist.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(1a)">Bei einer Gruppenauskunft ist die Übermittlung der Daten nach § <verweis norm="§ 3">3</verweis> Absatz 3 zu Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 1a Nummer 1 und Absatz 2 Nummer 1 sowie die Übermittlung der Daten von Unionsbürgern, bei denen eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, nicht zulässig.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Ersuchen ist schriftlich zu stellen, zu begründen und bedarf der Zustimmung des Leiters der ersuchenden Behörde oder eines von ihm für solche Zustimmungen bestellten Vertreters in leitender Stellung.</satz>
+          <satz zahl="2">Ein Abruf im automatisierten Verfahren ist unzulässig.</satz>
+          <satz zahl="3">Die ersuchende Stelle hat die Daten, die sie nicht oder nicht mehr zur Aufgabenerfüllung benötigt, zu vernichten.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Registerbehörde hat nach Erteilung einer Gruppenauskunft die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und, soweit die Daten an eine öffentliche Stelle eines Landes übermittelt worden sind, den Datenschutzbeauftragten des Landes zu unterrichten.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Aufzeichnungspflicht bei Datenübermittlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registerbehörde hat über die von ihr auf Grund der Übermittlungsersuchen vorgenommenen Abrufe, die Abrufe anderer Stellen und über die Mitteilungen nach § <verweis norm="§ 11">11</verweis> Aufzeichnungen zu fertigen, aus denen der Zweck, die bei der Durchführung des Abrufs verwendeten Daten, die übermittelten Daten und Dokumente, der Tag und die Uhrzeit sowie die Bezeichnung der ersuchenden Stellen und die Angabe der abrufenden sowie der verantwortlichen Person hervorgehen müssen.</satz>
+          <satz zahl="2">Aus der Angabe zum Zweck der Abrufe muß die Erforderlichkeit der Datenübermittlung erkennbar sein.</satz>
+          <satz zahl="3">Bei einer Gruppenauskunft sind zusätzlich die Gruppenmerkmale aufzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Aufzeichnungen dürfen nur für Auskünfte an die betroffene Person nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> der Verordnung (EU) 2016/679 in Verbindung mit § <verweis norm="§ 34">34</verweis> sowie für die Mitteilung nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 19">19</verweis> der Verordnung (EU) 2016/679 und nach § <verweis norm="§ 38">38</verweis> oder zur datenschutzrechtlichen Kontrolle der Zulässigkeit der Abrufe verwendet werden.</satz>
+          <satz zahl="2">Sie sind durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern und nach Fristablauf zu löschen, wenn sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.</satz>
+          <satz zahl="3">Aufzeichnungen über Gruppenauskünfte sind gesondert aufzubewahren.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Abweichend von Absatz 1 sind Abrufe der Verfassungsschutzbehörden des Bundes und der Länder sowie des Militärischen Abschirmdienstes ausschließlich von diesen entsprechend § <verweis norm="§ 6">6</verweis> Absatz 3 Satz 2 des Bundesverfassungsschutzgesetzes und Abrufe des Bundesnachrichtendienstes ausschließlich von diesem entsprechend § <verweis norm="§ 62">62</verweis> Absatz 1 Satz 4 des BND-Gesetzes zu protokollieren.</satz>
+          <satz zahl="2">In Bezug auf die Verwendung, Aufbewahrung und Löschung dieser Protokolldaten gelten § <verweis norm="§ 40">40</verweis> des Bundesverfassungsschutzgesetzes und § <verweis norm="§ 57">57</verweis> des BND-Gesetzes entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Datenübermittlung an alle öffentlichen Stellen</titel>
+      <text>
+        <absatz zahl="(1)">An alle öffentlichen Stellen werden zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen folgende Daten einschließlich der zugehörigen AZR-Nummer (Grunddaten) übermittelt:
+          <nummer zahl="1.">Grundpersonalien,</nummer>
+          <nummer zahl="2.">Lichtbild,</nummer>
+          <nummer zahl="3.">Hinweis auf die aktenführende Ausländerbehörde,</nummer>
+          <nummer zahl="4.">Angaben zum Zuzug oder Fortzug, Sterbedatum,</nummer>
+          <nummer zahl="5.">Übermittlungssperren,</nummer>
+          <nummer zahl="6.">die gegenwärtige Anschrift im Bundesgebiet,</nummer>
+          <nummer zahl="7.">bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 nur zum Zweck, ob die AZR-Nummer nach § <verweis norm="§ 10">10</verweis> Absatz 4 Satz 2 Nummer 4 an andere öffentliche Stellen übermittelt werden darf, zusätzlich die Erteilung einer Niederlassungserlaubnis oder einer Erlaubnis zum Daueraufenthalt-EU.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Frühere Namen und frühere Geschlechtsangaben sowie abweichende Vornamen und Geschlechtsangaben aus den vorgelegten Ausweisdokumenten des Herkunftsstaates werden nur auf besonderes Ersuchen übermittelt.</satz>
+          <satz zahl="2">Dasselbe gilt für nicht gesperrte Suchvermerke, es sei denn, die öffentliche Stelle, auf deren Ersuchen der Suchvermerk gespeichert worden ist, hat ausdrücklich beantragt, daß auf jedes Ersuchen eine Übermittlung erfolgen soll.</satz>
+          <satz zahl="3">Die Sätze 1 und 2 gelten nicht für die Ausländerbehörden und Aufnahmeeinrichtungen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Datenübermittlung an Ausländerbehörden, das Bundesamt für Migration und Flüchtlinge, Polizeibehörden, Staatsanwaltschaften, Vollzugseinrichtungen, Luftsicherheitsbehörden, atomrechtliche Genehmigungs- und Aufsichtsbehörden, oberste Bundes- und Landesbehörden sowie das Bundesamt für Justiz</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Daten der betroffenen Person mit Ausnahme der Daten nach § <verweis norm="§ 3">3</verweis> Absatz 3d werden auf Ersuchen übermittelt an:
+            <nummer zahl="1.">die Ausländerbehörden, die Aufnahmeeinrichtungen oder Stellen nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 88">88</verweis> Abs. 3 des Asylgesetzes, das Bundesamt für Migration und Flüchtlinge und die mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs beauftragten Behörden sowie sonstige Polizeivollzugsbehörden der Länder zur Durchführung ausländer- und asylrechtlicher Aufgaben,</nummer>
+            <nummer zahl="2.">die Bundespolizei, die Stellen eines Landes, die im Einvernehmen mit dem Bund grenzpolizeiliche Aufgaben mit eigenen Kräften wahrnehmen, und an die Zollverwaltung, soweit auf sie die Ausübung grenzpolizeilicher Aufgaben übertragen worden ist, zur Gewährleistung des grenzpolizeilichen Schutzes des Bundesgebiets,</nummer>
+            <nummer zahl="3.">die für die Zuverlässigkeitsprüfung zuständigen Luftsicherheitsbehörden nach § <verweis gesetz="LuftSiG" normgeber="de-bund" norm="§ 7">7</verweis> des Luftsicherheitsgesetzes zur Erfüllung ihrer Aufgaben bei der Durchführung der Zuverlässigkeitsüberprüfung,</nummer>
+            <nummer zahl="3a.">die für die Zuverlässigkeitsüberprüfung nach § <verweis norm="§ 12b">12b</verweis> des Atomgesetzes zuständige Behörde zur Erfüllung ihrer Aufgaben bei der Durchführung der Zuverlässigkeitsüberprüfung,</nummer>
+            <nummer zahl="4.">die Bundespolizei, das Bundeskriminalamt und sonstige Polizeivollzugsbehörden des Bundes und der Länder sowie die Staatsanwaltschaften zur Strafverfolgung oder Strafvollstreckung und an die Vollzugseinrichtungen bei der Erfüllung ihrer Aufgaben zur Vollziehung von Freiheitsentziehungen,</nummer>
+            <nummer zahl="5.">die Bundespolizei, das Bundeskriminalamt und sonstige Polizeivollzugsbehörden des Bundes und der Länder zur Abwehr von Gefahren für die öffentliche Sicherheit,</nummer>
+            <nummer zahl="6.">oberste Bundes- und Landesbehörden, die mit der Durchführung ausländer-, asyl- und passrechtlicher Vorschriften als eigener Aufgabe betraut sind, soweit die Daten zur Aufgabenerfüllung erforderlich sind.</nummer>
+          </satz>
+          <satz zahl="2">In den Fällen des Satzes 1 Nummer 2 bis 5 wird bei Unionsbürgern, bei denen eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, nur angezeigt, dass eine solche Feststellung nicht erfolgt ist.</satz>
+          <satz zahl="3">Satz 1 Nummer 6 gilt in Bezug auf Unionsbürger, bei denen eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, nur für die Übermittlung von Daten an oberste Bundes- und Landesbehörden, die mit der Durchführung ausländer- oder asylrechtlicher Vorschriften als eigener Aufgabe betraut sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">Dem Bundeskriminalamt werden auf Ersuchen zur Erfüllung von Verpflichtungen aus völkerrechtlichen Verträgen, denen die gesetzgebenden Körperschaften nach Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 59">59</verweis> Abs. 2 des Grundgesetzes zugestimmt haben, die erforderlichen personenbezogenen Daten von Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, nach Maßgabe dieser Verträge übermittelt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">An das Bundesamt für Justiz werden zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten, abweichende Namensschreibweisen, andere Namen sowie Aliaspersonalien übermittelt, soweit die Kenntnis dieser Daten zur Feststellung der Identität eines Ausländers bei der Durchführung der Aufgaben nach dem Bundeszentralregistergesetz, nach dem Titel XI der Gewerbeordnung, nach dem Internationalen Familienrechtsverfahrensgesetz und nach dem Erwachsenenschutzübereinkommens-Ausführungsgesetz erforderlich ist.</satz>
+          <satz zahl="2">Absatz 1 Satz 2 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(4)">Dem Bundeskriminalamt in seiner Funktion als SIRENE-Büro gemäß § <verweis norm="§ 3">3</verweis> Absatz 2 des Bundeskriminalamtgesetzes werden auf Ersuchen und nur zur Erfüllung der Verpflichtungen zum Austausch von Zusatzinformationen nach Artikel <verweis norm="Art. 7">7</verweis> oder <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2018/1860 oder nach Artikel <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2018/1861 die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 3d übermittelt.</absatz>
+      </text>
+    </norm>
+    <norm id="15a">
+      <bezeichnung>§ 15a</bezeichnung>
+      <titel>Automatisierte Datenübermittlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registerbehörde übermittelt der zuständigen Ausländerbehörde neben den Grundpersonalien und der AZR-Nummer zum Zweck der eindeutigen Zuordnung die Angaben zum Fortzug der betroffenen Person unverzüglich nach deren Speicherung, es sei denn, die Angaben zum Fortzug wurden von der zuständigen Ausländerbehörde selbst an das Register übermittelt.</satz>
+          <satz zahl="2">In den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 werden diese Angaben ebenfalls an das Bundesamt für Migration und Flüchtlinge übermittelt.</satz>
+          <satz zahl="3">Sofern sich der Ausländer noch im Leistungsbezug befindet, werden diese Angaben ebenfalls an die zuständige Leistungsbehörde übermittelt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Registerbehörde übermittelt dem Bundesamt für Migration und Flüchtlinge in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 neben den Grundpersonalien und der AZR-Nummer zum Zweck der eindeutigen Zuordnung unverzüglich die Angaben einer Ausweisung oder Zurückschiebung oder Abschiebung der betroffenen Person nach deren Speicherung.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Registerbehörde übermittelt der zuständigen Ausländerbehörde neben den Grundpersonalien und der AZR-Nummer zum Zweck der eindeutigen Zuordnung die Angaben zum Ausreisenachweis der betroffenen Person unverzüglich nach deren Speicherung, es sei denn, die Angaben zum Ausreisenachweis wurden von der zuständigen Ausländerbehörde selbst an das Register übermittelt.</satz>
+          <satz zahl="2">In den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 werden diese Angaben ebenfalls an das Bundesamt für Migration und Flüchtlinge übermittelt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Registerbehörde übermittelt der zuständigen Ausländerbehörde in den Fällen, in denen der Leistungsbezug zu einer Aufhebung oder einer Verkürzung der Geltungsdauer einer Aufenthaltserlaubnis führen kann, neben den Grundpersonalien und der AZR-Nummer zum Zweck der eindeutigen Zuordnung die Angaben zum Beginn und zum Ende des Leistungsbezuges der betroffenen Person nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 6a unverzüglich nach deren jeweiliger Speicherung.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Registerbehörde übermittelt der mit der Förderung der Ausreisen und der Förderung der Reintegration betrauten Ausländerbehörde oder öffentlichen Stelle neben den Grundpersonalien und der AZR-Nummer zum Zweck der eindeutigen Zuordnung die Angaben zur Wiedereinreise der betroffenen Person unverzüglich nach deren Speicherung, es sei denn, die Angaben zur Förderung der freiwilligen Ausreise und Reintegration und die Angaben der Wiedereinreise der betroffenen Person wurden jeweils von derselben Ausländerbehörde oder öffentlichen Stelle an das Register übermittelt.</satz>
+          <satz zahl="2">Im Falle der Wiedereinreise einer Person, deren vormalige Ausreise aus dem Bundesgebiet durch eine Abschiebung durchgesetzt worden ist, übermittelt die Registerbehörde der vor der Ausreise gespeicherten aktenführenden Behörde neben den Grundpersonalien und der AZR-Nummer zum Zweck der eindeutigen Zuordnung die Angaben zur Wiedereinreise der betroffenen Person unverzüglich nach deren Speicherung, es sei denn, diese Behörde hat die Angaben zur Wiedereinreise selbst an das Register übermittelt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Datenübermittlung an Gerichte</titel>
+      <text>
+        <absatz zahl="(1)">An Gerichte werden zum Zwecke der Rechtspflege zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen,</nummer>
+          <nummer zahl="2.">andere Namen,</nummer>
+          <nummer zahl="3.">Aliaspersonalien,</nummer>
+          <nummer zahl="4.">letzter Wohnort im Herkunftsland,</nummer>
+          <nummer zahl="5.">Angaben zu Ausweisdokumenten,</nummer>
+          <nummer zahl="6.">die gegenwärtige Anschrift im Bundesgebiet.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Reichen die nach Absatz 1 zu übermittelnden Daten zur Aufgabenerfüllung nicht aus, werden auf erweitertes Ersuchen folgende Daten übermittelt:
+            <nummer zahl="1.">zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer ergriffenen aufenthaltsrechtlichen Maßnahmen,</nummer>
+            <nummer zahl="2.">zum Asylverfahren,</nummer>
+            <nummer zahl="3.">zur Ausschreibung zur Zurückweisung,</nummer>
+            <nummer zahl="4.">zu einem Tatverdacht im Sinne des § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 7 und 7a.</nummer>
+          </satz>
+          <satz zahl="2">Die Erforderlichkeit der Übermittlung ist von der ersuchenden Stelle aktenkundig zu machen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Werden über die in den Absätzen 1 und 2 bezeichneten Daten hinaus weitere Daten zur Aufgabenerfüllung benötigt, ist deren Übermittlung auf erneutes Ersuchen zulässig.</satz>
+          <satz zahl="2">Absatz 2 Satz 2 gilt entsprechend.</satz>
+          <satz zahl="3">Ein Abruf im automatisierten Verfahren ist unzulässig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Datenübermittlung an die Generalzolldirektion</titel>
+      <text>
+        <absatz zahl="(1)">An die Generalzolldirektion werden, soweit sie die Zolldirektionen bei der Erledigung ihrer Aufgaben auf Grund der Abgabenordnung und anderer Gesetze unterstützt oder in Fällen von überörtlicher Bedeutung selbständig ermittelt, oder zur Erfüllung von Verpflichtungen aus völkerrechtlichen Verträgen, denen die gesetzgebenden Körperschaften gemäß Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 59">59</verweis> Abs. 2 des Grundgesetzes zugestimmt haben, zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen,</nummer>
+          <nummer zahl="2.">andere Namen,</nummer>
+          <nummer zahl="3.">Aliaspersonalien,</nummer>
+          <nummer zahl="4.">Ausschreibung zur Festnahme oder Aufenthaltsermittlung,</nummer>
+          <nummer zahl="5.">Angaben zu Ausweisdokumenten,</nummer>
+          <nummer zahl="5a.">die ausländische Personenidentitätsnummer,</nummer>
+          <nummer zahl="6.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+          <nummer zahl="7.">Fingerabdruckdaten und die dazugehörigen Referenznummern,</nummer>
+          <nummer zahl="8.">Größe und Augenfarbe,</nummer>
+          <nummer zahl="9.">das Ausstellungsdatum und die Gültigkeitsdauer des Ankunftsnachweises nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 63a">63a</verweis> des Asylgesetzes,</nummer>
+          <nummer zahl="10.">die gegenwärtige Anschrift im Bundesgebiet,</nummer>
+          <nummer zahl="11.">Angaben zu Telefonnummern und E-Mail-Adressen,</nummer>
+          <nummer zahl="12.">Angaben zu Verteilungen nach § <verweis norm="§ 15a">15a</verweis> des Aufenthaltsgesetzes oder § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 46">46</verweis> des Asylgesetzes, bei unbegleiteten minderjährigen Kindern und Jugendlichen das zuständige Jugendamt,</nummer>
+          <nummer zahl="13.">die Durchführung der Gesundheitsuntersuchung nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 62">62</verweis> Absatz 1 des Asylgesetzes und die Untersuchung auf Vorliegen einer ansteckungsfähigen Lungentuberkulose nach § <verweis norm="§ 36">36</verweis> Absatz 4 oder <verweis norm="§ 5">5</verweis> des Infektionsschutzgesetzes, jeweils mit Ort und Datum,</nummer>
+          <nummer zahl="14.">die Feststellung, ob medizinische Bedenken gegen die Aufnahme in eine Einrichtung der gemeinschaftlichen Unterbringung bestehen.</nummer>
+        </absatz>
+        <absatz zahl="(1a)">Soweit die Generalzolldirektion Aufgaben nach § <verweis norm="§ 1">1</verweis> Absatz 1 des Sanktionsdurchsetzungsgesetzes wahrnimmt, werden ihr zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und, soweit vorhanden, folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen,</nummer>
+          <nummer zahl="2.">andere Namen,</nummer>
+          <nummer zahl="3.">Aliaspersonalien und</nummer>
+          <nummer zahl="4.">Angaben zu Ausweisdokumenten.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Übermittlung von Daten nach Absatz 1 unterbleibt, mit Ausnahme der Grunddaten, wenn Daten der betroffenen Person nur aus einem der folgenden Anlässe im Register erfaßt sind:
+          <nummer zahl="1.">Zurückweisung, Zurückschiebung oder Abschiebung im Sinne des § <verweis norm="§ 71">71</verweis> Absatz 3 Nummer 1a und 1b des Aufenthaltsgesetzes,</nummer>
+          <nummer zahl="2.">Ausschreibung zur Zurückweisung an der Grenze,</nummer>
+          <nummer zahl="3.">Aus- oder Durchlieferung,</nummer>
+          <nummer zahl="4.">Ablehnung eines Antrages auf Feststellung der deutschen Staatsangehörigkeit oder der Eigenschaft als Deutscher,</nummer>
+          <nummer zahl="5.">Ablehnung oder Rücknahme der Feststellung der Aussiedler- oder Spätaussiedlereigenschaft.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17a">
+      <bezeichnung>§ 17a</bezeichnung>
+      <titel>Datenübermittlung an die Zentralstelle für Finanztransaktionsuntersuchungen</titel>
+      <text>An die Zentralstelle für Finanztransaktionsuntersuchungen werden zur Erfüllung ihrer Aufgaben nach § <verweis norm="§ 28">28</verweis> Absatz 1 Satz 3 Nummer 2 des Geldwäschegesetzes zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+        <nummer zahl="1.">abweichende Namensschreibweisen,</nummer>
+        <nummer zahl="2.">andere Namen,</nummer>
+        <nummer zahl="3.">Aliaspersonalien,</nummer>
+        <nummer zahl="4.">Angaben zu Ausweisdokumenten,</nummer>
+        <nummer zahl="5.">die ausländische Personenidentitätsnummer,</nummer>
+        <nummer zahl="6.">das Ausstellungsdatum und die Gültigkeitsdauer des Ankunftsnachweises nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 63a">63a</verweis> des Asylgesetzes,</nummer>
+        <nummer zahl="7.">Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 7 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1, 3, <verweis norm="§ 7">7</verweis>, 7a und <verweis norm="§ 12">12</verweis>.</nummer>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Datenübermittlung an die Bundesagentur für Arbeit und die Behörden der Zollverwaltung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">An die Bundesagentur für Arbeit werden für die Erfüllung ihrer Aufgaben nach dem Achten Abschnitt des Zweiten Kapitels des Aufenthaltsgesetzes, zur Überwachung der zeitlichen und zahlenmäßigen Beschränkungen der Beschäftigungen auf Grund von zwischenstaatlichen Regierungsvereinbarungen und Vermittlungsabsprachen und zur Erhebung und Erstattung von Gebühren neben den Grunddaten folgende Daten der betroffenen Person übermittelt:
+            <nummer zahl="1.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+            <nummer zahl="2.">Angaben zum Asylverfahren.</nummer>
+          </satz>
+          <satz zahl="2">Daten von Unionsbürgern, bei denen eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, werden nur zur Durchführung ausländer- oder asylrechtlicher Aufgaben übermittelt.</satz>
+        </absatz>
+        <absatz zahl="(2)">An die Behörden der Zollverwaltung werden zur Bekämpfung der illegalen Beschäftigung von Ausländern zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen, Aliaspersonalien, Angaben zu Ausweisdokumenten und die ausländische Personenidentitätsnummer,</nummer>
+          <nummer zahl="2.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+          <nummer zahl="3.">Angaben zum Asylverfahren,</nummer>
+          <nummer zahl="4.">Ausschreibung zur Zurückweisung an der Grenze,</nummer>
+          <nummer zahl="5.">Ausschreibung zur Festnahme oder Aufenthaltsermittlung,</nummer>
+          <nummer zahl="6.">Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 3 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 2c,</nummer>
+          <nummer zahl="7.">Fingerabdruckdaten und die dazugehörigen Referenznummern,</nummer>
+          <nummer zahl="8.">Angaben zum Bezug von existenzsichernden Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz, dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Übermittlung von Daten nach Absatz 1 und 2 unterbleibt, mit Ausnahme der Grunddaten, wenn Daten der betroffenen Person nur aus einem der folgenden Anlässe im Register erfaßt sind:
+          <nummer zahl="1.">Zurückweisung, Zurückschiebung oder Abschiebung im Sinne des § <verweis norm="§ 71">71</verweis> Absatz 3 Nummer 1a und 1b des Aufenthaltsgesetzes,</nummer>
+          <nummer zahl="2.">Einreisebedenken,</nummer>
+          <nummer zahl="3.">Aus- oder Durchlieferung,</nummer>
+          <nummer zahl="4.">Ablehnung eines Antrages auf Feststellung der deutschen Staatsangehörigkeit oder der Eigenschaft als Deutscher,</nummer>
+          <nummer zahl="5.">Ablehnung oder Rücknahme der Feststellung der Aussiedler- oder Spätaussiedlereigenschaft.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="18a">
+      <bezeichnung>§ 18a</bezeichnung>
+      <titel>Datenübermittlung an die Träger der Sozialhilfe und die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen</titel>
+      <text>
+        <satz zahl="1">An die Träger der Sozialhilfe und die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen werden zur Prüfung, ob die Voraussetzungen für eine Inanspruchnahme von Leistungen vorliegen oder ob die erforderlichen Gesundheitsuntersuchungen und Impfungen durchgeführt wurden, zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen, Aliaspersonalien und Angaben zu Ausweisdokumenten, die ausländische Personenidentitätsnummer, freiwillige Angaben zur Religionszugehörigkeit,</nummer>
+          <nummer zahl="2.">das Datum der Verpflichtungserklärung nach § <verweis norm="§ 68">68</verweis> Absatz 1 des Aufenthaltsgesetzes und die Stelle, bei der sie vorliegt, sowie die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 6,</nummer>
+          <nummer zahl="3.">Familienstand,</nummer>
+          <nummer zahl="4.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+          <nummer zahl="5.">Angaben zum Asylverfahren,</nummer>
+          <nummer zahl="6.">die gegenwärtige Anschrift im Bundesgebiet,</nummer>
+          <nummer zahl="7.">Angaben zu Telefonnummern und E-Mail-Adressen,</nummer>
+          <nummer zahl="8.">begleitende minderjährige Kinder und Jugendliche, Elternteile, Ehegatten und Lebenspartner jeweils mit Familienname und Vornamen,</nummer>
+          <nummer zahl="9.">Angaben zu Verteilungen nach § <verweis norm="§ 15a">15a</verweis> des Aufenthaltsgesetzes oder § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 46">46</verweis> des Asylgesetzes, bei unbegleiteten minderjährigen Kindern und Jugendlichen das zuständige Jugendamt,</nummer>
+          <nummer zahl="9a.">Angaben zum Bezug von existenzsichernden Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz, dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch,</nummer>
+          <nummer zahl="9b.">Angaben zur Beschränkung der Bewegungsfreiheit im Sinne der §§ <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 68">68</verweis> und <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 68a">68a</verweis> des Asylgesetzes,</nummer>
+          <nummer zahl="10.">Schulbildung, Studium, Ausbildung, Beruf,</nummer>
+          <nummer zahl="11.">Sprachkenntnisse,</nummer>
+          <nummer zahl="12.">die Berechtigung oder Verpflichtung zur Teilnahme an Integrationskursen, sowie dazugehörige Kursinformationen,</nummer>
+          <nummer zahl="12a.">Teilnahme an einer Maßnahme der berufsbezogenen Deutschsprachförderung nach § <verweis norm="§ 45a">45a</verweis> des Aufenthaltsgesetzes,</nummer>
+          <nummer zahl="13.">die Durchführung der Gesundheitsuntersuchung nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 62">62</verweis> Absatz 1 des Asylgesetzes, die Untersuchung auf Vorliegen einer ansteckungsfähigen Lungentuberkulose nach § <verweis norm="§ 36">36</verweis> Absatz 4 oder <verweis norm="§ 5">5</verweis> des Infektionsschutzgesetzes sowie die Durchführung der vorläufigen Gesundheitskontrolle nach Artikel <verweis norm="Art. 12">12</verweis> Absatz 1 der Verordnung (EU) 2024/1356, jeweils mit Ort und Datum,</nummer>
+          <nummer zahl="13a.">die Feststellung, ob medizinische Bedenken gegen die Aufnahme in eine Einrichtung der gemeinschaftlichen Unterbringung bestehen,</nummer>
+          <nummer zahl="14.">die Durchführung von Impfungen mit Art, Ort und Datum der jeweiligen Impfung.</nummer>
+        </satz>
+        <satz zahl="2">Den Trägern der Sozialhilfe und den für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen werden zum Zweck der weiteren Überprüfung der Identität und zur Prüfung der Leistungsvoraussetzungen auf Ersuchen zudem die zu den Fingerabdruckdaten zugehörigen Referenznummern übermittelt.</satz>
+      </text>
+    </norm>
+    <norm id="18b">
+      <bezeichnung>§ 18b</bezeichnung>
+      <titel>Datenübermittlung an die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen</titel>
+      <text>An die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen werden zur Erfüllung ihrer Aufgaben nach dem Zweiten und Dritten Buch Sozialgesetzbuch zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+        <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen, Aliaspersonalien und Angaben zu Ausweisdokumenten, die ausländische Personenidentitätsnummer,</nummer>
+        <nummer zahl="2.">Familienstand,</nummer>
+        <nummer zahl="3.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+        <nummer zahl="4.">Angaben zum Asylverfahren,</nummer>
+        <nummer zahl="5.">die gegenwärtige Anschrift im Bundesgebiet,</nummer>
+        <nummer zahl="6.">Angaben zu Telefonnummern und E-Mail-Adressen,</nummer>
+        <nummer zahl="7.">begleitende minderjährige Kinder und Jugendliche, Elternteile, Ehegatten und Lebenspartner jeweils mit Familienname und Vornamen,</nummer>
+        <nummer zahl="8.">Angaben zu Verteilungen nach § <verweis norm="§ 15a">15a</verweis> des Aufenthaltsgesetzes oder § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 46">46</verweis> des Asylgesetzes, bei unbegleiteten minderjährigen Kindern und Jugendlichen das zuständige Jugendamt,</nummer>
+        <nummer zahl="9.">Schulbildung, Studium, Ausbildung, Beruf,</nummer>
+        <nummer zahl="10.">Sprachkenntnisse,</nummer>
+        <nummer zahl="11.">die Berechtigung oder Verpflichtung zur Teilnahme an Integrationskursen, sowie dazugehörige Kursinformationen,</nummer>
+        <nummer zahl="12.">Teilnahme an einer Maßnahme der berufsbezogenen Deutschsprachförderung nach § <verweis norm="§ 45a">45a</verweis> des Aufenthaltsgesetzes,</nummer>
+        <nummer zahl="13.">Angaben zum Bezug von existenzsichernden Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz, dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch,</nummer>
+        <nummer zahl="13a.">Angaben zur Beschränkung der Bewegungsfreiheit im Sinne der §§ <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 68">68</verweis> und <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 68a">68a</verweis> des Asylgesetzes,</nummer>
+        <nummer zahl="14.">die zu den Fingerabdruckdaten zugehörigen Referenznummern,</nummer>
+        <nummer zahl="15.">das Datum der Verpflichtungserklärung nach § <verweis norm="§ 68">68</verweis> Absatz 1 des Aufenthaltsgesetzes und die Stelle, bei der sie vorliegt, sowie die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 6.</nummer>
+      </text>
+    </norm>
+    <norm id="18c">
+      <bezeichnung>§ 18c</bezeichnung>
+      <titel>Datenübermittlung an die für den öffentlichen Gesundheitsdienst zuständigen Behörden</titel>
+      <text>An die für den öffentlichen Gesundheitsdienst zuständigen Behörden werden zur Prüfung, ob die erforderlichen Gesundheitsuntersuchungen und Impfungen durchgeführt wurden, zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+        <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen, Aliaspersonalien und Angaben zu Ausweisdokumenten,</nummer>
+        <nummer zahl="2.">die ausländische Personenidentitätsnummer,</nummer>
+        <nummer zahl="3.">die gegenwärtige Anschrift im Bundesgebiet,</nummer>
+        <nummer zahl="4.">Angaben zu Telefonnummern und E-Mail-Adressen,</nummer>
+        <nummer zahl="5.">begleitende minderjährige Kinder und Jugendliche, Elternteile, Ehegatten und Lebenspartner jeweils mit Familienname und Vornamen,</nummer>
+        <nummer zahl="6.">die Durchführung der Gesundheitsuntersuchung nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 62">62</verweis> Absatz 1 des Asylgesetzes, die Untersuchung auf Vorliegen einer ansteckungsfähigen Lungentuberkulose nach § <verweis norm="§ 36">36</verweis> Absatz 4 oder <verweis norm="§ 5">5</verweis> des Infektionsschutzgesetzes sowie die Durchführung der vorläufigen Gesundheitskontrolle nach Artikel <verweis norm="Art. 12">12</verweis> Absatz 1 der Verordnung (EU) 2024/1356, jeweils mit Ort und Datum,</nummer>
+        <nummer zahl="6a.">die Feststellung, ob medizinische Bedenken gegen die Aufnahme in eine Einrichtung der gemeinschaftlichen Unterbringung bestehen,</nummer>
+        <nummer zahl="7.">die Durchführung von Impfungen mit Art, Ort und Datum der jeweiligen Impfung,</nummer>
+        <nummer zahl="8.">Angaben zur vorläufigen Feststellung der Vulnerabilität, besonderer Aufnahme- oder Verfahrensbedürfnisse nach Artikel <verweis norm="Art. 12">12</verweis> Absatz 3 in Verbindung mit Artikel <verweis norm="Art. 17">17</verweis> der Verordnung (EU) 2024/1356.</nummer>
+      </text>
+    </norm>
+    <norm id="18d">
+      <bezeichnung>§ 18d</bezeichnung>
+      <titel>Datenübermittlung an die Jugendämter, die Unterhaltsvorschussstellen und die Elterngeldstellen</titel>
+      <text>
+        <absatz zahl="(1)">An die Jugendämter werden zur Erfüllung ihrer Aufgaben nach dem Achten Buch Sozialgesetzbuch zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen, Aliaspersonalien und Angaben zu Ausweisdokumenten,</nummer>
+          <nummer zahl="2.">die ausländische Personenidentitätsnummer,</nummer>
+          <nummer zahl="3.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+          <nummer zahl="4.">Angaben zum Asylverfahren,</nummer>
+          <nummer zahl="5.">die gegenwärtige Anschrift im Bundesgebiet,</nummer>
+          <nummer zahl="6.">Angaben zu Telefonnummern und E-Mail-Adressen,</nummer>
+          <nummer zahl="7.">begleitende minderjährige Kinder und Jugendliche, Elternteile, Ehegatten und Lebenspartner jeweils mit Familienname und Vornamen,</nummer>
+          <nummer zahl="8.">Angaben zu Verteilungen nach § <verweis norm="§ 15a">15a</verweis> des Aufenthaltsgesetzes oder § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 46">46</verweis> des Asylgesetzes, bei unbegleiteten minderjährigen Kindern und Jugendlichen das zuständige Jugendamt,</nummer>
+          <nummer zahl="8a.">Angaben zur Beschränkung der Bewegungsfreiheit im Sinne der §§ <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 68">68</verweis> und <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 68a">68a</verweis> des Asylgesetzes,</nummer>
+          <nummer zahl="9.">Angaben zum Bezug von existenzsichernden Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz, dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch,</nummer>
+          <nummer zahl="9a.">das Datum der Verpflichtungserklärung nach § <verweis norm="§ 68">68</verweis> Absatz 1 des Aufenthaltsgesetzes und die Stelle, bei der sie vorliegt, sowie die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 6,</nummer>
+          <nummer zahl="10.">die Durchführung der Gesundheitsuntersuchung nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 62">62</verweis> Absatz 1 des Asylgesetzes, die Untersuchung auf Vorliegen einer ansteckungsfähigen Lungentuberkulose nach § <verweis norm="§ 36">36</verweis> Absatz 4 oder <verweis norm="§ 5">5</verweis> des Infektionsschutzgesetzes sowie die Durchführung der vorläufigen Gesundheitskontrolle nach Artikel <verweis norm="Art. 12">12</verweis> Absatz 1 der Verordnung (EU) 2024/1356, jeweils mit Ort und Datum,</nummer>
+          <nummer zahl="11.">die Feststellung, ob medizinische Bedenken gegen die Aufnahme in eine Einrichtung der gemeinschaftlichen Unterbringung bestehen,</nummer>
+          <nummer zahl="12.">die Durchführung von Impfungen mit Art, Ort und Datum der jeweiligen Impfung,</nummer>
+          <nummer zahl="13.">die Angaben zur Durchführung und zum Ergebnis der Überprüfung nach Artikel <verweis norm="Art. 17">17</verweis> der Verordnung (EU) 2024/1356.</nummer>
+        </absatz>
+        <absatz zahl="(2)">An die Jugendämter und weiteren für den Vollzug des Unterhaltsvorschussgesetzes zuständigen Stellen (Unterhaltsvorschussstellen) werden zur Erfüllung ihrer Aufgaben nach dem Unterhaltsvorschussgesetz zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen, Aliaspersonalien und Angaben zu Ausweisdokumenten,</nummer>
+          <nummer zahl="2.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+          <nummer zahl="3.">Angaben zum Asylverfahren,</nummer>
+          <nummer zahl="4.">Angaben zum Bezug von existenzsichernden Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz oder dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch.</nummer>
+        </absatz>
+        <absatz zahl="(3)">An die für den Vollzug des Bundeselterngeld- und Elternzeitgesetzes zuständigen Stellen (Elterngeldstellen) werden zur Erfüllung ihrer Aufgaben nach dem Bundeselterngeld- und Elternzeitgesetz zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten sowie Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen übermittelt.</absatz>
+      </text>
+    </norm>
+    <norm id="18e">
+      <bezeichnung>§ 18e</bezeichnung>
+      <titel>Datenübermittlung an die Meldebehörden</titel>
+      <text>
+        <absatz>
+          <satz zahl="1">An die zuständige Meldebehörde werden zur Erfüllung ihrer Aufgaben in den Fällen des § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 und 2 zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, unverzüglich nach der Unterbringung in einer Aufnahmeeinrichtung neben den Grundpersonalien die AZR-Nummer nur zum Zweck der eindeutigen Zuordnung, die gegenwärtige Anschrift im Bundesgebiet sowie Übermittlungssperren in einem automatisierten Verfahren übermittelt.</satz>
+          <satz zahl="2">Ebenso werden Änderungen dieser Daten übermittelt.</satz>
+          <satz zahl="3">Bei Änderung der gegenwärtigen Anschrift im Bundesgebiet ist auch die Anschrift vor Änderung zu übermitteln.</satz>
+        </absatz>
+        <absatz zahl="(2)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="18f">
+      <bezeichnung>§ 18f</bezeichnung>
+      <titel>Datenübermittlung an die Familienkasse Direktion und die Familienkassen der Bundesagentur für Arbeit</titel>
+      <text>
+        <absatz zahl="(1)">An die Familienkasse Direktion der Bundesagentur für Arbeit werden zur Erfüllung der Aufgaben nach Abschnitt X des Einkommensteuergesetzes und nach § <verweis gesetz="BKGG" normgeber="de-bund" norm="§ 1">1</verweis> des Bundeskindergeldgesetzes in den Fällen, in denen bei einem Unionsbürger die Feststellung des Nichtbestehens oder des Verlustes des Rechts auf Einreise und Aufenthalt nach § <verweis norm="§ 2">2</verweis> Absatz 4, § <verweis norm="§ 5">5</verweis> Absatz 4 oder § <verweis norm="§ 6">6</verweis> Absatz 1 des Freizügigkeitsgesetzes/EU gespeichert wird, die Grundpersonalien des Unionsbürgers, die Feststellung des Nichtbestehens oder des Verlustes des Rechts auf Einreise und Aufenthalt sowie die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 4 Nummer 1 in einem automatisierten Verfahren übermittelt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Familienkasse Direktion der Bundesagentur für Arbeit prüft unverzüglich, ob die nach Absatz 1 übermittelten Daten des Unionsbürgers den Daten eines Unionsbürgers, der Kindergeld nach Abschnitt X des Einkommensteuergesetzes oder nach § <verweis gesetz="BKGG" normgeber="de-bund" norm="§ 1">1</verweis> des Bundeskindergeldgesetzes beansprucht und dessen Daten bei den Familienkassen der Bundesagentur für Arbeit gespeichert sind, zugeordnet werden können.</satz>
+          <satz zahl="2">Ist dies nicht der Fall, hat die Familienkasse Direktion der Bundesagentur für Arbeit die nach Absatz 1 übermittelten Daten des Unionsbürgers unverzüglich zu löschen.</satz>
+        </absatz>
+        <absatz zahl="(3)">An die Familienkassen der Bundesagentur für Arbeit werden zur Erfüllung ihrer Aufgaben nach Abschnitt X des Einkommensteuergesetzes und nach § <verweis gesetz="BKGG" normgeber="de-bund" norm="§ 1">1</verweis> des Bundeskindergeldgesetzes zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen, Aliaspersonalien und Angaben zu Ausweisdokumenten,</nummer>
+          <nummer zahl="2.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+          <nummer zahl="3.">begleitende minderjährige Kinder und Jugendliche, Elternteile, Ehegatten und Lebenspartner jeweils mit Familienname und Vornamen.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="18g">
+      <bezeichnung>§ 18g</bezeichnung>
+      <titel>Datenübermittlung an die Träger der Deutschen Rentenversicherung</titel>
+      <text>An die Träger der Deutschen Rentenversicherung werden mit Einwilligung der betroffenen Person zur Prüfung rentenrechtlicher Zeiten nach den §§ <verweis norm="§ 56">56</verweis> und <verweis norm="§ 57">57</verweis> des Sechsten Buches Sozialgesetzbuch zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+        <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen und Aliaspersonalien und</nummer>
+        <nummer zahl="2.">Angaben zum aufenthaltsrechtlichen Status während des nach den §§ <verweis norm="§ 56">56</verweis> und <verweis norm="§ 57">57</verweis> des Sechsten Buches Sozialgesetzbuch maßgeblichen Zeitraums.</nummer>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Datenübermittlung an die Staatsangehörigkeits- und Vertriebenenbehörden</titel>
+      <text>
+        <satz zahl="1">An die zum Vollzug des Staatsangehörigkeitsrechts und an die nach dem Bundesvertriebenengesetz zuständigen Behörden (Staatsangehörigkeits- und Vertriebenenbehörden) werden zur Erfüllung ihrer Aufgaben nach dem Staatsangehörigkeitsgesetz und dem Bundesvertriebenengesetz auf Ersuchen die Grunddaten und folgende Daten übermittelt:
+          <nummer zahl="1.">abweichende Namensschreibweisen, andere Namen und Aliaspersonalien,</nummer>
+          <nummer zahl="2.">Angaben zum aufenthaltsrechtlichen Status und zu den für oder gegen den Ausländer getroffenen aufenthaltsrechtlichen Entscheidungen,</nummer>
+          <nummer zahl="3.">Angaben zum Asylverfahren,</nummer>
+          <nummer zahl="4.">Ablehnung eines Antrages auf Feststellung der deutschen Staatsangehörigkeit,</nummer>
+          <nummer zahl="5.">Ablehnung oder Rücknahme der Feststellung der Aussiedler- oder Spätaussiedlereigenschaft.</nummer>
+        </satz>
+        <satz zahl="2">An die Staatsangehörigkeitsbehörden werden darüber hinaus zur Erfüllung ihrer Aufgaben nach dem Staatsangehörigkeitsgesetz auf Ersuchen die Angaben zum Bezug von existenzsichernden Leistungen nach dem Asylbewerberleistungsgesetz, dem Unterhaltsvorschussgesetz, dem Zweiten, dem Achten oder dem Zwölften Buch Sozialgesetzbuch übermittelt.</satz>
+        <satz zahl="3">Zur Beratung über die Stellung eines Antrags auf Einbürgerung werden die in den Sätzen 1 und 2 genannten Daten mit Einwilligung der betroffenen Person auf Ersuchen an die Staatsangehörigkeitsbehörden übermittelt.</satz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Datenübermittlung an die Verfassungsschutzbehörden, den Militärischen Abschirmdienst und den Bundesnachrichtendienst</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">An die Verfassungsschutzbehörden des Bundes und der Länder, den Militärischen Abschirmdienst und den Bundesnachrichtendienst werden zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Daten übermittelt, die zur Erfüllung der ihnen durch Gesetz übertragenen Aufgaben erforderlich sind, sofern sie nicht aus allgemein zugänglichen Quellen, nur mit übermäßigem Aufwand oder nur durch eine die betroffene Person stärker belastende Maßnahme erhoben werden können.</satz>
+          <satz zahl="2">Die Regelungen über die Einsichtnahme in amtliche Register und über die Aufzeichnungspflicht für die in Satz 1 bezeichneten Stellen bleiben unberührt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die ersuchende Stelle hat Aufzeichnungen über das Ersuchen, den Zweck des Ersuchens und das Vorliegen der in Absatz 1 Satz 1 bezeichneten Voraussetzungen zu fertigen.</satz>
+          <satz zahl="2">Die Aufzeichnungen sind für die datenschutzrechtliche Kontrolle bestimmt.</satz>
+          <satz zahl="3">Sie sind gesondert aufzubewahren und durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern.</satz>
+          <satz zahl="4">Sie sind am Ende des Kalenderjahres, das dem Jahr ihrer Erstellung folgt, zu vernichten, sofern sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Datenübermittlung an das Auswärtige Amt, die deutschen Auslandsvertretungen, das Bundesamt für Auswärtige Angelegenheiten und andere öffentliche Stellen im Visaverfahren und im beschleunigten Fachkräfteverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Im Rahmen des Visaverfahrens werden auf Anfrage des Auswärtigen Amts, der deutschen Auslandsvertretungen oder des Bundesamts für Auswärtige Angelegenheiten die hierfür erforderlichen Daten an die beteiligte Organisationseinheit im Bundesverwaltungsamt weitergegeben.</satz>
+          <satz zahl="2">Für die Weitergabe gelten die Übermittlungsregelungen dieses Gesetzes entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die beteiligte Organisationseinheit übermittelt die empfangenen Daten im erforderlichen Umfang an die anfragende Auslandsvertretung, das Auswärtige Amt oder das Bundesamt für Auswärtige Angelegenheiten (Rückmeldung).</absatz>
+        <absatz zahl="(2a)">
+          <satz zahl="1">Soweit die Weitergabe der Daten gemäß Absatz 1 an die beteiligte Organisationseinheit im Bundesverwaltungsamt und die anschließende Übermittlung dieser Daten gemäß Absatz 2 an die ersuchende deutsche Auslandsvertretung, das Auswärtige Amt oder das Bundesamt für Auswärtige Angelegenheiten im Einzelfall zur Erfüllung der Aufgaben im Rahmen des Visumverfahrens nicht ausreichen, können die erforderlichen Daten unmittelbar an die ersuchende deutsche Auslandsvertretung, an das Auswärtige Amt oder an das Bundesamt für Auswärtige Angelegenheiten übermittelt werden.</satz>
+          <satz zahl="2">Zu diesem Zweck können das Auswärtige Amt, die deutschen Auslandsvertretungen und das Bundesamt für Auswärtige Angelegenheiten zum Abruf von Daten der betroffenen Person im automatisierten Verfahren zugelassen werden.</satz>
+          <satz zahl="3">Für die Zulassung gilt § <verweis norm="§ 22">22</verweis> Absatz 1 Satz 3 und Absatz 2 bis 4 entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist die Identität nicht eindeutig feststellbar, sind die Daten nach § <verweis norm="§ 10">10</verweis> Abs. 3 Satz 1 und, soweit notwendig, das Datum der letzten Registereintragung sowie die aktenführende Ausländerbehörde an die beteiligte Organisationseinheit weiterzugeben.</satz>
+          <satz zahl="2">Zur Identitätsfeststellung erfolgt eine Übermittlung dieser Daten an die anfragende Auslandsvertretung, das Auswärtige Amt oder das Bundesamt für Auswärtige Angelegenheiten.</satz>
+          <satz zahl="3">Daten, die nicht zur betroffenen Person gehören, hat die Auslandsvertretung, das Auswärtige Amt oder das Bundesamt für Auswärtige Angelegenheiten unverzüglich zu löschen und entsprechende Aufzeichnungen zu vernichten.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ist für die Erteilung eines Visums die Zustimmung der Ausländerbehörde oder der Bundesagentur für Arbeit erforderlich, übermittelt die beteiligte Organisationseinheit der Ausländerbehörde oder der Bundesagentur für Arbeit die dafür erforderlichen Daten.</satz>
+          <satz zahl="2">Dasselbe gilt für den Fall, dass die Auslandsvertretung oder das Bundesamt für Auswärtige Angelegenheiten aus sonstigen Gründen für die Erteilung des Visums um eine Stellungnahme der Ausländerbehörde oder der Bundesagentur für Arbeit nachsucht.</satz>
+        </absatz>
+        <absatz zahl="(5)">Ist zu der Person, auf die sich die Anfrage einer deutschen Auslandsvertretung, des Auswärtigen Amts oder des Bundesamts für Auswärtige Angelegenheiten bezieht, ein Suchvermerk gespeichert, übermittelt die beteiligte Organisationseinheit die nach Absatz 1 Satz 1 weitergegebenen Daten an die ersuchende Stelle.</absatz>
+        <absatz zahl="(6)">Das Bundesministerium des Innern bestimmt im Einvernehmen mit dem Auswärtigen Amt, bei welchen Speicheranlässen nach § <verweis norm="§ 2">2</verweis> Abs. 2 die beteiligte Organisationseinheit die vom Auswärtigen Amt, dem Bundesamt für Auswärtige Angelegenheiten oder der Auslandsvertretung übermittelten Daten an die Behörde, die diese Speicherung veranlasst hat, übermittelt.</absatz>
+        <absatz zahl="(7)">Die infolge der Übermittlung nach den Absätzen 4 bis 6 erforderlichen weiteren Übermittlungen zwischen den dort genannten Behörden und der nach Absatz 1 Satz 1 anfragenden Behörde dürfen über die beteiligte Organisationseinheit des Bundesverwaltungsamtes erfolgen.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Die Registerbehörde übermittelt bei Speicheranlässen nach § <verweis norm="§ 2">2</verweis> Absatz 2b zur Fortführung eines beschleunigten Fachkräfteverfahrens nach § <verweis norm="§ 81a">81a</verweis> des Aufenthaltsgesetzes die Daten nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 1 bis 4 und 7 in einem automatisierten Verfahren an die zuständige Auslandsvertretung.</satz>
+          <satz zahl="2">Die der Speicherung zugrundeliegenden Dokumente werden auf Ersuchen zusammen mit den Daten nach Satz 1 durch die Registerbehörde an das Auswärtige Amt, die deutschen Auslandsvertretungen und das Bundesamt für Auswärtige Angelegenheiten übermittelt, soweit sie jeweils zu deren Aufgabenerfüllung erforderlich sind.</satz>
+          <satz zahl="3">Zu diesem Zweck können das Auswärtige Amt, die deutschen Auslandsvertretungen und das Bundesamt für Auswärtige Angelegenheiten zum Abruf von Daten und Dokumenten der betroffenen Person im automatisierten Verfahren zugelassen werden.</satz>
+          <satz zahl="4">Für die Zulassung gilt § <verweis norm="§ 22">22</verweis> Absatz 1 Satz 3 und Absatz 2 bis 4 entsprechend.</satz>
+        </absatz>
+      </text>
+      <fussnoten>(+++ § 21 Abs. 5: IdF d. Art. 4 Nr. 11 Buchst. b G v. 19.8.2007 I 1970 mWv 28.8.2007 (aufgrund offensichtlicher Unrichtigkeit wurde die Angabe &quot;die Daten nach § 5 Abs. 3&quot; durch die Angabe &quot;die nach Absatz 1 Satz 1 weitergegebenen Daten&quot; ersetzt +++) u. d. Art. 5 Abs. 2 Nr. 3 Buchst. f G v. 12.6.2020 I 1241 mWv 24.6.2020</fussnoten>
+    </norm>
+    <norm id="21a">
+      <bezeichnung>§ 21a</bezeichnung>
+      <titel>Datenübermittlung an das Bundesverwaltungsamt im Rahmen des Registrier- und Asylverfahrens</titel>
+      <text>
+        <satz zahl="1">Nach der Erhebung von Daten nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 16">16</verweis> Absatz 1 Satz 1 des Asylgesetzes und § <verweis norm="§ 49">49</verweis> des Aufenthaltsgesetzes und nach der Übermittlung von Daten gemäß Artikel <verweis norm="Art. 39">39</verweis> der Verordnung (EU) 2024/1351 werden anlässlich von Speicherungen nach § <verweis norm="§ 2">2</verweis> Absatz 1a, 2 Nummer 1 und 2 sowie Absatz 2a die zur Durchführung von Beteiligungen und Abgleichen nach § <verweis norm="§ 73">73</verweis> Absatz 1a des Aufenthaltsgesetzes erforderlichen Daten unverzüglich an die beteiligte Organisationseinheit im Bundesverwaltungsamt weitergegeben.</satz>
+        <satz zahl="2">Für die Weitergabe gelten die Übermittlungsregelungen dieses Gesetzes entsprechend.</satz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Abruf im automatisierten Verfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Folgende öffentliche Stellen nehmen zum Abruf von Daten der betroffenen Person am automatisierten Verfahren teil:
+            <nummer zahl="1.">die Ausländerbehörden, die Aufnahmeeinrichtungen oder Stellen im Sinne des § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 88">88</verweis> Abs. 3 des Asylgesetzes,</nummer>
+            <nummer zahl="2.">das Bundesamt für Migration und Flüchtlinge,</nummer>
+            <nummer zahl="3.">die Bundespolizei und Stellen eines Landes oder der Zollverwaltung, soweit sie grenzpolizeiliche Aufgaben wahrnehmen,</nummer>
+            <nummer zahl="3a.">die Bundespolizei und das Bundeskriminalamt,</nummer>
+            <nummer zahl="3b.">die Polizei beim Deutschen Bundestag,</nummer>
+            <nummer zahl="4.">sonstige Polizeivollzugsbehörden der Länder,</nummer>
+            <nummer zahl="5.">die Staatsanwaltschaften, mit Ausnahme der Generalstaatsanwaltschaften,</nummer>
+            <nummer zahl="5a.">die Gerichte der Verwaltungsgerichtsbarkeit,</nummer>
+            <nummer zahl="5b.">das Bundesamt für Justiz, soweit es Aufgaben nach dem Bundeszentralregistergesetz, nach dem Titel XI der Gewerbeordnung und nach dem Internationalen Familienrechtsverfahrensgesetz wahrnimmt,</nummer>
+            <nummer zahl="5c.">die Abschiebungshafteinrichtungen,</nummer>
+            <nummer zahl="6.">die Generalzolldirektion,</nummer>
+            <nummer zahl="7.">die Behörden der Zollverwaltung,</nummer>
+            <nummer zahl="7a.">die Zentralstelle für Finanztransaktionsuntersuchungen,</nummer>
+            <nummer zahl="8.">die Träger der Sozialhilfe und die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen,</nummer>
+            <nummer zahl="8a.">die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen,</nummer>
+            <nummer zahl="8b.">die für den öffentlichen Gesundheitsdienst zuständigen Behörden,</nummer>
+            <nummer zahl="8c.">die Jugendämter und Unterhaltsvorschussstellen,</nummer>
+            <nummer zahl="8d.">die Staatsangehörigkeits- und Vertriebenenbehörden,</nummer>
+            <nummer zahl="8e.">die Träger der Deutschen Rentenversicherung,</nummer>
+            <nummer zahl="8f.">die Familienkassen,</nummer>
+            <nummer zahl="9.">die Verfassungsschutzbehörden des Bundes und der Länder, der Militärische Abschirmdienst und der Bundesnachrichtendienst,</nummer>
+            <nummer zahl="10.">das Bundesverwaltungsamt, soweit es Aufgaben im Rahmen des Visaverfahrens und zur Feststellung der Staatsangehörigkeit wahrnimmt,</nummer>
+            <nummer zahl="11.">die obersten Bundes- und Landesbehörden, die mit der Durchführung ausländer- und asylrechtlicher Vorschriften als eigener Aufgabe betraut sind, soweit nicht § <verweis norm="§ 21">21</verweis> anzuwenden ist.</nummer>
+          </satz>
+          <satz zahl="2">Soweit der Datenabruf noch nicht im automatisierten Verfahren erfolgt, haben die genannten Behörden bis zum 1. August 2026 die notwendigen technischen und organisatorischen Voraussetzungen des Absatzes 2 zu schaffen und die Zulassung bei der Registerbehörde zu beantragen.</satz>
+          <satz zahl="3">Andere öffentliche Stellen können unter den Voraussetzungen des Absatzes 2 zum Abruf von Daten der betroffenen Person im automatisierten Verfahren zugelassen werden.</satz>
+          <satz zahl="4">Die Registerbehörde hat die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit unter Mitteilung der nach den Artikeln <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 24">24</verweis>, <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 25">25</verweis> und <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 32">32</verweis> der Verordnung (EU) 2016/679 zu treffenden Maßnahmen von der Zulassung zu unterrichten.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das automatisierte Abrufverfahren darf nur eingerichtet werden, wenn die beteiligten Stellen die zur Datensicherung nach den Artikeln <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 24">24</verweis>, <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 25">25</verweis> und <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 32">32</verweis> der Verordnung (EU) 2016/679 erforderlichen technischen und organisatorischen Maßnahmen getroffen haben.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Verantwortung für die Zulässigkeit des einzelnen Abrufs trägt die abrufende Stelle.</satz>
+          <satz zahl="2">Die Registerbehörde überprüft die Zulässigkeit der Abrufe durch geeignete Stichprobenverfahren sowie, wenn dazu Anlass besteht.</satz>
+          <satz zahl="3">Die abrufende Stelle hat ein Berechtigungskonzept vorzusehen, welches mit dem jeweiligen Datenschutzbeauftragten der abrufenden Stelle abzustimmen ist.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Registerbehörde hat sicherzustellen, daß im automatisierten Verfahren Daten nur abgerufen werden können, wenn die abrufende Stelle einen Verwendungszweck angibt, der ihr den Abruf dieser Daten erlaubt, sofern der Abruf nicht lediglich die Grunddaten nach § <verweis norm="§ 14">14</verweis> Abs. 1 von Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, zum Gegenstand hat.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Statistische Aufbereitung der Daten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Statistische Bundesamt erstellt jährlich nach dem Stand vom 31. Dezember eine Bundesstatistik über die Ausländer, die sich während des Kalenderjahres nicht nur vorübergehend im Geltungsbereich dieses Gesetzes aufgehalten haben.</satz>
+          <satz zahl="2">Zur Erfüllung von Berichtspflichten nach dem Recht der Europäischen Union, die vom Statistischen Bundesamt zu bearbeiten sind, oder eines kurzfristig auftretenden Datenbedarfs für Zwecke der Vorbereitung und Begründung anstehender Entscheidungen oberster Bundesbehörden darf das Statistische Bundesamt die Erhebung auch zu anderen Stichtagen durchführen, wenn ein verbindlicher Rechtsakt der Europäischen Union dies vorsieht oder eine oberste Bundesbehörde hierum ersucht.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Registerbehörde übermittelt dem Statistischen Bundesamt als Erhebungsmerkmale für diese Statistik über Ausländer, die sich während des Kalenderjahres nicht nur vorübergehend im Geltungsbereich dieses Gesetzes aufgehalten haben, folgende Daten zu diesem Personenkreis:
+            <nummer zahl="1.">Monat und Jahr der Geburt,</nummer>
+            <nummer zahl="2.">Ort, Land und Bezirk der Geburt,</nummer>
+            <nummer zahl="3.">Geschlechtsangabe,</nummer>
+            <nummer zahl="4.">Staatsangehörigkeiten,</nummer>
+            <nummer zahl="5.">Familienstand,</nummer>
+            <nummer zahl="5a.">letzter Wohnort im Herkunftsland,</nummer>
+            <nummer zahl="6.">Staatsangehörigkeiten des Ehegatten oder des Lebenspartners,</nummer>
+            <nummer zahl="7.">Angaben nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 6 sowie Absatz 4 Nummer 6,</nummer>
+            <nummer zahl="8.">das Ausstellungsdatum und die Gültigkeitsdauer des Ankunftsnachweises nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 63a">63a</verweis> des Asylgesetzes.</nummer>
+          </satz>
+          <satz zahl="2">Das Statistische Bundesamt darf an die statistischen Ämter der Länder die ihren Erhebungsbereich betreffenden Daten für regionale Aufbereitungen weiterübermitteln.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Zusätzlich zu den Daten nach Absatz 2 werden für diese Statistik die Daten zu folgenden Erhebungsmerkmalen übermittelt:
+            <nummer zahl="1.">Angaben nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 3 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 1a, 2 Nummer 1 bis 3 sowie § <verweis norm="§ 3">3</verweis> Absatz 4 Nummer 3 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 3 Nummer 2 bis 4,</nummer>
+            <nummer zahl="2.">Angaben nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 7 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 1a, 2 Nummer 1 bis 3 sowie § <verweis norm="§ 3">3</verweis> Absatz 4 Nummer 7 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 3 Nummer 2 bis 4,</nummer>
+            <nummer zahl="2a.">Angaben nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 7a,</nummer>
+            <nummer zahl="2b.">Angaben nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 9,</nummer>
+            <nummer zahl="3.">Angaben nach § <verweis norm="§ 3">3</verweis> Absatz 3 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 1a Nummer 1 und Absatz 2 Nummer 1.</nummer>
+          </satz>
+          <satz zahl="2">Absatz 2 Satz 2 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Registerbehörde übermittelt dem Statistischen Bundesamt als Hilfsmerkmale für diese Statistik folgende Daten:
+            <nummer zahl="1.">Behördenkennziffer der aktenführenden Ausländerbehörde,</nummer>
+            <nummer zahl="2.">pseudonymisiertes Geschäftszeichen der Registerbehörde; bei begleiteten minderjährigen Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 1a und 2 Nummer 1 wird zusätzlich das pseudonymisierte Geschäftszeichen zu den Eltern und bei unbegleiteten minderjährigen Ausländern das Jugendamt der vorläufigen Inobhutnahme sowie das endgültig zuständige Jugendamt übermittelt,</nummer>
+            <nummer zahl="3.">die gegenwärtige Anschrift im Bundesgebiet,</nummer>
+            <nummer zahl="4.">in den Fällen des Absatz 3 Satz 1 Nummer 3 die Bezeichnung und das Geschäftszeichen der Stelle, die die Daten übermittelt hat.</nummer>
+          </satz>
+          <satz zahl="2">Absatz 2 Satz 2 gilt entsprechend.</satz>
+          <satz zahl="3">Die Hilfsmerkmale nach Nummer 1, 2 und 4 dürfen vom Statistischen Bundesamt und den statistischen Ämtern der Länder zusammen mit den Erhebungsmerkmalen gespeichert werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23a">
+      <bezeichnung>§ 23a</bezeichnung>
+      <titel>Datenübermittlung an die Bundesagentur für Arbeit für Zwecke der Beschäftigungsstatistik</titel>
+      <text>
+        <satz zahl="1">Die Registerbehörde übermittelt der Bundesagentur für Arbeit zur Erfüllung der Aufgaben nach § <verweis norm="§ 281">281</verweis> Absatz 1 Satz 3 des Dritten Buches Sozialgesetzbuch monatlich zu Ausländern, die keine Unionsbürger sind und sich nicht nur vorübergehend im Geltungsbereich dieses Gesetzes aufhalten, als Erhebungsmerkmale Angaben zum aufenthaltsrechtlichen Status sowie als Hilfsmerkmale folgende Daten:
+          <nummer zahl="1.">Bezeichnung der Stelle, die Daten übermittelt hat,</nummer>
+          <nummer zahl="2.">das Geschäftszeichen der Registerbehörde (AZR-Nummer),</nummer>
+          <nummer zahl="3.">Grundpersonalien,</nummer>
+          <nummer zahl="4.">abweichende Namensschreibweisen, andere Namen, Aliaspersonalien,</nummer>
+          <nummer zahl="5.">Angaben zum Zuzug oder Fortzug, das Sterbedatum sowie</nummer>
+          <nummer zahl="6.">die gegenwärtige Anschrift im Bundesgebiet.</nummer>
+        </satz>
+        <satz zahl="2">Die Hilfsmerkmale sind von den Erhebungsmerkmalen zum frühestmöglichen Zeitpunkt zu trennen und gesondert aufzubewahren oder gesondert zu speichern.</satz>
+        <satz zahl="3">Die Bundesagentur für Arbeit stellt der Registerbehörde und obersten Bundesbehörden auf Anfrage die statistischen Ergebnisse differenziert nach dem Aufenthaltsstatus der Ausländer, die keine Unionsbürger sind und sich nicht nur vorübergehend im Geltungsbereich dieses Gesetzes aufhalten, zur Verfügung.</satz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Planungsdaten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registerbehörde kann, soweit die mit der Durchführung ausländer- oder asylrechtlicher Vorschriften betrauten öffentlichen Stellen oder die obersten Behörden des Bundes und der Länder zur Erfüllung ihrer Aufgaben Planungsdaten benötigen, auf Ersuchen über die in § <verweis norm="§ 23">23</verweis> Abs. 2 Satz 1 bezeichneten Daten hinaus die nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 7 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 4 bis 10 sowie § <verweis norm="§ 3">3</verweis> Absatz 4 Nummer 7 in Verbindung mit § <verweis norm="§ 2">2</verweis> Absatz 3 Nummer 5 bis 7 gespeicherten Daten übermitteln.</satz>
+          <satz zahl="2">Das Ersuchen ist schriftlich zu begründen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Daten dürfen nur für Planungszwecke genutzt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="24a">
+      <bezeichnung>§ 24a</bezeichnung>
+      <titel>Verarbeiten personenbezogener Daten für wissenschaftliche Zwecke</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesamt für Migration und Flüchtlinge darf die nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 1, 2, 4, 5, 5c, 5d, 6, 7a und 9, Absatz 2 Nummer 4 bis 6, 7 und 8, Absatz 3 und 4 Nummer 1, 2, <verweis norm="§ 4">4</verweis>, <verweis norm="§ 5">5</verweis> und <verweis norm="§ 6">6</verweis> gespeicherten Daten zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, verarbeiten, soweit
+            <nummer zahl="1.">dies für die Durchführung eines wissenschaftlichen Forschungsvorhabens nach § <verweis norm="§ 75">75</verweis> Nummer 4 oder Nummer 4a des Aufenthaltsgesetzes erforderlich ist,</nummer>
+            <nummer zahl="2.">eine Verwendung anonymisierter Daten zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und</nummer>
+            <nummer zahl="3.">die schutzwürdigen Interessen der betroffenen Personen nicht beeinträchtigt werden oder das öffentliche Interesse an der Durchführung des Forschungsvorhabens die schutzwürdigen Interessen der betroffenen Personen erheblich überwiegt und der Forschungszweck nicht auf andere Weise erreicht werden kann.</nummer>
+          </satz>
+          <satz zahl="2">Bei der Abwägung nach Satz 1 Nummer 3 ist im Rahmen des öffentlichen Interesses das wissenschaftliche Interesse an dem Forschungsvorhaben besonders zu berücksichtigen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Ausländerbehörden übermitteln dem Bundesamt für Migration und Flüchtlinge auf Ersuchen zum Zwecke der Durchführung eines wissenschaftlichen Forschungsvorhabens nach § <verweis norm="§ 75">75</verweis> Nummer 4 oder Nummer 4a des Aufenthaltsgesetzes Anschriften von Ausländern, soweit dies für die Durchführung des Forschungsvorhabens erforderlich ist.</satz>
+          <satz zahl="2">Das Bundesamt für Migration und Flüchtlinge darf die nach Satz 1 übermittelten Anschriften zum Zwecke der Durchführung des Forschungsvorhabens verarbeiten.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Personenbezogene Daten sind zu pseudonymisieren, soweit dies nach dem Forschungszweck möglich ist und keinen im Verhältnis zu dem angestrebten Schutzzweck unverhältnismäßigen Aufwand erfordert.</satz>
+          <satz zahl="2">Merkmale, mit denen ein Personenbezug hergestellt werden kann, dürfen mit den Einzelangaben nur zusammengeführt werden, soweit der Forschungszweck dies erfordert.</satz>
+          <satz zahl="3">Die Zuordnungsmöglichkeit ist aufzuheben, sobald der Forschungszweck dies erlaubt, spätestens mit der Beendigung des Forschungsvorhabens, sofern ausnahmsweise eine Löschung der Daten noch nicht in Betracht kommt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Verarbeitung personenbezogener Daten zu den in den Absätzen 1 und 2 genannten Zwecken hat räumlich und organisatorisch getrennt von der Verarbeitung personenbezogener Daten für die Erfüllung anderer Aufgaben des Bundesamtes für Migration und Flüchtlinge zu erfolgen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Das Bundesamt für Migration und Flüchtlinge darf personenbezogene Daten von Ausländern, die es unter Verwendung der Daten nach den Absätzen 1 und 2 in einer auf Freiwilligkeit beruhenden Befragung der betroffenen Personen zu Forschungszwecken erhoben hat (Befragungsdaten) ohne Angaben zum Namen und zur Anschrift der Befragten an Forschungseinrichtungen übermitteln, soweit
+            <nummer zahl="1.">dies für die Durchführung eines gemeinsamen wissenschaftlichen Forschungsvorhabens nach § <verweis norm="§ 75">75</verweis> Nummer 4 oder Nummer 4a des Aufenthaltsgesetzes erforderlich ist,</nummer>
+            <nummer zahl="2.">eine Verwendung anonymisierter Daten zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und</nummer>
+            <nummer zahl="3.">die schutzwürdigen Interessen der betroffenen Personen nicht beeinträchtigt werden oder das öffentliche Interesse an der Durchführung des Forschungsvorhabens die schutzwürdigen Interessen der betroffenen Personen erheblich überwiegt und der Forschungszweck nicht auf andere Weise erreicht werden kann und</nummer>
+            <nummer zahl="4.">das Bundesministerium des Innern der Übermittlung zustimmt.</nummer>
+          </satz>
+          <satz zahl="2">Absatz 1 Satz 2, Absatz 2 Satz 2 und die Absätze 3 und 4 gelten entsprechend.</satz>
+          <satz zahl="3">Für die Übermittlung an Forschungseinrichtungen des Bundes und an Bundesbehörden zur Durchführung gemeinsamer Forschungsvorhaben gelten die Sätze 1 und 2 mit der Maßgabe, dass Befragungsdaten mit Einwilligung der Befragten auch mit Angaben zum Namen und zur Anschrift der Befragten übermittelt werden dürfen, wenn dies zur Erreichung des Forschungsziels erforderlich ist; die Erforderlichkeit ist gegenüber dem Bundesamt für Migration und Flüchtlinge schriftlich zu begründen.</satz>
+          <satz zahl="4">Die Daten sind zu anonymisieren, sobald dies nach dem Forschungszweck möglich ist.</satz>
+          <satz zahl="5">Der Dritte, an den die Daten übermittelt wurden, darf diese nur zum Zweck der Durchführung des Forschungsvorhabens verarbeiten.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Das Bundesamt für Migration und Flüchtlinge darf die nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 2, 4, 5, 5c, 5d, 6, 7a und 9, Absatz 2 Nummer 7, Absatz 3 und 4 Nummer 2, <verweis norm="§ 4">4</verweis> bis <verweis norm="§ 6">6</verweis> gespeicherten Daten zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, an staatliche oder staatlich anerkannte Hochschulen und andere Forschungseinrichtungen, deren Tätigkeit überwiegend aus öffentlichen Mitteln finanziert wird, übermitteln, soweit
+            <nummer zahl="1.">dies für die Durchführung eines wissenschaftlichen Forschungsvorhabens über Migrations- oder Integrationsfragen erforderlich ist,</nummer>
+            <nummer zahl="2.">eine Verwendung anonymisierter Daten zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist,</nummer>
+            <nummer zahl="3.">die schutzwürdigen Interessen der Betroffenen nicht beeinträchtigt werden oder das öffentliche Interesse an der Durchführung des Forschungsvorhabens die schutzwürdigen Interessen der Betroffenen erheblich überwiegt und der Forschungszweck nicht auf andere Weise erreicht werden kann und</nummer>
+            <nummer zahl="4.">das Bundesministerium des Innern der Übermittlung zustimmt.</nummer>
+          </satz>
+          <satz zahl="2">Absatz 1 Satz 2 und Absatz 3 gelten entsprechend.</satz>
+          <satz zahl="3">Eine Übermittlung ohne Einwilligung der betroffenen Person ist nicht zulässig.</satz>
+          <satz zahl="4">Angaben über den Namen und Vornamen, die Anschrift, die Telefonnummer sowie die für die Einleitung eines Vorhabens nach Satz 1 zwingend erforderlichen Strukturmerkmale der betroffenen Person können bei Ausländern nach § <verweis norm="§ 2">2</verweis> Absatz 2 Nummer 2 bis 14 und bei Unionsbürgern, die nicht freizügigkeitsberechtigt sind, für Befragungen auch ohne Einwilligung übermittelt werden, wenn dies zur Einholung der Einwilligung nach Satz 3 erforderlich ist; die Erforderlichkeit ist gegenüber dem Bundesamt für Migration und Flüchtlinge schriftlich zu begründen.</satz>
+          <satz zahl="5">Die Begründung darf nur für Auskünfte an den Betroffenen nach § <verweis norm="§ 34">34</verweis>, für die Unterrichtung über die Berichtigung, Löschung oder Sperrung von Daten nach § <verweis norm="§ 38">38</verweis> oder zur datenschutzrechtlichen Kontrolle der Zulässigkeit der Abrufe verwendet werden.</satz>
+          <satz zahl="6">Die Begründung ist durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern und nach Fristablauf zu löschen, wenn sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt wird.</satz>
+          <satz zahl="7">Die übermittelten Daten nach Satz 1 sind zu anonymisieren, sobald dies nach dem Forschungszweck möglich ist.</satz>
+          <satz zahl="8">Die Forschungseinrichtung, an die Daten übermittelt wurden, darf diese nur zum Zweck der Durchführung des Forschungsvorhabens verarbeiten.</satz>
+          <satz zahl="9">Die Daten sind gegen unbefugte Kenntnisnahme durch Dritte zu schützen.</satz>
+          <satz zahl="10">Die Forschungseinrichtung hat dafür zu sorgen, dass die Verwendung der personenbezogenen Daten räumlich und organisatorisch getrennt von der Erfüllung solcher Verwaltungsaufgaben oder Geschäftszwecke erfolgt, für die diese Daten gleichfalls von Bedeutung sein können.</satz>
+        </absatz>
+        <absatz zahl="(7)">Das Bundesamt für Migration und Flüchtlinge soll staatlichen oder staatlich anerkannten Hochschulen und anderen Forschungseinrichtungen, deren Tätigkeit überwiegend aus öffentlichen Mitteln finanziert wird, auf Antrag oder Ersuchen anonymisierte Daten aus dem Register, die für die Durchführung eines wissenschaftlichen Forschungsvorhabens über Migrations- oder Integrationsfragen erforderlich sind, übermitteln.</absatz>
+        <absatz zahl="(8)">Personenbezogene Daten werden nur an solche Personen übermittelt, die Amtsträger oder für den öffentlichen Dienst besonders Verpflichtete sind oder die zur Geheimhaltung verpflichtet worden sind. § <verweis norm="§ 1">1</verweis> Absatz 2, 3 und <verweis norm="§ 4">4</verweis> Nummer 2 des Verpflichtungsgesetzes findet auf die Verpflichtung zur Geheimhaltung entsprechende Anwendung.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020030020">
+      <bezeichnung>Unterabschnitt 2</bezeichnung>
+      <titel>Datenübermittlung an nichtöffentliche Stellen, Behörden
+anderer Staaten und über- oder zwischenstaatliche Stellen</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Datenübermittlung an nichtöffentliche Stellen, die humanitäre oder soziale Aufgaben wahrnehmen</titel>
+      <text>
+        <absatz zahl="(1)">An nichtöffentliche Stellen im Geltungsbereich dieses Gesetzes, die im Rahmen der Erfüllung ihrer humanitären oder sozialen Aufgaben nach Verschollenen zur Familienzusammenführung suchen oder Unterstützung in Vormundschafts- und Unterhaltsangelegenheiten leisten, kann die Registerbehörde zur Erfüllung dieser Aufgaben zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen die Grundpersonalien, das Lichtbild und folgende weitere Daten übermitteln:
+          <nummer zahl="1.">Hinweis auf die aktenführende Ausländerbehörde,</nummer>
+          <nummer zahl="2.">Zuzug oder Fortzug,</nummer>
+          <nummer zahl="3.">Übermittlungssperren, sofern die Datenübermittlung nach § <verweis norm="§ 4">4</verweis> zulässig ist,</nummer>
+          <nummer zahl="4.">Sterbedatum.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Übermittlungsersuchen soll die Grundpersonalien enthalten.</satz>
+          <satz zahl="2">Bei Zweifeln an der Identität des Ausländers kann, außer bei Unionsbürgern, das Ersuchen auch nur mit einem Lichtbild gestellt werden.</satz>
+          <satz zahl="3">Es ist schriftlich zu begründen.</satz>
+          <satz zahl="4">Stimmen die im Übermittlungsersuchen bezeichneten Daten mit den gespeicherten Daten nicht überein, ist die Übermittlung unzulässig, es sei denn, die Registerbehörde hat an der Identität der gesuchten und der im Register erfaßten Person keinen Zweifel.</satz>
+          <satz zahl="5">Das gleiche gilt, wenn der ersuchenden Stelle einzelne Daten nicht bekannt sind.</satz>
+          <satz zahl="6">Hinsichtlich der Aufzeichnungspflicht der Registerbehörde gilt § <verweis norm="§ 13">13</verweis> entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die übermittelten personenbezogenen Daten dürfen nur zu dem im Übermittlungsersuchen angegebenen Zweck verwendet werden.</satz>
+          <satz zahl="2">Die Registerbehörde hat die ersuchende Stelle hierauf hinzuweisen.</satz>
+          <satz zahl="3">Eine Weiterübermittlung ist nur mit Zustimmung der Registerbehörde zulässig.</satz>
+          <satz zahl="4">Die Weiterübermittlung von Daten, zu denen eine Übermittlungssperre besteht, ist unzulässig.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Liegt dem Übermittlungsersuchen einer der in Absatz 1 bezeichneten Stellen das Begehren eines Dritten zugrunde, ihm den Aufenthaltsort des Betroffenen mitzuteilen, so darf diese Stelle die Daten nur mit Einwilligung des Betroffenen an den Dritten weiterübermitteln.</satz>
+          <satz zahl="2">Die Registerbehörde hat die ersuchende Stelle darauf hinzuweisen.</satz>
+          <satz zahl="3">Verweigert die betroffene Person die Einwilligung, hat die ersuchende Stelle die Daten der betroffenen Person unverzüglich zu vernichten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Datenübermittlung an Behörden anderer Staaten und an über- oder zwischenstaatliche Stellen</titel>
+      <text>
+        <satz zahl="1">An Behörden von Staaten, die nach § <verweis gesetz="BDSG" normgeber="de-bund" norm="§ 1">1</verweis> Absatz 6 Satz 2 des Bundesdatenschutzgesetzes als Drittstaaten gelten, und an über- oder zwischenstaatliche Stellen können personenbezogene Daten übermittelt werden.</satz>
+        <satz zahl="2">Bei der Übermittlung sind Kapitel V der Verordnung (EU) 2016/679 und § <verweis norm="§ 14">14</verweis> Absatz 1 Nummer 1 bis 5 und Absatz 2 anzuwenden.</satz>
+        <satz zahl="3">Für eine Übermittlung an Behörden von Mitgliedstaaten der Europäischen Union und von Staaten im Sinne des § <verweis gesetz="BDSG" normgeber="de-bund" norm="§ 1">1</verweis> Absatz 6 Satz 1 des Bundesdatenschutzgesetzes findet auch § <verweis norm="§ 15">15</verweis> entsprechende Anwendung.</satz>
+        <satz zahl="4">Für die Datenübermittlung ist das Einvernehmen mit der Stelle herzustellen, die die Daten an die Registerbehörde übermittelt hat.</satz>
+        <satz zahl="5">Die Übermittlung von Daten von Unionsbürgern, bei denen eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt, ist nur zur Durchführung ausländer- oder asylrechtlicher Aufgaben zulässig.</satz>
+        <satz zahl="6">Die Übermittlung von Dokumenten nach § <verweis norm="§ 6">6</verweis> Absatz 5 an Behörden und Stellen im Sinne des Satz 1 ist unzulässig.</satz>
+        <satz zahl="7">Im Falle einer Übermittlung der Dokumente nach § <verweis norm="§ 6">6</verweis> Absatz 5 an Behörden nach Satz 3 ist die empfangende Stelle darauf hinzuweisen, dass die Dokumente nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind und eine Weiterübermittlung der Dokumente an Behörden anderer Staaten nicht erfolgen darf.</satz>
+      </text>
+    </norm>
+    <norm id="26a">
+      <bezeichnung>§ 26a</bezeichnung>
+      <titel>Datenübermittlung an die Europäische Kommission nach Artikel 27 der Richtlinie 2001/55/EG</titel>
+      <text>An die Europäische Kommission werden die Daten, die dem Umfang nach den Daten nach § <verweis norm="§ 91a">91a</verweis> des Aufenthaltsgesetzes entsprechen, zur Aufgabenerfüllung nach Artikel <verweis norm="Art. 27">27</verweis> der Richtline 2001/55/EG übermittelt. § <verweis norm="§ 26">26</verweis> Satz 4 ist nicht anzuwenden.</text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Datenübermittlung an sonstige nichtöffentliche Stellen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">An sonstige nichtöffentliche Stellen können zu Ausländern, die keine freizügigkeitsberechtigten Unionsbürger sind, auf Ersuchen Daten über die aktenführende Ausländerbehörde, zum Zuzug oder Fortzug oder über das Sterbedatum der betroffenen Person übermittelt werden, wenn die Nachfrage bei der zuletzt zuständigen Meldebehörde erfolglos geblieben ist und ein rechtliches Interesse an der Kenntnis des Aufenthaltsortes nachgewiesen wird.</satz>
+          <satz zahl="2">Der Nachweis kann nur erbracht werden durch die Vorlage
+            <nummer zahl="1.">eines nach deutschem Recht gültigen Vollstreckungstitels,</nummer>
+            <nummer zahl="2.">einer Aufforderung eines deutschen Gerichts, Daten aus dem Register nachzuweisen,</nummer>
+            <nummer zahl="3.">einer Bescheinigung einer deutschen Behörde, aus der sich ergibt, daß die Daten aus dem Register zur Durchführung eines dort anhängigen Verfahrens erforderlich sind.</nummer>
+          </satz>
+          <satz zahl="3">§ <verweis norm="§ 25">25</verweis> Abs. 2 und 3 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Vor der Datenübermittlung ist der betroffenen Person Gelegenheit zur Stellungnahme zu geben, es sei denn, die Anhörung liefe dem Zweck der Übermittlung zuwider.</satz>
+          <satz zahl="2">Werden die Daten ohne Anhörung der betroffenen Person übermittelt, sind die wesentlichen Gründe dafür schriftlich oder elektronisch niederzulegen.</satz>
+          <satz zahl="3">Willigt die betroffene Person nicht ein, ist die Datenübermittlung unzulässig.</satz>
+          <satz zahl="4">Die Aufzeichnungen sind für die datenschutzrechtliche Kontrolle bestimmt.</satz>
+          <satz zahl="5">Sie müssen den Zweck der Datenübermittlung und die Dritten, an die Daten übermittelt worden sind, eindeutig erkennen lassen.</satz>
+          <satz zahl="6">Die Registerbehörde hat sie gesondert aufzubewahren, durch geeignete Vorkehrungen gegen unberechtigten Zugriff zu sichern und nach Fristablauf zu löschen, sofern sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Eine Weiterübermittlung der Daten durch die in Absatz 1 Satz 1 bezeichneten Stellen ist unzulässig.</absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Kapitel 3</bezeichnung>
+      <titel>Visadatei</titel>
+    </gliederung>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Anlaß der Speicherung</titel>
+      <text>Die Speicherung von Daten eines Ausländers ist zulässig, wenn er ein Visum beantragt.</text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Inhalt</titel>
+      <text>Folgende Daten werden gespeichert:
+        <nummer zahl="1.">das Geschäftszeichen der Registerbehörde (Visadatei-Nummer),</nummer>
+        <nummer zahl="1a.">das Visumaktenzeichen der Registerbehörde,</nummer>
+        <nummer zahl="2.">die Auslandsvertretung oder das Bundesamt für Auswärtige Angelegenheiten; bei einem Antrag auf Erteilung eines Ausnahmevisums die mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs betraute Behörde,</nummer>
+        <nummer zahl="3.">die Grundpersonalien und die weiteren Personalien, die für die Erteilung eines Visums erforderlich sind,</nummer>
+        <nummer zahl="4.">das Lichtbild,</nummer>
+        <nummer zahl="4a.">bei Erteilung eines nationalen Visums nach § <verweis norm="§ 6">6</verweis> Absatz 3 des Aufenthaltsgesetzes die den Antrag auf dessen Erteilung begründenden Unterlagen zum Zweck der Prüfung der Erteilung eines Aufenthaltstitels im Inland,</nummer>
+        <nummer zahl="5.">das Datum der Datenübermittlung,</nummer>
+        <nummer zahl="6.">die Entscheidung über den Antrag, die Rücknahme des Antrags, die Erledigung des Antrags auf andere Weise sowie die Rücknahme, die Annullierung, die Aufhebung und den Widerruf des Visums,</nummer>
+        <nummer zahl="7.">das Datum der Entscheidung und das Datum der Übermittlung der Entscheidung,</nummer>
+        <nummer zahl="8.">Art, Rechtsgrundlage, Nummer und Geltungsdauer des Visums,</nummer>
+        <nummer zahl="9.">die im Visaverfahren beteiligte Ausländerbehörde,</nummer>
+        <nummer zahl="10.">bei Vorlage ge- oder verfälschter Dokumente im Visaverfahren die Bezeichnung der vorgelegten ge- oder verfälschten Dokumente (Art und Nummer des Dokuments, im Dokument enthaltene Angaben über Aussteller, Ausstellungsdatum, Gültigkeitsdauer),</nummer>
+        <nummer zahl="11.">Entscheidungen der Bundesagentur für Arbeit über die Zustimmung zur Beschäftigung.</nummer>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Übermittelnde Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Die deutschen Auslandsvertretungen, das Bundesamt für Auswärtige Angelegenheiten, die mit der polizeilichen Kontrolle des grenzüberschreitenden Verkehrs betrauten Behörden und die Ausländerbehörden sind zur Übermittlung der Daten nach § <verweis norm="§ 29">29</verweis> Nummer 2 bis 11 an die Registerbehörde verpflichtet.</absatz>
+        <absatz zahl="(2)">Die in Absatz 1 bezeichneten Stellen dürfen die Daten im Wege der Direkteingabe in das Register übermitteln. § <verweis norm="§ 7">7</verweis> gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Allgemeine Vorschriften für die Datenübermittlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Ersuchen um Übermittlung von Daten muss, soweit vorhanden, die Visadatei-Nummer, das Visumaktenzeichen oder die Nummer des Visums, anderenfalls alle verfügbaren Grundpersonalien der betroffenen Person enthalten.</satz>
+          <satz zahl="2">Sofern die in Satz 1 genannten Angaben nicht vorhanden sind, kann das Ersuchen auch nur mit dem Lichtbild oder der Seriennummer eines Ausweisdokuments gestellt werden.</satz>
+          <satz zahl="3">Stimmen die im Übermittlungsersuchen bezeichneten Personalien mit den gespeicherten Daten nicht überein, ist die Datenübermittlung unzulässig, es sei denn, Zweifel an der Identität bestehen nicht.</satz>
+          <satz zahl="4">Kann die Registerbehörde die Identität nicht eindeutig feststellen, sind zur Identitätsprüfung und -feststellung die Daten ähnlicher Personen nach § <verweis norm="§ 29">29</verweis> zu übermitteln.</satz>
+          <satz zahl="5">Die ersuchende Stelle hat alle Daten, die nicht zur betroffenen Person gehören, unverzüglich zu löschen und entsprechende Aufzeichnungen zu vernichten.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Visadatei-Nummer darf im Verkehr mit dem Register benutzt werden.</satz>
+          <satz zahl="2">Darüber hinaus steht sie nur für die Datenübermittlungen zwischen dem Bundesamt für Migration und Flüchtlinge, den Auslandsvertretungen und dem Bundesamt für Auswärtige Angelegenheiten sowie Ausländerbehörden im Rahmen der Aufenthaltsgewährungen zum vorübergehenden Schutz nach § <verweis norm="§ 24">24</verweis> des Aufenthaltsgesetzes zur Verfügung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Im übrigen gelten die §§ <verweis norm="§ 8">8</verweis>, <verweis norm="§ 9">9</verweis>, <verweis norm="§ 10">10</verweis> Absatz 1, 3a und <verweis norm="§ 6">6</verweis> sowie die §§ <verweis norm="§ 11">11</verweis>, <verweis norm="§ 12">12</verweis> und <verweis norm="§ 13">13</verweis> entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Dritte, an die Daten übermittelt werden</titel>
+      <text>
+        <absatz zahl="(1)">Auf Ersuchen werden die Daten an folgende öffentliche Stellen zur Erfüllung ihrer Aufgaben übermittelt:
+          <nummer zahl="1.">die in der Rechtsverordnung nach § <verweis norm="§ 93">93</verweis> Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde und die mit grenzpolizeilichen Aufgaben betrauten Stellen,</nummer>
+          <nummer zahl="2.">das Bundesamt für Migration und Flüchtlinge,</nummer>
+          <nummer zahl="3.">das Bundeskriminalamt,</nummer>
+          <nummer zahl="4.">die Landeskriminalämter,</nummer>
+          <nummer zahl="5.">sonstige Polizeivollzugsbehörden des Bundes und der Länder,</nummer>
+          <nummer zahl="6.">die Ausländerbehörden und Aufnahmeeinrichtungen oder Stellen nach § <verweis gesetz="AsylG" normgeber="de-bund" norm="§ 88">88</verweis> Absatz 3 des Asylgesetzes,</nummer>
+          <nummer zahl="7.">die Träger der Sozialhilfe, die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen, die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen und die Jugendämter,</nummer>
+          <nummer zahl="8.">die in § <verweis norm="§ 20">20</verweis> Abs. 1 bezeichneten öffentlichen Stellen,</nummer>
+          <nummer zahl="9.">die Gerichte und Staatsanwaltschaften,</nummer>
+          <nummer zahl="10.">die Bundesagentur für Arbeit und die Behörden der Zollverwaltung,</nummer>
+          <nummer zahl="11.">die obersten Bundes- und Landesbehörden, die mit der Durchführung ausländer-, asyl- und passrechtlicher Vorschriften als eigener Aufgabe betraut sind, soweit nicht § <verweis norm="§ 21">21</verweis> anzuwenden ist,</nummer>
+          <nummer zahl="12.">die Zentralstelle für Finanztransaktionsuntersuchungen,</nummer>
+          <nummer zahl="13.">die deutschen Auslandsvertretungen und das Bundesamt für Auswärtige Angelegenheiten.</nummer>
+        </absatz>
+        <absatz zahl="(2)">§ <verweis norm="§ 21">21</verweis> Abs. 1 bis 3 und die Übermittlungsregelungen dieses Gesetzes gelten entsprechend.</absatz>
+        <absatz zahl="(3)">Eine Datenübermittlung an nichtöffentliche Stellen ist unzulässig.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Abruf im automatisierten Verfahren</titel>
+      <text>Die in § <verweis norm="§ 32">32</verweis> bezeichneten Stellen können zum Abruf von Daten im automatisierten Verfahren zugelassen werden. § <verweis norm="§ 22">22</verweis> Absatz 1 Satz 2 bis 4 und Absatz 2 bis 4 gilt entsprechend.</text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Kapitel 4</bezeichnung>
+      <titel>Rechte der betroffenen Person</titel>
+    </gliederung>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Auskunft an die betroffene Person; Datenschutzcockpit</titel>
+      <text>
+        <absatz zahl="(1)">In dem Antrag auf Auskunft nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> der Verordnung (EU) 2016/679 muss die betroffene Person ihre Grundpersonalien angeben.</absatz>
+        <absatz zahl="(2)">Das Recht auf Auskunft der betroffenen Person nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> der Verordnung (EU) 2016/679 besteht dann nicht, soweit
+          <nummer zahl="1.">die Auskunft die ordnungsgemäße Erfüllung der Aufgaben gefährden würde, die in der Zuständigkeit der öffentlichen Stelle liegen, die die Daten an das Register übermittelt hat,</nummer>
+          <nummer zahl="2.">die Auskunft die öffentliche Sicherheit oder Ordnung gefährden oder sonst dem Wohl des Bundes oder eines Landes Nachteile bereiten würde oder</nummer>
+          <nummer zahl="3.">die Daten oder die Tatsache ihrer Speicherung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten, geheimgehalten werden müssen</nummer>
+und deswegen das Interesse der betroffenen Person an der Auskunftserteilung zurücktreten muß.
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Sind die Daten der betroffenen Person von einer der in § <verweis norm="§ 20">20</verweis> Abs. 1 bezeichneten öffentlichen Stellen, den Polizeivollzugsbehörden oder den Staatsanwaltschaften an das Register übermittelt worden, ist die Auskunft über die Herkunft der Daten nur mit deren Einwilligung zulässig.</satz>
+          <satz zahl="2">Dasselbe gilt für die Auskunft über den Empfänger oder Kategorien von Empfängern der Daten, soweit sie an die in Satz 1 bezeichneten Stellen oder an Gerichte übermittelt worden sind.</satz>
+          <satz zahl="3">Die Einwilligung darf nur unter den in Absatz 2 bezeichneten Voraussetzungen versagt werden.</satz>
+          <satz zahl="4">Die in § <verweis norm="§ 20">20</verweis> Absatz 1 bezeichneten öffentlichen Stellen können ihre Einwilligung darüber hinaus unter den in § <verweis norm="§ 71">71</verweis> Absatz 2 Nummer 2 des Bundesverfassungsschutzgesetzes, unter den in § <verweis norm="§ 50">50</verweis> Absatz 2 in Verbindung mit § <verweis norm="§ 30">30</verweis> des MAD-Gesetzes und unter den in § <verweis norm="§ 102">102</verweis> Absatz 3 Nummer 2 des BND-Gesetzes bezeichneten Voraussetzungen versagen</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Gegenüber der betroffenen Person bedarf die Ablehnung der Auskunftserteilung keiner Begründung, wenn dadurch der mit der Ablehnung verfolgte Zweck gefährdet würde.</satz>
+          <satz zahl="2">Die Begründung ist in diesem Fall zum Zweck einer datenschutzrechtlichen Kontrolle schriftlich oder elektronisch niederzulegen und fünf Jahre aufzubewahren.</satz>
+          <satz zahl="3">Sie ist durch geeignete Maßnahmen gegen unberechtigten Zugriff zu sichern.</satz>
+          <satz zahl="4">Die betroffene Person ist darauf hinzuweisen, dass sie sich an die Bundesbeauftragte oder den Bundesbeauftragten für den Datenschutz und die Informationsfreiheit wenden kann.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Wird der betroffenen Person keine Auskunft erteilt, ist sie auf sein oder ihr Verlangen die oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit zu erteilen, soweit nicht die Daten der betroffenen Person von einer der in § <verweis norm="§ 20">20</verweis> Abs. 1 bezeichneten öffentlichen Stelle übermittelt worden sind und die jeweils zuständige oberste Bundesbehörde im Einzelfall feststellt, daß dadurch die Sicherheit des Bundes oder eines Landes gefährdet würde.</satz>
+          <satz zahl="2">Die Mitteilung der oder des Bundesbeauftragten an die betroffene Person darf keine Rückschlüsse auf den Erkenntnisstand der speichernden Stelle zulassen, sofern diese nicht einer weitergehenden Auskunft zustimmt.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Registerbehörde ist verpflichtet, sämtliche Datenübermittlungen nach diesem Gesetz an das Register und aus dem Register gemäß den §§ <verweis norm="§ 9">9</verweis>, <verweis norm="§ 13">13</verweis> zu protokollieren und der betroffenen Person digital über eine zentrale Stelle transparent zu machen (AZR-Datenschutzcockpit).</satz>
+          <satz zahl="2">Dazu stellt die Registerbehörde eine IT-Komponente zur Verfügung, mit der sich natürliche Personen Auskünfte zu den sie betreffenden Datenübermittlungen nach diesem Gesetz von öffentlichen Stellen an das Register und vom Register an öffentliche Stellen anzeigen lassen können.</satz>
+          <satz zahl="3">Diese Daten werden im AZR-Datenschutzcockpit nur für die Dauer des jeweiligen Nutzungsvorgangs gespeichert; nach Beendigung des Nutzungsvorgangs sind sie unverzüglich zu löschen.</satz>
+          <satz zahl="4">Die Absätze 2 bis 5 gelten entsprechend. § <verweis norm="§ 10">10</verweis> des Onlinezugangsgesetzes bleibt unberührt für Datenübermittlungen nach dem Identifikationsnummerngesetz.</satz>
+          <satz zahl="5">Sobald das Bundesministerium des Innern im Bundesanzeiger bekannt gibt, dass die technischen und rechtlichen Voraussetzungen für eine Anzeige der Datenübermittlungen nach diesem Gesetz im Datenschutzcockpit nach § <verweis norm="§ 10">10</verweis> des Onlinezugangsgesetzes vorliegen, sollen das Datenschutzcockpit nach dem Onlinezugangsgesetz und das Datenschutzcockpit nach diesem Gesetz in der Weise zusammengeführt werden, dass das AZR-Datenschutzcockpit im Datenschutzcockpit nach dem Onlinezugangsgesetz aufgeht. § <verweis norm="§ 9">9</verweis> Absatz 2 und <verweis norm="§ 3">3</verweis> des Identifikationsnummerngesetzes gilt ab diesem Zeitpunkt entsprechend.</satz>
+          <satz zahl="6">Das Nähere zum Zugang, zu den technischen Verfahren, den technischen Formaten der Datensätze und den Übertragungswegen legt das Bundesministerium des Innern durch Rechtsverordnung fest.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="34a">
+      <bezeichnung>§ 34a</bezeichnung>
+      <titel>Datenschutzrechtliche Kontrolle</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Kontrolle der Durchführung des Datenschutzes obliegt nach § <verweis gesetz="BDSG" normgeber="de-bund" norm="§ 9">9</verweis> Absatz 1 des Bundesdatenschutzgesetzes der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit.</satz>
+          <satz zahl="2">Abweichend von Satz 1 werden die in das Ausländerzentralregister eingegebenen Datensätze von der Datenschutzaufsichtsbehörde kontrolliert, die für die Kontrolle der Datenverarbeitung der eingebenden Stelle zuständig ist.</satz>
+          <satz zahl="3">Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit arbeitet insoweit mit den nach Satz 2 zuständigen Stellen zusammen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die in Absatz 1 genannten Stellen sind im Rahmen ihrer jeweiligen Zuständigkeiten verpflichtet, regelmäßig die Durchführung des Datenschutzes zu kontrollieren.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Kapitel 5</bezeichnung>
+      <titel>Berichtigung von Daten, Löschung von Daten und Einschränkung der Verarbeitung</titel>
+    </gliederung>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Berichtigung</titel>
+      <text>Die Registerbehörde hat die nach den §§ <verweis norm="§ 3">3</verweis> bis <verweis norm="§ 5">5</verweis> und <verweis norm="§ 29">29</verweis> gespeicherten Daten nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 5">5</verweis> Absatz 1 Buchstabe d der Verordnung (EU) 2016/679 zu berichtigen, wenn sie unrichtig sind.</text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Löschung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registerbehörde hat Daten spätestens mit Fristablauf zu löschen.</satz>
+          <satz zahl="2">Bei der Datenübermittlung teilt die übermittelnde Stelle für sie geltende Löschungsfristen mit.</satz>
+          <satz zahl="3">Die Registerbehörde hat die jeweils kürzere Frist zu beachten.</satz>
+          <satz zahl="4">Eine Löschung hat unverzüglich zu erfolgen, wenn die Speicherung der Daten unzulässig war.</satz>
+          <satz zahl="5">Eine Löschung erfolgt ferner, wenn die Registerbehörde eine Mitteilung nach § <verweis norm="§ 8">8</verweis> Absatz 1 Satz 2 Nummer 2 erhält.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Datensatz eines Ausländers ist unverzüglich zu löschen, wenn die betroffene Person die deutsche Staatsangehörigkeit erworben hat oder die Registerbehörde nach der Speicherung der Daten der betroffenen Person erfährt, dass sie Deutscher im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> Absatz 1 des Grundgesetzes ist.</satz>
+          <satz zahl="2">Der Datensatz eines Ausländers nach § <verweis norm="§ 2">2</verweis> Absatz 2a ist unverzüglich zu löschen, wenn seine Aufnahme aus dem Ausland abgelehnt wurde.</satz>
+        </absatz>
+        <absatz zahl="(3)">Sobald die Ausländerbehörden Kenntnis vom Erwerb der deutschen Staatsangehörigkeit oder von der Feststellung der Eigenschaft als Deutscher im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> des Grundgesetzes eines Ausländers erhalten haben, teilen sie dies der Registerbehörde mit.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Einschränkung der Verarbeitung</titel>
+      <text>
+        <absatz zahl="(1)">Ergänzend zu Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 18">18</verweis> der Verordnung (EU) 2016/679 schränkt die Registerbehörde die Verarbeitung personenbezogener Daten ein, wenn die Daten nur zu Zwecken der Datensicherung oder Datenschutzkontrolle gespeichert sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In der Verarbeitung eingeschränkte Daten sind mit einem Sperrvermerk zu versehen.</satz>
+          <satz zahl="2">Sie dürfen außer zur Prüfung der Richtigkeit ohne Einwilligung der betroffenen Person nicht verarbeitet werden.</satz>
+          <satz zahl="3">In der Verarbeitung eingeschränkte Daten dürfen unter Hinweis auf den Sperrvermerk außerdem verwendet werden, soweit dies für Zwecke der Strafverfolgung erforderlich ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>Unterrichtung beteiligter Stellen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Registerbehörde hat im Fall einer Berichtigung, Löschung oder Einschränkung der Verarbeitung nach den §§ <verweis norm="§ 35">35</verweis> bis <verweis norm="§ 37">37</verweis> den Empfänger der betreffenden Daten zu unterrichten, wenn dies zur Wahrung überwiegender schutzwürdiger Interessen der betroffenen Person erforderlich ist.</satz>
+          <satz zahl="2">Sie hat auch diejenige Stelle zu unterrichten, die ihr diese Daten übermittelt hat.</satz>
+          <satz zahl="3">Satz 2 gilt nicht, wenn die Berichtigung, Löschung oder Einschränkung der Verarbeitung von der übermittelnden Stelle selbst vorgenommen worden ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt nicht für Löschungen bei Fristablauf.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Kapitel 6</bezeichnung>
+      <titel>Weitere Behörden</titel>
+    </gliederung>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Aufsichtsbehörden</titel>
+      <text>
+        <satz zahl="1">Auf Aufsichtsbehörden sind die für die beaufsichtigten Behörden jeweils geltenden Vorschriften dieses Gesetzes entsprechend anzuwenden, soweit dies für die Ausübung ihrer Aufsichtsfunktion erforderlich ist.</satz>
+        <satz zahl="2">Ein Abruf von Daten im automatisierten Verfahren ist unzulässig.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Kapitel 7</bezeichnung>
+      <titel>Schlußvorschriften</titel>
+    </gliederung>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Rechtsverordnungen</titel>
+      <text>Das Bundesministerium des Innern bestimmt mit Zustimmung des Bundesrates durch Rechtsverordnung
+        <nummer zahl="1.">Näheres zu den Daten, die
+          <litera buchstabe="a)">von der Registerbehörde gespeichert werden,</litera>
+          <litera buchstabe="b)">an und durch die Registerbehörde übermittelt oder innerhalb der Registerbehörde weitergegeben werden;</litera>
+        </nummer>
+        <nummer zahl="2.">Näheres zu den Voraussetzungen und zum Verfahren
+          <litera buchstabe="a)">der Übermittlung von Daten an und durch die Registerbehörde, insbesondere der Direkteingabe von Daten, des Datenabrufs und der Datenübermittlung im automatisierten Verfahren, sowie der Weitergabe innerhalb der Registerbehörde,</litera>
+          <litera buchstabe="b)">der Identitätsprüfung nach § <verweis norm="§ 10">10</verweis> Abs. 3, § <verweis norm="§ 21">21</verweis> Abs. 3 und § <verweis norm="§ 31">31</verweis> Abs. 1,</litera>
+          <litera buchstabe="c)">bei Gruppenauskünften,</litera>
+          <litera buchstabe="d)">der Übermittlungssperren, der Einschränkung der Verarbeitung und der Auskunft an die betroffene Person,</litera>
+          <litera buchstabe="e)">bei der Fertigung, Aufbewahrung, Verwendung, Löschung oder Vernichtung der im Gesetz vorgesehenen Aufzeichnungen,</litera>
+          <litera buchstabe="f)">bei Dokumenten nach § <verweis norm="§ 6">6</verweis> Absatz 5;</litera>
+        </nummer>
+        <nummer zahl="3.">Näheres zur Verantwortung für den Registerinhalt und die Datenpflege;</nummer>
+        <nummer zahl="4.">die im Hinblick auf die Zweckbindung angemessenen Fristen für die Löschung der im Ausländerzentralregister gespeicherten Daten;</nummer>
+        <nummer zahl="5.">Regelungen über die elektronische Registerführung und die elektronische Datenübermittlung zwischen der Registerbehörde und den mit der Durchführung ausländer- und asylrechtlicher Vorschriften beauftragten Behörden und anderen öffentlichen Stellen, die sich auf die technischen Grundsätze des Aufbaus der verwendeten Standards und das Verfahren der Datenübermittlung beziehen.</nummer>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Verwaltungsvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesregierung kann mit Zustimmung des Bundesrates allgemeine Verwaltungsvorschriften zu diesem Gesetz und zu den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen erlassen.</satz>
+          <satz zahl="2">Bei bundeseigener Verwaltung bedürfen die allgemeinen Verwaltungsvorschriften nicht der Zustimmung des Bundesrates.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Bundesministerium des Innern benennt in einer Dienstvorschrift die Daten, die von der Registerbehörde nach § <verweis norm="§ 20">20</verweis> Abs. 1 übermittelt werden.</satz>
+          <satz zahl="2">Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit ist vor Erlaß der Dienstvorschrift anzuhören.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>Strafvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Wer unbefugt personenbezogene Daten, die nicht offenkundig sind,
+          <nummer zahl="1.">speichert, verändert oder übermittelt,</nummer>
+          <nummer zahl="2.">zum Abruf mittels automatisiertem Verfahren bereithält oder</nummer>
+          <nummer zahl="3.">abruft oder sich oder einem anderen aus Dateien verschafft,</nummer>
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+        </absatz>
+        <absatz zahl="(2)">Ebenso wird bestraft, wer
+          <nummer zahl="1.">die Übermittlung von personenbezogenen Daten, die nicht offenkundig sind, durch unrichtige Angaben erschleicht oder</nummer>
+          <nummer zahl="2.">personenbezogene Daten entgegen § <verweis norm="§ 25">25</verweis> Abs. 3 Satz 1, auch in Verbindung mit § <verweis norm="§ 27">27</verweis> Abs. 1 Satz 3, verwendet, indem er sie innerhalb der nichtöffentlichen Stelle weitergibt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Handelt der Täter gegen Entgelt oder in der Absicht, sich oder einen anderen zu bereichern oder einen anderen zu schädigen, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe.</absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>Übergangsregelung</titel>
+      <text>Daten, die bei der Erteilung eines Visums nach der bis zum 31. Oktober 2026 geltenden Fassung des § <verweis norm="§ 29">29</verweis> Absatz 1 Nummer 10 im Ausländerzentralregister gespeichert worden sind, können bis zu ihrer Löschung nach der bis zum 31. Oktober 2026 geltenden Fassung des § <verweis norm="§ 19">19</verweis> der AZRG-Durchführungsverordnung im Ausländerzentralregister verarbeitet werden.</text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Bestimmungen zum Verwaltungsverfahren</titel>
+      <text>Von den in diesem Gesetz getroffenen Regelungen des Verwaltungsverfahrens der Länder kann mit Ausnahme von § <verweis norm="§ 5">5</verweis> Abs. 4 Satz 1, § <verweis norm="§ 10">10</verweis> Abs. 3 Satz 3 und § <verweis norm="§ 11">11</verweis> Abs. 1 nicht durch Landesrecht abgewichen werden.</text>
+    </norm>
+  </inhalt>
+</gesetz>

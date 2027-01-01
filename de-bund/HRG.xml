@@ -1,0 +1,796 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Hochschulrahmengesetz</langtitel>
+    <kurztitel>HRG</kurztitel>
+    <fundstelle>BGBl I 1976, 185</fundstelle>
+    <ausfertigung>1976-01-26</ausfertigung>
+    <stand>
+      <neugefasst>Neugefasst durch Bek. v. 19.1.1999 I 18;</neugefasst>
+      <aenderungsvermerk>zuletzt geändert durch Art. 1 G v. 15.11.2019 I 1622</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>
+        <satz zahl="1">Hochschulen im Sinne dieses Gesetzes sind die Universitäten, die Pädagogischen Hochschulen, die Kunsthochschulen, die Fachhochschulen und die sonstigen Einrichtungen des Bildungswesens, die nach Landesrecht staatliche Hochschulen sind.</satz>
+        <satz zahl="2">Dieses Gesetz betrifft, soweit dies in § <verweis norm="§ 70">70</verweis> bestimmt ist, auch die staatlich anerkannten Hochschulen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>1. Kapitel</bezeichnung>
+      <titel>Aufgaben der Hochschulen</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="010010">
+      <bezeichnung>1. Abschnitt</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Aufgaben</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Hochschulen dienen entsprechend ihrer Aufgabenstellung der Pflege und der Entwicklung der Wissenschaften und der Künste durch Forschung, Lehre, Studium und Weiterbildung in einem freiheitlichen, demokratischen und sozialen Rechtsstaat.</satz>
+          <satz zahl="2">Sie bereiten auf berufliche Tätigkeiten vor, die die Anwendung wissenschaftlicher Erkenntnisse und wissenschaftlicher Methoden oder die Fähigkeit zu künstlerischer Gestaltung erfordern.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Hochschulen fördern entsprechend ihrer Aufgabenstellung den wissenschaftlichen und künstlerischen Nachwuchs.</absatz>
+        <absatz zahl="(3)">Die Hochschulen fördern die Weiterbildung ihres Personals.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Hochschulen wirken an der sozialen Förderung der Studierenden mit; sie berücksichtigen die besonderen Bedürfnisse von Studierenden mit Kindern.</satz>
+          <satz zahl="2">Sie tragen dafür Sorge, dass behinderte Studierende in ihrem Studium nicht benachteiligt werden und die Angebote der Hochschule möglichst ohne fremde Hilfe in Anspruch nehmen können.</satz>
+          <satz zahl="3">Sie fördern in ihrem Bereich den Sport.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Hochschulen fördern die internationale, insbesondere die europäische Zusammenarbeit im Hochschulbereich und den Austausch zwischen deutschen und ausländischen Hochschulen; sie berücksichtigen die besonderen Bedürfnisse ausländischer Studenten.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Hochschulen wirken bei der Wahrnehmung ihrer Aufgaben untereinander und mit anderen staatlichen und staatlich geförderten Forschungs- und Bildungseinrichtungen zusammen.</satz>
+          <satz zahl="2">Dies gilt insbesondere für die nach der Herstellung der Einheit Deutschlands erforderliche Zusammenarbeit im Hochschulwesen.</satz>
+        </absatz>
+        <absatz zahl="(7)">Die Hochschulen fördern den Wissens- und Technologietransfer.</absatz>
+        <absatz zahl="(8)">Die Hochschulen unterrichten die Öffentlichkeit über die Erfüllung ihrer Aufgaben.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die unterschiedliche Aufgabenstellung der Hochschularten nach § <verweis norm="§ 1">1</verweis> Satz 1 und die Aufgaben der einzelnen Hochschulen werden durch das Land bestimmt.</satz>
+          <satz zahl="2">Andere als die in diesem Gesetz genannten Aufgaben dürfen den Hochschulen nur übertragen werden, wenn sie mit den in Absatz 1 genannten Aufgaben zusammenhängen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Gleichberechtigung von Frauen und Männern</titel>
+      <text>
+        <satz zahl="1">Die Hochschulen fördern die tatsächliche Durchsetzung der Gleichberechtigung von Frauen und Männern und wirken auf die Beseitigung bestehender Nachteile hin.</satz>
+        <satz zahl="2">Die Aufgaben und Mitwirkungsrechte der Frauen- und Gleichstellungsbeauftragten der Hochschulen regelt das Landesrecht.</satz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Freiheit von Kunst und Wissenschaft, Forschung, Lehre und
+Studium</titel>
+      <text>
+        <absatz zahl="(1)">Das Land und die Hochschulen haben sicherzustellen, daß die Mitglieder der Hochschule die durch Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 5">5</verweis> Abs. 3 Satz 1 des Grundgesetzes verbürgten Grundrechte wahrnehmen können.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Freiheit der Forschung (Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 5">5</verweis> Abs. 3 Satz 1 des Grundgesetzes) umfaßt insbesondere die Fragestellung, die Grundsätze der Methodik sowie die Bewertung des Forschungsergebnisses und seine Verbreitung.</satz>
+          <satz zahl="2">Entscheidungen der zuständigen Hochschulorgane in Fragen der Forschung sind insoweit zulässig, als sie sich auf die Organisation des Forschungsbetriebes, die Förderung und Abstimmung von Forschungsvorhaben und auf die Bildung von Forschungsschwerpunkten beziehen; sie dürfen die Freiheit im Sinne von Satz 1 nicht beeinträchtigen.</satz>
+          <satz zahl="3">Die Sätze 1 und 2 gelten für künstlerische Entwicklungsvorhaben und für die Kunstausübung entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Freiheit der Lehre (Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 5">5</verweis> Abs. 3 Satz 1 des Grundgesetzes) umfaßt, unbeschadet des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 5">5</verweis> Abs. 3 Satz 2 des Grundgesetzes, im Rahmen der zu erfüllenden Lehraufgaben insbesondere die Abhaltung von Lehrveranstaltungen und deren inhaltliche und methodische Gestaltung sowie das Recht auf Äußerung von wissenschaftlichen und künstlerischen Lehrmeinungen.</satz>
+          <satz zahl="2">Entscheidungen der zuständigen Hochschulorgane in Fragen der Lehre sind insoweit zulässig, als sie sich auf die Organisation des Lehrbetriebes und auf die Aufstellung und Einhaltung von Studien- und Prüfungsordnungen beziehen; sie dürfen die Freiheit im Sinne von Satz 1 nicht beeinträchtigen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Freiheit des Studiums umfaßt, unbeschadet der Studien- und Prüfungsordnungen, insbesondere die freie Wahl von Lehrveranstaltungen, das Recht, innerhalb eines Studiengangs Schwerpunkte nach eigener Wahl zu bestimmen, sowie die Erarbeitung und Äußerung wissenschaftlicher und künstlerischer Meinungen.</satz>
+          <satz zahl="2">Entscheidungen der zuständigen Hochschulorgane in Fragen des Studiums sind insoweit zulässig, als sie sich auf die Organisation und ordnungsgemäße Durchführung des Lehr- und Studienbetriebes und auf die Gewährleistung eines ordnungsgemäßen Studiums beziehen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Staatliche Finanzierung</titel>
+      <text>
+        <satz zahl="1">Die staatliche Finanzierung der Hochschulen orientiert sich an den in Forschung und Lehre sowie bei der Förderung des wissenschaftlichen Nachwuchses erbrachten Leistungen.</satz>
+        <satz zahl="2">Dabei sind auch Fortschritte bei der Erfüllung des Gleichstellungsauftrags zu berücksichtigen.</satz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Bewertung der Forschung, Lehre, Förderung des wissenschaftlichen
+Nachwuchses und der Gleichstellung der Geschlechter</titel>
+      <text>
+        <satz zahl="1">Die Arbeit der Hochschulen in Forschung und Lehre, bei der Förderung des wissenschaftlichen Nachwuchses sowie der Erfüllung des Gleichstellungsauftrags soll regelmäßig bewertet werden.</satz>
+        <satz zahl="2">Die Studierenden sind bei der Bewertung der Qualität der Lehre zu beteiligen.</satz>
+        <satz zahl="3">Die Ergebnisse der Bewertungen sollen veröffentlicht werden.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020">
+      <bezeichnung>2. Abschnitt</bezeichnung>
+      <titel>Studium und Lehre</titel>
+    </gliederung>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Ziel des Studiums</titel>
+      <text>Lehre und Studium sollen den Studenten auf ein berufliches Tätigkeitsfeld vorbereiten und ihm die dafür erforderlichen fachlichen Kenntnisse, Fähigkeiten und Methoden dem jeweiligen Studiengang entsprechend so vermitteln, daß er zu wissenschaftlicher oder künstlerischer Arbeit und zu verantwortlichem Handeln in einem freiheitlichen, demokratischen und sozialen Rechtsstaat befähigt wird.</text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Studienreform</titel>
+      <text>Die Hochschulen haben die ständige Aufgabe, im Zusammenwirken mit den zuständigen staatlichen Stellen Inhalte und Formen des Studiums im Hinblick auf die Entwicklungen in Wissenschaft und Kunst, die Bedürfnisse der beruflichen Praxis und die notwendigen Veränderungen in der Berufswelt zu überprüfen und weiterzuentwickeln.</text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Koordinierung der Ordnung von Studium und Prüfungen</titel>
+      <text>
+        <absatz zahl="(1)">Bund und Länder tragen gemeinsam Sorge für die Behandlung grundsätzlicher und struktureller Fragen des Studienangebots unter Berücksichtigung der Entwicklungen in der Wissenschaft, in der beruflichen Praxis und im Hochschulsystem.</absatz>
+        <absatz zahl="(2)">Die Länder tragen gemeinsam dafür Sorge, daß die Gleichwertigkeit einander entsprechender Studien- und Prüfungsleistungen sowie Studienabschlüsse und die Möglichkeit des Hochschulwechsels gewährleistet werden.</absatz>
+        <absatz zahl="(3)">Die Hochschulen und Sachverständige aus der Berufspraxis sind bei der Wahrnehmung der Aufgaben nach den Absätzen 1 und 2 zu beteiligen.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Studiengänge</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Studiengänge führen in der Regel zu einem berufsqualifizierenden Abschluß.</satz>
+          <satz zahl="2">Als berufsqualifizierend im Sinne dieses Gesetzes gilt auch der Abschluß eines Studiengangs, durch den die fachliche Eignung für einen beruflichen Vorbereitungsdienst oder eine berufliche Einführung vermittelt wird.</satz>
+          <satz zahl="3">Soweit bereits das jeweilige Studienziel eine berufspraktische Tätigkeit erfordert, ist sie mit den übrigen Teilen des Studiums inhaltlich und zeitlich abzustimmen und nach Möglichkeit in den Studiengang einzuordnen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In den Prüfungsordnungen sind die Studienzeiten vorzusehen, in denen ein berufsqualifizierender Abschluß erworben werden kann (Regelstudienzeit).</satz>
+          <satz zahl="2">Die Regelstudienzeit schließt Zeiten einer in den Studiengang eingeordneten berufspraktischen Tätigkeit, praktische Studiensemester und Prüfungszeiten ein.</satz>
+          <satz zahl="3">Die Regelstudienzeit ist maßgebend für die Gestaltung der Studiengänge durch die Hochschule, für die Sicherstellung des Lehrangebots, für die Gestaltung des Prüfungsverfahrens sowie für die Ermittlung und Festsetzung der Ausbildungskapazitäten (§ <verweis norm="§ 29">29</verweis> Abs. 1) und die Berechnung von Studentenzahlen bei der Hochschulplanung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Regelstudienzeit bis zum ersten berufsqualifizierenden Abschluß</titel>
+      <text>
+        <satz zahl="1">Die Regelstudienzeit bis zum ersten berufsqualifizierenden Abschluß beträgt, unbeschadet des § <verweis norm="§ 19">19</verweis> Abs. 2 Satz 2,
+          <nummer zahl="1.">bei Fachhochschulstudiengängen höchstens vier Jahre,</nummer>
+          <nummer zahl="2.">bei anderen Studiengängen viereinhalb Jahre.</nummer>
+        </satz>
+        <satz zahl="2">Darüber hinausgehende Regelstudienzeiten dürfen in besonders begründeten Fällen festgesetzt werden; dies gilt auch für Studiengänge, die in besonderen Studienformen durchgeführt werden.</satz>
+        <satz zahl="3">In geeigneten Fachrichtungen sind Studiengänge einzurichten, die in kürzerer Zeit zu einem ersten berufsqualifizierenden Abschluß führen.</satz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Postgraduale Studiengänge</titel>
+      <text>
+        <satz zahl="1">Für Absolventen eines Hochschulstudiums können zur Vermittlung weiterer wissenschaftlicher oder beruflicher Qualifikationen oder zur Vertiefung eines Studiums, insbesondere zur Heranbildung des wissenschaftlichen und künstlerischen Nachwuchses, Zusatz-, Ergänzungs- und Aufbaustudien (postgraduale Studien) angeboten werden.</satz>
+        <satz zahl="2">Postgraduale Studiengänge, die zu einem Diplom- oder Magistergrad führen, sollen höchstens zwei Jahre dauern. § <verweis norm="§ 19">19</verweis> Abs. 3 bleibt unberührt.</satz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Fernstudium, Multimedia</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei der Reform von Studium und Lehre und bei der Bereitstellung des Lehrangebots sollen die Möglichkeiten eines Fernstudiums sowie der Informations- und Kommunikationstechnik genutzt werden.</satz>
+          <satz zahl="2">Bund, Länder und Hochschulen fördern diese Entwicklung im Rahmen ihrer Zuständigkeiten.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eine in einer Prüfungsordnung vorgesehene Studienleistung wird auch durch die erfolgreiche Teilnahme an einer entsprechenden Fernstudieneinheit nachgewiesen, soweit die Einheit dem entsprechenden Lehrangebot des Präsenzstudiums inhaltlich gleichwertig ist.</satz>
+          <satz zahl="2">Die Feststellung der Gleichwertigkeit wird durch Landesrecht geregelt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Studienberatung</titel>
+      <text>
+        <satz zahl="1">Die Hochschule unterrichtet Studierende und Studienbewerber über die Studienmöglichkeiten und über Inhalte, Aufbau und Anforderungen eines Studiums.</satz>
+        <satz zahl="2">Während des gesamten Studiums unterstützt sie die Studierenden durch eine studienbegleitende fachliche Beratung.</satz>
+        <satz zahl="3">Sie orientiert sich bis zum Ende des ersten Jahres des Studiums über den bisherigen Studienverlauf, informiert die Studierenden und führt gegebenenfalls eine Studienberatung durch.</satz>
+        <satz zahl="4">Die Hochschule soll bei der Studienberatung insbesondere mit den für die Berufsberatung und den für die staatlichen Prüfungen zuständigen Stellen zusammenwirken.</satz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Prüfungen und Leistungspunktsystem</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Studium wird in der Regel durch eine Hochschulprüfung, eine staatliche oder eine kirchliche Prüfung abgeschlossen.</satz>
+          <satz zahl="2">In Studiengängen mit einer Regelstudienzeit von mindestens vier Jahren findet eine Zwischenprüfung statt.</satz>
+          <satz zahl="3">Prüfungen können auch studienbegleitend abgenommen werden.</satz>
+          <satz zahl="4">Der Übergang in das Hauptstudium setzt in der Regel die erfolgreiche Ablegung einer Zwischenprüfung voraus.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für alle geeigneten Studiengänge sind die Voraussetzungen zu bestimmen, unter denen eine innerhalb der Regelstudienzeit abgelegte Abschlußprüfung im Falle des Nichtbestehens als nicht unternommen gilt (Freiversuch).</satz>
+          <satz zahl="2">Das Landesrecht kann vorsehen, daß eine im Freiversuch bestandene Prüfung zur Notenverbesserung wiederholt werden kann.</satz>
+        </absatz>
+        <absatz zahl="(3)">Zum Nachweis von Studien- und Prüfungsleistungen soll ein Leistungspunktsystem geschaffen werden, das auch die Übertragung erbrachter Leistungen auf andere Studiengänge derselben oder einer anderen Hochschule ermöglicht.</absatz>
+        <absatz zahl="(4)">Prüfungsleistungen dürfen nur von Personen bewertet werden, die selbst mindestens die durch die Prüfung festzustellende oder eine gleichwertige Qualifikation besitzen.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Prüfungsordnungen</titel>
+      <text>
+        <satz zahl="1">Hochschulprüfungen werden auf Grund von Prüfungsordnungen abgelegt, die der Genehmigung der nach Landesrecht zuständigen Stelle bedürfen.</satz>
+        <satz zahl="2">Prüfungsanforderung und -verfahren sind so zu gestalten, daß die Abschlußprüfung innerhalb der Regelstudienzeit vollständig abgelegt werden kann.</satz>
+        <satz zahl="3">Prüfungsordnungen müssen die Inanspruchnahme der Schutzfristen des § <verweis norm="§ 3">3</verweis> des Mutterschutzgesetzes sowie der Fristen der landesrechtlichen Regelungen über die Elternzeit ermöglichen.</satz>
+        <satz zahl="4">Prüfungsordnungen müssen die besonderen Belange behinderter Studierender zur Wahrung ihrer Chancengleichheit berücksichtigen.</satz>
+        <satz zahl="5">Die Genehmigung einer Prüfungsordnung ist zu versagen, wenn sie eine mit § <verweis norm="§ 11">11</verweis> oder § <verweis norm="§ 19">19</verweis> unvereinbare Regelstudienzeit vorsieht.</satz>
+        <satz zahl="6">Die Genehmigung kann insbesondere versagt werden, wenn die Prüfungsordnung anderen Vorschriften über die Regelstudienzeit nicht entspricht.</satz>
+        <satz zahl="7">Die nach Landesrecht zuständige Stelle kann die Änderung einer geltenden Prüfungsordnung insbesondere verlangen, wenn diese den Anforderungen der Sätze 2 bis 6 nicht entspricht.</satz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Vorzeitiges Ablegen der Prüfung</titel>
+      <text>Hochschulprüfungen können vor Ablauf einer für die Meldung festgelegten Frist abgelegt werden, sofern die für die Zulassung zur Prüfung erforderlichen Leistungen nachgewiesen sind.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Hochschulgrade</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Auf Grund der Hochschulprüfung, mit der ein berufsqualifizierender Abschluss erworben wird, kann die Hochschule einen Diplomgrad mit Angabe der Fachrichtung verleihen.</satz>
+          <satz zahl="2">Auf Grund der Hochschulprüfung an Fachhochschulen oder in Fachhochschulstudiengängen anderer Hochschulen wird der Diplomgrad mit dem Zusatz &quot;Fachhochschule&quot; (&quot;FH&quot;) verliehen.</satz>
+          <satz zahl="3">Die Hochschule kann einen Diplomgrad auch auf Grund einer staatlichen Prüfung oder einer kirchlichen Prüfung, mit der ein Hochschulstudium abgeschlossen wird, verleihen.</satz>
+          <satz zahl="4">Das Landesrecht kann vorsehen, daß eine Hochschule für den berufsqualifizierenden Abschluß eines Studiums einen Magistergrad verleiht; dies gilt, unbeschadet des § <verweis norm="§ 19">19</verweis>, nicht für den Abschluß in einem Fachhochschulstudiengang.</satz>
+          <satz zahl="5">Nach näherer Bestimmung des Landesrechts kann eine Hochschule für den berufsqualifizierenden Abschluß eines Studiums auf Grund einer Vereinbarung mit einer ausländischen Hochschule andere als die in den Sätzen 1, 2 und 4 genannten Grade verleihen.</satz>
+          <satz zahl="6">Ein Grad nach Satz 5 kann auch zusätzlich zu einem der in den Sätzen 1, 2 und 4 genannten Grade verliehen werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im übrigen bestimmt das Landesrecht, welche Hochschulgrade verliehen werden.</satz>
+          <satz zahl="2">Es kann vorsehen, daß die Kunsthochschulen für den berufsqualifizierenden Abschluß eines Studiums andere als die in Absatz 1 genannten Grade verleihen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Bachelor- und Masterstudiengänge</titel>
+      <text>
+        <absatz zahl="(1)">Die Hochschulen können Studiengänge einrichten, die zu einem Bachelor- oder Bakkalaureusgrad und zu einem Master- oder Magistergrad führen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Auf Grund von Prüfungen, mit denen ein erster berufsqualifizierender Abschluß erworben wird, kann die Hochschule einen Bachelor- oder Bakkalaureusgrad verleihen.</satz>
+          <satz zahl="2">Die Regelstudienzeit beträgt mindestens drei und höchstens vier Jahre.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Auf Grund von Prüfungen, mit denen ein weiterer berufsqualifizierender Abschluß erworben wird, kann die Hochschule einen Master- oder Magistergrad verleihen.</satz>
+          <satz zahl="2">Die Regelstudienzeit beträgt mindestens ein Jahr und höchstens zwei Jahre.</satz>
+        </absatz>
+        <absatz zahl="(4)">Bei konsekutiven Studiengängen, die zu Graden nach den Absätzen 2 und 3 führen, beträgt die Gesamtregelstudienzeit höchstens fünf Jahre.</absatz>
+        <absatz zahl="(5)">§ <verweis norm="§ 11">11</verweis> Satz 2 gilt entsprechend.</absatz>
+        <absatz zahl="(6)">Den Urkunden über die Verleihung der akademischen Grade fügen die Hochschulen auf Antrag eine englischsprachige Übersetzung bei.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Studium an ausländischen Hochschulen</titel>
+      <text>Studien- und Prüfungsleistungen, die an ausländischen Hochschulen erbracht worden sind, werden anerkannt, wenn ihre Gleichwertigkeit festgestellt ist. § <verweis norm="§ 5a">5a</verweis> Abs. 1 Satz 2 und § <verweis gesetz="DRiG" normgeber="de-bund" norm="§ 112">112</verweis> des Deutschen Richtergesetzes bleiben unberührt.</text>
+    </norm>
+    <norm id="21" status="weggefallen">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <gliederung gliederungskennzahl="010030">
+      <bezeichnung>3. Abschnitt</bezeichnung>
+      <titel>Forschung</titel>
+    </gliederung>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Aufgaben und Koordination der Forschung</titel>
+      <text>
+        <satz zahl="1">Die Forschung in den Hochschulen dient der Gewinnung wissenschaftlicher Erkenntnisse sowie der wissenschaftlichen Grundlegung und Weiterentwicklung von Lehre und Studium.</satz>
+        <satz zahl="2">Gegenstand der Forschung in den Hochschulen können unter Berücksichtigung der Aufgabenstellung der Hochschule alle wissenschaftlichen Bereiche sowie die Anwendung wissenschaftlicher Erkenntnisse in der Praxis einschließlich der Folgen sein, die sich aus der Anwendung wissenschaftlicher Erkenntnisse ergeben können.</satz>
+        <satz zahl="3">Zur gegenseitigen Abstimmung von Forschungsvorhaben und Forschungsschwerpunkten und zur Planung und Durchführung gemeinsamer Forschungsvorhaben wirken die Hochschulen untereinander, mit anderen Forschungseinrichtungen und mit Einrichtungen der überregionalen Forschungsplanung und Forschungsförderung zusammen.</satz>
+      </text>
+    </norm>
+    <norm id="23" status="weggefallen">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Veröffentlichung von Forschungsergebnissen</titel>
+      <text>Bei der Veröffentlichung von Forschungsergebnissen sind Mitarbeiter, die einen eigenen wissenschaftlichen oder wesentlichen sonstigen Beitrag geleistet haben, als Mitautoren zu nennen; soweit möglich, ist ihr Beitrag zu kennzeichnen.</text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Forschung mit Mitteln Dritter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die in der Forschung tätigen Hochschulmitglieder sind berechtigt, im Rahmen ihrer dienstlichen Aufgaben auch solche Forschungsvorhaben durchzuführen, die nicht aus den der Hochschule zur Verfügung stehenden Haushaltsmitteln, sondern aus Mitteln Dritter finanziert werden; ihre Verpflichtung zur Erfüllung der übrigen Dienstaufgaben bleibt unberührt.</satz>
+          <satz zahl="2">Die Durchführung von Vorhaben nach Satz 1 ist Teil der Hochschulforschung.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ein Hochschulmitglied ist berechtigt, ein Forschungsvorhaben nach Absatz 1 in der Hochschule durchzuführen, wenn die Erfüllung anderer Aufgaben der Hochschule sowie die Rechte und Pflichten anderer Personen dadurch nicht beeinträchtigt werden und entstehende Folgelasten angemessen berücksichtigt sind; die Forschungsergebnisse sollen in der Regel in absehbarer Zeit veröffentlicht werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ein Forschungsvorhaben nach Absatz 1 ist anzuzeigen.</satz>
+          <satz zahl="2">Die Durchführung eines solchen Vorhabens darf nicht von einer Genehmigung abhängig gemacht werden.</satz>
+          <satz zahl="3">Die Inanspruchnahme von Personal, Sachmitteln und Einrichtungen der Hochschule darf nur untersagt oder durch Auflagen beschränkt werden, soweit die Voraussetzungen des Absatzes 2 dies erfordern.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Mittel für Forschungsvorhaben, die in der Hochschule durchgeführt werden, sollen von der Hochschule verwaltet werden.</satz>
+          <satz zahl="2">Die Mittel sind für den vom Geldgeber bestimmten Zweck zu verwenden und nach dessen Bedingungen zu bewirtschaften, soweit gesetzliche Bestimmungen nicht entgegenstehen.</satz>
+          <satz zahl="3">Treffen die Bedingungen keine Regelung, so gelten ergänzend die Bestimmungen des Landes.</satz>
+          <satz zahl="4">Auf Antrag des Hochschulmitglieds, das das Vorhaben durchführt, soll von der Verwaltung der Mittel durch die Hochschule abgesehen werden, sofern dies mit den Bedingungen des Geldgebers vereinbar ist; Satz 3 gilt in diesem Falle nicht.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Aus Mitteln Dritter bezahlte hauptberufliche Mitarbeiter an Forschungsvorhaben, die in der Hochschule durchgeführt werden, sollen vorbehaltlich des Satzes 3 als Personal der Hochschule im Arbeitsvertragsverhältnis eingestellt werden.</satz>
+          <satz zahl="2">Die Einstellung setzt voraus, daß der Mitarbeiter von dem Hochschulmitglied, das das Vorhaben durchführt, vorgeschlagen wurde.</satz>
+          <satz zahl="3">Sofern dies mit den Bedingungen des Geldgebers vereinbar ist, kann das Hochschulmitglied in begründeten Fällen die Arbeitsverträge mit den Mitarbeitern abschließen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Finanzielle Erträge der Hochschule aus Forschungsvorhaben, die in der Hochschule durchgeführt werden, insbesondere aus Einnahmen, die der Hochschule als Entgelt für die Inanspruchnahme von Personal, Sachmitteln und Einrichtungen zufließen, stehen der Hochschule für die Erfüllung ihrer Aufgaben zur Verfügung.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Entwicklungsvorhaben</titel>
+      <text>Die Vorschriften dieses Abschnitts gelten für Entwicklungsvorhaben im Rahmen angewandter Forschung sowie für künstlerische Entwicklungsvorhaben sinngemäß.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>2. Kapitel</bezeichnung>
+      <titel>Zulassung zum Studium</titel>
+    </gliederung>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Allgemeine Voraussetzungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jeder Deutsche im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> des Grundgesetzes ist zu dem von ihm gewählten Hochschulstudium berechtigt, wenn er die für das Studium erforderliche Qualifikation nachweist.</satz>
+          <satz zahl="2">Staatsangehörige eines anderen Mitgliedstaats der Europäischen Union sind Deutschen gleichgestellt, wenn die für das Studium erforderlichen Sprachkenntnisse nachgewiesen werden.</satz>
+          <satz zahl="3">Zugangshindernisse, die in der Person des Studienbewerbers liegen, ohne sich auf die Qualifikation zu beziehen, regelt das Landesrecht.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Nachweis nach Absatz 1 Satz 1 wird für den Zugang zu einem Studium, das zu dem ersten berufsqualifizierenden Abschluß führt, grundsätzlich durch den erfolgreichen Abschluß einer auf das Studium vorbereitenden Schulbildung erbracht.</satz>
+          <satz zahl="2">In der beruflichen Bildung Qualifizierte können den Nachweis nach näherer Bestimmung des Landesrechts auch auf andere Weise erbringen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Rechtsvorschriften, nach denen weitere Personen Deutschen nach Absatz 1 gleichgestellt sind, bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="28" status="weggefallen">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Maßstäbe der Ausbildungskapazität</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Im Zusammenwirken von Hochschulen und zuständigen staatlichen Stellen sind einheitliche Grundsätze für die Ermittlung und Festsetzung der Ausbildungskapazitäten der Hochschulen zu entwickeln.</satz>
+          <satz zahl="2">Der Berechnung ist grundsätzlich die für den jeweiligen Studiengang festgesetzte Regelstudienzeit zugrunde zu legen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist nach der Feststellung der Zentralstelle (§ <verweis norm="§ 31">31</verweis>) zu erwarten, daß an den Hochschulen im Geltungsbereich dieses Gesetzes nicht alle Bewerber eines Studiengangs zugelassen werden können, so darf für diesen Studiengang die Zahl der von der einzelnen Hochschule höchstens aufzunehmenden Studenten (Zulassungszahl) nicht niedriger festgesetzt werden, als dies unter Berücksichtigung der personellen, räumlichen, sächlichen und fachspezifischen Gegebenheiten zur Aufrechterhaltung einer geordneten Wahrnehmung der Aufgaben der Hochschule in Forschung, Lehre und Studium sowie in der Krankenversorgung unbedingt erforderlich ist.</satz>
+          <satz zahl="2">Der Festsetzung geht die Überprüfung voraus, ob im Rahmen der verfügbaren Mittel die Möglichkeiten zur Nutzung der vorhandenen Ausbildungskapazität ausgeschöpft worden sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Festsetzung von Zulassungszahlen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zulassungszahlen werden durch Landesrecht festgesetzt.</satz>
+          <satz zahl="2">Sie sind für jede Hochschule festzusetzen, wenn ein Studiengang in das Verfahren der Zentralstelle nach § <verweis norm="§ 31">31</verweis> Abs. 1 einbezogen wird.</satz>
+        </absatz>
+        <absatz zahl="(2)">Zulassungszahlen werden nur für einzelne Studiengänge und für einen bestimmten Zeitraum, höchstens für die Dauer eines Jahres, festgesetzt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Vor der Festsetzung ist die Hochschule von der zuständigen Landesbehörde aufzufordern, ihre Vorstellungen über die Zahl der aufzunehmenden Studenten mitzuteilen.</satz>
+          <satz zahl="2">In dem Bericht der Hochschule ist anzugeben, wie die Ausbildungskapazität berechnet worden ist; die einheitlichen Grundsätze nach § <verweis norm="§ 29">29</verweis> Abs. 1 sind anzuwenden.</satz>
+          <satz zahl="3">Im Falle des § <verweis norm="§ 29">29</verweis> Abs. 2 ist das Ergebnis der Überprüfung, ob im Rahmen der verfügbaren Mittel die Möglichkeiten der Nutzung der vorhandenen Ausbildungskapazität ausgeschöpft worden sind, anzugeben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Zentrale Vergabe von Studienplätzen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In Studiengängen, für die für mehrere Hochschulen Zulassungszahlen festgesetzt sind, können die Studienplätze von der von den Ländern errichteten Zentralstelle vergeben werden.</satz>
+          <satz zahl="2">In das Verfahren der Zentralstelle ist ein Studiengang zum frühestmöglichen Zeitpunkt einzubeziehen, wenn für ihn nach der Feststellung der Zentralstelle Zulassungszahlen für alle staatlichen Hochschulen festgesetzt sind und zu erwarten ist, daß die Zahl der Bewerber die Gesamtzahl der zur Verfügung stehenden Plätze übersteigt, soweit nicht wegen der Art der Zugangsvoraussetzungen oder der Auswahlmaßstäbe den Hochschulen die Entscheidung vorbehalten wird.</satz>
+          <satz zahl="3">In das Verfahren der Zentralstelle soll ein Studiengang einbezogen werden, wenn für ihn nach der Feststellung der Zentralstelle Zulassungszahlen für die Mehrzahl der staatlichen Hochschulen festgesetzt sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">(weggefallen)</absatz>
+        <absatz zahl="(3)">(weggefallen)</absatz>
+        <absatz zahl="(4)">Besteht an einer Hochschule für den ersten Teil eines Studiengangs eine höhere Ausbildungskapazität als für spätere Teile dieses Studiengangs, kann eine auf den ersten Teil des Studiengangs beschränkte Zuweisung und Einschreibung erfolgen, wenn gewährleistet ist, daß der Student sein Studium an anderen Hochschulen im Geltungsbereich dieses Gesetzes fortsetzen kann.</absatz>
+      </text>
+    </norm>
+    <norm id="32" status="weggefallen">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="33" status="weggefallen">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="33a" status="weggefallen">
+      <bezeichnung>§ 33a</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Benachteiligungsverbot</titel>
+      <text>Den Bewerbern dürfen keine Nachteile entstehen
+        <nummer zahl="1.">aus der Erfüllung von Dienstpflichten nach Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 12a">12a</verweis> des Grundgesetzes und der Übernahme solcher Dienstpflichten und entsprechender Dienstleistungen auf Zeit bis zur Dauer von drei Jahren,</nummer>
+        <nummer zahl="2.">aus dem Dienst als Entwicklungshelfer nach dem Entwicklungshelfergesetz vom 18. Juni 1969 (BGBl. I S. 549), zuletzt geändert durch Artikel <verweis norm="Art. 15">15</verweis> des Gesetzes vom 21. Juni 2002 (BGBl. I S. 2167),</nummer>
+        <nummer zahl="3.">aus der Ableistung eines freiwilligen sozialen Jahres nach dem Gesetz zur Förderung eines freiwilligen sozialen Jahres vom 17. August 1964 (BGBl. I S. 640) in der Fassung der Bekanntmachung vom 15. Juli 2002 (BGBl. I S. 2596) oder eines freiwilligen ökologischen Jahres nach dem Gesetz zur Förderung eines freiwilligen ökologischen Jahres vom 17. Dezember 1993 (BGBl. I S. 2118) in der Fassung der Bekanntmachung vom 15. Juli 2002 (BGBl. I S. 2600) oder im Rahmen eines von der Bundesregierung geförderten Modellprojektes oder</nummer>
+        <nummer zahl="4.">aus der Betreuung oder Pflege eines Kindes unter 18 Jahren oder eines pflegebedürftigen sonstigen Angehörigen bis zur Dauer von drei Jahren.</nummer>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Unabhängigkeit der Zulassung von der Landeszugehörigkeit</titel>
+      <text>Die Zulassung eines Studienbewerbers, der Deutscher im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> des Grundgesetzes ist, darf nicht davon abhängig gemacht werden, in welchem Land der Bundesrepublik Deutschland der Geburtsort oder der Wohnsitz des Studienbewerbers oder seiner Angehörigen liegt oder in welchem Land der Bundesrepublik Deutschland der Studienbewerber die Qualifikation für das Hochschulstudium erworben hat.</text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>3. Kapitel</bezeichnung>
+      <titel>Mitglieder der Hochschule</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="030010">
+      <bezeichnung>1. Abschnitt</bezeichnung>
+      <titel>Mitgliedschaft und Mitwirkung</titel>
+    </gliederung>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Mitgliedschaft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Mitglieder der Hochschule sind die an der Hochschule nicht nur vorübergehend oder gastweise hauptberuflich Tätigen und die eingeschriebenen Studierenden.</satz>
+          <satz zahl="2">Das Landesrecht regelt die Stellung der sonstigen an der Hochschule Tätigen sowie der Ehrenbürger und Ehrensenatoren.</satz>
+        </absatz>
+        <absatz zahl="(2)">Den Professoren stehen nach dem Eintritt in den Ruhestand die mit der Lehrbefugnis verbundenen Rechte zur Abhaltung von Lehrveranstaltungen und zur Beteiligung an Prüfungsverfahren zu.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Allgemeine Grundsätze der Mitwirkung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Mitwirkung an der Selbstverwaltung der Hochschule ist Recht und Pflicht aller Mitglieder.</satz>
+          <satz zahl="2">Art und Umfang der Mitwirkung der einzelnen Mitgliedergruppen und innerhalb der Mitgliedergruppen bestimmen sich nach der Qualifikation, Funktion, Verantwortung und Betroffenheit der Mitglieder.</satz>
+          <satz zahl="3">Für die Vertretung in den nach Mitgliedergruppen zusammengesetzten Gremien bilden die Hochschullehrerinnen und Hochschullehrer, die akademischen Mitarbeiterinnen und Mitarbeiter, die Studierenden und die sonstigen Mitarbeiterinnen und Mitarbeiter grundsätzlich je eine Gruppe; alle Mitgliedergruppen müssen vertreten sein und wirken nach Maßgabe des Satzes 2 grundsätzlich stimmberechtigt an Entscheidungen mit.</satz>
+          <satz zahl="4">Das Landesrecht regelt die mitgliedschaftsrechtliche Stellung der sonstigen an der Hochschule tätigen Personen.</satz>
+          <satz zahl="5">In nach Mitgliedergruppen zusammengesetzten Entscheidungsgremien verfügen die Hochschullehrerinnen und Hochschullehrer bei der Entscheidung in Angelegenheiten, die die Lehre mit Ausnahme der Bewertung der Lehre betreffen, mindestens über die Hälfte der Stimmen, in Angelegenheiten, die die Forschung, künstlerische Entwicklungsvorhaben oder die Berufung von Hochschullehrerinnen und Hochschullehrern unmittelbar betreffen, über die Mehrheit der Stimmen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Mitglieder eines Gremiums werden, soweit sie dem Gremium nicht kraft Amtes angehören, für eine bestimmte Amtszeit bestellt oder gewählt; sie sind an Weisungen nicht gebunden.</satz>
+          <satz zahl="2">Eine angemessene Vertretung von Frauen und Männern ist anzustreben.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Hochschulmitglieder dürfen wegen ihrer Tätigkeit in der Selbstverwaltung nicht benachteiligt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="38" status="weggefallen">
+      <bezeichnung>§§ 38 bis 40</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Studentenschaft</titel>
+      <text>
+        <absatz zahl="(1)">Das Landesrecht kann vorsehen, daß an den Hochschulen zur Wahrnehmung hochschulpolitischer, sozialer und kultureller Belange der Studierenden, zur Pflege der überregionalen und internationalen Studentenbeziehungen sowie zur Wahrnehmung studentischer Belange in bezug auf die Aufgaben der Hochschulen (§§ <verweis norm="§ 2">2</verweis> und <verweis norm="§ 3">3</verweis>) Studentenschaften gebildet werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird eine Studentenschaft gebildet, so verwaltet sie ihre Angelegenheiten im Rahmen der gesetzlichen Bestimmungen selbst.</satz>
+          <satz zahl="2">Sie kann von ihren Mitgliedern zur Erfüllung ihrer Aufgaben Beiträge erheben.</satz>
+          <satz zahl="3">Die Haushalts- und Wirtschaftsführung der Studentenschaft wird vom Landesrechnungshof geprüft.</satz>
+          <satz zahl="4">Die Studentenschaft untersteht der Rechtsaufsicht der Leitung der Hochschule und der zuständigen Landesbehörde.</satz>
+        </absatz>
+        <absatz zahl="(3)">Für die Mitwirkung in den Organen der Studentenschaft gilt § <verweis norm="§ 37">37</verweis> Abs. 3 entsprechend.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030020">
+      <bezeichnung>2. Abschnitt</bezeichnung>
+      <titel>Wissenschaftliches und künstlerisches
+Personal</titel>
+    </gliederung>
+    <norm id="42">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>Hauptberufliches wissenschaftliches und künstlerisches Personal</titel>
+      <text>
+        <satz zahl="1">Das hauptberuflich tätige wissenschaftliche und künstlerische Personal der Hochschule besteht insbesondere aus den Hochschullehrerinnen und Hochschullehrern (Professorinnen und Professoren, Juniorprofessorinnen und Juniorprofessoren), den wissenschaftlichen und künstlerischen Mitarbeiterinnen und Mitarbeitern sowie den Lehrkräften für besondere Aufgaben.</satz>
+        <satz zahl="2">Zur Durchsetzung der Gleichberechtigung von Frauen und Männern werden Frauen unter Beachtung des Vorrangs von Eignung, Befähigung und fachlicher Leistung (Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 33">33</verweis> Abs. 2 des Grundgesetzes) gefördert.</satz>
+        <satz zahl="3">Ziel der Förderung ist vor allem die Erhöhung des Anteils der Frauen in der Wissenschaft.</satz>
+      </text>
+    </norm>
+    <norm id="43">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>Dienstliche Aufgaben der Hochschullehrerinnen und Hochschullehrer</titel>
+      <text>Die Hochschullehrerinnen und Hochschullehrer nehmen die ihrer Hochschule jeweils obliegenden Aufgaben in Wissenschaft und Kunst, Forschung, Lehre und Weiterbildung in ihren Fächern nach näherer Ausgestaltung ihres Dienstverhältnisses selbständig wahr.</text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Einstellungsvoraussetzungen für Professorinnen und Professoren</titel>
+      <text>Einstellungsvoraussetzungen für Professorinnen und Professoren sind neben den allgemeinen dienstrechtlichen Voraussetzungen grundsätzlich
+        <nummer zahl="1.">ein abgeschlossenes Hochschulstudium,</nummer>
+        <nummer zahl="2.">pädagogische Eignung,</nummer>
+        <nummer zahl="3.">besondere Befähigung zu wissenschaftlicher Arbeit, die in der Regel durch die Qualität einer Promotion nachgewiesen wird, oder besondere Befähigung zu künstlerischer Arbeit und</nummer>
+        <nummer zahl="4.">darüber hinaus je nach den Anforderungen der Stelle
+          <litera buchstabe="a)">zusätzliche wissenschaftliche Leistungen,</litera>
+          <litera buchstabe="b)">zusätzliche künstlerische Leistungen oder</litera>
+          <litera buchstabe="c)">besondere Leistungen bei der Anwendung oder Entwicklung wissenschaftlicher Erkenntnisse und Methoden in einer mehrjährigen beruflichen Praxis.</litera>
+        </nummer>
+      </text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>§ 45</bezeichnung>
+      <titel>Ausschreibung von Stellen für Hochschullehrerinnen und Hochschullehrer</titel>
+      <text>
+        <satz zahl="1">Die Stellen für Hochschullehrerinnen und Hochschullehrer sind öffentlich und im Regelfall international auszuschreiben.</satz>
+        <satz zahl="2">Das Landesrecht kann Ausnahmen von der Ausschreibungspflicht vorsehen, insbesondere wenn eine Juniorprofessorin oder ein Juniorprofessor auf eine Professur berufen werden soll.</satz>
+      </text>
+    </norm>
+    <norm id="46">
+      <bezeichnung>§ 46</bezeichnung>
+      <titel>Dienstrechtliche Stellung der Professoren</titel>
+      <text>Die Professoren werden, soweit sie in das Beamtenverhältnis berufen werden, zu Beamten auf Zeit oder auf Lebenszeit ernannt; durch Gesetz kann bestimmt werden, daß eine Probezeit zurückzulegen ist.</text>
+    </norm>
+    <norm id="47">
+      <bezeichnung>§ 47</bezeichnung>
+      <titel>Einstellungsvoraussetzungen für Juniorprofessorinnen und
+Juniorprofessoren</titel>
+      <text>
+        <satz zahl="1">Einstellungsvoraussetzungen für Juniorprofessorinnen und Juniorprofessoren sind neben den allgemeinen dienstrechtlichen Voraussetzungen grundsätzlich
+          <nummer zahl="1.">ein abgeschlossenes Hochschulstudium,</nummer>
+          <nummer zahl="2.">pädagogische Eignung,</nummer>
+          <nummer zahl="3.">besondere Befähigung zu wissenschaftlicher Arbeit, die in der Regel durch die herausragende Qualität einer Promotion nachgewiesen wird.</nummer>
+        </satz>
+        <satz zahl="2">Sofern vor oder nach der Promotion eine Beschäftigung als wissenschaftliche Mitarbeiterin oder wissenschaftlicher Mitarbeiter erfolgt ist, sollen Promotions- und Beschäftigungsphase zusammen nicht mehr als sechs Jahre, im Bereich der Medizin nicht mehr als neun Jahre betragen haben.</satz>
+        <satz zahl="3">Verlängerungen nach § <verweis norm="§ 2">2</verweis> Abs. 5 Satz 1 Nr. 1 und 3 bis 5 des Wissenschaftszeitvertragsgesetzes bleiben hierbei außer Betracht. § <verweis norm="§ 2">2</verweis> Abs. 3 Satz 1 des Wissenschaftszeitvertragsgesetzes gilt entsprechend.</satz>
+      </text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>§ 48</bezeichnung>
+      <titel>Dienstrechtliche Stellung der Juniorprofessorinnen und Juniorprofessoren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für Juniorprofessorinnen und Juniorprofessoren ist ein zweiphasiges Dienstverhältnis vorzusehen, das insgesamt nicht mehr als sechs Jahre betragen soll.</satz>
+          <satz zahl="2">Eine Verlängerung für die zweite Phase soll erfolgen, wenn die Juniorprofessorin oder der Juniorprofessor sich als Hochschullehrerin oder Hochschullehrer bewährt hat; anderenfalls kann das Dienstverhältnis um bis zu einem Jahr verlängert werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Werden Juniorprofessorinnen und Juniorprofessoren zu Beamten auf Zeit ernannt, so gelten, soweit dieses Gesetz nichts anderes bestimmt, die Vorschriften für Beamtinnen und Beamte auf Lebenszeit entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="48a" status="weggefallen">
+      <bezeichnung>§ 48a</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="48b" status="weggefallen">
+      <bezeichnung>§ 48b</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="48c" status="weggefallen">
+      <bezeichnung>§ 48c</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="48d" status="weggefallen">
+      <bezeichnung>§ 48d</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="49">
+      <bezeichnung>§ 49</bezeichnung>
+      <titel>Anwendung der Vorschriften des Beamtenrechtsrahmengesetzes</titel>
+      <text>Auf beamtete Hochschullehrerinnen und Hochschullehrer sowie wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter finden die Vorschriften des Beamtenrechtsrahmengesetzes Anwendung, soweit dieses Gesetz nichts anderes bestimmt.</text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>§ 50</bezeichnung>
+      <titel>Dienstrechtliche Sonderregelungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Vorschriften des Beamtenrechtsrahmengesetzes über die Laufbahnen und den einstweiligen Ruhestand sind auf Hochschullehrerinnen und Hochschullehrer nicht anzuwenden.</satz>
+          <satz zahl="2">Die Vorschriften über die Probezeit gelten nur im Falle des § <verweis norm="§ 46">46</verweis> zweiter Halbsatz.</satz>
+          <satz zahl="3">Die Vorschriften des Beamtenrechtsrahmengesetzes über die Arbeitszeit mit Ausnahme der §§ <verweis norm="§ 44a">44a</verweis> und <verweis norm="§ 44b">44b</verweis> sind auf Hochschullehrerinnen und Hochschullehrer nicht anzuwenden; erfordert jedoch der Aufgabenbereich einer Hochschuleinrichtung eine regelmäßige oder planmäßige Anwesenheit, können für bestimmte Beamtengruppen diese Vorschriften für anwendbar erklärt werden; die Vorschriften über den Verlust der Bezüge wegen nicht genehmigten schuldhaften Fernbleibens vom Dienst sind anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Beamtete Hochschullehrerinnen und Hochschullehrer können nur mit ihrer Zustimmung abgeordnet oder versetzt werden.</satz>
+          <satz zahl="2">Abordnung und Versetzung in ein gleichwertiges Amt an einer anderen Hochschule sind auch ohne Zustimmung der Hochschullehrerin oder des Hochschullehrers zulässig, wenn die Hochschule oder die Hochschuleinrichtung, an der sie oder er tätig ist, aufgelöst oder mit einer anderen Hochschule zusammengeschlossen wird, oder wenn die Studien- oder Fachrichtung, in der sie oder er tätig ist, ganz oder teilweise aufgegeben oder an eine andere Hochschule verlegt wird; in diesen Fällen beschränkt sich eine Mitwirkung der aufnehmenden Hochschule oder Hochschuleinrichtung bei der Einstellung auf eine Anhörung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Soweit Hochschullehrerinnen und Hochschullehrer oder wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter Beamtinnen oder Beamte auf Zeit sind, ist das Dienstverhältnis, sofern dienstliche Gründe nicht entgegenstehen, auf Antrag der Beamtin oder des Beamten nach näherer Maßgabe des Landesrechts zu verlängern, insbesondere im Falle eines mutterschutzrechtlichen Beschäftigungsverbots, bei Inanspruchnahme von Elternzeit sowie bei Beurlaubung oder Herabsetzung der Arbeitszeit wegen Betreuung oder Pflege eines Kindes unter 18 Jahren oder eines pflegebedürftigen sonstigen Angehörigen.</absatz>
+        <absatz zahl="(4)">Soweit für Hochschullehrerinnen und Hochschullehrer ein befristetes Angestelltenverhältnis begründet worden ist, gilt Absatz 3 entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="51" status="weggefallen">
+      <bezeichnung>§ 51</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="52" status="weggefallen">
+      <bezeichnung>§ 52</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="53">
+      <bezeichnung>§ 53</bezeichnung>
+      <titel>Wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wissenschaftliche Mitarbeiterinnen und Mitarbeiter sind die Beamtinnen, Beamten und Angestellten, denen wissenschaftliche Dienstleistungen obliegen.</satz>
+          <satz zahl="2">Im Bereich der Medizin gehören zu den wissenschaftlichen Dienstleistungen auch Tätigkeiten in der Krankenversorgung.</satz>
+          <satz zahl="3">In begründeten Fällen kann wissenschaftlichen Mitarbeiterinnen und Mitarbeitern auch die selbständige Wahrnehmung von Aufgaben in Forschung und Lehre übertragen werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Soweit befristet beschäftigten wissenschaftlichen Mitarbeiterinnen und Mitarbeitern Aufgaben übertragen werden, die auch der Vorbereitung einer Promotion oder der Erbringung zusätzlicher wissenschaftlicher Leistungen förderlich sind, soll ihnen im Rahmen ihrer Dienstaufgaben ausreichend Gelegenheit zu eigener wissenschaftlicher Arbeit gegeben werden.</absatz>
+        <absatz zahl="(3)">Einstellungsvoraussetzung für wissenschaftliche Mitarbeiterinnen und Mitarbeiter ist neben den allgemeinen dienstrechtlichen Voraussetzungen grundsätzlich ein abgeschlossenes Hochschulstudium.</absatz>
+        <absatz zahl="(4)">Die Absätze 1 und 2 gelten für künstlerische Mitarbeiterinnen und Mitarbeiter entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="54" status="weggefallen">
+      <bezeichnung>§ 54</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="55">
+      <bezeichnung>§ 55</bezeichnung>
+      <titel>Lehrbeauftragte</titel>
+      <text>
+        <satz zahl="1">Zur Ergänzung des Lehrangebots können Lehraufträge erteilt werden.</satz>
+        <satz zahl="2">An Kunsthochschulen können Lehraufträge auch zur Sicherstellung des Lehrangebots in einem Fach erteilt werden.</satz>
+        <satz zahl="3">Die Lehrbeauftragten nehmen die ihnen übertragenen Lehraufgaben selbständig wahr.</satz>
+        <satz zahl="4">Ein Lehrauftrag ist zu vergüten; dies gilt nicht, wenn der Lehrbeauftragte auf eine Vergütung verzichtet oder wenn die durch den Lehrauftrag entstehende Belastung bei der Bemessung der Dienstaufgaben eines hauptberuflich im öffentlichen Dienst Tätigen entsprechend berücksichtigt wird.</satz>
+      </text>
+    </norm>
+    <norm id="56">
+      <bezeichnung>§ 56</bezeichnung>
+      <titel>Lehrkräfte für besondere Aufgaben</titel>
+      <text>Soweit überwiegend eine Vermittlung praktischer Fertigkeiten und Kenntnisse erforderlich ist, die nicht die Einstellungsvoraussetzungen für Hochschullehrerinnen und Hochschullehrer erfordert, kann diese hauptberuflich tätigen Lehrkräften für besondere Aufgaben übertragen werden.</text>
+    </norm>
+    <norm id="57" status="weggefallen">
+      <bezeichnung>§ 57</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="57a" status="weggefallen">
+      <bezeichnung>§§ 57a bis 57f</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>4. Kapitel</bezeichnung>
+      <titel>Rechtsstellung der Hochschule</titel>
+    </gliederung>
+    <norm id="58">
+      <bezeichnung>§ 58</bezeichnung>
+      <titel>Rechtsform und Selbstverwaltungsrecht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Hochschulen sind in der Regel Körperschaften des öffentlichen Rechts und zugleich staatliche Einrichtungen.</satz>
+          <satz zahl="2">Sie können auch in anderer Rechtsform errichtet werden.</satz>
+          <satz zahl="3">Sie haben das Recht der Selbstverwaltung im Rahmen der Gesetze.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Hochschulen geben sich Grundordnungen, die der Genehmigung des Landes bedürfen.</satz>
+          <satz zahl="2">Die Voraussetzungen für eine Versagung der Genehmigung sind gesetzlich zu regeln.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="59">
+      <bezeichnung>§ 59</bezeichnung>
+      <titel>Aufsicht</titel>
+      <text>
+        <satz zahl="1">Das Land übt die Rechtsaufsicht aus.</satz>
+        <satz zahl="2">Die Mittel der Rechtsaufsicht werden durch Gesetz bestimmt.</satz>
+        <satz zahl="3">Soweit die Hochschulen staatliche Aufgaben wahrnehmen, ist durch Gesetz eine weitergehende Aufsicht vorzusehen.</satz>
+      </text>
+    </norm>
+    <norm id="60" status="weggefallen">
+      <bezeichnung>§§ 60 bis 69</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>-</text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>5. Kapitel</bezeichnung>
+      <titel>Staatliche Anerkennung</titel>
+    </gliederung>
+    <norm id="70">
+      <bezeichnung>§ 70</bezeichnung>
+      <titel>Anerkennung von Einrichtungen</titel>
+      <text>
+        <absatz zahl="(1)">Einrichtungen des Bildungswesens, die nach Landesrecht nicht staatliche Hochschulen sind, können nach näherer Bestimmung des Landesrechts die Eigenschaft einer staatlich anerkannten Hochschule erhalten, wenn gewährleistet ist, daß
+          <nummer zahl="1.">das Studium an dem in § <verweis norm="§ 7">7</verweis> genannten Ziel ausgerichtet ist,</nummer>
+          <nummer zahl="2.">eine Mehrzahl von nebeneinander bestehenden oder aufeinander folgenden Studiengängen an der Einrichtung allein oder im Verbund mit anderen Einrichtungen des Bildungswesens vorhanden oder im Rahmen einer Ausbauplanung vorgesehen ist; dies gilt nicht, wenn innerhalb einer Fachrichtung die Einrichtung einer Mehrzahl von Studiengängen durch die wissenschaftliche Entwicklung oder das entsprechende berufliche Tätigkeitsfeld nicht nahegelegt wird,</nummer>
+          <nummer zahl="3.">die Studienbewerber die Voraussetzungen für die Aufnahme in eine entsprechende staatliche Hochschule erfüllen,</nummer>
+          <nummer zahl="4.">die hauptberuflich Lehrenden die Einstellungsvoraussetzungen erfüllen, die für entsprechende Tätigkeiten an staatlichen Hochschulen gefordert werden und</nummer>
+          <nummer zahl="5.">die Angehörigen der Einrichtung an der Gestaltung des Studiums in sinngemäßer Anwendung der für staatliche Hochschulen geltenden Grundsätze mitwirken.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Für kirchliche Einrichtungen können nach näherer Bestimmung des Landesrechts Ausnahmen von einzelnen der in Absatz 1 genannten Voraussetzungen zugelassen werden, wenn gewährleistet ist, daß das Studium einem Studium an einer staatlichen Hochschule gleichwertig ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eine staatlich anerkannte Hochschule kann nach näherer Bestimmung des Landesrechts Hochschulprüfungen abnehmen und Hochschulgrade verleihen.</satz>
+          <satz zahl="2">Das an einer staatlich anerkannten Hochschule abgeschlossene Studium ist ein abgeschlossenes Hochschulstudium im Sinne dieses Gesetzes.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">An Aufgaben der Koordinierung der Ordnung von Studium und Prüfungen (§ <verweis norm="§ 9">9</verweis>) können Angehörige staatlich anerkannter Hochschulen beteiligt werden.</satz>
+          <satz zahl="2">Eine staatlich anerkannte Hochschule ist auf Antrag in die zentrale Vergabe von Studienplätzen (§ <verweis norm="§ 31">31</verweis>) einzubeziehen.</satz>
+        </absatz>
+        <absatz zahl="(5)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="71">
+      <bezeichnung>§ 71</bezeichnung>
+      <titel>Gleichstellung von Abschlüssen der Notarschule</titel>
+      <text>Die Abschlüsse der Ausbildung an der Notarschule des Landes Baden-Württemberg können den Abschlüssen eines vergleichbaren Studiengangs an einer staatlichen Hochschule gleichgestellt werden.</text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>6. Kapitel</bezeichnung>
+      <titel>Anpassung des Landesrechts</titel>
+    </gliederung>
+    <norm id="72">
+      <bezeichnung>§ 72</bezeichnung>
+      <titel>Anpassungsfristen</titel>
+      <text>
+        <satz zahl="1">Innerhalb von drei Jahren nach Inkrafttreten dieses Gesetzes in der Fassung vom 26. Januar 1976 (BGBl. I S. 185) sind den Vorschriften der Kapitel 1 bis 5 entsprechende Landesgesetze zu erlassen.</satz>
+        <satz zahl="2">Innerhalb von zwei Jahren nach Inkrafttreten des Dritten Gesetzes zur Änderung des Hochschulrahmengesetzes vom 14. November 1985 (BGBl. I S. 2090) sind den Vorschriften des Artikels <verweis norm="Art. 1">1</verweis> Nr. 1 bis 42 dieses Gesetzes entsprechende Landesgesetze zu erlassen.</satz>
+        <satz zahl="3">Innerhalb von drei Jahren nach dem Tag des Wirksamwerdens des Beitritts sind in dem in Artikel <verweis norm="Art. 1">1</verweis> Abs. 1 des Einigungsvertrages genannten Ländern und in dem Teil des Landes Berlin, in dem das Grundgesetz bisher nicht galt, Landesgesetze zu erlassen, die den Vorschriften dieses Gesetzes in der ab 3. Oktober 1990 geltenden Fassung entsprechen.</satz>
+        <satz zahl="4">In den in Artikel <verweis norm="Art. 1">1</verweis> Abs. 1 des Einigungsvertrages genannten Länder und in dem Teil des Landes Berlin, in dem das Grundgesetz bisher nicht galt, sind innerhalb von drei Jahren nach dem Tag des Wirksamwerdens des Beitritts den Vorschriften des Artikels <verweis norm="Art. 1">1</verweis> Nr. 1 und 3 des Gesetzes über die Verlängerung von befristeten Dienst- und Arbeitsverhältnissen mit wissenschaftlichem Personal sowie mit Ärztinnen und Ärzten in der Weiterbildung vom 15. Dezember 1990 (BGBl. I S. 2806) entsprechende Landesgesetze zu erlassen; im übrigen sind entsprechende Landesgesetze innerhalb von zwei Jahren nach Inkrafttreten des genannten Gesetzes vom 15. Dezember 1990 zu erlassen.</satz>
+        <satz zahl="5">Innerhalb von drei Jahren nach Inkrafttreten des Gesetzes zur Reform des öffentlichen Dienstrechts vom 24. Februar 1997 (BGBl. I S. 322) sind den Vorschriften des Artikels <verweis norm="Art. 12">12</verweis> Abs. 3 dieses Gesetzes entsprechende Landesgesetze zu erlassen.</satz>
+        <satz zahl="6">Innerhalb von drei Jahren nach Inkrafttreten des Vierten Gesetzes zur Änderung des Hochschulrahmengesetzes vom 20. August 1998 (BGBl. I S. 2190) sind den Vorschriften des Artikels <verweis norm="Art. 1">1</verweis> dieses Gesetzes entsprechende Landesgesetze zu erlassen.</satz>
+        <satz zahl="7">Innerhalb von drei Jahren nach Inkrafttreten des Sechsten Gesetzes zur Änderung des Hochschulrahmengesetzes vom 8. August 2002 (BGBl. I S. 3138) sind den Vorschriften des Artikels <verweis norm="Art. 1">1</verweis> dieses Gesetzes entsprechende Landesgesetze zu erlassen.</satz>
+        <satz zahl="8">Innerhalb von drei Jahren nach Inkrafttreten des Siebten Gesetzes zur Änderung des Hochschulrahmengesetzes vom 28. August 2004 (BGBl. I S. 2298) sind den Vorschriften des Artikels <verweis norm="Art. 1">1</verweis> dieses Gesetzes entsprechende Landesgesetze zu erlassen.</satz>
+        <satz zahl="9">Innerhalb von zwei Jahren nach Inkrafttreten des Gesetzes zur Änderung dienst- und arbeitsrechtlicher Vorschriften im Hochschulbereich vom 27. Dezember 2004 (BGBl. I S. 3835) sind den Vorschriften des Artikels <verweis norm="Art. 1">1</verweis> dieses Gesetzes entsprechende Landesgesetze zu erlassen. § <verweis norm="§ 9">9</verweis> gilt unmittelbar.</satz>
+      </text>
+    </norm>
+    <norm id="73">
+      <bezeichnung>§ 73</bezeichnung>
+      <titel>Abweichende Regelungen</titel>
+      <text>
+        <absatz zahl="(1)">Für Hochschulen, die ausschließlich ein weiterbildendes Studium anbieten, sowie für Hochschulen mit fachbedingt geringer Studentenzahl können durch Landesgesetz von den Vorschriften dieses Gesetzes abweichende Regelungen getroffen werden, soweit die besondere Struktur und Aufgabenstellung dieser Hochschulen es erfordern.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für staatliche Hochschulen, deren Ausbildungsgänge ausschließlich auf den öffentlichen Dienst ausgerichtet sind, können durch Landesrecht von den Vorschriften dieses Gesetzes abweichende Regelungen getroffen werden, soweit die besondere Struktur und Aufgabenstellung dieser Hochschulen es erfordern.</satz>
+          <satz zahl="2">Die Anforderungen des § <verweis norm="§ 70">70</verweis> Abs. 1 Nr. 1 bis 3 und 5 müssen erfüllt sein.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="74">
+      <bezeichnung>§ 74</bezeichnung>
+      <titel>Bisherige Dienstverhältnisse und Berufungsvereinbarungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die bei Inkrafttreten des jeweiligen nach § <verweis norm="§ 72">72</verweis> Abs. 1 Satz 9 zu erlassenden Landesgesetzes vorhandenen wissenschaftlichen und künstlerischen Assistentinnen und Assistenten, Oberassistentinnen und Oberassistenten, Oberingenieurinnen und Oberingenieure sowie Hochschuldozentinnen und Hochschuldozenten verbleiben in ihren bisherigen Dienstverhältnissen.</satz>
+          <satz zahl="2">Ihre mitgliedschaftsrechtliche Stellung bleibt unverändert.</satz>
+        </absatz>
+        <absatz zahl="(2)">Soweit Berufungsvereinbarungen über die personelle und sächliche Ausstattung der Professuren von Änderungen des 2. Abschnitts des 3. Kapitels betroffen sind, sind sie unter angemessener Berücksichtigung der beiderseitigen Interessen der neuen Rechtslage anzupassen.</absatz>
+      </text>
+    </norm>
+    <norm id="75" status="weggefallen">
+      <bezeichnung>§§ 75 und 75a</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="76">
+      <bezeichnung>§ 76</bezeichnung>
+      <titel>Besitzstandswahrung bei der Entpflichtung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Recht der am Tage vor Inkrafttreten des nach § <verweis norm="§ 72">72</verweis> Abs. 1 Satz 1 erlassenen Gesetzes vorhandenen ordentlichen und außerordentlichen Professoren, nach Erreichen der Altersgrenze von ihren amtlichen Pflichten entbunden zu werden (Entpflichtung), bleibt unberührt; dies gilt auch beim Wechsel des Dienstherrn.</satz>
+          <satz zahl="2">In diesen Fällen werden die Dienstbezüge nach der Entpflichtung und die Versorgungsbezüge der Hinterbliebenen auf der Grundlage des am Tage vor Inkrafttreten des nach § <verweis norm="§ 72">72</verweis> Abs. 1 Satz 1 erlassenen Gesetzes geltenden Beamten- und Besoldungsrechts gewährt.</satz>
+          <satz zahl="3">Dabei wird das Grundgehalt nach der Dienstaltersstufe zugrunde gelegt, die bis zum Zeitpunkt der Entpflichtung hätte erreicht werden können.</satz>
+          <satz zahl="4">Artikel VII § <verweis gesetz="2. BesVNG" normgeber="de-bund" norm="§ 1">1</verweis> Abs. 1 und 2 des Zweiten Gesetzes zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern vom 23. Mai 1975 (BGBl. I S. 1173), zuletzt geändert durch das Haushaltsstrukturgesetz vom 18. Dezember 1975 (BGBl. I S. 3091), gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Absatz 1 findet auf Antrag des Professors keine Anwendung.</satz>
+          <satz zahl="2">Der Antrag kann nur gestellt werden, solange der Professor noch nicht entpflichtet ist.</satz>
+          <satz zahl="3">Ist der Professor vor der Entpflichtung verstorben, ohne einen Antrag nach den Sätzen 1 und 2 gestellt zu haben, so werden die Hinterbliebenenbezüge auf Grund der Besoldungsgruppe berechnet, in die der Professor zuletzt eingestuft war.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Rechtsverhältnisse der am Tage vor dem Inkrafttreten des nach § <verweis norm="§ 72">72</verweis> Abs. 1 Satz 1 erlassenen Gesetzes entpflichteten oder im Ruhestand befindlichen Beamten im Sinne von Kapitel I Abschnitt V 3. Titel des Beamtenrechtsrahmengesetzes in der bisherigen Fassung und der zu diesem Zeitpunkt versorgungsberechtigten Hinterbliebenen dieser Beamten bleiben unberührt.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Für die an den Hochschulen der Bundeswehr in einem privatrechtlichen Arbeitsverhältnis beschäftigten Professoren, die zur Übernahme dieser Beschäftigung aus ihrem Beamtenverhältnis als ordentlicher oder außerordentlicher Professor im Landesbereich ausgeschieden sind und nach Inkrafttreten dieses Gesetzes ein ihrer Tätigkeit an einer Hochschule der Bundeswehr entsprechendes Beamtenverhältnis annehmen, gelten die Absätze 1 und 2 entsprechend.</satz>
+          <satz zahl="2">Maßgebend nach Absatz 1 Satz 2 ist das am Tage ihres Ausscheidens aus dem Beamtenverhältnis als Professoren im Landesbereich geltende Beamten- und Besoldungsrecht.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="76a">
+      <bezeichnung>§ 76a</bezeichnung>
+      <titel>Übergangsvorschrift für Hochschulassistenten</titel>
+      <text>Auf die beim Inkrafttreten des nach § <verweis norm="§ 72">72</verweis> Abs. 1 Satz 2 erlassenen Gesetzes vorhandenen Hochschulassistenten finden die sie betreffenden Vorschriften des Hochschulrahmengesetzes, des Beamtenrechtsrahmengesetzes, des Bundesbeamtengesetzes und des Beamtenversorgungsgesetzes in der bis zum 22. November 1985 geltenden Fassung Anwendung.</text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>7. Kapitel</bezeichnung>
+      <titel>Änderung von Bundesgesetzen,
+Schlußvorschriften</titel>
+    </gliederung>
+    <norm id="77" status="weggefallen">
+      <bezeichnung>§§ 77 bis 80</bezeichnung>
+      <titel>(weggefallen)</titel>
+      <text>(Änderung von Rechtsvorschriften)</text>
+    </norm>
+    <norm id="81">
+      <bezeichnung>§ 81</bezeichnung>
+      <titel>Verträge mit den Kirchen</titel>
+      <text>Die Verträge mit den Kirchen werden durch dieses Gesetz nicht berührt.</text>
+    </norm>
+    <norm id="82" status="weggefallen">
+      <bezeichnung>§ 82</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="83">
+      <bezeichnung>§ 83</bezeichnung>
+      <text>(Inkrafttreten)</text>
+    </norm>
+  </inhalt>
+</gesetz>

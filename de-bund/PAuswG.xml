@@ -1,0 +1,1016 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über Personalausweise und den elektronischen Identitätsnachweis</langtitel>
+    <kurztitel>PAuswG</kurztitel>
+    <fundstelle>BGBl I 2009, 1346</fundstelle>
+    <ausfertigung>2009-06-18</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 11 G v. 8.12.2026 I Nr. 372</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Allgemeine Vorschriften</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Ausweispflicht; Ausweisrecht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Deutsche im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> Abs. 1 des Grundgesetzes sind verpflichtet, einen gültigen Ausweis zu besitzen, sobald sie 16 Jahre alt sind und der allgemeinen Meldepflicht unterliegen oder, ohne ihr zu unterliegen, sich überwiegend in Deutschland aufhalten.</satz>
+          <satz zahl="2">Sie müssen ihn auf Verlangen einer zur Feststellung der Identität berechtigten Behörde vorlegen und es ihr ermöglichen, ihr Gesicht mit dem Lichtbild des Ausweises abzugleichen.</satz>
+          <satz zahl="3">Vom Ausweisinhaber darf nicht verlangt werden, den Personalausweis zu hinterlegen oder in sonstiger Weise den Gewahrsam aufzugeben.</satz>
+          <satz zahl="4">Dies gilt nicht für zur Identitätsfeststellung berechtigte Behörden sowie in den Fällen der Einziehung und Sicherstellung.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Ausweispflicht gilt auch für Personen, die als Binnenschiffer oder Seeleute nach dem Bundesmeldegesetz einer besonderen Meldepflicht unterliegen.</satz>
+          <satz zahl="2">Sie gilt nicht für Personen, gegen die eine Freiheitsstrafe vollzogen wird, wenn deren Vollzug noch länger als drei Monate andauert.</satz>
+          <satz zahl="3">Die Ausweispflicht nach Absatz 1 Satz 1 und 2 erfüllt auch, wer einen gültigen Pass im Sinne des § <verweis gesetz="PassG" normgeber="de-bund" norm="§ 1">1</verweis> Absatz 2 des Passgesetzes besitzt, ihn auf Verlangen vorlegt und den Lichtbildabgleich ermöglicht.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die zuständige Personalausweisbehörde nach § <verweis norm="§ 7">7</verweis> Abs. 1 und 2 kann Personen von der Ausweispflicht befreien,
+          <nummer zahl="1.">für die ein Betreuer oder eine Betreuerin nicht nur durch einstweilige Anordnung bestellt ist oder die handlungs- oder einwilligungsunfähig sind und von einem oder von einer mit öffentlich beglaubigter Vollmacht Bevollmächtigten vertreten werden,</nummer>
+          <nummer zahl="2.">die voraussichtlich dauerhaft in einem Krankenhaus, einem Pflegeheim oder einer ähnlichen Einrichtung untergebracht sind oder</nummer>
+          <nummer zahl="3.">die sich wegen einer dauerhaften Behinderung nicht allein in der Öffentlichkeit bewegen können.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Auf Antrag ist ein Ausweis auch auszustellen, wenn Personen
+          <nummer zahl="1.">noch nicht 16 Jahre alt sind oder</nummer>
+          <nummer zahl="2.">Deutsche im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> Abs. 1 des Grundgesetzes sind, die der Meldepflicht deswegen nicht unterliegen, weil sie keine Wohnung in Deutschland haben.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Ausweise im Sinne dieses Gesetzes sind der Personalausweis, der vorläufige Personalausweis und der Ersatz-Personalausweis.</absatz>
+        <absatz zahl="(2)">Zur Identitätsfeststellung berechtigte Behörden im Sinne dieses Gesetzes sind öffentliche Stellen, die befugt sind, zur Erfüllung ihrer gesetzlichen Aufgaben als hoheitliche Maßnahme die Identität von Personen festzustellen.</absatz>
+        <absatz zahl="(3)">Diensteanbieter sind natürliche und juristische Personen, die zur Wahrnehmung von Aufgaben der öffentlichen Verwaltung oder zur Erfüllung eigener Geschäftszwecke den Nachweis der Identität oder einzelner Identitätsmerkmale des Ausweisinhabers benötigen und ihren Wohn-, Geschäfts- oder Dienstsitz innerhalb der Europäischen Union sowie in Staaten, in denen ein vergleichbarer Datenschutzstandard besteht, haben.</absatz>
+        <absatz zahl="(3a)">Identifizierungsdiensteanbieter sind Diensteanbieter, deren Dienst darin besteht, für einen Dritten eine einzelfallbezogene Identifizierungsdienstleistung mittels des elektronischen Identitätsnachweises nach § <verweis norm="§ 18">18</verweis> zu erbringen.</absatz>
+        <absatz zahl="(4)">Ein Berechtigungszertifikat ist eine elektronische Bescheinigung, die es einem Diensteanbieter ermöglicht,
+          <nummer zahl="1.">seine Identität dem Personalausweisinhaber nachzuweisen und</nummer>
+          <nummer zahl="2.">die Übermittlung personen- und ausweisbezogener Daten aus dem Personalausweis anzufragen.</nummer>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein dienste- und kartenspezifisches Kennzeichen ist eine Zeichenfolge, die im Speicher- und Verarbeitungsmedium des Personalausweises oder eines mobilen Endgeräts berechnet wird.</satz>
+          <satz zahl="2">Es dient der eindeutigen elektronischen Wiedererkennung eines elektronischen Identitätsnachweises mit dem Personalausweis oder mit einem mobilen Endgerät durch den Diensteanbieter, für den es errechnet wurde, ohne dass weitere personenbezogene Daten übermittelt werden müssen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Das Sperrkennwort ist eine Zeichenfolge, die ausschließlich der Sperrung eines elektronischen Identitätsnachweises dient.</absatz>
+        <absatz zahl="(6a)">
+          <satz zahl="1">Die Sperrsumme ist ein eindeutiges Merkmal, das aus dem Sperrkennwort, dem Familiennamen, den Vornamen und dem Tag der Geburt eines Ausweisinhabers errechnet wird.</satz>
+          <satz zahl="2">Es dient der Übermittlung einer Sperrung vom Sperrnotruf oder einer Personalausweisbehörde an den Sperrlistenbetreiber.</satz>
+          <satz zahl="3">Mithilfe der Sperrsumme ermittelt der Sperrlistenbetreiber anhand der Referenzliste den Sperrschlüssel eines zu sperrenden elektronischen Identitätsnachweises.</satz>
+        </absatz>
+        <absatz zahl="(7)">Sperrmerkmale eines elektronischen Identitätsnachweises mit dem Personalausweis oder mit einem mobilen Endgerät sind dienste- und kartenspezifische Zeichenfolgen, die ausschließlich der Erkennung abhandengekommener Personalausweise oder mobiler Endgeräte durch den Diensteanbieter dienen, für den sie errechnet wurden.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Jeder Ausweis erhält eine neue Seriennummer.</satz>
+          <satz zahl="2">Die Seriennummer eines Personalausweises setzt sich aus einer vierstelligen Behördenkennzahl und einer fünfstelligen, zufällig vergebenen Nummer zusammen und kann Ziffern und Buchstaben enthalten.</satz>
+          <satz zahl="3">Die Seriennummer des vorläufigen Personalausweises und des Ersatz-Personalausweises besteht aus einem Buchstaben und sieben Ziffern.</satz>
+        </absatz>
+        <absatz zahl="(9)">Die Prüfziffern werden aus den Daten des maschinenlesbaren Bereichs errechnet und dienen zur Feststellung seiner Unversehrtheit.</absatz>
+        <absatz zahl="(10)">Die Geheimnummer besteht aus einer sechsstelligen Ziffernfolge und dient der Freigabe der Datenübermittlung aus dem Personalausweis oder aus einem mobilen Endgerät im Rahmen des elektronischen Identitätsnachweises.</absatz>
+        <absatz zahl="(11)">Die Zugangsnummer ist eine zufällig erzeugte, ausschließlich auf der Karte sichtbar aufgebrachte sechsstellige Ziffernfolge, die zur Absicherung gegen unberechtigten Zugriff auf die Kommunikation zwischen Personalausweis und Lesegeräten dient.</absatz>
+        <absatz zahl="(12)">Die Entsperrnummer ist eine zufällig erzeugte Ziffernfolge, die die Freischaltung der Geheimnummer ermöglicht, wenn diese nach dreimaliger Fehleingabe gesperrt worden ist.</absatz>
+        <absatz zahl="(13)">Im Sinne dieses Gesetzes ist ein mobiles Endgerät ein solches Gerät, das dem Stand der Technik entspricht, um einen elektronischen Identitätsnachweis nach § <verweis norm="§ 18">18</verweis> Absatz 2 Satz 1 Nummer 2 durchführen zu können.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Vorläufiger Personalausweis</titel>
+      <text>
+        <absatz zahl="(1)">Macht die antragstellende Person glaubhaft, dass sie sofort einen Ausweis benötigt, ist ihr ein vorläufiger Personalausweis auszustellen.</absatz>
+        <absatz zahl="(2)">Hierfür sind ausschließlich die in § <verweis norm="§ 7">7</verweis> Abs. 1 genannten Behörden zuständig.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Eigentum am Ausweis; Ausweishersteller; Vergabestelle für Berechtigungszertifikate</titel>
+      <text>
+        <absatz zahl="(1)">Niemand darf mehr als einen auf seine Person ausgestellten gültigen Ausweis der Bundesrepublik Deutschland besitzen.</absatz>
+        <absatz zahl="(2)">Ausweise sind Eigentum der Bundesrepublik Deutschland.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Bundesministerium des Innern und für Heimat bestimmt
+            <nummer zahl="1.">den Ausweishersteller,</nummer>
+            <nummer zahl="2.">den Lieferanten von Geräten zur Aufnahme und elektronischen Erfassung von Lichtbildern, sofern diese durch die Personalausweisbehörde gefertigt werden, und von Fingerabdrücken,</nummer>
+            <nummer zahl="3.">die Vergabestelle für Berechtigungszertifikate sowie</nummer>
+            <nummer zahl="4.">den Sperrlistenbetreiber</nummer>
+und macht deren Namen jeweils im Bundesanzeiger bekannt.
+          </satz>
+          <satz zahl="2">Dies gilt nicht für Geräte zur Aufnahme und elektronischen Erfassung von Lichtbildern nach Satz 1 Nummer 2, die im Rahmen einer Antragstellung beim Auswärtigen Amt gefertigt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Ausweismuster; gespeicherte Daten</titel>
+      <text>
+        <absatz zahl="(1)">Ausweise sind nach einheitlichen Mustern auszustellen.</absatz>
+        <absatz zahl="(2)">Der Personalausweis enthält neben der Angabe der ausstellenden Behörde, dem Tag der Ausstellung, dem letzten Tag der Gültigkeitsdauer, der Zugangsnummer und den in Absatz 4 Satz 2 genannten Daten ausschließlich folgende sichtbar aufgebrachte Angaben über den Ausweisinhaber:
+          <nummer zahl="1.">Familienname und Geburtsname,</nummer>
+          <nummer zahl="2.">Vornamen,</nummer>
+          <nummer zahl="3.">Doktorgrad,</nummer>
+          <nummer zahl="4.">Tag und Ort der Geburt,</nummer>
+          <nummer zahl="5.">Lichtbild,</nummer>
+          <nummer zahl="6.">Unterschrift,</nummer>
+          <nummer zahl="7.">Größe,</nummer>
+          <nummer zahl="8.">Farbe der Augen,</nummer>
+          <nummer zahl="9.">Anschrift; hat der Ausweisinhaber keine Wohnung in Deutschland, kann die Angabe „keine Wohnung in Deutschland“ eingetragen werden,</nummer>
+          <nummer zahl="10.">Staatsangehörigkeit,</nummer>
+          <nummer zahl="11.">Seriennummer und</nummer>
+          <nummer zahl="12.">Ordensname, Künstlername.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Der vorläufige Personalausweis enthält die in Absatz 2 Nr. 1 bis 12 und die in Absatz 4 Satz 2 genannten Angaben sowie die Angabe der ausstellenden Behörde, den Tag der Ausstellung und den letzten Tag der Gültigkeitsdauer.</absatz>
+        <absatz zahl="(3a)">
+          <satz zahl="1">Der Ersatz-Personalausweis enthält die in Absatz 2 Nummer 1 bis 12 und die in Absatz 4 Satz 2 genannten Angaben sowie die Angabe der ausstellenden Behörde, den Tag der Ausstellung, den letzten Tag der Gültigkeitsdauer und den Vermerk, dass der Ersatz-Personalausweis nicht zum Verlassen Deutschlands berechtigt.</satz>
+          <satz zahl="2">Abweichend von Absatz 2 Nummer 9 ist die Eintragung „keine Wohnung in Deutschland“ nicht zulässig.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ausweise haben einen Bereich für das automatisierte Auslesen.</satz>
+          <satz zahl="2">Dieser darf ausschließlich die folgenden sichtbar aufgedruckten Angaben enthalten:
+            <nummer zahl="1.">Abkürzungen
+              <litera buchstabe="a)">„IDD“ für Personalausweis der Bundesrepublik Deutschland,</litera>
+              <litera buchstabe="b)">„ITD“ für vorläufigen Personalausweis der Bundesrepublik Deutschland oder</litera>
+              <litera buchstabe="c)">„IXD“ für Ersatz-Personalausweis der Bundesrepublik Deutschland,</litera>
+            </nummer>
+            <nummer zahl="2.">Familienname,</nummer>
+            <nummer zahl="3.">Vornamen,</nummer>
+            <nummer zahl="4.">Seriennummer,</nummer>
+            <nummer zahl="5.">Abkürzung „D“ für deutsche Staatsangehörigkeit,</nummer>
+            <nummer zahl="6.">Tag der Geburt,</nummer>
+            <nummer zahl="7.">letzter Tag der Gültigkeitsdauer,</nummer>
+            <nummer zahl="7a.">Versionsnummer des Ausweismusters,</nummer>
+            <nummer zahl="8.">Prüfziffern und</nummer>
+            <nummer zahl="9.">Leerstellen.</nummer>
+          </satz>
+          <satz zahl="3">Bei einer Identitätsüberprüfung nach § <verweis norm="§ 16">16</verweis> darf auch die aufgedruckte Zugangsnummer automatisiert gelesen werden.</satz>
+        </absatz>
+        <absatz zahl="(5)">Der Personalausweis enthält ein elektronisches Speicher- und Verarbeitungsmedium, auf dem folgende Daten gespeichert werden:
+          <nummer zahl="1.">die Daten nach Absatz 2 Nummer 1 bis 5, 9, 10 und 12,</nummer>
+          <nummer zahl="1a.">der im amtlichen Gemeindeverzeichnis verwendete eindeutige Gemeindeschlüssel,</nummer>
+          <nummer zahl="2.">die Daten des maschinenlesbaren Bereichs nach Absatz 4 Satz 2 und</nummer>
+          <nummer zahl="3.">die Fingerabdrücke nach Absatz 9, die Bezeichnung der erfassten Finger, die Angaben zur Qualität der Abdrücke.</nummer>
+        </absatz>
+        <absatz zahl="(5a)">Zur Einrichtung eines elektronischen Identitätsnachweises nach § <verweis norm="§ 10a">10a</verweis> Absatz 1 Satz 1 dürfen auf einem elektronischen Speicher- und Verarbeitungsmedium in einem mobilen Endgerät folgende Daten gespeichert werden:
+          <nummer zahl="1.">die Daten nach Absatz 2 Nummer 1 bis 4, 9, 10 und 12,</nummer>
+          <nummer zahl="2.">die Dokumentenart,</nummer>
+          <nummer zahl="3.">der letzte Tag der Gültigkeitsdauer des elektronischen Identitätsnachweises,</nummer>
+          <nummer zahl="4.">die Abkürzung „D“ für Bundesrepublik Deutschland und</nummer>
+          <nummer zahl="5.">der im amtlichen Gemeindeverzeichnis verwendete eindeutige Gemeindeschlüssel.</nummer>
+        </absatz>
+        <absatz zahl="(6)">Die gespeicherten Daten sind gegen unbefugtes Verändern, Löschen und Auslesen zu sichern.</absatz>
+        <absatz zahl="(7)">Abweichend von Absatz 5 erhalten Kinder, solange sie noch nicht sechs Jahre alt sind, einen Personalausweis mit einem elektronischen Speicher- und Verarbeitungsmedium, auf dem nur das Lichtbild und die Daten des maschinenlesbaren Bereichs nach Absatz 4 Satz 2 gespeichert sind.</absatz>
+        <absatz zahl="(8)">Die Seriennummer, die Prüfziffern, das Sperrkennwort und Sperrmerkmale dürfen keine Daten über die Person des Ausweisinhabers oder Hinweise auf solche Daten enthalten.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Die auf Grund der Verordnung (EU) 2019/1157 des Europäischen Parlaments und des Rates vom 20. Juni 2019 zur Erhöhung der Sicherheit der Personalausweise von Unionsbürgern und der Aufenthaltsdokumente, die Unionsbürgern und deren Familienangehörigen ausgestellt werden, die ihr Recht auf Freizügigkeit ausüben (ABl. L 188 vom 12.7.2019, S. 67), auf dem elektronischen Speichermedium zu speichernden zwei Fingerabdrücke der antragstellenden Person werden in Form des flachen Abdrucks des linken und rechten Zeigefingers im elektronischen Speicher- und Verarbeitungsmedium des Personalausweises gespeichert.</satz>
+          <satz zahl="2">Bei Fehlen eines Zeigefingers, ungenügender Qualität des Fingerabdrucks oder Verletzungen der Fingerkuppe wird ersatzweise der flache Abdruck entweder des Daumens, des Mittelfingers oder des Ringfingers gespeichert.</satz>
+          <satz zahl="3">Fingerabdrücke sind nicht zu speichern, wenn die Abnahme der Fingerabdrücke aus medizinischen Gründen, die nicht nur vorübergehender Art sind, unmöglich ist.</satz>
+        </absatz>
+        <absatz zahl="(10)">Die im elektronischen Speicher- und Verarbeitungsmedium des Personalausweises oder eines mobilen Endgeräts gespeicherten Daten ermöglichen auch die Funktion des elektronischen Identitätsnachweises nach § <verweis norm="§ 18">18</verweis>.</absatz>
+      </text>
+      <fussnoten>(+++ Hinweis: Die Einfügung des Art. 6 Abs. 3 Nr. 2 G v. 21.6.2019 I 846 durch Art. 154a Nr. 3 Buchst. b G v. 20.11.2019 I 1626 (Neuregelung des Inkrafttretens d. Art. 3 G v. 21.6.2019 I 846 zum 1.11.2019) ist nicht ausführbar, da Art. 3 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)</fussnoten>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Gültigkeitsdauer des Ausweises; vorzeitige Beantragung; räumliche Beschränkungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Personalausweise werden für eine Gültigkeitsdauer von zehn Jahren ausgestellt.</satz>
+          <satz zahl="2">Ausnahmsweise kann ein Personalausweis nach Ablauf der angegebenen Gültigkeit weiterverwendet werden, wenn die Person bei Beantragung des Personalausweises 70 Jahre oder älter war.</satz>
+          <satz zahl="3">Die betreffende Person genügt damit ihrer Ausweispflicht nach § <verweis norm="§ 1">1</verweis> Absatz 1 Satz 1. Eine Weiterverwendung des elektronischen Identitätsnachweises nach Ablauf der angegebenen Gültigkeit ist ausgeschlossen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Vor Ablauf der Gültigkeit eines Personalausweises kann ein neuer Personalausweis beantragt werden, wenn ein berechtigtes Interesse an der Neuausstellung dargelegt wird.</absatz>
+        <absatz zahl="(3)">Bei Personen, die noch nicht 24 Jahre alt sind, beträgt die Gültigkeitsdauer des Personalausweises sechs Jahre.</absatz>
+        <absatz zahl="(4)">Die Gültigkeitsdauer eines vorläufigen Personalausweises ist unter Berücksichtigung des Nutzungszwecks festzulegen; sie darf einen Zeitraum von drei Monaten nicht überschreiten.</absatz>
+        <absatz zahl="(4a)">Die Gültigkeitsdauer des Ersatz-Personalausweises ist auf den Zeitraum zu beschränken, der für das Erreichen des Zweckes nach § <verweis norm="§ 6a">6a</verweis> erforderlich ist; sie darf einen Zeitraum von drei Jahren nicht überschreiten.</absatz>
+        <absatz zahl="(5)">Eine Verlängerung der Gültigkeitsdauer ist nicht zulässig.</absatz>
+        <absatz zahl="(6)">(weggefallen)</absatz>
+        <absatz zahl="(7)">Unter den Voraussetzungen des § <verweis gesetz="PassG" normgeber="de-bund" norm="§ 7">7</verweis> Abs. 1 des Passgesetzes kann die zuständige Behörde im Einzelfall anordnen, dass der Ausweis nicht zum Verlassen Deutschlands berechtigt.</absatz>
+        <absatz zahl="(8)">Anordnungen nach Absatz 7 dürfen im polizeilichen Grenzfahndungsbestand gespeichert werden.</absatz>
+      </text>
+    </norm>
+    <norm id="6a">
+      <bezeichnung>§ 6a</bezeichnung>
+      <titel>Versagung und Entziehung; Ersatz-Personalausweis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Personalausweis oder ein vorläufiger Personalausweis kann unter den Voraussetzungen des § <verweis gesetz="PassG" normgeber="de-bund" norm="§ 7">7</verweis> Absatz 1 Nummer 1 oder Nummer 10 des Passgesetzes versagt werden.</satz>
+          <satz zahl="2">Im Falle des § <verweis gesetz="PassG" normgeber="de-bund" norm="§ 7">7</verweis> Absatz 1 Nummer 1 des Passgesetzes gilt dies nur, wenn die Gefährdung darin besteht, dass bestimmte Tatsachen die Annahme begründen, dass der Ausweisbewerber
+            <nummer zahl="1.">einer terroristischen Vereinigung nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 129a">129a</verweis> des Strafgesetzbuchs oder einer terroristischen Vereinigung nach § <verweis norm="§ 129a">129a</verweis> in Verbindung mit § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 129b">129b</verweis> Absatz 1 Satz 1 des Strafgesetzbuchs mit Bezug zur Bundesrepublik Deutschland angehört oder diese unterstützt oder</nummer>
+            <nummer zahl="2.">rechtswidrig Gewalt gegen Leib oder Leben als Mittel zur Durchsetzung international ausgerichteter politischer oder religiöser Belange anwendet oder eine solche Gewaltanwendung unterstützt oder vorsätzlich hervorruft.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Dem Ausweisinhaber kann ein Personalausweis oder ein vorläufiger Personalausweis entzogen werden, wenn gegen ihn eine vollziehbare Anordnung nach § <verweis norm="§ 6">6</verweis> Absatz 7 in Verbindung mit § <verweis gesetz="PassG" normgeber="de-bund" norm="§ 7">7</verweis> Absatz 1 Nummer 1 oder Nummer 10 des Passgesetzes besteht.</satz>
+          <satz zahl="2">Im Falle einer Anordnung nach § <verweis norm="§ 6">6</verweis> Absatz 7 in Verbindung mit § <verweis gesetz="PassG" normgeber="de-bund" norm="§ 7">7</verweis> Absatz 1 Nummer 1 des Passgesetzes gilt dies nur, wenn die Gefährdung darin besteht, dass bestimmte Tatsachen die Annahme begründen, dass der Ausweisinhaber
+            <nummer zahl="1.">einer terroristischen Vereinigung nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 129a">129a</verweis> des Strafgesetzbuchs oder einer terroristischen Vereinigung nach § <verweis norm="§ 129a">129a</verweis> in Verbindung mit § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 129b">129b</verweis> Absatz 1 Satz 1 des Strafgesetzbuchs mit Bezug zur Bundesrepublik Deutschland angehört oder diese unterstützt oder</nummer>
+            <nummer zahl="2.">rechtswidrig Gewalt gegen Leib oder Leben als Mittel zur Durchsetzung international ausgerichteter politischer oder religiöser Belange anwendet oder eine solche Gewaltanwendung unterstützt oder vorsätzlich hervorruft.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">Ist ein Personalausweis oder vorläufiger Personalausweis versagt oder entzogen worden, ist ein Ersatz-Personalausweis auszustellen.</absatz>
+        <absatz zahl="(4)">Liegen die Voraussetzungen des Absatzes 1 oder des Absatzes 2 nicht mehr vor, ist dies dem Inhaber eines Ersatz-Personalausweises unverzüglich mitzuteilen und ihm auf Antrag ein Personalausweis oder ein vorläufiger Personalausweis auszustellen.</absatz>
+        <absatz zahl="(5)">Für Maßnahmen nach den Absätzen 1 bis 3 sowie Mitteilungen nach Absatz 4 sind ausschließlich die in § <verweis norm="§ 7">7</verweis> Absatz 1 genannten Behörden zuständig.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Sachliche Zuständigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Für Ausweisangelegenheiten in Deutschland sind die von den Ländern bestimmten Behörden zuständig (Personalausweisbehörden).</absatz>
+        <absatz zahl="(2)">Für Personalausweisangelegenheiten im Ausland ist das Auswärtige Amt mit den von ihm bestimmten Auslandsvertretungen zuständig (Personalausweisbehörde).</absatz>
+        <absatz zahl="(3)">Für die Einziehung nach § <verweis norm="§ 29">29</verweis> Abs. 1 und die Sicherstellung nach § <verweis norm="§ 29">29</verweis> Abs. 2 sind die Personalausweisbehörden, die Auslandsvertretungen und die zur hoheitlichen Identitätsfeststellung berechtigten Behörden zuständig.</absatz>
+        <absatz zahl="(3a)">Für das elektronisch beantragte Neusetzen der Geheimnummer sowie für die elektronische Beantragung des nachträglichen Einschaltens der Funktion zum elektronischen Identitätsnachweis ist der Ausweishersteller zuständig.</absatz>
+        <absatz zahl="(3b)">Für die Übermittlung von Daten nach § <verweis norm="§ 5">5</verweis> Absatz 5a aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises auf ein elektronisches Speicher- und Verarbeitungsmedium in einem mobilen Endgerät nach § <verweis norm="§ 10a">10a</verweis> Absatz 1 sowie für die Auskunft nach § <verweis norm="§ 10a">10a</verweis> Absatz 5 ist der Ausweishersteller zuständig.</absatz>
+        <absatz zahl="(3c)">Für die Übermittlung von Daten aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises in eine Europäische Brieftasche für die Digitale Identität gemäß der Verordnung (EU) Nr. 910/2014 sind die nach § <verweis gesetz="EBDIG" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 2 Satz 1 Nummer 1 Buchstabe f des Gesetzes über die Europäische Brieftasche für die Digitale Identität benannten Stellen zuständig.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Für die Erteilung und Aufhebung von Berechtigungen nach § <verweis norm="§ 21">21</verweis> ist die Vergabestelle für Berechtigungszertifikate nach § <verweis norm="§ 4">4</verweis> Abs. 3 zuständig.</satz>
+          <satz zahl="2">Für das Führen einer Sperrliste nach § <verweis norm="§ 10">10</verweis> Abs. 4 Satz 1 ist der Sperrlistenbetreiber nach § <verweis norm="§ 4">4</verweis> Abs. 3 zuständig.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Für Diensteanbieter in Deutschland sind die für die Einhaltung der Vorgaben des Datenschutzes zuständigen Stellen zuständig.</satz>
+          <satz zahl="2">Haben Diensteanbieter ihren Wohn-, Geschäfts- oder Dienstsitz nicht in Deutschland, so ist der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit zuständige Datenschutzaufsichtsbehörde im Sinne des § <verweis norm="§ 21">21</verweis> Absatz 4 Satz 3.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7a">
+      <bezeichnung>§ 7a</bezeichnung>
+      <titel>Beleihung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesministerium des Innern und für Heimat kann teilrechtsfähigen Vereinigungen sowie juristischen Personen des Privatrechts zur Wahrnehmung der Aufgabe des elektronisch beantragten Neusetzens der Geheimnummer nach § <verweis norm="§ 20">20</verweis> Absatz 2 der Personalausweisverordnung Hoheitsbefugnisse übertragen (Beleihung).</satz>
+          <satz zahl="2">Der Beliehene tritt insoweit an die Stelle des Ausweisherstellers; er ist Träger der öffentlichen Verwaltung.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Beleihung ist nur zulässig, wenn
+            <nummer zahl="1.">der zu Beleihende den Stand der Technik für die zu übertragende Aufgabe einhält,</nummer>
+            <nummer zahl="2.">die ordnungsgemäße Erfüllung der zu übertragenden Aufgabe durch den zu Beleihenden sichergestellt wird,</nummer>
+            <nummer zahl="3.">die Erfüllung der zu übertragenden Aufgabe durch den zu Beleihenden voraussichtlich Wirtschaftlichkeitsvorteile gegenüber einer staatlichen Aufgabenwahrnehmung aufweisen wird und</nummer>
+            <nummer zahl="4.">keine überwiegenden öffentlichen Interessen entgegenstehen.</nummer>
+          </satz>
+          <satz zahl="2">Die Beleihung ist im Bundesanzeiger bekannt zu machen.</satz>
+          <satz zahl="3">Das Vorliegen der Voraussetzungen nach Satz 1 ist in regelmäßigen Abständen zu prüfen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Beleihung kann jederzeit ganz oder teilweise zurückgenommen, widerrufen oder mit Nebenbestimmungen verbunden werden; der Zeitpunkt der Maßnahme hat die Interessen des Beliehenen angemessen zu berücksichtigen.</satz>
+          <satz zahl="2">Liegen die Voraussetzungen nach Absatz 2 Satz 1 nicht mehr vor, so ist die Beleihung zu widerrufen.</satz>
+          <satz zahl="3">Soweit die Beleihung zurückgenommen oder widerrufen wurde, ist dies im Bundesanzeiger bekannt zu machen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Der Beliehene untersteht im Umfang der ihm übertragenen Aufgabe der Rechts- und Fachaufsicht des Bundesministeriums des Innern und für Heimat.</absatz>
+        <absatz zahl="(5)">Im Umfang der übertragenen Aufgabe findet § <verweis norm="§ 31">31</verweis> Absatz 1 auf den Beliehenen entsprechend Anwendung.</absatz>
+        <absatz zahl="(6)">Wird der Bund von einem Dritten wegen eines Schadens in Anspruch genommen, den der Beliehene in Ausübung des ihm anvertrauten Amtes dem Dritten durch eine Amtspflichtverletzung zugefügt hat, so kann der Bund bei Vorsatz oder grober Fahrlässigkeit beim Beliehenen Rückgriff nehmen.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Örtliche Zuständigkeit; Tätigwerden bei örtlicher Unzuständigkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In Deutschland ist die Personalausweisbehörde zuständig, in deren Bezirk die antragstellende Person oder der Ausweisinhaber für seine Wohnung, bei mehreren Wohnungen für seine Hauptwohnung, meldepflichtig ist.</satz>
+          <satz zahl="2">Hat die antragstellende Person keine Wohnung, so ist die Personalausweisbehörde zuständig, in deren Bezirk sie sich vorübergehend aufhält.</satz>
+        </absatz>
+        <absatz zahl="(1a)">Für das Führen des Personalausweisregisters nach § <verweis norm="§ 23">23</verweis> ist die Personalausweisbehörde zuständig, welche den Ausweis ausgestellt hat.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im Ausland sind die vom Auswärtigen Amt bestimmten Auslandsvertretungen zuständig, in deren Bezirk sich die antragstellende Person oder der Ausweisinhaber gewöhnlich aufhält.</satz>
+          <satz zahl="2">Der Ausweisinhaber hat den Nachweis über den gewöhnlichen Aufenthaltsort zu erbringen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Für Binnenschiffer, die keine Wohnung in Deutschland haben, ist die Personalausweisbehörde am Heimatort des Binnenschiffes, für Seeleute, die keine Wohnung in Deutschland haben, die Personalausweisbehörde am Sitz des Reeders zuständig.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Antrag auf Ausstellung eines Ausweises muss auch von einer örtlich nicht zuständigen Personalausweisbehörde bearbeitet werden, wenn ein wichtiger Grund dargelegt wird.</satz>
+          <satz zahl="2">Ein Ausweis darf nur mit Ermächtigung der örtlich zuständigen Personalausweisbehörde ausgestellt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Ausstellung und Sperrung des Ausweises; elektronischer Identitätsnachweis</titel>
+    </gliederung>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Ausstellung des Ausweises</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Personalausweise und vorläufige Personalausweise werden auf Antrag für Deutsche im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> Abs. 1 des Grundgesetzes ausgestellt. § <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 3a">3a</verweis> Abs. 1 des Verwaltungsverfahrensgesetzes ist nicht anzuwenden.</satz>
+          <satz zahl="2">Im Antragsverfahren nachzureichende Erklärungen können mittels Datenübertragung abgegeben werden.</satz>
+          <satz zahl="3">Die antragstellende Person und ihr gesetzlicher Vertreter können sich bei der Stellung des Antrags nicht durch einen Bevollmächtigten vertreten lassen.</satz>
+          <satz zahl="4">Dies gilt nicht für eine handlungs- oder einwilligungsunfähige antragstellende Person, wenn eine für diesen Fall erteilte, öffentlich beglaubigte oder beurkundete Vollmacht vorliegt.</satz>
+          <satz zahl="5">Die antragstellende Person und ihr gesetzlicher oder bevollmächtigter Vertreter sollen persönlich erscheinen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für Minderjährige, die noch nicht 16 Jahre alt sind, und für Personen, die geschäftsunfähig sind und sich nicht nach Absatz 1 Satz 5 durch einen Bevollmächtigten vertreten lassen, kann nur diejenige Person den Antrag stellen, die sorgeberechtigt ist oder als Betreuer ihren Aufenthalt bestimmen darf.</satz>
+          <satz zahl="2">Sie ist verpflichtet, für Jugendliche, die 16, aber noch nicht 18 Jahre alt sind, innerhalb von sechs Wochen, nachdem der Jugendliche 16 Jahre alt geworden ist, den Antrag auf Ausstellung eines Ausweises zu stellen, falls dies der Jugendliche unterlässt.</satz>
+          <satz zahl="3">Jugendliche, die mindestens 16 Jahre alt sind, dürfen Verfahrenshandlungen nach diesem Gesetz vornehmen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">In dem Antrag sind alle Tatsachen anzugeben, die zur Feststellung der Person des Antragstellers und seiner Eigenschaft als Deutscher notwendig sind.</satz>
+          <satz zahl="2">Die Angaben zum Doktorgrad und zu den Ordens- und Künstlernamen sind freiwillig.</satz>
+          <satz zahl="3">Das Lichtbild ist nach Wahl der antragstellenden Person
+            <nummer zahl="1.">durch einen Dienstleister elektronisch zu fertigen und im Anschluss von diesem durch ein sicheres Verfahren an die Personalausweisbehörde zu übermitteln oder</nummer>
+            <nummer zahl="2.">durch die Personalausweisbehörde elektronisch zu fertigen, sofern die Behörde über Geräte zur Lichtbildaufnahme verfügt.</nummer>
+          </satz>
+          <satz zahl="4">Eine Veränderung des Lichtbilds ist nur nach Maßgabe dieses Gesetzes oder nach Maßgabe von Vorschriften, die auf Grund dieses Gesetzes erlassen wurden, zulässig.</satz>
+          <satz zahl="5">Die antragstellende Person hat die erforderlichen Nachweise zu erbringen.</satz>
+          <satz zahl="6">Fingerabdrücke von Kindern sind nicht abzunehmen, solange die Kinder noch nicht sechs Jahre alt sind.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Bestehen Zweifel über die Identität der im Lichtbild abgebildeten Person oder besteht ein Verdacht auf eine unzulässige Bearbeitung des Lichtbilds, kann die Personalausweisbehörde anordnen, dass das Lichtbild in Gegenwart eines Mitarbeiters in einer Personalausweisbehörde zu fertigen ist.</satz>
+          <satz zahl="2">Bestehen Zweifel über die Person des Antragstellers, sind die zur Feststellung seiner Identität erforderlichen Maßnahmen zu treffen.</satz>
+          <satz zahl="3">Die Personalausweisbehörde kann die Durchführung erkennungsdienstlicher Maßnahmen veranlassen, wenn die Identität der antragstellenden Person auf andere Weise nicht oder nur unter erheblichen Schwierigkeiten festgestellt werden kann.</satz>
+          <satz zahl="4">Ist die Identität festgestellt, so sind die im Zusammenhang mit der Feststellung angefallenen Unterlagen zu vernichten.</satz>
+          <satz zahl="5">Die Vernichtung ist zu protokollieren.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Unterschrift durch ein Kind ist zu leisten, wenn es zum Zeitpunkt der Beantragung des Ausweises zehn Jahre oder älter ist.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Für Deutsche im Sinne des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 116">116</verweis> Absatz 1 des Grundgesetzes werden nach Maßgabe des § <verweis norm="§ 6a">6a</verweis> Ersatz-Personalausweise von Amts wegen ausgestellt.</satz>
+          <satz zahl="2">Absatz 1 Satz 2 bis 6, Absatz 2 Satz 3, Absatz 3 Satz 1 bis 3 sowie die Absätze 4 und 5 gelten entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Einschaltung, Sperrung und Entsperrung der Funktion des elektronischen Identitätsnachweises mit dem Personalausweis</titel>
+      <text>
+        <absatz zahl="(1)">Der Personalausweis wird mit einer Funktion zum elektronischen Identitätsnachweis nach § <verweis norm="§ 18">18</verweis> ausgegeben.</absatz>
+        <absatz zahl="(2)">Der Ausweishersteller schaltet die Funktion aus, wenn die antragstellende Person zum Zeitpunkt der Antragstellung noch nicht 13 Jahre alt ist.</absatz>
+        <absatz zahl="(3)">Auf Antrag des Ausweisinhabers und unter Vorlage des Personalausweises kann ein ausgeschalteter elektronischer Identitätsnachweis während der Gültigkeitsdauer des Personalausweises eingeschaltet werden, wenn der Ausweisinhaber zum Zeitpunkt der Antragstellung bereits 13 Jahre alt ist.</absatz>
+        <absatz zahl="(3a)">
+          <satz zahl="1">Das Bundesministerium des Innern und für Heimat soll nach Prüfung durch das Bundesamt für Sicherheit in der Informationstechnik für Fälle, in denen der Nachweis der Identität durch einen elektronischen Identitätsnachweis nach § <verweis norm="§ 18">18</verweis> dieses Gesetzes, nach § <verweis norm="§ 12">12</verweis> des eID-Karte-Gesetzes oder nach § <verweis norm="§ 78">78</verweis> Absatz 5 des Aufenthaltsgesetzes erbracht wurde, für die spätere Authentisierung des Inhabers des elektronischen Identitätsnachweises auch andere Authentisierungsmittel befristet zulassen.</satz>
+          <satz zahl="2">Das Bundesministerium des Innern und für Heimat gibt die Zulassung und die Dauer der Befristung im Bundesanzeiger bekannt.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Sperrlistenbetreiber nach § <verweis norm="§ 7">7</verweis> Abs. 4 Satz 2 stellt jedem Diensteanbieter über jederzeit öffentlich erreichbare Kommunikationsverbindungen eine für ihn errechnete, aktuelle Liste bereit, die ausschließlich die Sperrmerkmale von Personalausweisen mit gesperrtem elektronischen Identitätsnachweis enthält (Sperrliste).</satz>
+          <satz zahl="2">Die Diensteanbieter rufen die für sie errechnete Sperrliste regelmäßig ab und gleichen sie im Rahmen des elektronischen Identitätsnachweises lokal mit zu akzeptierenden Personalausweisen ab.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die zuständige Personalausweisbehörde hat unverzüglich zur Aktualisierung der Sperrliste die Sperrsumme des Personalausweises an den Sperrlistenbetreiber nach § <verweis norm="§ 7">7</verweis> Absatz 4 Satz 2 zu übermitteln, wenn sie Kenntnis erlangt von
+          <nummer zahl="1.">dem Abhandenkommen eines Personalausweises mit elektronischem Identitätsnachweis,</nummer>
+          <nummer zahl="2.">dem Versterben eines Ausweisinhabers oder</nummer>
+          <nummer zahl="3.">der Ungültigkeit eines nicht im Besitz der Behörde befindlichen Ausweises nach § <verweis norm="§ 28">28</verweis> Absatz 1 oder Absatz 2.</nummer>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Der Personalausweisinhaber kann durch Mitteilung des Sperrkennworts an den Sperrlistenbetreiber nach § <verweis norm="§ 7">7</verweis> Abs. 4 Satz 2 eine sofortige Sperrung des elektronischen Identitätsnachweises veranlassen.</satz>
+          <satz zahl="2">Davon unberührt bleibt die Pflicht, den Verlust oder das Abhandenkommen des Personalausweises der Personalausweisbehörde nach § <verweis norm="§ 27">27</verweis> Abs. 1 Nr. 3 anzuzeigen.</satz>
+        </absatz>
+        <absatz zahl="(7)">Der Sperrlistenbetreiber nach § <verweis norm="§ 7">7</verweis> Abs. 4 Satz 2 stellt den Personalausweisbehörden für die Fälle nach Absatz 5 und den Personalausweisinhabern für die Fälle nach Absatz 6 einen Sperrdienst über jederzeit öffentlich erreichbare Kommunikationsverbindungen zur Verfügung.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Teilt nach erfolgter Sperrung nach Absatz 5 der Personalausweisinhaber das Wiederauffinden seines Personalausweises unter den Voraussetzungen des § <verweis norm="§ 9">9</verweis> Absatz 1 Satz 6 und unter Vorlage seines Personalausweises mit oder bittet er nach einer Sperrung nach Absatz 6 unter den Voraussetzungen des § <verweis norm="§ 9">9</verweis> Absatz 1 Satz 6 und unter Vorlage seines Personalausweises um Entsperrung, so ersucht die Personalausweisbehörde den Sperrlistenbetreiber nach § <verweis norm="§ 7">7</verweis> Absatz 4 Satz 2 um Löschung des Sperreintrags zu diesem Personalausweis.</satz>
+          <satz zahl="2">Die Pflicht des Personalausweisinhabers, den Ausweis bei Wiederauffinden nach § <verweis norm="§ 27">27</verweis> Abs. 1 Nr. 3 vorzulegen, bleibt hiervon unberührt.</satz>
+        </absatz>
+        <absatz zahl="(9)">Der Zeitpunkt der Meldung des Abhandenkommens eines Ausweises ist von der Personalausweisbehörde oder Polizeibehörde zu dokumentieren und der ausstellenden Personalausweisbehörde mitzuteilen.</absatz>
+      </text>
+    </norm>
+    <norm id="10a">
+      <bezeichnung>§ 10a</bezeichnung>
+      <titel>Einrichtung des elektronischen Identitätsnachweises mit einem mobilen Endgerät</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Auf elektronische Veranlassung durch den Ausweisinhaber übermittelt der Ausweishersteller die Daten nach § <verweis norm="§ 5">5</verweis> Absatz 5a aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises in einem sicheren Verfahren auf ein elektronisches Speicher- und Verarbeitungsmedium in einem mobilen Endgerät.</satz>
+          <satz zahl="2">Der Ausweisinhaber weist seine Identität gegenüber dem Ausweishersteller mit einem elektronischen Identitätsnachweis nach § <verweis norm="§ 18">18</verweis> nach.</satz>
+          <satz zahl="3">Ferner hat der Ausweishersteller Maßnahmen gegen eine missbräuchliche Verwendung der Daten im Anschluss an die Übermittlung der Daten auf das elektronische Speicher- und Verarbeitungsmedium in dem mobilen Endgerät vorzusehen.</satz>
+          <satz zahl="4">Der Ausweisinhaber ist auf seine Pflichten nach § <verweis norm="§ 27">27</verweis> Absatz 2 sowie darauf hinzuweisen, dass das mobile Endgerät hinsichtlich der in seinem elektronischen Speicher- und Verarbeitungsmedium nach Absatz 1 gespeicherten Daten mit besonderer Sorgfalt zu behandeln ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Gültigkeitsdauer eines elektronischen Identitätsnachweises nach § <verweis norm="§ 18">18</verweis> Absatz 2 Satz 1 Nummer 2 auf Grundlage einer Übermittlung der Daten nach Absatz 1 beträgt fünf Jahre.</satz>
+          <satz zahl="2">Eine Verlängerung der Gültigkeitsdauer ist nicht zulässig.</satz>
+          <satz zahl="3">Durch Rechtsverordnung nach § <verweis norm="§ 34">34</verweis> Satz 1 Nummer 8a kann eine kürzere Gültigkeitsdauer festgelegt werden.</satz>
+          <satz zahl="4">Eine Übermittlung nach Absatz 1 Satz 1 kann mehrfach durchgeführt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Im Zuge der Übermittlung nach Absatz 1 Satz 1 erzeugt der Ausweishersteller einen neuen Sperrschlüssel sowie eine neue Sperrsumme und übermittelt diese Daten sowie den letzten Tag der Gültigkeit an den Sperrlistenbetreiber. § <verweis norm="§ 10">10</verweis> Absatz 4 und Absatz 6 Satz 1 gilt entsprechend.</satz>
+          <satz zahl="2">Der Ausweisinhaber kann die Daten auf dem mobilen Endgerät selbst löschen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Werden die auf das elektronische Speicher- und Verarbeitungsmedium des mobilen Endgeräts übermittelten Daten nach Absatz 1 Satz 1 unrichtig, darf ein elektronischer Identitätsnachweis nach § <verweis norm="§ 18">18</verweis> Absatz 2 Satz 1 Nummer 2 nicht durchgeführt werden.</satz>
+          <satz zahl="2">Vor einer weiteren Nutzung ist erneut eine Übermittlung nach Absatz 1 unter Verwendung des elektronischen Speicher- und Verarbeitungsmediums des Personalausweises mit den richtigen Daten durchzuführen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Auf elektronischen Antrag des Ausweisinhabers hat der Ausweishersteller diesem Auskunft zu erteilen darüber, jeweils zu welchem Datum und zu welcher Uhrzeit eine Übermittlung nach Absatz 1 Satz 1 der Daten des Personalausweises des Ausweisinhabers auf ein elektronisches Speicher- und Verarbeitungsmedium in einem mobilen Endgerät durchgeführt wurde, sowie über jeweils den letzten Tag der Gültigkeitsdauer, das Sperrkennwort und den Hersteller und die Modellbezeichnung des mobilen Endgeräts.</satz>
+          <satz zahl="2">Zur Identifizierung der antragstellenden Person hat der Ausweishersteller zur Person des Ausweisinhabers einen elektronischen Identitätsnachweis nach § <verweis norm="§ 18">18</verweis> durchzuführen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Informationspflichten</titel>
+      <text>
+        <absatz zahl="(1)">Auf Verlangen des Personalausweisinhabers hat die Personalausweisbehörde ihm Einsicht in die im elektronischen Speicher- und Verarbeitungsmedium des Personalausweises gespeicherten auslesbaren Daten zu gewähren.</absatz>
+        <absatz zahl="(2)">(weggefallen)</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Personalausweisbehörde hat die antragstellende Person bei Antragstellung über den elektronischen Identitätsnachweis nach § <verweis norm="§ 18">18</verweis>, einschließlich des elektronischen Identitätsnachweises mit einem mobilen Endgerät, und das Vor-Ort-Auslesen nach § <verweis norm="§ 18a">18a</verweis> sowie über Maßnahmen zu unterrichten, die erforderlich sind, um die Sicherheit der Nutzung des elektronischen Identitätsnachweises zu gewährleisten.</satz>
+          <satz zahl="2">Sie hat der antragstellenden Person die Übergabe von entsprechendem Informationsmaterial anzubieten, in dem auch auf die Möglichkeit einer Sperrung nach § <verweis norm="§ 10">10</verweis> Absatz 6 hingewiesen wird.</satz>
+        </absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Personalausweisbehörden, die Kenntnis von dem Abhandenkommen eines Ausweises erlangen, haben die zuständige Personalausweisbehörde, die ausstellende Personalausweisbehörde und eine Polizeibehörde unverzüglich in Kenntnis zu setzen; eine Polizeibehörde, die anderweitig Kenntnis vom Abhandenkommen eines Ausweises erlangt, hat die zuständige und die ausstellende Personalausweisbehörde unverzüglich zu unterrichten.</satz>
+          <satz zahl="2">Dabei sollen Angaben zum Familiennamen, den Vornamen, zur Seriennummer, zur ausstellenden Personalausweisbehörde, zum Ausstellungsdatum und zur Gültigkeitsdauer des Ausweises übermittelt werden.</satz>
+          <satz zahl="3">Die Polizeibehörde hat die Einstellung in die polizeiliche Sachfahndung vorzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Stellt eine nicht zuständige Personalausweisbehörde nach § <verweis norm="§ 8">8</verweis> Abs. 4 einen Ausweis aus, so hat sie der zuständigen Personalausweisbehörde den Familiennamen, die Vornamen, den Tag und Ort der Geburt, die ausstellende Personalausweisbehörde, das Ausstellungsdatum, die Gültigkeitsdauer und die Seriennummer des Ausweises zu übermitteln.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Schaltet eine Personalausweisbehörde den elektronischen Identitätsnachweis eines Personalausweises ein, so hat sie unverzüglich die ausstellende Personalausweisbehörde davon in Kenntnis zu setzen.</satz>
+          <satz zahl="2">Das Gleiche gilt für den Ausweishersteller im Falle der elektronischen Beantragung des nachträglichen Einschaltens der Funktion zum elektronischen Identitätsnachweis.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Form und Verfahren der Datenerfassung, -prüfung und -übermittlung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Datenübermittlung von den Personalausweisbehörden an den Ausweishersteller zum Zweck der Ausweisherstellung, insbesondere die Übermittlung sämtlicher Ausweisantragsdaten, erfolgt durch Datenübertragung.</satz>
+          <satz zahl="2">Die Datenübertragung kann auch über Vermittlungsstellen erfolgen.</satz>
+          <satz zahl="3">Die beteiligten Stellen haben dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen, die insbesondere die Vertraulichkeit und Unversehrtheit der Daten sowie die Feststellbarkeit der übermittelnden Stelle gewährleisten; im Falle der Nutzung allgemein zugänglicher Netze sind Verschlüsselungsverfahren anzuwenden, die dem jeweiligen Stand der Technik entsprechen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zur Aufnahme und elektronischen Erfassung des Lichtbilds nach § <verweis norm="§ 9">9</verweis> Absatz 3 Satz 3 Nummer 2 und der Fingerabdrücke, deren Qualitätssicherung sowie zur Übermittlung der Ausweisantragsdaten von der Personalausweisbehörde an den Ausweishersteller dürfen ausschließlich solche technischen Systeme und Bestandteile eingesetzt werden, die den Anforderungen der Rechtsverordnung nach § <verweis norm="§ 34">34</verweis> Satz 1 Nummer 3 entsprechen.</satz>
+          <satz zahl="2">Die Einhaltung der Anforderungen ist vom Bundesamt für Sicherheit in der Informationstechnik gemäß der Rechtsverordnung nach § <verweis norm="§ 34">34</verweis> Satz 1 Nummer 4 festzustellen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13" status="weggefallen">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Umgang mit personenbezogenen Daten</titel>
+    </gliederung>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Erhebung und Verwendung personenbezogener Daten</titel>
+      <text>Die Erhebung und Verwendung personenbezogener Daten aus dem Ausweis oder mithilfe des Ausweises darf ausschließlich erfolgen durch
+        <nummer zahl="1.">zur Identitätsfeststellung berechtigte Behörden nach Maßgabe der §§ <verweis norm="§ 15">15</verweis> bis <verweis norm="§ 17">17</verweis>,</nummer>
+        <nummer zahl="2.">öffentliche Stellen und nichtöffentliche Stellen nach Maßgabe der §§ <verweis norm="§ 18">18</verweis> bis <verweis norm="§ 20">20</verweis>.</nummer>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Automatisierter Abruf und automatisierte Speicherung durch zur Identitätsfeststellung berechtigte Behörden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zur Identitätsfeststellung berechtigte Behörden dürfen den Ausweis nicht zum automatisierten Abruf personenbezogener Daten verwenden.</satz>
+          <satz zahl="2">Abweichend von Satz 1 dürfen Polizeibehörden und -dienststellen des Bundes und der Länder, die Behörden der Zollverwaltung sowie die Steuerfahndungsstellen der Länder den Ausweis im Rahmen ihrer Aufgaben und Befugnisse zum automatisierten Abruf personenbezogener Daten verwenden, die zu folgenden Zwecken im polizeilichen Fahndungsbestand gespeichert sind:
+            <nummer zahl="1.">Grenzkontrolle,</nummer>
+            <nummer zahl="2.">Fahndung oder Aufenthaltsfeststellung zum Zweck der Strafverfolgung, Strafvollstreckung oder der Abwehr von Gefahren für die öffentliche Sicherheit oder</nummer>
+            <nummer zahl="3.">der zollamtlichen Überwachung im Rahmen der polizeilichen Beobachtung.</nummer>
+          </satz>
+          <satz zahl="3">Über Abrufe, die zu keiner Feststellung geführt haben, dürfen, vorbehaltlich gesetzlicher Regelungen, die gemäß Absatz 2 erlassen werden, keine personenbezogenen Aufzeichnungen gefertigt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">In den Fällen des Absatzes 1 dürfen personenbezogene Daten, soweit gesetzlich nichts anderes bestimmt ist, beim automatisierten Lesen des Ausweises nicht in Dateien gespeichert werden; dies gilt auch für Abrufe aus dem polizeilichen Fahndungsbestand, die zu einer Feststellung geführt haben.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Echtheitsprüfung und Identitätsprüfung; Verarbeitung von Personalausweisdaten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Soweit die Polizeivollzugsbehörden, die Zollverwaltung, die Steuerfahndungsstellen der Länder sowie die Personalausweis-, Pass- und Meldebehörden die Echtheit des Personalausweises oder die Identität des Inhabers nach anderen Rechtsvorschriften überprüfen dürfen, sind sie befugt, zum Zweck der Überprüfung der Echtheit des Personalausweises oder der Identität des Ausweisinhabers
+            <nummer zahl="1.">die auf dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises gespeicherten biometrischen und sonstigen Daten zu verarbeiten,</nummer>
+            <nummer zahl="2.">die benötigten biometrischen Daten beim Personalausweisinhaber zu erheben und</nummer>
+            <nummer zahl="3.">die biometrischen Daten miteinander zu vergleichen.</nummer>
+          </satz>
+          <satz zahl="2">Echtheits- oder Identitätskontrollen über öffentliche Kommunikationswege sind unzulässig.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die in Absatz 1 Satz 1 genannten Behörden dürfen Daten, die sie im Rahmen einer Identitätsfeststellung aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises verarbeitet haben, mit Ausnahme der biometrischen Daten zur Verarbeitung in einem Datenverarbeitungssystem automatisiert speichern, sofern sie dazu durch ein Gesetz oder auf Grund eines Gesetzes berechtigt sind.</satz>
+          <satz zahl="2">Im Übrigen sind die nach Absatz 1 Satz 1 erhobenen Daten unverzüglich nach Beendigung der Prüfung der Echtheit des Personalausweises oder der Identität des Ausweisinhabers zu löschen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Verarbeitung der sichtbaren Daten des Personalausweises</titel>
+      <text>
+        <absatz zahl="(1)">Die in § <verweis norm="§ 16">16</verweis> Absatz 1 Satz 1 genannten Behörden dürfen die auf dem Personalausweis sichtbar aufgedruckten Daten durch nicht automatisierte Verfahren erheben und verwenden, sofern sie dazu durch ein Gesetz oder auf Grund eines Gesetzes berechtigt sind.</absatz>
+        <absatz zahl="(2)">Können die Daten aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises nach § <verweis norm="§ 16">16</verweis> Absatz 1 Satz 1 nicht ausgelesen werden, dürfen die dort genannten Behörden die Daten der maschinenlesbaren Zone nach § <verweis norm="§ 5">5</verweis> Absatz 2 Satz 2 automatisiert auslesen und unter den Voraussetzungen des § <verweis norm="§ 16">16</verweis> Absatz 2 speichern. § <verweis norm="§ 16">16</verweis> Absatz 1 Satz 2, Absatz 2 Satz 2 gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Elektronischer Identitätsnachweis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Personalausweisinhaber, der mindestens 13 Jahre alt ist, kann den elektronischen Identitätsnachweis dazu verwenden, seine Identität gegenüber öffentlichen und nichtöffentlichen Stellen elektronisch nachzuweisen.</satz>
+          <satz zahl="2">Dies gilt auch dann, wenn er für eine andere Person, ein Unternehmen oder eine Behörde handelt.</satz>
+          <satz zahl="3">Abweichend von Satz 1 ist der elektronische Identitätsnachweis ausgeschlossen, wenn die Voraussetzungen des § <verweis gesetz="VwVfG" normgeber="de-bund" norm="§ 3a">3a</verweis> Abs. 1 des Verwaltungsverfahrensgesetzes, des § <verweis gesetz="AO" normgeber="de-bund" norm="§ 87a">87a</verweis> Abs. 1 Satz 1 der Abgabenordnung oder des § <verweis norm="§ 36a">36a</verweis> Abs. 1 des Ersten Buches Sozialgesetzbuch nicht vorliegen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der elektronische Identitätsnachweis erfolgt durch Übermittlung von Daten
+            <nummer zahl="1.">aus dem elektronischen Speicher- und Verarbeitungsmedium des Personalausweises oder</nummer>
+            <nummer zahl="2.">aus einem elektronischen Speicher- und Verarbeitungsmedium in einem mobilen Endgerät.</nummer>
+          </satz>
+          <satz zahl="2">Dabei sind dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen, die insbesondere die Vertraulichkeit und Unversehrtheit der Daten gewährleisten.</satz>
+          <satz zahl="3">Im Falle der Nutzung allgemein zugänglicher Netze sind Verschlüsselungsverfahren anzuwenden.</satz>
+          <satz zahl="4">Die Nutzung des elektronischen Identitätsnachweises durch eine andere Person als den Personalausweisinhaber ist unzulässig.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Sperrmerkmal und die Angabe, ob der elektronische Identitätsnachweis gültig ist, sind zur Überprüfung, ob ein gesperrter oder abgelaufener elektronischer Identitätsnachweis vorliegt, immer zu übermitteln.</satz>
+          <satz zahl="2">Folgende weitere Daten können übermittelt werden:
+            <nummer zahl="1.">Familienname,</nummer>
+            <nummer zahl="1a.">Geburtsname,</nummer>
+            <nummer zahl="2.">Vornamen,</nummer>
+            <nummer zahl="3.">Doktorgrad,</nummer>
+            <nummer zahl="4.">Tag der Geburt,</nummer>
+            <nummer zahl="5.">Ort der Geburt,</nummer>
+            <nummer zahl="6.">Anschrift,</nummer>
+            <nummer zahl="6a.">im amtlichen Gemeindeverzeichnis verwendeter eindeutiger Gemeindeschlüssel,</nummer>
+            <nummer zahl="6b.">Abkürzung für die Staatsangehörigkeit,</nummer>
+            <nummer zahl="7.">Dokumentenart,</nummer>
+            <nummer zahl="7a.">letzter Tag der Gültigkeitsdauer,</nummer>
+            <nummer zahl="8.">dienste- und kartenspezifisches Kennzeichen,</nummer>
+            <nummer zahl="9.">Abkürzung „D“ für Bundesrepublik Deutschland,</nummer>
+            <nummer zahl="10.">Angabe, ob ein bestimmtes Alter über- oder unterschritten wird,</nummer>
+            <nummer zahl="11.">Angabe, ob ein Wohnort dem abgefragten Wohnort entspricht, und</nummer>
+            <nummer zahl="12.">Ordensname, Künstlername.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Daten werden nur übermittelt, wenn der Diensteanbieter ein gültiges Berechtigungszertifikat an den Inhaber des elektronischen Identitätsnachweises übermittelt und dieser in der Folge seine Geheimnummer eingibt.</satz>
+          <satz zahl="2">Der Diensteanbieter muss dem Inhaber des elektronischen Identitätsnachweises vor dessen Eingabe der Geheimnummer die Gelegenheit bieten, die folgenden Daten einzusehen:
+            <nummer zahl="1.">Name, Anschrift und E-Mail-Adresse des Diensteanbieters,</nummer>
+            <nummer zahl="2.">Kategorien der zu übermittelnden Daten nach Absatz 3 Satz 2,</nummer>
+            <nummer zahl="3.">(weggefallen)</nummer>
+            <nummer zahl="4.">Hinweis auf die für den Diensteanbieter zuständigen Stellen, die die Einhaltung der Vorschriften zum Datenschutz kontrollieren,</nummer>
+            <nummer zahl="5.">letzter Tag der Gültigkeitsdauer des Berechtigungszertifikats.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(5)">Die Übermittlung ist auf die im Berechtigungszertifikat genannten Datenkategorien beschränkt.</absatz>
+        <absatz zahl="(6)">Personalausweisbehörden dürfen im Rahmen der Änderung der Anschrift auf dem elektronischen Speicher- und Verarbeitungsmedium nach einer elektronischen Anmeldung gemäß § <verweis gesetz="BMG" normgeber="de-bund" norm="§ 23a">23a</verweis> des Bundesmeldegesetzes einen elektronischen Identitätsnachweis durchführen und hierzu ein hoheitliches Berechtigungszertifikat verwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="18a">
+      <bezeichnung>§ 18a</bezeichnung>
+      <titel>Vor-Ort-Auslesen von Ausweisdaten unter Anwesenden</titel>
+      <text>
+        <absatz zahl="(1)">Der Ausweisinhaber kann seinen Personalausweis ferner dazu verwenden, die in § <verweis norm="§ 18">18</verweis> Absatz 3 Satz 2 genannten Daten zum Zwecke der medienbruchfreien Übernahme von Formulardaten unter Anwesenden zu übermitteln.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Vor dem Vor-Ort-Auslesen der Daten ist der Vor-Ort-Diensteanbieter verpflichtet, anhand des Personalausweises per Lichtbildabgleich zu prüfen, ob die den Personalausweis vorlegende Person der Ausweisinhaber ist.</satz>
+          <satz zahl="2">Die Daten werden nur übermittelt, wenn der Vor-Ort-Anbieter mit Einverständnis des Ausweisinhabers die Zugangsnummer ausliest und diese zusammen mit einem gültigen Vor-Ort-Zertifikat an das Speicher- und Verarbeitungsmedium des Personalausweises übermittelt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Speicherung im Rahmen des elektronischen Identitätsnachweises</titel>
+      <text>
+        <absatz zahl="(1)">Die Speicherung eines Sperrmerkmals ist ausschließlich zulässig
+          <nummer zahl="1.">in der Sperrliste nach § <verweis norm="§ 10">10</verweis> Abs. 4 Satz 1 oder</nummer>
+          <nummer zahl="2.">
+            <satz zahl="1">vorübergehend beim Diensteanbieter zur Prüfung, ob der Personalausweis in den Sperrlisten nach § <verweis norm="§ 10">10</verweis> Abs. 4 Satz 1 aufgeführt ist; die Daten sind nach der Prüfung unverzüglich zu löschen.</satz>
+            <satz zahl="2">Zur Ermöglichung auch wiederholter Prüfungen, ob der Personalausweis in den Sperrlisten nach § <verweis norm="§ 10">10</verweis> Absatz 4 Satz 1 aufgeführt ist, erfolgt bei einem Diensteanbieter, der eine Identifizierung nach dem Geldwäschegesetz, der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73), dem Vertrauensdienstegesetz oder dem Telekommunikationsgesetz durchführt, abweichend hiervon die Löschung eines gespeicherten Sperrmerkmals erst nach Ablauf einer Frist von einer Woche ab dem Speicherbeginn.</satz>
+          </nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Ausweishersteller speichert zur Durchführung des Auskunftsanspruchs nach § <verweis norm="§ 10a">10a</verweis> Absatz 5 Satz 1 zu jeder Übermittlung nach § <verweis norm="§ 10a">10a</verweis> Absatz 1 Satz 1 das dienste- und kartenspezifische Kennzeichen jeweils für das elektronische Speicher- und Verarbeitungsmedium des Personalausweises und des mobilen Endgeräts sowie das Datum und die Uhrzeit der Einrichtung, den letzten Tag der Gültigkeitsdauer, die Sperrsumme, das Sperrkennwort und den Hersteller und die Modellbezeichnung des mobilen Endgeräts.</satz>
+          <satz zahl="2">Die in Satz 1 genannten Daten sind spätestens einen Monat nach Ablauf der Gültigkeitsdauer des elektronischen Identitätsnachweises mit einem mobilen Endgerät zu löschen.</satz>
+          <satz zahl="3">Im Übrigen ist eine Speicherung des Sperrkennworts und der Sperrsumme zum elektronischen Identitätsnachweis mit dem Personalausweis ausschließlich im Personalausweisregister nach § <verweis norm="§ 23">23</verweis> Absatz 3 Nummer 12 und im Melderegister zulässig.</satz>
+        </absatz>
+        <absatz zahl="(3)">Eine zentrale, alle Sperrkennwörter oder alle Sperrmerkmale umfassende Speicherung ist unzulässig.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Daten, die im Rahmen der Durchführung des elektronischen Identitätsnachweises aus technischen Gründen oder zum Abgleich mit der Sperrliste an den Diensteanbieter übermittelt werden, dürfen nur für den Zeitraum der Übermittlung gespeichert werden.</satz>
+          <satz zahl="2">Die Verarbeitung der Daten nach § <verweis norm="§ 18">18</verweis> Abs. 3 Satz 2 bleibt hiervon unberührt.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Speicherung der nach § <verweis norm="§ 18">18</verweis> Absatz 3 Satz 2 oder nach § <verweis norm="§ 18a">18a</verweis> übermittelten Daten ist zulässig zum Zwecke der Anlegung oder Änderung eines elektronischen Benutzerkontos.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Übernahme der nach § <verweis norm="§ 18">18</verweis> Absatz 3 Satz 2 oder nach § <verweis norm="§ 18a">18a</verweis> übermittelten Daten in ein elektronisches Formular und deren Speicherung sind zulässig, soweit und solange die Speicherung zur Wahrnehmung der Geschäftszwecke des Diensteanbieters erforderlich ist.</satz>
+          <satz zahl="2">Zulässig ist auch, das Formular mit einem dauerhaften elektronischen Vermerk des Inhalts zu versehen, dass sich der Ausweisinhaber beim Ausfüllen des Formulars nach § <verweis norm="§ 18">18</verweis> oder nach § <verweis norm="§ 18a">18a</verweis> identifiziert hat.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19a">
+      <bezeichnung>§ 19a</bezeichnung>
+      <titel>Speicherung durch Identifizierungsdiensteanbieter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Identifizierungsdiensteanbieter darf die personenbezogenen Daten des Ausweisinhabers ausschließlich zum Zwecke der bei ihm in Auftrag gegebenen Identifizierung sowie nach § <verweis norm="§ 19">19</verweis> Absatz 6 zum Ausfüllen eines elektronischen Formulars verwenden, das ihm hierfür von seinem Auftraggeber zur Verfügung gestellt wurde.</satz>
+          <satz zahl="2">Das Anbringen eines elektronischen Vermerks nach § <verweis norm="§ 19">19</verweis> Absatz 6 Satz 2 ist zulässig.</satz>
+          <satz zahl="3">Gesetzliche Aufzeichnungspflichten bleiben unberührt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Identifizierungsdiensteanbieter hat die personenbezogenen Daten des Ausweisinhabers zu löschen, sobald die Identifizierung abgeschlossen und gegebenenfalls das elektronische Formular sowie die auf Grund gesetzlicher Aufzeichnungspflichten aufgezeichneten Daten an den Auftraggeber übermittelt wurden.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Verwendung durch öffentliche und nichtöffentliche Stellen</titel>
+      <text>
+        <absatz zahl="(1)">Der Inhaber kann den Ausweis bei öffentlichen und nichtöffentlichen Stellen als Identitätsnachweis und Legitimationspapier verwenden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Ausweis darf nur vom Ausweisinhaber oder von anderen Personen mit Zustimmung des Ausweisinhabers in der Weise abgelichtet werden, dass die Ablichtung eindeutig und dauerhaft als Kopie erkennbar ist.</satz>
+          <satz zahl="2">Andere Personen als der Ausweisinhaber dürfen die Kopie nicht an Dritte weitergeben.</satz>
+          <satz zahl="3">Werden durch Ablichtung personenbezogene Daten aus dem Personalausweis erhoben oder verarbeitet, so darf die datenerhebende oder -verarbeitende Stelle dies nur mit Einwilligung des Ausweisinhabers tun.</satz>
+          <satz zahl="4">Die Vorschriften des allgemeinen Datenschutzrechts über die Erhebung und Verwendung personenbezogener Daten bleiben unberührt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Seriennummern dürfen nicht mit Hilfe automatisierter Verfahren zum Abruf oder zur Verknüpfung personenbezogener Daten verwendet werden.</satz>
+          <satz zahl="2">Abweichend hiervon dürfen die Seriennummern mit Hilfe automatisierter Verfahren zum Abruf verwenden
+            <nummer zahl="1.">die Personalausweisbehörden zur Erfüllung ihrer Aufgaben,</nummer>
+            <nummer zahl="2.">die Polizeibehörden des Bundes und der Länder, der Militärische Abschirmdienst, der Bundesnachrichtendienst, die Verfassungsschutzbehörden des Bundes und der Länder, die Steuerfahndungsdienststellen der Länder, die Behörden der Zollverwaltung zur Klärung,
+              <litera buchstabe="a)">wer Inhaber des Personalausweises ist für den Fall, dass eine ausländische öffentliche Stelle die Seriennummer des Personalausweises übermittelt hat und anhand der übrigen von der ausländischen Stelle übermittelten Daten eine Feststellung des Ausweisinhabers nicht möglich ist,</litera>
+              <litera buchstabe="b)">ob der Personalausweis durch einen Nichtberechtigten genutzt wird oder</litera>
+              <litera buchstabe="c)">ob der Personalausweis für ungültig erklärt oder abhandengekommen ist.</litera>
+            </nummer>
+Der Ausweishersteller hat öffentlichen Stellen auf deren Verlangen die ausstellende Behörde mitzuteilen.
+          </satz>
+          <satz zahl="3">Nichtöffentliche Stellen dürfen die Seriennummern, die Sperrkennwörter und die Sperrmerkmale nicht so verwenden, dass mit ihrer Hilfe ein automatisierter Abruf personenbezogener Daten oder eine Verknüpfung von Dateien möglich ist.</satz>
+          <satz zahl="4">Dies gilt nicht für den Abgleich von Sperrmerkmalen durch Diensteanbieter zum Zweck der Überprüfung, ob ein elektronischer Identitätsnachweis gesperrt ist.</satz>
+        </absatz>
+        <absatz zahl="(3a)">
+          <satz zahl="1">Öffentliche Stellen dürfen, wenn dies durch ein Gesetz oder auf Grund eines Gesetzes bestimmt ist, mit Zustimmung des Personalausweisinhabers zur Prüfung der Identität des Personalausweisinhabers
+            <nummer zahl="1.">die auf dem elektronischen Speicher- und Verarbeitungsmedium gespeicherten Daten nach § <verweis norm="§ 5">5</verweis> Absatz 4 Satz 2 und die Daten, die zur Überprüfung der Echtheit des Personalausweises erforderlich sind, sowie das auf dem elektronischen Speicher- und Verarbeitungsmedium gespeicherte Lichtbild auslesen und</nummer>
+            <nummer zahl="2.">von den ausgelesenen Daten ausschließlich das Lichtbild, die Daten nach § <verweis norm="§ 5">5</verweis> Absatz 4 Satz 2 Nummer 1 bis 3, 6, 7 sowie die Daten, die zur Überprüfung der Echtheit des Personalausweises erforderlich sind, verwenden.</nummer>
+          </satz>
+          <satz zahl="2">Anlässlich der Datenverarbeitung nach Satz 1 überprüft die verarbeitende öffentliche Stelle die Echtheit des Personalausweises.</satz>
+          <satz zahl="3">Von den nach Satz 1 Nummer 1 ausgelesenen Daten sind die Daten nach Satz 1 Nummer 2 von der verarbeitenden öffentlichen Stelle unverzüglich nach Beendigung der Prüfung der Identität des Inhabers, die übrigen Daten unverzüglich nach dem Auslesen zu löschen, soweit dies nicht durch Gesetz oder auf Grund eines Gesetzes abweichend geregelt ist.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Beförderungsunternehmen dürfen personenbezogene Daten aus der maschinenlesbaren Zone des Personalausweises elektronisch nur auslesen und verarbeiten, soweit sie auf Grund internationaler Abkommen oder Einreisebestimmungen zur Mitwirkung an Kontrolltätigkeiten im internationalen Reiseverkehr und zur Übermittlung personenbezogener Daten verpflichtet sind.</satz>
+          <satz zahl="2">Biometrische Daten dürfen nicht ausgelesen werden.</satz>
+          <satz zahl="3">Die Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung dieser Pflichten nicht mehr erforderlich sind.</satz>
+        </absatz>
+        <absatz zahl="(4a)">Abweichend von Absatz 4 dürfen Luftfahrtunternehmen sowie die in § <verweis gesetz="LuftVG" normgeber="de-bund" norm="§ 19e">19e</verweis> Absatz 8 des Luftverkehrsgesetzes genannten Stellen personenbezogene Daten sowohl aus der maschinenlesbaren Zone des Personalausweises als auch aus dem Chip des Personalausweises unter den Voraussetzungen des § <verweis gesetz="LuftVG" normgeber="de-bund" norm="§ 19e">19e</verweis> des Luftverkehrsgesetzes auslesen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Zum Zwecke des Jugendschutzes und mit Einwilligung des Ausweisinhabers dürfen die in § <verweis norm="§ 5">5</verweis> Absatz 4 Satz 2 Nummer 6 und 7 genannten Daten aus der maschinenlesbaren Zone des Personalausweises erhoben werden, um das Alter des Ausweisinhabers und die Gültigkeit des Ausweises zu überprüfen.</satz>
+          <satz zahl="2">Eine Speicherung der Daten ist unzulässig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Abschnitt 4</bezeichnung>
+      <titel>Hoheitliche Berechtigungszertifikate; Berechtigungen; elektronische Signaturen</titel>
+    </gliederung>
+    <norm id="20a">
+      <bezeichnung>§ 20a</bezeichnung>
+      <titel>Hoheitliche Berechtigungszertifikate</titel>
+      <text>
+        <absatz zahl="(1)">Zur Identitätsfeststellung berechtigte Behörden erhalten hoheitliche Berechtigungszertifikate, die ausschließlich für die hoheitliche Tätigkeit der Identitätsfeststellung zu verwenden sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Personalausweisbehörden und der Ausweishersteller erhalten hoheitliche Berechtigungszertifikate.</satz>
+          <satz zahl="2">Umfang und Inhalt der in Satz 1 genannten hoheitlichen Berechtigungszertifikate bestimmen sich durch die auf Grund dieses Gesetzes den Personalausweisbehörden und dem Ausweishersteller jeweils zugewiesenen Zuständigkeiten.</satz>
+        </absatz>
+        <absatz zahl="(3)">Das Bundesamt für Sicherheit in der Informationstechnik erhält hoheitliche Berechtigungszertifikate zur Qualitätssicherung anhand von Testausweisen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die nach § <verweis gesetz="EBDIG" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 2 Satz 1 Nummer 1 Buchstabe f des Gesetzes über die Europäische Brieftasche für die Digitale Identität benannten Stellen erhalten hoheitliche Berechtigungszertifikate.</satz>
+          <satz zahl="2">Umfang und Inhalt der hoheitlichen Berechtigungszertifikate bestimmen sich nach den in § <verweis gesetz="EBDIG" normgeber="de-bund" norm="§ 20">20</verweis> Absatz 1 des Gesetzes über die Europäische Brieftasche für die Digitale Identität zugewiesenen Aufgaben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Berechtigungen für Diensteanbieter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Um Daten im Wege des elektronischen Identitätsnachweises anzufragen, benötigen Diensteanbieter eine Berechtigung.</satz>
+          <satz zahl="2">Die Berechtigung lässt datenschutzrechtliche Vorschriften unberührt.</satz>
+          <satz zahl="3">Das Vorliegen einer Berechtigung ist durch die Vergabe von Berechtigungszertifikaten technisch abzusichern.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Berechtigung wird auf Antrag erteilt.</satz>
+          <satz zahl="2">Die antragstellende Person muss die Daten nach § <verweis norm="§ 18">18</verweis> Absatz 4 Satz 2 Nummer 1, 2 und 4 angeben.</satz>
+          <satz zahl="3">Die Berechtigung ist zu erteilen, wenn
+            <nummer zahl="1.">der Diensteanbieter seine Identität gegenüber der Vergabestelle für Berechtigungszertifikate nachweist,</nummer>
+            <nummer zahl="2.">der Diensteanbieter das dem Antrag zu Grunde liegende Interesse an einer Berechtigung, insbesondere zur geplanten organisationsbezogenen Nutzung, darlegt,</nummer>
+            <nummer zahl="3.">der Diensteanbieter die Einhaltung des betrieblichen Datenschutzes versichert und</nummer>
+            <nummer zahl="4.">der Vergabestelle für Berechtigungszertifikate keine Anhaltspunkte für eine missbräuchliche Verwendung der Daten vorliegen.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Berechtigung ist zu befristen.</satz>
+          <satz zahl="2">Die Gültigkeitsdauer darf einen Zeitraum von drei Jahren nicht überschreiten.</satz>
+          <satz zahl="3">Die Berechtigung darf nur von dem im Berechtigungszertifikat angegebenen Diensteanbieter verwendet werden.</satz>
+          <satz zahl="4">Sie wird auf Antrag wiederholt erteilt.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Berechtigung ist zurückzunehmen, wenn der Diensteanbieter diese durch Angaben erwirkt hat, die in wesentlicher Beziehung unrichtig oder unvollständig waren.</satz>
+          <satz zahl="2">Sie ist zu widerrufen, wenn sie nicht oder nicht im gleichen Umfang hätte erteilt werden dürfen.</satz>
+          <satz zahl="3">Die Berechtigung soll zurückgenommen oder widerrufen werden, wenn die für den Diensteanbieter zuständige Datenschutzaufsichtsbehörde die Rücknahme oder den Widerruf verlangt, weil Tatsachen die Annahme rechtfertigen, dass der Diensteanbieter die auf Grund der Nutzung des Berechtigungszertifikates erhaltenen personenbezogenen Daten in unzulässiger Weise verarbeitet oder nutzt.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Mit Bekanntgabe der Rücknahme oder des Widerrufs der Berechtigung darf der Diensteanbieter vorhandene Berechtigungszertifikate nicht mehr verwenden.</satz>
+          <satz zahl="2">Dies gilt nicht, solange und soweit die sofortige Vollziehung (§ <verweis norm="§ 30">30</verweis>) ausgesetzt worden ist.</satz>
+        </absatz>
+        <absatz zahl="(6)">Der Diensteanbieter hat Änderungen der Angaben nach § <verweis norm="§ 18">18</verweis> Absatz 4 Satz 2 Nummer 1 und 4 der Vergabestelle für Berechtigungszertifikate unverzüglich mitzuteilen.</absatz>
+        <absatz zahl="(7)">Öffentliche Stellen anderer Mitgliedstaaten der Europäischen Union sind berechtigt, Daten im Wege des elektronischen Identitätsnachweises anzufragen.</absatz>
+        <absatz zahl="(8)">Die Vergabestelle für Berechtigungszertifikate führt ein Register über die erteilten Berechtigungen.</absatz>
+      </text>
+    </norm>
+    <norm id="21a">
+      <bezeichnung>§ 21a</bezeichnung>
+      <titel>Vor-Ort-Berechtigung für Vor-Ort-Diensteanbieter</titel>
+      <text>Um Ausweisdaten nach § <verweis norm="§ 18a">18a</verweis> unter Anwesenden vor Ort auslesen zu dürfen, benötigen Vor-Ort-Diensteanbieter eine Vor-Ort-Berechtigung einschließlich eines Vor-Ort-Zertifikats. § <verweis norm="§ 21">21</verweis> gilt hierfür entsprechend.</text>
+    </norm>
+    <norm id="21b">
+      <bezeichnung>§ 21b</bezeichnung>
+      <titel>Berechtigung für Identifizierungsdiensteanbieter</titel>
+      <text>
+        <absatz zahl="(1)">Wer als Identifizierungsdiensteanbieter die Funktion des elektronischen Identitätsnachweises nach § <verweis norm="§ 18">18</verweis> Absatz 2 Satz 1 in Verbindung mit § <verweis norm="§ 19">19</verweis> Absatz 6 nutzen möchte, um Identifizierungsdienstleistungen für Dritte zu erbringen, bedarf einer Berechtigung.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Berechtigung ist zu erteilen, wenn der Identifizierungsdiensteanbieter
+            <nummer zahl="1.">durch technisch-organisatorische Maßnahmen die Einhaltung der in § <verweis norm="§ 19a">19a</verweis> enthaltenen Vorgaben gewährleistet und</nummer>
+            <nummer zahl="2.">die weiteren Anforderungen an Datenschutz und Datensicherheit nach der Rechtsverordnung nach § <verweis norm="§ 34">34</verweis> Satz 1 Nummer 7 erfüllt.</nummer>
+          </satz>
+          <satz zahl="2">Im Übrigen gilt § <verweis norm="§ 21">21</verweis> entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Elektronische Signatur</titel>
+      <text>
+        <satz zahl="1">Der Personalausweis kann als qualifizierte elektronische Signaturerstellungseinheit im Sinne des Artikels <verweis norm="Art. 3">3</verweis> Nummer 23 der Verordnung (EU) Nr. 910/2014 ausgestaltet werden.</satz>
+        <satz zahl="2">Die Zertifizierung nach Artikel <verweis norm="Art. 30">30</verweis> der Verordnung (EU) Nr. 910/2014 erfolgt durch das Bundesamt für Sicherheit in der Informationstechnik.</satz>
+        <satz zahl="3">Die Vorschriften des Vertrauensdienstegesetzes bleiben unberührt.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Abschnitt 5</bezeichnung>
+      <titel>Personalausweisregister; Speicherungsvorschriften</titel>
+    </gliederung>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Personalausweisregister</titel>
+      <text>
+        <absatz zahl="(1)">Die Personalausweisbehörden führen Personalausweisregister.</absatz>
+        <absatz zahl="(2)">Das Personalausweisregister dient der Durchführung dieses Gesetzes, insbesondere
+          <nummer zahl="1.">der Ausstellung der Ausweise und der Feststellung ihrer Echtheit und</nummer>
+          <nummer zahl="2.">der Identitätsfeststellung der Person, die den Ausweis besitzt oder für die er ausgestellt ist.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Das Personalausweisregister darf neben dem Lichtbild, der Unterschrift des Ausweisinhabers und verfahrensbedingten Bearbeitungsvermerken ausschließlich folgende Daten enthalten:
+          <nummer zahl="1.">Familienname und Geburtsname,</nummer>
+          <nummer zahl="2.">Vornamen,</nummer>
+          <nummer zahl="3.">Doktorgrad,</nummer>
+          <nummer zahl="4.">Tag der Geburt,</nummer>
+          <nummer zahl="5.">Ort der Geburt,</nummer>
+          <nummer zahl="6.">Größe,</nummer>
+          <nummer zahl="7.">Farbe der Augen,</nummer>
+          <nummer zahl="8.">Anschrift,</nummer>
+          <nummer zahl="9.">Staatsangehörigkeit,</nummer>
+          <nummer zahl="9a.">Identifikationsnummer nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 139b">139b</verweis> der Abgabenordnung,</nummer>
+          <nummer zahl="10.">Familienname, Vornamen, Tag der Geburt und Unterschrift des gesetzlichen Vertreters,</nummer>
+          <nummer zahl="11.">Seriennummer,</nummer>
+          <nummer zahl="12.">Sperrkennwort und Sperrsumme,</nummer>
+          <nummer zahl="13.">letzter Tag der Gültigkeitsdauer,</nummer>
+          <nummer zahl="14.">ausstellende Behörde,</nummer>
+          <nummer zahl="14a.">die örtlich zuständige Personalausweisbehörde, wenn diese nicht mit der ausstellenden Personalausweisbehörde identisch ist,</nummer>
+          <nummer zahl="15.">Vermerke über Anordnungen nach § <verweis norm="§ 6">6</verweis> Absatz 7 und Maßnahmen nach § <verweis norm="§ 6a">6a</verweis> Absatz 1 bis 3,</nummer>
+          <nummer zahl="16.">(weggefallen)</nummer>
+          <nummer zahl="17.">E-Mail-Adresse, sofern der Personalausweisinhaber in die Speicherung einwilligt,</nummer>
+          <nummer zahl="18.">Ordensname, Künstlername,</nummer>
+          <nummer zahl="19.">den Nachweis über eine erteilte Ermächtigung nach § <verweis norm="§ 8">8</verweis> Absatz 4 Satz 2 und</nummer>
+          <nummer zahl="20.">lichtbildaufnehmende Stelle.</nummer>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Personenbezogene Daten im Personalausweisregister sind mindestens bis zur Ausstellung eines neuen Ausweises, höchstens jedoch bis zu fünf Jahre nach dem Ablauf der Gültigkeit des Ausweises, auf den sie sich beziehen, zu speichern und dann zu löschen.</satz>
+          <satz zahl="2">Für die Personalausweisbehörde nach § <verweis norm="§ 7">7</verweis> Abs. 2 bei der Wahrnehmung konsularischer Aufgaben beträgt die Frist 30 Jahre.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die zuständige Personalausweisbehörde führt den Nachweis über Personalausweise, für die sie eine Ermächtigung nach § <verweis norm="§ 8">8</verweis> Abs. 4 Satz 2 erteilt hat.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Wird eine andere als die ausstellende Personalausweisbehörde örtlich zuständig, darf sie die in Absatz 3 genannten und zur Wahrnehmung ihrer Aufgaben erforderlichen Daten mit Ausnahme der biometrischen Daten speichern.</satz>
+          <satz zahl="2">Absatz 4 gilt entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Verwendung im Personalausweisregister gespeicherter Daten</titel>
+      <text>
+        <absatz zahl="(1)">Die Personalausweisbehörden dürfen personenbezogene Daten nur nach Maßgabe dieses Gesetzes, anderer Gesetze oder Rechtsverordnungen erheben oder verwenden.</absatz>
+        <absatz zahl="(1a)">Personalausweisbehörden dürfen anderen Personalausweisbehörden im automatisierten Verfahren Daten des Personalausweisregisters übermitteln oder Daten aus Personalausweisregistern, die in Zuständigkeit anderer Personalausweisbehörden geführt werden, abrufen, sofern dies zur Wahrnehmung ihrer Pflichten erforderlich ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Personalausweisbehörden dürfen anderen Behörden auf deren Ersuchen Daten aus dem Personalausweisregister übermitteln, wenn
+            <nummer zahl="1.">die ersuchende Behörde auf Grund von Gesetzen oder Rechtsverordnungen berechtigt ist, solche Daten zu erhalten,</nummer>
+            <nummer zahl="2.">die ersuchende Behörde ohne Kenntnis der Daten nicht in der Lage wäre, eine ihr obliegende Aufgabe zu erfüllen, und</nummer>
+            <nummer zahl="3.">die ersuchende Behörde die Daten bei dem Betroffenen nicht oder nur mit unverhältnismäßig hohem Aufwand erheben kann oder wenn nach der Art der Aufgabe, zu deren Erfüllung die Daten erforderlich sind, von einer solchen Datenerhebung abgesehen werden muss.</nummer>
+          </satz>
+          <satz zahl="2">Hinsichtlich der Daten, die auch im Melderegister gespeichert sind, müssen die im Bundesmeldegesetz enthaltenen Beschränkungen beachtet werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die ersuchende Behörde trägt die Verantwortung dafür, dass die Voraussetzungen des Absatzes 2 vorliegen.</satz>
+          <satz zahl="2">Ein Ersuchen nach Absatz 2 darf nur von Bediensteten gestellt werden, die vom Behördenleiter dazu besonders ermächtigt sind.</satz>
+          <satz zahl="3">Die ersuchende Behörde hat den Anlass des Ersuchens und die Herkunft der übermittelten Daten und Unterlagen zu dokumentieren.</satz>
+          <satz zahl="4">Wird die Personalausweisbehörde vom Bundesamt für Verfassungsschutz, den Landesbehörden für Verfassungsschutz, dem Militärischen Abschirmdienst, dem Bundesnachrichtendienst, dem Bundeskriminalamt oder dem Generalbundesanwalt oder der Generalbundesanwältin um die Übermittlung von Daten ersucht, so hat die ersuchende Behörde den Familiennamen, die Vornamen und die Anschrift des Betroffenen unter Hinweis auf den Anlass der Übermittlung aufzuzeichnen.</satz>
+          <satz zahl="5">Die Aufzeichnungen sind gesondert aufzubewahren, durch technische und organisatorische Maßnahmen zu sichern und am Ende des Kalenderjahres, das dem Jahr der Übermittlung folgt, zu vernichten.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Daten des Personalausweisregisters und des Melderegisters dürfen zur Berichtigung des jeweils anderen Registers verwendet werden.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Datenübertragung und automatisierter Abruf von Lichtbildern</titel>
+      <text>
+        <absatz zahl="(1)">In den Fällen des § <verweis norm="§ 24">24</verweis> Abs. 2 dürfen personenbezogene Daten auch durch Datenübertragung übermittelt werden. § <verweis norm="§ 12">12</verweis> Abs. 1 Satz 3 gilt entsprechend.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Ordnungsbehörden dürfen das Lichtbild zum Zweck der Verfolgung von Verkehrsordnungswidrigkeiten im automatisierten Verfahren abrufen, wenn die Personalausweisbehörde auf andere Weise nicht erreichbar ist und ein weiteres Abwarten den Ermittlungszweck gefährden würde.</satz>
+          <satz zahl="2">Zuständig für den Abruf sind die Polizeivollzugsbehörden auf Ebene der Landkreise und kreisfreien Städte, die durch Landesrecht bestimmt werden.</satz>
+          <satz zahl="3">Die abrufende Behörde trägt die Verantwortung dafür, dass die Voraussetzungen der Absätze 1 und 2 Satz 1 vorliegen.</satz>
+          <satz zahl="4">Die Polizeibehörden des Bundes und der Länder, der Militärische Abschirmdienst, der Bundesnachrichtendienst, die Verfassungsschutzbehörden des Bundes und der Länder, Steuerfahndungsdienststellen der Länder, die Behörden der Zollverwaltung dürfen das Lichtbild zur Erfüllung ihrer Aufgaben im automatisierten Verfahren abrufen.</satz>
+          <satz zahl="5">Ferner dürfen die zur Ausstellung
+            <nummer zahl="1.">des Führerscheins,</nummer>
+            <nummer zahl="2.">des Fahrerqualifizierungsnachweises oder</nummer>
+            <nummer zahl="3.">der Fahrerkarte</nummer>
+zuständigen Behörden das Lichtbild sowie die Unterschrift der antragstellenden Person im automatisierten Verfahren abrufen, wenn die antragstellende Person zuvor im Rahmen der Online-Beantragung in die elektronische Übermittlung eingewilligt hat.
+          </satz>
+          <satz zahl="6">Die abrufende Behörde trägt die Verantwortung dafür, dass die Voraussetzungen des Absatzes 1 vorliegen.</satz>
+          <satz zahl="7">Alle Abrufe sind von den beteiligten Behörden so zu protokollieren, dass eine Kontrolle der Zulässigkeit der Abrufe möglich ist.</satz>
+          <satz zahl="8">Abrufe nach den Sätzen 4 und 5 werden nur von der abrufenden Behörde protokolliert.</satz>
+          <satz zahl="9">Die Protokolle enthalten:</satz>
+          <satz zahl="10">
+            <nummer zahl="1.">die nach § <verweis norm="§ 4">4</verweis> Absatz 1 der Pass- und Personalausweisdatenabrufverordnung verwendeten Auswahldaten bei Abrufen nach den Sätzen 4 und 5, in anderen Fällen den Familiennamen, Vornamen sowie den Tag und den Ort der Geburt der Person, deren Lichtbild abgerufen wurde,</nummer>
+            <nummer zahl="2.">Tag und Uhrzeit des Abrufs,</nummer>
+            <nummer zahl="3.">die Bezeichnung der am Abruf beteiligten Stellen,</nummer>
+            <nummer zahl="4.">die Angabe der abrufenden und der den Abruf anordnenden Person sowie</nummer>
+            <nummer zahl="5.">das Aktenzeichen.</nummer>
+          </satz>
+          <satz zahl="11">§ <verweis norm="§ 24">24</verweis> Abs. 3 Satz 5 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">Bei der Einrichtung eines automatisierten Abrufverfahrens hat die abrufberechtigte Stelle durch geeignete technische und organisatorische Maßnahmen nach den Artikeln <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 24">24</verweis>, <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 25">25</verweis> und <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 32">32</verweis> der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2; L 74 vom 4.3.2021, S. 35), nach § <verweis gesetz="BDSG" normgeber="de-bund" norm="§ 64">64</verweis> des Bundesdatenschutzgesetzes und nach den entsprechenden landesgesetzlichen Regelungen sicherzustellen, dass Daten nur von hierzu befugten Personen automatisiert abgerufen werden können.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die für einen zentralen Personalausweisregisterdatenbestand zuständige Stelle oder die Personalausweisbehörde trifft Maßnahmen nach den Artikeln <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 24">24</verweis>, <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 25">25</verweis> und <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 32">32</verweis> der Verordnung (EU) 2016/679, insbesondere durch den Einsatz von Verschlüsselungstechnik und von Authentifizierungsverfahren, um den Datenschutz und die Datensicherheit zu gewährleisten.</satz>
+          <satz zahl="2">Bei Zweifeln an der Identität der abrufenden Stelle unterbleibt der automatisierte Abruf.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Sonstige Speicherung personenbezogener Daten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Beantragung, Ausstellung und Aushändigung von Ausweisen dürfen nicht zum Anlass genommen werden, die dafür erforderlichen Angaben und biometrischen Merkmale außer bei den ausstellenden Personalausweisbehörden nach § <verweis norm="§ 7">7</verweis> Abs. 1 und 2 nach den Vorgaben der §§ <verweis norm="§ 23">23</verweis> bis <verweis norm="§ 25">25</verweis> zu speichern.</satz>
+          <satz zahl="2">Entsprechendes gilt für die zur Ausstellung des Ausweises erforderlichen Antragsunterlagen sowie für personenbezogene Datenträger.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die bei der Personalausweisbehörde gespeicherten Fingerabdrücke sind spätestens nach Aushändigung des Personalausweises an die antragstellende Person zu löschen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eine zentrale, alle Seriennummern umfassende Speicherung darf nur bei dem Ausweishersteller und ausschließlich zum Nachweis des Verbleibs der Ausweise erfolgen.</satz>
+          <satz zahl="2">Abgesehen von der Sperrsumme und dem letzten Tag der Gültigkeit der jeweiligen elektronischen Identitätsnachweise sowie den weiteren in § <verweis norm="§ 19">19</verweis> Absatz 2 genannten Daten ist die Speicherung sonstiger personenbezogener Daten der antragstellenden Person bei dem Ausweishersteller unzulässig, soweit sie nicht ausschließlich und vorübergehend der Herstellung des Ausweises dient; die Angaben sind anschließend zu löschen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Eine bundesweite Datenbank der biometrischen Merkmale wird nicht errichtet.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Abschnitt 6</bezeichnung>
+      <titel>Pflichten des Ausweisinhabers; Ungültigkeit und Entziehung des Ausweises</titel>
+    </gliederung>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Pflichten des Ausweisinhabers</titel>
+      <text>
+        <absatz zahl="(1)">Der Ausweisinhaber ist verpflichtet, der Personalausweisbehörde unverzüglich
+          <nummer zahl="1.">den Ausweis vorzulegen, wenn eine Eintragung unrichtig ist,</nummer>
+          <nummer zahl="2.">auf Verlangen den alten Ausweis beim Empfang eines neuen Ausweises abzugeben,</nummer>
+          <nummer zahl="3.">den Verlust des Ausweises und sein Wiederauffinden anzuzeigen und im Falle des Wiederauffindens diesen vorzulegen,</nummer>
+          <nummer zahl="4.">anzuzeigen, wenn er auf Grund freiwilliger Verpflichtung in die Streitkräfte oder einen vergleichbaren bewaffneten Verband eines ausländischen Staates, dessen Staatsangehörigkeit er besitzt, eingetreten ist und</nummer>
+          <nummer zahl="5.">im Falle der Ausgabe des Personalausweiseses im Wege des Versands anzuzeigen, wenn die Sendung unbefugt geöffnet worden ist oder den Personalausweis nicht enthält oder wenn der Personalausweis beschädigt ist oder eine Angabe auf dem Personalausweis unrichtig ist.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Personalausweisinhaber hat zumutbare Maßnahmen zu treffen, damit keine andere Person Kenntnis von der Geheimnummer erlangt.</satz>
+          <satz zahl="2">Die Geheimnummer darf insbesondere nicht auf dem Personalausweis vermerkt oder in anderer Weise zusammen mit diesem aufbewahrt sowie im Fall des elektronischen Identitätsnachweises mit einem mobilen Endgerät nicht auf diesem gespeichert werden.</satz>
+          <satz zahl="3">Ist dem Personalausweisinhaber bekannt, dass die Geheimnummer Dritten zur Kenntnis gelangt ist, soll er diese unverzüglich ändern oder die Funktion des elektronischen Identitätsnachweises sperren lassen.</satz>
+          <satz zahl="4">Satz 3 gilt entsprechend für den Fall, dass dem Personalausweisinhaber bekannt wird, dass die Geheimnummer eines elektronischen Identitätsnachweises mit einem mobilen Endgerät Dritten zur Kenntnis gelangt ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Personalausweisinhaber soll durch technische und organisatorische Maßnahmen gewährleisten, dass der elektronische Identitätsnachweis gemäß § <verweis norm="§ 18">18</verweis> nur in einer Umgebung eingesetzt wird, die nach dem jeweiligen Stand der Technik als sicher anzusehen ist.</satz>
+          <satz zahl="2">Dabei soll er insbesondere solche technischen Systeme und Bestandteile einsetzen, die vom Bundesamt für Sicherheit in der Informationstechnik als für diesen Einsatzzweck sicher bewertet werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Ungültigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Ein Ausweis ist ungültig, wenn
+          <nummer zahl="1.">er eine einwandfreie Feststellung der Identität des Ausweisinhabers nicht zulässt oder verändert worden ist,</nummer>
+          <nummer zahl="2.">Eintragungen nach diesem Gesetz fehlen oder – mit Ausnahme der Angaben über die Anschrift oder Größe – unzutreffend sind,</nummer>
+          <nummer zahl="3.">die Gültigkeitsdauer abgelaufen ist oder</nummer>
+          <nummer zahl="4.">gegen den Ausweisinhaber eine Anordnung im Sinne des § <verweis norm="§ 6a">6a</verweis> Absatz 2 ergangen ist und er den Geltungsbereich dieses Gesetzes verlassen hat.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Eine Personalausweisbehörde hat einen Ausweis für ungültig zu erklären, wenn die Voraussetzungen für seine Erteilung nicht vorgelegen haben oder nachträglich weggefallen sind.</absatz>
+        <absatz zahl="(3)">Störungen der Funktionsfähigkeit des elektronischen Speicher- und Verarbeitungsmediums berühren nicht die Gültigkeit des Personalausweises.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Sicherstellung und Einziehung</titel>
+      <text>
+        <absatz zahl="(1)">Ein nach § <verweis norm="§ 28">28</verweis> Abs. 1 oder Abs. 2 ungültiger Ausweis kann eingezogen werden.</absatz>
+        <absatz zahl="(2)">Ein Ausweis kann sichergestellt werden, wenn
+          <nummer zahl="1.">eine Person ihn unberechtigt besitzt oder</nummer>
+          <nummer zahl="2.">Tatsachen die Annahme rechtfertigen, dass die Voraussetzungen für eine Einziehung nach Absatz 1 vorliegen, oder</nummer>
+          <nummer zahl="3.">eine Entziehung im Sinne des § <verweis norm="§ 6a">6a</verweis> Absatz 2 ergangen ist oder Tatsachen die Annahme rechtfertigen, dass ein Entziehungsgrund im Sinne des § <verweis norm="§ 6a">6a</verweis> Absatz 2 vorliegt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Eine Sicherstellung oder Einziehung ist schriftlich zu bestätigen.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Sofortige Vollziehung</titel>
+      <text>Widerspruch und Anfechtungsklage gegen die Anordnung, dass der Ausweis nicht zum Verlassen Deutschlands berechtigt (§ <verweis norm="§ 6">6</verweis> Abs. 7), gegen die Entziehung des Ausweises und die Ausstellung eines Ersatz-Personalausweises (§ <verweis norm="§ 6a">6a</verweis>), gegen die Aufhebung der Berechtigung (§ <verweis norm="§ 21">21</verweis> Abs. 5), gegen die Einziehung (§ <verweis norm="§ 29">29</verweis> Abs. 1) und gegen die Sicherstellung des Ausweises (§ <verweis norm="§ 29">29</verweis> Abs. 2) haben keine aufschiebende Wirkung.</text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Abschnitt 7</bezeichnung>
+      <titel>Gebühren und Auslagen; Bußgeldvorschriften</titel>
+    </gliederung>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Gebühren und Auslagen; Verordnungsermächtigung</titel>
+      <text>
+        <absatz zahl="(1)">Für individuell zurechenbare öffentliche Leistungen nach diesem Gesetz und den auf diesem Gesetz beruhenden Rechtsverordnungen erheben die Personalausweisbehörden Gebühren und Auslagen nach den Absätzen 2 und 3.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Gebühr soll die mit der individuell zurechenbaren öffentlichen Leistung verbundenen Kosten aller an der Leistung Beteiligten decken.</satz>
+          <satz zahl="2">In die Gebühr sind die mit der Leistung regelmäßig verbundenen Auslagen einzubeziehen.</satz>
+          <satz zahl="3">Zur Ermittlung der Gebühr sind die Kosten, die nach betriebswirtschaftlichen Grundsätzen als Einzel- und Gemeinkosten zurechenbar und ansatzfähig sind, insbesondere Personal- und Sachkosten sowie kalkulatorische Kosten, zu Grunde zu legen.</satz>
+          <satz zahl="4">Zu den Gemeinkosten zählen auch die Kosten der Rechts- und Fachaufsicht.</satz>
+          <satz zahl="5">Grundlage der Gebührenermittlung nach den Sätzen 1 bis 4 sind Kosten, die in der Gesamtheit der Länder mit der jeweiligen Leistung verbundenen sind. § <verweis norm="§ 3">3</verweis> Absatz 1 und 2, die §§ <verweis norm="§ 5">5</verweis> bis <verweis norm="§ 7">7</verweis>, <verweis norm="§ 9">9</verweis> Absatz 3 bis <verweis norm="§ 6">6</verweis> und die §§ <verweis norm="§ 10">10</verweis> bis <verweis norm="§ 12">12</verweis> des Bundesgebührengesetzes gelten entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">Das Bundesministerium des Innern und für Heimat wird ermächtigt, für den Bereich der Landesverwaltung durch Rechtsverordnung mit Zustimmung des Bundesrates die gebührenpflichtigen Tatbestände, die Gebührenhöhe und die Auslagenerstattung näher zu bestimmen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Durch Besondere Gebührenverordnung des Auswärtigen Amts nach § <verweis norm="§ 22">22</verweis> Absatz 4 des Bundesgebührengesetzes kann bestimmt werden, dass von den Auslandsvertretungen der Bundesrepublik Deutschland für individuell zurechenbare öffentliche Leistungen nach diesem Gesetz und den auf diesem Gesetz beruhenden Rechtsverordnungen zum Ausgleich von Kaufkraftunterschieden ein Zuschlag erhoben wird.</satz>
+          <satz zahl="2">Der Zuschlag kann bis zu 300 Prozent der Gebühren betragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Ordnungswidrig handelt, wer
+          <nummer zahl="1.">entgegen § <verweis norm="§ 1">1</verweis> Abs. 1 Satz 1, auch in Verbindung mit Abs. 2 Satz 1, einen Ausweis nicht besitzt,</nummer>
+          <nummer zahl="2.">entgegen § <verweis norm="§ 1">1</verweis> Abs. 1 Satz 2, auch in Verbindung mit Abs. 2 Satz 1, einen Ausweis nicht oder nicht rechtzeitig vorlegt oder einen Abgleich mit dem Lichtbild nicht oder nicht rechtzeitig ermöglicht,</nummer>
+          <nummer zahl="3.">entgegen § <verweis norm="§ 9">9</verweis> Abs. 2 Satz 2 einen dort genannten Antrag nicht oder nicht rechtzeitig stellt,</nummer>
+          <nummer zahl="4.">entgegen § <verweis norm="§ 9">9</verweis> Abs. 3 Satz 1, auch in Verbindung mit Absatz 6 Satz 2, eine Angabe nicht richtig macht,</nummer>
+          <nummer zahl="5.">entgegen § <verweis norm="§ 18">18</verweis> Abs. 2 Satz 4 einen elektronischen Identitätsnachweis nutzt,</nummer>
+          <nummer zahl="6.">entgegen § <verweis norm="§ 20">20</verweis> Absatz 2 Satz 2 eine Kopie weitergibt oder</nummer>
+          <nummer zahl="7.">entgegen § <verweis norm="§ 27">27</verweis> Absatz 1 Nummer 3 oder 4 eine Anzeige nicht oder nicht rechtzeitig erstattet.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+          <nummer zahl="1.">ohne Berechtigung nach § <verweis norm="§ 21">21</verweis> Absatz 1 Satz 1 Daten anfragt,</nummer>
+          <nummer zahl="2.">entgegen § <verweis norm="§ 21">21</verweis> Absatz 2 Satz 2, auch in Verbindung mit § <verweis norm="§ 21a">21a</verweis> Satz 2 oder § <verweis norm="§ 21b">21b</verweis> Absatz 2 Satz 2, eine Angabe nicht richtig macht,</nummer>
+          <nummer zahl="3.">entgegen § <verweis norm="§ 21">21</verweis> Absatz 3 Satz 3 oder Absatz 5 Satz 1, jeweils auch in Verbindung mit § <verweis norm="§ 21a">21a</verweis> Satz 2 oder § <verweis norm="§ 21b">21b</verweis> Absatz 2 Satz 2, eine Berechtigung oder ein Berechtigungszertifikat verwendet,</nummer>
+          <nummer zahl="4.">entgegen § <verweis norm="§ 21">21</verweis> Absatz 6, auch in Verbindung mit § <verweis norm="§ 21a">21a</verweis> Satz 2 oder § <verweis norm="§ 21b">21b</verweis> Absatz 2 Satz 2, eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht oder</nummer>
+          <nummer zahl="5.">ohne Berechtigung nach § <verweis norm="§ 21b">21b</verweis> Absatz 1 eine dort genannte Funktion nutzt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 5 sowie des Absatzes 2 Nummer 1, 2, 3 und 5 mit einer Geldbuße bis zu dreißigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu dreitausend Euro geahndet werden.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Bußgeldbehörden</titel>
+      <text>Verwaltungsbehörden im Sinne des § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 36">36</verweis> Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten sind, soweit dieses Gesetz von Bundesbehörden ausgeführt wird,
+        <nummer zahl="1.">in den Fällen des § <verweis norm="§ 32">32</verweis> Absatz 1 Nummer 2 und 5 die Bundespolizeibehörden jeweils für ihren Geschäftsbereich,</nummer>
+        <nummer zahl="2.">in den Fällen des § <verweis norm="§ 32">32</verweis> Abs. 1 Nr. 4 das Auswärtige Amt für Ausweisangelegenheiten im Ausland,</nummer>
+        <nummer zahl="3.">in den Fällen des § <verweis norm="§ 32">32</verweis> Abs. 2 Nr. 1 bis 4 die Vergabestelle für Berechtigungszertifikate nach § <verweis norm="§ 7">7</verweis> Abs. 4 Satz 1.</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>Abschnitt 8</bezeichnung>
+      <titel>Verordnungsermächtigung; Übergangsvorschrift</titel>
+    </gliederung>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Verordnungsermächtigung</titel>
+      <text>
+        <satz zahl="1">Das Bundesministerium des Innern und für Heimat wird ermächtigt, mit Zustimmung des Bundesrates durch Rechtsverordnung
+          <nummer zahl="1.">die Muster der Ausweise zu bestimmen,</nummer>
+          <nummer zahl="2.">die Einzelheiten der technischen Anforderungen an die Speicherung des Lichtbildes und der Fingerabdrücke sowie den Zugriffsschutz auf die im elektronischen Speicher- und Verarbeitungsmedium abgelegten Daten zu regeln,</nummer>
+          <nummer zahl="3.">die Einzelheiten zu regeln
+            <litera buchstabe="a)">über das Verfahren und die technischen Anforderungen für die Aufnahme, die elektronische Erfassung, die Echtheitsbewertung und die Qualitätssicherung des Lichtbilds,</litera>
+            <litera buchstabe="b)">zur sicheren Übermittlung des Lichtbilds an die Personalausweisbehörde sowie zu einer Registrierung und Zertifizierung von Dienstleistern, welche Lichtbilder für die Personalausweisproduktion an die Personalausweisbehörde übermitteln,</litera>
+            <litera buchstabe="c)">über das Verfahren und die technischen Anforderungen für die Aufnahme, die elektronische Erfassung, die Echtheitsbewertung und Qualitätssicherung der Fingerabdrücke, die Reihenfolge der zu speichernden Fingerabdrücke bei Fehlen eines Zeigefingers, ungenügender Qualität des Fingerabdrucks oder Verletzungen der Fingerkuppe und</litera>
+            <litera buchstabe="d)">über die Form und die Einzelheiten für das Verfahren der Übermittlung sämtlicher Ausweisantragsdaten von den Personalausweisbehörden an den Ausweishersteller,</litera>
+          </nummer>
+          <nummer zahl="4.">die Einzelheiten des Prüfverfahrens nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 2 zu regeln,</nummer>
+          <nummer zahl="5.">die Herstellung des Personalausweises und die Übermittlung und Übergabe von Geheimnummer, Entsperrnummer und Sperrkennwort zu regeln,</nummer>
+          <nummer zahl="6.">die Einzelheiten der Aushändigung und den Versand des Personalausweises zu regeln,</nummer>
+          <nummer zahl="6a.">die Einzelheiten zum Einschalten der Funktion zum elektronischen Identitätsnachweis, einschließlich des Verfahrens des nachträglichen Einschaltens der Funktion zum elektronischen Identitätsnachweis durch den Ausweishersteller nach elektronisch gestellter Beantragung, zu regeln,</nummer>
+          <nummer zahl="7.">die Änderung von Daten des Personalausweises wie den Namen oder die Anschrift, einschließlich des Verfahrens der Änderung der Anschrift auf dem elektronischen Speicher- und Verarbeitungsmedium nach einer elektronischen Anmeldung gemäß § <verweis gesetz="BMG" normgeber="de-bund" norm="§ 23a">23a</verweis> des Bundesmeldegesetzes, zu regeln,</nummer>
+          <nummer zahl="8.">die Einzelheiten zur Nutzung des elektronischen Identitätsnachweises und des Vor-Ort-Auslesens zu regeln,</nummer>
+          <nummer zahl="8a.">die Einzelheiten zur Einrichtung und zur Nutzung des elektronischen Identitätsnachweises mit einem mobilen Endgerät, sowie zu den technischen Anforderungen an mobile Endgeräte nach § <verweis norm="§ 2">2</verweis> Absatz 13 zu regeln,</nummer>
+          <nummer zahl="9.">die Einzelheiten
+            <litera buchstabe="a)">der Geheimnummer, einschließlich des Verfahrens des Neusetzens der Geheimnummer durch den Ausweishersteller nach elektronisch gestelltem Antrag,</litera>
+            <litera buchstabe="b)">der Sperrung und Entsperrung des elektronischen Identitätsnachweises durch den Ausweisinhaber sowie</litera>
+            <litera buchstabe="c)">der Speicherung und Löschung der Sperrmerkmale und des Sperrkennworts</litera>
+            <zeilenumbruch/>festzulegen,
+          </nummer>
+          <nummer zahl="10.">die sicherheitstechnischen Rahmenbedingungen festzulegen, die vorliegen müssen, damit öffentliche und private Stellen ein Benutzerkonto nach § <verweis norm="§ 19">19</verweis> Absatz 5 anlegen und betreiben dürfen,</nummer>
+          <nummer zahl="11.">die Einzelheiten der Vergabe der Berechtigungen und Berechtigungszertifikate festzulegen und</nummer>
+          <nummer zahl="12.">die Einzelheiten zur Durchführung von automatisierten Mitteilungen oder von automatisierten Abrufen nach § <verweis norm="§ 25">25</verweis> sowie zur Form und zum Inhalt der zu übermittelnden Daten zu regeln.</nummer>
+        </satz>
+        <satz zahl="2">Rechtsverordnungen nach Satz 1 ergehen im Benehmen mit dem Auswärtigen Amt, Rechtsverordnungen nach Satz 1 Nummer 3 Buchstabe b zusätzlich im Benehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz.</satz>
+        <satz zahl="3">In einer Rechtsverordnung nach Satz 1 Nummer 8a sind Regelungen zu Maßnahmen gegen eine missbräuchliche Verwendung bei der Einrichtung eines elektronischen Identitätsnachweises mit einem mobilen Endgerät vorzusehen.</satz>
+      </text>
+    </norm>
+    <norm id="34a">
+      <bezeichnung>§ 34a</bezeichnung>
+      <titel>Regelungsbefugnisse der Länder</titel>
+      <text>
+        <satz zahl="1">Durch Landesrecht können zentrale Personalausweisregisterdatenbestände zur Speicherung des Lichtbilds und der Unterschrift für die Durchführung eines automatisierten Abrufs des Lichtbilds nach § <verweis norm="§ 25">25</verweis> Absatz 2 Satz 1 und 4 sowie eines automatisierten Abrufs des Lichtbilds und der Unterschrift nach § <verweis norm="§ 25">25</verweis> Absatz 2 Satz 5 eingerichtet werden.</satz>
+        <satz zahl="2">In diesem Fall gelten § <verweis norm="§ 23">23</verweis> Absatz 4, § <verweis norm="§ 25">25</verweis> Absatz 2 Satz 5 bis 8 und § <verweis norm="§ 26">26</verweis> Absatz 4 entsprechend.</satz>
+        <satz zahl="3">Macht ein Land von der Regelungsbefugnis Gebrauch, hat es technisch sicherzustellen, dass die Lichtbilder und Unterschriften vor unbefugtem Zugriff geschützt sind.</satz>
+        <satz zahl="4">Die Lichtbilder und Unterschriften dürfen nur so gespeichert werden, dass keine Verknüpfung mit anderen als für den automatisierten Abruf benötigten Daten ermöglicht wird.</satz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Übergangsvorschrift</titel>
+      <text>Abweichend von § <verweis norm="§ 7">7</verweis> Abs. 2, § <verweis norm="§ 8">8</verweis> Abs. 2, § <verweis norm="§ 10">10</verweis> Abs. 1 Satz 4 und Abs. 2 Satz 2, § <verweis norm="§ 23">23</verweis> Abs. 4 Satz 2 sowie § <verweis norm="§ 31">31</verweis> Abs. 2 ist bis zum 31. Dezember 2012 für Deutsche mit Hauptwohnung im Ausland die Personalausweisbehörde nach § <verweis norm="§ 7">7</verweis> Abs. 1 zuständig, in deren Bezirk er oder sie sich vorübergehend aufhält.</text>
+    </norm>
+  </inhalt>
+</gesetz>

@@ -1,0 +1,1429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Personenstandsgesetz</langtitel>
+    <kurztitel>PStG</kurztitel>
+    <fundstelle>BGBl I 2007, 122</fundstelle>
+    <ausfertigung>2007-02-19</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 8 G v. 8.12.2026 I Nr. 372</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Kapitel 1</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Personenstand, Aufgaben des Standesamts</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Personenstand im Sinne dieses Gesetzes ist die sich aus den Merkmalen des Familienrechts ergebende Stellung einer Person innerhalb der Rechtsordnung einschließlich ihres Namens.</satz>
+          <satz zahl="2">Der Personenstand umfasst Daten über Geburt, Eheschließung, Begründung einer Lebenspartnerschaft und Tod sowie damit in Verbindung stehende familien- und namensrechtliche Tatsachen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die nach Landesrecht für das Personenstandswesen zuständigen Behörden (Standesämter) beurkunden den Personenstand nach Maßgabe dieses Gesetzes; sie wirken bei der Schließung von Ehen mit.</absatz>
+        <absatz zahl="(3)">Die Standesämter erfüllen weitere Aufgaben, die ihnen durch Bundesrecht oder Landesrecht zugewiesen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Standesbeamte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Beurkundungen und Beglaubigungen für Zwecke des Personenstandswesens werden im Standesamt nur von hierzu bestellten Urkundspersonen (Standesbeamten) vorgenommen.</satz>
+          <satz zahl="2">Gleiches gilt für die Ausstellung von Personenstandsurkunden, elektronischen Personenstandsbescheinigungen und sonstigen öffentlichen Urkunden.</satz>
+          <satz zahl="3">Die Zuständigkeit der Notare, anderer Urkundspersonen oder sonstiger Stellen für öffentliche Beurkundungen und Beglaubigungen bleibt unberührt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Bei der Wahrnehmung ihrer Aufgaben als Urkundspersonen sind die Standesbeamten nicht an Weisungen gebunden.</absatz>
+        <absatz zahl="(3)">Zu Standesbeamten dürfen nur nach Ausbildung und Persönlichkeit geeignete Beamte und Angestellte bestellt werden.</absatz>
+        <absatz zahl="(4)">Die Funktionsbezeichnung Standesbeamter wird in weiblicher oder männlicher Form geführt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Kapitel 2</bezeichnung>
+      <titel>Führung der Personenstandsregister</titel>
+    </gliederung>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Personenstandsregister</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Standesamt führt für seinen Zuständigkeitsbereich
+            <nummer zahl="1.">ein Eheregister (§ <verweis norm="§ 15">15</verweis>),</nummer>
+            <nummer zahl="2.">ein Lebenspartnerschaftsregister (§ <verweis norm="§ 17">17</verweis>),</nummer>
+            <nummer zahl="3.">ein Geburtenregister (§ <verweis norm="§ 21">21</verweis>),</nummer>
+            <nummer zahl="4.">ein Sterberegister (§ <verweis norm="§ 31">31</verweis>).</nummer>
+          </satz>
+          <satz zahl="2">Die Registereinträge bestehen aus einem urkundlichen Teil (Haupteintrag und Folgebeurkundungen) und einem Hinweisteil.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Personenstandsregister werden elektronisch geführt.</satz>
+          <satz zahl="2">Die Beurkundungen in den Personenstandsregistern sind jährlich fortlaufend zu nummerieren und mit der Angabe des Familiennamens des zugriffsberechtigten Standesbeamten abzuschließen.</satz>
+          <satz zahl="3">Die Identität der Person, die die Eintragung vornimmt, muss jederzeit erkennbar sein.</satz>
+          <satz zahl="4">Das Programm muss eine automatisierte Suche anhand der in die Personenstandsregister aufzunehmenden Angaben zulassen; die Register müssen jederzeit nach Jahreseinträgen ausgewertet werden können.</satz>
+        </absatz>
+        <absatz zahl="(3)">Den Registereinträgen werden als funktionale Ordnungsmerkmale außerhalb des urkundlichen Teils und des Hinweisteils
+          <nummer zahl="1.">die Daten einer Stilllegung nach § <verweis norm="§ 47">47</verweis> Absatz 4,</nummer>
+          <nummer zahl="2.">die Sperrvermerke nach § <verweis norm="§ 64">64</verweis> und</nummer>
+          <nummer zahl="3.">die Identifikationsnummern nach dem Identifikationsnummerngesetz für die beurkundeten Personen</nummer>
+zugeordnet.
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Sicherungsregister</titel>
+      <text>
+        <absatz zahl="(1)">Die Beurkundungen in einem Personenstandsregister sind nach ihrem Abschluss (§ <verweis norm="§ 3">3</verweis> Abs. 2) in einem weiteren elektronischen Register (Sicherungsregister) zu speichern.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Sicherungsregister ist wie das Personenstandsregister am Ende des Jahres abzuschließen.</satz>
+          <satz zahl="2">Es ist nach Fortführung des Personenstandsregisters zu aktualisieren.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Fortführung der Personenstandsregister</titel>
+      <text>
+        <absatz zahl="(1)">Die Registereinträge sind nach den Vorschriften dieses Gesetzes durch Folgebeurkundungen und Hinweise zu ergänzen und zu berichtigen (Fortführung).</absatz>
+        <absatz zahl="(2)">Folgebeurkundungen sind Einträge, die den Beurkundungsinhalt verändern.</absatz>
+        <absatz zahl="(3)">Hinweise stellen den Zusammenhang zwischen verschiedenen Beurkundungen her, die dieselbe Person, deren Ehegatten, Lebenspartner, Eltern oder Kinder betreffen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Fortführung obliegt dem für die Führung des Personenstandsregisters (§ <verweis norm="§ 3">3</verweis> Abs. 1) zuständigen Standesamt.</satz>
+          <satz zahl="2">Öffentliche Stellen haben diesem Standesamt Anlässe, die zu einer Folgebeurkundung oder zu einem Hinweis führen, mitzuteilen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Für die Fortführung der Personenstandsregister und der Sicherungsregister gelten folgende Fristen:
+          <nummer zahl="1.">für Eheregister und Lebenspartnerschaftsregister 80 Jahre;</nummer>
+          <nummer zahl="2.">für Geburtenregister 110 Jahre;</nummer>
+          <nummer zahl="3.">für Sterberegister 30 Jahre; für Sterberegister des Sonderstandesamts in Bad Arolsen 80 Jahre.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Aktenführung</titel>
+      <text>Dokumente, die einzelne Beurkundungen in den Personenstandsregistern betreffen, werden in besonderen Akten (Sammelakten) aufbewahrt.</text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Aufbewahrung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Personenstandsregister und die Sicherungsregister sind räumlich getrennt voneinander und vor unberechtigtem Zugriff geschützt aufzubewahren.</satz>
+          <satz zahl="2">Zum Schutz vor physischer Vernichtung beider Register durch Naturkatastrophen und Großschadenslagen soll die räumliche Trennung zwischen elektronischem Register und Sicherungsregister mindestens 20 Kilometer betragen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Personenstandsregister sind dauernd aufzubewahren.</satz>
+          <satz zahl="2">Für die Sicherungsregister und die Sammelakten endet die Pflicht zur Aufbewahrung mit Ablauf der in § <verweis norm="§ 5">5</verweis> Absatz 5 für das jeweilige Register genannten Frist.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Nach Ablauf der in § <verweis norm="§ 5">5</verweis> Absatz 5 genannten Fristen sind die entsprechenden Teile der Personenstandsregister, Sicherungsregister und Sammelakten nach den jeweiligen archivrechtlichen Vorschriften den zuständigen öffentlichen Archiven zur Übernahme anzubieten.</satz>
+          <satz zahl="2">Die entsprechenden Registereinträge und Sammelakten sind nach der Übernahme oder Ablehnung der Übernahme durch die Archive im Standesamt zu löschen; dies gilt nicht bei Ablehnung der Übernahme von Personenstandsregistern.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Verlust eines Personenstandsregisters</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Gerät ein Ehe-, Lebenspartnerschafts-, Geburten- oder Sterberegister ganz oder teilweise in Verlust, so ist es auf Grund des Sicherungsregisters wiederherzustellen.</satz>
+          <satz zahl="2">Ein Verlust ist auch dann gegeben, wenn die Daten eines Registereintrags wegen eines nicht zu behebenden technischen Fehlers nicht mehr zu verwenden sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Gerät das Sicherungsregister ganz oder teilweise in Verlust, so ist es auf Grund des Personenstandsregisters wiederherzustellen.</satz>
+          <satz zahl="2">Sind sowohl das Personenstandsregister als auch das Sicherungsregister in Verlust geraten, so sind beide Register durch Neubeurkundung wiederherzustellen.</satz>
+          <satz zahl="3">Die Beurkundungen werden nach amtlicher Ermittlung des Sachverhalts vorgenommen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Sind Eheschließung, Begründung der Lebenspartnerschaft, Geburt oder Tod einer Person mit hinreichender Sicherheit festgestellt, so ist die Neubeurkundung auch dann zulässig, wenn der Inhalt des früheren Eintrags nicht mehr zweifelsfrei festgestellt werden kann.</satz>
+          <satz zahl="2">Der Zeitpunkt der Eheschließung, der Begründung der Lebenspartnerschaft, der Geburt oder des Todes ist hierbei so genau zu bestimmen, wie es nach dem Ergebnis der Ermittlungen möglich ist.</satz>
+        </absatz>
+        <absatz zahl="(4)">War ein Eintrag berichtigt worden, so kann die Neubeurkundung in der Form einer einheitlichen Eintragung, in der die Berichtigungen berücksichtigt sind, vorgenommen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Beurkundungsgrundlagen</titel>
+      <text>
+        <absatz zahl="(1)">Eintragungen in den Personenstandsregistern werden auf Grund von Anzeigen, Anordnungen, Erklärungen, Mitteilungen und eigenen Ermittlungen des Standesamts sowie von Einträgen in anderen Personenstandsregistern, Personenstandsurkunden oder sonstigen öffentlichen Urkunden vorgenommen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist den zur Beibringung von Nachweisen Verpflichteten die Beschaffung öffentlicher Urkunden nicht oder nur mit erheblichen Schwierigkeiten oder unverhältnismäßig hohen Kosten möglich, so können auch andere Urkunden als Beurkundungsgrundlage dienen.</satz>
+          <satz zahl="2">Sind auch diese nicht einfacher zu beschaffen als die erforderlichen öffentlichen Urkunden oder können die für die Beurkundung erheblichen tatsächlichen Behauptungen der Betroffenen weder durch öffentliche noch durch andere Urkunden nachgewiesen werden, so kann der Standesbeamte zum Nachweis dieser Tatsachen Versicherungen an Eides statt der Betroffenen oder anderer Personen verlangen und abnehmen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Auskunfts- und Nachweispflicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die nach diesem Gesetz zur Anzeige Verpflichteten haben die für die Beurkundung des Personenstandsfalls erforderlichen Angaben zu machen und die erforderlichen Nachweise zu erbringen.</satz>
+          <satz zahl="2">Das Standesamt soll auf die Vorlage von Nachweisen verzichten, soweit diese aus Personenstandsregistern oder aus Registern anderer Behörden elektronisch abgerufen werden können.</satz>
+        </absatz>
+        <absatz zahl="(2)">Auskunftspflichtig unter den Voraussetzungen des Absatzes 1 sind weitere Personen, die Angaben zu Tatsachen machen können, die für Beurkundungen in den Personenstandsregistern benötigt werden.</absatz>
+        <absatz zahl="(3)">Werden dem Standesamt mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel versehene elektronische Dokumente übermittelt, so ist die Gültigkeit der Signatur oder des Siegels unter Berücksichtigung des aktuellen Standes der Technik zu prüfen und zu dokumentieren sowie der Beweiswert im Bedarfsfall gemäß § <verweis gesetz="VDG" normgeber="de-bund" norm="§ 13">13</verweis> des Vertrauensdienstegesetzes sicherzustellen.</absatz>
+        <absatz zahl="(4)">Eine Auskunfts- und Nachweispflicht besteht nicht bei einer vertraulichen Geburt nach § <verweis norm="§ 25">25</verweis> Absatz 1 des Schwangerschaftskonfliktgesetzes.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Kapitel 3</bezeichnung>
+      <titel>Eheschließung</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="030010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Zuständigkeit, Anmeldung und Eheschließung</titel>
+    </gliederung>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Zuständigkeit und Standesamtsvorbehalt</titel>
+      <text>
+        <absatz zahl="(1)">Zuständig für die Eheschließung ist jedes deutsche Standesamt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eine religiöse oder traditionelle Handlung, die darauf gerichtet ist, eine der Ehe vergleichbare dauerhafte Bindung zweier Personen zu begründen, von denen eine das 18. Lebensjahr noch nicht vollendet hat, ist verboten.</satz>
+          <satz zahl="2">Das Gleiche gilt für den Abschluss eines Vertrags, der nach den traditionellen oder religiösen Vorstellungen der Partner an die Stelle der Eheschließung tritt.</satz>
+          <satz zahl="3">Die Verbote richten sich gegen Personen, die
+            <nummer zahl="1.">als Geistliche eine solche Handlung vornehmen oder hieran mitwirken,</nummer>
+            <nummer zahl="2.">als Sorgeberechtigte eines Minderjährigen eine solche Handlung veranlassen,</nummer>
+            <nummer zahl="3.">als Volljährige oder Beauftragte einem Vertrag zustimmen, der eine der Ehe vergleichbare dauerhafte Bindung begründet, oder</nummer>
+            <nummer zahl="4.">als anwesende Personen eine solche Handlung bezeugen, soweit ihre Mitwirkung für die Gültigkeit der Handlung nach religiösen Vorschriften, den traditionellen Vorstellungen oder dem Heimatrecht eines der Bindungswilligen als erforderlich angesehen wird.</nummer>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Anmeldung der Eheschließung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Eheschließenden haben die beabsichtigte Eheschließung mündlich oder schriftlich bei einem Standesamt, in dessen Zuständigkeitsbereich einer der Eheschließenden seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt hat, anzumelden.</satz>
+          <satz zahl="2">Hat keiner der Eheschließenden Wohnsitz oder gewöhnlichen Aufenthalt im Inland, so ist das Standesamt, vor dem die Ehe geschlossen werden soll, für die Entgegennahme der Anmeldung zuständig.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Eheschließenden haben bei der Anmeldung der Eheschließung durch öffentliche Urkunden nachzuweisen
+          <nummer zahl="1.">ihren Personenstand,</nummer>
+          <nummer zahl="2.">ihren Wohnsitz oder gewöhnlichen Aufenthalt,</nummer>
+          <nummer zahl="3.">ihre Staatsangehörigkeit,</nummer>
+          <nummer zahl="4.">
+            <satz zahl="1">wenn sie schon verheiratet waren oder eine Lebenspartnerschaft begründet hatten, die letzte Eheschließung oder Begründung der Lebenspartnerschaft sowie die Auflösung dieser Ehe oder Lebenspartnerschaft.</satz>
+            <satz zahl="2">Ist die letzte Ehe oder Lebenspartnerschaft nicht bei einem deutschen Standesamt geschlossen worden, so ist auch die Auflösung etwaiger weiterer Vorehen oder Lebenspartnerschaften nachzuweisen, wenn eine entsprechende Prüfung nicht bereits von einem deutschen Standesamt bei einer früheren Eheschließung oder Begründung einer Lebenspartnerschaft durchgeführt worden ist.</satz>
+          </nummer>
+        </absatz>
+        <absatz zahl="(3)">Das Standesamt hat einen Antrag auf Befreiung von der Beibringung des Ehefähigkeitszeugnisses aufzunehmen und die Entscheidung vorzubereiten; hierfür haben die Eheschließenden auch die Nachweise zu erbringen, die für die Prüfung der Zulässigkeit der Ehe nach anzuwendendem ausländischen Recht erforderlich sind. § <verweis norm="§ 9">9</verweis> gilt entsprechend.</absatz>
+      </text>
+      <fussnoten>(+++ § 12 Abs. 3: Zur Nichtanwendung ab 1.7.2024 vgl. § 12a +++)</fussnoten>
+    </norm>
+    <norm id="12a">
+      <bezeichnung>§ 12a</bezeichnung>
+      <titel>Anmeldung der erneuten Eheschließung nach § 1305 Absatz 2 des Bürgerlichen Gesetzbuchs</titel>
+      <text>§ <verweis norm="§ 12">12</verweis> Absatz 1 und 2 gelten für die Anmeldung einer erneuten Eheschließung nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1305">1305</verweis> Absatz 2 des Bürgerlichen Gesetzbuchs mit der Maßgabe, dass die im Ausland erfolgte Eheschließung mit einer Person, die zu diesem Zeitpunkt das 16. Lebensjahr nicht vollendet hatte, durch öffentliche Urkunden nachzuweisen ist. § <verweis norm="§ 12">12</verweis> Absatz 3 ist nicht anzuwenden.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Prüfung der Ehevoraussetzungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Standesamt, bei dem die Eheschließung angemeldet ist, hat zu prüfen, ob der Eheschließung ein Hindernis entgegensteht.</satz>
+          <satz zahl="2">Reichen die nach § <verweis norm="§ 12">12</verweis> Abs. 2 vorgelegten Urkunden nicht aus, so haben die Eheschließenden weitere Urkunden oder sonstige Nachweise vorzulegen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bestehen konkrete Anhaltspunkte dafür, dass die zu schließende Ehe nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1314">1314</verweis> Abs. 2 des Bürgerlichen Gesetzbuchs aufhebbar wäre, so können die Eheschließenden in dem hierzu erforderlichen Umfang einzeln oder gemeinsam befragt werden; zum Beleg der Angaben kann ihnen die Beibringung geeigneter Nachweise aufgegeben werden.</satz>
+          <satz zahl="2">Wenn diese Mittel nicht zur Aufklärung des Sachverhalts führen, so kann auch eine Versicherung an Eides statt über Tatsachen verlangt werden, die für das Vorliegen oder Nichtvorliegen von Aufhebungsgründen von Bedeutung sind.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Soll die Ehe wegen lebensgefährlicher Erkrankung eines Eheschließenden ohne abschließende Prüfung nach Absatz 1 geschlossen werden, so muss durch ärztliches Zeugnis oder auf andere Weise nachgewiesen werden, dass die Eheschließung nicht aufgeschoben werden kann.</satz>
+          <satz zahl="2">In diesem Fall muss glaubhaft gemacht werden, dass kein Ehehindernis besteht.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Wird bei der Prüfung der Ehevoraussetzungen ein Ehehindernis nicht festgestellt, so teilt das Standesamt den Eheschließenden mit, dass die Eheschließung vorgenommen werden kann; die Mitteilung ist für das Standesamt, das die Eheschließung vornimmt, verbindlich.</satz>
+          <satz zahl="2">Die Eheschließenden sind verpflichtet, Änderungen in ihren die Ehevoraussetzungen betreffenden tatsächlichen Verhältnissen unverzüglich anzuzeigen; die Mitteilung nach Satz 1 wird entsprechend geändert oder aufgehoben.</satz>
+          <satz zahl="3">Sind seit der Mitteilung an die Eheschließenden mehr als sechs Monate vergangen, ohne dass die Ehe geschlossen wurde, so bedarf die Eheschließung erneut der Anmeldung und der Prüfung der Voraussetzungen für die Eheschließung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Eheschließung</titel>
+      <text>
+        <absatz zahl="(1)">Vor der Eheschließung sind die Eheschließenden zu befragen, ob sich seit der Anmeldung ihrer Eheschließung Änderungen in ihren die Ehevoraussetzungen betreffenden tatsächlichen Verhältnissen ergeben haben und ob sie einen Ehenamen bestimmen wollen.</absatz>
+        <absatz zahl="(2)">Die Eheschließung soll in einer der Bedeutung der Ehe entsprechenden würdigen Form, die dem Standesbeamten eine ordnungsgemäße Vornahme seiner Amtshandlung ermöglicht, vorgenommen werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Erklärungen der Eheschließenden, die Ehe miteinander eingehen zu wollen, sind von dem Standesbeamten im Anschluss an die Eheschließung in einer Niederschrift zu beurkunden.</satz>
+          <satz zahl="2">Die Niederschrift muss alle im Eheregister zu beurkundenden Angaben enthalten; sie ist von den Ehegatten, den Zeugen und dem Standesbeamten zu unterschreiben.</satz>
+          <satz zahl="3">Die Niederschrift wird zu den Sammelakten des Eheeintrags genommen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Eintragung in das Eheregister</titel>
+      <text>
+        <absatz zahl="(1)">Im Eheregister werden im Anschluss an die Eheschließung beurkundet
+          <nummer zahl="1.">Tag und Ort der Eheschließung,</nummer>
+          <nummer zahl="2.">die Vornamen und die Familiennamen der Ehegatten, Ort und Tag ihrer Geburt, ihr Geschlecht,</nummer>
+          <nummer zahl="3.">die nach der Eheschließung geführten Vornamen und Familiennamen der Ehegatten.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zum Eheeintrag wird hingewiesen
+          <nummer zahl="1.">auf die Beurkundung der Geburt der Ehegatten,</nummer>
+          <nummer zahl="2.">auf die Staatsangehörigkeit der Ehegatten, wenn sie nicht Deutsche sind und ihre ausländische Staatsangehörigkeit nachgewiesen ist,</nummer>
+          <nummer zahl="3.">auf die Bestimmung eines Ehenamens,</nummer>
+          <nummer zahl="4.">auf das Sachrecht, dem die Namensführung der Ehegatten unterliegt.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Fortführung des Eheregisters</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Fortführung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zum Eheeintrag werden Folgebeurkundungen aufgenommen über
+            <nummer zahl="1.">den Tod des erstverstorbenen Ehegatten,</nummer>
+            <nummer zahl="2.">die Todeserklärung oder die gerichtliche Feststellung der Todeszeit eines Ehegatten und die Aufhebung solcher Beschlüsse sowie die Auflösung der Ehe durch Eheschließung des anderen Ehegatten,</nummer>
+            <nummer zahl="3.">die Aufhebung oder die Scheidung der Ehe,</nummer>
+            <nummer zahl="4.">die Feststellung des Nichtbestehens der Ehe,</nummer>
+            <nummer zahl="5.">jede Änderung des Namens der Ehegatten,</nummer>
+            <nummer zahl="6.">jede sonstige Änderung des Personenstandes, soweit sie Angaben im Eheeintrag betrifft,</nummer>
+            <nummer zahl="7.">Berichtigungen.</nummer>
+          </satz>
+          <satz zahl="2">Auf die Wiederverheiratung oder die Begründung einer Lebenspartnerschaft wird hingewiesen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Eheeintrag wird nicht mehr fortgeführt, wenn nach Absatz 1 Nummer 4 eine Folgebeurkundung über das Nichtbestehen der Ehe eingetragen worden ist.</satz>
+          <satz zahl="2">Wurde zum Eheeintrag eine Folgebeurkundung über die Auflösung der Ehe oder die Todeserklärung oder die gerichtliche Feststellung der Todeszeit eines Ehegatten nach Absatz 1 Nummer 1 bis 3 aufgenommen, ist eine weitere Folgebeurkundung nur über die Änderung des Namens, Berichtigungen sowie in den Fällen des Absatzes 1 Nummer 2 über die Aufhebung eines Beschlusses und die Auflösung der Ehe durch Eheschließung des anderen Ehegatten einzutragen.</satz>
+          <satz zahl="3">Die Änderung der Vornamen oder des Geschlechts ist nicht einzutragen, wenn die Änderung nach § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 3 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag, durch Erklärung nach § <verweis norm="§ 45b">45b</verweis> oder in einem Adoptionsverfahren erfolgt ist.</satz>
+          <satz zahl="4">Für einen Ehegatten, der wieder geheiratet oder eine Lebenspartnerschaft begründet hat, ist nur eine Folgebeurkundung über Berichtigungen nach Absatz 1 Nummer 7 einzutragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Kapitel 4</bezeichnung>
+      <titel>Lebenspartnerschaft</titel>
+    </gliederung>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Fortführung des Lebenspartnerschaftsregisters</titel>
+      <text>
+        <satz zahl="1">Für die Fortführung des Lebenspartnerschaftsregisters gilt § <verweis norm="§ 16">16</verweis> entsprechend.</satz>
+        <satz zahl="2">Zusätzlich ist im Fall der Umwandlung der Lebenspartnerschaft in eine Ehe eine Folgebeurkundung aufzunehmen.</satz>
+        <satz zahl="3">Nach Eintragung dieser Folgebeurkundung wird das Lebenspartnerschaftsregister nicht fortgeführt.</satz>
+      </text>
+    </norm>
+    <norm id="17a">
+      <bezeichnung>§ 17a</bezeichnung>
+      <titel>Umwandlung einer Lebenspartnerschaft in eine Ehe und ihre Beurkundung</titel>
+      <text>
+        <absatz zahl="(1)">Die Lebenspartner haben bei der Umwandlung ihrer Lebenspartnerschaft in eine Ehe das Bestehen der Lebenspartnerschaft durch öffentliche Urkunden nachzuweisen.</absatz>
+        <absatz zahl="(2)">Für die Umwandlung einer Lebenspartnerschaft in eine Ehe gelten die §§ <verweis norm="§ 11">11</verweis> und <verweis norm="§ 12">12</verweis> Absatz 1 und 2 Nummer 1 bis <verweis norm="§ 3">3</verweis> sowie die §§ <verweis norm="§ 14">14</verweis> bis <verweis norm="§ 16">16</verweis> entsprechend.</absatz>
+        <absatz zahl="(3)">Im Eheregister ist zusätzlich der Tag der Begründung der Lebenspartnerschaft zu beurkunden und sind Hinweise darüber aufzunehmen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Kapitel 5</bezeichnung>
+      <titel>Geburt</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="050010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Anzeige und Beurkundung</titel>
+    </gliederung>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Anzeige</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Geburt eines Kindes ist dem Standesamt, in dessen Zuständigkeitsbereich es geboren ist, binnen einer Woche anzuzeigen, und zwar
+            <nummer zahl="1.">von den in § <verweis norm="§ 19">19</verweis> Satz 1 genannten Personen mündlich oder schriftlich, oder</nummer>
+            <nummer zahl="2.">von den in § <verweis norm="§ 20">20</verweis> Satz 1 und 2 genannten Einrichtungen schriftlich.</nummer>
+          </satz>
+          <satz zahl="2">Ist ein Kind tot geboren, so muss die Anzeige spätestens am dritten auf die Geburt folgenden Werktag erstattet werden.</satz>
+          <satz zahl="3">In den Fällen des Satzes 1 Nummer 1 haben die anzeigenden Personen die Geburt des Kindes glaubhaft zu machen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Bei einer vertraulichen Geburt nach § <verweis norm="§ 25">25</verweis> Absatz 1 des Schwangerschaftskonfliktgesetzes sind in der Anzeige auch das Pseudonym der Mutter und die für das Kind gewünschten Vornamen anzugeben.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Anzeige durch Personen</titel>
+      <text>
+        <satz zahl="1">Zur Anzeige sind verpflichtet
+          <nummer zahl="1.">jeder Elternteil des Kindes, wenn er sorgeberechtigt ist,</nummer>
+          <nummer zahl="2.">jede andere Person, die bei der Geburt zugegen war oder von der Geburt aus eigenem Wissen unterrichtet ist.</nummer>
+        </satz>
+        <satz zahl="2">Eine Anzeigepflicht nach Nummer 2 besteht nur, wenn die sorgeberechtigten Eltern an der Anzeige gehindert oder unbekannten Aufenthalts sind.</satz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Anzeige durch Einrichtungen</titel>
+      <text>
+        <satz zahl="1">Bei Geburten in Krankenhäusern und sonstigen Einrichtungen, in denen Geburtshilfe geleistet wird, ist der Träger der Einrichtung zur Anzeige verpflichtet.</satz>
+        <satz zahl="2">Das Gleiche gilt für Geburten in Einrichtungen, die der Unterbringung psychisch Kranker dienen, in Einrichtungen der Träger der Jugendhilfe sowie in Anstalten, in denen eine Freiheitsstrafe, ein Jugendarrest oder eine freiheitsentziehende Maßregel der Besserung und Sicherung vollzogen wird.</satz>
+        <satz zahl="3">Die Anzeigeberechtigung der in § <verweis norm="§ 19">19</verweis> genannten Personen und ihre Auskunftspflicht zu Angaben, die der nach Satz 1 oder 2 zur Anzeige Verpflichtete nicht machen kann, bleiben hiervon unberührt.</satz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Eintragung in das Geburtenregister</titel>
+      <text>
+        <absatz zahl="(1)">Im Geburtenregister werden beurkundet
+          <nummer zahl="1.">die Vornamen und der Geburtsname des Kindes,</nummer>
+          <nummer zahl="2.">Ort sowie Tag, Stunde und Minute der Geburt,</nummer>
+          <nummer zahl="3.">das Geschlecht des Kindes,</nummer>
+          <nummer zahl="4.">die Vornamen und die Familiennamen der Eltern, ihr Geschlecht.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist ein Kind tot geboren, so werden nur die in Absatz 1 Nr. 2 bis 4 vorgeschriebenen Angaben mit dem Zusatz aufgenommen, dass das Kind tot geboren ist.</satz>
+          <satz zahl="2">Auf Wunsch einer Person, der bei Lebendgeburt des Kindes die Personensorge zugestanden hätte, sind auch Angaben nach Absatz 1 Nr. 1 einzutragen.</satz>
+          <satz zahl="3">Hätte die Personensorge bei Lebendgeburt des Kindes beiden Elternteilen zugestanden und führen sie keinen gemeinsamen Familiennamen, so kann ein Familienname für das Kind nur eingetragen werden, wenn sich die Eltern auf den Namen eines Elternteils einigen.</satz>
+        </absatz>
+        <absatz zahl="(2a)">
+          <satz zahl="1">Bei einer vertraulichen Geburt nach § <verweis norm="§ 25">25</verweis> Absatz 1 des Schwangerschaftskonfliktgesetzes werden nur die in Absatz 1 Nummer 1 bis 3 vorgeschriebenen Angaben aufgenommen.</satz>
+          <satz zahl="2">Die zuständige Verwaltungsbehörde bestimmt die Vornamen und den Familiennamen des Kindes.</satz>
+        </absatz>
+        <absatz zahl="(3)">Zum Geburtseintrag wird hingewiesen
+          <nummer zahl="1.">auf die Staatsangehörigkeit der Eltern, wenn sie nicht Deutsche sind und ihre ausländische Staatsangehörigkeit nachgewiesen ist,</nummer>
+          <nummer zahl="2.">bei einem Kind, dessen Eltern miteinander verheiratet sind, auf deren Eheschließung,</nummer>
+          <nummer zahl="3.">auf die Beurkundung der Geburt der Mutter und des Vaters,</nummer>
+          <nummer zahl="4.">auf den Erwerb der deutschen Staatsangehörigkeit des Kindes nach § <verweis gesetz="StAG" normgeber="de-bund" norm="§ 4">4</verweis> Absatz 3 des Staatsangehörigkeitsgesetzes,</nummer>
+          <nummer zahl="5.">auf das Sachrecht, dem die Namensführung des Kindes unterliegt.</nummer>
+        </absatz>
+      </text>
+      <fussnoten>§ 21 Abs. 1 Nr. 3 iVm § 22 Abs. 3: Nach Maßgabe der Entscheidungsformel mit Art. 2 Abs. 1 iVm  Art. 1 Abs 1 und mit Art. 3 Abs. 1 GG unvereinbar gem. BVerfGE v. 10.10.2017 I 3783 - 1 BvR 2019/16 -; der Gesetzgeber ist verpflichtet, bis zum 31.12.2018 eine verfassungsgemäße Regelung herbeizuführen. Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 18.12.2018 I 2635 mWv 22.12.2018.</fussnoten>
+    </norm>
+    <gliederung gliederungskennzahl="050020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Besonderheiten</titel>
+    </gliederung>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Fehlende Angaben</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Kann der Anzeigende die Vornamen des Kindes nicht angeben, so müssen sie binnen eines Monats mündlich oder schriftlich angezeigt werden.</satz>
+          <satz zahl="2">Sie werden alsdann bei dem Geburtseintrag beurkundet.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Vornamen des Kindes können nachträglich auch bei einem anderen Standesamt als dem, das die Geburt des Kindes beurkundet hat, angezeigt werden.</absatz>
+        <absatz zahl="(3)">Kann das Kind weder dem weiblichen noch dem männlichen Geschlecht zugeordnet werden, so kann der Personenstandsfall auch ohne eine solche Angabe oder mit der Angabe „divers“ in das Geburtenregister eingetragen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Zwillings- oder Mehrgeburten</titel>
+      <text>
+        <satz zahl="1">Bei Zwillings- oder Mehrgeburten ist jede Geburt gesondert einzutragen.</satz>
+        <satz zahl="2">Die Eintragungen müssen erkennen lassen, in welcher Zeitfolge die Kinder geboren sind.</satz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Findelkind</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wer ein neugeborenes Kind findet, muss dies spätestens am folgenden Tag der Gemeindebehörde anzeigen.</satz>
+          <satz zahl="2">Diese stellt die erforderlichen Ermittlungen an und benachrichtigt von dem Ergebnis alsbald die zuständige Verwaltungsbehörde.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die zuständige Verwaltungsbehörde setzt nach Anhörung des Gesundheitsamts den vermutlichen Ort und Tag der Geburt fest und bestimmt die Vornamen und den Familiennamen des Kindes.</satz>
+          <satz zahl="2">Auf ihre schriftliche Anordnung wird die Geburt in dem Geburtenregister des für den festgesetzten Geburtsort zuständigen Standesamts beurkundet.</satz>
+          <satz zahl="3">Liegt der Geburtsort im Ausland, so ist das Standesamt, in dessen Bezirk das Kind aufgefunden worden ist, für die Beurkundung zuständig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Person mit ungewissem Personenstand</titel>
+      <text>
+        <satz zahl="1">Wird im Inland eine Person angetroffen, deren Personenstand nicht festgestellt werden kann, so bestimmt die zuständige Verwaltungsbehörde, welcher Geburtsort und Geburtstag für sie einzutragen ist; sie bestimmt ferner die Vornamen und den Familiennamen.</satz>
+        <satz zahl="2">Auf ihre schriftliche Anordnung wird die Geburt in dem Geburtenregister des für den bestimmten Geburtsort zuständigen Standesamts beurkundet.</satz>
+        <satz zahl="3">Liegt der Geburtsort im Ausland, so ist das Standesamt, in dessen Bezirk die Person angetroffen worden ist, für die Beurkundung zuständig.</satz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Nachträgliche Ermittlung des Personenstandes</titel>
+      <text>Wird in den Fällen der §§ <verweis norm="§ 24">24</verweis> und <verweis norm="§ 25">25</verweis> der Personenstand später ermittelt, so wird der Eintrag auf schriftliche Anordnung der Behörde berichtigt, die ihn veranlasst hat.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Fortführung des Geburtenregisters</titel>
+    </gliederung>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Feststellung und Änderung des Personenstandes, sonstige Fortführung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wird die Vaterschaft nach der Beurkundung der Geburt des Kindes anerkannt oder gerichtlich festgestellt, so ist dies beim Geburtseintrag zu beurkunden.</satz>
+          <satz zahl="2">Über den Vater werden die in § <verweis norm="§ 21">21</verweis> Abs. 1 Nr. 4 genannten Angaben eingetragen; auf die Beurkundung seiner Geburt wird hingewiesen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Anerkennung der Mutterschaft zu einem Kinde wird auf mündlichen oder schriftlichen Antrag der Mutter oder des Kindes beim Geburtseintrag beurkundet, wenn geltend gemacht wird, dass die Mutter oder der Mann, dessen Vaterschaft anerkannt oder rechtskräftig festgestellt ist oder von dem das Kind nach Angabe der Mutter stammt, eine fremde Staatsangehörigkeit besitzt und das Heimatrecht dieses Elternteils eine Anerkennung der Mutterschaft vorsieht.</absatz>
+        <absatz zahl="(3)">Außerdem sind Folgebeurkundungen zum Geburtseintrag aufzunehmen über
+          <nummer zahl="1.">jede sonstige Änderung des Personenstandes des Kindes; bei einer Annahme als Kind gilt § <verweis norm="§ 21">21</verweis> Abs. 1 Nr. 4 entsprechend,</nummer>
+          <nummer zahl="2.">die Änderung der Namensführung der Eltern oder eines Elternteils, wenn auch das Kind den geänderten Namen führt,</nummer>
+          <nummer zahl="3.">die Feststellung des Namens des Kindes mit allgemein verbindlicher Wirkung,</nummer>
+          <nummer zahl="4.">die nachträgliche Angabe des einzutragenden Geschlechts oder die Änderung des Geschlechtseintrags des Kindes,</nummer>
+          <nummer zahl="5.">die Änderung des Geschlechtseintrags und der Vornamen eines Elternteils nach der Geburt des Kindes,</nummer>
+          <nummer zahl="6.">die Berichtigung des Eintrags.</nummer>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Für die aus Anlass der Beurkundungen nach den Absätzen 1 und 3 aufzunehmenden Hinweise gilt § <verweis norm="§ 21">21</verweis> Abs. 3 entsprechend.</satz>
+          <satz zahl="2">Im Übrigen wird hingewiesen
+            <nummer zahl="1.">auf die Ehe oder die Lebenspartnerschaft des Kindes,</nummer>
+            <nummer zahl="2.">auf die Geburt eines Kindes,</nummer>
+            <nummer zahl="3.">auf den Tod des Kindes oder eine das Kind betreffende Todeserklärung oder gerichtliche Feststellung der Todeszeit.</nummer>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Kapitel 6</bezeichnung>
+      <titel>Sterbefall</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="060010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Anzeige und Beurkundung</titel>
+    </gliederung>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Anzeige</titel>
+      <text>Der Tod eines Menschen muss dem Standesamt, in dessen Zuständigkeitsbereich er gestorben ist,
+        <nummer zahl="1.">von den in § <verweis norm="§ 29">29</verweis> genannten Personen mündlich oder schriftlich, oder</nummer>
+        <nummer zahl="2.">von den in § <verweis norm="§ 30">30</verweis> Abs. 1 genannten Einrichtungen schriftlich</nummer>
+spätestens am dritten auf den Tod folgenden Werktag angezeigt werden.
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Anzeige durch Personen</titel>
+      <text>
+        <satz zahl="1">Zur Anzeige sind verpflichtet
+          <nummer zahl="1.">jede Person, die mit dem Verstorbenen in häuslicher Gemeinschaft gelebt hat,</nummer>
+          <nummer zahl="2.">die Person, in deren Wohnung sich der Sterbefall ereignet hat,</nummer>
+          <nummer zahl="3.">jede andere Person, die bei dem Tod zugegen war oder von dem Sterbefall aus eigenem Wissen unterrichtet ist.</nummer>
+        </satz>
+        <satz zahl="2">Eine Anzeigepflicht besteht nur, wenn eine in der Reihenfolge früher genannte Person nicht vorhanden oder an der Anzeige gehindert ist.</satz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Anzeige durch Einrichtungen und Behörden</titel>
+      <text>
+        <absatz zahl="(1)">Bei Sterbefällen in Krankenhäusern, Alten- und Pflegeheimen sowie sonstigen Einrichtungen gilt § <verweis norm="§ 20">20</verweis> entsprechend.</absatz>
+        <absatz zahl="(2)">Ist ein Anzeigepflichtiger nicht vorhanden oder ist sein Aufenthaltsort unbekannt und erlangt die für den Sterbeort zuständige Gemeindebehörde Kenntnis von dem Sterbefall, so hat sie die Anzeige zu erstatten.</absatz>
+        <absatz zahl="(3)">Findet über den Tod einer Person eine amtliche Ermittlung statt, so wird der Sterbefall auf schriftliche Anzeige der zuständigen Behörde eingetragen.</absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Eintragung in das Sterberegister</titel>
+      <text>
+        <absatz zahl="(1)">Im Sterberegister werden beurkundet
+          <nummer zahl="1.">die Vornamen und der Familienname des Verstorbenen, Ort und Tag seiner Geburt, das Geschlecht,</nummer>
+          <nummer zahl="2.">der letzte Wohnsitz und der Familienstand des Verstorbenen,</nummer>
+          <nummer zahl="3.">die Vornamen und der Familienname sowie das Geschlecht des Ehegatten oder Lebenspartners, wenn der Verstorbene im Zeitpunkt seines Todes verheiratet war oder eine Lebenspartnerschaft führte; war die Ehe oder Lebenspartnerschaft durch Tod aufgelöst oder war der Ehegatte oder Lebenspartner für tot erklärt oder war seine Todeszeit gerichtlich festgestellt worden, sind die Angaben für den letzten Ehegatten oder Lebenspartner aufzunehmen,</nummer>
+          <nummer zahl="4.">Ort sowie Tag, Stunde und Minute des Todes.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Zum Sterbeeintrag wird hingewiesen
+          <nummer zahl="1.">auf die Beurkundung der Geburt des Verstorbenen,</nummer>
+          <nummer zahl="2.">bei verheiratet gewesenen Verstorbenen auf die Eheschließung,</nummer>
+          <nummer zahl="3.">bei Verstorbenen, die eine Lebenspartnerschaft führten, auf die Begründung der Lebenspartnerschaft.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Fortführung des Sterberegisters;
+Todeserklärungen</titel>
+    </gliederung>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Fortführung</titel>
+      <text>
+        <satz zahl="1">Zum Sterbeeintrag werden Folgebeurkundungen über Berichtigungen aufgenommen.</satz>
+        <satz zahl="2">Auf die Todeserklärung und die gerichtliche Feststellung der Todeszeit wird hingewiesen.</satz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Todeserklärungen</titel>
+      <text>Ausfertigungen der Beschlüsse über Todeserklärungen und gerichtliche Feststellungen der Todeszeit werden von dem Standesamt I in Berlin in einer Sammlung dauernd aufbewahrt.</text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Kapitel 7</bezeichnung>
+      <titel>Besondere Beurkundungen</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="070010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Beurkundungen mit Auslandsbezug; besondere
+Beurkundungsfälle</titel>
+    </gliederung>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Eheschließungen im Ausland oder vor ermächtigten Personen im Inland</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Hat ein Deutscher im Ausland die Ehe geschlossen, so kann die Eheschließung auf Antrag im Eheregister beurkundet werden; für den Besitz der deutschen Staatsangehörigkeit ist der Zeitpunkt der Antragstellung maßgebend.</satz>
+          <satz zahl="2">Die §§ <verweis norm="§ 3">3</verweis> bis <verweis norm="§ 7">7</verweis>, <verweis norm="§ 9">9</verweis>, <verweis norm="§ 10">10</verweis>, <verweis norm="§ 15">15</verweis> und <verweis norm="§ 16">16</verweis> gelten entsprechend.</satz>
+          <satz zahl="3">Gleiches gilt für Staatenlose, heimatlose Ausländer und ausländische Flüchtlinge im Sinne des Abkommens über die Rechtsstellung der Flüchtlinge vom 28. Juli 1951 (BGBl. 1953 II S. 559) mit gewöhnlichem Aufenthalt im Inland.</satz>
+          <satz zahl="4">Antragsberechtigt sind die Ehegatten, sind beide verstorben, deren Eltern und Kinder.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Beurkundung der Eheschließung nach Absatz 1 erfolgt auch dann, wenn die Ehe im Inland zwischen Eheschließenden, von denen keiner Deutscher ist, vor einer von der Regierung des Staates, dem einer der Eheschließenden angehört, ordnungsgemäß ermächtigten Person in der nach dem Recht dieses Staates vorgeschriebenen Form geschlossen worden ist.</absatz>
+        <absatz zahl="(3)">Personen, die eine Erklärung nach § <verweis norm="§ 94">94</verweis> des Bundesvertriebenengesetzes abgegeben haben, sind nur mit den nach dieser Erklärung geführten Vornamen und Familiennamen einzutragen; dies gilt entsprechend für Vertriebene und Spätaussiedler, deren Name nach den Vorschiften des Gesetzes über die Änderung von Familiennamen und Vornamen geändert worden ist.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Zuständig für die Beurkundung ist das Standesamt, in dessen Zuständigkeitsbereich die antragsberechtigte Person ihren Wohnsitz hat oder zuletzt hatte oder ihren gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="2">Ergibt sich danach keine Zuständigkeit, so beurkundet das Standesamt I in Berlin die Eheschließung.</satz>
+        </absatz>
+        <absatz zahl="(5)">Das Standesamt I in Berlin führt ein Verzeichnis der nach den Absätzen 1 und 2 beurkundeten Eheschließungen.</absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Begründung von Lebenspartnerschaften im Ausland</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Hat ein Deutscher im Ausland eine Lebenspartnerschaft im Sinne des § <verweis norm="§ 1">1</verweis> des Lebenspartnerschaftsgesetzes in der bis einschließlich 21. Dezember 2018 geltenden Fassung begründet, so kann die Begründung der Lebenspartnerschaft auf Antrag im Lebenspartnerschaftsregister beurkundet werden; für den Besitz der deutschen Staatsangehörigkeit ist der Zeitpunkt der Antragstellung maßgebend.</satz>
+          <satz zahl="2">Die §§ <verweis norm="§ 3">3</verweis> bis <verweis norm="§ 7">7</verweis>, <verweis norm="§ 9">9</verweis>, <verweis norm="§ 10">10</verweis> und <verweis norm="§ 17">17</verweis> gelten entsprechend.</satz>
+          <satz zahl="3">Deutschen gleichgestellt sind Staatenlose, heimatlose Ausländer und ausländische Flüchtlinge im Sinne des Abkommens über die Rechtsstellung der Flüchtlinge mit gewöhnlichem Aufenthalt im Inland.</satz>
+          <satz zahl="4">Antragsberechtigt sind die Lebenspartner, sind beide verstorben, deren Eltern und Kinder.</satz>
+        </absatz>
+        <absatz zahl="(2)">§ <verweis norm="§ 34">34</verweis> Absatz 3 gilt entsprechend.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Zuständig für die Beurkundung ist das Standesamt, in dessen Zuständigkeitsbereich die antragsberechtigte Person ihren Wohnsitz hat oder zuletzt hatte oder ihren gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="2">Ergibt sich danach keine Zuständigkeit, so beurkundet das Standesamt I in Berlin die Begründung der Lebenspartnerschaft.</satz>
+        </absatz>
+        <absatz zahl="(4)">Das Standesamt I in Berlin führt ein Verzeichnis der nach Absatz 1 beurkundeten Begründungen von Lebenspartnerschaften.</absatz>
+        <absatz zahl="(5)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Geburten und Sterbefälle im Ausland</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist ein Deutscher im Ausland geboren oder gestorben, so kann der Personenstandsfall auf Antrag im Geburtenregister oder im Sterberegister beurkundet werden; für den Besitz der deutschen Staatsangehörigkeit ist der Zeitpunkt der Antragstellung maßgebend.</satz>
+          <satz zahl="2">Die §§ <verweis norm="§ 3">3</verweis> bis <verweis norm="§ 7">7</verweis>, <verweis norm="§ 9">9</verweis>, <verweis norm="§ 10">10</verweis>, <verweis norm="§ 21">21</verweis>, <verweis norm="§ 27">27</verweis>, <verweis norm="§ 31">31</verweis> und <verweis norm="§ 32">32</verweis> gelten entsprechend.</satz>
+          <satz zahl="3">Gleiches gilt für Staatenlose, heimatlose Ausländer und ausländische Flüchtlinge im Sinne des Abkommens über die Rechtsstellung der Flüchtlinge mit gewöhnlichem Aufenthalt im Inland.</satz>
+          <satz zahl="4">Antragsberechtigt sind
+            <nummer zahl="1.">bei einer Geburt die Eltern des Kindes sowie das Kind, dessen Ehegatte, Lebenspartner oder Kinder,</nummer>
+            <nummer zahl="2.">bei einem Sterbefall die Eltern, die Kinder und der Ehegatte oder Lebenspartner des Verstorbenen, jede andere Person, die ein rechtliches Interesse an der Beurkundung geltend machen kann, sowie die deutsche Auslandsvertretung, in deren Zuständigkeitsbereich der Sterbefall eingetreten ist.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zuständig für die Beurkundung ist das Standesamt, in dessen Zuständigkeitsbereich die im Ausland geborene Person ihren Wohnsitz hat oder zuletzt hatte oder ihren gewöhnlichen Aufenthalt hat; hatte die verstorbene Person ihren letzten Wohnsitz oder gewöhnlichen Aufenthalt im Inland, so beurkundet das für diesen Ort zuständige Standesamt den Sterbefall.</satz>
+          <satz zahl="2">Ergibt sich danach keine Zuständigkeit, so beurkundet das Standesamt den Personenstandsfall, in dessen Zuständigkeitsbereich die antragstellende Person ihren Wohnsitz hat oder zuletzt hatte oder ihren gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="3">Ergibt sich danach keine Zuständigkeit, so beurkundet das Standesamt I in Berlin den Personenstandsfall.</satz>
+        </absatz>
+        <absatz zahl="(3)">Das Standesamt I in Berlin führt Verzeichnisse der nach Absatz 1 beurkundeten Personenstandsfälle.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Geburten und Sterbefälle auf Seeschiffen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Geburt oder der Tod eines Menschen während der Reise auf einem Seeschiff, das die Bundesflagge führt, wird von dem Standesamt I in Berlin beurkundet.</satz>
+          <satz zahl="2">Dies gilt auch, wenn sich der Sterbefall während der Seereise außerhalb des Seeschiffes, jedoch nicht an Land oder in einem Hafen im Inland, ereignet hat und der Verstorbene von einem Seeschiff, das die Bundesflagge führt, aufgenommen wurde.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Geburt oder der Tod muss von dem nach § <verweis norm="§ 19">19</verweis> oder § <verweis norm="§ 29">29</verweis> Verpflichteten dem Schiffsführer unverzüglich mündlich angezeigt werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Schiffsführer hat über die Anzeige der Geburt oder des Todes eine Niederschrift aufzunehmen, die von ihm und von dem Anzeigenden zu unterschreiben ist.</satz>
+          <satz zahl="2">In die Niederschrift sind auch die Angaben aufzunehmen, die nach § <verweis norm="§ 21">21</verweis> oder § <verweis norm="§ 31">31</verweis> in dem Geburten- oder Sterberegister zu beurkunden sind.</satz>
+          <satz zahl="3">Der Schiffsführer hat die Niederschrift dem Standesamt I in Berlin zu übersenden.</satz>
+        </absatz>
+        <absatz zahl="(4)">Für die Beurkundung der Geburt oder des Todes eines Deutschen auf einem Seeschiff, das keine Bundesflagge führt, gilt § <verweis norm="§ 36">36</verweis>. Gleiches gilt, wenn der Verstorbene im Falle des Absatzes 1 Satz 2 von einem solchen Seeschiff aufgenommen wurde.</absatz>
+      </text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>Sterbefälle in ehemaligen Konzentrationslagern</titel>
+      <text>
+        <absatz zahl="(1)">Für die Beurkundung der Sterbefälle von Häftlingen der ehemaligen deutschen Konzentrationslager ist im Inland das Sonderstandesamt in Bad Arolsen ausschließlich zuständig.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Beurkundung der Sterbefälle erfolgt auf schriftliche Anzeige der Urkundenprüfstelle beim Sonderstandesamt in Bad Arolsen oder des Bundesarchivs.</satz>
+          <satz zahl="2">Die Anzeige kann auch von jeder Person erstattet werden, die bei dem Tode zugegen war oder von dem Sterbefall aus eigenem Wissen unterrichtet ist. § <verweis norm="§ 3">3</verweis> Abs. 2 Satz 1 und 4 und § <verweis norm="§ 4">4</verweis> Abs. 1 gelten nicht.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Beurkundung erfolgt nicht, wenn der Sterbefall bereits von einem anderen Standesamt beurkundet worden ist.</satz>
+          <satz zahl="2">Sind von diesem Standesamt Urkunden nicht zu erhalten, so ist der Sterbefall erneut zu beurkunden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Ehefähigkeitszeugnis</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zur Ausstellung eines Ehefähigkeitszeugnisses, dessen ein Deutscher zur Eheschließung im Ausland bedarf, ist das Standesamt zuständig, in dessen Zuständigkeitsbereich der Eheschließende seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="2">Hat der Eheschließende im Inland weder Wohnsitz noch gewöhnlichen Aufenthalt, so ist der Ort des letzten gewöhnlichen Aufenthalts maßgebend; hat er sich niemals oder nur vorübergehend im Inland aufgehalten, so ist das Standesamt I in Berlin zuständig.</satz>
+          <satz zahl="3">Der Antrag auf Erteilung eines Ehefähigkeitszeugnisses kann mündlich oder schriftlich gestellt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Ehefähigkeitszeugnis darf nur ausgestellt werden, wenn der beabsichtigten Eheschließung ein Ehehindernis nach deutschem Recht nicht entgegensteht; § <verweis norm="§ 13">13</verweis> Abs. 1 bis 3 gilt entsprechend.</satz>
+          <satz zahl="2">Die Beibringung eines Ehefähigkeitszeugnisses für den anderen Eheschließenden ist nicht erforderlich.</satz>
+          <satz zahl="3">Das Ehefähigkeitszeugnis gilt für die Dauer von sechs Monaten.</satz>
+        </absatz>
+        <absatz zahl="(3)">Absatz 1 Satz 1 und Absatz 2 gelten entsprechend für die Ausstellung eines Ehefähigkeitszeugnisses, dessen ein Staatenloser, heimatloser Ausländer oder ausländischer Flüchtling im Sinne des Abkommens über die Rechtsstellung der Flüchtlinge mit gewöhnlichem Aufenthalt im Inland zur Eheschließung im Ausland bedarf.</absatz>
+        <absatz zahl="(4)">Ein Ehefähigkeitszeugnis kann auch erteilt werden, wenn das Zeugnis zur Begründung einer Lebenspartnerschaft im Ausland benötigt wird; die Absätze 1 bis 3 gelten entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Zweifel über örtliche Zuständigkeit für Beurkundung</titel>
+      <text>
+        <absatz zahl="(1)">Bei Zweifeln über die örtliche Zuständigkeit mehrerer Standesämter entscheidet die gemeinsame Aufsichtsbehörde oder, falls eine solche fehlt, das Bundesministerium des Innern, für Bau und Heimat.</absatz>
+        <absatz zahl="(2)">Bestehen Zweifel darüber, ob ein Personenstandsfall sich im Inland oder im Ausland ereignet hat, so entscheidet das Bundesministerium des Innern, für Bau und Heimat, ob und bei welchem Standesamt der Personenstandsfall zu beurkunden ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Entscheidet die gemeinsame Aufsichtsbehörde, so ordnet sie die Eintragung an.</satz>
+          <satz zahl="2">Entscheidet das Bundesministerium des Innern, für Bau und Heimat, so teilt es seine Entscheidung der obersten Landesbehörde mit; diese ordnet die Eintragung an.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Familienrechtliche Beurkundungen</titel>
+    </gliederung>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Erklärungen zur Namensführung von Ehegatten</titel>
+      <text>
+        <absatz zahl="(1)">Jede der folgenden Erklärungen kann auch von den Standesbeamten beglaubigt oder beurkundet werden:
+          <nummer zahl="1.">Erklärung, durch die Ehegatten nach der Eheschließung einen Ehenamen bestimmen,</nummer>
+          <nummer zahl="2.">Erklärung, durch die ein Ehegatte seinen Geburtsnamen oder den zur Zeit der Erklärung über die Bestimmung des Ehenamens geführten Familiennamen dem Ehenamen voranstellt oder anfügt oder durch die er diese Erklärung widerruft,</nummer>
+          <nummer zahl="3.">Erklärung, durch die ein verwitweter oder geschiedener Ehegatte
+            <litera buchstabe="a)">seinen Geburtsnamen wieder annimmt,</litera>
+            <litera buchstabe="b)">den bis zur Bestimmung des Ehenamens geführten Namen wieder annimmt oder</litera>
+            <litera buchstabe="c)">dem Ehenamen seinen Geburtsnamen oder den bis zur Erklärung über die Bestimmung des Ehenamens geführten Namen voranstellt oder anfügt oder diese Erklärung widerruft,</litera>
+          </nummer>
+          <nummer zahl="4.">Erklärung, durch die Ehegatten nach der Eheschließung ihren künftig zu führenden Namen gemäß Artikel <verweis gesetz="EGBGB" normgeber="de-bund" norm="Art. 10">10</verweis> Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche wählen,</nummer>
+          <nummer zahl="5.">Erklärung, durch die ein Ehegatte den Ehenamen seinem Geschlecht anpasst oder durch die er eine solche Erklärung widerruft,</nummer>
+          <nummer zahl="6.">Erklärung, durch die ein Ehegatte sich der Erstreckung der Änderung des Geburtsnamens des Kindes auf den Ehenamen anschließt.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zur Entgegennahme der Erklärungen ist das Standesamt zuständig, das die Eheschließung zu beurkunden hat oder das Eheregister führt, in dem die Eheschließung beurkundet ist.</satz>
+          <satz zahl="2">Ist die Eheschließung nicht in einem deutschen Eheregister beurkundet, so ist das Standesamt zuständig, in dessen Zuständigkeitsbereich einer der Erklärenden seinen Wohnsitz hat oder zuletzt hatte oder seinen gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="3">Ergibt sich danach keine Zuständigkeit, so ist das Standesamt I in Berlin zuständig.</satz>
+          <satz zahl="4">Das Standesamt I in Berlin führt ein Verzeichnis der nach den Sätzen 2 und 3 entgegengenommenen Erklärungen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="42" status="weggefallen">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="43">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>Erklärungen zur Namensangleichung</titel>
+      <text>
+        <absatz zahl="(1)">Die Erklärungen über die Namenswahl nach Artikel <verweis gesetz="EGBGB" normgeber="de-bund" norm="Art. 48">48</verweis> des Einführungsgesetzes zum Bürgerlichen Gesetzbuche oder über die Angleichung von Familiennamen und Vornamen nach Artikel <verweis gesetz="EGBGB" normgeber="de-bund" norm="Art. 47">47</verweis> des Einführungsgesetzes zum Bürgerlichen Gesetzbuche oder nach § <verweis norm="§ 94">94</verweis> des Bundesvertriebenengesetzes können auch von den Standesbeamten beglaubigt oder beurkundet werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zur Entgegennahme der Erklärungen ist das Standesamt zuständig, das das Geburtenregister für die Person, deren Name geändert oder bestimmt werden soll, führt.</satz>
+          <satz zahl="2">Wird die Erklärung im Zusammenhang mit einer Erklärung zur Namensführung von Ehegatten oder Lebenspartnern abgegeben, so ist das Standesamt zuständig, das die Eheschließung oder die Begründung der Lebenspartnerschaft zu beurkunden hat oder das Eheregister oder das Lebenspartnerschaftsregister führt; dieses Standesamt ist außerdem zuständig, wenn die Erklärung nicht im Zusammenhang mit einer Erklärung zur Namensführung von Ehegatten oder Lebenspartnern abgegeben und kein Geburtseintrag im Inland geführt wird.</satz>
+          <satz zahl="3">Ergibt sich danach keine Zuständigkeit, so ist das Standesamt zuständig, in dessen Zuständigkeitsbereich der Erklärende seinen Wohnsitz hat oder zuletzt hatte oder seinen gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="4">Ergibt sich auch danach keine Zuständigkeit, so ist das Standesamt I in Berlin zuständig.</satz>
+          <satz zahl="5">Das Standesamt I in Berlin führt ein Verzeichnis der nach den Sätzen 3 und 4 entgegengenommenen Erklärungen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Erklärungen zur Anerkennung der Vaterschaft und der Mutterschaft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Erklärung, durch welche die Vaterschaft zu einem Kind anerkannt wird, sowie die Zustimmungserklärung der Mutter können auch von den Standesbeamten beurkundet werden.</satz>
+          <satz zahl="2">Gleiches gilt für die etwa erforderliche Zustimmung des Kindes, des gesetzlichen Vertreters oder des Mannes, der dem Kind bislang als Vater zugeordnet war, zu einer solchen Erklärung.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Erklärung, durch welche die Mutterschaft zu einem Kind anerkannt wird, und die etwa erforderliche Zustimmungserklärung des gesetzlichen Vertreters der Mutter können auch von den Standesbeamten beurkundet werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Dem Standesamt, das den Geburtseintrag des Kindes führt, ist vorbehaltlich des § <verweis norm="§ 46">46</verweis> Absatz 2 Satz 2 der Personenstandsverordnung eine beglaubigte Abschrift der Erklärungen sowie eine vorliegende Entscheidung über die Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft gemäß § <verweis norm="§ 85a">85a</verweis> des Aufenthaltsgesetzes zu übermitteln.</satz>
+          <satz zahl="2">Ist die Geburt des Kindes nicht im Inland beurkundet, so ist die Abschrift nach Satz 1 dem Standesamt I in Berlin zu übersenden, über eine Entscheidung zur Zustimmung der Ausländerbehörde nach Satz 1 wird das Standesamt I in Berlin benachrichtigt.</satz>
+          <satz zahl="3">Das Standesamt I in Berlin führt ein Verzeichnis der nach den Sätzen 1 und 2 eingegangenen Entscheidungen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Sind der Anerkennende oder die Mutter nicht deutsche Staatsangehörige und wird das Standesamt nicht zugleich um Eintragung der Vaterschaft im Geburtseintrag des Kindes ersucht, so hat das Standesamt bei der Beurkundung den Anerkennenden und die Mutter
+          <nummer zahl="1.">darauf hinzuweisen, dass die Wirksamkeit der Anerkennung der Vaterschaft und der Zustimmung der Mutter nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1598">1598</verweis> des Bürgerlichen Gesetzbuchs von der Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft abhängen kann, und</nummer>
+          <nummer zahl="2.">an die zuständige Ausländerbehörde zu verweisen.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="44a">
+      <bezeichnung>§ 44a</bezeichnung>
+      <titel>Nachweise nach einer Anerkennung trotz bestehender Vaterschaft</titel>
+      <text>Zur Prüfung der leiblichen Abstammung des Kindes von dem anerkennenden Mann nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1595a">1595a</verweis> Absatz 1 des Bürgerlichen Gesetzbuchs verlangt das Standesamt die Vorlage des Ergebnisses einer genetischen Abstammungsuntersuchung nach § <verweis norm="§ 17">17</verweis> des Gendiagnostikgesetzes, dem zufolge der anerkennende Mann der leibliche Vater des Kindes ist.</text>
+    </norm>
+    <norm id="44b">
+      <bezeichnung>§ 44b</bezeichnung>
+      <titel>Feststellung der Abstammung in Fällen eines Aufenthaltsrechtsgefälles</titel>
+      <text>
+        <absatz zahl="(1)">Zur Prüfung der Wirksamkeit einer Anerkennung der Vaterschaft in den Fällen des § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1598">1598</verweis> Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs verlangt das Standesamt die Vorlage der Zustimmungserklärung der für die Beteiligten zuständigen Ausländerbehörde.</absatz>
+        <absatz zahl="(2)">Absatz 1 gilt nicht, wenn
+          <nummer zahl="1.">der Anerkennende oder die Mutter dem Standesamt durch Vorlage des Ergebnisses einer genetischen Untersuchung zur Klärung des Abstammung nach § <verweis norm="§ 17">17</verweis> des Gendiagnostikgesetzes nachweisen, dass der Anerkennende der leibliche Vater des Kindes oder eines anderen Kindes der Mutter ist, oder</nummer>
+          <nummer zahl="2.">das Standesamt feststellt, dass
+            <litera buchstabe="a)">in einem deutschen Geburtenregister Anerkennender und Mutter als die Eltern eines anderen Kindes eingetragen sind und es keine Anhaltspunkte für eine unmittelbar bevorstehende Berichtigung des Geburtenregisters gibt,</litera>
+            <litera buchstabe="b)">im Zeitpunkt der öffentlichen Beurkundung der Anerkennungserklärung in einem deutschen Eheregister die Ehe zwischen dem Anerkennenden und der Mutter eingetragen ist, oder</litera>
+            <litera buchstabe="c)">im Zeitpunkt der öffentlichen Beurkundung der Anerkennungserklärung der Anerkennende und die Mutter seit mindestens 14 Monaten in einem deutschen Melderegister mit gemeinsamem Hauptwohnsitz geführt werden und sie über das Zusammenleben seit mindestens 14 Monaten in einem gemeinsamen Haushalt in einer Wohnung eine Erklärung an Eides statt abgegeben haben.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Liegt die Zustimmungserklärung der Ausländerbehörde nicht vor und machen die Beteiligten gleichwohl die Wirksamkeit der Anerkennung der Vaterschaft geltend, haben die Beteiligten gegenüber dem Standesamt die Antragstellung nach § <verweis norm="§ 85c">85c</verweis> Absatz 1 des Aufenthaltsgesetzes unter Benennung der Ausländerbehörde und des Zeitpunkts der Antragstellung glaubhaft zu machen.</satz>
+          <satz zahl="2">Genügen die bisherigen Darlegungen und Nachweise nicht zur Glaubhaftmachung der in Satz 1 benannten Tatsachen, weist das Standesamt die Beteiligten darauf und auf die Möglichkeit einer Erklärung an Eides statt hin.</satz>
+          <satz zahl="3">Das Standesamt unterrichtet die Ausländerbehörde über die Geltendmachung nach Satz 1 und die glaubhaft gemachten Umstände, sobald die Frist nach § <verweis norm="§ 85c">85c</verweis> Absatz 3 Satz 1 des Aufenthaltsgesetzes nach den glaubhaft gemachten Umständen verstrichen ist.</satz>
+          <satz zahl="4">Die Eintragung ist vorzunehmen, wenn die Ausländerbehörde nicht innerhalb einer Frist von einem Monat nach Eingang der Unterrichtung nach Satz 4 das Standesamt darüber informiert, dass kein Antrag auf Erteilung einer Zustimmung gestellt wurde, die Zustimmungsfiktion nach § <verweis norm="§ 85c">85c</verweis> Absatz 3 des Aufenthaltsgesetzes noch nicht eingetreten ist oder die Erteilung der Zustimmung abgelehnt wurde.</satz>
+        </absatz>
+        <absatz zahl="(4)">Zur Abnahme einer Erklärung an Eides statt nach Absatz 2 Nummer 2 Buchstabe c und nach Absatz 3 Satz 2 ist das Standesamt die zuständige Behörde im Sinne des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 156">156</verweis> des Strafgesetzbuchs.</absatz>
+      </text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>§ 45</bezeichnung>
+      <titel>Erklärungen zur Namensführung des Kindes</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Jede der folgenden Erklärungen kann auch von den Standesbeamten beglaubigt oder beurkundet werden:
+            <nummer zahl="1.">Erklärung, durch die Eltern nach der Beurkundung der Geburt den Geburtsnamen des Kindes bestimmen oder, wenn sie keinen Geburtsnamen bestimmen, die Erklärung eines Elternteils, der den gesetzlich vorgegebenen Namen ablehnt,</nummer>
+            <nummer zahl="2.">Erklärung, durch die der Elternteil, dem die elterliche Sorge allein zusteht, dem Kind nur einen oder einige der Namen, aus denen der Familienname dieses Elternteils besteht, den Familiennamen des anderen Elternteils, einen aus den Namen beider Elternteile gebildeten Doppelnamen oder einen Geburtsnamen nach friesischer oder dänischer Tradition erteilt,</nummer>
+            <nummer zahl="3.">Erklärung, durch die ein Kind sich der Bestimmung seines Geburtsnamens durch die Eltern anschließt,</nummer>
+            <nummer zahl="4.">Erklärung, durch die ein Kind beantragt, den von seiner Mutter zur Zeit seiner Geburt geführten Familiennamen als Geburtsnamen zu erhalten, wenn es den Namen eines Mannes führt, von dem rechtskräftig festgestellt wurde, dass er nicht der Vater des Kindes ist,</nummer>
+            <nummer zahl="5.">Erklärung, durch die ein Mann den Antrag nach Nummer 4 stellt, wenn das Kind das fünfte Lebensjahr noch nicht vollendet hat,</nummer>
+            <nummer zahl="6.">Erklärung, durch die ein Kind sich der Änderung des Namens der Eltern oder eines Elternteils anschließt,</nummer>
+            <nummer zahl="7.">Erklärung, durch die der Elternteil, dem die elterliche Sorge allein oder gemeinsam mit dem anderen Elternteil zusteht, dem Kind seinen nach Scheidung vom anderen Elternteil oder Tod des anderen Elternteils wieder angenommenen Namen oder einen aus seinem wieder angenommenen Namen und dem von dem Kind zur Zeit der Erklärung geführten Geburtsnamen gebildeten Doppelnamen erteilt,</nummer>
+            <nummer zahl="8.">Erklärung, durch die der Elternteil, dem die elterliche Sorge für das Kind allein oder gemeinsam mit dem anderen Elternteil zusteht, und sein Ehegatte, der nicht Elternteil des Kindes ist, das Kind einbenennen,</nummer>
+            <nummer zahl="9.">Erklärung, durch die ein Elternteil, dem die elterliche Sorge für das Kind allein oder gemeinsam mit dem anderen Elternteil zusteht, das Kind rückbenennt oder durch die das volljährige Kind sich rückbenennt,</nummer>
+            <nummer zahl="10.">Erklärung, durch die ein Elternteil nach der Beurkundung der Geburt den Geburtsnamen des Kindes dem Geschlecht des Kindes anpasst, durch die das volljährige Kind seinen Geburtsnamen seinem Geschlecht anpasst oder durch die eine solche Erklärung widerrufen wird,</nummer>
+            <nummer zahl="11.">Erklärung, durch die eine volljährige Person ihren Geburtsnamen neu bestimmt.</nummer>
+          </satz>
+          <satz zahl="2">Satz 1 gilt auch für die etwa erforderliche Einwilligung eines Elternteils oder des Kindes oder Zustimmung des gesetzlichen Vertreters zu einer der in Satz 1 genannten Erklärungen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zur Entgegennahme der Erklärungen ist das Standesamt zuständig, das das Geburtenregister, in dem die Geburt des Kindes beurkundet ist, führt.</satz>
+          <satz zahl="2">Ist die Geburt des Kindes nicht in einem deutschen Geburtenregister beurkundet, so ist das Standesamt zuständig, in dessen Zuständigkeitsbereich das Kind oder ein Elternteil seinen Wohnsitz hat oder zuletzt hatte oder seinen gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="3">Ergibt sich danach keine Zuständigkeit, so ist das Standesamt I in Berlin zuständig.</satz>
+          <satz zahl="4">Das Standesamt I in Berlin führt ein Verzeichnis der nach den Sätzen 2 und 3 entgegengenommenen Erklärungen.</satz>
+        </absatz>
+        <absatz zahl="(3)">§ <verweis norm="§ 23">23</verweis> des Lebenspartnerschaftsgesetzes bleibt unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="45a">
+      <bezeichnung>§ 45a</bezeichnung>
+      <titel>Erklärung zur Reihenfolge der Vornamen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Unterliegt der Name einer Person deutschem Recht und hat sie mehrere Vornamen, so kann deren Reihenfolge durch Erklärung des Namenträgers gegenüber dem Standesamt neu bestimmt werden (Vornamensortierung).</satz>
+          <satz zahl="2">Eine Änderung der Schreibweise der Vornamen sowie das Hinzufügen von neuen Vornamen oder das Weglassen von Vornamen ist dabei nicht zulässig; die Artikel <verweis gesetz="EGBGB" normgeber="de-bund" norm="Art. 47">47</verweis> und <verweis gesetz="EGBGB" normgeber="de-bund" norm="Art. 48">48</verweis> des Einführungsgesetzes zum Bürgerlichen Gesetzbuche und § <verweis norm="§ 94">94</verweis> des Bundesvertriebenengesetzes bleiben unberührt.</satz>
+          <satz zahl="3">Die Erklärung muss öffentlich beglaubigt werden; sie kann auch von den Standesbeamten beglaubigt oder beurkundet werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ein in der Geschäftsfähigkeit beschränktes Kind, das das 14. Lebensjahr vollendet hat, kann die Erklärung nach Absatz 1 nur selbst abgeben; das Kind bedarf hierzu der Zustimmung seines gesetzlichen Vertreters.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Zur Entgegennahme der Erklärung ist das Standesamt zuständig, das das Geburtenregister für die Person führt, deren Vornamen neu sortiert werden sollen.</satz>
+          <satz zahl="2">Ist die Geburt nicht in einem deutschen Geburtenregister beurkundet, so ist das Standesamt zuständig, das das Eheregister oder Lebenspartnerschaftsregister der Person führt.</satz>
+          <satz zahl="3">Ergibt sich danach keine Zuständigkeit, so ist das Standesamt zuständig, in dessen Zuständigkeitsbereich die Person ihren Wohnsitz hat oder zuletzt hatte oder ihren gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="4">Ergibt sich auch danach keine Zuständigkeit, so ist das Standesamt I in Berlin zuständig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="45b">
+      <bezeichnung>§ 45b</bezeichnung>
+      <titel>Erklärungen nach dem Gesetz über die Selbstbestimmung in Bezug auf den Geschlechtseintrag</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Erklärungen zur Änderung des Geschlechtseintrags und der Vornamen nach § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 2">2</verweis> des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag und die Erklärung zum maßgeblichen Geschlechtseintrag für das Rechtsverhältnis der Person zu ihren Kindern nach § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 11">11</verweis> Absatz 1 Satz 2 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag sind persönlich vor dem Standesbeamten abzugeben und von diesem zu beurkunden.</satz>
+          <satz zahl="2">Bei Deutschen mit gewöhnlichem Aufenthalt im Ausland kann eine deutsche Auslandsvertretung die Erklärung öffentlich beglaubigen und an das zuständige Standesamt übermitteln.</satz>
+          <satz zahl="3">Ist die Zustimmung eines gesetzlichen Vertreters erforderlich, so gelten die Sätze 1 und 2 auch für dessen Erklärung.</satz>
+          <satz zahl="4">Wird die Erklärung für eine minderjährige Person abgegeben, die geschäftsunfähig ist oder das 14. Lebensjahr noch nicht vollendet hat, muss auch die minderjährige Person anwesend sein.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Entgegennahme von Erklärungen nach § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 2">2</verweis> des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag ist das Standesamt zuständig, das das Geburtenregister für die betroffene Person, deren Geschlechtseintrag und Vornamen geändert werden sollen, führt.</satz>
+          <satz zahl="2">Für die Entgegennahme von Erklärungen nach § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 11">11</verweis> Absatz 1 Satz 2 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag ist das Standesamt zuständig, welches die Geburt des jeweiligen Kindes der betroffenen Person zu beurkunden hat.</satz>
+          <satz zahl="3">Ergibt sich nach Satz 1 keine Zuständigkeit, weil die Geburt nicht in einem deutschen Geburtenregister beurkundet ist, so ist das Standesamt zuständig, das das Eheregister oder Lebenspartnerschaftsregister der Person führt.</satz>
+          <satz zahl="4">Ergibt sich danach keine Zuständigkeit, so ist das Standesamt zuständig, in dessen Zuständigkeitsbereich die Person ihren Wohnsitz hat oder zuletzt hatte oder ihren gewöhnlichen Aufenthalt hat.</satz>
+          <satz zahl="5">Ergibt sich auch danach keine Zuständigkeit, so ist das Standesamt I in Berlin zuständig.</satz>
+          <satz zahl="6">Das Standesamt I in Berlin führt ein Verzeichnis der nach den Sätzen 4 und 5 entgegengenommenen Erklärungen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Erklärungen nach Artikel <verweis gesetz="EGBGB" normgeber="de-bund" norm="Art. 7a">7a</verweis> Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche sind gegenüber dem Standesamt abzugeben.</satz>
+          <satz zahl="2">Absatz 2 gilt entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>Kapitel 8</bezeichnung>
+      <titel>Berichtigungen und gerichtliches Verfahren</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="080010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Berichtigungen ohne Mitwirkung des Gerichts</titel>
+    </gliederung>
+    <norm id="46">
+      <bezeichnung>§ 46</bezeichnung>
+      <titel>Änderung einer Anzeige</titel>
+      <text>Sind in der schriftlichen Anzeige einer Geburt oder eines Sterbefalls Angaben unrichtig oder unvollständig und ist der richtige oder vollständige Sachverhalt durch öffentliche Urkunden oder auf Grund eigener Ermittlungen des Standesamts festgestellt, so sind die entsprechenden Angaben unter Hinweis auf die Grundlagen zu ändern.</text>
+    </norm>
+    <norm id="47">
+      <bezeichnung>§ 47</bezeichnung>
+      <titel>Berichtigung nach Abschluss der Beurkundung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In einem abgeschlossenen Registereintrag sind offenkundige Schreibfehler zu berichtigen.</satz>
+          <satz zahl="2">Auf Grund öffentlicher Urkunden oder eigener Ermittlungen des Standesamts sind außerdem zu berichtigen
+            <nummer zahl="1.">die in den Personenstandsregistern eingetragenen Hinweise,</nummer>
+            <nummer zahl="2.">fehlerhafte Übertragungen aus Urkunden, die der Eintragung zugrunde gelegen haben,</nummer>
+            <nummer zahl="3.">im Sterberegister die Angaben über den letzten Wohnsitz des Verstorbenen,</nummer>
+            <nummer zahl="4.">in allen Personenstandsregistern die Registrierungsdaten eines Personenstandseintrags,</nummer>
+            <nummer zahl="5.">in allen Personenstandsregistern die Elementbezeichnungen und Leittextangaben.</nummer>
+          </satz>
+          <satz zahl="3">Ferner können sonstige unrichtige oder unvollständige Eintragungen berichtigt werden, wenn der richtige oder vollständige Sachverhalt festgestellt wird durch
+            <nummer zahl="1.">Personenstandsurkunden,</nummer>
+            <nummer zahl="2.">Dokumente des Heimatstaates, die zum Grenzübertritt berechtigen, soweit dadurch ein erläuternder Zusatz zur Identität oder zur Namensführung im Personenstandsregister gestrichen werden soll.</nummer>
+          </satz>
+          <satz zahl="4">Eintragungen auf Grund einer Anerkennung, die nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1594">1594</verweis> Absatz 5 Satz 1 des Bürgerlichen Gesetzbuchs nicht wirksam war, sind zu berichtigen, wenn die Vaterschaft des anderen Mannes durch Gerichtsbeschluss festgestellt wird.</satz>
+        </absatz>
+        <absatz zahl="(2)">Gehen dem Standesamt berichtigende Mitteilungen oder Anzeigen zu, so sind außerdem zu berichtigen
+          <nummer zahl="1.">im Geburtenregister die Angaben über Zeitpunkt und Ort der Geburt sowie das Geschlecht des Kindes, wenn die Geburt schriftlich angezeigt worden ist,</nummer>
+          <nummer zahl="2.">im Sterberegister die Angaben über Zeitpunkt und Ort des Todes, wenn der Sterbefall schriftlich angezeigt worden ist,</nummer>
+          <nummer zahl="3.">in allen Personenstandsregistern die Angaben über die Rechtskraft gerichtlicher Entscheidungen.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bei Berichtigungen sind die Beteiligten vor der Änderung zu hören.</satz>
+          <satz zahl="2">Eine Anhörung unterbleibt in den Fällen des Absatzes 1 Satz 2 Nummer 1, 4 und 5 sowie des Absatzes 1 Satz 3 Nummer 2.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Berichtigung fehlerhafter Registrierungsdaten eines Eintrags erfolgt durch Kennzeichnung des entsprechenden Registereintrags und erneute Beurkundung.</satz>
+          <satz zahl="2">Die nach Satz 1 gekennzeichneten Registereinträge gelten als stillgelegt und dürfen nicht mehr verarbeitet werden.</satz>
+          <satz zahl="3">Die Registrierungsdaten eines stillgelegten Eintrags können wieder verwendet werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Gerichtliches Verfahren</titel>
+    </gliederung>
+    <norm id="48">
+      <bezeichnung>§ 48</bezeichnung>
+      <titel>Berichtigung auf Anordnung des Gerichts</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Außer in den Fällen des § <verweis norm="§ 47">47</verweis> darf ein abgeschlossener Registereintrag nur auf Anordnung des Gerichts berichtigt werden.</satz>
+          <satz zahl="2">Die Anordnung kann auch Fälle des § <verweis norm="§ 47">47</verweis> umfassen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Den Antrag auf Anordnung der Berichtigung können alle Beteiligten, das Standesamt und die Aufsichtsbehörde stellen.</satz>
+          <satz zahl="2">Sie sind vor der Entscheidung zu hören.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>§ 49</bezeichnung>
+      <titel>Anweisung durch das Gericht</titel>
+      <text>
+        <absatz zahl="(1)">Lehnt das Standesamt die Vornahme einer Amtshandlung ab, so kann es auf Antrag der Beteiligten oder der Aufsichtsbehörde durch das Gericht dazu angewiesen werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Standesamt kann in Zweifelsfällen auch von sich aus die Entscheidung des Gerichts darüber herbeiführen, ob eine Amtshandlung vorzunehmen ist.</satz>
+          <satz zahl="2">Für das weitere Verfahren gilt dies als Ablehnung der Amtshandlung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>§ 50</bezeichnung>
+      <titel>Sachliche und örtliche Zuständigkeit der Gerichte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für die in den §§ <verweis norm="§ 48">48</verweis> und <verweis norm="§ 49">49</verweis> vorgesehenen Entscheidungen sind ausschließlich die Amtsgerichte zuständig, die ihren Sitz am Ort eines Landgerichts haben.</satz>
+          <satz zahl="2">Ihr Bezirk umfasst den Bezirk des Landgerichts.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die örtliche Zuständigkeit wird durch den Sitz des Standesamts bestimmt, das die Sache dem Gericht zur Entscheidung vorgelegt hat oder das die Amtshandlung vornehmen oder dessen Personenstandsregister berichtigt werden soll.</absatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>§ 51</bezeichnung>
+      <titel>Gerichtliches Verfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Auf das gerichtliche Verfahren sind die Vorschriften des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit anzuwenden.</satz>
+          <satz zahl="2">Standesämter und Aufsichtsbehörden sind von Gerichtskosten befreit.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Aufsichtsbehörde, das Standesamt und die Beteiligten können in jeder Lage des Verfahrens diesem beitreten; sie können ihren Beitritt auch durch Einlegung eines Rechtsmittels erklären.</absatz>
+      </text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>§ 52</bezeichnung>
+      <titel>Öffentliche Bekanntmachung der Entscheidung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Gericht kann die öffentliche Bekanntmachung einer Entscheidung anordnen, wenn es Zweifel hat, ob ihm alle Beteiligten bekannt geworden sind.</satz>
+          <satz zahl="2">An Beteiligte, die ihm bekannt sind, soll außerdem eine besondere Bekanntmachung erfolgen.</satz>
+          <satz zahl="3">Dem Antragsteller, dem Beschwerdeführer, dem Standesamt und der Aufsichtsbehörde muss die Entscheidung stets besonders bekannt gemacht werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Entscheidung gilt allen Beteiligten mit Ausnahme der Beteiligten, denen die Entscheidung besonders bekannt gemacht worden ist oder bekannt gemacht werden muss, als zugestellt, wenn seit der öffentlichen Bekanntmachung zwei Wochen verstrichen sind.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Art der öffentlichen Bekanntmachung bestimmt das Gericht.</satz>
+          <satz zahl="2">Es genügt die Anheftung einer Ausfertigung oder einer beglaubigten Abschrift der Entscheidung oder eines Auszugs davon an der Gerichtstafel.</satz>
+          <satz zahl="3">Das Schriftstück soll zwei Wochen, und wenn durch die Bekanntmachung der Entscheidung eine Frist in Gang gesetzt wird, bis zum Ablauf der Frist an der Tafel angeheftet bleiben.</satz>
+          <satz zahl="4">Auf die Gültigkeit der öffentlichen Bekanntmachung ist es ohne Einfluss, wenn das Schriftstück zu früh von der Tafel entfernt wird.</satz>
+          <satz zahl="5">Der Zeitpunkt der Anheftung und der Zeitpunkt der Abnahme sind auf dem Schriftstück zu vermerken.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>§ 53</bezeichnung>
+      <titel>Wirksamwerden gerichtlicher Entscheidungen; Beschwerde</titel>
+      <text>
+        <absatz zahl="(1)">Der Beschluss, durch den das Standesamt zur Vornahme einer Amtshandlung angehalten oder durch den die Berichtigung eines Personenstandsregisters angeordnet wird, wird mit Rechtskraft wirksam.</absatz>
+        <absatz zahl="(2)">Gegen den Beschluss steht dem Standesamt und der Aufsichtsbehörde die Beschwerde in jedem Fall zu.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090">
+      <bezeichnung>Kapitel 9</bezeichnung>
+      <titel>Beweiskraft und Benutzung der
+Personenstandsregister</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="090010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Beweiskraft; Personenstandsurkunden</titel>
+    </gliederung>
+    <norm id="54">
+      <bezeichnung>§ 54</bezeichnung>
+      <titel>Beweiskraft der Personenstandsregister und -urkunden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Beurkundungen in den Personenstandsregistern beweisen Eheschließung, Begründung der Lebenspartnerschaft, Geburt und Tod und die darüber gemachten näheren Angaben sowie die sonstigen Angaben über den Personenstand der Personen, auf die sich der Eintrag bezieht.</satz>
+          <satz zahl="2">Hinweise haben diese Beweiskraft nicht.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Personenstandsurkunden (§ <verweis norm="§ 55">55</verweis> Absatz 1 Satz 1) und die elektronischen Personenstandsbescheinigungen (§ <verweis norm="§ 55">55</verweis> Absatz 1 Satz 2) haben dieselbe Beweiskraft wie die Beurkundungen in den Personenstandsregistern.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Nachweis der Unrichtigkeit der beurkundeten Tatsachen ist zulässig.</satz>
+          <satz zahl="2">Der Nachweis der Unrichtigkeit einer Personenstandsurkunde kann auch durch Vorlage einer beglaubigten Abschrift aus dem entsprechenden Personenstandsregister geführt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="55">
+      <bezeichnung>§ 55</bezeichnung>
+      <titel>Personenstandsurkunden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Standesamt stellt folgende Personenstandsurkunden aus:
+            <nummer zahl="1.">aus dem Eheregister Eheurkunden (§ <verweis norm="§ 57">57</verweis>); bis zu der Beurkundung der Eheschließung im Eheregister können Eheurkunden auch aus der Niederschrift über die Eheschließung ausgestellt werden,</nummer>
+            <nummer zahl="2.">aus dem Lebenspartnerschaftsregister Lebenspartnerschaftsurkunden (§ <verweis norm="§ 58">58</verweis>),</nummer>
+            <nummer zahl="3.">aus dem Geburtenregister Geburtsurkunden (§ <verweis norm="§ 59">59</verweis>),</nummer>
+            <nummer zahl="4.">aus dem Sterberegister Sterbeurkunden (§ <verweis norm="§ 60">60</verweis>),</nummer>
+            <nummer zahl="5.">aus allen Personenstandsregistern beglaubigte Registerausdrucke,</nummer>
+            <nummer zahl="6.">aus der Sammlung der Beschlüsse über Todeserklärungen beglaubigte Abschriften oder beglaubigte Ausdrucke der elektronisch gespeicherten gerichtlichen Entscheidungen.</nummer>
+          </satz>
+          <satz zahl="2">Darüber hinaus stellt das Standesamt aus allen elektronisch geführten Personenstandsregistern Personenstandsbescheinigungen als elektronische Dokumente mit den Daten einer entsprechenden Geburts-, Ehe-, Lebenspartnerschafts- oder Sterbeurkunde nach Satz 1 Nummer 1 bis 4 aus.</satz>
+          <satz zahl="3">Die Vorschriften über Beweiskraft von Personenstandsurkunden sind für elektronische Personenstandsbescheinigungen entsprechend anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Ausstellung der Personenstandsurkunde und elektronischen Personenstandsbescheinigung ist vorbehaltlich des § <verweis norm="§ 67">67</verweis> Absatz 3 das Standesamt zuständig, bei dem der entsprechende Registereintrag geführt wird.</satz>
+          <satz zahl="2">Die Personenstandsurkunde kann auch bei einem anderen Standesamt beantragt werden, wenn diesem die hierfür erforderlichen Daten elektronisch übermittelt werden können.</satz>
+          <satz zahl="3">Voraussetzung für die elektronische Übermittlung ist, dass das empfangende Standesamt und das den betreffenden Registereintrag führende Standesamt über technische Einrichtungen zur Versendung und zum Empfang elektronischer Daten verfügen und hierfür einen Zugang eröffnet haben.</satz>
+        </absatz>
+        <absatz zahl="(3)">Nach Ablauf der in § <verweis norm="§ 5">5</verweis> Abs. 5 festgelegten Fristen für die Führung der Personenstandsregister werden keine Personenstandsurkunden und elektronischen Personenstandsbescheinigungen mehr ausgestellt; für die Erteilung von Nachweisen aus diesen Personenstandsregistern sind die archivrechtlichen Vorschriften maßgebend.</absatz>
+      </text>
+    </norm>
+    <norm id="56">
+      <bezeichnung>§ 56</bezeichnung>
+      <titel>Allgemeine Vorschriften für die Ausstellung von Personenstandsurkunden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In der Ehe-, der Lebenspartnerschafts-, der Geburts- und der Sterbeurkunde werden das Standesamt, bei dem der Personenstandsfall beurkundet worden ist, und der Jahrgang sowie die Nummer des Registereintrags angegeben.</satz>
+          <satz zahl="2">Bei der Ausstellung der Eheurkunde aus der Niederschrift über die Eheschließung ist an Stelle der Nummer des Registereintrags ein Hinweis auf die Niederschrift aufzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ist ein Registereintrag durch Folgebeurkundungen fortgeführt worden, so werden nur die geänderten Tatsachen in die Personenstandsurkunden und elektronischen Personenstandsbescheinigungen aufgenommen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Am Schluss der Personenstandsurkunden werden der Tag und der Ort ihrer Ausstellung sowie der Familienname des ausstellenden Standesbeamten angegeben.</satz>
+          <satz zahl="2">Die Personenstandsurkunden werden von dem Standesbeamten unterschrieben und mit dem Abdruck des Dienstsiegels versehen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die elektronische Personenstandsbescheinigung wird vom Standesamt mit einer qualifizierten elektronischen Signatur versehen und den nach § <verweis norm="§ 62">62</verweis> berechtigten Personen sowie den nach § <verweis norm="§ 65">65</verweis> berechtigten Behörden und Gerichten elektronisch übermittelt.</satz>
+          <satz zahl="2">Dabei sind Datenschutz und Datensicherheit nach dem jeweiligen Stand der Technik sicherzustellen und bei Nutzung allgemein zugänglicher Netze Verschlüsselungs- und Authentifizierungsverfahren zu verwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="57">
+      <bezeichnung>§ 57</bezeichnung>
+      <titel>Eheurkunde</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In die Eheurkunde werden aufgenommen
+            <nummer zahl="1.">die Vornamen und Familiennamen der Ehegatten zum Zeitpunkt der Eheschließung sowie die sich aus dem Registereintrag zum Zeitpunkt der Ausstellung der Eheurkunde ergebenden Vornamen und Familiennamen,</nummer>
+            <nummer zahl="2.">Ort und Tag der Geburt der Ehegatten,</nummer>
+            <nummer zahl="3.">Ort und Tag der Eheschließung.</nummer>
+          </satz>
+          <satz zahl="2">In dem Feld „Weitere Angaben aus dem Register“ sind anzugeben
+            <nummer zahl="1.">die Auflösung der Ehe,</nummer>
+            <nummer zahl="2.">das Nichtbestehen der Ehe,</nummer>
+            <nummer zahl="3.">die Nichtigerklärung der Ehe,</nummer>
+            <nummer zahl="4.">die Todeserklärung oder gerichtliche Feststellung der Todeszeit eines Ehegatten,</nummer>
+            <nummer zahl="5.">die Umwandlung der Lebenspartnerschaft in eine Ehe.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">In die Eheurkunde wird außerhalb des Beurkundungstextes ein Hinweis auf die Beurkundung der Geburt der Ehegatten aufgenommen.</absatz>
+        <absatz zahl="(3)">Auf Verlangen der Ehegatten werden in die Eheurkunde die vor der Eheschließung geführten Vornamen nicht aufgenommen.</absatz>
+      </text>
+    </norm>
+    <norm id="58">
+      <bezeichnung>§ 58</bezeichnung>
+      <titel>Lebenspartnerschaftsurkunde</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In die Lebenspartnerschaftsurkunde werden aufgenommen
+            <nummer zahl="1.">die Vornamen und Familiennamen der Lebenspartner zum Zeitpunkt der Begründung der Lebenspartnerschaft sowie die sich aus dem Registereintrag zum Zeitpunkt der Ausstellung der Lebenspartnerschaftsurkunde ergebenden Vornamen und Familiennamen,</nummer>
+            <nummer zahl="2.">Ort und Tag der Geburt der Lebenspartner,</nummer>
+            <nummer zahl="3.">Ort und Tag der Begründung der Lebenspartnerschaft.</nummer>
+          </satz>
+          <satz zahl="2">In dem Feld „Weitere Angaben aus dem Register“ sind anzugeben
+            <nummer zahl="1.">die Auflösung der Lebenspartnerschaft,</nummer>
+            <nummer zahl="2.">das Nichtbestehen der Lebenspartnerschaft,</nummer>
+            <nummer zahl="3.">die Todeserklärung oder gerichtliche Feststellung der Todeszeit eines Lebenspartners,</nummer>
+            <nummer zahl="4.">die Umwandlung der Lebenspartnerschaft in eine Ehe.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">In die Lebenspartnerschaftsurkunde wird außerhalb des Beurkundungstextes ein Hinweis auf die Beurkundung der Geburt der Lebenspartner aufgenommen.</absatz>
+        <absatz zahl="(3)">Auf Verlangen der Lebenspartner werden in die Lebenspartnerschaftsurkunde die vor der Begründung der Lebenspartnerschaft geführten Vornamen nicht aufgenommen.</absatz>
+      </text>
+    </norm>
+    <norm id="59">
+      <bezeichnung>§ 59</bezeichnung>
+      <titel>Geburtsurkunde</titel>
+      <text>
+        <absatz zahl="(1)">In die Geburtsurkunde werden aufgenommen
+          <nummer zahl="1.">die Vornamen und der Geburtsname des Kindes,</nummer>
+          <nummer zahl="2.">das Geschlecht des Kindes,</nummer>
+          <nummer zahl="3.">Ort sowie Tag, Stunde und Minute der Geburt,</nummer>
+          <nummer zahl="4.">die Vornamen und die Familiennamen der Eltern des Kindes.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Auf Verlangen werden in die Geburtsurkunde Angaben nach Absatz 1 Nummer 2 und 4 nicht aufgenommen.</absatz>
+      </text>
+    </norm>
+    <norm id="60">
+      <bezeichnung>§ 60</bezeichnung>
+      <titel>Sterbeurkunde</titel>
+      <text>In die Sterbeurkunde werden aufgenommen
+        <nummer zahl="1.">die Vornamen und der Familienname des Verstorbenen, Ort und Tag seiner Geburt,</nummer>
+        <nummer zahl="2.">der letzte Wohnsitz und der Familienstand des Verstorbenen,</nummer>
+        <nummer zahl="3.">die Vornamen und der Familienname des Ehegatten oder Lebenspartners, wenn der Verstorbene im Zeitpunkt seines Todes verheiratet war oder eine Lebenspartnerschaft führte; war die Ehe oder Lebenspartnerschaft durch Tod aufgelöst oder war der Ehegatte oder Lebenspartner für tot erklärt oder war seine Todeszeit gerichtlich festgestellt worden, sind die Vornamen und der Familienname des letzten Ehegatten oder Lebenspartners anzugeben,</nummer>
+        <nummer zahl="4.">Sterbeort und Zeitpunkt des Todes.</nummer>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Benutzung der Personenstandsregister</titel>
+    </gliederung>
+    <norm id="61">
+      <bezeichnung>§ 61</bezeichnung>
+      <titel>Allgemeine Vorschriften für die Benutzung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die §§ <verweis norm="§ 62">62</verweis> bis <verweis norm="§ 66">66</verweis> gelten für die Benutzung der bei den Standesämtern geführten Personenstandsregister und Sammelakten bis zum Ablauf der in § <verweis norm="§ 5">5</verweis> Abs. 5 festgelegten Fristen.</satz>
+          <satz zahl="2">Benutzung ist die Erteilung von Personenstandsurkunden aus einem Registereintrag, die Auskunft aus einem und die Einsicht in einen Registereintrag sowie die Durchsicht mehrerer Registereinträge; hierzu gehört auch eine entsprechende Verwendung der Sammelakten.</satz>
+        </absatz>
+        <absatz zahl="(2)">Nach Ablauf der in § <verweis norm="§ 5">5</verweis> Abs. 5 festgelegten Fristen für die Führung der Personenstandsregister und Sammelakten sind die archivrechtlichen Vorschriften für die Benutzung maßgebend.</absatz>
+      </text>
+    </norm>
+    <norm id="62">
+      <bezeichnung>§ 62</bezeichnung>
+      <titel>Urkundenerteilung, Auskunft, Einsicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Personenstandsurkunden sind auf Antrag den Personen zu erteilen, auf die sich der Registereintrag bezieht, sowie deren Ehegatten, Lebenspartnern, Vorfahren und Abkömmlingen.</satz>
+          <satz zahl="2">Andere Personen haben ein Recht auf Erteilung von Personenstandsurkunden, wenn sie ein rechtliches Interesse glaubhaft machen; beim Geburtenregister oder Sterberegister reicht die Glaubhaftmachung eines berechtigten Interesses aus, wenn der Antrag von einem Geschwister des Kindes oder des Verstorbenen gestellt wird.</satz>
+          <satz zahl="3">Antragsbefugt sind über 16 Jahre alte Personen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt entsprechend für Auskunft aus einem und Einsicht in einen Registereintrag sowie Auskunft aus den und Einsicht in die Sammelakten.</absatz>
+        <absatz zahl="(3)">Vor Ablauf der für die Führung der Personenstandsregister festgelegten Fristen ist die Benutzung nach den Absätzen 1 und 2 bereits bei Glaubhaftmachung eines berechtigten Interesses zuzulassen, wenn seit dem Tod des zuletzt verstorbenen Beteiligten 30 Jahre vergangen sind; Beteiligte sind beim Geburtenregister die Eltern und das Kind, beim Eheregister die Ehegatten und beim Lebenspartnerschaftsregister die Lebenspartner.</absatz>
+      </text>
+    </norm>
+    <norm id="63">
+      <bezeichnung>§ 63</bezeichnung>
+      <titel>Benutzung in besonderen Fällen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist ein Kind angenommen, so darf abweichend von § <verweis norm="§ 62">62</verweis> ein beglaubigter Registerausdruck aus dem Geburtseintrag nur den Annehmenden, deren Eltern, dem gesetzlichen Vertreter des Kindes und dem über 16 Jahre alten Kind selbst erteilt werden.</satz>
+          <satz zahl="2">Diese Beschränkung entfällt mit dem Tod des Kindes; § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1758">1758</verweis> des Bürgerlichen Gesetzbuchs bleibt unberührt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist der Geschlechtseintrag einer Person nach § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 1 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag und sind die Vornamen einer Person nach § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 3 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag geändert worden, so gilt abweichend von § <verweis norm="§ 62">62</verweis>:
+            <nummer zahl="1.">eine Personenstandsurkunde aus dem Geburtseintrag darf nur der betroffenen Person selbst erteilt werden,</nummer>
+            <nummer zahl="2.">eine Ehe- oder Lebenspartnerschaftsurkunde aus dem Ehe- oder Lebenspartnerschaftseintrag darf nur der betroffenen Person selbst sowie ihrem Ehegatten oder Lebenspartner erteilt werden.</nummer>
+          </satz>
+          <satz zahl="2">Diese Beschränkungen entfallen mit dem Tod der betroffenen Person; § <verweis gesetz="SBGG" normgeber="de-bund" norm="§ 13">13</verweis> des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag bleibt unberührt.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 gelten entsprechend für Auskunft aus einem und Einsicht in einen Registereintrag sowie Auskunft aus den und Einsicht in die Sammelakten.</absatz>
+        <absatz zahl="(4)">Ist die Anerkennung trotz bestehender Vaterschaft erfolgt, so darf abweichend von § <verweis norm="§ 62">62</verweis> Auskunft aus einem und Einsicht in ein in die Sammelakten aufgenommenes Ergebnis einer genetischen Abstammungsuntersuchung nach § <verweis norm="§ 17">17</verweis> des Gendiagnostikgesetzes nur dem Anerkennenden, der Mutter, dem Kind und dem anderen Mann, dessen Zustimmung nach § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1595a">1595a</verweis> des Bürgerlichen Gesetzbuchs erforderlich ist, erteilt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="64">
+      <bezeichnung>§ 64</bezeichnung>
+      <titel>Sperrvermerke</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Sind dem Standesamt Tatsachen bekannt, die die Annahme rechtfertigen, dass einer Person durch die Ausstellung einer Personenstandsurkunde oder durch Auskunft aus einem oder Einsicht in einen Personenstandseintrag eine Gefahr für Leben, Gesundheit, persönliche Freiheit oder ähnliche schutzwürdige Belange erwachsen kann, so wird auf ihren Antrag zu diesem Eintrag für die Dauer von drei Jahren ein Sperrvermerk eingetragen.</satz>
+          <satz zahl="2">Der Sperrvermerk wird unter den Voraussetzungen des Satzes 1 erneuert; seine Wirkung erlischt mit dem Tod des Betroffenen.</satz>
+          <satz zahl="3">Ist ein Sperrvermerk eingetragen, so dürfen ohne Einwilligung des Betroffenen auf Anordnung des Gerichts Personenstandsurkunden erteilt sowie Auskunft aus einem oder Einsicht in einen Personenstandseintrag gewährt werden, wenn es zur Behebung einer bestehenden Beweisnot oder aus sonstigen im überwiegenden Interesse eines Dritten liegenden Gründen unerlässlich ist; die §§ <verweis norm="§ 50">50</verweis> bis <verweis norm="§ 53">53</verweis> gelten entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Geht dem Standesamt ein Ersuchen der Zeugenschutzdienststelle nach § <verweis norm="§ 4">4</verweis> Abs. 2 des Zeugenschutz-Harmonisierungsgesetzes vom 11. Dezember 2001 (BGBl. I S. 3510) zu, personenbezogene Daten einer zu schützenden Person zu sperren, so wird zu dem betreffenden Personenstandseintrag ein Sperrvermerk eingetragen.</satz>
+          <satz zahl="2">Die Erteilung von Personenstandsurkunden aus diesem Eintrag ist nur in begründeten Ausnahmefällen mit Zustimmung der Zeugenschutzdienststelle zulässig.</satz>
+          <satz zahl="3">Jedes Ersuchen um Benutzung ist der Zeugenschutzdienststelle unverzüglich mitzuteilen.</satz>
+          <satz zahl="4">Teilt die Zeugenschutzdienststelle dem Standesamt mit, dass die Sperrung des Personenstandseintrags nicht mehr erforderlich ist, so ist der Sperrvermerk zu streichen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 gelten entsprechend für Auskunft aus dem und Einsicht in den Eintrag sowie Auskunft aus den und Einsicht in die Sammelakten.</absatz>
+      </text>
+    </norm>
+    <norm id="65">
+      <bezeichnung>§ 65</bezeichnung>
+      <titel>Benutzung durch Behörden und Gerichte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Behörden und Gerichten sind auf Ersuchen Personenstandsurkunden zu erteilen, Auskunft aus einem oder Einsicht in einen Registereintrag sowie die Durchsicht mehrerer Registereinträge zu gewähren, soweit dies zur Erfüllung der in ihrer Zuständigkeit liegenden Aufgaben erforderlich ist.</satz>
+          <satz zahl="2">Gleiches gilt für Auskunft aus den und Einsicht in die Sammelakten.</satz>
+          <satz zahl="3">Die Behörden und die Gerichte haben den Zweck anzugeben.</satz>
+          <satz zahl="4">Sie tragen die Verantwortung für die Zulässigkeit der Übermittlung.</satz>
+        </absatz>
+        <absatz zahl="(2)">(weggefallen)</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ausländischen diplomatischen oder konsularischen Vertretungen im Inland können unter den Voraussetzungen des Absatzes 1 Personenstandsurkunden und Auskünfte aus einem Personenstandsregister erteilt werden, soweit das Ersuchen Angehörige des von ihnen vertretenen Staates betrifft.</satz>
+          <satz zahl="2">Ist dem Standesbeamten bekannt, dass es sich bei der betreffenden Person um einen heimatlosen Ausländer oder ausländischen Flüchtling im Sinne des Abkommens über die Rechtsstellung der Flüchtlinge handelt, so ist die Benutzung der Register zu versagen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="66">
+      <bezeichnung>§ 66</bezeichnung>
+      <titel>Benutzung für wissenschaftliche Zwecke</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Hochschulen, anderen Einrichtungen, die wissenschaftliche Forschung betreiben, und öffentlichen Stellen kann Auskunft aus einem oder Einsicht in ein Personenstandsregister sowie Durchsicht von Personenstandsregistern gewährt werden, wenn
+            <nummer zahl="1.">dies für die Durchführung bestimmter wissenschaftlicher Forschungsvorhaben erforderlich ist,</nummer>
+            <nummer zahl="2.">eine Nutzung anonymisierter Daten zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und</nummer>
+            <nummer zahl="3.">das öffentliche Interesse an der Durchführung des Forschungsvorhabens die schutzwürdigen Belange des Betroffenen an dem Ausschluss der Benutzung erheblich überwiegt.</nummer>
+          </satz>
+          <satz zahl="2">Gleiches gilt für Auskunft aus den und Einsicht in die Sammelakten.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Benutzung der Personenstandsregister nach Absatz 1 setzt voraus, dass die empfangende Stelle technische und organisatorische Maßnahmen trifft, die nach den anzuwendenden datenschutzrechtlichen Vorschriften zum Schutz der Daten erforderlich und angemessen sind.</satz>
+          <satz zahl="2">Die Benutzung bedarf der Zustimmung der für den Fachbereich des Forschungsvorhabens zuständigen obersten Bundes- oder Landesbehörde oder einer von dieser bestimmten Stelle; die Zuständigkeit der obersten Landesbehörde richtet sich nach dem Sitz der Forschungseinrichtung.</satz>
+          <satz zahl="3">Die Zustimmung muss den Empfänger, die Art der Nutzung der Personenstandseinträge, den Kreis der Betroffenen und das Forschungsvorhaben bezeichnen; sie ist dem zuständigen Datenschutzbeauftragten mitzuteilen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Mit Zustimmung der zuständigen obersten Bundes oder Landesbehörde oder der von dieser bestimmten Stelle dürfen die nach Absatz 1 genutzten Daten unter gleichen Voraussetzungen auch für andere Forschungsvorhaben verwendet oder weiter übermittelt werden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Wenn und sobald der Forschungszweck es erlaubt, sind die nach den Absätzen 1 und 3 erlangten Daten zu anonymisieren.</satz>
+          <satz zahl="2">Bis zu einer Anonymisierung sind die Merkmale gesondert zu speichern, mit denen Einzelangaben über persönliche und sachliche Verhältnisse einer bestimmten oder bestimmbaren Person zugeordnet werden können; sie dürfen mit den Einzelangaben nur zusammengeführt werden, soweit der Forschungszweck es erfordert.</satz>
+          <satz zahl="3">Die Merkmale sind zu löschen, sobald der Forschungszweck erreicht ist.</satz>
+        </absatz>
+        <absatz zahl="(5)">Eine Veröffentlichung der nach den Absätzen 1 und 3 erlangten Daten ist nur zulässig, wenn
+          <nummer zahl="1.">die Betroffenen, im Falle ihres Todes deren Ehegatten und Abkömmlinge, eingewilligt haben oder</nummer>
+          <nummer zahl="2.">dies für die Darstellung von Forschungsergebnissen über Ereignisse der Zeitgeschichte unerlässlich ist; in diesem Fall bedarf die Veröffentlichung der Zustimmung der obersten Bundes- oder Landesbehörde, die der Benutzung nach Absatz 2 zugestimmt hat.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="67">
+      <bezeichnung>§ 67</bezeichnung>
+      <titel>Zentrale Register</titel>
+      <text>
+        <absatz zahl="(1)">Die Länder dürfen zentrale Register einrichten zu dem Zweck, die Registereinträge der angeschlossenen Standesämter zu erfassen, ihre Benutzung nach Absatz 3 sowie ihre Fortführung nach Absatz 4 zu ermöglichen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Standesämter dürfen bei ihnen gespeicherte Registereinträge an das zentrale Register übermitteln.</satz>
+          <satz zahl="2">Die Länder können zulassen, dass die elektronische Erfassung eines Altregisters nach § <verweis norm="§ 76">76</verweis> Absatz 5 auch durch ein angeschlossenes Standesamt erfolgt, das den Haupteintrag nicht selbst errichtet hat.</satz>
+          <satz zahl="3">Die Verantwortung für die Richtigkeit und Vollständigkeit der Daten trägt die übermittelnde Stelle.</satz>
+          <satz zahl="4">Das zentrale Register darf die Daten speichern zum Zweck der Übermittlung nach Absatz 3.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Standesämter dürfen zur Erfüllung der ihnen obliegenden Aufgaben bei dem zentralen Register Registereinträge nutzen, wenn die Angaben benötigt werden zur Erteilung von Personenstandsurkunden, elektronischen Personenstandsbescheinigungen und Auskünften sowie zur Gewährung von Einsicht in die Personenstandsregister und Durchsicht dieser Register nach den §§ <verweis norm="§ 55">55</verweis>, <verweis norm="§ 61">61</verweis> bis <verweis norm="§ 66">66</verweis>; die Benutzung der Personenstandsregister kann allen an das zentrale Register angeschlossenen Standesämtern gewährt werden.</absatz>
+        <absatz zahl="(4)">Die Länder können zulassen, dass an das zentrale Register übermittelte Registereinträge abweichend von § <verweis norm="§ 5">5</verweis> Absatz 4 von jedem angeschlossenen Standesamt fortgeführt werden dürfen.</absatz>
+      </text>
+    </norm>
+    <norm id="68">
+      <bezeichnung>§ 68</bezeichnung>
+      <titel>Datenaustausch zwischen Standesämtern, Behörden und Gerichten</titel>
+      <text>
+        <absatz zahl="(1)">Das Standesamt, das in einem Personenstandsregister eine Beurkundung vornimmt (§§ <verweis norm="§ 3">3</verweis>, <verweis norm="§ 5">5</verweis>), übermittelt Angaben hierüber von Amts wegen einer anderen Behörde oder einem Gericht, wenn sich die Mitteilungspflicht aus einer Rechtsvorschrift ergibt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Übermittlung von Daten zwischen Standesämtern durch automatisierte Abrufverfahren ist zulässig, soweit diese Daten zur Erfüllung der Aufgaben der abrufenden Stelle erforderlich sind.</satz>
+          <satz zahl="2">Bei Datenabrufen in automatisierten Abrufverfahren ist durch technische Maßnahmen sicherzustellen, dass die Berechtigung der abrufenden Stelle beim angefragten Standesamt erkannt und protokolliert wird.</satz>
+          <satz zahl="3">Ein Datenabruf im automatisierten Abrufverfahren darf nur die Einsicht in das Suchverzeichnis und in den der Abfrage zugehörigen Registereintrag ermöglichen.</satz>
+          <satz zahl="4">Bei Verfahren nach § <verweis norm="§ 67">67</verweis> sind ergänzend landesrechtliche Regelungen zu beachten.</satz>
+          <satz zahl="5">Eine Datenübermittlung im automatisierten Abrufverfahren ist nicht zulässig, wenn
+            <nummer zahl="1.">die Benutzung eines Eintrags nach Ablauf der Fortführungsfristen nach § <verweis norm="§ 5">5</verweis> Absatz 5 archivrechtlichen Vorschriften unterliegt,</nummer>
+            <nummer zahl="2.">die Daten im Übermittlungsersuchen nicht mit den gespeicherten Daten korrespondieren,</nummer>
+            <nummer zahl="3.">zu einem Registereintrag ein Sperrvermerk nach § <verweis norm="§ 64">64</verweis> eingetragen ist oder</nummer>
+            <nummer zahl="4.">ein Registereintrag nach § <verweis norm="§ 47">47</verweis> Absatz 4 Satz 2 stillgelegt worden ist.</nummer>
+          </satz>
+          <satz zahl="6">Datenübermittlungen und Auskünfte zwischen den Standesämtern sind gebührenfrei.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Einrichtung eines automatisierten Abrufverfahrens, das die Übermittlung personenbezogener Daten an andere Stellen als Standesämter ermöglicht, ist nur zulässig, soweit dies durch Bundes- oder Landesrecht unter Festlegung der Datenempfänger, der Art der zu übermittelnden Daten und des Zwecks der Übermittlung bestimmt wird.</satz>
+          <satz zahl="2">Absatz 2 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Übermittlung von elektronischen Personenstandsbescheinigungen nach § <verweis norm="§ 55">55</verweis> Absatz 1 Satz 2 an öffentliche Stellen anderer Mitgliedstaaten der Europäischen Union ist zulässig, soweit die abrufende Stelle zum Abruf berechtigt ist und dies zur Erfüllung ihrer Aufgaben für eines der Verfahren nach Artikel <verweis norm="Art. 14">14</verweis> Absatz 1 der Verordnung (EU) 2018/1724 des Europäischen Parlaments und des Rates vom 2. Oktober 2018 über die Einrichtung eines einheitlichen digitalen Zugangstors zu Informationen, Verfahren, Hilfs- und Problemlösungsdiensten und zur Änderung der Verordnung (EU) Nr. 1024/2012 (ABl. L 295 vom 21.11.2018, S. 1) in der jeweils geltenden Fassung erforderlich ist.</satz>
+          <satz zahl="2">Für die Übermittlung sind die sich aus der Verordnung (EU) 2018/1724 ergebenden technischen Anforderungen einzuhalten.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Standesämter können bei öffentlichen Stellen anderer Mitgliedstaaten der Europäischen Union personenbezogene Daten abrufen, soweit dies zur Erfüllung ihrer Aufgaben im Rahmen eines der Verfahren nach Artikel <verweis norm="Art. 14">14</verweis> Absatz 1 der Verordnung (EU) 2018/1724 erforderlich ist.</absatz>
+      </text>
+    </norm>
+    <norm id="68a">
+      <bezeichnung>§ 68a</bezeichnung>
+      <titel>Rechte der betroffenen Person</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Auskunftsrecht nach Artikel <verweis norm="Art. 15">15</verweis> Absatz 1 und das Recht auf Erhalt einer Kopie nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> Absatz 3 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung werden dadurch gewährleistet, dass die betroffene Person nach § <verweis norm="§ 62">62</verweis> Einsicht in das Personenstandsregister und in die zum Personenstandseintrag geführten Sammelakten nehmen sowie eine Auskunft aus dem Personenstandseintrag oder der Sammelakte erhalten kann.</satz>
+          <satz zahl="2">Soweit die Auskunft zu den verarbeiteten personenbezogenen Daten nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> Absatz 3 der Verordnung (EU) 2016/679 durch eine gebührenfreie Kopie des amtlichen Formulars einer Personenstandsurkunde erfolgt, ist dieses nicht vom Standesbeamten zu unterschreiben, zu siegeln oder zu beglaubigen.</satz>
+          <satz zahl="3">Das Recht auf Auskunft der betroffenen Person gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 15">15</verweis> Absatz 1 Buchstabe c der Verordnung (EU) 2016/679 ist beschränkt auf die Kategorien von Empfängern, gegenüber denen die im Personenstandsregister oder in den zum Registereintrag geführten Sammelakten enthaltenen personenbezogenen Daten offengelegt worden sind oder noch offengelegt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Hinsichtlich der in den Personenstandsregistern enthaltenen personenbezogenen Daten kann das Recht auf Berichtigung nach Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 16">16</verweis> der Verordnung (EU) 2016/679 nur unter den Voraussetzungen der §§ <verweis norm="§ 47">47</verweis> bis <verweis norm="§ 53">53</verweis> ausgeübt werden.</absatz>
+        <absatz zahl="(3)">Das Widerspruchsrecht gemäß Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 21">21</verweis> der Verordnung (EU) 2016/679 findet in Bezug auf die im Personenstandsregister beurkundeten Daten und die in den Sammelakten enthaltenen Dokumente keine Anwendung.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="100">
+      <bezeichnung>Kapitel 10</bezeichnung>
+      <titel>Zwangsmittel, Bußgeldvorschriften, Besonderheiten</titel>
+    </gliederung>
+    <norm id="69">
+      <bezeichnung>§ 69</bezeichnung>
+      <titel>Erzwingung von Anzeigen</titel>
+      <text>
+        <satz zahl="1">Wer auf Grund dieses Gesetzes zu Anzeigen oder zu sonstigen Handlungen verpflichtet ist, kann hierzu von dem Standesamt durch Festsetzung eines Zwangsgeldes angehalten werden.</satz>
+        <satz zahl="2">Das Zwangsgeld darf für den Einzelfall den Betrag von eintausend Euro nicht überschreiten; es ist vor der Festsetzung schriftlich anzudrohen.</satz>
+      </text>
+    </norm>
+    <norm id="70">
+      <bezeichnung>§ 70</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Ordnungswidrig handelt, wer entgegen § <verweis norm="§ 11">11</verweis> Absatz 2, auch in Verbindung mit § <verweis norm="§ 17">17</verweis> Satz 1, eine dort genannte Handlung begeht oder einen dort genannten Vertrag abschließt.</absatz>
+        <absatz zahl="(2)">Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+          <nummer zahl="1.">als Person nach § <verweis norm="§ 19">19</verweis> Satz 1 Nummer 1 entgegen § <verweis norm="§ 18">18</verweis> Absatz 1 Satz 1 Nummer 1 oder Satz 2,</nummer>
+          <nummer zahl="2.">als Träger einer Einrichtung nach § <verweis norm="§ 20">20</verweis> Satz 1 entgegen § <verweis norm="§ 18">18</verweis> Absatz 1 Satz 1 Nummer 2 oder Satz 2,</nummer>
+          <nummer zahl="3.">entgegen § <verweis norm="§ 24">24</verweis> Abs. 1 Satz 1,</nummer>
+          <nummer zahl="4.">als Person nach § <verweis norm="§ 29">29</verweis> Abs. 1 Satz 1 Nr. 1 oder 2 entgegen § <verweis norm="§ 28">28</verweis> Nr. 1 oder</nummer>
+          <nummer zahl="5.">als Träger einer Einrichtung nach § <verweis norm="§ 30">30</verweis> Abs. 1 in Verbindung mit § <verweis norm="§ 20">20</verweis> Satz 1 entgegen § <verweis norm="§ 28">28</verweis> Nr. 2</nummer>
+eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet.
+        </absatz>
+        <absatz zahl="(3)">Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 mit einer Geldbuße bis zu fünftausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu eintausend Euro geahndet werden.</absatz>
+      </text>
+    </norm>
+    <norm id="71">
+      <bezeichnung>§ 71</bezeichnung>
+      <titel>Personenstandsbücher aus Grenzgebieten</titel>
+      <text>
+        <satz zahl="1">Die aus Anlass des deutsch-belgischen Vertrags vom 24. September 1956 (BGBl. 1958 II S. 262, 353) und auf Grund des deutsch-niederländischen Ausgleichsvertrags vom 8. April 1960 (BGBl. 1963 II S. 458, 1078) übergebenen Personenstandsbücher stehen Personenstandsregistern im Sinne dieses Gesetzes gleich.</satz>
+        <satz zahl="2">Soweit lediglich beglaubigte Abschriften übergeben worden sind, stehen diese einem Eintrag in einem Personenstandsregister gleich.</satz>
+      </text>
+    </norm>
+    <norm id="72" status="weggefallen">
+      <bezeichnung>§ 72</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <gliederung gliederungskennzahl="110">
+      <bezeichnung>Kapitel 11</bezeichnung>
+      <titel>Verordnungsermächtigungen</titel>
+    </gliederung>
+    <norm id="73">
+      <bezeichnung>§ 73</bezeichnung>
+      <titel>Ermächtigungen zum Erlass von Rechtsverordnungen</titel>
+      <text>Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates zur Durchführung dieses Gesetzes Rechtsverordnungen zu erlassen über
+        <nummer zahl="1.">die Führung, Fortführung, Benutzung und Aufbewahrung der von deutschen Standesbeamten errichteten Personenstandsregister, Personenstandsbücher und Standesregister sowie die Führung und Fortführung der Sicherungsregister, Zweitbücher und standesamtlichen Nebenregister,</nummer>
+        <nummer zahl="2.">die Führung, Fortführung, Benutzung und Aufbewahrung der von deutschen Konsularbeamten errichteten Personenstandseinträge,</nummer>
+        <nummer zahl="3.">die Anforderungen an elektronische Verfahren
+          <litera buchstabe="a)">zur Führung der Personenstandsregister und Sicherungsregister sowie die Aufbewahrung dieser Register einschließlich der Anforderungen an Anlagen und Programme sowie deren Sicherung (§§ <verweis norm="§ 3">3</verweis>, <verweis norm="§ 4">4</verweis>),</litera>
+          <litera buchstabe="b)">mittels derer die Identität der Person, die die Eintragung vorgenommen hat, erkennbar ist (§ <verweis norm="§ 3">3</verweis> Abs. 2 Satz 3),</litera>
+        </nummer>
+        <nummer zahl="4.">den Aufbau und die Darstellung der elektronischen Register am Bildschirm und die Formulare für die Personenstandsurkunden (§§ <verweis norm="§ 3">3</verweis> bis <verweis norm="§ 5">5</verweis>, <verweis norm="§ 55">55</verweis>),</nummer>
+        <nummer zahl="5.">die technische Ausgestaltung der Ausstellung, Übermittlung und Verifizierung von elektronischen Personenstandsbescheinigungen (§ <verweis norm="§ 55">55</verweis> Absatz 1 Satz 2),</nummer>
+        <nummer zahl="6.">die technischen Verfahren zur Neubeurkundung nach Verlust eines Registers (§ <verweis norm="§ 8">8</verweis>),</nummer>
+        <nummer zahl="7.">die Führung der Sammelakten (§ <verweis norm="§ 6">6</verweis>),</nummer>
+        <nummer zahl="8.">die Mitteilungen an Behörden und sonstige öffentliche Stellen auf Grund von Rechtsvorschriften, insbesondere die Bezeichnung der empfangenden Stelle sowie die im Einzelnen zu übermittelnden Angaben und das Verfahren der Übermittlung,</nummer>
+        <nummer zahl="9.">die Übertragung von besonderen Aufgaben auf das Standesamt I in Berlin, die sich daraus ergeben, dass diesem im Rahmen der ihm durch dieses Gesetz übertragenen Zuständigkeiten Mitteilungen oder Erklärungen über Vorgänge zugehen, die in einem Personenstandsregister zu beurkunden wären, sowie die Organisation und Nutzung der nach diesem Gesetz beim Standesamt I in Berlin zu führenden Verzeichnisse, insbesondere im Rahmen der Zusammenarbeit mit den Standesämtern,</nummer>
+        <nummer zahl="10.">die Anmeldung der Eheschließung, die Eheschließung und die Umwandlung der Lebenspartnerschaft in eine Ehe sowie die Erteilung einer Bescheinigung hierüber,</nummer>
+        <nummer zahl="11.">die Anzeige einer Geburt oder eines Sterbefalls,</nummer>
+        <nummer zahl="12.">die Erteilung von Personenstandsurkunden, einer Bescheinigung über die Entgegennahme einer namensrechtlichen Erklärung sowie die Anmeldung einer Erklärung zur Änderung des Geschlechtseintrags und der Vornamen,</nummer>
+        <nummer zahl="13.">die Beurkundung von Personenstandsfällen, bei denen besondere Umstände zu berücksichtigen sind, weil sie sich in der Luft, auf Binnenschiffen, in Landfahrzeugen oder in Bergwerken ereignet haben oder einzelne Angaben für die Beurkundung fehlen oder urkundlich nicht belegt werden können,</nummer>
+        <nummer zahl="14.">die Beurkundung von Personenstandsfällen, falls eine Person beteiligt ist, die taub oder stumm oder sonst am Sprechen gehindert ist, die die deutsche Sprache nicht versteht oder nicht schreiben kann,</nummer>
+        <nummer zahl="15.">die Beurkundung der Sterbefälle von Angehörigen der ehemaligen deutschen Wehrmacht sowie das Verfahren zur Beurkundung von Sterbefällen in ehemaligen deutschen Konzentrationslagern (§ <verweis norm="§ 38">38</verweis>),</nummer>
+        <nummer zahl="16.">weitere Angaben zum Familienstand des Verstorbenen sowie zum Ort und Zeitpunkt des Todes im Sterbeeintrag (§ <verweis norm="§ 31">31</verweis> Absatz 1 Nummer 2 und 4) und in der Sterbeurkunde (§ <verweis norm="§ 60">60</verweis> Nummer 2 und 4),</nummer>
+        <nummer zahl="17.">die Eintragung der Staatsangehörigkeit in die Personenstandsregister,</nummer>
+        <nummer zahl="18.">die Begriffsbestimmungen für tot geborene Kinder und Fehlgeburten,</nummer>
+        <nummer zahl="19.">die Angabe von Namen, wenn Vor- und Familiennamen nicht geführt werden,</nummer>
+        <nummer zahl="20.">die Bezeichnung der Behörden und sonstigen öffentlichen Stellen, die nach gesetzlichen Vorschriften dem Standesamt eine Mitteilung zur Fortführung der Personenstandsregister zu machen haben, sowie die jeweils zu übermittelnden Angaben,</nummer>
+        <nummer zahl="21.">die Besonderheiten für die in § <verweis norm="§ 71">71</verweis> genannten Personenstandsbücher und beglaubigten Abschriften, die darauf beruhen, dass Zweitbücher nicht vorhanden sind oder Einträge von den im inländischen Recht vorgesehenen Einträgen abweichen,</nummer>
+        <nummer zahl="22.">die Führung der Sammlung der Todeserklärungen, die damit zusammenhängenden Mitteilungspflichten und die Benutzung dieser Sammlung (§ <verweis norm="§ 33">33</verweis>),</nummer>
+        <nummer zahl="23.">die elektronische Erfassung und Fortführung der Übergangsbeurkundungen (§ <verweis norm="§ 75">75</verweis>) und Altregister (§ <verweis norm="§ 76">76</verweis>),</nummer>
+        <nummer zahl="24.">die Benutzung der als Heiratseinträge fortgeführten Familienbücher (§ <verweis norm="§ 77">77</verweis>),</nummer>
+        <nummer zahl="25.">die technischen Standards, die zu übermittelnden Daten, ihre Form sowie das Nähere über das Verfahren der Übermittlung bei Datenübermittlungen zwischen Standesämtern und einem Verwaltungsportal nach § <verweis norm="§ 3">3</verweis> Absatz 2 des Onlinezugangsgesetzes vom 14. August 2017 (BGBl. I. S. 3122, 3138), das zuletzt durch Artikel <verweis norm="Art. 16">16</verweis> des Gesetzes vom 28. Juni 2021 (BGBl. I S. 2250) geändert worden ist (OZG),</nummer>
+        <nummer zahl="26.">die Festlegung des Vertrauensniveaus im Sinne des Artikel <verweis gesetz="eIDAS-VO" normgeber="eu" norm="Art. 8">8</verweis> der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44), das bei einer elektronischen Erbringung von Verwaltungsleistungen nach diesem Gesetz jeweils erforderlich ist,</nummer>
+        <nummer zahl="27.">automatisierte Abrufverfahren und technische Benutzer nach § <verweis norm="§ 68">68</verweis> sowie die im Einzelnen zu übermittelnden Angaben, die Protokollierung der Abrufe und die Verfahren der Übermittlung.</nummer>
+      </text>
+    </norm>
+    <norm id="74">
+      <bezeichnung>§ 74</bezeichnung>
+      <titel>Rechtsverordnungen der Landesregierungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Landesregierungen werden ermächtigt, durch Rechtsverordnung
+          <nummer zahl="1.">die Bestellung der Standesbeamten und die fachlichen Anforderungen an diese Personen zu regeln,</nummer>
+          <nummer zahl="2.">die Aufbewahrung der Zweitbücher und Sicherungsregister zu regeln,</nummer>
+          <nummer zahl="3.">ein zentrales elektronisches Personenstandsregister einzurichten und nähere Bestimmungen zu dessen Führung zu treffen,</nummer>
+          <nummer zahl="4.">die Aufbewahrung der Sammelakten zu regeln,</nummer>
+          <nummer zahl="5.">die elektronische Erfassung und Fortführung der Übergangsbeurkundungen (§ <verweis norm="§ 75">75</verweis>) und Altregister (§ <verweis norm="§ 76">76</verweis>) zu regeln,</nummer>
+          <nummer zahl="6.">das zuständige Amtsgericht zu bestimmen, wenn im Falle des § <verweis norm="§ 50">50</verweis> Abs. 1 am Ort des Landgerichts mehrere Amtsgerichte ihren Sitz haben,</nummer>
+          <nummer zahl="7.">zu bestimmen, dass auch anderen als den auf Grund des § <verweis norm="§ 73">73</verweis> Nr. 8 bezeichneten öffentlichen Stellen Angaben mitzuteilen sind, die diese zur Erfüllung ihrer Aufgaben benötigen.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Landesregierungen können durch Rechtsverordnung die Ermächtigungen nach Absatz 1 auf oberste Landesbehörden übertragen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="120">
+      <bezeichnung>Kapitel 12</bezeichnung>
+      <titel>Übergangsvorschriften</titel>
+    </gliederung>
+    <norm id="75">
+      <bezeichnung>§ 75</bezeichnung>
+      <titel>Übergangsbeurkundung</titel>
+      <text>Die zwischen dem 1. Januar 2009 und dem 31. Dezember 2013 in einem Papierregister beurkundeten Personenstandseinträge (Übergangsbeurkundungen) sollen in elektronische Register übernommen werden; in diesem Fall gelten die §§ <verweis norm="§ 3">3</verweis> bis <verweis norm="§ 5">5</verweis> entsprechend.</text>
+    </norm>
+    <norm id="76">
+      <bezeichnung>§ 76</bezeichnung>
+      <titel>Fortführung, Benutzung und Aufbewahrung der Altregister</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Altregister sind die bis zum 31. Dezember 2008 angelegten Personenstandsbücher sowie die seit dem 1. Januar 1876 geführten Standesregister und standesamtlichen Nebenregister und die davor geführten Zivilstandsregister (Standesbücher).</satz>
+          <satz zahl="2">Für ihre Fortführung und Beweiskraft gelten die §§ <verweis norm="§ 5">5</verweis>, <verweis norm="§ 16">16</verweis>, <verweis norm="§ 17">17</verweis>, <verweis norm="§ 27">27</verweis>, <verweis norm="§ 32">32</verweis> und <verweis norm="§ 54">54</verweis> entsprechend, die Folgebeurkundungen sind von dem Standesbeamten zu unterschreiben.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für die Fortführung der Zweitbücher gilt § <verweis norm="§ 4">4</verweis> Absatz 2 entsprechend mit der Maßgabe, dass Hinweise nicht einzutragen sind.</absatz>
+        <absatz zahl="(3)">Für die Benutzung der Altregister und der dazu geführten Sammelakten gelten die §§ <verweis norm="§ 61">61</verweis> bis <verweis norm="§ 66">66</verweis> entsprechend.</absatz>
+        <absatz zahl="(4)">Für die Aufbewahrung und das Anbieten der Altregister, der Zweitbücher und der Sammelakten gegenüber den Archiven gilt § <verweis norm="§ 7">7</verweis> Absatz 1 Satz 1, Absatz 2 und 3 entsprechend.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Einträge aus Altregistern werden elektronisch erfasst und fortgeführt, wenn
+            <nummer zahl="1.">ein Anlass zur Fortführung des Registereintrags im Geburten-, Ehe- und Lebenspartnerschaftsregister besteht,</nummer>
+            <nummer zahl="2.">die Ausstellung einer Personenstandsurkunde aus einem der in Nummer 1 genannten Register beantragt wird oder</nummer>
+            <nummer zahl="3.">durch eine automatisierte Datenabfrage Daten aus einem papiergebundenen Altregister nach Nummer 1 abgefragt werden.</nummer>
+          </satz>
+          <satz zahl="2">Im Übrigen sollen sie elektronisch erfasst werden.</satz>
+          <satz zahl="3">Eine Nacherfassung im elektronischen Personenstandsregister nach den Sätzen 1 und 2 ist nicht erforderlich, wenn bereits die Hälfte der nach § <verweis norm="§ 5">5</verweis> Absatz 5 für den entsprechenden Personenstandseintrag geltenden Fortführungsfrist abgelaufen ist oder die elektronische Nacherfassung aufgrund der in dem papiergebundenen Registereintrag beurkundeten Daten aus anderen Gründen nicht angezeigt ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="77">
+      <bezeichnung>§ 77</bezeichnung>
+      <titel>Fortführung, Aufbewahrung und Benutzung der Familienbücher</titel>
+      <text>
+        <absatz zahl="(1)">Die Familienbücher werden als Heiratseinträge fortgeführt; die bisherigen Heiratseinträge in den Heiratsbüchern werden nicht fortgeführt. § <verweis norm="§ 16">16</verweis> gilt entsprechend.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zuständig für die Fortführung des Familienbuchs ist das Standesamt, das den Heiratseintrag für die Ehe führt.</satz>
+          <satz zahl="2">Ist die Ehe nicht in einem deutschen Heiratsbuch beurkundet, so ist das Standesamt zuständig, das am 24. Februar 2007 das Familienbuch führte.</satz>
+        </absatz>
+        <absatz zahl="(3)">Aus den Familienbüchern, die als Heiratseinträge fortgeführt werden, werden als Personenstandsurkunden nur Eheurkunden (§ <verweis norm="§ 57">57</verweis>) ausgestellt.</absatz>
+      </text>
+    </norm>
+    <norm id="78">
+      <bezeichnung>§ 78</bezeichnung>
+      <titel>Übergangsregelung</titel>
+      <text>Die Vorschriften für Änderungen des Geschlechtseintrags und der Vornamen nach dem Gesetz über die Selbstbestimmung in Bezug auf den Geschlechtseintrag gelten auch für die Änderungen, die vorgenommen wurden auf Grund der jeweils bis einschließlich 31. Oktober 2024 geltenden Fassung
+        <nummer zahl="1.">des Transsexuellengesetzes und</nummer>
+        <nummer zahl="2.">des § <verweis norm="§ 45b">45b</verweis>.</nummer>
+      </text>
+    </norm>
+    <norm id="79">
+      <bezeichnung>§ 79</bezeichnung>
+      <titel>Altfallregelung</titel>
+      <text>Für die Bearbeitung von Anträgen auf Beurkundung von Auslandspersonenstandsfällen und von namensrechtlichen Erklärungen, die vor dem 1. November 2017 beim Standesamt I in Berlin gestellt oder dort eingegangen sind, bleibt abweichend von der in § <verweis norm="§ 34">34</verweis> Absatz 4 Satz 1, § <verweis norm="§ 35">35</verweis> Absatz 3 Satz 1, § <verweis norm="§ 36">36</verweis> Absatz 2, § <verweis norm="§ 41">41</verweis> Absatz 2 Satz 2, § <verweis norm="§ 43">43</verweis> Absatz 2 Satz 3 und § <verweis norm="§ 45">45</verweis> Absatz 2 Satz 2 getroffenen Zuständigkeitsreglung bei lediglich früherem Wohnsitz im Inland das Standesamt I in Berlin zuständig.</text>
+    </norm>
+  </inhalt>
+</gesetz>

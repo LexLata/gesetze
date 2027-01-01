@@ -1,0 +1,707 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über den Versorgungsausgleich</langtitel>
+    <kurztitel>VersAusglG</kurztitel>
+    <fundstelle>BGBl I 2009, 700</fundstelle>
+    <ausfertigung>2009-04-03</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 1 G v. 12.5.2021 I 1085</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Teil 1</bezeichnung>
+      <titel>Der Versorgungsausgleich</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="010010">
+      <bezeichnung>Kapitel 1</bezeichnung>
+      <titel>Allgemeiner Teil</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Halbteilung der Anrechte</titel>
+      <text>
+        <absatz zahl="(1)">Im Versorgungsausgleich sind die in der Ehezeit erworbenen Anteile von Anrechten (Ehezeitanteile) jeweils zur Hälfte zwischen den geschiedenen Ehegatten zu teilen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ausgleichspflichtige Person im Sinne dieses Gesetzes ist diejenige, die einen Ehezeitanteil erworben hat.</satz>
+          <satz zahl="2">Der ausgleichsberechtigten Person steht die Hälfte des Werts des jeweiligen Ehezeitanteils (Ausgleichswert) zu.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Auszugleichende Anrechte</titel>
+      <text>
+        <absatz zahl="(1)">Anrechte im Sinne dieses Gesetzes sind im In- oder Ausland bestehende Anwartschaften auf Versorgungen und Ansprüche auf laufende Versorgungen, insbesondere aus der gesetzlichen Rentenversicherung, aus anderen Regelsicherungssystemen wie der Beamtenversorgung oder der berufsständischen Versorgung, aus der betrieblichen Altersversorgung oder aus der privaten Alters- und Invaliditätsvorsorge.</absatz>
+        <absatz zahl="(2)">Ein Anrecht ist auszugleichen, sofern es
+          <nummer zahl="1.">durch Arbeit oder Vermögen geschaffen oder aufrechterhalten worden ist,</nummer>
+          <nummer zahl="2.">der Absicherung im Alter oder bei Invalidität, insbesondere wegen verminderter Erwerbsfähigkeit, Berufsunfähigkeit oder Dienstunfähigkeit, dient und</nummer>
+          <nummer zahl="3.">auf eine Rente gerichtet ist; ein Anrecht im Sinne des Betriebsrentengesetzes oder des Altersvorsorgeverträge-Zertifizierungsgesetzes ist unabhängig von der Leistungsform auszugleichen.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Eine Anwartschaft im Sinne dieses Gesetzes liegt auch vor, wenn am Ende der Ehezeit eine für das Anrecht maßgebliche Wartezeit, Mindestbeschäftigungszeit, Mindestversicherungszeit oder ähnliche zeitliche Voraussetzung noch nicht erfüllt ist.</absatz>
+        <absatz zahl="(4)">Ein güterrechtlicher Ausgleich für Anrechte im Sinne dieses Gesetzes findet nicht statt.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Ehezeit, Ausschluss bei kurzer Ehezeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Ehezeit im Sinne dieses Gesetzes beginnt mit dem ersten Tag des Monats, in dem die Ehe geschlossen worden ist; sie endet am letzten Tag des Monats vor Zustellung des Scheidungsantrags.</absatz>
+        <absatz zahl="(2)">In den Versorgungsausgleich sind alle Anrechte einzubeziehen, die in der Ehezeit erworben wurden.</absatz>
+        <absatz zahl="(3)">Bei einer Ehezeit von bis zu drei Jahren findet ein Versorgungsausgleich nur statt, wenn ein Ehegatte dies beantragt.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Auskunftsansprüche</titel>
+      <text>
+        <absatz zahl="(1)">Die Ehegatten, ihre Hinterbliebenen und Erben sind verpflichtet, einander die für den Versorgungsausgleich erforderlichen Auskünfte zu erteilen.</absatz>
+        <absatz zahl="(2)">Sofern ein Ehegatte, seine Hinterbliebenen oder Erben die erforderlichen Auskünfte von dem anderen Ehegatten, dessen Hinterbliebenen oder Erben nicht erhalten können, haben sie einen entsprechenden Auskunftsanspruch gegen die betroffenen Versorgungsträger.</absatz>
+        <absatz zahl="(3)">Versorgungsträger können die erforderlichen Auskünfte von den Ehegatten, deren Hinterbliebenen und Erben sowie von den anderen Versorgungsträgern verlangen.</absatz>
+        <absatz zahl="(4)">Für die Erteilung der Auskunft gilt § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1605">1605</verweis> Abs. 1 Satz 2 und 3 des Bürgerlichen Gesetzbuchs entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Bestimmung von Ehezeitanteil und Ausgleichswert</titel>
+      <text>
+        <absatz zahl="(1)">Der Versorgungsträger berechnet den Ehezeitanteil des Anrechts in Form der für das jeweilige Versorgungssystem maßgeblichen Bezugsgröße, insbesondere also in Form von Entgeltpunkten, eines Rentenbetrags oder eines Kapitalwerts.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Maßgeblicher Zeitpunkt für die Bewertung ist das Ende der Ehezeit.</satz>
+          <satz zahl="2">Rechtliche oder tatsächliche Veränderungen nach dem Ende der Ehezeit, die auf den Ehezeitanteil zurückwirken, sind zu berücksichtigen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Versorgungsträger unterbreitet dem Familiengericht einen Vorschlag für die Bestimmung des Ausgleichswerts und, falls es sich dabei nicht um einen Kapitalwert handelt, für einen korrespondierenden Kapitalwert nach § <verweis norm="§ 47">47</verweis>.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">In Verfahren über Ausgleichsansprüche nach der Scheidung nach den §§ <verweis norm="§ 20">20</verweis> und <verweis norm="§ 21">21</verweis> oder den §§ <verweis norm="§ 25">25</verweis> und <verweis norm="§ 26">26</verweis> ist grundsätzlich nur der Rentenbetrag zu berechnen.</satz>
+          <satz zahl="2">Allgemeine Wertanpassungen des Anrechts sind zu berücksichtigen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Einzelheiten der Wertermittlung ergeben sich aus den §§ <verweis norm="§ 39">39</verweis> bis <verweis norm="§ 47">47</verweis>.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020">
+      <bezeichnung>Kapitel 2</bezeichnung>
+      <titel>Ausgleich</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="010020010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Vereinbarungen über den Versorgungsausgleich</titel>
+    </gliederung>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Regelungsbefugnisse der Ehegatten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Ehegatten können Vereinbarungen über den Versorgungsausgleich schließen.</satz>
+          <satz zahl="2">Sie können ihn insbesondere ganz oder teilweise
+            <nummer zahl="1.">in die Regelung der ehelichen Vermögensverhältnisse einbeziehen,</nummer>
+            <nummer zahl="2.">ausschließen sowie</nummer>
+            <nummer zahl="3.">Ausgleichsansprüchen nach der Scheidung gemäß den §§ <verweis norm="§ 20">20</verweis> bis <verweis norm="§ 24">24</verweis> vorbehalten.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Bestehen keine Wirksamkeits- und Durchsetzungshindernisse, ist das Familiengericht an die Vereinbarung gebunden.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Besondere formelle Wirksamkeitsvoraussetzungen</titel>
+      <text>
+        <absatz zahl="(1)">Eine Vereinbarung über den Versorgungsausgleich, die vor Rechtskraft der Entscheidung über den Wertausgleich bei der Scheidung geschlossen wird, bedarf der notariellen Beurkundung.</absatz>
+        <absatz zahl="(2)">§ <verweis gesetz="BGB" normgeber="de-bund" norm="§ 127a">127a</verweis> des Bürgerlichen Gesetzbuchs gilt entsprechend.</absatz>
+        <absatz zahl="(3)">Für eine Vereinbarung über den Versorgungsausgleich im Rahmen eines Ehevertrags gilt die in § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1410">1410</verweis> des Bürgerlichen Gesetzbuchs bestimmte Form.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Besondere materielle Wirksamkeitsvoraussetzungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Vereinbarung über den Versorgungsausgleich muss einer Inhalts- und Ausübungskontrolle standhalten.</absatz>
+        <absatz zahl="(2)">Durch die Vereinbarung können Anrechte nur übertragen oder begründet werden, wenn die maßgeblichen Regelungen dies zulassen und die betroffenen Versorgungsträger zustimmen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Wertausgleich bei der Scheidung</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="010020020010">
+      <bezeichnung>Unterabschnitt 1</bezeichnung>
+      <titel>Grundsätze des Wertausgleichs bei der Scheidung</titel>
+    </gliederung>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Rangfolge der Ausgleichsformen, Ausnahmen</titel>
+      <text>
+        <absatz zahl="(1)">Dem Wertausgleich bei der Scheidung unterfallen alle Anrechte, es sei denn, die Ehegatten haben den Ausgleich nach den §§ <verweis norm="§ 6">6</verweis> bis <verweis norm="§ 8">8</verweis> geregelt oder die Ausgleichsreife der Anrechte nach § <verweis norm="§ 19">19</verweis> fehlt.</absatz>
+        <absatz zahl="(2)">Anrechte sind in der Regel nach den §§ <verweis norm="§ 10">10</verweis> bis <verweis norm="§ 13">13</verweis> intern zu teilen.</absatz>
+        <absatz zahl="(3)">Ein Anrecht ist nur dann nach den §§ <verweis norm="§ 14">14</verweis> bis <verweis norm="§ 17">17</verweis> extern zu teilen, wenn ein Fall des § <verweis norm="§ 14">14</verweis> Abs. 2 oder des § <verweis norm="§ 16">16</verweis> Abs. 1 oder Abs. 2 vorliegt.</absatz>
+        <absatz zahl="(4)">Ist die Differenz beiderseitiger Ausgleichswerte von Anrechten gleicher Art gering oder haben einzelne Anrechte einen geringen Ausgleichswert, ist § <verweis norm="§ 18">18</verweis> anzuwenden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020020020">
+      <bezeichnung>Unterabschnitt 2</bezeichnung>
+      <titel>Interne Teilung</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Interne Teilung</titel>
+      <text>
+        <absatz zahl="(1)">Das Familiengericht überträgt für die ausgleichsberechtigte Person zulasten des Anrechts der ausgleichspflichtigen Person ein Anrecht in Höhe des Ausgleichswerts bei dem Versorgungsträger, bei dem das Anrecht der ausgleichspflichtigen Person besteht (interne Teilung).</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Sofern nach der internen Teilung durch das Familiengericht für beide Ehegatten Anrechte gleicher Art bei demselben Versorgungsträger auszugleichen sind, vollzieht dieser den Ausgleich nur in Höhe des Wertunterschieds nach Verrechnung.</satz>
+          <satz zahl="2">Satz 1 gilt entsprechend, wenn verschiedene Versorgungsträger zuständig sind und Vereinbarungen zwischen ihnen eine Verrechnung vorsehen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Maßgeblich sind die Regelungen über das auszugleichende und das zu übertragende Anrecht.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Anforderungen an die interne Teilung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die interne Teilung muss die gleichwertige Teilhabe der Ehegatten an den in der Ehezeit erworbenen Anrechten sicherstellen.</satz>
+          <satz zahl="2">Dies ist gewährleistet, wenn im Vergleich zum Anrecht der ausgleichspflichtigen Person
+            <nummer zahl="1.">für die ausgleichsberechtigte Person ein eigenständiges und entsprechend gesichertes Anrecht übertragen wird,</nummer>
+            <nummer zahl="2.">ein Anrecht in Höhe des Ausgleichswerts mit vergleichbarer Wertentwicklung entsteht und</nummer>
+            <nummer zahl="3.">der gleiche Risikoschutz gewährt wird; der Versorgungsträger kann den Risikoschutz auf eine Altersversorgung beschränken, wenn er für das nicht abgesicherte Risiko einen zusätzlichen Ausgleich bei der Altersversorgung schafft.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Für das Anrecht der ausgleichsberechtigten Person gelten die Regelungen über das Anrecht der ausgleichspflichtigen Person entsprechend, soweit nicht besondere Regelungen für den Versorgungsausgleich bestehen.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Rechtsfolge der internen Teilung von Betriebsrenten</titel>
+      <text>Gilt für das auszugleichende Anrecht das Betriebsrentengesetz, so erlangt die ausgleichsberechtigte Person mit der Übertragung des Anrechts die Stellung eines ausgeschiedenen Arbeitnehmers im Sinne des Betriebsrentengesetzes.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Teilungskosten des Versorgungsträgers</titel>
+      <text>Der Versorgungsträger kann die bei der internen Teilung entstehenden Kosten jeweils hälftig mit den Anrechten beider Ehegatten verrechnen, soweit sie angemessen sind.</text>
+    </norm>
+    <gliederung gliederungskennzahl="010020020030">
+      <bezeichnung>Unterabschnitt 3</bezeichnung>
+      <titel>Externe Teilung</titel>
+    </gliederung>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Externe Teilung</titel>
+      <text>
+        <absatz zahl="(1)">Das Familiengericht begründet für die ausgleichsberechtigte Person zulasten des Anrechts der ausgleichspflichtigen Person ein Anrecht in Höhe des Ausgleichswerts bei einem anderen Versorgungsträger als demjenigen, bei dem das Anrecht der ausgleichspflichtigen Person besteht (externe Teilung).</absatz>
+        <absatz zahl="(2)">Eine externe Teilung ist nur durchzuführen, wenn
+          <nummer zahl="1.">die ausgleichsberechtigte Person und der Versorgungsträger der ausgleichspflichtigen Person eine externe Teilung vereinbaren oder</nummer>
+          <nummer zahl="2.">der Versorgungsträger der ausgleichspflichtigen Person eine externe Teilung verlangt und der Ausgleichswert am Ende der Ehezeit bei einem Rentenbetrag als maßgeblicher Bezugsgröße höchstens 2 Prozent, in allen anderen Fällen als Kapitalwert höchstens 240 Prozent der monatlichen Bezugsgröße nach § <verweis norm="§ 18">18</verweis> Abs. 1 des Vierten Buches Sozialgesetzbuch beträgt; sind mehrere Anrechte im Sinne des Betriebsrentengesetzes bei einem Versorgungsträger auszugleichen, so ist die Summe der Ausgleichswerte der Anrechte maßgeblich, deren externe Teilung der Versorgungsträger verlangt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">§ <verweis norm="§ 10">10</verweis> Abs. 3 gilt entsprechend.</absatz>
+        <absatz zahl="(4)">Der Versorgungsträger der ausgleichspflichtigen Person hat den Ausgleichswert als Kapitalbetrag an den Versorgungsträger der ausgleichsberechtigten Person zu zahlen.</absatz>
+        <absatz zahl="(5)">Eine externe Teilung ist unzulässig, wenn ein Anrecht durch Beitragszahlung nicht mehr begründet werden kann.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Wahlrecht hinsichtlich der Zielversorgung</titel>
+      <text>
+        <absatz zahl="(1)">Die ausgleichsberechtigte Person kann bei der externen Teilung wählen, ob ein für sie bestehendes Anrecht ausgebaut oder ein neues Anrecht begründet werden soll.</absatz>
+        <absatz zahl="(2)">Die gewählte Zielversorgung muss eine angemessene Versorgung gewährleisten.</absatz>
+        <absatz zahl="(3)">Die Zahlung des Kapitalbetrags nach § <verweis norm="§ 14">14</verweis> Abs. 4 an die gewählte Zielversorgung darf nicht zu steuerpflichtigen Einnahmen oder zu einer schädlichen Verwendung bei der ausgleichspflichtigen Person führen, es sei denn, sie stimmt der Wahl der Zielversorgung zu.</absatz>
+        <absatz zahl="(4)">Ein Anrecht in der gesetzlichen Rentenversicherung, bei einem Pensionsfonds, einer Pensionskasse oder einer Direktversicherung oder aus einem Vertrag, der nach § <verweis norm="§ 5">5</verweis> des Altersvorsorgeverträge-Zertifizierungsgesetzes zertifiziert ist, erfüllt stets die Anforderungen der Absätze 2 und 3.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Übt die ausgleichsberechtigte Person ihr Wahlrecht nicht aus, so erfolgt die externe Teilung durch Begründung eines Anrechts in der gesetzlichen Rentenversicherung.</satz>
+          <satz zahl="2">Ist ein Anrecht im Sinne des Betriebsrentengesetzes auszugleichen, ist abweichend von Satz 1 ein Anrecht bei der Versorgungsausgleichskasse zu begründen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Externe Teilung von Anrechten aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis</titel>
+      <text>
+        <absatz zahl="(1)">Solange der Träger einer Versorgung aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis keine interne Teilung vorsieht, ist ein dort bestehendes Anrecht zu dessen Lasten durch Begründung eines Anrechts bei einem Träger der gesetzlichen Rentenversicherung auszugleichen.</absatz>
+        <absatz zahl="(2)">Anrechte aus einem Beamtenverhältnis auf Widerruf sowie aus einem Dienstverhältnis einer Soldatin oder eines Soldaten auf Zeit sind stets durch Begründung eines Anrechts in der gesetzlichen Rentenversicherung auszugleichen.</absatz>
+        <absatz zahl="(3)">Das Familiengericht ordnet an, den Ausgleichswert in Entgeltpunkte umzurechnen.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Besondere Fälle der externen Teilung von Betriebsrenten</titel>
+      <text>Ist ein Anrecht im Sinne des Betriebsrentengesetzes aus einer Direktzusage oder einer Unterstützungskasse auszugleichen, so darf im Fall des § <verweis norm="§ 14">14</verweis> Abs. 2 Nr. 2 der Ausgleichswert als Kapitalwert am Ende der Ehezeit höchstens die Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung nach den §§ <verweis norm="§ 159">159</verweis> und <verweis norm="§ 160">160</verweis> des Sechsten Buches Sozialgesetzbuch erreichen.</text>
+      <fussnoten>§ 17: Mit GG (100-1) vereinbar gem. BVerfGE v. 26.5.2020 I 1510 - 1 BvL 5/18 -</fussnoten>
+    </norm>
+    <gliederung gliederungskennzahl="010020020040">
+      <bezeichnung>Unterabschnitt 4</bezeichnung>
+      <titel>Ausnahmen</titel>
+    </gliederung>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Geringfügigkeit</titel>
+      <text>
+        <absatz zahl="(1)">Das Familiengericht soll beiderseitige Anrechte gleicher Art nicht ausgleichen, wenn die Differenz ihrer Ausgleichswerte gering ist.</absatz>
+        <absatz zahl="(2)">Einzelne Anrechte mit einem geringen Ausgleichswert soll das Familiengericht nicht ausgleichen.</absatz>
+        <absatz zahl="(3)">Ein Wertunterschied nach Absatz 1 oder ein Ausgleichswert nach Absatz 2 ist gering, wenn er am Ende der Ehezeit bei einem Rentenbetrag als maßgeblicher Bezugsgröße höchstens 1 Prozent, in allen anderen Fällen als Kapitalwert höchstens 120 Prozent der monatlichen Bezugsgröße nach § <verweis norm="§ 18">18</verweis> Abs. 1 des Vierten Buches Sozialgesetzbuch beträgt.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Fehlende Ausgleichsreife</titel>
+      <text>
+        <absatz zahl="(1)">Ist ein Anrecht nicht ausgleichsreif, so findet insoweit ein Wertausgleich bei der Scheidung nicht statt. § <verweis norm="§ 5">5</verweis> Abs. 2 gilt entsprechend.</absatz>
+        <absatz zahl="(2)">Ein Anrecht ist nicht ausgleichsreif,
+          <nummer zahl="1.">wenn es dem Grund oder der Höhe nach nicht hinreichend verfestigt ist, insbesondere als noch verfallbares Anrecht im Sinne des Betriebsrentengesetzes,</nummer>
+          <nummer zahl="2.">soweit es auf eine abzuschmelzende Leistung gerichtet ist,</nummer>
+          <nummer zahl="3.">soweit sein Ausgleich für die ausgleichsberechtigte Person unwirtschaftlich wäre,</nummer>
+          <nummer zahl="4.">wenn es bei einem ausländischen, zwischenstaatlichen oder überstaatlichen Versorgungsträger besteht oder</nummer>
+          <nummer zahl="5.">wenn sich bei einem Anrecht aus der betrieblichen Altersversorgung oder der privaten Altersvorsorge nach dem Ende der Ehezeit der Kapitalwert als maßgebliche Bezugsgröße und damit der Ausgleichswert verändert hat, weil die ausgleichspflichtige Person innerhalb der bisher bestehenden Leistungspflicht eine Versorgung aus dem Anrecht bezogen hat, und die ausgleichsberechtigte Person verlangt, dass das Anrecht vom Wertausgleich bei der Scheidung ausgenommen wird.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Hat ein Ehegatte nicht ausgleichsreife Anrechte nach Absatz 2 Nr. 4 erworben, so findet ein Wertausgleich bei der Scheidung auch in Bezug auf die sonstigen Anrechte der Ehegatten nicht statt, soweit dies für den anderen Ehegatten unbillig wäre.</absatz>
+        <absatz zahl="(4)">Ausgleichsansprüche nach der Scheidung gemäß den §§ <verweis norm="§ 20">20</verweis> bis <verweis norm="§ 26">26</verweis> bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Ausgleichsansprüche nach der Scheidung</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="010020030010">
+      <bezeichnung>Unterabschnitt 1</bezeichnung>
+      <titel>Schuldrechtliche Ausgleichszahlungen</titel>
+    </gliederung>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Anspruch auf schuldrechtliche Ausgleichsrente</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bezieht die ausgleichspflichtige Person eine laufende Versorgung aus einem noch nicht ausgeglichenen Anrecht, so kann die ausgleichsberechtigte Person von ihr den Ausgleichswert als Rente (schuldrechtliche Ausgleichsrente) verlangen.</satz>
+          <satz zahl="2">Die auf den Ausgleichswert entfallenden Sozialversicherungsbeiträge oder vergleichbaren Aufwendungen sind abzuziehen. § <verweis norm="§ 18">18</verweis> gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Anspruch ist fällig, sobald die ausgleichsberechtigte Person
+          <nummer zahl="1.">eine eigene laufende Versorgung im Sinne des § <verweis norm="§ 2">2</verweis> bezieht,</nummer>
+          <nummer zahl="2.">die Regelaltersgrenze der gesetzlichen Rentenversicherung erreicht hat oder</nummer>
+          <nummer zahl="3.">die gesundheitlichen Voraussetzungen für eine laufende Versorgung wegen Invalidität erfüllt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Für die schuldrechtliche Ausgleichsrente gelten § <verweis norm="§ 1585">1585</verweis> Abs. 1 Satz 2 und 3 sowie § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1585b">1585b</verweis> Abs. 2 und 3 des Bürgerlichen Gesetzbuchs entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Abtretung von Versorgungsansprüchen</titel>
+      <text>
+        <absatz zahl="(1)">Die ausgleichsberechtigte Person kann von der ausgleichspflichtigen Person verlangen, ihr den Anspruch gegen den Versorgungsträger in Höhe der Ausgleichsrente abzutreten.</absatz>
+        <absatz zahl="(2)">Für rückständige Ansprüche auf eine schuldrechtliche Ausgleichsrente kann keine Abtretung verlangt werden.</absatz>
+        <absatz zahl="(3)">Eine Abtretung nach Absatz 1 ist auch dann wirksam, wenn andere Vorschriften die Übertragung oder Pfändung des Versorgungsanspruchs ausschließen.</absatz>
+        <absatz zahl="(4)">Verstirbt die ausgleichsberechtigte Person, so geht der nach Absatz 1 abgetretene Anspruch gegen den Versorgungsträger wieder auf die ausgleichspflichtige Person über.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Anspruch auf Ausgleich von Kapitalzahlungen</titel>
+      <text>
+        <satz zahl="1">Erhält die ausgleichspflichtige Person Kapitalzahlungen aus einem noch nicht ausgeglichenen Anrecht, so kann die ausgleichsberechtigte Person von ihr die Zahlung des Ausgleichswerts verlangen.</satz>
+        <satz zahl="2">Im Übrigen sind die §§ <verweis norm="§ 20">20</verweis> und <verweis norm="§ 21">21</verweis> entsprechend anzuwenden.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020030020">
+      <bezeichnung>Unterabschnitt 2</bezeichnung>
+      <titel>Abfindung</titel>
+    </gliederung>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Anspruch auf Abfindung, Zumutbarkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die ausgleichsberechtigte Person kann für ein noch nicht ausgeglichenes Anrecht von der ausgleichspflichtigen Person eine zweckgebundene Abfindung verlangen.</satz>
+          <satz zahl="2">Die Abfindung ist an den Versorgungsträger zu zahlen, bei dem ein bestehendes Anrecht ausgebaut oder ein neues Anrecht begründet werden soll.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Anspruch nach Absatz 1 besteht nur, wenn die Zahlung der Abfindung für die ausgleichspflichtige Person zumutbar ist.</absatz>
+        <absatz zahl="(3)">Würde eine Einmalzahlung die ausgleichspflichtige Person unbillig belasten, so kann sie Ratenzahlung verlangen.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Höhe der Abfindung, Zweckbindung</titel>
+      <text>
+        <absatz zahl="(1)">Für die Höhe der Abfindung ist der Zeitwert des Ausgleichswerts maßgeblich. § <verweis norm="§ 18">18</verweis> gilt entsprechend.</absatz>
+        <absatz zahl="(2)">Für das Wahlrecht hinsichtlich der Zielversorgung gilt § <verweis norm="§ 15">15</verweis> entsprechend.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020030030">
+      <bezeichnung>Unterabschnitt 3</bezeichnung>
+      <titel>Teilhabe an der Hinterbliebenenversorgung</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Anspruch gegen den Versorgungsträger</titel>
+      <text>
+        <absatz zahl="(1)">Stirbt die ausgleichspflichtige Person und besteht ein noch nicht ausgeglichenes Anrecht, so kann die ausgleichsberechtigte Person vom Versorgungsträger die Hinterbliebenenversorgung verlangen, die sie erhielte, wenn die Ehe bis zum Tod der ausgleichspflichtigen Person fortbestanden hätte.</absatz>
+        <absatz zahl="(2)">Der Anspruch ist ausgeschlossen, wenn das Anrecht wegen einer Vereinbarung der Ehegatten nach den §§ <verweis norm="§ 6">6</verweis> bis <verweis norm="§ 8">8</verweis> oder wegen fehlender Ausgleichsreife nach § <verweis norm="§ 19">19</verweis> Abs. 2 Nr. 2 oder Nr. 3 oder Abs. 3 vom Wertausgleich bei der Scheidung ausgenommen worden war.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Höhe des Anspruchs ist auf den Betrag beschränkt, den die ausgleichsberechtigte Person als schuldrechtliche Ausgleichsrente verlangen könnte.</satz>
+          <satz zahl="2">Leistungen, die sie von dem Versorgungsträger als Hinterbliebene erhält, sind anzurechnen.</satz>
+        </absatz>
+        <absatz zahl="(4)">§ <verweis norm="§ 20">20</verweis> Abs. 2 und 3 gilt entsprechend.</absatz>
+        <absatz zahl="(5)">Eine Hinterbliebenenversorgung, die der Versorgungsträger an die Witwe oder den Witwer der ausgleichspflichtigen Person zahlt, ist um den nach den Absätzen 1 und 3 Satz 1 errechneten Betrag zu kürzen.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Anspruch gegen die Witwe oder den Witwer</titel>
+      <text>
+        <absatz zahl="(1)">Besteht ein noch nicht ausgeglichenes Anrecht bei einem ausländischen, zwischenstaatlichen oder überstaatlichen Versorgungsträger, so richtet sich der Anspruch nach § <verweis norm="§ 25">25</verweis> Abs. 1 gegen die Witwe oder den Witwer der ausgleichspflichtigen Person, soweit der Versorgungsträger an die Witwe oder den Witwer eine Hinterbliebenenversorgung leistet.</absatz>
+        <absatz zahl="(2)">§ <verweis norm="§ 25">25</verweis> Abs. 2 bis 4 gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020040">
+      <bezeichnung>Abschnitt 4</bezeichnung>
+      <titel>Härtefälle</titel>
+    </gliederung>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Beschränkung oder Wegfall des Versorgungsausgleichs</titel>
+      <text>
+        <satz zahl="1">Ein Versorgungsausgleich findet ausnahmsweise nicht statt, soweit er grob unbillig wäre.</satz>
+        <satz zahl="2">Dies ist nur der Fall, wenn die gesamten Umstände des Einzelfalls es rechtfertigen, von der Halbteilung abzuweichen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010030">
+      <bezeichnung>Kapitel 3</bezeichnung>
+      <titel>Ergänzende Vorschriften</titel>
+    </gliederung>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Ausgleich eines Anrechts der Privatvorsorge wegen Invalidität</titel>
+      <text>
+        <absatz zahl="(1)">Ein Anrecht der Privatvorsorge wegen Invalidität ist nur auszugleichen, wenn der Versicherungsfall in der Ehezeit eingetreten ist und die ausgleichsberechtigte Person am Ende der Ehezeit eine laufende Versorgung wegen Invalidität bezieht oder die gesundheitlichen Voraussetzungen dafür erfüllt.</absatz>
+        <absatz zahl="(2)">Das Anrecht gilt in vollem Umfang als in der Ehezeit erworben.</absatz>
+        <absatz zahl="(3)">Für die Durchführung des Ausgleichs gelten die §§ <verweis norm="§ 20">20</verweis> bis <verweis norm="§ 22">22</verweis> entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Leistungsverbot bis zum Abschluss des Verfahrens</titel>
+      <text>Bis zum wirksamen Abschluss eines Verfahrens über den Versorgungsausgleich ist der Versorgungsträger verpflichtet, Zahlungen an die ausgleichspflichtige Person zu unterlassen, die sich auf die Höhe des Ausgleichswerts auswirken können.</text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Schutz des Versorgungsträgers</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Entscheidet das Familiengericht rechtskräftig über den Ausgleich und leistet der Versorgungsträger innerhalb einer bisher bestehenden Leistungspflicht an die bisher berechtigte Person, so ist er für eine Übergangszeit gegenüber der nunmehr auch berechtigten Person im Umfang der Überzahlung von der Leistungspflicht befreit.</satz>
+          <satz zahl="2">Satz 1 gilt für Leistungen des Versorgungsträgers an die Witwe oder den Witwer entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Übergangszeit dauert bis zum letzten Tag des Monats, der dem Monat folgt, in dem der Versorgungsträger von der Rechtskraft der Entscheidung Kenntnis erlangt hat.</absatz>
+        <absatz zahl="(3)">Bereicherungsansprüche zwischen der nunmehr auch berechtigten Person und der bisher berechtigten Person sowie der Witwe oder dem Witwer bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Tod eines Ehegatten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Stirbt ein Ehegatte nach Rechtskraft der Scheidung, aber vor Rechtskraft der Entscheidung über den Wertausgleich nach den §§ <verweis norm="§ 9">9</verweis> bis <verweis norm="§ 19">19</verweis>, so ist das Recht des überlebenden Ehegatten auf Wertausgleich gegen die Erben geltend zu machen.</satz>
+          <satz zahl="2">Die Erben haben kein Recht auf Wertausgleich.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der überlebende Ehegatte darf durch den Wertausgleich nicht bessergestellt werden, als wenn der Versorgungsausgleich durchgeführt worden wäre.</satz>
+          <satz zahl="2">Sind mehrere Anrechte auszugleichen, ist nach billigem Ermessen zu entscheiden, welche Anrechte zum Ausgleich herangezogen werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ausgleichsansprüche nach der Scheidung gemäß den §§ <verweis norm="§ 20">20</verweis> bis <verweis norm="§ 24">24</verweis> erlöschen mit dem Tod eines Ehegatten.</satz>
+          <satz zahl="2">Ansprüche auf Teilhabe an der Hinterbliebenenversorgung nach den §§ <verweis norm="§ 25">25</verweis> und <verweis norm="§ 26">26</verweis> bleiben unberührt. § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1586">1586</verweis> Abs. 2 Satz 1 des Bürgerlichen Gesetzbuchs gilt entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010040">
+      <bezeichnung>Kapitel 4</bezeichnung>
+      <titel>Anpassung nach Rechtskraft</titel>
+    </gliederung>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Anpassungsfähige Anrechte</titel>
+      <text>Die §§ <verweis norm="§ 33">33</verweis> bis <verweis norm="§ 38">38</verweis> gelten für Anrechte aus
+        <nummer zahl="1.">der gesetzlichen Rentenversicherung einschließlich der Höherversicherung,</nummer>
+        <nummer zahl="2.">der Beamtenversorgung oder einer anderen Versorgung, die zur Versicherungsfreiheit nach § <verweis norm="§ 5">5</verweis> Abs. 1 des Sechsten Buches Sozialgesetzbuch führt,</nummer>
+        <nummer zahl="3.">einer berufsständischen oder einer anderen Versorgung, die nach § <verweis norm="§ 6">6</verweis> Abs. 1 Nr. 1 oder Nr. 2 des Sechsten Buches Sozialgesetzbuch zu einer Befreiung von der Sozialversicherungspflicht führen kann,</nummer>
+        <nummer zahl="4.">der Alterssicherung der Landwirte,</nummer>
+        <nummer zahl="5.">den Versorgungssystemen der Abgeordneten und der Regierungsmitglieder im Bund und in den Ländern.</nummer>
+      </text>
+      <fussnoten>§ 32: Nach Maßgabe der Entscheidungsformel mit GG (100-1) vereinbar gem. BVerfGE v. 6.5.2014 I 887 - 1 BvL 9/12, 1BvR 1145/13 -</fussnoten>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Anpassung wegen Unterhalt</titel>
+      <text>
+        <absatz zahl="(1)">Solange die ausgleichsberechtigte Person aus einem im Versorgungsausgleich erworbenen Anrecht keine laufende Versorgung erhalten kann und sie gegen die ausgleichspflichtige Person ohne die Kürzung durch den Versorgungsausgleich einen gesetzlichen Unterhaltsanspruch hätte, wird die Kürzung der laufenden Versorgung der ausgleichspflichtigen Person auf Antrag ausgesetzt.</absatz>
+        <absatz zahl="(2)">Die Anpassung nach Absatz 1 findet nur statt, wenn die Kürzung am Ende der Ehezeit bei einem Rentenbetrag als maßgeblicher Bezugsgröße mindestens 2 Prozent, in allen anderen Fällen als Kapitalwert mindestens 240 Prozent der monatlichen Bezugsgröße nach § <verweis norm="§ 18">18</verweis> Abs. 1 des Vierten Buches Sozialgesetzbuch betragen hat.</absatz>
+        <absatz zahl="(3)">Die Kürzung ist in Höhe des Unterhaltsanspruchs auszusetzen, höchstens jedoch in Höhe der Differenz der beiderseitigen Ausgleichswerte aus denjenigen Anrechten im Sinne des § <verweis norm="§ 32">32</verweis>, aus denen die ausgleichspflichtige Person eine laufende Versorgung bezieht.</absatz>
+        <absatz zahl="(4)">Fließen der ausgleichspflichtigen Person mehrere Versorgungen zu, ist nach billigem Ermessen zu entscheiden, welche Kürzung ausgesetzt wird.</absatz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Durchführung einer Anpassung wegen Unterhalt</titel>
+      <text>
+        <absatz zahl="(1)">Über die Anpassung und deren Abänderung entscheidet das Familiengericht.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Antragsberechtigt sind die ausgleichspflichtige und die ausgleichsberechtigte Person.</satz>
+          <satz zahl="2">Die Abänderung einer Anpassung kann auch von dem Versorgungsträger verlangt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Anpassung wirkt ab dem ersten Tag des Monats, der auf den Monat der Antragstellung folgt.</absatz>
+        <absatz zahl="(4)">Der Anspruch auf Anpassung geht auf die Erben über, wenn der Erblasser den Antrag nach § <verweis norm="§ 33">33</verweis> Abs. 1 gestellt hatte.</absatz>
+        <absatz zahl="(5)">Die ausgleichspflichtige Person hat den Versorgungsträger, bei dem die Kürzung ausgesetzt ist, unverzüglich über den Wegfall oder Änderungen seiner Unterhaltszahlungen, über den Bezug einer laufenden Versorgung aus einem Anrecht nach § <verweis norm="§ 32">32</verweis> sowie über den Rentenbezug, die Wiederheirat oder den Tod der ausgleichsberechtigten Person zu unterrichten.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Über die Beendigung der Aussetzung aus den in Absatz 5 genannten Gründen entscheidet der Versorgungsträger.</satz>
+          <satz zahl="2">Dies gilt nicht für den Fall der Änderung von Unterhaltszahlungen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Anpassung wegen Invalidität der ausgleichspflichtigen Person oder einer für sie geltenden besonderen Altersgrenze</titel>
+      <text>
+        <absatz zahl="(1)">Solange die ausgleichspflichtige Person eine laufende Versorgung wegen Invalidität oder Erreichens einer besonderen Altersgrenze erhält und sie aus einem im Versorgungsausgleich erworbenen Anrecht keine Leistung beziehen kann, wird die Kürzung der laufenden Versorgung auf Grund des Versorgungsausgleichs auf Antrag ausgesetzt.</absatz>
+        <absatz zahl="(2)">§ <verweis norm="§ 33">33</verweis> Abs. 2 gilt entsprechend.</absatz>
+        <absatz zahl="(3)">Die Kürzung ist höchstens in Höhe der Ausgleichswerte aus denjenigen Anrechten im Sinne des § <verweis norm="§ 32">32</verweis> auszusetzen, aus denen die ausgleichspflichtige Person keine Leistung bezieht.</absatz>
+        <absatz zahl="(4)">Fließen der ausgleichspflichtigen Person mehrere Versorgungen zu, so ist jede Versorgung nur insoweit nicht zu kürzen, als dies dem Verhältnis ihrer Ausgleichswerte entspricht.</absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Durchführung einer Anpassung wegen Invalidität der ausgleichspflichtigen Person oder einer für sie geltenden besonderen Altersgrenze</titel>
+      <text>
+        <absatz zahl="(1)">Über die Anpassung, deren Abänderung und Aufhebung entscheidet der Versorgungsträger, bei dem das auf Grund des Versorgungsausgleichs gekürzte Anrecht besteht.</absatz>
+        <absatz zahl="(2)">Antragsberechtigt ist die ausgleichspflichtige Person.</absatz>
+        <absatz zahl="(3)">§ <verweis norm="§ 34">34</verweis> Abs. 3 und 4 gilt entsprechend.</absatz>
+        <absatz zahl="(4)">Sobald die ausgleichspflichtige Person aus einem im Versorgungsausgleich erworbenen Anrecht eine Leistung im Sinne des § <verweis norm="§ 35">35</verweis> Abs. 1 beziehen kann, hat sie den Versorgungsträger, der die Kürzung ausgesetzt hat, unverzüglich darüber zu unterrichten.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Anpassung wegen Tod der ausgleichsberechtigten Person</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist die ausgleichsberechtigte Person gestorben, so wird ein Anrecht der ausgleichspflichtigen Person auf Antrag nicht länger auf Grund des Versorgungsausgleichs gekürzt.</satz>
+          <satz zahl="2">Beiträge, die zur Abwendung der Kürzung oder zur Begründung von Anrechten zugunsten der ausgleichsberechtigten Person gezahlt wurden, sind unter Anrechnung der gewährten Leistungen an die ausgleichspflichtige Person zurückzuzahlen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Anpassung nach Absatz 1 findet nur statt, wenn die ausgleichsberechtigte Person die Versorgung aus dem im Versorgungsausgleich erworbenen Anrecht nicht länger als 36 Monate bezogen hat.</absatz>
+        <absatz zahl="(3)">Hat die ausgleichspflichtige Person im Versorgungsausgleich Anrechte im Sinne des § <verweis norm="§ 32">32</verweis> von der verstorbenen ausgleichsberechtigten Person erworben, so erlöschen diese, sobald die Anpassung wirksam wird.</absatz>
+      </text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>Durchführung einer Anpassung wegen Tod der ausgleichsberechtigten Person</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Über die Anpassung entscheidet der Versorgungsträger, bei dem das auf Grund eines Versorgungsausgleichs gekürzte Anrecht besteht.</satz>
+          <satz zahl="2">Antragsberechtigt ist die ausgleichspflichtige Person.</satz>
+        </absatz>
+        <absatz zahl="(2)">§ <verweis norm="§ 34">34</verweis> Abs. 3 und 4 gilt entsprechend.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die ausgleichspflichtige Person hat die anderen Versorgungsträger, bei denen sie Anrechte der verstorbenen ausgleichsberechtigten Person auf Grund des Versorgungsausgleichs erworben hat, unverzüglich über die Antragstellung zu unterrichten.</satz>
+          <satz zahl="2">Der zuständige Versorgungsträger unterrichtet die anderen Versorgungsträger über den Eingang des Antrags und seine Entscheidung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Teil 2</bezeichnung>
+      <titel>Wertermittlung</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020010">
+      <bezeichnung>Kapitel 1</bezeichnung>
+      <titel>Allgemeine Wertermittlungsvorschriften</titel>
+    </gliederung>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Unmittelbare Bewertung einer Anwartschaft</titel>
+      <text>
+        <absatz zahl="(1)">Befindet sich ein Anrecht in der Anwartschaftsphase und richtet sich sein Wert nach einer Bezugsgröße, die unmittelbar bestimmten Zeitabschnitten zugeordnet werden kann, so entspricht der Wert des Ehezeitanteils dem Umfang der auf die Ehezeit entfallenden Bezugsgröße (unmittelbare Bewertung).</absatz>
+        <absatz zahl="(2)">Die unmittelbare Bewertung ist insbesondere bei Anrechten anzuwenden, bei denen für die Höhe der laufenden Versorgung Folgendes bestimmend ist:
+          <nummer zahl="1.">die Summe der Entgeltpunkte oder vergleichbarer Rechengrößen wie Versorgungspunkten oder Leistungszahlen,</nummer>
+          <nummer zahl="2.">die Höhe eines Deckungskapitals,</nummer>
+          <nummer zahl="3.">die Summe der Rentenbausteine,</nummer>
+          <nummer zahl="4.">die Summe der entrichteten Beiträge oder</nummer>
+          <nummer zahl="5.">die Dauer der Zugehörigkeit zum Versorgungssystem.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Zeitratierliche Bewertung einer Anwartschaft</titel>
+      <text>
+        <absatz zahl="(1)">Befindet sich ein Anrecht in der Anwartschaftsphase und richtet sich der Wert des Anrechts nicht nach den Grundsätzen der unmittelbaren Bewertung gemäß § <verweis norm="§ 39">39</verweis>, so ist der Wert des Ehezeitanteils auf der Grundlage eines Zeit-Zeit-Verhältnisses zu berechnen (zeitratierliche Bewertung).</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zu ermitteln ist die Zeitdauer, die bis zu der für das Anrecht maßgeblichen Altersgrenze höchstens erreicht werden kann (n).</satz>
+          <satz zahl="2">Zudem ist der Teil dieser Zeitdauer zu ermitteln, der mit der Ehezeit übereinstimmt (m).</satz>
+          <satz zahl="3">Der Wert des Ehezeitanteils ergibt sich, wenn das Verhältnis der in die Ehezeit fallenden Zeitdauer und der höchstens erreichbaren Zeitdauer (m/n) mit der zu erwartenden Versorgung (R) multipliziert wird (m/n x R).</satz>
+        </absatz>
+        <absatz zahl="(3)">Bei der Ermittlung der zu erwartenden Versorgung ist von den zum Ende der Ehezeit geltenden Bemessungsgrundlagen auszugehen. § <verweis norm="§ 5">5</verweis> Abs. 2 Satz 2 bleibt unberührt.</absatz>
+        <absatz zahl="(4)">Die zeitratierliche Bewertung ist insbesondere bei Anrechten anzuwenden, bei denen die Höhe der Versorgung von dem Entgelt abhängt, das bei Eintritt des Versorgungsfalls gezahlt werden würde.</absatz>
+        <absatz zahl="(5)">Familienbezogene Bestandteile des Ehezeitanteils, die die Ehegatten nur auf Grund einer bestehenden Ehe oder für Kinder erhalten, dürfen nicht berücksichtigt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Bewertung einer laufenden Versorgung</titel>
+      <text>
+        <absatz zahl="(1)">Befindet sich ein Anrecht in der Leistungsphase und wäre für die Anwartschaftsphase die unmittelbare Bewertung maßgeblich, so gilt § <verweis norm="§ 39">39</verweis> Abs. 1 entsprechend.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Befindet sich ein Anrecht in der Leistungsphase und wäre für die Anwartschaftsphase die zeitratierliche Bewertung maßgeblich, so gilt § <verweis norm="§ 40">40</verweis> Abs. 1 bis 3 entsprechend.</satz>
+          <satz zahl="2">Hierbei sind die Annahmen für die höchstens erreichbare Zeitdauer und für die zu erwartende Versorgung durch die tatsächlichen Werte zu ersetzen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>Bewertung nach Billigkeit</titel>
+      <text>Führt weder die unmittelbare Bewertung noch die zeitratierliche Bewertung zu einem Ergebnis, das dem Grundsatz der Halbteilung entspricht, so ist der Wert nach billigem Ermessen zu ermitteln.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020020">
+      <bezeichnung>Kapitel 2</bezeichnung>
+      <titel>Sondervorschriften für bestimmte Versorgungsträger</titel>
+    </gliederung>
+    <norm id="43">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>Sondervorschriften für Anrechte aus der gesetzlichen Rentenversicherung</titel>
+      <text>
+        <absatz zahl="(1)">Für Anrechte aus der gesetzlichen Rentenversicherung gelten die Grundsätze der unmittelbaren Bewertung.</absatz>
+        <absatz zahl="(2)">Soweit das Anrecht auf eine abzuschmelzende Leistung nach § <verweis norm="§ 19">19</verweis> Abs. 2 Nr. 2 gerichtet ist, ist der Ehezeitanteil für Ausgleichsansprüche nach der Scheidung nach dem Verhältnis der auf die Ehezeit entfallenden Entgeltpunkte zu den gesamten Entgeltpunkten zu bestimmen.</absatz>
+        <absatz zahl="(3)">Besondere Wartezeiten sind nur dann werterhöhend zu berücksichtigen, wenn die hierfür erforderlichen Zeiten bereits erfüllt sind.</absatz>
+      </text>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Sondervorschriften für Anrechte aus einem öffentlich-rechtlichen Dienstverhältnis</titel>
+      <text>
+        <absatz zahl="(1)">Für Anrechte
+          <nummer zahl="1.">aus einem Beamtenverhältnis oder einem anderen öffentlich-rechtlichen Dienstverhältnis und</nummer>
+          <nummer zahl="2.">aus einem Arbeitsverhältnis, bei dem ein Anspruch auf eine Versorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen besteht,</nummer>
+sind die Grundsätze der zeitratierlichen Bewertung anzuwenden.
+        </absatz>
+        <absatz zahl="(2)">Stehen der ausgleichspflichtigen Person mehrere Anrechte im Sinne des Absatzes 1 zu, so ist für die Wertberechnung von den gesamten Versorgungsbezügen, die sich nach Anwendung der Ruhensvorschriften ergeben, und von der gesamten in die Ehezeit fallenden ruhegehaltfähigen Dienstzeit auszugehen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Stehen der ausgleichspflichtigen Person neben einem Anrecht im Sinne des Absatzes 1 weitere Anrechte aus anderen Versorgungssystemen zu, die Ruhens- oder Anrechnungsvorschriften unterliegen, so gilt Absatz 2 sinngemäß.</satz>
+          <satz zahl="2">Dabei sind die Ruhens- oder Anrechnungsbeträge nur insoweit zu berücksichtigen, als das nach Satz 1 berücksichtigte Anrecht in der Ehezeit erworben wurde und die ausgleichsberechtigte Person an diesem Anrecht im Versorgungsausgleich teilhat.</satz>
+        </absatz>
+        <absatz zahl="(4)">Bei einem Anrecht aus einem Beamtenverhältnis auf Widerruf oder aus einem Dienstverhältnis einer Soldatin oder eines Soldaten auf Zeit ist der Wert maßgeblich, der sich bei einer Nachversicherung in der gesetzlichen Rentenversicherung ergäbe.</absatz>
+      </text>
+    </norm>
+    <norm id="45">
+      <bezeichnung>§ 45</bezeichnung>
+      <titel>Sondervorschriften für Anrechte nach dem Betriebsrentengesetz</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bei einem Anrecht im Sinne des Betriebsrentengesetzes ist der Wert des Anrechts als Rentenbetrag nach § <verweis norm="§ 2">2</verweis> des Betriebsrentengesetzes oder der Kapitalwert nach § <verweis norm="§ 4">4</verweis> Abs. 5 des Betriebsrentengesetzes maßgeblich.</satz>
+          <satz zahl="2">Hierbei ist anzunehmen, dass die Betriebszugehörigkeit der ausgleichspflichtigen Person spätestens zum Ehezeitende beendet ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Wert des Ehezeitanteils ist nach den Grundsätzen der unmittelbaren Bewertung zu ermitteln.</satz>
+          <satz zahl="2">Ist dies nicht möglich, so ist eine zeitratierliche Bewertung durchzuführen.</satz>
+          <satz zahl="3">Hierzu ist der nach Absatz 1 ermittelte Wert des Anrechts mit dem Quotienten zu multiplizieren, der aus der ehezeitlichen Betriebszugehörigkeit und der gesamten Betriebszugehörigkeit bis zum Ehezeitende zu bilden ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 gelten nicht für ein Anrecht, das bei einem Träger einer Zusatzversorgung des öffentlichen oder kirchlichen Dienstes besteht.</absatz>
+      </text>
+    </norm>
+    <norm id="46">
+      <bezeichnung>§ 46</bezeichnung>
+      <titel>Sondervorschriften für Anrechte aus Privatversicherungen</titel>
+      <text>
+        <satz zahl="1">Für die Bewertung eines Anrechts aus einem privaten Versicherungsvertrag sind die Bestimmungen des Versicherungsvertragsgesetzes über Rückkaufswerte anzuwenden.</satz>
+        <satz zahl="2">Stornokosten sind nicht abzuziehen.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020030">
+      <bezeichnung>Kapitel 3</bezeichnung>
+      <titel>Korrespondierender Kapitalwert als Hilfsgröße</titel>
+    </gliederung>
+    <norm id="47">
+      <bezeichnung>§ 47</bezeichnung>
+      <titel>Berechnung des korrespondierenden Kapitalwerts</titel>
+      <text>
+        <absatz zahl="(1)">Der korrespondierende Kapitalwert ist eine Hilfsgröße für ein Anrecht, dessen Ausgleichswert nach § <verweis norm="§ 5">5</verweis> Abs. 3 nicht bereits als Kapitalwert bestimmt ist.</absatz>
+        <absatz zahl="(2)">Der korrespondierende Kapitalwert entspricht dem Betrag, der zum Ende der Ehezeit aufzubringen wäre, um beim Versorgungsträger der ausgleichspflichtigen Person für sie ein Anrecht in Höhe des Ausgleichswerts zu begründen.</absatz>
+        <absatz zahl="(3)">Für Anrechte im Sinne des § <verweis norm="§ 44">44</verweis> Abs. 1 sind bei der Ermittlung des korrespondierenden Kapitalwerts die Berechnungsgrundlagen der gesetzlichen Rentenversicherung entsprechend anzuwenden.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Für ein Anrecht im Sinne des Betriebsrentengesetzes gilt der Übertragungswert nach § <verweis norm="§ 4">4</verweis> Abs. 5 des Betriebsrentengesetzes als korrespondierender Kapitalwert.</satz>
+          <satz zahl="2">Für ein Anrecht, das bei einem Träger einer Zusatzversorgung des öffentlichen oder kirchlichen Dienstes besteht, ist als korrespondierender Kapitalwert der Barwert im Sinne des Absatzes 5 zu ermitteln.</satz>
+        </absatz>
+        <absatz zahl="(5)">Kann ein korrespondierender Kapitalwert nach den Absätzen 2 bis 4 nicht ermittelt werden, so ist ein nach versicherungsmathematischen Grundsätzen ermittelter Barwert maßgeblich.</absatz>
+        <absatz zahl="(6)">Bei einem Wertvergleich in den Fällen der §§ <verweis norm="§ 6">6</verweis> bis <verweis norm="§ 8">8</verweis>, <verweis norm="§ 18">18</verweis> Abs. 1 und § <verweis norm="§ 27">27</verweis> sind nicht nur die Kapitalwerte und korrespondierenden Kapitalwerte, sondern auch die weiteren Faktoren der Anrechte zu berücksichtigen, die sich auf die Versorgung auswirken.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="021">
+      <bezeichnung>Teil 2a</bezeichnung>
+      <titel>Ergänzende Vorschriften</titel>
+    </gliederung>
+    <norm id="47a">
+      <bezeichnung>§ 47a</bezeichnung>
+      <titel>Erstattung nach interner Teilung von Anrechten aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis</titel>
+      <text>
+        <absatz zahl="(1)">Ist ein Anrecht aus einem öffentlich-rechtlichen Dienst- oder Amtsverhältnis intern geteilt worden und wechselt die ausgleichspflichtige Person danach den Dienstherrn oder scheidet aus dem Dienst- oder Amtsverhältnis aus, ohne dass ein Anrecht bei dem bisherigen Versorgungsträger für sie fortbesteht, so hat der bisherige Versorgungsträger einen Anspruch auf Erstattung der Zahlungen, die er nach dem Dienstherrenwechsel oder Ausscheiden aus dem Dienst- oder Amtsverhältnis an die ausgleichsberechtigte Person geleistet hat.</absatz>
+        <absatz zahl="(2)">Der Erstattungsanspruch richtet sich bei einem Dienstherrenwechsel gegen den nunmehr zuständigen Träger der Versorgungslast und bei einer Nachversicherung in der gesetzlichen Rentenversicherung gegen den zuständigen Träger der gesetzlichen Rentenversicherung. § <verweis norm="§ 2">2</verweis> der Versorgungsausgleichs-Erstattungsverordnung gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Teil 3</bezeichnung>
+      <titel>Übergangsvorschriften</titel>
+    </gliederung>
+    <norm id="48">
+      <bezeichnung>§ 48</bezeichnung>
+      <titel>Allgemeine Übergangsvorschrift</titel>
+      <text>
+        <absatz zahl="(1)">In Verfahren über den Versorgungsausgleich, die vor dem 1. September 2009 eingeleitet worden sind, ist das bis dahin geltende materielle Recht und Verfahrensrecht weiterhin anzuwenden.</absatz>
+        <absatz zahl="(2)">Abweichend von Absatz 1 ist das ab dem 1. September 2009 geltende materielle Recht und Verfahrensrecht anzuwenden in Verfahren, die
+          <nummer zahl="1.">am 1. September 2009 abgetrennt oder ausgesetzt sind oder deren Ruhen angeordnet ist oder</nummer>
+          <nummer zahl="2.">nach dem 1. September 2009 abgetrennt oder ausgesetzt werden oder deren Ruhen angeordnet wird.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Abweichend von Absatz 1 ist in Verfahren, in denen am 31. August 2010 im ersten Rechtszug noch keine Endentscheidung erlassen wurde, ab dem 1. September 2010 das ab dem 1. September 2009 geltende materielle Recht und Verfahrensrecht anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>§ 49</bezeichnung>
+      <titel>Übergangsvorschrift für Auswirkungen des Versorgungsausgleichs in besonderen Fällen</titel>
+      <text>Für Verfahren nach den §§ <verweis norm="§ 4">4</verweis> bis <verweis norm="§ 10">10</verweis> des Gesetzes zur Regelung von Härten im Versorgungsausgleich, in denen der Antrag beim Versorgungsträger vor dem 1. September 2009 eingegangen ist, ist das bis dahin geltende Recht weiterhin anzuwenden.</text>
+    </norm>
+    <norm id="50">
+      <bezeichnung>§ 50</bezeichnung>
+      <titel>Wiederaufnahme von ausgesetzten Verfahren nach dem Versorgungsausgleichs-Überleitungsgesetz</titel>
+      <text>
+        <absatz zahl="(1)">Ein nach § <verweis norm="§ 2">2</verweis> Abs. 1 Satz 2 des Versorgungsausgleichs-Überleitungsgesetzes ausgesetzter Versorgungsausgleich
+          <nummer zahl="1.">ist auf Antrag eines Ehegatten oder eines Versorgungsträgers wieder aufzunehmen, wenn aus einem im Versorgungsausgleich zu berücksichtigenden Anrecht Leistungen zu erbringen oder zu kürzen wären;</nummer>
+          <nummer zahl="2.">soll von Amts wegen spätestens bis zum 1. September 2014 wieder aufgenommen werden.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Der Antrag nach Absatz 1 Nr. 1 ist frühestens sechs Monate vor dem Zeitpunkt zulässig, ab dem auf Grund des Versorgungsausgleichs voraussichtlich Leistungen zu erbringen oder zu kürzen wären.</absatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>§ 51</bezeichnung>
+      <titel>Zulässigkeit einer Abänderung des öffentlich-rechtlichen Versorgungsausgleichs</titel>
+      <text>
+        <absatz zahl="(1)">Eine Entscheidung über einen öffentlich-rechtlichen Versorgungsausgleich, die nach dem Recht getroffen worden ist, das bis zum 31. August 2009 gegolten hat, ändert das Gericht bei einer wesentlichen Wertänderung auf Antrag ab, indem es die in den Ausgleich einbezogenen Anrechte nach den §§ <verweis norm="§ 9">9</verweis> bis <verweis norm="§ 19">19</verweis> teilt.</absatz>
+        <absatz zahl="(2)">Die Wertänderung ist wesentlich, wenn die Voraussetzungen des § <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 225">225</verweis> Abs. 2 und 3 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit vorliegen, wobei es genügt, dass sich der Ausgleichswert nur eines Anrechts geändert hat.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eine Abänderung nach Absatz 1 ist auch dann zulässig, wenn sich bei Anrechten der berufsständischen, betrieblichen oder privaten Altersvorsorge (§ <verweis gesetz="BGB" normgeber="de-bund" norm="§ 1587a">1587a</verweis> Abs. 3 oder 4 des Bürgerlichen Gesetzbuchs in der bis zum 31. August 2009 geltenden Fassung) der vor der Umrechnung ermittelte Wert des Ehezeitanteils wesentlich von dem dynamisierten und aktualisierten Wert unterscheidet.</satz>
+          <satz zahl="2">Die Aktualisierung erfolgt mithilfe der aktuellen Rentenwerte der gesetzlichen Rentenversicherung.</satz>
+          <satz zahl="3">Der Wertunterschied nach Satz 1 ist wesentlich, wenn er mindestens 2 Prozent der zum Zeitpunkt der Antragstellung maßgeblichen monatlichen Bezugsgröße nach § <verweis norm="§ 18">18</verweis> Abs. 1 des Vierten Buches Sozialgesetzbuch beträgt.</satz>
+        </absatz>
+        <absatz zahl="(4)">Eine Abänderung nach Absatz 3 ist ausgeschlossen, wenn für das Anrecht nach einem Teilausgleich gemäß § <verweis norm="§ 3b">3b</verweis> Abs. 1 Nr. 1 des Gesetzes zur Regelung von Härten im Versorgungsausgleich noch Ausgleichsansprüche nach der Scheidung gemäß den §§ <verweis norm="§ 20">20</verweis> bis <verweis norm="§ 26">26</verweis> geltend gemacht werden können.</absatz>
+        <absatz zahl="(5)">§ <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 225">225</verweis> Abs. 4 und 5 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="52">
+      <bezeichnung>§ 52</bezeichnung>
+      <titel>Durchführung einer Abänderung des öffentlich-rechtlichen Versorgungsausgleichs</titel>
+      <text>
+        <absatz zahl="(1)">Für die Durchführung des Abänderungsverfahrens nach § <verweis norm="§ 51">51</verweis> ist § <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 226">226</verweis> des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit anzuwenden.</absatz>
+        <absatz zahl="(2)">Der Versorgungsträger berechnet in den Fällen des § <verweis norm="§ 51">51</verweis> Abs. 2 den Ehezeitanteil zusätzlich als Rentenbetrag.</absatz>
+        <absatz zahl="(3)">Beiträge zur Begründung von Anrechten zugunsten der ausgleichsberechtigten Person sind unter Anrechnung der gewährten Leistungen zurückzuzahlen.</absatz>
+      </text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>§ 53</bezeichnung>
+      <titel>Bewertung eines Teilausgleichs bei Ausgleichsansprüchen nach der Scheidung</titel>
+      <text>Ist bei Ausgleichsansprüchen nach der Scheidung gemäß den §§ <verweis norm="§ 20">20</verweis> bis <verweis norm="§ 26">26</verweis> ein bereits erfolgter Teilausgleich anzurechnen, so ist dessen Wert mithilfe der aktuellen Rentenwerte der gesetzlichen Rentenversicherung zu bestimmen.</text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>§ 54</bezeichnung>
+      <titel>Weiter anwendbare Übergangsvorschriften des Ersten Gesetzes zur Reform des Ehe- und Familienrechts und des Gesetzes über weitere Maßnahmen auf dem Gebiet des Versorgungsausgleichs für Sachverhalte vor dem 1. Juli 1977</titel>
+      <text>Artikel <verweis gesetz="1. EheRG" normgeber="de-bund" norm="Art. 12">12</verweis> Nr. 3 Satz 1, 4 und 5 des Ersten Gesetzes zur Reform des Ehe- und Familienrechts vom 14. Juni 1976 (BGBl. I S. 1421), das zuletzt durch Artikel <verweis norm="Art. 142">142</verweis> des Gesetzes vom 19. April 2006 (BGBl. I S. 866) geändert worden ist, und Artikel <verweis norm="Art. 4">4</verweis> § <verweis norm="Art. 4 § 4">4</verweis> des Gesetzes über weitere Maßnahmen auf dem Gebiet des Versorgungsausgleichs vom 8. Dezember 1986 (BGBl. I S. 2317), das zuletzt durch Artikel <verweis norm="Art. 143">143</verweis> des Gesetzes vom 19. April 2006 (BGBl. I S. 866) geändert worden ist, sind in der bis zum 31. August 2009 geltenden Fassung weiterhin anzuwenden.</text>
+    </norm>
+  </inhalt>
+</gesetz>

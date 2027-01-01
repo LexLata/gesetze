@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Umwelthaftungsgesetz</langtitel>
+    <kurztitel>UmweltHG</kurztitel>
+    <fundstelle>BGBl I 1990, 2634</fundstelle>
+    <ausfertigung>1990-12-10</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 6 G v. 17.7.2017 I 2421</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anlagenhaftung bei Umwelteinwirkungen</titel>
+      <text>Wird durch eine Umwelteinwirkung, die von einer im Anhang 1 genannten Anlage ausgeht, jemand getötet, sein Körper oder seine Gesundheit verletzt oder eine Sache beschädigt, so ist der Inhaber der Anlage verpflichtet, dem Geschädigten den daraus entstehenden Schaden zu ersetzen.</text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Haftung für nichtbetriebene Anlagen</titel>
+      <text>
+        <absatz zahl="(1)">Geht die Umwelteinwirkung von einer noch nicht fertiggestellten Anlage aus und beruht sie auf Umständen, die die Gefährlichkeit der Anlage nach ihrer Fertigstellung begründen, so haftet der Inhaber der noch nicht fertiggestellten Anlage nach § <verweis norm="§ 1">1</verweis>.</absatz>
+        <absatz zahl="(2)">Geht die Umwelteinwirkung von einer nicht mehr betriebenen Anlage aus und beruht sie auf Umständen, die die Gefährlichkeit der Anlage vor der Einstellung des Betriebs begründet haben, so haftet derjenige nach § <verweis norm="§ 1">1</verweis>, der im Zeitpunkt der Einstellung des Betriebs Inhaber der Anlage war.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Ein Schaden entsteht durch eine Umwelteinwirkung, wenn er durch Stoffe, Erschütterungen, Geräusche, Druck, Strahlen, Gase, Dämpfe, Wärme oder sonstige Erscheinungen verursacht wird, die sich in Boden, Luft oder Wasser ausgebreitet haben.</absatz>
+        <absatz zahl="(2)">Anlagen sind ortsfeste Einrichtungen wie Betriebsstätten und Lager.</absatz>
+        <absatz zahl="(3)">Zu den Anlagen gehören auch
+          <litera buchstabe="a)">Maschinen, Geräte, Fahrzeuge und sonstige ortsveränderliche technische Einrichtungen und</litera>
+          <litera buchstabe="b)">Nebeneinrichtungen,</litera>
+die mit der Anlage oder einem Anlagenteil in einem räumlichen oder betriebstechnischen Zusammenhang stehen und für das Entstehen von Umwelteinwirkungen von Bedeutung sein können.
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Ausschluß der Haftung</titel>
+      <text>Die Ersatzpflicht besteht nicht, soweit der Schaden durch höhere Gewalt verursacht wurde.</text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Beschränkung der Haftung bei Sachschäden</titel>
+      <text>Ist die Anlage bestimmungsgemäß betrieben worden (§ <verweis norm="§ 6">6</verweis> Abs. 2 Satz 2), so ist die Ersatzpflicht für Sachschäden ausgeschlossen, wenn die Sache nur unwesentlich oder in einem Maße beeinträchtigt wird, das nach den örtlichen Verhältnissen zumutbar ist.</text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Ursachenvermutung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist eine Anlage nach den Gegebenheiten des Einzelfalles geeignet, den entstandenen Schaden zu verursachen, so wird vermutet, daß der Schaden durch diese Anlage verursacht ist.</satz>
+          <satz zahl="2">Die Eignung im Einzelfall beurteilt sich nach dem Betriebsablauf, den verwendeten Einrichtungen, der Art und Konzentration der eingesetzten und freigesetzten Stoffe, den meteorologischen Gegebenheiten, nach Zeit und Ort des Schadenseintritts und nach dem Schadensbild sowie allen sonstigen Gegebenheiten, die im Einzelfall für oder gegen die Schadensverursachung sprechen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Absatz 1 findet keine Anwendung, wenn die Anlage bestimmungsgemäß betrieben wurde.</satz>
+          <satz zahl="2">Ein bestimmungsgemäßer Betrieb liegt vor, wenn die besonderen Betriebspflichten eingehalten worden sind und auch keine Störung des Betriebs vorliegt.</satz>
+        </absatz>
+        <absatz zahl="(3)">Besondere Betriebspflichten sind solche, die sich aus verwaltungsrechtlichen Zulassungen, Auflagen und vollziehbaren Anordnungen und Rechtsvorschriften ergeben, soweit sie die Verhinderung von solchen Umwelteinwirkungen bezwecken, die für die Verursachung des Schadens in Betracht kommen.</absatz>
+        <absatz zahl="(4)">Sind in der Zulassung, in Auflagen, in vollziehbaren Anordnungen oder in Rechtsvorschriften zur Überwachung einer besonderen Betriebspflicht Kontrollen vorgeschrieben, so wird die Einhaltung dieser Betriebspflicht vermutet, wenn
+          <nummer zahl="1.">die Kontrollen in dem Zeitraum durchgeführt wurden, in dem die in Frage stehende Umwelteinwirkung von der Anlage ausgegangen sein kann, und diese Kontrollen keinen Anhalt für die Verletzung der Betriebspflicht ergeben haben, oder</nummer>
+          <nummer zahl="2.">im Zeitpunkt der Geltendmachung des Schadensersatzanspruchs die in Frage stehende Umwelteinwirkung länger als zehn Jahre zurückliegt.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Ausschluß der Vermutung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Sind mehrere Anlagen geeignet, den Schaden zu verursachen, so gilt die Vermutung nicht, wenn ein anderer Umstand nach den Gegebenheiten des Einzelfalles geeignet ist, den Schaden zu verursachen.</satz>
+          <satz zahl="2">Die Eignung im Einzelfall beurteilt sich nach Zeit und Ort des Schadenseintritts und nach dem Schadensbild sowie allen sonstigen Gegebenheiten, die im Einzelfall für oder gegen die Schadensverursachung sprechen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Ist nur eine Anlage geeignet, den Schaden zu verursachen, so gilt die Vermutung dann nicht, wenn ein anderer Umstand nach den Gegebenheiten des Einzelfalles geeignet ist, den Schaden zu verursachen.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Auskunftsanspruch des Geschädigten
+gegen den Inhaber einer Anlage</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Liegen Tatsachen vor, die die Annahme begründen, daß eine Anlage den Schaden verursacht hat, so kann der Geschädigte vom Inhaber der Anlage Auskunft verlangen, soweit dies zur Feststellung, daß ein Anspruch auf Schadensersatz nach diesem Gesetz besteht, erforderlich ist.</satz>
+          <satz zahl="2">Verlangt werden können nur Angaben über die verwendeten Einrichtungen, die Art und Konzentration der eingesetzten oder freigesetzten Stoffe und die sonst von der Anlage ausgehenden Wirkungen sowie die besonderen Betriebspflichten nach § <verweis norm="§ 6">6</verweis> Abs. 3.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Anspruch nach Absatz 1 besteht insoweit nicht, als die Vorgänge aufgrund gesetzlicher Vorschriften geheimzuhalten sind oder die Geheimhaltung einem überwiegenden Interesse des Inhabers der Anlage oder eines Dritten entspricht.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Geschädigte kann vom Inhaber der Anlage Gewährung von Einsicht in vorhandene Unterlagen verlangen, soweit die Annahme begründet ist, daß die Auskunft unvollständig, unrichtig oder nicht ausreichend ist, oder wenn die Auskunft nicht in angemessener Frist erteilt wird.</satz>
+          <satz zahl="2">Absätze 1 und 2 gelten entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die §§ <verweis gesetz="BGB" normgeber="de-bund" norm="§ 259">259</verweis> bis <verweis gesetz="BGB" normgeber="de-bund" norm="§ 261">261</verweis> des Bürgerlichen Gesetzbuchs finden entsprechende Anwendung.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Auskunftsanspruch des Geschädigten
+gegen Behörden</titel>
+      <text>
+        <satz zahl="1">Liegen Tatsachen vor, die die Annahme begründen, daß eine Anlage den Schaden verursacht hat, so kann der Geschädigte von Behörden, die die Anlage genehmigt haben oder überwachen, oder deren Aufgabe es ist, Einwirkungen auf die Umwelt zu erfassen, Auskunft verlangen, soweit dies zur Feststellung, daß ein Anspruch auf Schadensersatz nach diesem Gesetz besteht, erforderlich ist.</satz>
+        <satz zahl="2">Die Behörde ist zur Erteilung der Auskunft nicht verpflichtet, soweit durch sie die ordnungsgemäße Erfüllung der Aufgaben der Behörde beeinträchtigt würde, das Bekanntwerden des Inhalts der Auskunft dem Wohle des Bundes oder eines Landes Nachteile bereiten würde oder soweit die Vorgänge nach einem Gesetz oder ihrem Wesen nach, namentlich wegen der berechtigten Interessen der Beteiligten oder dritter Personen, geheimgehalten werden müssen. § <verweis norm="§ 8">8</verweis> Abs. 1 Satz 2 gilt entsprechend für die Behörden, die die Anlage genehmigt haben oder überwachen; von diesen Behörden können auch Angaben über Namen und Anschrift des Inhabers der Anlage, seines gesetzlichen Vertreters oder eines Zustellungsbevollmächtigten verlangt werden.</satz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Auskunftsanspruch des Inhabers einer
+Anlage</titel>
+      <text>
+        <absatz zahl="(1)">Wird gegen den Inhaber einer Anlage ein Anspruch aufgrund dieses Gesetzes geltend gemacht, so kann er von dem Geschädigten und von dem Inhaber einer anderen Anlage Auskunft und Einsichtsgewährung oder von den in § <verweis norm="§ 9">9</verweis> genannten Behörden Auskunft verlangen, soweit dies zur Feststellung des Umfangs seiner Ersatzpflicht gegenüber dem Geschädigten oder seines Ausgleichsanspruchs gegen den anderen Inhaber erforderlich ist.</absatz>
+        <absatz zahl="(2)">Für den Anspruch gegen den Geschädigten gilt § <verweis norm="§ 8">8</verweis> Abs. 2, 3 Satz 1 und § <verweis norm="§ 8">8</verweis> Abs. 4, für den Anspruch gegen den Inhaber einer anderen Anlage gilt § <verweis norm="§ 8">8</verweis> Abs. 1 Satz 2, Abs. 2 bis 4 und für den Auskunftsanspruch gegen Behörden § <verweis norm="§ 9">9</verweis> entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Mitverschulden</titel>
+      <text>Hat bei der Entstehung des Schadens ein Verschulden des Geschädigten mitgewirkt, so gilt § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 254">254</verweis> des Bürgerlichen Gesetzbuchs; im Falle der Sachbeschädigung steht das Verschulden desjenigen, der die tatsächliche Gewalt über die Sache ausübt, dem Verschulden des Geschädigten gleich.</text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Umfang der Ersatzpflicht bei Tötung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Im Falle der Tötung ist Ersatz der Kosten einer versuchten Heilung sowie des Vermögensnachteils zu leisten, den der Getötete dadurch erlitten hat, daß während der Krankheit seine Erwerbsfähigkeit aufgehoben oder gemindert war oder seine Bedürfnisse vermehrt waren.</satz>
+          <satz zahl="2">Der Ersatzpflichtige hat außerdem die Kosten der Beerdigung demjenigen zu ersetzen, der diese Kosten zu tragen hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Stand der Getötete zur Zeit der Verletzung zu einem Dritten in einem Verhältnis, aus dem er diesem gegenüber kraft Gesetzes unterhaltspflichtig war oder unterhaltspflichtig werden konnte, und ist dem Dritten infolge der Tötung das Recht auf Unterhalt entzogen, so hat der Ersatzpflichtige dem Dritten insoweit Schadensersatz zu leisten, als der Getötete während der mutmaßlichen Dauer seines Lebens zur Gewährung des Unterhalts verpflichtet gewesen wäre.</satz>
+          <satz zahl="2">Die Ersatzpflicht tritt auch ein, wenn der Dritte zur Zeit der Verletzung gezeugt, aber noch nicht geboren war.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Ersatzpflichtige hat dem Hinterbliebenen, der zur Zeit der Verletzung zu dem Getöteten in einem besonderen persönlichen Näheverhältnis stand, für das dem Hinterbliebenen zugefügte seelische Leid eine angemessene Entschädigung in Geld zu leisten.</satz>
+          <satz zahl="2">Ein besonderes persönliches Näheverhältnis wird vermutet, wenn der Hinterbliebene der Ehegatte, der Lebenspartner, ein Elternteil oder ein Kind des Getöteten war.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Umfang der Ersatzpflicht bei
+Körperverletzung</titel>
+      <text>
+        <satz zahl="1">Im Falle der Verletzung des Körpers oder der Gesundheit ist Ersatz der Kosten der Heilung sowie des Vermögensnachteils zu leisten, den der Verletzte dadurch erleidet, daß infolge der Verletzung zeitweise oder dauernd seine Erwerbsfähigkeit aufgehoben oder gemindert ist oder seine Bedürfnisse vermehrt sind.</satz>
+        <satz zahl="2">Wegen des Schadens, der nicht Vermögensschaden ist, kann auch eine billige Entschädigung in Geld gefordert werden.</satz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Schadensersatz durch Geldrente</titel>
+      <text>
+        <absatz zahl="(1)">Der Schadensersatz wegen Aufhebung oder Minderung der Erwerbsfähigkeit und wegen vermehrter Bedürfnisse des Verletzten sowie der nach § <verweis norm="§ 12">12</verweis> Abs. 2 einem Dritten zu gewährende Schadensersatz ist für die Zukunft durch eine Geldrente zu leisten.</absatz>
+        <absatz zahl="(2)">§ <verweis gesetz="BGB" normgeber="de-bund" norm="§ 843">843</verweis> Abs. 2 bis 4 des Bürgerlichen Gesetzbuchs ist entsprechend anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Haftungshöchstgrenzen</titel>
+      <text>
+        <satz zahl="1">Der Ersatzpflichtige haftet für Tötung, Körper- und Gesundheitsverletzung insgesamt nur bis zu einem Höchstbetrag von 85 Millionen Euro und für Sachbeschädigungen ebenfalls insgesamt nur bis zu einem Höchstbetrag von 85 Millionen Euro, soweit die Schäden aus einer einheitlichen Umwelteinwirkung entstanden sind.</satz>
+        <satz zahl="2">Übersteigen die mehreren aufgrund der einheitlichen Umwelteinwirkung zu leistenden Entschädigungen die in Satz 1 bezeichneten jeweiligen Höchstbeträge, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.</satz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Aufwendungen bei Wiederherstellungsmaßnahmen</titel>
+      <text>
+        <absatz zahl="(1)">Stellt die Beschädigung einer Sache auch eine Beeinträchtigung der Natur oder der Landschaft dar, so ist, soweit der Geschädigte den Zustand herstellt, der bestehen würde, wenn die Beeinträchtigung nicht eingetreten wäre, § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 251">251</verweis> Abs. 2 des Bürgerlichen Gesetzbuchs mit der Maßgabe anzuwenden, daß Aufwendungen für die Wiederherstellung des vorherigen Zustandes nicht allein deshalb unverhältnismäßig sind, weil sie den Wert der Sache übersteigen.</absatz>
+        <absatz zahl="(2)">Für die erforderlichen Aufwendungen hat der Schädiger auf Verlangen des Ersatzberechtigten Vorschuß zu leisten.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Verjährung</titel>
+      <text>Auf die Verjährung finden die für unerlaubte Handlungen geltenden Verjährungsvorschriften des Bürgerlichen Gesetzbuchs entsprechende Anwendung.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Weitergehende Haftung</titel>
+      <text>
+        <absatz zahl="(1)">Eine Haftung aufgrund anderer Vorschriften bleibt unberührt.</absatz>
+        <absatz zahl="(2)">Dieses Gesetz findet keine Anwendung im Falle eines nuklearen Ereignisses, soweit für den Schaden das Atomgesetz in Verbindung mit dem Pariser Atomhaftungsübereinkommen vom 29. Juli 1960 (im Wortlaut der Bekanntmachung vom 15. Juli 1985, BGBl. 1985 II S. 963), dem Brüsseler Reaktorschiff-Übereinkommen vom 25. Mai 1962 (BGBl. 1975 II S. 957, 977) und dem Brüsseler Kernmaterial-Seetransport-Abkommen vom 17. Dezember 1971 (BGBl. 1975 II S. 957, 1026) in der jeweils gültigen Fassung, maßgebend ist.</absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Deckungsvorsorge</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Inhaber von Anlagen, die in Anhang 2 genannt sind, haben dafür Sorge zu tragen, daß sie ihren gesetzlichen Verpflichtungen zum Ersatz von Schäden nachkommen können, die dadurch entstehen, daß infolge einer von der Anlage ausgehenden Umwelteinwirkung ein Mensch getötet, sein Körper oder seine Gesundheit verletzt oder eine Sache beschädigt wird (Deckungsvorsorge).</satz>
+          <satz zahl="2">Geht von einer nicht mehr betriebenen Anlage eine besondere Gefährlichkeit aus, kann die zuständige Behörde anordnen, daß derjenige, der im Zeitpunkt der Einstellung des Betriebs Inhaber der Anlage war, für die Dauer von höchstens zehn Jahren weiterhin entsprechende Deckungsvorsorge zu treffen hat.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Deckungsvorsorge kann erbracht werden
+          <nummer zahl="1.">durch eine Haftpflichtversicherung bei einem im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugten Versicherungsunternehmen oder</nummer>
+          <nummer zahl="2.">durch eine Freistellungs- oder Gewährleistungsverpflichtung des Bundes oder eines Landes oder</nummer>
+          <nummer zahl="3.">durch eine Freistellungs- oder Gewährleistungsverpflichtung eines im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugten Kreditinstituts, wenn gewährleistet ist, daß sie einer Haftpflichtversicherung vergleichbare Sicherheiten bietet.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die in § <verweis norm="§ 2">2</verweis> Abs. 1 Nr. 1 bis 5 des Pflichtversicherungsgesetzes in der Fassung der Bekanntmachung vom 5. April 1965 (BGBl. I S. 213), zuletzt geändert durch Gesetz vom 22. März 1988 (BGBl. I S. 358), Genannten sind von der Pflicht zur Deckungsvorsorge befreit.</absatz>
+        <absatz zahl="(4)">Die zuständige Behörde kann den Betrieb einer im Anhang 2 genannten Anlage ganz oder teilweise untersagen, wenn der Inhaber seiner Verpflichtung zur Deckungsvorsorge nicht nachkommt und die Deckungsvorsorge nicht binnen einer von der zuständigen Behörde festzusetzenden angemessenen Frist nachweist.</absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Ermächtigung zum Erlaß von Rechtsverordnungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesregierung wird durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften erlassen über
+          <nummer zahl="1.">den Zeitpunkt, ab dem der Inhaber einer Anlage nach § <verweis norm="§ 19">19</verweis> Deckungsvorsorge zu treffen hat,</nummer>
+          <nummer zahl="2.">Umfang und Höhe der Deckungsvorsorge,</nummer>
+          <nummer zahl="3.">die an Freistellungs- und Gewährleistungsverpflichtungen von Kreditinstituten zu stellenden Anforderungen,</nummer>
+          <nummer zahl="4.">Verfahren und Befugnisse der für die Überwachung der Deckungsvorsorge zuständigen Behörde,</nummer>
+          <nummer zahl="5.">die zuständige Stelle gemäß § <verweis norm="§ 117">117</verweis> Abs. 2 des Versicherungsvertragsgesetzes sowie über die Erstattung der Anzeige im Sinne des § <verweis norm="§ 117">117</verweis> Abs. 2 des Versicherungsvertragsgesetzes,</nummer>
+          <nummer zahl="6.">die Pflichten des Inhabers der Anlage, des Versicherungsunternehmens und desjenigen, der eine Freistellungs- oder Gewährleistungsverpflichtung übernommen hat, gegenüber der für die Überwachung der Deckungsvorsorge zuständigen Behörde.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Rechtsverordnung ist vor Zuleitung an den Bundesrat dem Deutschen Bundestag zuzuleiten.</satz>
+          <satz zahl="2">Sie kann durch Beschluß des Bundestages geändert oder abgelehnt werden.</satz>
+          <satz zahl="3">Der Beschluß des Bundestages wird der Bundesregierung zugeleitet.</satz>
+          <satz zahl="4">Hat sich der Deutsche Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befaßt, so wird die unveränderte Rechtsverordnung der Bundesregierung zugeleitet.</satz>
+          <satz zahl="5">Der Deutsche Bundestag befaßt sich mit der Rechtsverordnung auf Antrag von so vielen Mitgliedern des Bundestages, wie zur Bildung einer Fraktion erforderlich sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Strafvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
+          <nummer zahl="1.">entgegen § <verweis norm="§ 19">19</verweis> Abs. 1 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 20">20</verweis> Abs. 1 Nr. 1 oder 2, nicht oder nicht ausreichende Deckungsvorsorge trifft oder</nummer>
+          <nummer zahl="2.">einer vollziehbaren Anordnung nach § <verweis norm="§ 19">19</verweis> Abs. 1 Satz 2 zuwiderhandelt.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu sechs Monaten oder Geldstrafe bis zu einhundertachtzig Tagessätzen.</absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Ordnungswidrig handelt, wer einer Rechtsverordnung nach § <verweis norm="§ 20">20</verweis> Abs. 1 Nr. 3 bis 6 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.</absatz>
+        <absatz zahl="(2)">Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu 5.000 Euro geahndet werden.</absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Übergangsvorschriften</titel>
+      <text>Dieses Gesetz und § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 32a">32a</verweis> der Zivilprozessordnung finden keine Anwendung, soweit der Schaden vor dem Inkrafttreten dieses Gesetzes verursacht worden ist.</text>
+    </norm>
+    <norm id="Anhang1">
+      <bezeichnung>Anhang 1</bezeichnung>
+      <titel>(zu § 1 UmweltHG)</titel>
+      <text>
+        <satz zahl="1">Für die genannten Anlagen gilt:
+          <nummer zahl="1.">
+            <satz zahl="1">Ist für eine der im Anhang genannten Anlagen das Erreichen oder Überschreiten einer Leistungsgrenze oder einer Anlagengröße maßgebend, so ist auf den rechtlich zulässigen und, sofern dieser überschritten wird, auf den tatsächlichen Betriebsumfang abzustellen.</satz>
+            <satz zahl="2">Der rechtlich zulässige Betriebsumfang bestimmt sich aus dem Inhalt verwaltungsrechtlicher Zulassungen, aus Auflagen, aus vollziehbaren Anordnungen und aus Rechtsvorschriften.</satz>
+          </nummer>
+          <nummer zahl="2.">Ist für eine der im Anhang genannten Anlagen die Menge eines Stoffes maßgebend, so ist darauf abzustellen, ob diese Menge
+            <litera buchstabe="a)">im bestimmungsgemäßen Betrieb vorhanden sein kann oder</litera>
+            <litera buchstabe="b)">bei einer Störung des bestimmungsgemäßen Betriebs entstehen kann.</litera>
+          </nummer>
+          <nummer zahl="3.">Mehrere Anlagen eines Betreibers, die die maßgebenden Leistungsgrenzen, Anlagengrößen oder Stoffmengen jeweils allein nicht erreichen, sind Anlagen im Sinne des § <verweis norm="§ 1">1</verweis> UmweltHG, sofern sie in einem engen räumlichen und betrieblichen Zusammenhang stehen und zusammen die maßgebenden Leistungsgrenzen oder Anlagengrößen (Nummer 1) oder Stoffmengen (Nummer 2) erreichen.</nummer>
+        </satz>
+        <satz zahl="2">Wärmeerzeugung, Bergbau, Energie
+          <nummer zahl="1.">Kraftwerke, Heizkraftwerke und Heizwerke mit Feuerungsanlagen für den Einsatz von festen, flüssigen oder gasförmigen Brennstoffen, soweit die Feuerungswärmeleistung
+            <litera buchstabe="a)">bei festen oder flüssigen Brennstoffen 50 Megawatt oder</litera>
+            <litera buchstabe="b)">bei gasförmigen Brennstoffen 100 Megawatt</litera>
+            <zeilenumbruch/>übersteigt
+          </nummer>
+          <nummer zahl="2.">Feuerungsanlagen für den Einsatz von
+            <litera buchstabe="a)">Kohle, Koks, Kohlebriketts, Torfbriketts, Brenntorf, Heizölen, Methanol, Äthanol, naturbelassenem Holz sowie von
+              <litera buchstabe="aa)">gestrichenem, lackiertem oder beschichtetem Holz sowie daraus anfallenden Resten, soweit keine Holzschutzmittel aufgetragen oder enthalten sind und Beschichtungen nicht aus halogenorganischen Verbindungen bestehen, oder von</litera>
+              <litera buchstabe="bb)">Sperrholz, Spanplatten, Faserplatten oder sonst verleimtem Holz sowie daraus anfallenden Resten, soweit keine Holzschutzmittel aufgetragen oder enthalten sind und Beschichtungen nicht aus halogenorganischen Verbindungen bestehen,</litera>
+              <zeilenumbruch/>mit einer Feuerungswärmeleistung von 50 Megawatt oder mehr oder
+            </litera>
+            <litera buchstabe="b)">gasförmigen Brennstoffen
+              <litera buchstabe="aa)">Gasen der öffentlichen Gasversorgung, naturbelassenem Erdgas oder Erdölgas mit vergleichbaren Schwefelgehalten, Flüssiggas oder Wasserstoff,</litera>
+              <litera buchstabe="bb)">Klärgas mit einem Volumengehalt an Schwefelverbindungen bis zu 1 vom Tausend, angegeben als Schwefel, oder Biogas aus der Landwirtschaft,</litera>
+              <litera buchstabe="cc)">Koksofengas, Grubengas, Stahlgas, Hochofengas, Raffineriegas und Synthesegas mit einem Volumengehalt an Schwefelverbindungen bis zu 1 vom Tausend, angegeben als Schwefel,</litera>
+            </litera>
+            <zeilenumbruch/>mit einer Feuerungswärmeleistung von 100 Megawatt oder mehr
+          </nummer>
+          <nummer zahl="3.">Feuerungsanlagen für den Einsatz anderer fester, flüssiger oder gasförmiger brennbarer Stoffe mit einer Feuerungswärmeleistung von 1 Megawatt oder mehr</nummer>
+          <nummer zahl="4.">Verbrennungsmotoranlagen für den Einsatz von Altöl oder Deponiegas</nummer>
+          <nummer zahl="5.">Gasturbinen zum Antrieb von Generatoren oder Arbeitsmaschinen mit einer Feuerungswärmeleistung von 10 Megawatt oder mehr, ausgenommen Gasturbinen mit geschlossenem Kreislauf</nummer>
+          <nummer zahl="6.">Kühltürme mit einem Kühlwasserdurchsatz von 10.000 Kubikmetern oder mehr je Stunde unter Einschluß von Kühltürmen von Anlagen zur Spaltung von Kernbrennstoffen oder zur Aufarbeitung bestrahlter Kernbrennstoffe</nummer>
+          <nummer zahl="7.">Anlagen zum Mahlen oder Trocknen von Kohle mit einer Leistung von 30 Tonnen oder mehr je Stunde</nummer>
+          <nummer zahl="8.">Anlagen zum Brikettieren von Braun- oder Steinkohle</nummer>
+          <nummer zahl="9.">Anlagen zur Trockendestillation, insbesondere von Steinkohle, Braunkohle, Holz, Torf oder Pech (z.B. Kokereien, Gaswerke und Schwelereien), ausgenommenen Holzkohlenmeiler</nummer>
+          <nummer zahl="10.">Anlagen zur Destillation oder Weiterverarbeitung von Teer oder Teererzeugnissen oder von Teer- oder Gaswasser</nummer>
+          <nummer zahl="11.">Anlagen zur Erzeugung von Generator- oder Wassergas aus festen Brennstoffen</nummer>
+          <nummer zahl="12.">Anlagen zur Vergasung oder Verflüssigung von Kohle</nummer>
+          <nummer zahl="13.">Anlagen zur Erzeugung von Stadt- oder Ferngas aus Kohlenwasserstoffen durch Spalten</nummer>
+          <nummer zahl="14.">Anlagen über Tage zur Gewinnung von Öl aus Schiefer oder anderen Gesteinen oder Sanden sowie Anlagen zur Destillation oder Weiterverarbeitung solcher Öle</nummer>
+          <nummer zahl="15.">Anlagen innerhalb von Kernbrennstoffabriken
+            <litera buchstabe="-">zur chemischen Umwandung von Uran- oder Plutoniumverbindungen (Konversion),</litera>
+            <litera buchstabe="-">zum Sintern von Brennstofftabletten oder</litera>
+            <litera buchstabe="-">zum Aufbereiten von kernbrennstoffhaltigen Rückständen</litera>
+          </nummer>
+          <nummer zahl="16.">Verfahrenstechnische Anlagen innerhalb von Urananreicherungsanlagen (Isotopentrennanlage oder Produktanlage) einschließlich Lager- und Hantierungsanlagen für Behälter mit Uranhexafluorid (UF)</nummer>
+          <nummer zahl="17.">Einrichtungen zur Aufbewahrung von Kernbrennstoffen in Form von löslichen Uranverbindungen</nummer>
+          <nummer zahl="18.">Einrichtungen zur Behandlung radioaktiver Abfälle</nummer>
+Steine und Erden, Glas, Keramik, Baustoffe
+        </satz>
+        <satz zahl="3">
+          <nummer zahl="19.">Anlagen zur Herstellung von Zementklinker oder Zementen</nummer>
+          <nummer zahl="20.">Anlagen zum Brennen von Bauxit, Dolomit, Gips, Kalkstein, Kieselgur, Magnesit, Quarzit oder Schamotte</nummer>
+          <nummer zahl="21.">Anlagen zur Gewinnung, Bearbeitung oder Verarbeitung von Asbest</nummer>
+          <nummer zahl="22.">Anlagen zum mechanischen Be- oder Verarbeiten von Asbesterzeugnissen auf Maschinen</nummer>
+          <nummer zahl="23.">Anlagen zum Blähen von Perlite, Schiefer oder Ton</nummer>
+          <nummer zahl="24.">Anlagen zur Herstellung von Glas, auch soweit es aus Altglas hergestellt wird, einschließlich Glasfasern, die nicht für medizinische oder fernmeldetechnische Zwecke bestimmt sind</nummer>
+          <nummer zahl="25.">Anlagen zum Brennen keramischer Erzeugnisse unter Verwendung von Tonen, soweit der Rauminhalt der Brennanlage drei Kubikmeter oder mehr und die Besatzdichte 300 Kilogramm oder mehr je Kubikmeter Rauminhalt der Brennanlage beträgt, ausgenommen elektrisch beheizte Brennöfen, die diskontinuierlich und ohne Abluftführung betrieben werden</nummer>
+          <nummer zahl="26.">Anlagen zum Schmelzen mineralischer Stoffe</nummer>
+          <nummer zahl="27.">Anlagen zur Herstellung oder zum Schmelzen von Mischungen aus Bitumen oder Teer mit Mineralstoffen einschließlich Aufbereitungsanlagen für bituminöse Straßenbaustoffe und Teersplittanlagen, von denen den Umständen nach zu erwarten ist, daß sie länger als während der zwölf Monate, die auf die Inbetriebnahme folgen, an demselben Ort betrieben werden</nummer>
+Stahl, Eisen und sonstige Metalle einschließlich Verarbeitung.
+        </satz>
+        <satz zahl="4">
+          <nummer zahl="28.">Anlagen zum Rösten (Erhitzen unter Luftzufuhr zur Überführung in Oxide), Schmelzen oder Sintern (Stückigmachen von feinkörnigen Stoffen durch Erhitzen) von Erzen</nummer>
+          <nummer zahl="29.">Anlagen zur Gewinnung von Roheisen oder Nichteisenrohmetallen</nummer>
+          <nummer zahl="30.">Anlagen zur Stahlerzeugung sowie Anlagen zum Erschmelzen von Gußeisen oder Rohstahl, ausgenommen Schmelzanlagen für Gußeisen oder Stahl mit einer Schmelzleistung bis zu 2,5 Tonnen pro Stunde</nummer>
+          <nummer zahl="31.">Schmelzanlagen für Zink oder Zinklegierungen für einen Einsatz von 1.000 Kilogramm oder mehr oder Schmelzanlagen für sonstige Nichteisenmetalle einschließlich der Anlagen zur Raffination für einen Einsatz von 500 Kilogramm oder mehr, ausgenommen
+            <litera buchstabe="-">Vakuum-Schmelzanlagen,</litera>
+            <litera buchstabe="-">Schmelzanlagen für niedrigschmelzende Gußlegierungen aus Zinn und Wismut oder aus Feinzink, Aluminium und Kupfer,</litera>
+            <litera buchstabe="-">Schmelzanlagen, die Bestandteil von Druck- oder Kokillengießmaschinen sind,</litera>
+            <litera buchstabe="-">Schmelzanlagen für Edelmetalle oder für Legierungen, die nur aus Edelmetallen oder aus Edelmetallen und Kupfer bestehen, und</litera>
+            <litera buchstabe="-">Schwallötbäder</litera>
+          </nummer>
+          <nummer zahl="32.">Anlagen zum Abziehen der Oberflächen von Stahl, insbesondere von Blöcken, Brammen, Knüppeln, Platinen oder Blechen durch Flämmen</nummer>
+          <nummer zahl="33.">Anlagen zum Walzen von Metallen, ausgenommen
+            <litera buchstabe="-">Kaltwalzwerke mit einer Bandbreite bis zu 650 Millimeter und</litera>
+            <litera buchstabe="-">Anlagen zum Walzen von Nichteisenmetallen mit einer Leistung von weniger als 8 Tonnen Schwermetall oder weniger als 2 Tonnen Leichtmetall je Stunde</litera>
+          </nummer>
+          <nummer zahl="34.">Eisen-, Temper- oder Stahlgießereien, ausgenommen Anlagen, in denen Formen oder Kerne auf kaltem Wege hergestellt werden, soweit deren Leistung weniger als 80 Tonnen Gußteile je Monat beträgt</nummer>
+          <nummer zahl="35.">Gießereien für Nichteisenmetalle, ausgenommen
+            <litera buchstabe="-">Gießereien für Glocken- oder Kunstguß,</litera>
+            <litera buchstabe="-">Gießereien, in denen in metallische Formen abgegossen wird,</litera>
+            <litera buchstabe="-">Gießereien, in denen das Metall in ortsbeweglichen Tiegeln niedergeschmolzen wird und</litera>
+            <litera buchstabe="-">Gießereien zur Herstellung von Ziehwerkzeugen aus niedrigschmelzenden Gußlegierungen aus Zinn und Wismut oder aus Feinzink, Aluminium und Kupfer</litera>
+          </nummer>
+          <nummer zahl="36.">Anlagen zum Aufbringen von metallischen Schutzschichten aus Blei, Zinn oder Zink auf Metalloberflächen mit Hilfe von schmelzflüssigen Bädern oder durch Flammspritzen mit einer Leistung von 1 Tonne Rohgutdurchsatz oder mehr je Stunde, ausgenommen Anlagen zum kontinuierlichen Verzinken nach dem Sendzimirverfahren</nummer>
+          <nummer zahl="37.">Anlagen, die aus einem oder mehreren maschinell angetriebenen Hämmern bestehen, wenn die Schlagenergie eines Hammers 1 Kilojoule überschreitet; den Hämmern stehen Fallwerke gleich</nummer>
+          <nummer zahl="38.">Anlagen zur Sprengverformung oder zum Plattieren mit Sprengstoffen bei einem Einsatz von 10 Kilogramm Sprengstoff oder mehr je Schuß</nummer>
+          <nummer zahl="39.">Anlagen zum Zerkleinern von Schrott durch Rotormühlen mit einer Nennleistung des Rotorantriebes von 500 Kilowatt oder mehr</nummer>
+          <nummer zahl="40.">Anlagen zur Herstellung von warmgefertigten nahtlosen oder geschweißten Rohren aus Stahl</nummer>
+          <nummer zahl="41.">Anlagen zur Herstellung von Schiffskörpern oder -sektionen aus Metall mit einer Länge von 20 Metern oder mehr</nummer>
+          <nummer zahl="42.">Anlagen zur Herstellung von Bleiakkumulatoren</nummer>
+          <nummer zahl="43.">Anlagen zur Herstellung von Metallpulver oder -pasten durch Stampfen</nummer>
+          <nummer zahl="44.">Anlagen zur Herstellung von Aluminium-, Eisen- oder Magnesiumpulver oder -pasten oder von blei- oder nickelhaltigen Pulvern oder Pasten in einem anderen als dem in Nummer 43 genannten Verfahren</nummer>
+Chemische Erzeugnisse, Arzneimittel, Mineralölraffination und Weiterverarbeitung
+        </satz>
+        <satz zahl="5">
+          <nummer zahl="45.">Anlagen zur fabrikmäßigen Herstellung von Stoffen durch chemische Umwandlung, insbesondere
+            <litera buchstabe="a)">zur Herstellung von anorganischen Chemikalien wie Säuren, Basen, Salze,</litera>
+            <litera buchstabe="b)">zur Herstellung von Metallen oder Nichtmetallen auf nassem Wege oder mit Hilfe elektrischer Energie,</litera>
+            <litera buchstabe="c)">zur Herstellung von Korund oder Karbid,</litera>
+            <litera buchstabe="d)">zur Herstellung von Halogenen oder Halogenerzeugnissen oder von Schwefel oder Schwefelerzeugnissen,</litera>
+            <litera buchstabe="e)">zur Herstellung von phosphor- oder stickstoffhaltigen Düngemitteln,</litera>
+            <litera buchstabe="f)">zur Herstellung von unter Druck gelöstem Acetylen (Dissousgasfabriken),</litera>
+            <litera buchstabe="g)">zur Herstellung von organischen Chemikalien oder Lösungsmitteln wie Alkohole, Aldehyde, Ketone, Säuren, Ester, Acetate, Äther,</litera>
+            <litera buchstabe="h)">zur Herstellung von Kunststoffen oder Chemiefasern,</litera>
+            <litera buchstabe="i)">zur Herstellung von Cellulosenitraten,</litera>
+            <litera buchstabe="k)">zur Herstellung von Kunstharzen,</litera>
+            <litera buchstabe="j)">zur Herstellung von Kohlenwasserstoffen,</litera>
+            <litera buchstabe="m)">zur Herstellung von synthetischem Kautschuk,</litera>
+            <litera buchstabe="n)">zum Regenerieren von Gummi oder Gummimischprodukten unter Verwendung von Chemikalien,</litera>
+            <litera buchstabe="o)">zur Herstellung von Teerfarben oder Teerfarbenzwischenprodukten,</litera>
+            <litera buchstabe="p)">zur Herstellung von Seifen oder Waschmitteln;</litera>
+            <zeilenumbruch/>hierzu gehören nicht Anlagen zur Erzeugung oder Spaltung von Kernbrennstoffen oder zur Aufarbeitung bestrahlter Kernbrennstoffe, soweit in diesem Anhang nichts anderes bestimmt ist
+          </nummer>
+          <nummer zahl="46.">Anlagen zur Chemikalienaufbereitung und zur Abwasserbehandlung in Anlagen zur Aufarbeitung bestrahlter Kernbrennstoffe</nummer>
+          <nummer zahl="47.">Anlagen, in denen Pflanzenschutz- oder Schädlingsbekämpfungsmittel oder ihre Wirkstoffe gemahlen oder maschinell gemischt, abgepackt oder umgefüllt werden</nummer>
+          <nummer zahl="48.">Anlagen zur fabrikmäßigen Herstellung von Arzneimitteln oder Arzneimittelzwischenprodukten, soweit
+            <litera buchstabe="a)">Pflanzen, Pflanzenteile oder Pflanzenbestandteile extrahiert, destilliert oder auf ähnliche Weise behandelt werden, ausgenommen Extraktionsanlagen mit Ethanol ohne Erwärmen,</litera>
+            <litera buchstabe="b)">Tierkörper, auch lebende Tiere, sowie Körperteile, Körperbestandteile und Stoffwechselprodukte von Tieren eingesetzt werden oder</litera>
+            <litera buchstabe="c)">Mikroorganismen sowie deren Bestandteile oder Stoffwechselprodukte verwendet werden</litera>
+          </nummer>
+          <nummer zahl="49.">Anlagen zur Destillation oder Raffination oder sonstigen Weiterverarbeitung von Erdöl oder Erdölerzeugnissen in Mineralöl-, Altöl- oder Schmierstoffraffinerien in petrochemischen Werken oder bei der Gewinnung von Paraffin</nummer>
+          <nummer zahl="50.">Anlagen zur Herstellung von Schmierstoffen, wie Schmieröle, Schmierfette, Metallbearbeitungsöle</nummer>
+          <nummer zahl="51.">Anlagen zur Herstellung von Ruß</nummer>
+          <nummer zahl="52.">Anlagen zur Herstellung von Kohlenstoff (Hartbrandkohle) oder Elektrographit durch Brennen, zum Beispiel für Elektroden, Stromabnehmer oder Apparateteile</nummer>
+          <nummer zahl="53.">Anlagen zur Aufarbeitung von organischen Lösungsmitteln durch Destillieren mit einer Leistung von 1 Tonne oder mehr je Stunde</nummer>
+          <nummer zahl="54.">Anlagen zum Erschmelzen von Naturharzen mit einer Leistung von 1 Tonne oder mehr je Tag</nummer>
+          <nummer zahl="55.">Anlagen zur Herstellung von Firnis, Lacken oder Druckfarben mit einer Leistung von 1 Tonne oder mehr je Tag</nummer>
+Oberflächenbehandlung mit organischen Stoffen, Herstellung von bahnenförmigen Materialien aus Kunststoffen, sonstige Verarbeitung von Harzen und Kunststoffen
+        </satz>
+        <satz zahl="6">
+          <nummer zahl="56.">Anlagen zum Lackieren von Gegenständen oder bahnen- oder tafelförmigen Materialien einschließlich der zugehörigen Trocknungsanlagen, soweit die Lacke organische Lösungsmittel enthalten und von diesen 25 Kilogramm oder mehr je Stunde eingesetzt werden</nummer>
+          <nummer zahl="57.">Anlagen zum Bedrucken von bahnen- oder tafelförmigen Materialien mit Rotationsdruckmaschinen einschließlich der zugehörigen Trocknungsanlagen, soweit die Farben oder Lacke
+            <litera buchstabe="a)">als organisches Lösungsmittel ausschließlich Ethanol enthalten und von diesem 50 Kilogramm oder mehr je Stunde eingesetzt werden, oder</litera>
+            <litera buchstabe="b)">sonstige organische Lösungsmittel enthalten und von diesen 25 Kilogramm oder mehr je Stunde eingesetzt werden</litera>
+          </nummer>
+          <nummer zahl="58.">Anlagen zum Beschichten, Imprägnieren oder Tränken von Glasfasern, Mineralfasern oder bahnen- oder tafelförmigen Materialien einschließlich der zugehörigen Trocknungsanlagen mit
+            <litera buchstabe="a)">Kunstharzen oder</litera>
+            <litera buchstabe="b)">Kunststoffen oder Gummi unter Einsatz von 25 Kilogramm organischen Lösungsmitteln je Stunde oder mehr</litera>
+          </nummer>
+          <nummer zahl="59.">Anlagen zum Tränken oder Überziehen von Stoffen oder Gegenständen mit Teer, Teeröl oder heißem Bitumen, ausgenommen Anlagen zum Tränken oder Überziehen von Kabeln mit heißem Bitumen</nummer>
+          <nummer zahl="60.">Anlagen zum Isolieren von Drähten unter Verwendung von Phenol- oder Kresolharzen</nummer>
+          <nummer zahl="61.">Anlagen zur Herstellung von bahnenförmigen Materialen auf Streichmaschinen einschließlich zugehörigen Trocknungsanlagen unter Verwendung von Gemischen aus Kunststoffen und Weichmachern oder von Gemischen aus sonstigen Stoffen und oxidiertem Leinöl</nummer>
+Holz, Zellstoff
+        </satz>
+        <satz zahl="7">
+          <nummer zahl="62.">Anlagen zur Gewinnung von Zellstoff aus Holz, Stroh oder ähnlichen Faserstoffen</nummer>
+          <nummer zahl="63.">Anlagen zur Herstellung von Holzfaserplatten, Holzspanplatten oder Holzfasermatten</nummer>
+Nahrungs-, Genuß- und Futtermittel, landwirtschaftliche Erzeugnisse
+        </satz>
+        <satz zahl="8">
+          <nummer zahl="64.">Anlagen zum Halten oder zur Aufzucht von Geflügel oder zum Halten von Schweinen mit</nummer>
+a) 50.000 Hennenplätzen, b) 100.000 Junghennenplätzen, c) 100.000 Mastgeflügelplätzen, d) 1.700 Mastschweineplätzen oder e) 500 Sauenplätzen
+        </satz>
+        <satz zahl="9">
+          <litera buchstabe="-">
+            <satz zahl="1">oder mehr.</satz>
+            <satz zahl="2">Bei gemischten Beständen werden die Vomhundertanteile, bis zu denen die vorgenannten Platzzahlen jeweils ausgeschöpft werden, addiert; die maßgebende Anlagengröße ist erreicht, wenn die Summe der Vomhundertanteile einen Wert von 100 erreicht; Bestände, die kleiner sind als jeweils 5 vom Hundert der in den Buchstaben a bis e genannten Platzzahlen, bleiben bei der Ermittlung der maßgebenden Anlagengröße unberücksichtigt</satz>
+          </litera>
+          <nummer zahl="65.">Anlagen zur Tierkörperbeseitigung sowie Anlagen, in denen Tierkörperteile oder Erzeugnisse tierischer Herkunft zur Beseitigung in Tierkörperbeseitigungsanlagen gesammelt oder gelagert werden</nummer>
+          <nummer zahl="66.">Mühlen für Nahrungs- oder Futtermittel mit einer Produktionsleistung von 500 Tonnen und mehr je Tag</nummer>
+          <nummer zahl="67.">Anlagen zum Extrahieren pflanzlicher Fette oder Öle, soweit die Menge des eingesetzten Extraktionsmittels 1 Tonne oder mehr beträgt</nummer>
+Abfälle und Reststoffe
+        </satz>
+        <satz zahl="10">
+          <nummer zahl="68.">Anlagen zur teilweisen oder vollständigen Beseitigung von festen oder flüssigen Stoffen durch Verbrennen</nummer>
+          <nummer zahl="69.">Anlagen zur thermischen Zersetzung brennbarer fester oder flüssiger Stoffe unter Sauerstoffmangel (Pyrolyseanlagen)</nummer>
+          <nummer zahl="70.">Anlagen zur Rückgewinnung von einzelnen Bestandteilen aus festen Stoffen durch Verbrennen, ausgenommen Anlagen zur Rückgewinnung von Edelmetallen in Gekrätze-Veraschungsöfen, soweit die Menge der Ausgangsstoffe weniger als 200 kg je Tag beträgt</nummer>
+          <nummer zahl="71.">Anlagen, in denen feste Abfälle, auf die die Vorschriften des Abfallgesetzes Anwendung finden, aufbereitet werden, mit einer Leistung von 1 Tonne oder mehr je Stunde, ausgenommen Anlagen, in denen Stoffe aus in Haushaltungen anfallenden oder aus gleichartigen Abfällen durch Sortieren für den Wirtschaftskreislauf zurückgewonnen werden</nummer>
+          <nummer zahl="72.">Anlagen zum Umschlagen von festen Abfällen im Sinne von § <verweis norm="§ 1">1</verweis> Abs. 1 des Abfallgesetzes mit einer Leistung von 100 Tonnen oder mehr je Tag, ausgenommen Anlagen zum Umschlagen von Erdaushub oder von Gestein, das bei der Gewinnung oder Aufbereitung von Bodenschätzen anfällt</nummer>
+          <nummer zahl="73.">Kompostwerke</nummer>
+          <nummer zahl="74.">Anlagen zur chemischen Aufbereitung von cyanidhaltigen Konzentraten, Nitriten, Nitraten oder Säuren, soweit hierdurch eine Verwertung als Reststoff oder eine Entsorgung als Abfall ermöglicht werden soll</nummer>
+          <nummer zahl="75.">Ortsfeste Anlagen im Sinne des § <verweis norm="§ 4">4</verweis> des Abfallgesetzes zum Lagern, Behandeln oder Ablagern von Abfällen im Sinne des § <verweis norm="§ 2">2</verweis> Abs. 2 des Abfallgesetzes</nummer>
+          <nummer zahl="76.">Ortsfeste Anlagen im Sinne des § <verweis norm="§ 4">4</verweis> des Abfallgesetzes zur thermischen Behandlung oder Ablagerung von in Haushaltungen anfallenden Abfällen</nummer>
+          <nummer zahl="77.">Anlagen, die der Lagerung oder Behandlung von Autowracks dienen im Sinne des § <verweis norm="§ 5">5</verweis> des Abfallgesetzes</nummer>
+Lagerung, Be- und Entladen von Stoffen
+        </satz>
+        <satz zahl="11">
+          <nummer zahl="78.">Anlagen zum Lagern von brennbaren Gasen in Behältern mit einem Fassungsvermögen von 3 Tonnen oder mehr</nummer>
+          <nummer zahl="79.">Anlagen zum Lagern von Mineralöl, flüssigen Mineralölerzeugnissen oder Methanol aus anderen Stoffen in Behältern mit einem Fassungsvermögen von 10.000 Tonnen oder mehr</nummer>
+          <nummer zahl="80.">Anlagen zum Lagern von Acrylnitril in Behältern mit einem Fassungsvermögen von 350 Tonnen oder mehr</nummer>
+          <nummer zahl="81.">Anlagen zum Lagern von Chlor in Behältern mit einem Fassungsvermögen von 10 Tonnen oder mehr</nummer>
+          <nummer zahl="82.">Anlagen zum Lagern von Schwefeldioxid in Behältern mit einem Fassungsvermögen von 20 Tonnen oder mehr</nummer>
+          <nummer zahl="83.">Anlagen zum Lagern von flüssigem Sauerstoff in Behältern mit einem Fassungsvermögen von 200 Tonnen oder mehr</nummer>
+          <nummer zahl="84.">Anlagen zum Lagern von 25 Tonnen oder mehr Ammoniumnitrat oder ammoniumnitrathaltiger Zubereitungen der Gruppe A nach Anhang IV Nr. 2 der Gefahrstoffverordnung vom 26. August 1986 (BGBl. I S. 1470)</nummer>
+          <nummer zahl="85.">Anlagen zum Lagern von 5 Tonnen Alkalichlorat oder mehr</nummer>
+          <nummer zahl="86.">Anlagen zum Lagern von 5 Tonnen oder mehr Pflanzenschutz- oder Schädlingsbekämpfungsmitteln oder ihrer Wirkstoffe</nummer>
+          <nummer zahl="87.">Anlagen zum Lagern von Schwefeltrioxid in Behältern mit einem Fassungsvermögen von 100 Tonnen und mehr</nummer>
+          <nummer zahl="88.">Anlagen zum Lagern von 100 Tonnen oder mehr ammoniumnitrathaltiger Zubereitungen der Gruppe B nach Anhang IV Nr. 2 der Gefahrstoffverordnung vom 26. August 1986 (BGBl. I S. 1470)</nummer>
+          <nummer zahl="89.">Anlagen zum Lagern von insgesamt 20 Tonnen oder mehr von im Anhang II der Störfall-Verordnung bezeichneten Stoffen, auch als Bestandteile von Zubereitungen, soweit es sich nicht um Stoffe der Nummern 1 bis 4, 6, 14, 15, 17, 18, 21, 25, 26, 36, 39, 40 bis 42, 45, 56, 64 bis 67, 76, 81, 83, 84, 102, 110, 112, 114, 116, 169, 173, 184, 185, 211, 223, 236, 245, 246, 261, 266, 271, 272, 277, 281, 286, 294, 295, 303, 305, 306, 310 oder 317 handelt</nummer>
+Sonstiges
+        </satz>
+        <satz zahl="12">
+          <nummer zahl="90.">Anlagen zur Herstellung, Bearbeitung, Verarbeitung, Wiedergewinnung oder Vernichtung von explosionsgefährlichen Stoffen im Sinne des Sprengstoffgesetzes, die zur Verwendung als Sprengstoffe, Zündstoffe, Treibstoffe, pyrotechnische Sätze oder zur Herstellung dieser Stoffe bestimmt sind; hierzu gehören auch die Anlagen zum Laden, Entladen oder Delaborieren von Munition oder sonstigen Sprengkörpern, ausgenommen Anlagen zur Herstellung von Zündhölzern</nummer>
+          <nummer zahl="91.">Anlagen zur Herstellung von Zellhorn</nummer>
+          <nummer zahl="92.">Anlagen zur Herstellung von Zusatzstoffen zu Lacken und Druckfarben auf der Basis von Cellulosenitrat, dessen Stickstoffgehalt bis zu 12,6 vom Hundert beträgt</nummer>
+          <nummer zahl="93.">Anlagen zum Schmelzen oder Destillieren von Naturasphalt</nummer>
+          <nummer zahl="94.">Pechsiedereien</nummer>
+          <nummer zahl="95.">Anlagen zur Herstellung von Bautenschutz-, Reinigungs-, Holzschutz- oder Klebemitteln mit einer Leistung von einer Tonne oder mehr je Tag, ausgenommen Anlagen, in denen diese Mittel ausschließlich unter Verwendung von Wasser als Verdünnungsmittel hergestellt werden</nummer>
+          <nummer zahl="96.">Anlagen zur Herstellung von Holzschutzmitteln unter Verwendung von halogenierten aromatischen Kohlenwasserstoffen</nummer>
+        </satz>
+      </text>
+    </norm>
+    <norm id="Anhang2">
+      <bezeichnung>Anhang 2</bezeichnung>
+      <titel>(zu § 19 UmweltHG)</titel>
+      <text>
+        <nummer zahl="1.">Anlagen, für die gemäß den §§ <verweis norm="§ 1">1</verweis>, <verweis norm="§ 7">7</verweis> der Störfall-Verordnung eine Sicherheitsanalyse anzufertigen ist</nummer>
+        <nummer zahl="2.">Anlagen zur Rückgewinnung von einzelnen Bestandteilen aus festen Stoffen durch Verbrennen, soweit in ihnen Stoffe nach Anhang II der Störfall-Verordnung im bestimmungsgemäßen Betrieb vorhanden sein oder bei einer Störung des bestimmungsgemäßen Betriebs entstehen können, ausgenommen Anlagen zur Rückgewinnung von Edelmetallen in Gekrätze-Veraschungsöfen, soweit die Menge der Ausgangsstoffe weniger als 200 kg je Tag beträgt</nummer>
+        <nummer zahl="3.">Anlagen zur Herstellung von Zusatzstoffen zu Lacken oder Druckfarben auf der Basis von Cellulosenitrat, dessen Stickstoffgehalt bis zu 12,6 vom Hundert beträgt.</nummer>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

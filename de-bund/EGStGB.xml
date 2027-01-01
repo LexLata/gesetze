@@ -1,0 +1,819 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Einführungsgesetz zum Strafgesetzbuch</langtitel>
+    <kurztitel>EGStGB</kurztitel>
+    <fundstelle>BGBl I 1974, 469 (1975 I 1916)(1976 I 507)</fundstelle>
+    <ausfertigung>1974-03-02</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 13 G v. 27.3.2024 I Nr. 109</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="Übersicht">
+      <bezeichnung>Übersicht</bezeichnung>
+    </norm>
+    <norm id="Eingangsformel">
+      <bezeichnung>Eingangsformel</bezeichnung>
+      <text>Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:</text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Erster Abschnitt</bezeichnung>
+      <titel>Allgemeine Vorschriften</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="010010">
+      <bezeichnung>Erster Titel</bezeichnung>
+      <titel>Sachliche Geltung des Strafgesetzbuches</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>Art. 1</bezeichnung>
+      <titel>Geltung des Allgemeinen Teils</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften des Allgemeinen Teils des Strafgesetzbuches gelten für das bei seinem Inkrafttreten bestehende und das zukünftige Bundesrecht, soweit das Gesetz nichts anderes bestimmt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Vorschriften des Allgemeinen Teils des Strafgesetzbuches gelten auch für das bei seinem Inkrafttreten bestehende und das zukünftige Landesrecht.</satz>
+          <satz zahl="2">Sie gelten nicht, soweit das Bundesrecht besondere Vorschriften des Landesrechts zuläßt und das Landesrecht derartige Vorschriften enthält.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="1a" status="weggefallen">
+      <bezeichnung>Art. 1a</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="1b">
+      <bezeichnung>Art. 1b</bezeichnung>
+      <titel>Anwendbarkeit der Vorschriften des internationalen Strafrechts</titel>
+      <text>Soweit das deutsche Strafrecht auf im Ausland begangene Taten Anwendung findet und unterschiedliches Strafrecht im Geltungsbereich dieses Gesetzes gilt, finden diejenigen Vorschriften Anwendung, die an dem Ort gelten, an welchem der Täter seine Lebensgrundlage hat.</text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>Art. 2</bezeichnung>
+      <titel>Vorbehalte für das Landesrecht</titel>
+      <text>Die Vorschriften des Allgemeinen Teils des Strafgesetzbuches lassen Vorschriften des Landesrechts unberührt, die bei einzelnen landesrechtlichen Straftatbeständen
+        <nummer zahl="1.">den Geltungsbereich abweichend von den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 3">3</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 7">7</verweis> des Strafgesetzbuches bestimmen oder</nummer>
+        <nummer zahl="2.">unter besonderen Voraussetzungen Straflosigkeit vorsehen.</nummer>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>Art. 3</bezeichnung>
+      <titel>Zulässige Rechtsfolgen bei Straftaten nach Landesrecht</titel>
+      <text>
+        <absatz zahl="(1)">Vorschriften des Landesrechts dürfen bei Straftaten keine anderen Rechtsfolgen vorsehen als
+          <nummer zahl="1.">Freiheitsstrafe bis zu zwei Jahren und wahlweise Geldstrafe bis zum gesetzlichen Höchstmaß (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 40">40</verweis> Abs. 1 Satz 2, Abs. 2 Satz 3 des Strafgesetzbuches),</nummer>
+          <nummer zahl="2.">Einziehung von Gegenständen im Sinne der §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 74">74</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 74b">74b</verweis> und <verweis gesetz="StGB" normgeber="de-bund" norm="§ 74d">74d</verweis> des Strafgesetzbuches.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Vorschriften des Landesrechts dürfen
+          <nummer zahl="1.">weder Freiheitsstrafe noch Geldstrafe allein und</nummer>
+          <nummer zahl="2.">bei Freiheitsstrafe kein anderes Mindestmaß als das gesetzliche (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 38">38</verweis> Abs. 2 des Strafgesetzbuches) und kein niedrigeres Höchstmaß als sechs Monate</nummer>
+androhen.
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>Art. 4</bezeichnung>
+      <titel>Verhältnis des Besonderen Teils zum Bundes- und Landesrecht</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften des Besonderen Teils des Strafgesetzbuches lassen die Strafvorschriften des Bundesrechts unberührt, soweit sie nicht durch dieses Gesetz aufgehoben oder geändert werden.</absatz>
+        <absatz zahl="(2)">Die Vorschriften des Besonderen Teils des Strafgesetzbuches lassen auch die Straf- und Bußgeldvorschriften des Landesrechts unberührt, soweit diese nicht eine Materie zum Gegenstand haben, die im Strafgesetzbuch abschließend geregelt ist.</absatz>
+        <absatz zahl="(3)">Die Vorschriften des Strafgesetzbuches über Betrug, Hehlerei und Begünstigung lassen die Vorschriften des Landesrechts unberührt, die bei Steuern oder anderen Abgaben
+          <nummer zahl="1.">die Straf- und Bußgeldvorschriften der Abgabenordnung für anwendbar erklären oder</nummer>
+          <nummer zahl="2.">entsprechende Straf- und Bußgeldtatbestände wie die Abgabenordnung enthalten; Artikel <verweis norm="Art. 3">3</verweis> bleibt unberührt.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Die Vorschriften des Strafgesetzbuches über Diebstahl, Hehlerei und Begünstigung lassen die Vorschriften des Landesrechts zum Schutz von Feld und Forst unberührt, die bestimmen, daß eine Tat in bestimmten Fällen, die unbedeutend erscheinen, nicht strafbar ist oder nicht verfolgt wird.</absatz>
+        <absatz zahl="(5)">Die Vorschriften des Strafgesetzbuches über Hausfriedensbruch, Sachbeschädigung und Urkundenfälschung lassen die Vorschriften des Landesrechts zum Schutz von Feld und Forst unberührt, die
+          <nummer zahl="1.">bestimmte Taten nur mit Geldbuße bedrohen oder</nummer>
+          <nummer zahl="2.">bestimmen, daß eine Tat in bestimmten Fällen,
+            <litera buchstabe="a)">die unbedeutend erscheinen, nicht strafbar ist oder nicht verfolgt wird, oder</litera>
+            <litera buchstabe="b)">die geringfügig erscheinen, nur auf Antrag oder nur dann verfolgt wird, wenn die Strafverfolgungsbehörde wegen des besonderen öffentlichen Interesses an der Strafverfolgung ein Einschreiten von Amts wegen für geboten hält.</litera>
+          </nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="010020">
+      <bezeichnung>Zweiter Titel</bezeichnung>
+      <titel>Gemeinsame Vorschriften für Ordnungs- und Zwangsmittel</titel>
+    </gliederung>
+    <norm id="5">
+      <bezeichnung>Art. 5</bezeichnung>
+      <titel>Bezeichnung der Rechtsnachteile</titel>
+      <text>In Vorschriften des Bundes- und des Landesrechts dürfen Rechtsnachteile, die nicht bei Straftaten angedroht werden, nicht als Freiheitsstrafe, Haftstrafe, Ordnungsstrafe oder Geldstrafe bezeichnet werden.</text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>Art. 6</bezeichnung>
+      <titel>Mindest- und Höchstmaß von Ordnungs- und Zwangsmitteln</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Droht das Bundesgesetz Ordnungsgeld oder Zwangsgeld an, ohne dessen Mindest- oder Höchstmaß zu bestimmen, so beträgt das Mindestmaß fünf, das Höchstmaß tausend Euro.</satz>
+          <satz zahl="2">Droht das Landesgesetz Ordnungsgeld an, so gilt Satz 1 entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Droht das Gesetz Ordnungshaft an, ohne das Mindest- oder Höchstmaß zu bestimmen, so beträgt das Mindestmaß einen Tag, das Höchstmaß sechs Wochen.</satz>
+          <satz zahl="2">Die Ordnungshaft wird in diesem Fall nach Tagen bemessen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>Art. 7</bezeichnung>
+      <titel>Zahlungserleichterungen bei Ordnungsgeld</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist dem Betroffenen nach seinen wirtschaftlichen Verhältnissen nicht zuzumuten, das Ordnungsgeld sofort zu zahlen, so wird ihm eine Zahlungsfrist bewilligt oder gestattet, das Ordnungsgeld in bestimmten Teilbeträgen zu zahlen.</satz>
+          <satz zahl="2">Dabei kann angeordnet werden, daß die Vergünstigung, das Ordnungsgeld in bestimmten Teilbeträgen zu zahlen, entfällt, wenn der Betroffene einen Teilbetrag nicht rechtzeitig zahlt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Nach Festsetzung des Ordnungsgeldes entscheidet über die Bewilligung von Zahlungserleichterungen nach Absatz 1 die Stelle, der die Vollstreckung des Ordnungsgeldes obliegt.</satz>
+          <satz zahl="2">Sie kann eine Entscheidung über Zahlungserleichterungen nachträglich ändern oder aufheben.</satz>
+          <satz zahl="3">Dabei darf sie von einer vorausgegangenen Entscheidung zum Nachteil des Betroffenen nur auf Grund neuer Tatsachen oder Beweismittel abweichen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Entfällt die Vergünstigung nach Absatz 1 Satz 2, das Ordnungsgeld in bestimmten Teilbeträgen zu zahlen, so wird dies in den Akten vermerkt.</satz>
+          <satz zahl="2">Dem Betroffenen kann erneut eine Zahlungserleichterung bewilligt werden.</satz>
+        </absatz>
+        <absatz zahl="(4)">Über Einwendungen gegen Anordnungen nach den Absätzen 2 und 3 entscheidet die Stelle, die das Ordnungsgeld festgesetzt hat, wenn einer anderen Stelle die Vollstreckung obliegt.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>Art. 8</bezeichnung>
+      <titel>Nachträgliche Entscheidungen über die Ordnungshaft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Kann das Ordnungsgeld nicht beigetrieben werden und ist die Festsetzung der für diesen Fall vorgesehenen Ordnungshaft unterblieben, so wandelt das Gericht das Ordnungsgeld nachträglich in Ordnungshaft um.</satz>
+          <satz zahl="2">Das Gericht entscheidet nach Anhörung der Beteiligten durch Beschluß.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Gericht ordnet an, daß die Vollstreckung der Ordnungshaft, die an Stelle eines uneinbringlichen Ordnungsgeldes festgesetzt worden ist, unterbleibt, wenn die Vollstreckung für den Betroffenen eine unbillige Härte wäre.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>Art. 9</bezeichnung>
+      <titel>Verjährung von Ordnungsmitteln</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Verjährung schließt die Festsetzung von Ordnungsgeld und Ordnungshaft aus.</satz>
+          <satz zahl="2">Die Verjährungsfrist beträgt, soweit das Gesetz nichts anderes bestimmt, zwei Jahre.</satz>
+          <satz zahl="3">Die Verjährung beginnt, sobald die Handlung beendet ist.</satz>
+          <satz zahl="4">Die Verjährung ruht, solange nach dem Gesetz das Verfahren zur Festsetzung des Ordnungsgeldes nicht begonnen oder nicht fortgesetzt werden kann.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Verjährung schließt auch die Vollstreckung des Ordnungsgeldes und der Ordnungshaft aus.</satz>
+          <satz zahl="2">Die Verjährungsfrist beträgt zwei Jahre.</satz>
+          <satz zahl="3">Die Verjährung beginnt, sobald das Ordnungsmittel vollstreckbar ist.</satz>
+          <satz zahl="4">Die Verjährung ruht, solange
+            <nummer zahl="1.">nach dem Gesetz die Vollstreckung nicht begonnen oder nicht fortgesetzt werden kann,</nummer>
+            <nummer zahl="2.">die Vollstreckung ausgesetzt ist oder</nummer>
+            <nummer zahl="3.">eine Zahlungserleichterung bewilligt ist.</nummer>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Zweiter Abschnitt</bezeichnung>
+      <titel>Allgemeine Anpassung von Strafvorschriften</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>Art. 10</bezeichnung>
+      <titel>Geltungsbereich</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften dieses Abschnitts gelten für die Strafvorschriften des Bundesrechts, soweit sie nicht durch Gesetz besonders geändert werden.</absatz>
+        <absatz zahl="(2)">Die Vorschriften gelten nicht für die Strafdrohungen des Wehrstrafgesetzes und des Zivildienstgesetzes.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>Art. 11</bezeichnung>
+      <titel>Freiheitsstrafdrohungen</titel>
+      <text>Droht das Gesetz Freiheitsstrafe mit einem besonderen Mindestmaß an, das einen Monat oder weniger beträgt, so entfällt die Androhung dieses Mindestmaßes.</text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>Art. 12</bezeichnung>
+      <titel>Geldstrafdrohungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Droht das Gesetz neben Freiheitsstrafe ohne besonderes Mindestmaß wahlweise keine Geldstrafe an, so tritt neben die Freiheitsstrafe die wahlweise Androhung der Geldstrafe.</satz>
+          <satz zahl="2">Dies gilt auch, wenn die Androhung des besonderen Mindestmaßes der Freiheitsstrafe nach Artikel <verweis norm="Art. 11">11</verweis> entfällt.</satz>
+        </absatz>
+        <absatz zahl="(2)">An die Stelle einer neben Freiheitsstrafe wahlweise angedrohten Geldstrafe von unbeschränkter Höhe oder mit einem besonderen Höchstmaß oder mit einem Höchstmaß, das in dem Mehrfachen, Einfachen oder Bruchteil eines bestimmten Betrages besteht, tritt Geldstrafe mit dem gesetzlichen Höchstmaß (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 40">40</verweis> Abs. 1 Satz 2, Abs. 2 Satz 3 des Strafgesetzbuches), soweit Absatz 4 nichts anderes bestimmt.</absatz>
+        <absatz zahl="(3)">Ist Geldstrafe neben Freiheitsstrafe vorgeschrieben oder zugelassen, so entfällt diese Androhung.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Droht das Gesetz Freiheitsstrafe bis zu sechs Monaten an, so beträgt das Höchstmaß einer wahlweise angedrohten Geldstrafe einhundertachtzig Tagessätze.</satz>
+          <satz zahl="2">Dies gilt auch, wenn sich die wahlweise Androhung der Geldstrafe aus Absatz 1 ergibt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13" status="weggefallen">
+      <bezeichnung>Art. 13</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="14">
+      <bezeichnung>Art. 14 bis 17</bezeichnung>
+      <text>
+        <satz zahl="1">Artikel <verweis norm="Art. 14">14</verweis> Polizeiaufsicht Soweit Vorschriften die Polizeiaufsicht zulassen, treten sie außer Kraft.</satz>
+        <satz zahl="2">Artikel <verweis norm="Art. 15">15</verweis> Verfall Soweit Vorschriften außerhalb des Allgemeinen Teils des Strafgesetzbuches den Verfall eines Gegenstandes oder eines ihm entsprechenden Wertersatzes wegen einer Straftat oder einer rechtswidrigen Tat vorschreiben oder zulassen, treten sie außer Kraft.</satz>
+        <satz zahl="3">Artikel <verweis norm="Art. 16">16</verweis> Rücknahme des Strafantrages Soweit Vorschriften außerhalb des Allgemeinen Teils des Strafgesetzbuches die Rücknahme des Strafantrages regeln, treten sie außer Kraft.</satz>
+        <satz zahl="4">Artikel <verweis norm="Art. 17">17</verweis> Buße zugunsten des Verletzten Soweit Vorschriften bestimmen, daß zugunsten des Verletzten einer Straftat auf eine Buße erkannt werden kann, treten sie außer Kraft.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Dritter bis Fünfter Abschnitt</bezeichnung>
+      <titel>-</titel>
+    </gliederung>
+    <norm id="18">
+      <bezeichnung>Art. 18 bis 287</bezeichnung>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Sechster Abschnitt</bezeichnung>
+      <titel>Anpassung des Landesrechts</titel>
+    </gliederung>
+    <norm id="288">
+      <bezeichnung>Art. 288</bezeichnung>
+      <titel>Geltungsbereich</titel>
+      <text>Die Vorschriften dieses Abschnitts gelten für die Strafvorschriften des Landesrechts, soweit sie durch ein Landesgesetz nicht besonders geändert werden.</text>
+    </norm>
+    <norm id="289">
+      <bezeichnung>Art. 289</bezeichnung>
+      <titel>Allgemeine Anpassung</titel>
+      <text>Vorschriften sind nicht mehr anzuwenden, soweit sie Rechtsfolgen androhen, die nach Artikel <verweis norm="Art. 3">3</verweis> nicht zulässig sind.</text>
+    </norm>
+    <norm id="290">
+      <bezeichnung>Art. 290</bezeichnung>
+      <titel>Geldstrafdrohungen</titel>
+      <text>
+        <absatz zahl="(1)">Auf Geldstrafe kann auch dann erkannt werden, wenn das Gesetz neben Freiheitsstrafe wahlweise keine Geldstrafe androht.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Droht das Gesetz neben Freiheitsstrafe mit einem Höchstmaß von mehr als sechs Monaten wahlweise Geldstrafe von unbeschränkter Höhe oder mit einem besonderen Höchstmaß oder mit einem Höchstmaß an, das in dem Mehrfachen, Einfachen oder Bruchteil eines bestimmten Betrages besteht, so kann auf Geldstrafe bis zum gesetzlichen Höchstmaß erkannt werden.</satz>
+          <satz zahl="2">Beträgt das Höchstmaß der wahlweise angedrohten Freiheitsstrafe nur sechs Monate, so kann auf Geldstrafe bis zu einhundertachtzig Tagessätzen erkannt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Vorschriften sind nicht mehr anzuwenden, soweit sie Geldstrafe neben Freiheitsstrafe vorschreiben oder zulassen.</absatz>
+      </text>
+    </norm>
+    <norm id="291">
+      <bezeichnung>Art. 291</bezeichnung>
+      <titel>Rücknahme des Strafantrages, Buße zugunsten des Verletzten</titel>
+      <text>Vorschriften sind nicht mehr anzuwenden, soweit sie
+        <nummer zahl="1.">die Rücknahme des Strafantrags regeln oder</nummer>
+        <nummer zahl="2.">bestimmen, daß zugunsten des Verletzten einer Straftat auf eine Buße erkannt werden kann.</nummer>
+      </text>
+    </norm>
+    <norm id="292">
+      <bezeichnung>Art. 292</bezeichnung>
+      <titel>Nicht mehr anwendbare Straf- und Bußgeldtatbestände</titel>
+      <text>
+        <absatz zahl="(1)">Straf- und Bußgeldvorschriften des Landesrechts, die eine im Strafgesetzbuch abschließend geregelte Materie zum Gegenstand haben, sind nicht mehr anzuwenden, soweit sie nicht nach Artikel <verweis norm="Art. 4">4</verweis> Abs. 3 bis 5 unberührt bleiben.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">u.</satz>
+          <satz zahl="2">(3) (Aufhebungsvorschriften)</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Siebenter Abschnitt</bezeichnung>
+      <titel>Ergänzende strafrechtliche Regelungen</titel>
+    </gliederung>
+    <norm id="293">
+      <bezeichnung>Art. 293</bezeichnung>
+      <titel>Abwendung der Vollstreckung der Ersatzfreiheitsstrafe und Erbringung von Arbeitsleistungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Landesregierungen werden ermächtigt, durch Rechtsverordnung Regelungen zu treffen, wonach die Vollstreckungsbehörde dem Verurteilten gestatten kann, die Vollstreckung einer Ersatzfreiheitsstrafe nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 43">43</verweis> des Strafgesetzbuches durch freie Arbeit abzuwenden.</satz>
+          <satz zahl="2">Soweit der Verurteilte die freie Arbeit geleistet hat, ist die Ersatzfreiheitsstrafe erledigt.</satz>
+          <satz zahl="3">In der Rechtsverordnung ist die Zahl der Arbeitsstunden zu bestimmen, die geleistet werden müssen, um einen Tag Ersatzfreiheitsstrafe zu erledigen.</satz>
+          <satz zahl="4">Die Arbeit muß unentgeltlich sein; sie darf nicht erwerbswirtschaftlichen Zwecken dienen.</satz>
+          <satz zahl="5">Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Durch die freie Arbeit wird kein Arbeitsverhältnis im Sinne des Arbeitsrechts und kein Beschäftigungsverhältnis im Sinne der Sozialversicherung, einschließlich der Arbeitslosenversicherung, oder des Steuerrechts begründet.</satz>
+          <satz zahl="2">Die Vorschriften über den Arbeitsschutz finden sinngemäße Anwendung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Absatz 1 Satz 3 und Absatz 2 gelten entsprechend für freie Arbeit, die aufgrund einer Anordnung im Gnadenwege ausgeübt wird, Absatz 2 gilt entsprechend für gemeinnützige Leistungen und Arbeitsleistungen nach § <verweis norm="§ 56b">56b</verweis> Abs. 2 Satz 1 Nr. 3 und § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 59a">59a</verweis> Absatz 2 Satz 1 Nummer 4 des Strafgesetzbuches, § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 153a">153a</verweis> Abs. 1 Satz 1 Nr. 3 der Strafprozeßordnung, § <verweis norm="§ 10">10</verweis> Abs. 1 Satz 3 Nr. 4 und § <verweis gesetz="JGG" normgeber="de-bund" norm="§ 15">15</verweis> Abs. 1 Satz 1 Nr. 3 des Jugendgerichtsgesetzes und § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 98">98</verweis> Abs. 1 Satz 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten oder aufgrund einer vom Gesetz vorgesehenen entsprechenden Anwendung der genannten Vorschriften.</absatz>
+      </text>
+    </norm>
+    <norm id="294">
+      <bezeichnung>Art. 294</bezeichnung>
+      <titel>Gerichtshilfe</titel>
+      <text>
+        <satz zahl="1">Die Gerichtshilfe (§ <verweis gesetz="StPO" normgeber="de-bund" norm="§ 160">160</verweis> Abs. 3 Satz 2 der Strafprozeßordnung) gehört zum Geschäftsbereich der Landesjustizverwaltungen.</satz>
+        <satz zahl="2">Die Landesregierung kann durch Rechtsverordnung eine andere Behörde aus dem Bereich der Sozialverwaltung bestimmen.</satz>
+      </text>
+    </norm>
+    <norm id="295">
+      <bezeichnung>Art. 295</bezeichnung>
+      <titel>Aufsichtsstellen bei Führungsaufsicht</titel>
+      <text>
+        <absatz zahl="(1)">Die Aufsichtsstellen (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 68a">68a</verweis> des Strafgesetzbuches) gehören zum Geschäftsbereich der Landesjustizverwaltungen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Aufgaben der Aufsichtsstelle werden von Beamten des höheren Dienstes, von staatlich anerkannten Sozialarbeitern oder Sozialpädagogen oder von Beamten des gehobenen Dienstes wahrgenommen.</satz>
+          <satz zahl="2">Der Leiter der Aufsichtsstelle muß die Befähigung zum Richteramt besitzen oder ein Beamter des höheren Dienstes sein.</satz>
+          <satz zahl="3">Die Leitung der Aufsichtsstelle kann auch einem Richter übertragen werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="296" status="weggefallen">
+      <bezeichnung>Art. 296</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="297">
+      <bezeichnung>Art. 297</bezeichnung>
+      <titel>Verbot der Prostitution</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Landesregierung kann zum Schutz der Jugend oder des öffentlichen Anstandes
+            <nummer zahl="1.">für das ganze Gebiet einer Gemeinde bis zu fünfzigtausend Einwohnern,</nummer>
+            <nummer zahl="2.">für Teile des Gebiets einer Gemeinde über zwanzigtausend Einwohner oder eines gemeindefreien Gebiets,</nummer>
+            <nummer zahl="3.">unabhängig von der Zahl der Einwohner für öffentliche Straßen, Wege, Plätze, Anlagen und für sonstige Orte, die von dort aus eingesehen werden können, im ganzen Gebiet oder in Teilen des Gebiets einer Gemeinde oder eines gemeindefreien Gebiets</nummer>
+durch Rechtsverordnung verbieten, der Prostitution nachzugehen.
+          </satz>
+          <satz zahl="2">Sie kann das Verbot nach Satz 1 Nr. 3 auch auf bestimmte Tageszeiten beschränken.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Landesregierung kann diese Ermächtigung durch Rechtsverordnung auf eine oberste Landesbehörde oder andere Behörden übertragen.</absatz>
+        <absatz zahl="(3)">Wohnungsbeschränkungen auf bestimmte Straßen oder Häuserblocks zum Zwecke der Ausübung der Prostitution (Kasernierungen) sind verboten.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>Achter Abschnitt</bezeichnung>
+      <titel>Schlußvorschriften</titel>
+    </gliederung>
+    <norm id="298">
+      <bezeichnung>Art. 298</bezeichnung>
+      <titel>Mindestmaß der Freiheitsstrafe</titel>
+      <text>
+        <absatz zahl="(1)">Eine Freiheitsstrafe unter einem Monat darf auch wegen solcher Taten nicht verhängt werden, die vor dem 1. Januar 1975 begangen worden sind.</absatz>
+        <absatz zahl="(2)">Hätte das Gericht nach bisherigem Recht eine Freiheitsstrafe unter einem Monat verhängt, so erkennt es auf eine Geldstrafe bis zu dreißig Tagessätzen.</absatz>
+      </text>
+    </norm>
+    <norm id="299">
+      <bezeichnung>Art. 299</bezeichnung>
+      <titel>Geldstrafe</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften des neuen Rechts über die Geldstrafe (§§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 40">40</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 43">43</verweis> des Strafgesetzbuches) gelten auch für die vor dem 1. Januar 1975 begangenen Taten, soweit die Absätze 2 und 3 nichts anderes bestimmen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Geldstrafe darf nach Zahl und Höhe der Tagessätze insgesamt das Höchstmaß der bisher angedrohten Geldstrafe nicht übersteigen.</satz>
+          <satz zahl="2">Es dürfen nur so viele Tagessätze verhängt werden, daß die Ersatzfreiheitsstrafe nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 43">43</verweis> des Strafgesetzbuches nicht höher ist als das nach bisherigem Recht angedrohte Höchstmaß der Ersatzfreiheitsstrafe.</satz>
+        </absatz>
+        <absatz zahl="(3)">Neben Freiheitsstrafe darf eine Geldstrafe nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 41">41</verweis> des Strafgesetzbuches nur verhängt werden, wenn auch nach bisherigem Recht eine Geldstrafe neben Freiheitsstrafe vorgeschrieben oder zugelassen war.</absatz>
+      </text>
+    </norm>
+    <norm id="300">
+      <bezeichnung>Art. 300</bezeichnung>
+      <titel>Übertretungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Auf die vor dem 1. Januar 1975 begangenen Taten, die nach bisherigem Recht Übertretungen waren und nach neuem Recht Vergehen sind, ist das neue Recht mit der Beschränkung anzuwenden, daß sich die Voraussetzungen der Strafbarkeit und das Höchstmaß der Freiheitsstrafe nach bisherigem Recht bestimmen.</satz>
+          <satz zahl="2">Artikel <verweis norm="Art. 298">298</verweis>, <verweis norm="Art. 299">299</verweis> sind anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die vor dem 1. Januar 1975 begangenen Taten, die nach bisherigem Recht Übertretungen waren, bleiben bei der Anwendung des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 48">48</verweis> Abs. 1 des Strafgesetzbuches außer Betracht.</absatz>
+      </text>
+    </norm>
+    <norm id="301">
+      <bezeichnung>Art. 301</bezeichnung>
+      <text>-</text>
+    </norm>
+    <norm id="302">
+      <bezeichnung>Art. 302</bezeichnung>
+      <titel>Anrechnung des Maßregelvollzugs auf die Strafe</titel>
+      <text>Ist vor dem 1. Januar 1975 die Unterbringung in einer Heil- oder Pflegeanstalt oder in einer Trinkerheilanstalt oder einer Entziehungsanstalt nach § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 456b">456b</verweis> Satz 2 der Strafprozeßordnung in der bisherigen Fassung vor der Freiheitsstrafe vollzogen worden, so wird die Zeit des Vollzuges der Maßregel auf die Strafe angerechnet.</text>
+    </norm>
+    <norm id="303">
+      <bezeichnung>Art. 303</bezeichnung>
+      <titel>Führungsaufsicht</titel>
+      <text>
+        <absatz zahl="(1)">Wegen einer Tat, die vor dem 1. Januar 1975 begangen worden ist, darf Führungsaufsicht nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 68">68</verweis> Abs. 1 des Strafgesetzbuches nicht angeordnet werden.</absatz>
+        <absatz zahl="(2)">Nach Verbüßung einer Freiheitsstrafe wegen einer Tat, die vor dem 1. Januar 1975 begangen worden ist, tritt Führungsaufsicht nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 68f">68f</verweis> des Strafgesetzbuches nicht ein.</absatz>
+      </text>
+    </norm>
+    <norm id="304">
+      <bezeichnung>Art. 304</bezeichnung>
+      <titel>Polizeiaufsicht</titel>
+      <text>
+        <satz zahl="1">Ist vor dem 1. Januar 1975 auf Zulässigkeit von Polizeiaufsicht erkannt worden, so verliert dieser Ausspruch seine Wirkung.</satz>
+        <satz zahl="2">Ist im Zentralregister bei einer Verurteilung die Zulässigkeit von Polizeiaufsicht eingetragen worden, so ist die Eintragung insoweit zu tilgen.</satz>
+      </text>
+    </norm>
+    <norm id="305">
+      <bezeichnung>Art. 305</bezeichnung>
+      <titel>Berufsverbot</titel>
+      <text>
+        <satz zahl="1">Neben der Strafe, die wegen einer vor dem 1. Januar 1975 begangenen Tat verhängt wird, ordnet das Gericht das Berufsverbot nur an, wenn außer den Voraussetzungen des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 70">70</verweis> des Strafgesetzbuches auch die Voraussetzungen der Untersagung der Berufsausübung oder der Betriebsführung nach bisherigem Recht vorliegen.</satz>
+        <satz zahl="2">Das Berufsverbot darf in diesem Fall nicht für immer angeordnet werden.</satz>
+      </text>
+    </norm>
+    <norm id="306">
+      <bezeichnung>Art. 306</bezeichnung>
+      <titel>Selbständige Anordnung von Maßregeln</titel>
+      <text>
+        <satz zahl="1">Die Vorschriften des neuen Rechts über die selbständige Anordnung von Maßregeln der Besserung und Sicherung (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 71">71</verweis> des Strafgesetzbuches) gelten auch für Taten, die vor dem 1. Januar 1975 begangen worden sind.</satz>
+        <satz zahl="2">Dies gilt nicht, wenn die Maßregel nach den Artikeln <verweis norm="Art. 301">301</verweis> und <verweis norm="Art. 305">305</verweis> auch neben der Strafe nicht angeordnet werden darf.</satz>
+      </text>
+    </norm>
+    <norm id="307">
+      <bezeichnung>Art. 307</bezeichnung>
+      <titel>Verfall</titel>
+      <text>
+        <absatz zahl="(1)">Für die Anordnung des Verfalls wegen einer Tat, die vor dem 1. Januar 1975 begangen worden ist und über die nach diesem Zeitpunkt entschieden wird, gelten die Vorschriften des neuen Rechts
+          <nummer zahl="1.">über die Voraussetzungen des Verfalls (§§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73">73</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73a">73a</verweis> des Strafgesetzbuches), soweit das bisherige Recht den Verfall oder die Einziehung des Entgelts vorschreibt,</nummer>
+          <nummer zahl="2.">über die Schätzung, die Entscheidung in Härtefällen, die Wirkung des Verfalls und seine nachträgliche Anordnung (§§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73b">73b</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73d">73d</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 76">76</verweis> des Strafgesetzbuches).</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Anordnung des Verfalls ist auch insoweit zulässig, als nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 27b">27b</verweis> des Strafgesetzbuches in der bisherigen Fassung eine höhere Geldstrafe hätte verhängt werden können als nach neuem Recht.</satz>
+          <satz zahl="2">An die Stelle der Anordnung des Verfalls eines Gegenstandes tritt der Verfall des Wertersatzes.</satz>
+        </absatz>
+        <absatz zahl="(3)">Absatz 1 Nr. 1 gilt nicht, soweit das bisherige Recht für den Betroffenen günstiger ist.</absatz>
+      </text>
+    </norm>
+    <norm id="308">
+      <bezeichnung>Art. 308</bezeichnung>
+      <titel>Strafantrag, Ermächtigung, Strafverlangen</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften des neuen Rechts über Strafantrag, Ermächtigung und Strafverlangen (§§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 77">77</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 77e">77e</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 194">194</verweis> des Strafgesetzbuches) gelten auch für Taten, die vor dem 1. Januar 1975 begangen worden sind, soweit die Absätze 2 bis 5 nichts anderes bestimmen.</absatz>
+        <absatz zahl="(2)">War nach bisherigem Recht zur Verfolgung ein Antrag erforderlich, so bleibt es dabei.</absatz>
+        <absatz zahl="(3)">Ein vor dem 1. Januar 1975 gestellter Antrag bleibt wirksam, auch wenn die Antragsberechtigung nach neuem Recht einem anderen zusteht.</absatz>
+        <absatz zahl="(4)">War am 1. Januar 1975 das Recht, einen Strafantrag zu stellen, nach den Vorschriften des bisherigen Rechts bereits erloschen, so bleibt es dabei.</absatz>
+        <absatz zahl="(5)">Ist die Tat erst durch die Vorschriften des neuen Rechts nur auf Antrag verfolgbar, so endet die Antragsfrist frühestens am 31. März 1975.</absatz>
+      </text>
+    </norm>
+    <norm id="309">
+      <bezeichnung>Art. 309</bezeichnung>
+      <titel>Verfolgungs- und Vollstreckungsverjährung</titel>
+      <text>
+        <absatz zahl="(1)">Die Vorschriften des neuen Rechts über die Verfolgungs- und Vollstreckungsverjährung (§§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 78">78</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 79b">79b</verweis> des Strafgesetzbuches, §§ <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 31">31</verweis> bis <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 34">34</verweis> des Gesetzes über Ordnungswidrigkeiten) gelten auch für Taten, die vor dem 1. Januar 1975 begangen worden sind, soweit die Absätze 2 bis 4 nichts anderes bestimmen.</absatz>
+        <absatz zahl="(2)">Für Unterbrechungshandlungen, die vor dem 1. Januar 1975 vorgenommen sind, gilt das bisherige Recht.</absatz>
+        <absatz zahl="(3)">Soweit die Verjährungsfristen des bisherigen Rechts kürzer sind als die des neuen Rechts, gelten die des bisherigen Rechts.</absatz>
+        <absatz zahl="(4)">Ist die Verjährung der Verfolgung oder der Vollstreckung vor dem 1. Januar 1975 unterbrochen worden, so verjährt die Verfolgung oder Vollstreckung, abweichend von § <verweis norm="§ 78c">78c</verweis> Abs. 3 Satz 2, § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 79">79</verweis> des Strafgesetzbuches, § <verweis norm="§ 33">33</verweis> Abs. 3 Satz 2, § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 34">34</verweis> des Gesetzes über Ordnungswidrigkeiten, frühestens mit dem Ablauf der von der letzten Unterbrechungshandlung an zu berechnenden Verjährungsfrist.</absatz>
+        <absatz zahl="(5)">Bei der Berechnung der Verjährungsfrist nach § <verweis gesetz="StrVerjFrG" normgeber="de-bund" norm="§ 1">1</verweis> Abs. 1 Satz 1 des Gesetzes über die Berechnung strafrechtlicher Verjährungsfristen vom 13. April 1965 (Bundesgesetzbl. I S. 315), geändert durch das Erste Gesetz zur Reform des Strafrechts vom 25. Juni 1969 (Bundesgesetzbl. I S. 645), ist § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 78">78</verweis> Abs. 4 des Strafgesetzbuches entsprechend anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="310">
+      <bezeichnung>Art. 310</bezeichnung>
+      <titel>Bekanntgabe der Verurteilung</titel>
+      <text>Die Vorschriften des neuen Rechts über die gerichtliche Anordnung, daß eine Verurteilung öffentlich bekanntgemacht wird, gelten auch für Taten, die vor dem 1. Januar 1975 begangen worden sind.</text>
+    </norm>
+    <norm id="311">
+      <bezeichnung>Art. 311</bezeichnung>
+      <titel>Verletzung von Privatgeheimnissen durch Amtsträger und besonders Verpflichtete</titel>
+      <text>
+        <absatz zahl="(1)">Soweit das Offenbaren oder Verwerten eines fremden Geheimnisses, namentlich eines Betriebs- oder Geschäftsgeheimnisses, durch Personen, die nach neuem Recht für den öffentlichen Dienst besonders verpflichtet werden sollen, nach bisherigem Recht mit Strafe oder Geldbuße bedroht war, gelten
+          <nummer zahl="1.">für die vor dem 1. Januar 1975 begangenen Taten die Vorschriften des bisherigen Rechts über die Verletzung eines fremden Geheimnisses weiter und</nummer>
+          <nummer zahl="2.">für die nach dem 1. Januar 1975 begangenen Taten die Strafvorschriften des neuen Rechts (§ <verweis norm="§ 203">203</verweis> Abs. 2, § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 204">204</verweis> des Strafgesetzbuches) entsprechend,</nummer>
+sofern die Strafvorschriften des neuen Rechts allein deswegen nicht anwendbar sind, weil der Täter vor dem 1. Januar 1975 nicht für den öffentlichen Dienst besonders verpflichtet worden ist, obwohl die Voraussetzungen, unter denen die Verpflichtung nach neuem Recht vorgenommen werden soll, vorgelegen hatten.
+        </absatz>
+        <absatz zahl="(2)">In den Fällen des Absatzes 1 Nr. 1 gelten die Vorschriften des neuen Rechts (§ <verweis norm="§ 203">203</verweis> Abs. 2, 5, § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 204">204</verweis> des Strafgesetzbuches), soweit sie im übrigen für den Täter günstiger sind.</absatz>
+      </text>
+    </norm>
+    <norm id="312">
+      <bezeichnung>Art. 312</bezeichnung>
+      <titel>Gerichtsverfassung und Strafverfahren</titel>
+      <text>
+        <absatz zahl="(1)">Soweit sich auf Grund der Vorschriften dieses Gesetzes die sachliche Zuständigkeit der Gerichte ändert, gilt dies für gerichtlich anhängige Strafsachen nur dann, wenn das Hauptverfahren noch nicht eröffnet ist oder das Revisionsgericht das Urteil aufhebt und die Sache nach § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 354">354</verweis> Abs. 2 der Strafprozeßordnung zurückverweist.</absatz>
+        <absatz zahl="(2)">Der Bundesgerichtshof ist auch dann zur Verhandlung und Entscheidung über das Rechtsmittel der Revision zuständig, wenn die Revision sich gegen ein Urteil des Richters beim Amtsgericht oder des Schöffengerichts oder gegen ein Berufungsurteil der kleinen oder großen Strafkammer richtet, durch das die Unterbringung des Angeklagten in einer Heil- oder Pflegeanstalt angeordnet ist, und Termin zur Hauptverhandlung vor dem Oberlandesgericht noch nicht bestimmt ist.</absatz>
+        <absatz zahl="(3)">Ist vor dem 1. Januar 1975 auf Unterbringung in einer Heil- oder Pflegeanstalt oder in einer Trinkerheilanstalt oder einer Entziehungsanstalt, auf Untersagung der Berufsausübung oder der Betriebsführung oder auf Zulassung der Urteilsbekanntmachung erkannt worden und ist das Revisionsgericht der Auffassung, daß die Revision im übrigen unbegründet ist, so berichtigt es den Urteilsspruch dahin, daß an die Stelle
+          <nummer zahl="1.">der Unterbringung in einer Heil- oder Pflegeanstalt die Unterbringung in einem psychiatrischen Krankenhaus,</nummer>
+          <nummer zahl="2.">der Unterbringung in einer Trinkerheilanstalt oder einer Entziehungsanstalt die Unterbringung in einer Entziehungsanstalt,</nummer>
+          <nummer zahl="3.">der Untersagung der Berufsausübung oder der Betriebsführung das Berufsverbot,</nummer>
+          <nummer zahl="4.">der Zulässigkeit der Urteilsbekanntmachung deren Anordnung</nummer>
+tritt.
+        </absatz>
+        <absatz zahl="(4)">Ist das Revisionsgericht der Auffassung, daß ein vor dem 1. Januar 1975 ergangenes Urteil allein wegen der Artikel <verweis norm="Art. 299">299</verweis> und <verweis norm="Art. 307">307</verweis> dem Gesetz nicht entspricht, so kann die Revision auch dann verworfen werden, wenn eine wesentlich andere Entscheidung über die Höhe der Geldstrafe oder den Verfall nicht zu erwarten ist.</absatz>
+        <absatz zahl="(5)">Das Revisionsgericht kann auch in einem Beschluß nach § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 349">349</verweis> Abs. 2 der Strafprozeßordnung nach den Absätzen 3 und 4 verfahren, wenn es die Revision im übrigen einstimmig für offensichtlich unbegründet erachtet.</absatz>
+      </text>
+    </norm>
+    <norm id="313">
+      <bezeichnung>Art. 313</bezeichnung>
+      <titel>Noch nicht vollstreckte Strafen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Rechtskräftig verhängte Strafen wegen solcher Taten, die nach neuem Recht nicht mehr strafbar und auch nicht mit Geldbuße bedroht sind, werden mit Inkrafttreten des neuen Rechts erlassen, soweit sie noch nicht vollstreckt sind.</satz>
+          <satz zahl="2">Der Straferlaß erstreckt sich auf Nebenstrafen und Nebenfolgen mit Ausnahme der Einziehung und Unbrauchbarmachung, Maßregeln der Besserung und Sicherung, Erziehungsmaßregeln und Zuchtmittel nach dem Jugendgerichtsgesetz sowie auf rückständige Bußen und Kosten, auch wenn die Strafe bei Inkrafttreten des neuen Rechts bereits vollstreckt war.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 gilt entsprechend, wenn ein vor Inkrafttreten des neuen Rechts erlassenes Urteil nach diesem Zeitpunkt
+          <nummer zahl="1.">rechtskräftig wird, weil ein Rechtsmittel nicht eingelegt oder zurückgenommen wird oder das Rechtsmittel nicht zulässig ist, oder</nummer>
+          <nummer zahl="2.">sonst rechtskräftig wird, ohne daß der Schuldspruch geändert werden konnte.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist der Täter wegen einer Handlung verurteilt worden, die eine nach neuem Recht nicht mehr anwendbare Strafvorschrift und zugleich eine andere Strafvorschrift verletzt hat (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73">73</verweis> Abs. 2 des Strafgesetzbuches in der bisherigen Fassung), so sind die Absätze 1 und 2 nicht anzuwenden.</satz>
+          <satz zahl="2">Das Gericht setzt die auf die andere Gesetzesverletzung entfallende Strafe neu fest, wenn die Strafe einer Strafvorschrift entnommen worden ist, die aufgehoben ist oder die den Sachverhalt, welcher der Verurteilung zugrunde lag, nicht mehr unter Strafe stellt oder mit Geldbuße bedroht.</satz>
+          <satz zahl="3">Ist die Strafe der anderen Strafvorschrift entnommen, so wird sie angemessen ermäßigt, wenn anzunehmen ist, daß das Gericht wegen der Verletzung der gemilderten Strafvorschrift auf eine höhere Strafe erkannt hat.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Enthält eine Gesamtstrafe Einzelstrafen im Sinne des Absatzes 1 Satz 1 und andere Einzelstrafen, so ist die Strafe neu festzusetzen.</satz>
+          <satz zahl="2">In den Fällen der §§ <verweis gesetz="JGG" normgeber="de-bund" norm="§ 31">31</verweis> und <verweis gesetz="JGG" normgeber="de-bund" norm="§ 66">66</verweis> des Jugendgerichtsgesetzes gilt dies sinngemäß.</satz>
+        </absatz>
+        <absatz zahl="(5)">Bei Zweifeln über die sich aus den Absätzen 1 und 2 ergebenden Rechtsfolgen und für die richterlichen Entscheidungen nach den Absätzen 3 und 4 gelten die §§ <verweis gesetz="StPO" normgeber="de-bund" norm="§ 458">458</verweis> und <verweis gesetz="StPO" normgeber="de-bund" norm="§ 462">462</verweis> der Strafprozeßordnung sinngemäß.</absatz>
+      </text>
+    </norm>
+    <norm id="314">
+      <bezeichnung>Art. 314</bezeichnung>
+      <titel>Überleitung der Vollstreckung</titel>
+      <text>
+        <absatz zahl="(1)">Eine vor dem 1. Januar 1975 verhängte und noch nicht oder erst zum Teil vollzogene Unterbringung in einer Heil- oder Pflegeanstalt wird als Unterbringung in einem psychiatrischen Krankenhaus, eine Unterbringung in einer Trinkerheilanstalt oder einer Entziehungsanstalt als Unterbringung in einer Entziehungsanstalt vollzogen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist die Unterbringung in einer Heil- oder Pflegeanstalt, in einer Trinkerheilanstalt oder einer Entziehungsanstalt oder in der Sicherungsverwahrung vor dem 1. Januar 1975 bedingt ausgesetzt, so tritt Führungsaufsicht ein.</satz>
+          <satz zahl="2">Die Auferlegung besonderer Pflichten nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 42h">42h</verweis> Abs. 2 des Strafgesetzbuches in der bisherigen Fassung gilt als Weisung gemäß § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 68b">68b</verweis> Abs. 2 des Strafgesetzbuches.</satz>
+        </absatz>
+        <absatz zahl="(3)">Eine vor dem 1. Januar 1975 angeordnete Untersagung der Berufsausübung oder der Betriebsführung hat die Wirkung eines Berufsverbots.</absatz>
+        <absatz zahl="(4)">Eine vor dem 1. Januar 1975 ausgesprochene Befugnis zur öffentlichen Bekanntmachung des Urteils wird so vollstreckt, als wenn auf Anordnung der Bekanntmachung des Urteils erkannt wäre.</absatz>
+        <absatz zahl="(5)">Ist vor dem 1. Januar 1975 neben der Strafe auf Unterbringung in einer Heil- oder Pflegeanstalt oder auf Unterbringung in einer Trinkerheilanstalt oder einer Entziehungsanstalt erkannt worden, so ist § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 67">67</verweis> Abs. 1 bis 3 des Strafgesetzbuches mit der Maßgabe anzuwenden, daß die begonnene Vollstreckung der Freiheitsstrafe nach diesem Zeitpunkt noch drei Monate fortgesetzt werden kann.</absatz>
+      </text>
+    </norm>
+    <norm id="315">
+      <bezeichnung>Art. 315</bezeichnung>
+      <titel>Geltung des Strafrechts für in der Deutschen Demokratischen Republik begangene Taten</titel>
+      <text>
+        <absatz zahl="(1)">Auf vor dem Wirksamwerden des Beitritts in der Deutschen Demokratischen Republik begangene Taten findet § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 2">2</verweis> des Strafgesetzbuches mit der Maßgabe Anwendung, daß das Gericht von Strafe absieht, wenn nach dem zur Zeit der Tat geltenden Recht der Deutschen Demokratischen Republik weder eine Freiheitsstrafe noch eine Verurteilung auf Bewährung noch eine Geldstrafe verwirkt gewesen wäre.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Vorschriften des Strafgesetzbuches über die Geldstrafe (§§ <verweis norm="§ 40">40</verweis> bis <verweis norm="§ 43">43</verweis>) gelten auch für die vor dem Wirksamwerden des Beitritts in der Deutschen Demokratischen Republik begangenen Taten, soweit nachfolgend nichts anderes bestimmt ist.</satz>
+          <satz zahl="2">Die Geldstrafe darf nach Zahl und Höhe der Tagessätze insgesamt das Höchstmaß der bisher angedrohten Geldstrafe nicht übersteigen.</satz>
+          <satz zahl="3">Es dürfen höchstens dreihundertsechzig Tagessätze verhängt werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Vorschriften des Strafgesetzbuches über die Aussetzung eines Strafrestes sowie den Widerruf ausgesetzter Strafen finden auf Verurteilungen auf Bewährung (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 33">33</verweis> des Strafgesetzbuches der Deutschen Demokratischen Republik) sowie auf Freiheitsstrafen Anwendung, die wegen vor dem Wirksamwerden des Beitritts in der Deutschen Demokratischen Republik begangener Taten verhängt worden sind, soweit sich nicht aus den Grundsätzen des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 2">2</verweis> Abs. 3 des Strafgesetzbuches etwas anderes ergibt.</absatz>
+        <absatz zahl="(4)">Die Absätze 1 bis 3 finden keine Anwendung, soweit für die Tat das Strafrecht der Bundesrepublik Deutschland schon vor dem Wirksamwerden des Beitritts gegolten hat.</absatz>
+      </text>
+    </norm>
+    <norm id="315a">
+      <bezeichnung>Art. 315a</bezeichnung>
+      <titel>Vollstreckungs- und Verfolgungsverjährung für in der Deutschen Demokratischen Republik verfolgte und abgeurteilte Taten; Verjährung für während der Herrschaft des SED-Unrechtsregimes nicht geahndete Taten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Soweit die Verjährung der Verfolgung oder der Vollstreckung nach dem Recht der Deutschen Demokratischen Republik bis zum Wirksamwerden des Beitritts nicht eingetreten war, bleibt es dabei.</satz>
+          <satz zahl="2">Dies gilt auch, soweit für die Tat vor dem Wirksamwerden des Beitritts auch das Strafrecht der Bundesrepublik Deutschland gegolten hat.</satz>
+          <satz zahl="3">Die Verfolgungsverjährung gilt als am Tag des Wirksamwerdens des Beitritts unterbrochen; § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 78c">78c</verweis> Abs. 3 des Strafgesetzbuches bleibt unberührt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Verfolgung von Taten, die in dem in Artikel <verweis norm="Art. 3">3</verweis> des Einigungsvertrages genannten Gebiet begangen worden sind und die im Höchstmaß mit Freiheitsstrafe von mehr als einem Jahr bis zu fünf Jahren bedroht sind, verjährt frühestens mit Ablauf des 2. Oktober 2000, die Verfolgung der in diesem Gebiet vor Ablauf des 2. Oktober 1990 begangenen und im Höchstmaß mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bedrohten Taten frühestens mit Ablauf des 31. Dezember 1995.</absatz>
+        <absatz zahl="(3)">Verbrechen, die den Tatbestand des Mordes (§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 211">211</verweis> des Strafgesetzbuches) erfüllen, für welche sich die Strafe jedoch nach dem Recht der Deutschen Demokratischen Republik bestimmt, verjähren nicht.</absatz>
+        <absatz zahl="(4)">Die Absätze 2 und 3 gelten nicht für Taten, deren Verfolgung am 30. September 1993 bereits verjährt war.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Bei der Berechnung der Verjährungsfrist für die Verfolgung von Taten, die während der Herrschaft des SED-Unrechtsregimes begangen wurden, aber entsprechend dem ausdrücklichen oder mutmaßlichen Willen der Staats- und Parteiführung der ehemaligen Deutschen Demokratischen Republik aus politischen oder sonst mit wesentlichen Grundsätzen einer freiheitlichen rechtsstaatlichen Ordnung unvereinbaren Gründen nicht geahndet worden sind, bleibt die Zeit vom 11. Oktober 1949 bis 2. Oktober 1990 außer Ansatz.</satz>
+          <satz zahl="2">In dieser Zeit hat die Verjährung geruht.</satz>
+        </absatz>
+      </text>
+      <fussnoten>(+++ Art. 315a Abs. 2 u. 3: Zur Anwendung vgl. Art. 2 G v. 27.9.1993 I 1657 F. ab 27.9.1993 +++)</fussnoten>
+    </norm>
+    <norm id="315b">
+      <bezeichnung>Art. 315b</bezeichnung>
+      <titel>Strafantrag bei in der Deutschen Demokratischen Republik begangenen Taten</titel>
+      <text>
+        <satz zahl="1">Die Vorschriften des Strafgesetzbuches über den Strafantrag gelten auch für die vor dem Wirksamwerden des Beitritts in der Deutschen Demokratischen Republik begangenen Taten.</satz>
+        <satz zahl="2">War nach dem Recht der Deutschen Demokratischen Republik zur Verfolgung ein Antrag erforderlich, so bleibt es dabei.</satz>
+        <satz zahl="3">Ein vor dem Wirksamwerden des Beitritts gestellter Antrag bleibt wirksam.</satz>
+        <satz zahl="4">War am Tag des Wirksamwerdens des Beitritts das Recht, einen Strafantrag zu stellen, nach dem bisherigen Recht der Deutschen Demokratischen Republik bereits erloschen, so bleibt es dabei.</satz>
+        <satz zahl="5">Ist die Tat nach den Vorschriften der Bundesrepublik Deutschland nur auf Antrag verfolgbar, so endet die Antragsfrist frühestens am 31. Dezember 1990.</satz>
+      </text>
+    </norm>
+    <norm id="315c">
+      <bezeichnung>Art. 315c</bezeichnung>
+      <titel>Anpassung der Strafdrohungen</titel>
+      <text>
+        <satz zahl="1">Soweit Straftatbestände der Deutschen Demokratischen Republik fortgelten, treten an die Stelle der bisherigen Strafdrohungen die im Strafgesetzbuch vorgesehenen Strafdrohungen der Freiheitsstrafe und der Geldstrafe.</satz>
+        <satz zahl="2">Die übrigen Strafdrohungen entfallen.</satz>
+        <satz zahl="3">Die Geldstrafe darf nach Art und Höhe der Tagessätze insgesamt das Höchstmaß der bisher angedrohten Geldstrafe nicht übersteigen.</satz>
+        <satz zahl="4">Es dürfen höchstens dreihundertsechzig Tagessätze verhängt werden.</satz>
+      </text>
+    </norm>
+    <norm id="316">
+      <bezeichnung>Art. 316</bezeichnung>
+      <titel>Übergangsvorschrift zum Neunten Strafrechtsänderungsgesetz</titel>
+      <text>
+        <absatz zahl="(1)">§ <verweis norm="§ 66">66</verweis> Abs. 2 und § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 67">67</verweis> Abs. 1 des Strafgesetzbuches in der Fassung des Artikels <verweis norm="Art. 1">1</verweis> des Neunten Strafrechtsänderungsgesetzes vom 4. August 1969 (BGBl. I S. 1065) gelten auch für früher begangene Taten und früher verhängte Strafen, wenn die Verfolgung und Vollstreckung beim Inkrafttreten des Neunten Strafrechtsänderungsgesetzes am 6. August 1969 noch nicht verjährt waren.</absatz>
+        <absatz zahl="(2)">§ <verweis gesetz="StrVerjFrG" normgeber="de-bund" norm="§ 1">1</verweis> des Gesetzes über die Berechnung strafrechtlicher Verjährungsfristen vom 13. April 1965 (BGBl. I S. 315) bleibt unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="316a">
+      <bezeichnung>Art. 316a</bezeichnung>
+      <titel>Übergangsvorschrift zum Sechzehnten Strafrechtsänderungsgesetz</titel>
+      <text>
+        <absatz zahl="(1)">§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 78">78</verweis> Abs. 2 des Strafgesetzbuches in der Fassung des Artikels <verweis norm="Art. 1">1</verweis> des Sechzehnten Strafrechtsänderungsgesetzes vom 16. Juli 1979 (BGBl. I S. 1046) gilt auch für früher begangene Taten, wenn die Verfolgung beim Inkrafttreten des Sechzehnten Strafrechtsänderungsgesetzes am 22. Juli 1979 noch nicht verjährt war.</absatz>
+        <absatz zahl="(2)">§ <verweis gesetz="StrVerjFrG" normgeber="de-bund" norm="§ 1">1</verweis> des Gesetzes über die Berechnung strafrechtlicher Verjährungsfristen vom 13. April 1965 (BGBl. I S. 315) bleibt unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="316b">
+      <bezeichnung>Art. 316b</bezeichnung>
+      <titel>Übergangsvorschrift zum Dreiundzwanzigsten Strafrechtsänderungsgesetz</titel>
+      <text>
+        <absatz zahl="(1)">§ <verweis norm="§ 67">67</verweis> Abs. 4 und § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 67d">67d</verweis> Abs. 5 des Strafgesetzbuchs finden keine Anwendung auf Unterbringungen, die vor dem 1. Mai 1986 angeordnet worden sind; für die Anrechnung der Zeit des Vollzugs der Maßregel auf die Strafe gilt das bisherige Recht.</absatz>
+        <absatz zahl="(2)">Ist jemand vor dem 1. Mai 1986 zu mehreren lebenslangen Freiheitsstrafen oder zu lebenslanger und zeitiger Freiheitsstrafe verurteilt worden, so ist § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 460">460</verweis> der Strafprozeßordnung sinngemäß anzuwenden, wenn nach neuem Recht auf eine lebenslange Freiheitsstrafe als Gesamtstrafe erkannt worden wäre.</absatz>
+      </text>
+    </norm>
+    <norm id="316c">
+      <bezeichnung>Art. 316c</bezeichnung>
+      <titel>Übergangsvorschrift zum Dreißigsten Strafrechtsänderungsgesetz</titel>
+      <text>§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 78b">78b</verweis> Abs. 1 des Strafgesetzbuches in der Fassung des Artikels <verweis norm="Art. 1">1</verweis> des Dreißigsten Strafrechtsänderungsgesetzes vom 23. Juni 1994 (BGBl. I S. 1310) gilt auch für vor dem Inkrafttreten des Dreißigsten Strafrechtsänderungsgesetzes am 30. Juni 1994 begangene Taten, es sei denn, dass deren Verfolgung zu diesem Zeitpunkt bereits verjährt ist.</text>
+    </norm>
+    <norm id="316d">
+      <bezeichnung>Art. 316d</bezeichnung>
+      <titel>Übergangsvorschrift zum Dreiundvierzigsten Strafrechtsänderungsgesetz</titel>
+      <text>§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 46b">46b</verweis> des Strafgesetzbuches und § <verweis norm="§ 31">31</verweis> des Betäubungsmittelgesetzes in der Fassung des Artikels <verweis norm="Art. 2">2</verweis> des Dreiundvierzigsten Strafrechtsänderungsgesetzes vom 29. Juli 2009 (BGBl. I S. 2288) sind nicht auf Verfahren anzuwenden, in denen vor dem 1. September 2009 die Eröffnung des Hauptverfahrens beschlossen worden ist.</text>
+    </norm>
+    <norm id="316e">
+      <bezeichnung>Art. 316e</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Neuordnung des Rechts der Sicherungsverwahrung und zu begleitenden Regelungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Vorschriften über die Sicherungsverwahrung in der Fassung des Gesetzes zur Neuordnung des Rechts der Sicherungsverwahrung und zu begleitenden Regelungen vom 22. Dezember 2010 (BGBl. I S. 2300) sind nur anzuwenden, wenn die Tat oder mindestens eine der Taten, wegen deren Begehung die Sicherungsverwahrung angeordnet oder vorbehalten werden soll, nach dem 31. Dezember 2010 begangen worden ist.</satz>
+          <satz zahl="2">In allen anderen Fällen ist das bisherige Recht anzuwenden, soweit in den Absätzen 2 und 3 sowie in Artikel <verweis norm="Art. 316f">316f</verweis> Absatz 2 und 3 nichts anderes bestimmt ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Sind die Taten, wegen deren Begehung die Sicherungsverwahrung nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> des Strafgesetzbuches angeordnet werden soll, vor dem 1. Januar 2011 begangen worden und ist der Täter deswegen noch nicht rechtskräftig verurteilt worden, so ist § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> des Strafgesetzbuches in der seit dem 1. Januar 2011 geltenden Fassung anzuwenden, wenn diese gegenüber dem bisherigen Recht das mildere Gesetz ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eine nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> des Strafgesetzbuches vor dem 1. Januar 2011 rechtskräftig angeordnete Sicherungsverwahrung erklärt das Gericht für erledigt, wenn die Anordnung ausschließlich auf Taten beruht, die nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> des Strafgesetzbuches in der seit dem 1. Januar 2011 geltenden Fassung nicht mehr Grundlage für eine solche Anordnung sein können.</satz>
+          <satz zahl="2">Das Gericht kann, soweit dies zur Durchführung von Entlassungsvorbereitungen geboten ist, als Zeitpunkt der Erledigung spätestens den 1. Juli 2011 festlegen.</satz>
+          <satz zahl="3">Zuständig für die Entscheidungen nach den Sätzen 1 und 2 ist das nach den §§ <verweis gesetz="StPO" normgeber="de-bund" norm="§ 454">454</verweis>, <verweis gesetz="StPO" normgeber="de-bund" norm="§ 462a">462a</verweis> Absatz 1 der Strafprozessordnung zuständige Gericht.</satz>
+          <satz zahl="4">Für das Verfahren ist § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 454">454</verweis> Absatz 1, 3 und 4 der Strafprozessordnung entsprechend anzuwenden; die Vollstreckungsbehörde übersendet die Akten unverzüglich an die Staatsanwaltschaft des zuständigen Gerichtes, die diese umgehend dem Gericht zur Entscheidung übergibt.</satz>
+          <satz zahl="5">Mit der Entlassung aus dem Vollzug tritt Führungsaufsicht ein.</satz>
+        </absatz>
+        <absatz zahl="(4)">§ <verweis norm="§ 1">1</verweis> des Therapieunterbringungsgesetzes vom 22. Dezember 2010 (BGBl. I S. 2300, 2305) ist unter den dortigen sonstigen Voraussetzungen auch dann anzuwenden, wenn der Betroffene noch nicht in Sicherungsverwahrung untergebracht, gegen ihn aber bereits Sicherungsverwahrung im ersten Rechtszug angeordnet war und aufgrund einer vor dem 4. Mai 2011 ergangenen Revisionsentscheidung festgestellt wurde, dass die Sicherungsverwahrung ausschließlich deshalb nicht rechtskräftig angeordnet werden konnte, weil ein zu berücksichtigendes Verbot rückwirkender Verschärfungen im Recht der Sicherungsverwahrung dem entgegenstand, ohne dass es dabei auf den Grad der Gefährlichkeit des Betroffenen für die Allgemeinheit angekommen wäre.</absatz>
+      </text>
+    </norm>
+    <norm id="316f">
+      <bezeichnung>Art. 316f</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur bundesrechtlichen Umsetzung des Abstandsgebotes im Recht der Sicherungsverwahrung</titel>
+      <text>
+        <absatz zahl="(1)">Die bisherigen Vorschriften über die Sicherungsverwahrung sind in der ab dem 1. Juni 2013 geltenden Fassung anzuwenden, wenn die Tat oder mindestens eine der Taten, wegen deren Begehung die Sicherungsverwahrung angeordnet oder vorbehalten werden soll (Anlasstat), nach dem 31. Mai 2013 begangen worden ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">In allen anderen Fällen sind, soweit Absatz 3 nichts anderes bestimmt, die bis zum 31. Mai 2013 geltenden Vorschriften über die Sicherungsverwahrung nach Maßgabe der Sätze 2 bis 4 anzuwenden.</satz>
+          <satz zahl="2">Die Anordnung oder Fortdauer der Sicherungsverwahrung auf Grund einer gesetzlichen Regelung, die zur Zeit der letzten Anlasstat noch nicht in Kraft getreten war, oder eine nachträgliche Anordnung der Sicherungsverwahrung, die nicht die Erledigung einer Unterbringung in einem psychiatrischen Krankenhaus voraussetzt, oder die Fortdauer einer solchen nachträglich angeordneten Sicherungsverwahrung ist nur zulässig, wenn beim Betroffenen eine psychische Störung vorliegt und aus konkreten Umständen in seiner Person oder seinem Verhalten eine hochgradige Gefahr abzuleiten ist, dass er infolge dieser Störung schwerste Gewalt- oder Sexualstraftaten begehen wird.</satz>
+          <satz zahl="3">Auf Grund einer gesetzlichen Regelung, die zur Zeit der letzten Anlasstat noch nicht in Kraft getreten war, kann die Anordnung der Sicherungsverwahrung nur vorbehalten werden, wenn beim Betroffenen eine psychische Störung vorliegt und die in Satz 2 genannte Gefahr wahrscheinlich ist oder, wenn es sich bei dem Betroffenen um einen Heranwachsenden handelt, feststeht.</satz>
+          <satz zahl="4">Liegen die Voraussetzungen für eine Fortdauer der Sicherungsverwahrung in den in Satz 2 genannten Fällen nicht mehr vor, erklärt das Gericht die Maßregel für erledigt; mit der Entlassung aus dem Vollzug der Unterbringung tritt Führungsaufsicht ein.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die durch die Artikel <verweis norm="Art. 1">1</verweis>, <verweis norm="Art. 2">2</verweis> Nummer 1 Buchstabe c Doppelbuchstabe cc und Nummer 4 sowie die Artikel <verweis norm="Art. 3">3</verweis> bis <verweis norm="Art. 6">6</verweis> des Gesetzes zur bundesrechtlichen Umsetzung des Abstandsgebotes im Recht der Sicherungsverwahrung vom 5. Dezember 2012 (BGBl. I S. 2425) geänderten Vorschriften sind auch auf die in Absatz 2 Satz 1 genannten Fälle anzuwenden, § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 67c">67c</verweis> Absatz 1 Satz 1 Nummer 2 des Strafgesetzbuches jedoch nur dann, wenn nach dem 31. Mai 2013 keine ausreichende Betreuung im Sinne des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66c">66c</verweis> des Strafgesetzbuches angeboten worden ist.</satz>
+          <satz zahl="2">Die Frist des § <verweis norm="§ 119a">119a</verweis> Absatz 3 des Strafvollzugsgesetzes für die erste Entscheidung von Amts wegen beginnt am 1. Juni 2013 zu laufen, wenn die Freiheitsstrafe zu diesem Zeitpunkt bereits vollzogen wird.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="316g">
+      <bezeichnung>Art. 316g</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Verbesserung des Schutzes der sexuellen Selbstbestimmung</titel>
+      <text>Als Straftat im Sinne von § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> Absatz 3 Satz 1 des Strafgesetzbuches in der Fassung des Gesetzes zur Verbesserung des Schutzes der sexuellen Selbstbestimmung vom 4. November 2016 (BGBl. I S. 2460) gilt auch eine Straftat nach § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 179">179</verweis> Absatz 1 bis 4 des Strafgesetzbuches in der bis zum 9. November 2016 geltenden Fassung.</text>
+    </norm>
+    <norm id="316h">
+      <bezeichnung>Art. 316h</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Reform der strafrechtlichen Vermögensabschöpfung</titel>
+      <text>
+        <satz zahl="1">Wird über die Anordnung der Einziehung des Tatertrages oder des Wertes des Tatertrages wegen einer Tat, die vor dem 1. Juli 2017 begangen worden ist, nach diesem Zeitpunkt entschieden, sind abweichend von § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 5 des Strafgesetzbuches die §§ <verweis norm="§ 73">73</verweis> bis <verweis norm="§ 73c">73c</verweis>, <verweis norm="§ 75">75</verweis> Absatz 1 und <verweis norm="§ 3">3</verweis> sowie die §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73d">73d</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73e">73e</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 76">76</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 76a">76a</verweis>, <verweis gesetz="StGB" normgeber="de-bund" norm="§ 76b">76b</verweis> und <verweis gesetz="StGB" normgeber="de-bund" norm="§ 78">78</verweis> Absatz 1 Satz 2 des Strafgesetzbuches in der Fassung des Gesetzes zur Reform der strafrechtlichen Vermögensabschöpfung vom 13. April 2017 (BGBl. I S. 872) anzuwenden.</satz>
+        <satz zahl="2">Die Vorschriften des Gesetzes zur Reform der strafrechtlichen Vermögensabschöpfung vom 13. April 2017 (BGBl. I S. 872) sind nicht in Verfahren anzuwenden, in denen bis zum 1. Juli 2017 bereits eine Entscheidung über die Anordnung des Verfalls oder des Verfalls von Wertersatz ergangen ist.</satz>
+      </text>
+      <fussnoten>Art. 316h Satz 1: Nach Maßgabe der Entscheidungsformel mit dem GG (100-1) vereinbar gem. BVerfGE v. 10.2.2021 I 1098 - 2 BvL 8/19 -</fussnoten>
+    </norm>
+    <norm id="316i">
+      <bezeichnung>Art. 316i</bezeichnung>
+      <titel>Übergangsvorschrift zum Dreiundfünfzigsten Gesetz zur Änderung des Strafgesetzbuches – Ausweitung des Maßregelrechts bei extremistischen Straftätern</titel>
+      <text>
+        <satz zahl="1">§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> Absatz 3 Satz 1 des Strafgesetzbuches in der Fassung des Dreiundfünfzigsten Gesetzes zur Änderung des Strafgesetzbuches vom 11. Juni 2017 (BGBl. I S. 1612), auch in Verbindung mit § <verweis norm="§ 66">66</verweis> Absatz 3 Satz 2, § <verweis norm="§ 66a">66a</verweis> Absatz 1 Nummer 1 und § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66b">66b</verweis> Satz 1 Nummer 1 des Strafgesetzbuches, ist nur anzuwenden, wenn die letzte Anlasstat nach dem 30. Juni 2017 begangen worden ist; in allen anderen Fällen ist das bisherige Recht anzuwenden.</satz>
+        <satz zahl="2">Soweit in anderen als den in Satz 1 genannten Vorschriften auf § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> Absatz 3 Satz 1 des Strafgesetzbuches verwiesen wird, ist § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> Absatz 3 Satz 1 des Strafgesetzbuches in der Fassung des Dreiundfünfzigsten Gesetzes zur Änderung des Strafgesetzbuches vom 11. Juni 2017 (BGBl. I S. 1612) anwendbar.</satz>
+        <satz zahl="3">Artikel <verweis norm="Art. 316g">316g</verweis> bleibt unberührt.</satz>
+      </text>
+    </norm>
+    <norm id="316j">
+      <bezeichnung>Art. 316j</bezeichnung>
+      <titel>Übergangsvorschrift zum Jahressteuergesetz 2020</titel>
+      <text>Wird über die Anordnung der Einziehung des Tatertrages oder des Wertes des Tatertrages wegen einer Tat, die vor dem 29. Dezember 2020 begangen worden ist, nach diesem Zeitpunkt entschieden, so ist abweichend von § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 5 des Strafgesetzbuches § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73e">73e</verweis> Absatz 1 Satz 2 des Strafgesetzbuches in der am 29. Dezember 2020 geltenden Fassung anzuwenden, wenn
+        <nummer zahl="1.">es sich um eine unter den in § <verweis gesetz="AO" normgeber="de-bund" norm="§ 370">370</verweis> Absatz 3 Satz 2 Nummer 1 der Abgabenordnung genannten Voraussetzungen begangene Tat handelt oder</nummer>
+        <nummer zahl="2.">das Erlöschen im Sinne von § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73e">73e</verweis> Absatz 1 Satz 2 des Strafgesetzbuches durch Verjährung nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 47">47</verweis> der Abgabenordnung nach dem 1. Juli 2020 eingetreten ist oder</nummer>
+        <nummer zahl="3.">das Erlöschen im Sinne von § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 73e">73e</verweis> Absatz 1 Satz 2 des Strafgesetzbuches nach dem 29. Dezember 2020 eingetreten ist.</nummer>
+      </text>
+    </norm>
+    <norm id="316k">
+      <bezeichnung>Art. 316k</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Verbesserung der strafrechtlichen Bekämpfung der Geldwäsche</titel>
+      <text>Für die Einziehung von Gegenständen, die nach dem 17. März 2021 sichergestellt worden sind, gilt abweichend von § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 2">2</verweis> Absatz 5 des Strafgesetzbuches § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 76a">76a</verweis> Absatz 4 des Strafgesetzbuches in der ab dem 18. März 2021 geltenden Fassung; in allen anderen Fällen gilt das bisherige Recht.</text>
+    </norm>
+    <norm id="316l">
+      <bezeichnung>Art. 316l</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Bekämpfung sexualisierter Gewalt gegen Kinder</titel>
+      <text>
+        <satz zahl="1">§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> Absatz 3 Satz 1 des Strafgesetzbuches in der am 1. Juli 2021 geltenden Fassung, auch in Verbindung mit § <verweis norm="§ 66">66</verweis> Absatz 3 Satz 2, § <verweis norm="§ 66a">66a</verweis> Absatz 1 Nummer 1 und § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66b">66b</verweis> Satz 1 Nummer 1 des Strafgesetzbuches, ist im Hinblick auf Taten nach den §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176">176</verweis> bis <verweis gesetz="StGB" normgeber="de-bund" norm="§ 176d">176d</verweis> und <verweis gesetz="StGB" normgeber="de-bund" norm="§ 184b">184b</verweis> des Strafgesetzbuches in der am 1. Juli 2021 geltenden Fassung nur anzuwenden, wenn die letzte Anlasstat nach dem 30. Juni 2021 begangen worden ist; in allen anderen Fällen ist das bisherige Recht anzuwenden.</satz>
+        <satz zahl="2">Soweit in anderen als den in Satz 1 genannten Vorschriften auf § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 66">66</verweis> Absatz 3 Satz 1 des Strafgesetzbuches verwiesen wird, sind die Vorschriften in der am 1. Juli 2021 geltenden Fassung anwendbar.</satz>
+        <satz zahl="3">Die Artikel <verweis norm="Art. 316g">316g</verweis> und <verweis norm="Art. 316i">316i</verweis> bleiben unberührt.</satz>
+      </text>
+    </norm>
+    <norm id="316m">
+      <bezeichnung>Art. 316m</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Änderung des Anti-Doping-Gesetzes</titel>
+      <text>§ <verweis norm="§ 4a">4a</verweis> des Anti-Doping-Gesetzes in der Fassung des Artikels <verweis norm="Art. 1">1</verweis> des Gesetzes zur Änderung des Anti-Doping-Gesetzes vom 12. August 2021 (BGBl. I S. 3542) ist nicht auf Verfahren anzuwenden, in denen vor dem 1. Oktober 2021 die Eröffnung des Hauptverfahrens beschlossen worden ist.</text>
+    </norm>
+    <norm id="316n">
+      <bezeichnung>Art. 316n</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Änderung des Strafgesetzbuches – Aufhebung des Verbots der Werbung für den Schwangerschaftsabbruch (§ 219a StGB), zur Änderung des Heilmittelwerbegesetzes, zur Änderung des Schwangerschaftskonfliktgesetzes, zur Änderung des Einführungsgesetzes zum Strafgesetzbuch und zur Änderung des Gesetzes zur strafrechtlichen Rehabilitierung der nach dem 8. Mai 1945 wegen einvernehmlicher homosexueller Handlungen verurteilten Personen</titel>
+      <text>
+        <absatz zahl="(1)">Strafgerichtliche Urteile, die aufgrund der folgenden Vorschriften nach dem 3. Oktober 1990 ergangen sind, werden aufgehoben:
+          <nummer zahl="1.">aufgrund des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 219a">219a</verweis> des Strafgesetzbuches
+            <litera buchstabe="a)">in der vom 16. Juni 1993 bis einschließlich 31. Dezember 1998 geltenden Fassung,</litera>
+            <litera buchstabe="b)">in der vom 1. Januar 1999 bis einschließlich 28. März 2019 geltenden Fassung,</litera>
+            <litera buchstabe="c)">in der vom 29. März 2019 bis einschließlich 31. Dezember 2020 geltenden Fassung oder</litera>
+            <litera buchstabe="d)">in der seit dem 1. Januar 2021 geltenden Fassung sowie</litera>
+          </nummer>
+          <nummer zahl="2.">aufgrund des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 219b">219b</verweis> des Strafgesetzbuches in der vom 1. Oktober 1987 bis einschließlich 15. Juni 1993 geltenden Fassung.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Verfahren, die den in Absatz 1 genannten Urteilen zugrunde liegen, werden eingestellt.</absatz>
+      </text>
+    </norm>
+    <norm id="316o">
+      <bezeichnung>Art. 316o</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Überarbeitung des Sanktionenrechts – Ersatzfreiheitsstrafe, Strafzumessung, Auflagen und Weisungen sowie Unterbringung in einer Entziehungsanstalt</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für die Vollstreckung von vor dem 1. Oktober 2023 rechtskräftig angeordneten Unterbringungen nach § <verweis norm="§ 63">63</verweis> oder § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 64">64</verweis> des Strafgesetzbuches gilt § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 67">67</verweis> des Strafgesetzbuches in der bis zu diesem Tag geltenden Fassung.</satz>
+          <satz zahl="2">Artikel <verweis norm="Art. 313">313</verweis> Absatz 2 gilt entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Vollstreckung von vor dem 1. Februar 2024 rechtskräftig verhängten Geldstrafen gelten § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 43">43</verweis> des Strafgesetzbuches und § <verweis gesetz="WStG" normgeber="de-bund" norm="§ 11">11</verweis> des Wehrstrafgesetzes jeweils in der bis zu diesem Tag geltenden Fassung.</satz>
+          <satz zahl="2">Artikel <verweis norm="Art. 313">313</verweis> Absatz 2 gilt entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="316p">
+      <bezeichnung>Art. 316p</bezeichnung>
+      <titel>Noch nicht vollstreckte Strafen im Zusammenhang mit Cannabis nach dem Betäubungsmittelgesetz</titel>
+      <text>Im Hinblick auf vor dem 1. April 2024 verhängte Strafen nach dem Betäubungsmittelgesetz, die nach dem Konsumcannabisgesetz oder dem Medizinal-Cannabisgesetz nicht mehr strafbar und auch nicht mit Geldbuße bedroht sind, ist Artikel <verweis norm="Art. 313">313</verweis> entsprechend anzuwenden.</text>
+    </norm>
+    <norm id="317">
+      <bezeichnung>Art. 317</bezeichnung>
+      <titel>Überleitung des Verfahrens wegen Ordnungswidrigkeiten nach neuem Recht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die bei Inkrafttreten des neuen Rechts schwebenden Verfahren wegen einer Zuwiderhandlung, die nach neuem Recht nur noch mit Geldbuße bedroht ist, werden in der Lage, in der sie sich befinden, nach den Vorschriften des Gesetzes über Ordnungswidrigkeiten fortgesetzt, soweit nichts anderes bestimmt ist.</satz>
+          <satz zahl="2">Hat das Gericht wegen einer solchen Zuwiderhandlung bereits das Hauptverfahren eröffnet oder einen Strafbefehl oder eine Strafverfügung erlassen, so bleibt die Staatsanwaltschaft für die Verfolgung auch im Bußgeldverfahren zuständig. § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 72">72</verweis> des Gesetzes über Ordnungswidrigkeiten ist in diesem Fall nicht anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die §§ <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 79">79</verweis>, <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 80">80</verweis> des Gesetzes über Ordnungswidrigkeiten gelten nicht, wenn das Urteil vor Inkrafttreten des neuen Rechts wegen einer Zuwiderhandlung ergangen ist, die nach neuem Recht nur noch mit Geldbuße bedroht ist; in diesen Fällen gelten die §§ <verweis gesetz="StPO" normgeber="de-bund" norm="§ 313">313</verweis> und <verweis gesetz="StPO" normgeber="de-bund" norm="§ 334">334</verweis> der Strafprozeßordnung in der bisherigen Fassung fort.</satz>
+          <satz zahl="2">Ist das Revisionsgericht der Auffassung, daß ein solches Urteil allein wegen des neuen Rechts dem Gesetz nicht entspricht, so berichtigt es den Schuldspruch und wandelt eine Verurteilung zu einer Geldstrafe in eine solche zu einer entsprechenden Geldbuße um.</satz>
+          <satz zahl="3">Das Revisionsgericht kann auch in einem Beschluß nach § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 349">349</verweis> Abs. 2 der Strafprozeßordnung so verfahren, wenn es die Revision im übrigen einstimmig für offensichtlich unbegründet erachtet.</satz>
+          <satz zahl="4">Hebt das Revisionsgericht das angefochtene Urteil auf, so kann es abweichend von § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 354">354</verweis> Abs. 2 der Strafprozeßordnung die Sache an das Gericht, dessen Urteil aufgehoben wird, zurückverweisen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="318">
+      <bezeichnung>Art. 318</bezeichnung>
+      <titel>Zuwiderhandlungen nach den Gesetzen auf dem Gebiet der Sozialversicherung</titel>
+      <text>
+        <absatz zahl="(1)">Auf die vor dem 1. Januar 1975 begangenen Zuwiderhandlungen nach den Gesetzen auf dem Gebiet der Sozialversicherung, die nach bisherigem Recht mit Ordnungsstrafe bedroht waren und nach neuem Recht Ordnungswidrigkeiten sind, ist das neue Recht mit der Beschränkung anzuwenden, daß sich das Höchstmaß der Geldbuße nach dem Höchstmaß der bisherigen Ordnungsstrafe bestimmt.</absatz>
+        <absatz zahl="(2)">Ist jedoch vor dem 1. Januar 1975 wegen einer der in Absatz 1 bezeichneten Zuwiderhandlungen ein Ordnungsstrafbescheid erlassen worden, so ist in dem weiteren Verfahren das bisherige Recht anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="319">
+      <bezeichnung>Art. 319</bezeichnung>
+      <titel>Anwendung des bisherigen Kostenrechts</titel>
+      <text>In Straf- und Bußgeldsachen werden Gebühren nach dem bisherigen Recht erhoben, wenn die über die Kosten ergangene Entscheidung vor dem 1. Januar 1975 rechtskräftig geworden ist.</text>
+    </norm>
+    <norm id="320" status="weggefallen">
+      <bezeichnung>Art. 320</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="321" status="weggefallen">
+      <bezeichnung>Art. 321</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="322">
+      <bezeichnung>Art. 322</bezeichnung>
+      <titel>Verweisungen</titel>
+      <text>Soweit in anderen Vorschriften auf Vorschriften verwiesen wird, die durch dieses Gesetz geändert werden, treten an deren Stelle die geänderten Vorschriften.</text>
+    </norm>
+    <norm id="323">
+      <bezeichnung>Art. 323</bezeichnung>
+      <text>-</text>
+    </norm>
+    <norm id="324">
+      <bezeichnung>Art. 324</bezeichnung>
+      <titel>Sonderregelung für Berlin</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Artikel <verweis norm="Art. 18">18</verweis> II Nr. 3, soweit diese Nummer sich auf § <verweis norm="§ 5">5</verweis> Nr. 5 bezieht, Artikel <verweis norm="Art. 19">19</verweis> Nr. 5 Buchstabe b, Nr. 6 bis 9, 12, 34 bis 41, 207, soweit diese Nummer sich auf die §§ <verweis norm="§ 84">84</verweis> bis <verweis norm="§ 87">87</verweis>, <verweis norm="§ 89">89</verweis> und <verweis norm="§ 109">109</verweis> bis <verweis norm="§ 109k">109k</verweis> bezieht, Artikel <verweis norm="Art. 21">21</verweis> Nr. 24 Buchstabe b, Artikel <verweis norm="Art. 26">26</verweis> Nr. 52 und 53, Artikel <verweis norm="Art. 27">27</verweis>, <verweis norm="Art. 28">28</verweis>, <verweis norm="Art. 31">31</verweis>, <verweis norm="Art. 34">34</verweis>, <verweis norm="Art. 35">35</verweis>, <verweis norm="Art. 70">70</verweis>, <verweis norm="Art. 147">147</verweis>, <verweis norm="Art. 152">152</verweis> bis <verweis norm="Art. 159">159</verweis>, <verweis norm="Art. 181">181</verweis>, <verweis norm="Art. 287">287</verweis> Nr. 44, 52, 56, 77 und 81 und Artikel <verweis norm="Art. 326">326</verweis> Abs. 5 Nr. 7 bis 9 sind im Land Berlin nicht anzuwenden.</satz>
+          <satz zahl="2">Artikel <verweis norm="Art. 230">230</verweis> ist in Berlin erst anzuwenden, wenn das durch ihn geänderte Gesetz vom Land Berlin übernommen ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die §§ <verweis gesetz="StGB" normgeber="de-bund" norm="§ 113">113</verweis> und <verweis gesetz="StGB" normgeber="de-bund" norm="§ 114">114</verweis> des Strafgesetzbuches in der Fassung des Artikels <verweis norm="Art. 19">19</verweis> Nr. 43 und 44 sind auch im Land Berlin anzuwenden.</absatz>
+        <absatz zahl="(3)">(Änderungsvorschrift)</absatz>
+        <absatz zahl="(4)">Die zugunsten des Bundes und der Länder, ihrer verfassungsmäßigen Ordnung, ihrer Staatsorgane und deren Mitglieder geltenden Strafvorschriften sind auch hinsichtlich des Landes Berlin anzuwenden.</absatz>
+        <absatz zahl="(5)">Für § <verweis gesetz="GVG" normgeber="de-bund" norm="§ 74a">74a</verweis> Abs. 1 des Gerichtsverfassungsgesetzes gelten im Land Berlin die nachstehend bezeichneten Besonderheiten:
+          <nummer zahl="1.">Nummer 2 ist in folgender Fassung anzuwenden:
+            <litera buchstabe="-">
+              <litera buchstabe="&quot;2.">der Gefährdung des demokratischen Rechtsstaates in den Fällen der §§ <verweis norm="§ 85">85</verweis>, <verweis norm="§ 86">86</verweis>, <verweis norm="§ 87">87</verweis> bis <verweis norm="§ 90">90</verweis>, <verweis norm="§ 90a">90a</verweis> Abs. 3 und des § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 90b">90b</verweis> des Strafgesetzbuches,</litera>
+            </litera>
+          </nummer>
+          <nummer zahl="2.">Nummer 3 ist nicht anzuwenden.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="325" status="weggefallen">
+      <bezeichnung>Art. 325</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="326">
+      <bezeichnung>Art. 326</bezeichnung>
+      <titel>Inkrafttreten, Übergangsfassungen</titel>
+      <text>
+        <absatz zahl="(1)">Dieses Gesetz tritt am 1. Januar 1975 in Kraft, soweit nichts anderes bestimmt ist.</absatz>
+        <absatz zahl="(2)">§ <verweis gesetz="GVG" normgeber="de-bund" norm="§ 78a">78a</verweis> Abs. 2, 3 des Gerichtsverfassungsgesetzes in der Fassung des Artikels <verweis norm="Art. 22">22</verweis> Nr. 6 sowie Artikel <verweis norm="Art. 29">29</verweis> Nr. 26 Buchstabe a, Artikel <verweis norm="Art. 61">61</verweis> Nr. 1, Artikel <verweis norm="Art. 161">161</verweis> Nr. 2 Buchstabe d, Nr. 9 Buchstabe a, Artikel <verweis norm="Art. 171">171</verweis> Nr. 2, Artikel <verweis norm="Art. 249">249</verweis> Nr. 5 bis 7, Artikel <verweis norm="Art. 250">250</verweis> Nr. 3, 4 Buchstabe a, Artikel <verweis norm="Art. 287">287</verweis> Nr. 24, 25, Artikel <verweis norm="Art. 294">294</verweis> Satz 2, Artikel <verweis norm="Art. 302">302</verweis>, <verweis norm="Art. 315">315</verweis> Abs. 1, auch soweit diese Vorschrift nach Artikel <verweis norm="Art. 315">315</verweis> Abs. 3 entsprechend gilt, Artikel <verweis norm="Art. 323">323</verweis>, <verweis norm="Art. 324">324</verweis> Abs. 4 und Artikel <verweis norm="Art. 325">325</verweis> Satz 2 treten am Tage nach der Verkündung in Kraft.</absatz>
+        <absatz zahl="(3)">Artikel <verweis norm="Art. 19">19</verweis> Nr. 148, 159, 194 und 206, soweit in dieser Nummer § <verweis gesetz="StGB" normgeber="de-bund" norm="§ 361">361</verweis> Nr. 3 bis 5, 7 und 8 des Strafgesetzbuches aufgehoben wird, sowie Artikel <verweis norm="Art. 313">313</verweis> treten einen Monat nach der Verkündung in Kraft.</absatz>
+        <absatz zahl="(4)">(weggefallen)</absatz>
+        <absatz zahl="(5)">(weggefallen)</absatz>
+        <absatz zahl="(6)">(gegenstandslos)</absatz>
+      </text>
+    </norm>
+    <norm id="AnhangEV">
+      <bezeichnung>Anhang EV</bezeichnung>
+      <titel>Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet C Abschnitt III(BGBl. II 1990, 889, 957)- Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -</titel>
+      <text>
+        <satz zahl="1">Abschnitt III Bundesrecht tritt in dem in Artikel <verweis norm="Art. 3">3</verweis> des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+          <nummer zahl="2.">Einführungsgesetz zum Strafgesetzbuch vom 2. März 1974 (BGBl. I S. 469), zuletzt geändert durch Artikel <verweis norm="Art. 4">4</verweis> des Gesetzes vom 13. April 1986 (BGBl. I S. 393),<zeilenumbruch/>mit folgender Maßgabe:<zeilenumbruch/>Artikel <verweis norm="Art. 14">14</verweis> bis <verweis norm="Art. 292">292</verweis>, <verweis norm="Art. 298">298</verweis> bis <verweis norm="Art. 306">306</verweis>, <verweis norm="Art. 312">312</verweis> bis <verweis norm="Art. 314">314</verweis>, <verweis norm="Art. 317">317</verweis> bis <verweis norm="Art. 319">319</verweis> und <verweis norm="Art. 322">322</verweis> bis <verweis norm="Art. 326">326</verweis> sind nicht anzuwenden.</nummer>
+        </satz>
+        <satz zahl="2">...</satz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

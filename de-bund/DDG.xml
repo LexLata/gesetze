@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Digitale-Dienste-Gesetz</langtitel>
+    <kurztitel>DDG</kurztitel>
+    <fundstelle>BGBl. I 2024, Nr. 149</fundstelle>
+    <ausfertigung>2024-05-06</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 1 G v. 12.5.2026 I Nr. 138</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-01T04:03:28Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Teil 1</bezeichnung>
+      <titel>Allgemeine Vorschriften</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anwendungsbereich, Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Dieses Gesetz gilt für alle Diensteanbieter nach Absatz 4 Nummer 5, sofern in diesem Gesetz nichts anderes bestimmt ist.</satz>
+          <satz zahl="2">Abweichend von Satz 1 gelten
+            <nummer zahl="1.">die Vorschriften dieses Gesetzes zur Durchführung der Verordnung (EU) 2019/1150 in der Fassung vom 20. Juni 2019;</nummer>
+            <nummer zahl="2.">die Vorschriften dieses Gesetzes zur Durchführung der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024;</nummer>
+            <nummer zahl="3.">die Vorschriften dieses Gesetzes zur Durchführung der Verordnung (EU) 2018/302 in der Fassung vom 28. Februar 2018;</nummer>
+            <nummer zahl="4.">die Vorschriften dieses Gesetzes zur Durchsetzung des Verbots nach § <verweis norm="§ 22c">22c</verweis> Absatz 2.</nummer>
+          </satz>
+          <satz zahl="3">Dieses Gesetz gilt nicht für Rundfunk im Sinne der medienrechtlichen Bestimmungen der Länder.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die inhalts- und vielfaltsbezogenen Anforderungen an digitale Dienste und die hierfür zuständigen Aufsichtsbehörden ergeben sich aus den medienrechtlichen Bestimmungen der Länder.</satz>
+          <satz zahl="2">Soweit in diesem Gesetz oder im Recht der Europäischen Union nichts anderes bestimmt ist, ergeben sich die folgenden Anforderungen aus Landesrecht:
+            <nummer zahl="1.">die formellen und materiellen Anforderungen an den Zugang zu Dienstleistungen der kurzfristigen Vermietung von Unterkünften nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 4 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 durch Gastgeber nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 2 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 und</nummer>
+            <nummer zahl="2.">die formellen und materiellen Anforderungen an die Erbringung von Dienstleistungen der kurzfristigen Vermietung von Unterkünften nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 4 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 durch Gastgeber nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 2 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024.</nummer>
+          </satz>
+          <satz zahl="3">Die Vorschriften des Gesetzes gegen Wettbewerbsbeschränkungen einschließlich dessen §§ <verweis norm="§ 19">19</verweis> bis <verweis norm="§ 20">20</verweis> sowie der Regelungen zu den Aufgaben, Befugnissen und Zuständigkeiten der Kartellbehörden bleiben unberührt.</satz>
+        </absatz>
+        <absatz zahl="(3)">Soweit in § <verweis norm="§ 31">31</verweis> Absatz 3 nichts anderes bestimmt ist, trifft dieses Gesetz weder Regelungen im Bereich des internationalen Privatrechts noch regelt es die Zuständigkeit der Gerichte.</absatz>
+        <absatz zahl="(4)">Im Sinne dieses Gesetzes ist oder sind
+          <nummer zahl="1.">„digitaler Dienst“ ein Dienst im Sinne des Artikels <verweis norm="Art. 1">1</verweis> Absatz 1 Buchstabe b der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17.9.2015, S. 1);</nummer>
+          <nummer zahl="2.">„Koordinierungsstelle für digitale Dienste“ der nationale Koordinator für digitale Dienste im Sinne des Artikels <verweis gesetz="DSA" normgeber="eu" norm="Art. 49">49</verweis> Absatz 2 der Verordnung (EU) 2022/2065 des Europäischen Parlaments und des Rates vom 19. Oktober 2022 über einen Binnenmarkt für digitale Dienste und zur Änderung der Richtlinie 2000/31/EG (Gesetz über digitale Dienste) (ABl. L 277 vom 27.10.2022, S. 1; L 310 vom 1.12.2022, S. 17);</nummer>
+          <nummer zahl="3.">„drahtloses lokales Netzwerk“ ein Drahtloszugangssystem mit geringer Leistung und geringer Reichweite sowie mit geringem Störungsrisiko für weitere, von anderen Nutzern in unmittelbarer Nähe installierte Systeme dieser Art, das nicht exklusive Grundfrequenzen nutzt;</nummer>
+          <nummer zahl="4.">„audiovisuelle Mediendienste“
+            <litera buchstabe="a)">audiovisuelle Mediendienste auf Abruf (Nummer 6) und</litera>
+            <litera buchstabe="b)">die audiovisuelle kommerzielle Kommunikation (Nummer 7);</litera>
+          </nummer>
+          <nummer zahl="5.">„Diensteanbieter“ Anbieter digitaler Dienste;</nummer>
+          <nummer zahl="6.">„audiovisuelle Mediendienste auf Abruf“ nichtlineare audiovisuelle Mediendienste, bei denen der Hauptzweck des Dienstes oder eines trennbaren Teils des Dienstes darin besteht, unter der redaktionellen Verantwortung eines Anbieters von audiovisuellen Mediendiensten der Allgemeinheit Sendungen zur Information, Unterhaltung oder Bildung zum individuellen Abruf zu einem vom Nutzer gewählten Zeitpunkt bereitzustellen;</nummer>
+          <nummer zahl="7.">„audiovisuelle kommerzielle Kommunikation“ jede Form der Kommunikation mit Bildern mit oder ohne Ton, die einer Sendung oder einem nutzergenerierten Video gegen Entgelt oder gegen eine ähnliche Gegenleistung oder als Eigenwerbung beigefügt oder darin enthalten ist, wenn die Kommunikation der unmittelbaren oder mittelbaren Förderung des Absatzes von Waren und Dienstleistungen oder der Förderung des Erscheinungsbilds natürlicher oder juristischer Personen, die einer wirtschaftlichen Tätigkeit nachgehen, dient, einschließlich Sponsoring und Produktplatzierung;</nummer>
+          <nummer zahl="8.">„Videosharingplattform-Dienste“
+            <litera buchstabe="a)">digitale Dienste, bei denen der Hauptzweck oder eine wesentliche Funktion darin besteht, Sendungen oder nutzergenerierte Videos, für die der Diensteanbieter keine redaktionelle Verantwortung trägt, der Allgemeinheit bereitzustellen, wobei der Diensteanbieter die Organisation der Sendungen und der nutzergenerierten Videos, auch mit automatischen Mitteln, bestimmt,</litera>
+            <litera buchstabe="b)">trennbare Teile digitaler Dienste, wenn für den trennbaren Teil der in Buchstabe a genannte Hauptzweck vorliegt;</litera>
+          </nummer>
+          <nummer zahl="9.">„Videosharingplattform-Anbieter“ ein Diensteanbieter, der Videosharingplattform-Dienste betreibt;</nummer>
+          <nummer zahl="10.">„redaktionelle Verantwortung“ die Ausübung einer wirksamen Kontrolle hinsichtlich der Zusammenstellung der Sendungen und ihrer Bereitstellung mittels eines Katalogs;</nummer>
+          <nummer zahl="11.">„Sendung“ eine Abfolge von bewegten Bildern mit oder ohne Ton, die unabhängig von ihrer Länge Einzelbestandteil eines von einem Diensteanbieter erstellten Sendeplans oder Katalogs ist;</nummer>
+          <nummer zahl="12.">„nutzergeneriertes Video“ eine von einem Nutzer erstellte Abfolge von bewegten Bildern mit oder ohne Ton, die unabhängig von ihrer Länge einen Einzelbestandteil darstellt und die von diesem Nutzer oder einem anderen Nutzer auf einen Videosharingplattform-Dienst hochgeladen wird;</nummer>
+          <nummer zahl="13.">„Mitgliedstaat“ jeder Mitgliedstaat der Europäischen Union und jeder andere Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, für den die Richtlinie 2010/13/EU des Europäischen Parlaments und des Rates vom 10. März 2010 zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste) (ABl. L 95 vom 15.4.2010, S. 1; L 263 vom 6.10.2010, S. 15), die durch die Richtlinie (EU) 2018/1808 (ABl. L 303 vom 28.11.2018, S. 69) geändert worden ist, gilt;</nummer>
+          <nummer zahl="14.">„Drittstaat“ jeder Staat, der nicht Mitgliedstaat ist;</nummer>
+          <nummer zahl="15.">„Mutterunternehmen“ ein Unternehmen, das ein oder mehrere Tochterunternehmen kontrolliert;</nummer>
+          <nummer zahl="16.">„Tochterunternehmen“ ein Unternehmen, das unmittelbar oder mittelbar von einem Mutterunternehmen kontrolliert wird;</nummer>
+          <nummer zahl="17.">„Gruppe“ die Gesamtheit eines Mutterunternehmens und seiner Tochterunternehmen sowie aller anderen mit dem Mutterunternehmen und seinen Tochterunternehmen wirtschaftlich und rechtlich verbundenen Unternehmen;</nummer>
+          <nummer zahl="18.">„Dienstleistungserbringer“ jede natürliche oder juristische Person nach Artikel <verweis norm="Art. 4">4</verweis> Nummer 2 der Richtlinie 2006/123/EG;</nummer>
+          <nummer zahl="19.">„Dienstleistung“ jede selbständige Tätigkeit nach Artikel <verweis norm="Art. 4">4</verweis> Nummer 1 der Richtlinie 2006/123/EG;</nummer>
+          <nummer zahl="20.">„Dienstleistungsempfänger“ jede natürliche oder juristische Person nach Artikel <verweis norm="Art. 4">4</verweis> Nummer 3 der Richtlinie 2006/123/EG.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Europäisches Sitzland</titel>
+      <text>
+        <absatz zahl="(1)">Sitzland des Diensteanbieters innerhalb des Geltungsbereichs der Richtlinie 2000/31/EG des Europäischen Parlaments und des Rates vom 8. Juni 2000 über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt (Richtlinie über den elektronischen Geschäftsverkehr) (ABl. L 178 vom 17.7.2000, S. 1), die zuletzt durch die Verordnung (EU) 2022/2065 (ABl. L 277 vom 27.10.2022, S. 1; L 310 vom 1.12.2022, S. 17) geändert worden ist, ist der Mitgliedstaat, in dessen Hoheitsgebiet der Diensteanbieter niedergelassen ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Abweichend von Absatz 1 gilt bei audiovisuellen Mediendiensten im Anwendungsbereich der Richtlinie 2010/13/EU derjenige Mitgliedstaat als Sitzland des Anbieters von audiovisuellen Mediendiensten, in dem die Hauptverwaltung des Diensteanbieters liegt und in dem die redaktionellen Entscheidungen über den audiovisuellen Mediendienst getroffen werden.</satz>
+          <satz zahl="2">Werden die redaktionellen Entscheidungen über den audiovisuellen Mediendienst in einem anderen Mitgliedstaat als in dem des Sitzes der Hauptverwaltung getroffen, so gilt als Sitzland des Diensteanbieters
+            <nummer zahl="1.">derjenige dieser beiden Mitgliedstaaten, in dem ein erheblicher Teil des Personals des Diensteanbieters, das mit der Durchführung der programmbezogenen Tätigkeiten des audiovisuellen Mediendienstes betraut ist, tätig ist,</nummer>
+            <nummer zahl="2.">derjenige dieser beiden Mitgliedstaaten, in dem die Hauptverwaltung des Diensteanbieters liegt, wenn ein erheblicher Teil des Personals des Anbieters audiovisueller Mediendienste, das mit der Ausübung der sendungsbezogenen Tätigkeiten betraut ist, in beiden Mitgliedstaaten tätig ist, oder</nummer>
+            <nummer zahl="3.">derjenige dieser beiden Mitgliedstaaten, in dem der Diensteanbieter zuerst mit seiner Tätigkeit nach Maßgabe des Rechts dieses Mitgliedstaats begonnen hat, sofern
+              <litera buchstabe="a)">eine dauerhafte und tatsächliche Verbindung mit der Wirtschaft dieses Mitgliedstaats fortbesteht und</litera>
+              <litera buchstabe="b)">ein erheblicher Teil des Personals des Anbieters von audiovisuellen Mediendiensten, das mit der Ausübung der sendungsbezogenen Tätigkeiten betraut ist, in keinem der beiden Mitgliedstaaten tätig ist.</litera>
+            </nummer>
+Werden die redaktionellen Entscheidungen über den audiovisuellen Mediendienst in einem Drittstaat getroffen, so gilt derjenige Mitgliedstaat als Sitzland, in dem die Hauptverwaltung des Diensteanbieters liegt.
+          </satz>
+          <satz zahl="3">Liegt die Hauptverwaltung des Diensteanbieters in einem Drittstaat und werden die redaktionellen Entscheidungen über den audiovisuellen Mediendienst in einem Mitgliedstaat getroffen, gilt der Mitgliedstaat als Sitzland, in dem ein erheblicher Teil des mit der Bereitstellung des audiovisuellen Mediendienstes betrauten Personals tätig ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Für Anbieter von audiovisuellen Mediendiensten, die nicht bereits aufgrund ihrer Niederlassung der Rechtshoheit eines Mitgliedstaats unterliegen, gilt derjenige Mitgliedstaat als Sitzland, in dem sie
+            <nummer zahl="1.">eine dort gelegene Satelliten-Bodenstation für die Aufwärtsstrecke nutzen oder</nummer>
+            <nummer zahl="2.">zwar keine dort gelegene Satelliten-Bodenstation für die Aufwärtsstrecke, aber eine diesem Mitgliedstaat zugewiesene Übertragungskapazität eines Satelliten nutzen.</nummer>
+          </satz>
+          <satz zahl="2">Liegt keines dieser beiden Kriterien vor, gilt derjenige Mitgliedstaat, in dem der Anbieter von audiovisuellen Mediendiensten gemäß den Artikeln <verweis gesetz="AEUV" normgeber="eu" norm="Art. 49">49</verweis> bis <verweis gesetz="AEUV" normgeber="eu" norm="Art. 55">55</verweis> des Vertrages über die Arbeitsweise der Europäischen Union niedergelassen ist, auch als Sitzland für diesen Anbieter von audiovisuellen Mediendiensten.</satz>
+        </absatz>
+        <absatz zahl="(4)">Ist ein Videosharingplattform-Anbieter im Anwendungsbereich der Richtlinie 2010/13/EU nicht im Hoheitsgebiet eines Mitgliedstaats niedergelassen, so gilt abweichend von Absatz 1 derjenige Mitgliedstaat als Sitzland, in dessen Hoheitsgebiet
+          <nummer zahl="1.">ein Mutterunternehmen oder ein Tochterunternehmen des Videosharingplattform-Anbieters niedergelassen ist oder</nummer>
+          <nummer zahl="2.">ein anderes Unternehmen einer Gruppe, von der der Videosharingplattform-Anbieter ein Teil ist, niedergelassen ist.</nummer>
+        </absatz>
+        <absatz zahl="(5)">Sind in den Fällen des Absatzes 4 das Mutterunternehmen, das Tochterunternehmen oder die anderen Unternehmen der Gruppe jeweils in verschiedenen Mitgliedstaaten niedergelassen, so gilt der Videosharingplattform-Anbieter als in dem Mitgliedstaat niedergelassen, in dem
+          <nummer zahl="1.">sein Mutterunternehmen niedergelassen ist,</nummer>
+          <nummer zahl="2.">mangels einer Niederlassung nach Nummer 1 sein Tochterunternehmen niedergelassen ist oder</nummer>
+          <nummer zahl="3.">mangels einer Niederlassung nach Nummer 2 das oder die anderen Unternehmen der Gruppe niedergelassen ist oder sind.</nummer>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Gibt es mehrere Tochterunternehmen und ist jedes dieser Tochterunternehmen in einem anderen Mitgliedstaat niedergelassen, so gilt der Videosharingplattform-Anbieter als in dem Mitgliedstaat niedergelassen, in dem eines der Tochterunternehmen zuerst seine Tätigkeit aufgenommen hat.</satz>
+          <satz zahl="2">Voraussetzung ist, dass eine dauerhafte und tatsächliche Verbindung zwischen dem Tochterunternehmen und der Wirtschaft dieses Mitgliedstaats besteht.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Gibt es mehrere andere Unternehmen, die Teil der Gruppe sind und von denen jedes in einem anderen Mitgliedstaat niedergelassen ist, so gilt der Videosharingplattform-Anbieter als in dem Mitgliedstaat niedergelassen, in dem eines dieser Unternehmen zuerst seine Tätigkeit aufgenommen hat.</satz>
+          <satz zahl="2">Voraussetzung ist, dass eine dauerhafte und tatsächliche Verbindung zwischen dem Unternehmen und der Wirtschaft dieses Mitgliedstaats besteht.</satz>
+        </absatz>
+        <absatz zahl="(8)">Treten zwischen der zuständigen inländischen Behörde und einer Behörde eines anderen Mitgliedstaats Meinungsverschiedenheiten darüber auf, welcher Mitgliedstaat Sitzland des Diensteanbieters nach den Absätzen 2 bis 7 ist oder als solcher gilt, so bringt die zuständige inländische Behörde diese Meinungsverschiedenheiten der Europäischen Kommission unverzüglich zur Kenntnis.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Herkunftslandprinzip</titel>
+      <text>
+        <absatz zahl="(1)">Diensteanbieter und ihre digitalen Dienste, die nach § <verweis norm="§ 2">2</verweis> in Deutschland niedergelassen sind, unterliegen den Anforderungen des deutschen Rechts auch dann, wenn die digitalen Dienste innerhalb des Geltungsbereichs der Richtlinie 2000/31/EG und der Richtlinie 2010/13/EU in einem anderen Mitgliedstaat geschäftsmäßig angeboten oder verbreitet werden, soweit nicht die Verordnung (EU) 2022/2065 unmittelbar gilt.</absatz>
+        <absatz zahl="(2)">Der freie Verkehr von digitalen Diensten, die innerhalb des Geltungsbereichs der Richtlinien 2000/31/EG und 2010/13/EU in Deutschland von Diensteanbietern, die in einem anderen Mitgliedstaat niedergelassen sind, geschäftsmäßig angeboten oder verbreitet werden, wird vorbehaltlich der Absätze 5 bis 7 nicht eingeschränkt.</absatz>
+        <absatz zahl="(3)">Von den Absätzen 1 und 2 bleiben unberührt:
+          <nummer zahl="1.">die Freiheit der Rechtswahl,</nummer>
+          <nummer zahl="2.">die Vorschriften für vertragliche Schuldverhältnisse in Bezug auf Verbraucherverträge,</nummer>
+          <nummer zahl="3.">gesetzliche Vorschriften über die Form des Erwerbs von Grundstücken und grundstücksgleichen Rechten sowie über die Form der Begründung, Übertragung, Änderung oder Aufhebung von dinglichen Rechten an Grundstücken und grundstücksgleichen Rechten und</nummer>
+          <nummer zahl="4.">das für den Schutz personenbezogener Daten geltende Recht.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Die Absätze 1 und 2 gelten nicht für
+          <nummer zahl="1.">die Tätigkeit von Notaren sowie von Angehörigen anderer Berufe, soweit diese ebenfalls hoheitlich tätig sind,</nummer>
+          <nummer zahl="2.">die Vertretung von Mandanten und die Wahrnehmung ihrer Interessen vor Gericht,</nummer>
+          <nummer zahl="3.">die Zulässigkeit nicht angeforderter kommerzieller Kommunikationen durch elektronische Post,</nummer>
+          <nummer zahl="4.">Gewinnspiele mit einem einen Geldwert darstellenden Einsatz bei Glücksspielen, einschließlich Lotterien und Wetten,</nummer>
+          <nummer zahl="5.">die Anforderungen an Verteildienste,</nummer>
+          <nummer zahl="6.">das Urheberrecht, verwandte Schutzrechte, Rechte im Sinne der Richtlinie 87/54/EWG des Rates vom 16. Dezember 1986 über den Rechtsschutz der Topographien von Halbleitererzeugnissen (ABl. L 24 vom 27.1.1987, S. 36) und der Richtlinie 96/9/EG des Europäischen Parlaments und des Rates vom 11. März 1996 über den rechtlichen Schutz von Datenbanken (ABl. L 77 vom 27.3.1996, S. 20) sowie für gewerbliche Schutzrechte,</nummer>
+          <nummer zahl="7.">die Ausgabe elektronischen Geldes durch Institute, die gemäß Artikel <verweis norm="Art. 8">8</verweis> Absatz 1 der Richtlinie 2000/46/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über die Aufnahme, Ausübung und Beaufsichtigung der Tätigkeit von E-Geld-Instituten (ABl. L 275 vom 27.10.2000, S. 39) von der Anwendung einiger oder aller Vorschriften dieser Richtlinie und von der Anwendung der Richtlinie 2000/12/EG des Europäischen Parlaments und des Rates vom 20. März 2000 über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute (ABl. L 126 vom 25.5.2000, S. 1) freigestellt sind,</nummer>
+          <nummer zahl="8.">Vereinbarungen oder Verhaltensweisen, die dem Kartellrecht unterliegen,</nummer>
+          <nummer zahl="9.">Bereiche, die erfasst sind von den §§ <verweis norm="§ 39">39</verweis>, <verweis norm="§ 57">57</verweis> bis <verweis norm="§ 59">59</verweis>, <verweis norm="§ 61">61</verweis> bis <verweis norm="§ 65">65</verweis>, <verweis norm="§ 146">146</verweis>, <verweis norm="§ 241">241</verweis> bis <verweis norm="§ 243b">243b</verweis>, <verweis norm="§ 305">305</verweis>, <verweis norm="§ 306">306</verweis> bis <verweis norm="§ 306b">306b</verweis> des Versicherungsaufsichtsgesetzes vom 1. April 2015 (BGBl. I S. 434), das zuletzt durch Artikel <verweis norm="Art. 11">11</verweis> des Gesetzes vom 27. Dezember 2024 (BGBl. 2024 I Nr. 438) geändert worden ist, für Bereiche, die erfasst sind von den Vorschriften der Versicherungsberichterstattungs-Verordnung vom 19. Juli 2017 (BGBl. I S. 2858), die zuletzt durch Artikel <verweis norm="Art. 1">1</verweis> der Verordnung vom 11. Dezember 2024 (BGBl. 2024 I Nr. 414) geändert worden ist, für die Regelungen über das auf Versicherungsverträge anwendbare Recht sowie für Bedingungen, die für das Angebot und den Abschluss von Versicherungen zur Erfüllung einer in einem Mitgliedstaat vorgeschriebenen Versicherungspflicht gelten.</nummer>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Das Angebot von digitalen Diensten, bei denen es sich nicht um audiovisuelle Mediendienste handelt, durch einen Diensteanbieter, der in einem anderen Mitgliedstaat niedergelassen ist, darf durch Maßnahmen auf Grundlage des deutschen Rechts eingeschränkt werden, sofern
+            <nummer zahl="1.">dies dazu dient, folgende Schutzziele vor Beeinträchtigungen oder ernsthaften und schwerwiegenden Gefahren zu schützen:
+              <litera buchstabe="a)">die öffentliche Sicherheit und Ordnung, einschließlich des Jugendschutzes, insbesondere im Hinblick auf
+                <litera buchstabe="aa)">die Verhütung, Ermittlung, Aufklärung, Verfolgung und Vollstreckung von Straftaten und Ordnungswidrigkeiten,</litera>
+                <litera buchstabe="bb)">die Bekämpfung der Verunglimpfung aus Gründen der Rasse, des Geschlechts, des Glaubens oder der Nationalität,</litera>
+                <litera buchstabe="cc)">Verletzungen der Menschenwürde einzelner Personen oder</litera>
+                <litera buchstabe="dd)">die Wahrung nationaler Sicherheits- und Verteidigungsinteressen,</litera>
+              </litera>
+              <litera buchstabe="b)">die öffentliche Gesundheit oder</litera>
+              <litera buchstabe="c)">die Interessen der Verbraucher und die Interessen von Anlegern und</litera>
+            </nummer>
+            <nummer zahl="2.">die Maßnahmen, die auf der Grundlage des deutschen Rechts in Betracht kommen, in einem angemessenen Verhältnis zu den Schutzzielen nach Nummer 1 stehen.</nummer>
+          </satz>
+          <satz zahl="2">Maßnahmen nach Satz 1 Nummer 2 sind nur zulässig, wenn die gemäß Artikel <verweis norm="Art. 3">3</verweis> Absatz 4 Buchstabe b und Absatz 5 der Richtlinie 2000/31/EG erforderlichen Verfahren eingehalten werden; davon unberührt bleiben gerichtliche Verfahren einschließlich etwaiger Vorverfahren und die Verfolgung von Straftaten einschließlich der Strafvollstreckung und von Ordnungswidrigkeiten.</satz>
+        </absatz>
+        <absatz zahl="(6)">Der freie Empfang und die Weiterverbreitung von audiovisuellen Mediendiensten aus anderen Mitgliedstaaten darf abweichend von Absatz 2 vorübergehend beeinträchtigt werden, wenn diese audiovisuellen Mediendienste
+          <nummer zahl="1.">in offensichtlicher, ernsthafter und schwerwiegender Weise Folgendes enthalten:
+            <litera buchstabe="a)">eine Aufstachelung zu Gewalt oder Hass gegen eine Gruppe von Personen oder gegen ein Mitglied einer Gruppe von Personen aus einem der in Artikel <verweis gesetz="GRCh" normgeber="eu" norm="Art. 21">21</verweis> der Charta der Grundrechte der Europäischen Union (ABl. C 364 vom 18.12.2000, S. 1) genannten Gründe,</litera>
+            <litera buchstabe="b)">eine öffentliche Aufforderung zur Begehung einer terroristischen Straftat gemäß Artikel <verweis norm="Art. 5">5</verweis> der Richtlinie (EU) 2017/541 des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates (ABl. L 88 vom 31.3.2017, S. 6),</litera>
+            <litera buchstabe="c)">einen Verstoß gegen die Vorgaben zum Schutz von Minderjährigen nach Artikel <verweis norm="Art. 6a">6a</verweis> Absatz 1 der Richtlinie 2010/13/EU oder</litera>
+          </nummer>
+          <nummer zahl="2.">eine Beeinträchtigung oder eine ernsthafte und schwerwiegende Gefahr der Beeinträchtigung darstellen für
+            <litera buchstabe="a)">die öffentliche Gesundheit,</litera>
+            <litera buchstabe="b)">die öffentliche Sicherheit oder</litera>
+            <litera buchstabe="c)">die Wahrung nationaler Sicherheits- und Verteidigungsinteressen.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Das Angebot von digitalen Diensten kann durch Anordnungen zum Vorgehen gegen rechtswidrige Inhalte nach Artikel <verweis norm="Art. 9">9</verweis> der Verordnung (EU) 2022/2056 und zur Bereitstellung von Informationen nach Artikel <verweis norm="Art. 10">10</verweis> der Verordnung (EU) 2022/2065 eingeschränkt werden.</satz>
+          <satz zahl="2">Diese Anordnungen unterliegen nicht den Anforderungen der Absätze 5 und 6.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Zulassungsfreiheit</titel>
+      <text>Das Anbieten von digitalen Diensten ist im Rahmen der Gesetze zulassungs- und anmeldefrei.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Teil 2</bezeichnung>
+      <titel>Informationspflichten</titel>
+    </gliederung>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Allgemeine Informationspflichten</titel>
+      <text>
+        <absatz zahl="(1)">Diensteanbieter haben für geschäftsmäßige, in der Regel gegen Entgelt angebotene digitale Dienste folgende Informationen, die leicht erkennbar und unmittelbar erreichbar sein müssen, ständig verfügbar zu halten:
+          <nummer zahl="1.">den Namen und die Anschrift, unter der sie niedergelassen sind, bei juristischen Personen zusätzlich die Rechtsform, den Vertretungsberechtigten und, sofern Angaben über das Kapital der Gesellschaft gemacht werden, das Stamm- oder Grundkapital sowie, wenn nicht alle in Geld zu leistenden Einlagen eingezahlt sind, der Gesamtbetrag der ausstehenden Einlagen,</nummer>
+          <nummer zahl="2.">Angaben, die eine schnelle elektronische Kontaktaufnahme und eine unmittelbare Kommunikation mit ihnen ermöglichen, einschließlich der Adresse für die elektronische Post,</nummer>
+          <nummer zahl="3.">soweit der Dienst im Rahmen einer Tätigkeit angeboten oder erbracht wird, die der behördlichen Zulassung bedarf, Angaben zur zuständigen Aufsichtsbehörde,</nummer>
+          <nummer zahl="4.">die Angabe des Handelsregisters oder ähnlicher Register, in das sie eingetragen sind, und die entsprechende Registernummer,</nummer>
+          <nummer zahl="5.">soweit der Dienst angeboten oder erbracht wird in Ausübung eines Berufs im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Buchstabe d der Richtlinie 89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschließen (ABl. L 19 vom 24.1.1989, S. 16), oder im Sinne von Artikel <verweis norm="Art. 1">1</verweis> Buchstabe f der Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 209 vom 24.7.1992, S. 25; L 17 vom 25.1.1995, S. 20), die zuletzt durch die Richtlinie 2006/100/EG (ABl. L 363 vom 20.12.2006, S. 141) geändert worden ist, Angaben über
+            <litera buchstabe="a)">die Kammer, der die Diensteanbieter angehören,</litera>
+            <litera buchstabe="b)">die gesetzliche Berufsbezeichnung und den Staat, in dem die Berufsbezeichnung verliehen worden ist,</litera>
+            <litera buchstabe="c)">die Bezeichnung der berufsrechtlichen Regelungen und die Angabe, wie diese Regelungen zugänglich sind,</litera>
+          </nummer>
+          <nummer zahl="6.">in Fällen, in denen sie eine Umsatzsteueridentifikationsnummer nach § <verweis gesetz="UStG" normgeber="de-bund" norm="§ 27a">27a</verweis> Absatz 1 Satz 1, 2 oder 3 des Umsatzsteuergesetzes oder eine Wirtschafts-Identifikationsnummer nach § <verweis gesetz="AO" normgeber="de-bund" norm="§ 139c">139c</verweis> Absatz 1 der Abgabenordnung besitzen, die Angabe dieser Nummer,</nummer>
+          <nummer zahl="7.">bei Aktiengesellschaften, Kommanditgesellschaften auf Aktien und Gesellschaften mit beschränkter Haftung, die sich in Abwicklung oder Liquidation befinden, die Angabe hierüber,</nummer>
+          <nummer zahl="8.">bei Anbietern von audiovisuellen Mediendiensten die Angabe
+            <litera buchstabe="a)">des Mitgliedstaats, der für sie Sitzland ist oder als Sitzland gilt, sowie</litera>
+            <litera buchstabe="b)">der zuständigen Regulierungs- und Aufsichtsbehörden.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(2)">Weitergehende Informationspflichten nach anderen Rechtsvorschriften bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Besondere Pflichten bei kommerziellen Kommunikationen</titel>
+      <text>
+        <absatz zahl="(1)">Diensteanbieter haben bei kommerziellen Kommunikationen, die digitale Dienste oder Bestandteile von digitalen Diensten sind, mindestens zu beachten, dass
+          <nummer zahl="1.">kommerzielle Kommunikationen klar als solche zu erkennen sein müssen,</nummer>
+          <nummer zahl="2.">die natürliche oder juristische Person, in deren Auftrag kommerzielle Kommunikationen erfolgen, klar identifizierbar sein muss,</nummer>
+          <nummer zahl="3.">Angebote zur Verkaufsförderung wie Preisnachlässe, Zugaben und Geschenke klar als solche erkennbar sein müssen und die Bedingungen für ihre Inanspruchnahme leicht zugänglich sein sowie klar und unzweideutig angegeben werden müssen und</nummer>
+          <nummer zahl="4.">Preisausschreiben oder Gewinnspiele mit Werbecharakter klar als solche erkennbar sein müssen und die Teilnahmebedingungen leicht zugänglich sein sowie klar und unzweideutig angegeben werden müssen.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Werden kommerzielle Kommunikationen per elektronischer Post versandt, darf in der Kopf- und in der Betreffzeile weder der Absender noch der kommerzielle Charakter der Nachricht verschleiert oder verheimlicht werden.</satz>
+          <satz zahl="2">Ein Verschleiern oder Verheimlichen liegt dann vor, wenn die Kopf- oder die Betreffzeile absichtlich so gestaltet ist, dass der Empfänger vor Einsichtnahme in den Inhalt der Kommunikation keine oder irreführende Informationen über die tatsächliche Identität des Absenders oder den kommerziellen Charakter der Nachricht erhält.</satz>
+        </absatz>
+        <absatz zahl="(3)">Videosharingplattform-Anbieter müssen eine Funktion bereitstellen, mit der Nutzer, die nutzergenerierte Videos hochladen, erklären können, ob diese Videos audiovisuelle kommerzielle Kommunikation enthalten.</absatz>
+        <absatz zahl="(4)">Videosharingplattform-Anbieter sind verpflichtet, audiovisuelle kommerzielle Kommunikation, die Nutzer auf den Videosharingplattform-Dienst hochgeladen haben, als solche zu kennzeichnen, sofern sie nach Absatz 3 oder anderweitig Kenntnis von dieser erlangt haben.</absatz>
+        <absatz zahl="(5)">Die Vorschriften des Gesetzes gegen den unlauteren Wettbewerb und der Preisangabenverordnung bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Teil 3</bezeichnung>
+      <titel>Rechtsverletzungen von Nutzern</titel>
+    </gliederung>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Beschränkte Verantwortlichkeit</titel>
+      <text>
+        <absatz zahl="(1)">Die Artikel <verweis norm="Art. 4">4</verweis> bis <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2022/2065 gelten für alle Diensteanbieter einschließlich der öffentlichen Stellen unabhängig davon, ob für die Nutzung ein Entgelt erhoben wird.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Diensteanbieter, die Nutzern einen Internetzugang über ein drahtloses lokales Netzwerk zur Verfügung stellen, dürfen von einer Behörde nicht verpflichtet werden,
+            <nummer zahl="1.">vor Gewährung des Zugangs
+              <litera buchstabe="a)">die persönlichen Daten von Nutzern zu erheben und zu speichern (Registrierung) oder</litera>
+              <litera buchstabe="b)">die Eingabe eines Passworts zu verlangen oder</litera>
+            </nummer>
+            <nummer zahl="2.">das Anbieten des Dienstes dauerhaft einzustellen.</nummer>
+          </satz>
+          <satz zahl="2">Diensteanbieter können jedoch auf freiwilliger Basis die Nutzer identifizieren, eine Passworteingabe verlangen oder andere freiwillige Maßnahmen ergreifen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Haften Diensteanbieter nach Artikel <verweis norm="Art. 4">4</verweis> der Verordnung (EU) 2022/2065 nicht, so können sie auch nicht wegen einer rechtswidrigen Handlung eines Nutzers auf Schadensersatz oder Beseitigung oder Unterlassung einer Rechtsverletzung in Anspruch genommen werden; dasselbe gilt hinsichtlich aller Kosten für die Geltendmachung und Durchsetzung dieser Ansprüche.</satz>
+          <satz zahl="2">Satz 1 ist nicht anzuwenden, wenn der Diensteanbieter absichtlich mit einem Nutzer seines Dienstes zusammenarbeitet, um rechtswidrige Handlungen zu begehen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Absätze 2 und 3 sind auf Diensteanbieter auch dann anzuwenden, wenn der Dienst unentgeltlich oder durch eine öffentliche Stelle erbracht wird.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Anspruch auf Sperrung bei Rechtsverletzung</titel>
+      <text>
+        <absatz zahl="(1)">Wurde ein digitaler Dienst, der darin besteht, von einem Nutzer bereitgestellte Informationen in einem Kommunikationsnetz zu übermitteln oder den Zugang zu einem Kommunikationsnetz zu vermitteln, von einem Nutzer in Anspruch genommen, um das Recht am geistigen Eigentum eines anderen zu verletzen, und besteht für den Inhaber des Rechts keine andere Möglichkeit, der Verletzung seines Rechts abzuhelfen, so kann der Inhaber des Rechts von dem betroffenen Diensteanbieter die Sperrung der Nutzung von Informationen verlangen, um die Wiederholung der Rechtsverletzung zu verhindern.</absatz>
+        <absatz zahl="(2)">Die Sperrung muss zumutbar und verhältnismäßig sein.</absatz>
+        <absatz zahl="(3)">Ein Anspruch gegen den Diensteanbieter auf Erstattung der vor- und außergerichtlichen Kosten für die Geltendmachung und Durchsetzung des Anspruchs nach Absatz 1 besteht nicht, es sei denn, der Diensteanbieter arbeitet absichtlich mit einem Nutzer seines Dienstes zusammen, um das geistige Eigentum eines anderen zu verletzen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Absätze 1 bis 3 gelten auch dann, wenn der Dienst unentgeltlich oder durch öffentliche Stellen erbracht wird.</satz>
+          <satz zahl="2">Verpflichtungen zur Entfernung von Informationen oder zur Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen aufgrund von gerichtlichen oder behördlichen Anordnungen bleiben auch im Fall einer beschränkten Verantwortlichkeit des Diensteanbieters nach den Artikeln <verweis norm="Art. 4">4</verweis> bis <verweis norm="Art. 6">6</verweis> der Verordnung (EU) 2022/2065 und des § <verweis norm="§ 7">7</verweis> unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Teil 4</bezeichnung>
+      <titel>Vorschriften für Anbieter von audiovisuellen Mediendiensten und für Videosharingplattform-Anbieter</titel>
+    </gliederung>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Listen der Anbieter von audiovisuellen Mediendiensten und der Videosharingplattform-Anbieter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die nach Landesrecht zuständige Behörde erstellt jeweils eine Liste der Anbieter von audiovisuellen Mediendiensten und der Videosharingplattform-Anbieter, deren Sitzland Deutschland ist oder für die Deutschland als Sitzland gilt.</satz>
+          <satz zahl="2">In der Liste sind zu jedem audiovisuellen Mediendiensteanbieter und Videosharingplattform-Anbieter die maßgeblichen Kriterien nach § <verweis norm="§ 2">2</verweis> Absatz 2 bis 7 anzugeben.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die nach Landesrecht zuständige Behörde übermittelt die Listen der Anbieter von audiovisuellen Mediendiensten und der Videosharingplattform-Anbieter sowie alle Aktualisierungen dieser Listen der für Kultur und Medien zuständigen obersten Bundesbehörde.</absatz>
+        <absatz zahl="(3)">Die für Kultur und Medien zuständige oberste Bundesbehörde leitet die ihr übermittelten Listen der Anbieter von audiovisuellen Mediendiensten und Videosharingplattform-Anbietern sowie alle Aktualisierungen dieser Listen an die Europäische Kommission weiter.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Auskunftsverlangen der nach Landesrecht zuständigen Behörde</titel>
+      <text>
+        <absatz zahl="(1)">Anbieter von audiovisuellen Mediendiensten und Videosharingplattform-Anbieter sind verpflichtet, der nach Landesrecht zuständigen Behörde auf Verlangen Auskünfte über die in § <verweis norm="§ 2">2</verweis> Absatz 2 bis 7 genannten Kriterien zu erteilen, soweit dies für die Erfüllung der Aufgaben nach § <verweis norm="§ 9">9</verweis> Absatz 1 Satz 2 und Absatz 2 erforderlich ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Anbieter von audiovisuellen Mediendiensten und Videosharingplattform-Anbieter können die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 383">383</verweis> Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder einer Ordnungswidrigkeit aussetzen würde.</satz>
+          <satz zahl="2">Sie sind über ihr Recht zur Auskunftsverweigerung zu belehren.</satz>
+          <satz zahl="3">Die Tatsache, auf die der Anbieter von audiovisuellen Mediendiensten oder der Videosharingplattform-Anbieter die Verweigerung der Auskunft nach Satz 1 stützt, ist auf Verlangen glaubhaft zu machen.</satz>
+          <satz zahl="4">Es genügt die eidliche Versicherung des Anbieters von audiovisuellen Mediendiensten oder des Videosharingplattform-Anbieters.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Vertragliche Nutzungsverbote</titel>
+      <text>
+        <absatz zahl="(1)">Videosharingplattform-Anbieter sind verpflichtet, mit ihren Nutzern wirksam zu vereinbaren, dass diese auf der Videosharingplattform keine unzulässige audiovisuelle kommerzielle Kommunikation verbreiten dürfen.</absatz>
+        <absatz zahl="(2)">Unzulässige audiovisuelle kommerzielle Kommunikation im Sinne dieser Vorschrift ist audiovisuelle kommerzielle Kommunikation, die gegen folgende Vorschriften verstößt:
+          <nummer zahl="1.">§ <verweis norm="§ 20">20</verweis> des Tabakerzeugnisgesetzes vom 4. April 2016 (BGBl. I S. 569), das zuletzt durch Artikel <verweis norm="Art. 2">2</verweis> Absatz 5 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2752) geändert worden ist, oder</nummer>
+          <nummer zahl="2.">§ <verweis norm="§ 10">10</verweis> des Heilmittelwerbegesetzes in der Fassung der Bekanntmachung vom 19. Oktober 1994 (BGBl. I S. 3068), das zuletzt durch Artikel <verweis norm="Art. 6">6</verweis> des Gesetzes vom 11. Juli 2022 (BGBl. I S. 1082) geändert worden ist.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Teil 5</bezeichnung>
+      <titel>Durchführung der Verordnung (EU) 2022/2065</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="050010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Zuständige Behörden und Koordinierungsstelle für digitale Dienste</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="050010010">
+      <bezeichnung>Unterabschnitt 1</bezeichnung>
+      <titel>Zuständige Behörden</titel>
+    </gliederung>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Zuständige Behörden nach Artikel 49 Absatz 1 der Verordnung (EU) 2022/2065</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (Bundesnetzagentur) ist vorbehaltlich der Absätze 2 und 3 zuständige Behörde nach Artikel <verweis norm="Art. 49">49</verweis> Absatz 1 der Verordnung (EU) 2022/2065.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Bundeszentrale für Kinder- und Jugendmedienschutz ist zuständige Behörde für die Durchsetzung von Artikel <verweis norm="Art. 14">14</verweis> Absatz 3 und für die Durchsetzung von strukturellen Vorsorgemaßnahmen nach Artikel <verweis norm="Art. 28">28</verweis> Absatz 1 der Verordnung (EU) 2022/2065, soweit diese nicht Maßnahmen nach dem Jugendmedienschutz-Staatsvertrag in der Fassung vom 14. Dezember 2021 betreffen.</satz>
+          <satz zahl="2">Für diese Maßnahmen sowie für konkrete Einzelmaßnahmen nach dem Jugendmedienschutz-Staatsvertrag sind die nach den medienrechtlichen Bestimmungen der Länder benannten Stellen zuständige Behörden.</satz>
+          <satz zahl="3">Zur Durchsetzung und Überwachung der Verordnung (EU) 2022/2065 wird in der Bundeszentrale für Kinder- und Jugendmedienschutz eine Stelle zur Durchsetzung von Kinderrechten in digitalen Diensten mit Sitz in Bonn eingerichtet.</satz>
+          <satz zahl="4">Auf die Stelle zur Durchsetzung von Kinderrechten in digitalen Diensten sind folgende Regelungen entsprechend anzuwenden:
+            <nummer zahl="1.">hinsichtlich der Ausstattung § <verweis norm="§ 14">14</verweis> Absatz 2,</nummer>
+            <nummer zahl="2.">hinsichtlich der Unabhängigkeit § <verweis norm="§ 15">15</verweis> und</nummer>
+            <nummer zahl="3.">hinsichtlich der Leitung § <verweis norm="§ 16">16</verweis> Absatz 1, 3 und 5 Satz 5 und 6 sowie Absatz 6.</nummer>
+          </satz>
+          <satz zahl="5">Die Direktorin oder der Direktor der Bundeszentrale für Kinder- und Jugendmedienschutz tritt an die Stelle der Präsidentin oder des Präsidenten der Bundesnetzagentur.</satz>
+          <satz zahl="6">Die Leiterin oder der Leiter der Stelle zur Durchsetzung von Kinderrechten in digitalen Diensten wird von der Direktorin oder dem Direktor der Bundeszentrale für Kinder- und Jugendmedienschutz ernannt.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit ist zuständige Behörde für die Durchsetzung von Artikel <verweis norm="Art. 26">26</verweis> Absatz 3 und Artikel <verweis norm="Art. 28">28</verweis> Absatz 2 und 3 der Verordnung (EU) 2022/2065.</absatz>
+        <absatz zahl="(4)">Im Übrigen bleiben die für die Beaufsichtigung von Diensteanbietern bestehenden gesetzlichen Zuständigkeiten unberührt.</absatz>
+        <absatz zahl="(5)">Das Deutsche-Welle-Gesetz und die medienrechtlichen Bestimmungen der Länder bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Meldung des Verdachts auf Straftaten gemäß Artikel 18 der Verordnung (EU) 2022/2065 an das Bundeskriminalamt</titel>
+      <text>
+        <satz zahl="1">Das Bundeskriminalamt nimmt als Zentralstelle Informationen nach Artikel <verweis norm="Art. 18">18</verweis> Absatz 1 und 2 der Verordnung (EU) 2022/2065 entgegen, verarbeitet diese Informationen im Rahmen seiner gesetzlichen Aufgaben nach dem Bundeskriminalamtgesetz und leitet die Informationen an die jeweils zuständige Strafverfolgungsbehörde weiter.</satz>
+        <satz zahl="2">Die Bundesregierung legt dem Bundestag jährlich, erstmals zum 30. Juni 2025, einen Bericht vor über die Art und Anzahl der dem Bundeskriminalamt nach dieser Vorschrift gemeldeten Straftaten.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050010020">
+      <bezeichnung>Unterabschnitt 2</bezeichnung>
+      <titel>Koordinierungsstelle für digitale Dienste</titel>
+    </gliederung>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Errichtung und Ausstattung</titel>
+      <text>
+        <absatz zahl="(1)">Zur Durchsetzung und Überwachung der Verordnung (EU) 2022/2065 wird eine Koordinierungsstelle für digitale Dienste in der Bundesnetzagentur mit Sitz in Bonn eingerichtet.</absatz>
+        <absatz zahl="(2)">Der Koordinierungsstelle für digitale Dienste ist für die Erfüllung ihrer Aufgaben die notwendige Personal- und Sachausstattung zur Verfügung zu stellen.</absatz>
+        <absatz zahl="(3)">Eine angemessene finanzielle Ausstattung nach Absatz 2 umfasst auch einen Forschungsetat, den die Koordinierungsstelle für digitale Dienste insbesondere für Kooperationen mit Forschungseinrichtungen verwenden kann.</absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Unabhängigkeit</titel>
+      <text>
+        <satz zahl="1">Die Koordinierungsstelle für digitale Dienste handelt bei der Wahrnehmung der ihr durch die Verordnung (EU) 2022/2065 zugewiesenen Aufgaben und Befugnisse völlig unabhängig.</satz>
+        <satz zahl="2">Sie unterliegt weder direkter noch indirekter Beeinflussung von außen und ersucht weder um Weisungen noch nimmt sie Weisungen entgegen, sofern diese Weisungen den fachlichen Bereich der unabhängigen Aufgabenerfüllung betreffen.</satz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Leitung der Koordinierungsstelle für digitale Dienste</titel>
+      <text>
+        <absatz zahl="(1)">Die Leiterin oder der Leiter der Koordinierungsstelle für digitale Dienste trifft die von der Verordnung (EU) 2022/2065 vorgesehenen Entscheidungen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Leiterin oder der Leiter der Koordinierungsstelle für digitale Dienste vertritt die Bundesrepublik Deutschland im Europäischen Gremium für digitale Dienste nach Artikel <verweis norm="Art. 61">61</verweis> der Verordnung (EU) 2022/2065 und übt das Stimmrecht aus.</satz>
+          <satz zahl="2">Die Leiterin oder der Leiter der Koordinierungsstelle für digitale Dienste kann sich hierbei gemäß Artikel <verweis norm="Art. 62">62</verweis> Absatz 1 Satz 1 der Verordnung (EU) 2022/2065 vertreten lassen.</satz>
+          <satz zahl="3">Die zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 können sich nach Maßgabe ihrer spezifischen Zuständigkeiten an der Arbeit des Gremiums nach Artikel <verweis norm="Art. 62">62</verweis> Absatz 1 Satz 3 der Verordnung (EU) 2022/2065 beteiligen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Leiterin oder der Leiter der Koordinierungsstelle für digitale Dienste steht in einem Beamtenverhältnis auf Zeit.</satz>
+          <satz zahl="2">Die Amtszeit beträgt fünf Jahre.</satz>
+          <satz zahl="3">Eine einmalige Verlängerung um fünf Jahre ist zulässig.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Leiterin oder der Leiter der Koordinierungsstelle für digitale Dienste muss zur Erfüllung ihrer oder seiner Aufgaben und zur Ausübung ihrer oder seiner Befugnisse über die erforderliche Qualifikation, Erfahrung und Sachkunde insbesondere im Bereich der Geschäftsmodelle digitaler Dienste und über Kenntnisse des Rechtsrahmens digitaler Dienste verfügen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die Leiterin oder der Leiter der Koordinierungsstelle für digitale Dienste wird nach öffentlicher Ausschreibung von der Präsidentin oder dem Präsidenten der Bundesnetzagentur gegenüber dem Bundesministerium für Wirtschaft und Klimaschutz vorgeschlagen.</satz>
+          <satz zahl="2">Bei der Ausübung seines Vorschlagsrechts handelt die Präsidentin oder der Präsident der Bundesnetzagentur unabhängig.</satz>
+          <satz zahl="3">Die Ernennung der Leiterin oder des Leiters erfolgt durch die Bundespräsidentin oder den Bundespräsidenten.</satz>
+          <satz zahl="4">Bis zur Ernennung der Leiterin oder des Leiters der Koordinierungsstelle für digitale Dienste nimmt der Präsident oder die Präsidentin der Bundesnetzagentur geschäftsführend die Aufgaben der Leitung wahr, sofern nicht durch die bisherige Leiterin oder den bisherigen Leiter der Koordinierungsstelle für digitale Dienste eine Stellvertretung der Leiterin oder des Leiters bestimmt wurde.</satz>
+          <satz zahl="5">Wird eine Bundesbeamtin oder ein Bundesbeamter zur Leiterin oder zum Leiter ernannt, ruhen für die Dauer des Beamtenverhältnisses auf Zeit die in dem Beamtenverhältnis auf Lebenszeit begründeten Rechte und Pflichten.</satz>
+          <satz zahl="6">Davon ausgenommen sind die Pflicht zur Verschwiegenheit und das Verbot, Belohnungen oder Geschenke oder sonstige Vorteile anzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(6)">Die Leiterin oder der Leiter der Koordinierungsstelle für digitale Dienste darf weder ein Unternehmen der Digitalwirtschaft innehaben noch leiten noch darf sie oder er Mitglied des Vorstandes oder des Aufsichtsrates eines Unternehmens der Digitalwirtschaft sein noch darf sie oder er einer Regierung oder einer gesetzgebenden Körperschaft des Bundes oder eines Landes angehören.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Tätigkeitsbericht</titel>
+      <text>
+        <absatz zahl="(1)">Die Koordinierungsstelle für digitale Dienste legt den nach Artikel <verweis norm="Art. 55">55</verweis> der Verordnung (EU) 2022/2065 jährlich zu erstellenden Tätigkeitsbericht den gesetzgebenden Körperschaften des Bundes vor.</absatz>
+        <absatz zahl="(2)">Der Tätigkeitsbericht enthält insbesondere folgende Angaben der Koordinierungsstelle für digitale Dienste und der weiteren nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 für die Durchsetzung der Verordnung (EU) 2022/2065 zuständigen Behörden:
+          <nummer zahl="1.">die Anzahl der eingegangenen Beschwerden gemäß Artikel <verweis norm="Art. 53">53</verweis> der Verordnung (EU) 2022/2065 und eine Übersicht über die aufgrund der Beschwerden eingeleiteten Maßnahmen,</nummer>
+          <nummer zahl="2.">die Anzahl und den Gegenstand der Anordnungen zum Vorgehen gegen rechtswidrige Inhalte und der Auskunftsanordnungen, die gemäß den Artikeln <verweis norm="Art. 9">9</verweis> und <verweis norm="Art. 10">10</verweis> der Verordnung (EU) 2022/2065 von den nationalen Justiz- oder Verwaltungsbehörden erlassen wurden,</nummer>
+          <nummer zahl="3.">die Anzahl und den Gegenstand der Ausführungen der in Nummer 2 genannten Anordnungen, wie sie der Koordinierungsstelle für digitale Dienste gemäß den Artikeln <verweis norm="Art. 9">9</verweis> und <verweis norm="Art. 10">10</verweis> der Verordnung (EU) 2022/2065 mitgeteilt wurden,</nummer>
+          <nummer zahl="4.">Angaben zu den eingesetzten personellen und finanziellen Ressourcen,</nummer>
+          <nummer zahl="5.">Anzahl der Gespräche, aufgeschlüsselt nach Datum und Namen der Organisation, die die Koordinierungsstelle für digitale Dienste mit Vertreterinnen und Vertretern von Unternehmen, Verbänden oder sonstigen Interessenvertretern im Zusammenhang mit den ihr gesetzlich zugewiesenen Aufgaben zur Durchsetzung der Verordnung (EU) 2022/2065 geführt hat,</nummer>
+          <nummer zahl="6.">Anzahl und Gegenstand der festgestellten Verstöße gegen die Verordnung (EU) 2022/2065 sowie</nummer>
+          <nummer zahl="7.">Anzahl eingeleiteter Ordnungswidrigkeitenverfahren nach § <verweis norm="§ 33">33</verweis> und weiterer eingeleiteter Maßnahmen nach § <verweis norm="§ 27">27</verweis> sowie die Höhe der festgesetzten Buß- und Zwangsgelder.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Koordinierungsstelle für digitale Dienste veröffentlicht den Tätigkeitsbericht zeitgleich mit der Vorlage nach Absatz 1 in elektronischer Form und in einem für Menschen mit Behinderungen barrierefreien Format auf ihrer Internetseite.</absatz>
+        <absatz zahl="(4)">Die nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 zuständigen Behörden teilen der Koordinierungsstelle für digitale Dienste alle Informationen gemäß Absatz 2 mit, die für die Erstellung erforderlich sind.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Zusammenarbeit der Koordinierungsstelle für digitale Dienste mit den zuständigen Behörden, Verwaltungsvereinbarung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 für die Durchsetzung der Verordnung (EU) 2022/2065 zuständigen Behörden und die Koordinierungsstelle für digitale Dienste arbeiten zur Erfüllung ihrer Aufgaben im Rahmen ihrer jeweiligen Zuständigkeiten kooperativ und vertrauensvoll zusammen.</satz>
+          <satz zahl="2">Sie teilen einander Beobachtungen und Feststellungen mit, die für die Erfüllung der beiderseitigen Aufgaben von Bedeutung sein können.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Einzelheiten der Zusammenarbeit nach Absatz 1 können in einer Verwaltungsvereinbarung näher geregelt werden.</satz>
+          <satz zahl="2">In der Verwaltungsvereinbarung kann insbesondere Folgendes geregelt werden:
+            <nummer zahl="1.">eine Koordinierung des Daten- und Informationsaustausches nach Absatz 3,</nummer>
+            <nummer zahl="2.">eine Verfahrensweise zur Entgegennahme und Weiterleitung von Beschwerden nach § <verweis norm="§ 20">20</verweis>.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Soweit es zur Aufsicht und Sanktionierung im Rahmen der Durchsetzung der Verordnung (EU) 2022/2065 sowie zur Durchführung der Aufgabe der Koordinierungsstelle für digitale Dienste als zentrale Informationsstelle nach § <verweis norm="§ 20">20</verweis> erforderlich ist, dürfen die zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 und die Koordinierungsstelle für digitale Dienste einander folgende Inhalte und Daten einschließlich personenbezogener Daten übermitteln:
+            <nummer zahl="1.">Internetinhalte sowie die zugehörigen Bestands- und Nutzungsdaten des Nutzerkontos eines digitalen Dienstes sowie</nummer>
+            <nummer zahl="2.">Nutzerbeschwerden und die jeweils zugehörige Kommunikation mit Beschwerdeführern.</nummer>
+          </satz>
+          <satz zahl="2">Die Koordinierungsstelle für digitale Dienste und die zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 dürfen die ihnen übermittelten Inhalte und Daten in ihren Aufsichts- und Sanktionsverfahren verwerten.</satz>
+          <satz zahl="3">Beweisverwertungsverbote bleiben unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Zusammenarbeit mit anderen Behörden, Einrichtung von Verbindungsschnittstellen, Verwaltungsvereinbarung</titel>
+      <text>
+        <absatz zahl="(1)">Sofern Aufgaben der Koordinierungsstelle für digitale Dienste die Prüfung der Einhaltung der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1) und sonstiger Vorschriften über den Datenschutz berühren, entscheidet die Koordinierungsstelle für digitale Dienste im Benehmen mit der zuständigen Datenschutzaufsichtsbehörde.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im Rahmen ihrer jeweiligen Zuständigkeiten arbeiten die Koordinierungsstelle für digitale Dienste und die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden mit dem Bundeskartellamt und mit der Bundesnetzagentur, soweit ihre sonstigen Aufgabenbereiche unabhängig von der Koordinierungsstelle für digitale Dienste betroffen sind, kooperativ und vertrauensvoll zusammen.</satz>
+          <satz zahl="2">Die in Satz 1 genannten Behörden können unabhängig von der jeweils gewählten Verfahrensart untereinander Informationen einschließlich Betriebs- und Geschäftsgeheimnissen austauschen, soweit dies zur Erfüllung ihrer jeweiligen Aufgaben erforderlich ist, sowie diese Informationen in ihren Verfahren verwerten.</satz>
+          <satz zahl="3">Soweit es zur Erfüllung der Aufgaben nach diesem Gesetz, nach dem Terroristische-Online-Inhalte-Bekämpfungs-Gesetz oder nach dem Gesetz gegen Wettbewerbsbeschränkungen erforderlich ist, können die in Satz 1 genannten Behörden im Rahmen des Austausches nach Satz 2 auch personenbezogene Daten austauschen und in den betreffenden Verfahren verwerten.</satz>
+          <satz zahl="4">Beweisverwertungsverbote bleiben unberührt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Im Rahmen ihrer jeweiligen Zuständigkeiten nach diesem Gesetz arbeitet die Koordinierungsstelle für digitale Dienste zur Wahrnehmung der Aufgaben nach der Verordnung (EU) 2022/2065 mit dem Bundeskriminalamt zusammen.</satz>
+          <satz zahl="2">Die Koordinierungsstelle für digitale Dienste und das Bundeskriminalamt dürfen einander Internetinhalte sowie die zugehörigen Bestands- und Nutzungsdaten des Nutzerkontos eines digitalen Dienstes sowie auf eine Meldung bezogene Verwaltungsdaten, jeweils einschließlich personenbezogener Daten übermitteln, soweit dies zur Aufsicht und Sanktionierung durch die Koordinierungsstelle für digitale Dienste im Rahmen der Durchsetzung der Verordnung (EU) 2022/2065 erforderlich ist.</satz>
+          <satz zahl="3">Die Koordinierungsstelle für digitale Dienste darf die ihr übermittelten Daten in ihren Aufsichts- und Sanktionsverfahren verwenden.</satz>
+          <satz zahl="4">Beweisverwertungsverbote bleiben unberührt.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Koordinierungsstelle für digitale Dienste und die nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 zuständigen Behörden arbeiten mit den weiteren für die Beaufsichtigung von Diensteanbietern zuständigen nationalen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 4 und mit nach Absatz 5 eingerichteten Verbindungsschnittstellen zur Erfüllung ihrer Aufgaben im Rahmen ihrer jeweiligen Zuständigkeiten kooperativ und vertrauensvoll zusammen.</satz>
+          <satz zahl="2">Die in Satz 1 genannten Behörden teilen einander Beobachtungen und Feststellungen mit, die für die Erfüllung der beiderseitigen Aufgaben von Bedeutung sein können.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Bundesministerien können innerhalb ihrer Zuständigkeitsbereiche Verbindungsschnittstellen einrichten, die bei ihnen eingehende Beschwerden an die jeweils zuständigen Behörden weiterleiten.</satz>
+          <satz zahl="2">Zur Wahrnehmung der Aufgabe als Verbindungsschnittstelle dürfen diese Nutzerbeschwerden, die einen Bereich betreffen, nach dem nach § <verweis norm="§ 12">12</verweis> Absatz 4 die gesetzliche Zuständigkeit von Landesbehörden unberührt bleibt, einschließlich enthaltener personenbezogener Daten, entgegennehmen und an die jeweils zuständige Behörde weiterleiten.</satz>
+        </absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Einzelheiten der Zusammenarbeit der Koordinierungsstelle für digitale Dienste und der nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 zuständigen Behörden mit den Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 4 und mit den Verbindungsschnittstellen nach Absatz 5 können in Verwaltungsvereinbarungen näher geregelt werden.</satz>
+          <satz zahl="2">In den Verwaltungsvereinbarungen kann insbesondere Folgendes geregelt werden:
+            <nummer zahl="1.">die Art und Weise der Zusammenarbeit,</nummer>
+            <nummer zahl="2.">die Art und Weise des Informationsaustausches nach Absatz 4 Satz 2 und</nummer>
+            <nummer zahl="3.">die Übermittlung von Anordnungen durch eine für die Beaufsichtigung von Diensteanbietern zuständige nationale Justiz- oder Verwaltungsbehörde an den Koordinator für digitale Dienste nach Artikel <verweis norm="Art. 9">9</verweis> Absatz 3 und Artikel <verweis norm="Art. 10">10</verweis> Absatz 3 der Verordnung (EU) 2022/2065.</nummer>
+          </satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Zentrale Beschwerdestelle</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Unbeschadet der Vorgaben des Artikels <verweis norm="Art. 53">53</verweis> der Verordnung (EU) 2022/2065 ist die Koordinierungsstelle für digitale Dienste über den gesamten Zeitraum des Beschwerdeverfahrens wegen einer Zuwiderhandlung gegen die Verordnung (EU) 2022/2065 Ansprechpartnerin des Beschwerdeführers (zentrale Beschwerdestelle).</satz>
+          <satz zahl="2">Die Koordinierungsstelle für digitale Dienste ist über den gesamten Zeitraum des Beschwerdeverfahrens auch zentrale Beschwerdestelle im Fall einer Weiterleitung an eine gemäß § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 zuständige Behörde, sofern der Beschwerdeführer nicht diese Behörde als Ansprechpartnerin benennt.</satz>
+          <satz zahl="3">Unbeschadet der Informationspflichten zu personenbezogenen Daten nach der Verordnung (EU) 2016/679 ist der Beschwerdeführer unverzüglich nach Feststellung der Zuständigkeit einer nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 zuständigen Behörde für eine Beschwerde über Folgendes zu informieren:
+            <nummer zahl="1.">über die Funktion der zentralen Beschwerdestelle als Ansprechpartnerin des Beschwerdeführers auch für den Fall, dass eine andere Behörde nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 für die konkrete Beschwerde zuständig ist,</nummer>
+            <nummer zahl="2.">über die Weiterleitung und den Austausch seiner Beschwerde und der folgenden Kommunikation,</nummer>
+            <nummer zahl="3.">über das Verfahren der Weiterleitung und des Austausches zwischen der zentralen Beschwerdestelle und den zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3,</nummer>
+            <nummer zahl="4.">über die Möglichkeit, die gemäß § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 zuständige Behörde als Ansprechpartnerin zu benennen.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">Zur Erfüllung ihrer Aufgaben als zentrale Beschwerdestelle hat die Koordinierungsstelle für digitale Dienste das Recht, sich von der gemäß § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 zuständigen Behörde auf Nachfrage des Beschwerdeführers jederzeit angemessen über den Stand der Beschwerde unterrichten zu lassen.</absatz>
+        <absatz zahl="(3)">Zur Erfüllung ihrer Aufgaben als zentrale Beschwerdestelle richtet die Koordinierungsstelle für digitale Dienste ein Beschwerdemanagementsystem ein, das leicht zugänglich und benutzerfreundlich ist und die Einreichung hinreichend präziser und angemessen begründeter Beschwerden ermöglicht.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Beirat</titel>
+      <text>
+        <absatz zahl="(1)">Bei der Koordinierungsstelle für digitale Dienste wird ein Beirat eingerichtet.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Beirat besteht aus den folgenden 16 Mitgliedern:
+            <nummer zahl="1.">vier Vertreterinnen und Vertreter der Wissenschaft,</nummer>
+            <nummer zahl="2.">acht Vertreterinnen und Vertreter der Zivilgesellschaft, einschließlich Verbraucherverbänden, und</nummer>
+            <nummer zahl="3.">vier Vertreterinnen und Vertreter von Wirtschaftsverbänden.</nummer>
+          </satz>
+          <satz zahl="2">Unternehmen können nicht Mitglieder des Beirats sein.</satz>
+          <satz zahl="3">Die Vertreterinnen und Vertreter sollen hinsichtlich der Art und Weise der Tätigkeit digitaler Dienste über besondere rechtliche, wirtschaftswissenschaftliche, sozialpolitische oder technologische Erfahrungen oder über ausgewiesene einschlägige wissenschaftliche Kenntnisse verfügen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Beirat hat die Aufgabe,
+          <nummer zahl="1.">die Koordinierungsstelle für digitale Dienste und die weiteren zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 in grundsätzlichen Fragen der Anwendung und Durchsetzung der Verordnung (EU) 2022/2065 zu beraten,</nummer>
+          <nummer zahl="2.">der Koordinierungsstelle für digitale Dienste und den weiteren zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 allgemeine Empfehlungen zur wirkungsvollen und einheitlichen Durchführung der Verordnung (EU) 2022/2065 vorzuschlagen und</nummer>
+          <nummer zahl="3.">wissenschaftliche Fragestellungen, insbesondere auch zum Umgang mit Daten, an die Koordinierungsstelle für digitale Dienste und die weiteren zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3 heranzutragen.</nummer>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Mitglieder des Beirats werden vom Deutschen Bundestag vorgeschlagen und für die Dauer der Wahlperiode des Deutschen Bundestages vom Bundesministerium für Wirtschaft und Klimaschutz im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr berufen.</satz>
+          <satz zahl="2">Sie bleiben nach Beendigung der Wahlperiode des Deutschen Bundestages noch so lange im Amt, bis die neuen Mitglieder berufen worden sind.</satz>
+          <satz zahl="3">Die Mitglieder des Beirats können auf ihre Mitgliedschaft verzichten.</satz>
+          <satz zahl="4">Der Verzicht ist gegenüber dem Bundesministerium für Wirtschaft und Klimaschutz schriftlich oder elektronisch zu erklären.</satz>
+          <satz zahl="5">Hierüber ist das Bundesministerium für Digitales und Verkehr vom Bundesministerium für Wirtschaft und Klimaschutz zu unterrichten.</satz>
+          <satz zahl="6">Scheidet ein Mitglied vorzeitig aus, so ist unverzüglich an seiner Stelle ein neues Mitglied zu berufen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Mitglieder des Beirats sind in der Ausübung ihrer Tätigkeit im Beirat unabhängig, unterliegen keinen Weisungen und sind ausschließlich dem öffentlichen Interesse verpflichtet.</absatz>
+        <absatz zahl="(6)">Der Beirat gibt sich eine Geschäftsordnung.</absatz>
+        <absatz zahl="(7)">Der Beirat wählt nach Maßgabe seiner Geschäftsordnung aus seiner Mitte ein vorsitzendes und ein stellvertretendes vorsitzendes Mitglied.</absatz>
+        <absatz zahl="(8)">
+          <satz zahl="1">Für den Beirat unterhält die Bundesnetzagentur eine Geschäftsstelle.</satz>
+          <satz zahl="2">Diese Geschäftsstelle muss angemessen ausgestattet werden.</satz>
+        </absatz>
+        <absatz zahl="(9)">Die Mitglieder des Beirats erhalten Ersatz von Reisekosten und ein angemessenes Sitzungsgeld, das das Bundesministerium für Wirtschaft und Klimaschutz im Benehmen mit dem Bundesministerium für Digitales und Verkehr festsetzt.</absatz>
+        <absatz zahl="(10)">
+          <satz zahl="1">Der Beirat soll mindestens einmal im Vierteljahr zu einer Sitzung zusammentreten.</satz>
+          <satz zahl="2">Sitzungen sind anzuberaumen, wenn die Koordinierungsstelle für digitale Dienste oder mindestens drei Mitglieder die Einberufung beantragen.</satz>
+          <satz zahl="3">Die oder der Vorsitzende des Beirats kann jederzeit eine Sitzung anberaumen.</satz>
+          <satz zahl="4">Der Beirat kann andere Einrichtungen und Gruppen im Rahmen seiner Tätigkeit in geeigneter Form einbeziehen.</satz>
+        </absatz>
+        <absatz zahl="(11)">
+          <satz zahl="1">Die Sitzungen sind öffentlich, soweit der Beirat nach Maßgabe seiner Geschäftsordnung nichts anderes beschließt.</satz>
+          <satz zahl="2">Die schriftlichen Dokumente des Beirats wie Berichte, Empfehlungen, Gutachten und Positionspapiere sind entsprechend den Vorgaben für die Koordinierungsstelle für digitale Dienste nach § <verweis norm="§ 17">17</verweis> Absatz 3 frei zugänglich auf der Internetseite der Koordinierungsstelle für digitale Dienste zu veröffentlichen, soweit Betriebs- und Geschäftsgeheimnisse von betroffenen Unternehmen gewahrt werden und die Dokumente keine vertraulichen Informationen oder Informationen aus laufenden Verfahren betreffen.</satz>
+        </absatz>
+        <absatz zahl="(12)">
+          <satz zahl="1">Die Leiterin oder der Leiter der Koordinierungsstelle für digitale Dienste oder die Stellvertretung nimmt an den Sitzungen teil.</satz>
+          <satz zahl="2">Sie oder er muss während der Sitzung jederzeit gehört werden.</satz>
+          <satz zahl="3">Der Beirat kann die Anwesenheit der Leiterin oder des Leiters der Koordinierungsstelle für digitale Dienste verlangen, wenn die Stellvertretung der Leiterin oder des Leiters verhindert ist.</satz>
+        </absatz>
+        <absatz zahl="(13)">Der Beirat berichtet dem Deutschen Bundestag jährlich über seine Tätigkeit nach Absatz 3 sowie im Hinblick auf die Zusammenarbeit mit der Koordinierungsstelle für digitale Dienste und den anderen zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 und 3.</absatz>
+        <absatz zahl="(14)">
+          <satz zahl="1">Die Koordinierungsstelle für digitale Dienste und die anderen zuständigen Behörden nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und 3 informieren den Beirat auf Verlangen über den Tätigkeitsbericht nach § <verweis norm="§ 17">17</verweis> hinaus über ihre Tätigkeiten.</satz>
+          <satz zahl="2">Dabei sind das Berufsgeheimnis nach Artikel <verweis norm="Art. 84">84</verweis> der Verordnung (EU) 2022/2065 sowie Betriebs- und Geschäftsgeheimnisse zu wahren.</satz>
+          <satz zahl="3">Die Information erfolgt in der Regel in den Sitzungen des Beirats.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Teil 6</bezeichnung>
+      <titel>Sonstige Zuständigkeiten</titel>
+    </gliederung>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Durchführung der Verordnung (EU) 2019/1150</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bundesnetzagentur ist zuständige Behörde für die Durchführung der Verordnung (EU) 2019/1150 in der Fassung vom 20. Juni 2019, wenn Anbieter ihre Online-Vermittlungsdienste oder Online-Suchmaschinen gewerblichen Nutzern oder Nutzern mit Unternehmenswebseite bereitstellen oder zur Bereitstellung anbieten, die ihre Niederlassung oder ihren Wohnsitz in der Bundesrepublik Deutschland haben und die über diese Online-Vermittlungsdienste oder Online-Suchmaschinen Waren oder Dienstleistungen Verbrauchern, die sich in der Europäischen Union befinden, anbieten.</satz>
+          <satz zahl="2">Satz 1 gilt unabhängig vom Niederlassungsort oder Sitz der Anbieter dieser Dienste und unabhängig vom ansonsten anzuwendenden Recht.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Bundesnetzagentur ist befugt, Organisationen, Verbände und öffentliche Stellen mit Sitz in Deutschland nach Artikel <verweis norm="Art. 14">14</verweis> der Verordnung (EU) 2019/1150 zu benennen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Bundesnetzagentur und das Bundeskartellamt arbeiten kooperativ und vertrauensvoll zusammen.</satz>
+          <satz zahl="2">Auf Anfrage übermitteln sie im Rahmen der jeweils geltenden Rechtsvorschriften einander Informationen, die für die Erfüllung ihrer jeweiligen Aufgaben erforderlich sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22a">
+      <bezeichnung>§ 22a</bezeichnung>
+      <titel>Durchführung der Verordnung (EU) 2024/1028</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die einheitliche digitale Zugangsstelle nach Artikel <verweis norm="Art. 10">10</verweis> Absatz 1 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 wird bei der Bundesnetzagentur eingerichtet und betrieben.</satz>
+          <satz zahl="2">Die einheitliche digitale Zugangsstelle darf die von Online-Plattformen für die kurzfristige Vermietung von Unterkünften nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 5 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 bereitgestellten Tätigkeitsdaten nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 12 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024, Registrierungsnummern nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 7 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 sowie die genauen Anschriften der Einheiten nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 1 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 und die URL der Angebote nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 10 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 automatisch, vorübergehend und transient verarbeiten, soweit dies zwingend erforderlich ist, um den in Artikel <verweis norm="Art. 12">12</verweis> Absatz 1 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 genannten Behörden Zugang zu den genannten Daten zu ermöglichen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Nationaler Koordinator nach Artikel <verweis norm="Art. 11">11</verweis> Absatz 1 Satz 1 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 ist die Bundesnetzagentur.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die nach Landesrecht zuständigen Behörden derjenigen Länder, die Registrierungsverfahren nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 8 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 eingeführt haben, erstellen und aktualisieren für ihr Hoheitsgebiet die Listen nach Artikel <verweis norm="Art. 12">12</verweis> Absatz 1 und nach Artikel <verweis norm="Art. 13">13</verweis> Absatz 1 Buchstabe a und b der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 und übermitteln sie der einheitlichen digitalen Zugangsstelle.</satz>
+          <satz zahl="2">Die einheitliche digitale Zugangsstelle veröffentlicht diese Listen frei zugänglich auf ihrer Internetseite und aktualisiert diese Listen regelmäßig.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die nach Landesrecht für die Registrierungsverfahren nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 8 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 zuständigen Behörden erfassen je Einheit nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 1 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024
+          <nummer zahl="1.">die Gemeinde nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 13 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024, in der die Einheit angesiedelt ist, sowie</nummer>
+          <nummer zahl="2.">die Höchstzahl der Schlafgelegenheiten, über die die Einheit verfügt.</nummer>
+        </absatz>
+        <absatz zahl="(5)">Die nach Landesrecht für die Registrierungsverfahren nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 8 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 zuständigen Behörden ermöglichen der einheitlichen digitalen Zugangsstelle über eine technische Schnittstelle den Zugang zu den gemäß Absatz 4 erfassten Daten sowie zu der für die jeweilige Einheit nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 1 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 erteilten Registrierungsnummer nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 7 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024. Die einheitliche digitale Zugangsstelle ist befugt, die Daten nach Absatz 4 und die Registrierungsnummer nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 7 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 zu dem in Absatz 6 genannten Zweck bei den nach Landesrecht zuständigen Behörden abzurufen.</absatz>
+        <absatz zahl="(6)">Die einheitliche digitale Zugangsstelle stellt den Statistischen Ämtern des Bundes und derjenigen Länder, die Registrierungsverfahren nach Artikel <verweis norm="Art. 3">3</verweis> Nummer 8 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 eingeführt haben, sowie Eurostat monatlich die in Artikel <verweis norm="Art. 12">12</verweis> Absatz 4 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 genannten Daten automatisiert über eine technische Schnittstelle bereit.</absatz>
+      </text>
+    </norm>
+    <norm id="22b">
+      <bezeichnung>§ 22b</bezeichnung>
+      <titel>Behörden zur Durchsetzung von Pflichten nach der Verordnung (EU) 2024/1028</titel>
+      <text>
+        <absatz zahl="(1)">Zuständige Behörde nach Artikel <verweis norm="Art. 15">15</verweis> Absatz 2 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 für die Durchsetzung des Artikels <verweis norm="Art. 7">7</verweis> Absatz 2 und 3 sowie des Artikels <verweis norm="Art. 9">9</verweis> der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 ist die Bundesnetzagentur.</absatz>
+        <absatz zahl="(2)">Zuständige Behörde nach Artikel <verweis norm="Art. 15">15</verweis> Absatz 1 Satz 1 der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 in Verbindung mit Artikel <verweis norm="Art. 49">49</verweis> Absatz 2 Satz 1 der Verordnung (EU) 2022/2065 in der Fassung vom 19. Oktober 2022 ist die Koordinierungsstelle für digitale Dienste nach § <verweis norm="§ 14">14</verweis> Absatz 1.</absatz>
+      </text>
+    </norm>
+    <norm id="22c">
+      <bezeichnung>§ 22c</bezeichnung>
+      <titel>Durchführung der Verordnung (EU) 2018/302 und Durchsetzung des Verbots diskriminierender Bestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Bundesnetzagentur ist zuständige Behörde
+          <nummer zahl="1.">nach Artikel <verweis norm="Art. 7">7</verweis> Absatz 1 der Verordnung (EU) 2018/302 in der Fassung vom 28. Februar 2018,</nummer>
+          <nummer zahl="2.">nach Artikel <verweis norm="Art. 8">8</verweis> der Verordnung (EU) 2018/302 in der Fassung vom 28. Februar 2018 und</nummer>
+          <nummer zahl="3.">für die Durchsetzung des Verbots nach Absatz 2.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Dienstleistungserbringer dürfen keine allgemeinen Bedingungen für den Zugang zu einer Dienstleistung bekannt machen, die diskriminierende Bestimmungen enthalten, die auf der Staatsangehörigkeit oder dem Wohnsitz des Dienstleistungsempfängers beruhen.</satz>
+          <satz zahl="2">Dies gilt nicht für Unterschiede bei den Zugangsbedingungen, die unmittelbar durch objektive Kriterien gerechtfertigt sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Verbindungsstelle nach Artikel 19 Absatz 2 der Richtlinie 2000/31/EG</titel>
+      <text>Die Bundesnetzagentur ist zuständige Verbindungsstelle nach Artikel <verweis norm="Art. 19">19</verweis> Absatz 2 der Richtlinie über den elektronischen Geschäftsverkehr.</text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Teil 7</bezeichnung>
+      <titel>Befugnisse und Verfahren</titel>
+    </gliederung>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Ermittlungen</titel>
+      <text>
+        <absatz zahl="(1)">Im Rahmen der Ausübung der Befugnisse gemäß Artikel <verweis norm="Art. 51">51</verweis> Absatz 1 der Verordnung (EU) 2022/2065 dürfen die Koordinierungsstelle für digitale Dienste und die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden alle Ermittlungen führen und alle Beweise erheben, die erforderlich sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für den Beweis durch Augenschein, Zeugen und Sachverständige sind § <verweis norm="§ 372">372</verweis> Absatz 1, die §§ <verweis norm="§ 376">376</verweis> bis <verweis norm="§ 378">378</verweis>, <verweis norm="§ 380">380</verweis> bis <verweis norm="§ 387">387</verweis>, <verweis norm="§ 390">390</verweis>, <verweis norm="§ 395">395</verweis> bis <verweis norm="§ 397">397</verweis>, <verweis norm="§ 398">398</verweis> Absatz 1 und die §§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 401">401</verweis>, <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 402">402</verweis>, <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 404">404</verweis>, <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 404a">404a</verweis>, <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 406">406</verweis> bis <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 409">409</verweis>, <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 411">411</verweis> bis <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 414">414</verweis> der Zivilprozessordnung entsprechend anzuwenden; Haft darf nicht verhängt werden.</satz>
+          <satz zahl="2">Für die Entscheidung über die Beschwerde ist das Oberlandesgericht zuständig.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Über die Aussagen der Zeuginnen und Zeugen sowie über die Aussagen der Sachverständigen soll ein Protokoll erstellt werden.</satz>
+          <satz zahl="2">Das Protokoll ist von der ermittelnden Person der zuständigen Behörde und, wenn ein Urkundsbeamter zugezogen ist, auch von diesem zu unterschreiben.</satz>
+          <satz zahl="3">Das Protokoll soll Ort und Tag der Verhandlung sowie die Namen der Mitwirkenden und Beteiligten enthalten.</satz>
+          <satz zahl="4">Das Protokoll ist den Zeuginnen und Zeugen sowie den Sachverständigen zur Genehmigung vorzulesen oder zur eigenen Durchsicht vorzulegen.</satz>
+          <satz zahl="5">Die erteilte Genehmigung ist zu vermerken und von den Betreffenden zu unterschreiben.</satz>
+          <satz zahl="6">Unterbleibt die Unterschrift, so ist der Grund hierfür anzugeben.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Koordinierungsstelle für digitale Dienste und die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden können das Amtsgericht um die Beeidigung von Zeuginnen und Zeugen ersuchen, wenn sie die Beeidigung zur Herbeiführung einer wahrheitsgemäßen Aussage für notwendig erachten.</satz>
+          <satz zahl="2">Über die Beeidigung entscheidet das Gericht.</satz>
+        </absatz>
+        <absatz zahl="(5)">Sofern die Ermittlungen ergeben haben, dass ein Anbieter von Vermittlungsdiensten gegen Auflagen oder Anordnungen der Koordinierungsstelle für digitale Dienste oder der nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden verstoßen hat, hat der Anbieter der Koordinierungsstelle für digitale Dienste oder den nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden die Aufwendungen für diese Ermittlungen einschließlich ihrer Auslagen für Sachverständige zu erstatten.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Auskunftserteilung und Durchsuchungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die in Artikel <verweis norm="Art. 51">51</verweis> Absatz 1 Buchstabe a und c der Verordnung (EU) 2022/2065 genannten Personen sind verpflichtet, auf Verlangen der Koordinierungsstelle für digitale Dienste oder der nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden die betreffenden Informationen zur Verfügung zu stellen.</satz>
+          <satz zahl="2">Die in Artikel <verweis norm="Art. 51">51</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2022/2065 genannten Personen sind verpflichtet, die Prüfung der geschäftlichen Unterlagen sowie das Betreten der in Artikel <verweis norm="Art. 51">51</verweis> Absatz 1 Buchstabe b der Verordnung (EU) 2022/2065 genannten Räumlichkeiten während der üblichen Geschäftszeiten zu dulden.</satz>
+          <satz zahl="3">Bei juristischen Personen, Gesellschaften oder nicht rechtsfähigen Vereinen gelten die Verpflichtungen nach den Sätzen 1 und 2 für die nach Gesetz oder Satzung zur Vertretung berufenen Personen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die nach Absatz 1 zur Information Verpflichteten können die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder Personen nach § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 383">383</verweis> Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Personen, die mit der Durchführung von Nachprüfungen beauftragt werden, dürfen die Büro- und Geschäftsräume von Unternehmen sowie von Vereinigungen von Unternehmen während der üblichen Geschäftszeiten betreten.</satz>
+          <satz zahl="2">Durchsuchungen dürfen nur auf Anordnung des Amtsgerichts, in dessen Bezirk die Durchsuchungen erfolgen sollen, vorgenommen werden.</satz>
+          <satz zahl="3">Auf die Anfechtung einer solchen Anordnung sind die §§ <verweis norm="§ 306">306</verweis> bis <verweis norm="§ 310">310</verweis> und § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 311a">311a</verweis> der Strafprozessordnung entsprechend anzuwenden.</satz>
+          <satz zahl="4">Bei Gefahr im Verzug dürfen die Personen, die die Nachprüfung durchführen, während der Geschäftszeit die erforderlichen Durchsuchungen ohne richterliche Anordnung vornehmen.</satz>
+          <satz zahl="5">An Ort und Stelle ist von ihnen ein Protokoll über die Durchsuchung und ihr wesentliches Ergebnis zu erstellen, aus dem sich, falls keine richterliche Anordnung ergangen ist, auch die Tatsachen ergeben, die zur Annahme einer Gefahr im Verzug geführt haben.</satz>
+          <satz zahl="6">Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 13">13</verweis> Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Beschlagnahme</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Koordinierungsstelle für digitale Dienste oder die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden können Gegenstände, die als Beweismittel für die Ermittlung von Bedeutung sein können, beschlagnahmen.</satz>
+          <satz zahl="2">Die Beschlagnahme ist den davon Betroffenen unverzüglich bekannt zu geben.</satz>
+          <satz zahl="3">Die Koordinierungsstelle für digitale Dienste oder die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden haben innerhalb von drei Tagen die gerichtliche Bestätigung des Amtsgerichts, in dessen Bezirk die Beschlagnahme stattgefunden hat, zu beantragen, wenn bei der Beschlagnahme
+            <nummer zahl="1.">weder der davon Betroffene noch ein erwachsener Angehöriger des Betroffenen anwesend war oder</nummer>
+            <nummer zahl="2.">der Betroffene und im Fall seiner Abwesenheit ein erwachsener Angehöriger des Betroffenen gegen die Beschlagnahme ausdrücklich Widerspruch erhoben hat.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Betroffene kann jederzeit eine gerichtliche Entscheidung beantragen.</satz>
+          <satz zahl="2">Hierüber ist er zu belehren.</satz>
+          <satz zahl="3">Über den Antrag entscheidet das nach Absatz 1 Satz 3 zuständige Gericht.</satz>
+          <satz zahl="4">Gegen die gerichtliche Entscheidung ist die Beschwerde zulässig.</satz>
+          <satz zahl="5">Die §§ <verweis norm="§ 306">306</verweis> bis <verweis norm="§ 310">310</verweis> und § <verweis gesetz="StPO" normgeber="de-bund" norm="§ 311a">311a</verweis> der Strafprozessordnung gelten entsprechend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Durchsetzung von Verpflichtungen</titel>
+      <text>
+        <absatz zahl="(1)">Für die Ausübung der Befugnisse gemäß Artikel <verweis norm="Art. 51">51</verweis> Absatz 2 der Verordnung (EU) 2022/2065 durch die Koordinierungsstelle für digitale Dienste und die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden gelten die Maßgaben der Absätze 2 und 3.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Stellt die Koordinierungsstelle für digitale Dienste oder eine nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständige Behörde fest, dass ein Anbieter von Vermittlungsdiensten seine Verpflichtungen nach der Verordnung (EU) 2022/2065 oder nach § <verweis norm="§ 25">25</verweis> Absatz 1 nicht erfüllt, so fordert sie den Anbieter von Vermittlungsdiensten auf,
+            <nummer zahl="1.">innerhalb einer angemessenen Frist zur Nichterfüllung der Verpflichtung Stellung zu nehmen und</nummer>
+            <nummer zahl="2.">innerhalb einer angemessenen Frist oder unverzüglich der Nichterfüllung der Verpflichtung abzuhelfen.</nummer>
+          </satz>
+          <satz zahl="2">Das Abhilfeverlangen nach Satz 1 Nummer 2 kann nur gleichzeitig mit der Anordnung nach Absatz 3 angefochten werden.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Koordinierungsstelle für digitale Dienste oder die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden können die erforderlichen Maßnahmen anordnen, um die Einhaltung der Verpflichtungen sicherzustellen, wenn der Anbieter von Vermittlungsdiensten dem Abhilfeverlangen nach Absatz 2 Nummer 2 nicht innerhalb der gesetzten Frist nachkommt.</satz>
+          <satz zahl="2">Bei der Anordnung ist dem Anbieter von Vermittlungsdiensten eine angemessene Frist zu setzen, um den Maßnahmen entsprechen zu können.</satz>
+        </absatz>
+        <absatz zahl="(4)">Zur Durchsetzung der Anordnungen der Koordinierungsstelle für digitale Dienste und der nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden nach Artikel <verweis norm="Art. 51">51</verweis> Absatz 2 und 3 der Verordnung (EU) 2022/2065 in Verbindung mit den Absätzen 1 und 2 kann nach Maßgabe des Verwaltungsvollstreckungsgesetzes ein Zwangsgeld von bis zu 5 Prozent des durchschnittlichen weltweiten Tagesumsatzes oder der durchschnittlichen weltweiten Tageseinnahmen des Diensteanbieters im vorangegangenen Geschäftsjahr, berechnet ab dem in der Androhung genannten Datum, festgesetzt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Information der Öffentlichkeit</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Koordinierungsstelle für digitale Dienste und die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden können der Öffentlichkeit fortlaufend über ihre Tätigkeit sowie über die Lage und Entwicklung auf ihrem Aufgabengebiet berichten.</satz>
+          <satz zahl="2">Dazu können sie auf ihrer Internetseite und in sonstiger Weise jegliche Informationen über ihre Tätigkeit veröffentlichen, die insbesondere für Verbraucher oder sonstige Marktteilnehmer Bedeutung haben können.</satz>
+        </absatz>
+        <absatz zahl="(2)">Sofern die Koordinierungsstelle für digitale Dienste und die nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden über von ihnen geführte Verfahren oder über getroffene Anordnungen, Maßnahmen oder Bußgeldentscheidungen informieren, kann die Information Einzelheiten zum festgestellten Verstoß sowie Angaben zu den Beteiligten des Verfahrens enthalten, soweit davon keine personenbezogenen Daten betroffen sind.</absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 gelten entsprechend für die Bundesnetzagentur, sofern diese nach § <verweis norm="§ 22">22</verweis>, § <verweis norm="§ 22b">22b</verweis> Absatz 1 oder § <verweis norm="§ 22c">22c</verweis> Absatz 1 zuständig ist.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Sofern die Bundesnetzagentur nach § <verweis norm="§ 22">22</verweis> Absatz 1 oder nach § <verweis norm="§ 22c">22c</verweis> Absatz 1 zuständig ist, kann sie nach § <verweis norm="§ 30">30</verweis> Absatz 4 erhaltene Zusagen, einen Verstoß einzustellen, veröffentlichen.</satz>
+          <satz zahl="2">Dies kann auch die Offenlegung der Identität des für den Verstoß verantwortlichen Unternehmens unter Wahrung des Schutzes personenbezogener Daten im Übrigen umfassen.</satz>
+          <satz zahl="3">Soweit bei der Veröffentlichung einer Zusage durch die Offenlegung der Identität des für den Verstoß verantwortlichen Unternehmens personenbezogene Daten betroffen sind, ist die Veröffentlichung der Zusage in der Regel nach spätestens 12 Monaten zu löschen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Maßnahmen nach Artikel 51 Absatz 3 der Verordnung (EU) 2022/2065</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zuständige Justizbehörde nach Artikel <verweis norm="Art. 51">51</verweis> Absatz 3 Unterabsatz 1 Buchstabe b der Verordnung (EU) 2022/2065 ist das Amtsgericht, in dessen Bezirk die Koordinierungsstelle für digitale Dienste ihren Sitz hat.</satz>
+          <satz zahl="2">Sofern in diesem Gesetz oder in der Verordnung (EU) 2022/2065 nicht etwas Abweichendes bestimmt ist, sind die allgemeinen Vorschriften des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die §§ <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 49">49</verweis> bis <verweis gesetz="FamFG" normgeber="de-bund" norm="§ 57">57</verweis> des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sind nicht anzuwenden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Maßnahmen nach Artikel <verweis norm="Art. 51">51</verweis> Absatz 3 Unterabsatz 1 Buchstabe b der Verordnung (EU) 2022/2065 darf das Gericht nur auf Antrag der Koordinierungsstelle für digitale Dienste oder der nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 dieses Gesetzes zuständigen Behörden anordnen.</satz>
+          <satz zahl="2">Der Antrag ist zu begründen.</satz>
+          <satz zahl="3">Die Begründung hat folgende Angaben zu enthalten:
+            <nummer zahl="1.">Angaben über das Vorliegen der Voraussetzungen einer Anordnung nach Artikel <verweis norm="Art. 51">51</verweis> Absatz 3 Unterabsatz 1 Buchstabe b der Verordnung (EU) 2022/2065,</nummer>
+            <nummer zahl="2.">Angaben über die begehrte Einschränkung, insbesondere, ob eine Einschränkung des Zugangs oder die Einschränkung der Online-Schnittstelle begehrt wird,</nummer>
+            <nummer zahl="3.">die Angabe, ob der Antrag auf Verlangen der Europäischen Kommission gestellt wird,</nummer>
+            <nummer zahl="4.">gegebenenfalls die Angabe, weshalb begehrt wird, den Geltungszeitraum von vier Wochen durch die antragstellende Behörde für eine Höchstzahl von weiteren Zeiträumen nach Artikel <verweis norm="Art. 51">51</verweis> Absatz 3 Unterabsatz 3 der Verordnung (EU) 2022/2065 verlängern zu dürfen.</nummer>
+          </satz>
+          <satz zahl="4">Die Angaben nach Satz 3 Nummer 1 sind glaubhaft zu machen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Befugnisse der Bundesnetzagentur</titel>
+      <text>
+        <absatz zahl="(1)">Für die Wahrnehmung der Befugnisse der Bundesnetzagentur als zuständige Behörde nach den §§ <verweis norm="§ 22">22</verweis>, <verweis norm="§ 22b">22b</verweis> Absatz 1 und § <verweis norm="§ 22c">22c</verweis> Absatz 1 gelten § <verweis norm="§ 202">202</verweis> Absatz 1, 2 und 5, § <verweis norm="§ 203">203</verweis> Absatz 1 Satz 1, Absatz 2 Satz 1 und Absatz 6 Satz 1 und 3 bis 7 sowie die §§ <verweis gesetz="TKG" normgeber="de-bund" norm="§ 204">204</verweis> bis <verweis gesetz="TKG" normgeber="de-bund" norm="§ 207">207</verweis> des Telekommunikationsgesetzes entsprechend.</absatz>
+        <absatz zahl="(2)">Sofern die Bundesnetzagentur nach § <verweis norm="§ 22">22</verweis> zuständig ist, gilt zusätzlich zu Absatz 1 § <verweis gesetz="TKG" normgeber="de-bund" norm="§ 202">202</verweis> Absatz 4 des Telekommunikationsgesetzes entsprechend.</absatz>
+        <absatz zahl="(3)">Sofern die Bundesnetzagentur nach § <verweis norm="§ 22c">22c</verweis> Absatz 1 zuständig ist, kann sie im Rahmen ihrer Befugnisse nach Absatz 1 Waren und Dienstleistungen als Testeinkäufe erwerben, erforderlichenfalls mit verdeckter Identität.</absatz>
+        <absatz zahl="(4)">Sofern die Bundesnetzagentur nach § <verweis norm="§ 22">22</verweis> Absatz 1, § <verweis norm="§ 22b">22b</verweis> Absatz 1 oder § <verweis norm="§ 22c">22c</verweis> Absatz 1 zuständig ist, kann sie
+          <nummer zahl="1.">bei einem Verstoß von Anbietern von Online-Vermittlungsdiensten oder Anbietern von Online-Suchmaschinen gegen ihre Verpflichtungen nach der Verordnung (EU) 2019/1150 in der Fassung vom 20. Juni 2019, von Anbietern gegen ihre Verpflichtungen nach der Verordnung (EU) 2018/302 in der Fassung vom 28. Februar 2018, von Dienstleistungserbringern gegen ihre Verpflichtungen nach § <verweis norm="§ 22c">22c</verweis> Absatz 2 Satz 1 oder von Anbietern von Online-Plattformen für die kurzfristige Vermietung von Unterkünften gegen ihre Verpflichtungen nach Artikel <verweis norm="Art. 7">7</verweis> Absatz 2 und 3 und Artikel <verweis norm="Art. 9">9</verweis> der Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 Zusagen der verantwortlichen Unternehmen in Bezug auf die Einhaltung dieser Verpflichtungen annehmen und diese Zusagen für bindend erklären,</nummer>
+          <nummer zahl="2.">von den in Nummer 1 genannten Unternehmen auf deren Initiative zusätzliche Zusagen entgegennehmen oder verantwortliche Unternehmen zu Zusagen auffordern, um einem von einem Verstoß nach Nummer 1 Betroffenen angemessene Abhilfe anzubieten, sowie</nummer>
+          <nummer zahl="3.">die verantwortlichen Unternehmen verpflichten, ihre Zusagen nach den Nummern 1 und 2 zu erfüllen.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Rechtsbehelfe</titel>
+      <text>
+        <absatz zahl="(1)">Widerspruch und Anfechtungsklagen gegen Verwaltungsakte der Koordinierungsstelle für digitale Dienste und der nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden zum Vollzug der Verordnung (EU) 2022/2065 haben keine aufschiebende Wirkung.</absatz>
+        <absatz zahl="(2)">Absatz 1 gilt entsprechend für die Bundesnetzagentur, sofern diese nach § <verweis norm="§ 22">22</verweis>, § <verweis norm="§ 22b">22b</verweis> Absatz 1 oder § <verweis norm="§ 22c">22c</verweis> Absatz 1 zuständig ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Bei Rechtsbehelfen gegen eine Entscheidung der Bundesnetzagentur als zuständige Behörde nach § <verweis norm="§ 22c">22c</verweis> Absatz 1 gelten die §§ <verweis norm="§ 13">13</verweis> bis <verweis norm="§ 28">28</verweis> des EU-Verbraucherschutzdurchführungsgesetzes vom 21. Dezember 2006 (BGBl. I S. 3367), das zuletzt durch Artikel <verweis norm="Art. 18">18</verweis> des Gesetzes vom 15. Juli 2024 (BGBl. 2024 I Nr. 236) geändert worden ist, entsprechend, sofern die Bundesnetzagentur die Entscheidung nach § <verweis norm="§ 28">28</verweis> Absatz 3 oder nach § <verweis norm="§ 30">30</verweis> Absatz 1 in Verbindung mit § <verweis norm="§ 202">202</verweis> Absatz 1, 2 oder 5 oder in Verbindung mit § <verweis gesetz="TKG" normgeber="de-bund" norm="§ 207">207</verweis> des Telekommunikationsgesetzes trifft.</satz>
+          <satz zahl="2">Im Übrigen bleiben bei Entscheidungen nach Satz 1 die Vorschriften nach Absatz 2 und die Vorschriften über Rechtsbehelfe bei Verwaltungsmaßnahmen unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Verwaltungsverfahren</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Entscheidungen der Koordinierungsstelle für digitale Dienste und Entscheidungen der nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden sind zu begründen.</satz>
+          <satz zahl="2">Sie sind mit der Begründung und einer Belehrung über den zulässigen Rechtsbehelf den Beteiligten bekannt zu geben.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Entscheidungen der Koordinierungsstelle für digitale Dienste und Entscheidungen der nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörden in Form von Allgemeinverfügungen sind öffentlich bekannt zu geben.</satz>
+          <satz zahl="2">Die öffentliche Bekanntgabe wird dadurch bewirkt, dass
+            <nummer zahl="1.">die vollständige Entscheidung auf der Internetseite der Koordinierungsstelle für digitale Dienste oder der jeweils anderen nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 und Absatz 3 zuständigen Behörde veröffentlicht wird und</nummer>
+            <nummer zahl="2.">Folgendes im elektronischen Bundesanzeiger bekannt gemacht wird:
+              <litera buchstabe="a)">der verfügende Teil der Allgemeinverfügung,</litera>
+              <litera buchstabe="b)">die Rechtsbehelfsbelehrung und</litera>
+              <litera buchstabe="c)">ein Hinweis auf die Veröffentlichung der vollständigen Entscheidung auf der jeweiligen Internetseite.</litera>
+            </nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">Die Absätze 1 und 2 gelten entsprechend für die Bundesnetzagentur, sofern diese nach § <verweis norm="§ 22">22</verweis>, § <verweis norm="§ 22b">22b</verweis> Absatz 1 oder § <verweis norm="§ 22c">22c</verweis> Absatz 1 zuständig ist.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>Teil 8</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+    </gliederung>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Ordnungswidrig handelt, wer absichtlich entgegen § <verweis norm="§ 6">6</verweis> Absatz 2 Satz 1 den Absender oder den kommerziellen Charakter der Nachricht verschleiert oder verheimlicht.</absatz>
+        <absatz zahl="(2)">Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+          <nummer zahl="1.">entgegen § <verweis norm="§ 5">5</verweis> Absatz 1 eine Information nicht, nicht richtig oder nicht vollständig verfügbar hält,</nummer>
+          <nummer zahl="2.">entgegen § <verweis norm="§ 10">10</verweis> Absatz 1 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt,</nummer>
+          <nummer zahl="2a.">entgegen § <verweis norm="§ 22c">22c</verweis> Absatz 2 Satz 1 eine allgemeine Bedingung bekannt macht,</nummer>
+          <nummer zahl="3.">entgegen
+            <litera buchstabe="a)">§ <verweis norm="§ 25">25</verweis> Absatz 1 Satz 1, auch in Verbindung mit Satz 3, oder</litera>
+            <litera buchstabe="b)">§ <verweis norm="§ 30">30</verweis> Absatz 1 in Verbindung mit § <verweis gesetz="TKG" normgeber="de-bund" norm="§ 203">203</verweis> Absatz 1 Satz 1 des Telekommunikationsgesetzes</litera>
+            <zeilenumbruch/>eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt oder
+          </nummer>
+          <nummer zahl="4.">entgegen
+            <litera buchstabe="a)">§ <verweis norm="§ 25">25</verweis> Absatz 1 Satz 2, auch in Verbindung mit Satz 3, oder</litera>
+            <litera buchstabe="b)">§ <verweis norm="§ 30">30</verweis> Absatz 1 in Verbindung mit § <verweis gesetz="TKG" normgeber="de-bund" norm="§ 204">204</verweis> Absatz 1 Satz 1 Nummer 3 des Telekommunikationsgesetzes</litera>
+            <zeilenumbruch/>eine dort genannte Prüfung oder ein dort genanntes Betreten nicht duldet.
+          </nummer>
+        </absatz>
+        <absatz zahl="(2a)">Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2018/302 in der Fassung vom 28. Februar 2018 verstößt, indem er vorsätzlich oder fahrlässig
+          <nummer zahl="1.">entgegen Artikel <verweis norm="Art. 3">3</verweis> Absatz 1 einen Zugang zur Online-Benutzeroberfläche sperrt oder beschränkt,</nummer>
+          <nummer zahl="2.">entgegen Artikel <verweis norm="Art. 3">3</verweis> Absatz 2 Unterabsatz 1 einen Kunden zu einer dort genannten Version der Online-Benutzeroberfläche weiterleitet,</nummer>
+          <nummer zahl="3.">entgegen Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 unterschiedliche Allgemeine Geschäftsbedingungen anwendet oder</nummer>
+          <nummer zahl="4.">entgegen Artikel <verweis norm="Art. 5">5</verweis> Absatz 1 unterschiedliche Bedingungen für einen Zahlungsvorgang anwendet.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2019/1150 in der Fassung vom 20. Juni 2019 verstößt, indem er vorsätzlich oder fahrlässig
+          <nummer zahl="1.">entgegen Artikel <verweis norm="Art. 3">3</verweis> Absatz 5 nicht sicherstellt, dass die dort genannte Identität erkennbar ist,</nummer>
+          <nummer zahl="2.">entgegen Artikel <verweis norm="Art. 4">4</verweis> Absatz 1 oder Absatz 2, jeweils in Verbindung mit Artikel <verweis norm="Art. 4">4</verweis> Absatz 5, eine Begründung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt,</nummer>
+          <nummer zahl="3.">entgegen Artikel <verweis norm="Art. 4">4</verweis> Absatz 3 Satz 1 oder Artikel <verweis norm="Art. 5">5</verweis> Absatz 4 eine dort genannte Möglichkeit nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bietet,</nummer>
+          <nummer zahl="4.">entgegen Artikel <verweis norm="Art. 4">4</verweis> Absatz 3 Satz 2 einen gewerblichen Nutzer nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einsetzt,</nummer>
+          <nummer zahl="5.">entgegen Artikel <verweis norm="Art. 4">4</verweis> Absatz 4 Unterabsatz 2 eine Begründung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zur Verfügung stellt,</nummer>
+          <nummer zahl="6.">entgegen Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 Satz 1 in Verbindung mit Artikel <verweis norm="Art. 5">5</verweis> Absatz 3 oder Absatz 5 einen Hauptparameter oder die Gewichtung der Hauptparameter nicht richtig darstellt,</nummer>
+          <nummer zahl="7.">entgegen Artikel <verweis norm="Art. 5">5</verweis> Absatz 2 Satz 2 in Verbindung mit Artikel <verweis norm="Art. 5">5</verweis> Absatz 3 oder Absatz 5 nicht dafür sorgt, dass eine Beschreibung aktuell ist,</nummer>
+          <nummer zahl="8.">entgegen Artikel <verweis norm="Art. 7">7</verweis> Absatz 2 in Verbindung mit Artikel <verweis norm="Art. 7">7</verweis> Absatz 3 eine dort genannte Erläuterung nicht, nicht richtig oder nicht vollständig vornimmt,</nummer>
+          <nummer zahl="9.">entgegen Artikel <verweis norm="Art. 11">11</verweis> Absatz 1 Unterabsatz 1 in Verbindung mit Unterabsatz 2 ein internes System nicht, nicht richtig, nicht vollständig oder nicht spätestens mit dem Anbieten des Online-Vermittlungsdienstes einrichtet,</nummer>
+          <nummer zahl="10.">entgegen Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 Buchstabe a eine Prüfung nicht oder nicht unverzüglich nach Kenntnisnahme durchführt,</nummer>
+          <nummer zahl="11.">entgegen Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 Buchstabe b eine Bearbeitung nicht oder nicht unverzüglich nach der Feststellung, dass eine Bearbeitung erforderlich ist, durchführt,</nummer>
+          <nummer zahl="12.">entgegen Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 Buchstabe c eine Unterrichtung nicht oder nicht unverzüglich nach Beendigung der Bearbeitung durchführt,</nummer>
+          <nummer zahl="13.">entgegen Artikel <verweis norm="Art. 11">11</verweis> Absatz 4 Unterabsatz 1 Satz 1 eine Information nicht oder nicht spätestens mit der Einrichtung des Beschwerdesystems verfügbar macht,</nummer>
+          <nummer zahl="14.">entgegen Artikel <verweis norm="Art. 11">11</verweis> Absatz 4 Unterabsatz 1 Satz 2 eine Information nicht oder nicht rechtzeitig überprüft oder nicht oder nicht rechtzeitig aktualisiert oder</nummer>
+          <nummer zahl="15.">entgegen Artikel <verweis norm="Art. 12">12</verweis> Absatz 6 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bereitstellt.</nummer>
+        </absatz>
+        <absatz zahl="(4)">Ordnungswidrig handelt, wer entgegen Artikel <verweis norm="Art. 16">16</verweis> Absatz 6 Satz 1 der Verordnung (EU) 2022/2065 in der Fassung vom 19. Oktober 2022 eine Entscheidung nicht frei von Willkür oder nicht objektiv trifft und eine solche Handlung wiederholt.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2022/2065 in der Fassung vom 19. Oktober 2022 verstößt, indem er vorsätzlich oder fahrlässig
+            <nummer zahl="1.">entgegen Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 oder Absatz 5 Satz 1, Artikel <verweis norm="Art. 10">10</verweis> Absatz 1, Artikel <verweis norm="Art. 14">14</verweis> Absatz 2 oder Artikel <verweis norm="Art. 32">32</verweis> Absatz 1 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt,</nummer>
+            <nummer zahl="2.">entgegen Artikel <verweis norm="Art. 11">11</verweis> Absatz 1, Artikel <verweis norm="Art. 12">12</verweis> Absatz 1 oder Artikel <verweis norm="Art. 13">13</verweis> Absatz 1 in Verbindung mit Artikel <verweis norm="Art. 13">13</verweis> Absatz 2 eine Kontaktstelle oder eine Person nicht, nicht richtig oder nicht spätestens mit Anbieten des Vermittlungsdienstes benennt,</nummer>
+            <nummer zahl="3.">entgegen Artikel <verweis norm="Art. 11">11</verweis> Absatz 2 Satz 1 in Verbindung mit Artikel <verweis norm="Art. 11">11</verweis> Absatz 3 oder Artikel <verweis norm="Art. 12">12</verweis> Absatz 2 Satz 1 eine Information nicht oder nicht spätestens mit Anbieten des Vermittlungsdienstes veröffentlicht,</nummer>
+            <nummer zahl="4.">entgegen Artikel <verweis norm="Art. 13">13</verweis> Absatz 4 Satz 1 eine Meldung nicht, nicht richtig, nicht vollständig oder nicht spätestens mit Anbieten des Vermittlungsdienstes macht,</nummer>
+            <nummer zahl="5.">entgegen Artikel <verweis norm="Art. 13">13</verweis> Absatz 4 Satz 2 nicht dafür sorgt, dass eine dort genannte Angabe aktuell ist,</nummer>
+            <nummer zahl="6.">entgegen Artikel <verweis norm="Art. 14">14</verweis> Absatz 3 eine Erläuterung nicht, nicht richtig oder nicht vollständig vornimmt,</nummer>
+            <nummer zahl="7.">entgegen Artikel <verweis norm="Art. 15">15</verweis> Absatz 1 Satz 1 in Verbindung mit Satz 2, jeweils auch in Verbindung mit Artikel <verweis norm="Art. 24">24</verweis> Absatz 1, einen Bericht nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig zur Verfügung stellt,</nummer>
+            <nummer zahl="8.">entgegen Artikel <verweis norm="Art. 16">16</verweis> Absatz 1 Satz 1 in Verbindung mit Satz 2 oder Artikel <verweis norm="Art. 16">16</verweis> Absatz 2 ein Meldeverfahren nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht spätestens mit Anbieten des Hostingdienstes einrichtet,</nummer>
+            <nummer zahl="9.">entgegen Artikel <verweis norm="Art. 16">16</verweis> Absatz 5, auch in Verbindung mit Artikel <verweis norm="Art. 16">16</verweis> Absatz 6 Satz 2, eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht oder einen Hinweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt,</nummer>
+            <nummer zahl="10.">entgegen Artikel <verweis norm="Art. 17">17</verweis> Absatz 1 in Verbindung mit Artikel <verweis norm="Art. 17">17</verweis> Absatz 2 Unterabsatz 1 Satz 2, Absatz 3 oder Absatz 4 eine Begründung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,</nummer>
+            <nummer zahl="11.">entgegen Artikel <verweis norm="Art. 20">20</verweis> Absatz 1 in Verbindung mit Artikel <verweis norm="Art. 20">20</verweis> Absatz 2 oder Absatz 3 einen Zugang zu einem Beschwerdemanagementsystem nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht für die vorgeschriebene Dauer gewährt,</nummer>
+            <nummer zahl="12.">entgegen Artikel <verweis norm="Art. 20">20</verweis> Absatz 4 Satz 2 eine Entscheidung nicht oder nicht rechtzeitig rückgängig macht,</nummer>
+            <nummer zahl="13.">entgegen Artikel <verweis norm="Art. 20">20</verweis> Absatz 5 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,</nummer>
+            <nummer zahl="14.">entgegen Artikel <verweis norm="Art. 20">20</verweis> Absatz 6 nicht sicherstellt, dass eine Entscheidung in dort genannter Weise getroffen wird,</nummer>
+            <nummer zahl="15.">entgegen Artikel <verweis norm="Art. 21">21</verweis> Absatz 1 Unterabsatz 2 nicht sicherstellt, dass eine dort genannte Information zugänglich ist,</nummer>
+            <nummer zahl="16.">entgegen Artikel <verweis norm="Art. 22">22</verweis> Absatz 1 eine Maßnahme nicht oder nicht spätestens mit Anbieten der Online-Plattform ergreift,</nummer>
+            <nummer zahl="17.">entgegen Artikel <verweis norm="Art. 24">24</verweis> Absatz 3 Satz 1 oder Absatz 5 Satz 1 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,</nummer>
+            <nummer zahl="18.">entgegen Artikel <verweis norm="Art. 24">24</verweis> Absatz 5 Satz 2 nicht sicherstellt, dass eine dort genannte Information personenbezogene Daten nicht enthält,</nummer>
+            <nummer zahl="19.">entgegen Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 eine Online-Schnittstelle konzipiert, organisiert oder betreibt,</nummer>
+            <nummer zahl="20.">entgegen Artikel <verweis norm="Art. 26">26</verweis> Absatz 1 nicht sicherstellt, dass ein Nutzer in der Lage ist, eine dort genannte Angabe zu erkennen,</nummer>
+            <nummer zahl="21.">entgegen Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 Unterabsatz 1 eine Funktion nicht oder nicht richtig bietet,</nummer>
+            <nummer zahl="22.">entgegen Artikel <verweis norm="Art. 26">26</verweis> Absatz 2 Unterabsatz 2 nicht sicherstellt, dass ein Nutzer einen dort genannten Sachverhalt feststellen kann,</nummer>
+            <nummer zahl="23.">entgegen Artikel <verweis norm="Art. 26">26</verweis> Absatz 3 Werbung anzeigt,</nummer>
+            <nummer zahl="24.">entgegen Artikel <verweis norm="Art. 27">27</verweis> Absatz 1 in Verbindung mit Artikel <verweis norm="Art. 27">27</verweis> Absatz 2 einen Parameter nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise darlegt,</nummer>
+            <nummer zahl="25.">entgegen Artikel <verweis norm="Art. 27">27</verweis> Absatz 3 Satz 1 in Verbindung mit Satz 2 eine Funktion nicht, nicht richtig oder nicht in der vorgeschriebenen Weise zugänglich macht,</nummer>
+            <nummer zahl="26.">entgegen Artikel <verweis norm="Art. 28">28</verweis> Absatz 2 Werbung darstellt,</nummer>
+            <nummer zahl="27.">entgegen Artikel <verweis norm="Art. 30">30</verweis> Absatz 1 nicht sicherstellt, dass ein Unternehmer eine Online-Plattform nur unter einer dort genannten Voraussetzung nutzen kann,</nummer>
+            <nummer zahl="28.">entgegen Artikel <verweis norm="Art. 30">30</verweis> Absatz 3 Unterabsatz 1 eine Aufforderung nicht, nicht richtig oder nicht rechtzeitig vornimmt,</nummer>
+            <nummer zahl="29.">entgegen Artikel <verweis norm="Art. 30">30</verweis> Absatz 5 Satz 1 eine Information nicht oder nicht mindestens sechs Monate speichert,</nummer>
+            <nummer zahl="30.">entgegen Artikel <verweis norm="Art. 30">30</verweis> Absatz 6 eine Information weitergibt,</nummer>
+            <nummer zahl="31.">entgegen Artikel <verweis norm="Art. 30">30</verweis> Absatz 7 eine Information nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht spätestens mit Anbieten der Online-Plattform zur Verfügung stellt,</nummer>
+            <nummer zahl="32.">entgegen Artikel <verweis norm="Art. 31">31</verweis> Absatz 1 Unterabsatz 1 oder Absatz 2 nicht sicherstellt, dass eine Online-Schnittstelle in dort genannter Weise konzipiert oder organisiert ist, oder</nummer>
+            <nummer zahl="33.">entgegen Artikel <verweis norm="Art. 32">32</verweis> Absatz 2 eine Information nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht unverzüglich nach Kenntnisnahme zugänglich macht.</nummer>
+          </satz>
+          <satz zahl="2">(5a) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2023/988 in der Fassung vom 10. Mai 2023 verstößt, indem er vorsätzlich oder fahrlässig
+            <nummer zahl="1.">entgegen Artikel <verweis norm="Art. 22">22</verweis> Absatz 7 nicht mindestens das Safety-Gate-Portal verwendet,</nummer>
+            <nummer zahl="2.">entgegen Artikel <verweis norm="Art. 22">22</verweis> Absatz 8 eine Meldung nicht oder nicht rechtzeitig bearbeitet oder</nummer>
+            <nummer zahl="3.">entgegen Artikel <verweis norm="Art. 22">22</verweis> Absatz 9 eine Online-Schnittstelle nicht richtig gestaltet oder nicht richtig strukturiert.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(5b)">Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2024/1028 in der Fassung vom 11. April 2024 verstößt, indem er vorsätzlich oder fahrlässig
+          <nummer zahl="1.">entgegen Artikel <verweis norm="Art. 7">7</verweis> Absatz 1 Buchstabe a oder b eine Online-Schnittstelle nicht richtig gestaltet oder nicht richtig organisiert,</nummer>
+          <nummer zahl="2.">entgegen Artikel <verweis norm="Art. 7">7</verweis> Absatz 2 eine Unterrichtung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt oder</nummer>
+          <nummer zahl="3.">entgegen Artikel <verweis norm="Art. 9">9</verweis> Absatz 1 Satz 1 in Verbindung mit Satz 2 oder Absatz 2 Daten nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt.</nummer>
+        </absatz>
+        <absatz zahl="(6)">Die Ordnungswidrigkeit kann geahndet werden
+          <nummer zahl="1.">in den Fällen des
+            <litera buchstabe="a)">Absatzes 1 und 2 Nummer 2a, des Absatzes 2a und 3 Nummer 1, 3, 4, 9, 10 und 11, des Absatzes 5a Nummer 1 und 3 sowie des Absatzes 5b Nummer 1 und</litera>
+            <litera buchstabe="b)">Absatzes 4 und 5 Nummer 8, 10 bis 12, 14, 16, 18, 20 bis 30 und 32</litera>
+            <zeilenumbruch/>mit einer Geldbuße bis zu dreihunderttausend Euro,
+          </nummer>
+          <nummer zahl="2.">in den Fällen des
+            <litera buchstabe="a)">Absatzes 3 Nummer 2, 5 bis 8, 12 bis 14 und 15, des Absatzes 5a Nummer 2 und des Absatzes 5b Nummer 2 und 3 und</litera>
+            <litera buchstabe="b)">Absatzes 5 Nummer 1 bis 7, 9, 13, 15, 17, 19, 31 und 33</litera>
+            <zeilenumbruch/>mit einer Geldbuße bis zu hunderttausend Euro und
+          </nummer>
+          <nummer zahl="3.">in den übrigen Fällen des Absatzes 2 mit einer Geldbuße bis zu fünfzigtausend Euro.</nummer>
+        </absatz>
+        <absatz zahl="(7)">Gegenüber einer juristischen Person oder Personenvereinigung mit einem Gesamtumsatz von mehr als 5 Millionen Euro kann abweichend von Absatz 6 Nummer 1 Buchstabe b in Verbindung mit § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 30">30</verweis> Absatz 2 Satz 2 des Gesetzes über Ordnungswidrigkeiten eine Ordnungswidrigkeit in den Fällen der Absätze 4 und 5 Nummer 8, 10 bis 12, 14, 16, 18, 20 bis 30 und 32 mit einer Geldbuße bis zu 6 Prozent des Gesamtumsatzes geahndet werden.</absatz>
+        <absatz zahl="(8)">Gegenüber einer juristischen Person oder Personenvereinigung mit einem Gesamtumsatz von mehr als 10 Millionen Euro kann abweichend von Absatz 6 Nummer 2 Buchstabe b in Verbindung mit § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 30">30</verweis> Absatz 2 Satz 2 des Gesetzes über Ordnungswidrigkeiten eine Ordnungswidrigkeit in den Fällen des Absatzes 5 Nummer 1 bis 7, 9, 13, 15, 17, 19, 31 und 33 mit einer Geldbuße bis zu 1 Prozent des Gesamtumsatzes geahndet werden.</absatz>
+        <absatz zahl="(9)">
+          <satz zahl="1">Gesamtumsatz im Sinne der Absätze 7 und 8 ist die Summe aller Umsatzerlöse, die die juristische Person oder Personenvereinigung in dem der Behördenentscheidung vorausgegangenen Geschäftsjahr weltweit erzielt hat.</satz>
+          <satz zahl="2">Der Gesamtumsatz kann geschätzt werden.</satz>
+        </absatz>
+        <absatz zahl="(10)">Verwaltungsbehörde im Sinne des § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 36">36</verweis> Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen
+          <nummer zahl="1.">des Absatzes 2 Nummer 3 Buchstabe a und Nummer 4 Buchstabe a, der Absätze 4, 5 Nummer 1 bis 5, 7 bis 22, 24, 25 und 27 bis 33, der Absätze 5a und 5b Nummer 1 die Koordinierungsstelle für digitale Dienste,</nummer>
+          <nummer zahl="2.">des Absatzes 2 Nummer 2a, 3 Buchstabe b und Nummer 4 Buchstabe b sowie der Absätze 2a, 3 und 5b Nummer 2 und 3 die Bundesnetzagentur,</nummer>
+          <nummer zahl="3.">des Absatzes 5 Nummer 6 die Bundeszentrale für Kinder- und Jugendmedienschutz, soweit sie nach § <verweis norm="§ 12">12</verweis> Absatz 2 Satz 1 für die Durchsetzung des Artikels <verweis norm="Art. 14">14</verweis> Absatz 3 der Verordnung (EU) 2022/2065 zuständig ist,</nummer>
+          <nummer zahl="4.">des Absatzes 5 Nummer 23 und 26 der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="090">
+      <bezeichnung>Teil 9</bezeichnung>
+      <titel>Übergangs- und Schlussvorschriften</titel>
+    </gliederung>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Evaluierung</titel>
+      <text>
+        <satz zahl="1">Die Bundesregierung wird fünf Jahre nach Inkrafttreten dieses Gesetzes die in den §§ <verweis norm="§ 18">18</verweis> und <verweis norm="§ 19">19</verweis> enthaltenen Regelungen über die Zusammenarbeit der Koordinierungsstelle für digitale Dienste mit den zuständigen Behörden sowie die Zusammenarbeit mit anderen Behörden evaluieren und dabei insbesondere prüfen, ob die Ausgestaltung der Verfahren zwischen den zuständigen Behörden geeignet ist, die Verordnung (EU) 2022/2065 effektiv durchzusetzen.</satz>
+        <satz zahl="2">Über das Ergebnis wird sie dem Bundestag Bericht erstatten.</satz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

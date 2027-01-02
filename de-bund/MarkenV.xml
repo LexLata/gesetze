@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung zur Ausführung des Markengesetzes</langtitel>
+    <kurztitel>MarkenV</kurztitel>
+    <fundstelle>BGBl I 2004, 872</fundstelle>
+    <ausfertigung>2004-05-11</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 7 G v. 11.1.2026 I Nr. 9</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-02T04:03:56Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="Eingangsformel">
+      <bezeichnung>Eingangsformel</bezeichnung>
+      <text>Auf Grund des § <verweis norm="§ 65">65</verweis> Abs. 1 Nr. 2 bis 10 und 13 sowie des § <verweis norm="§ 138">138</verweis> Abs. 1 des Markengesetzes vom 25. Oktober 1994 (BGBl. 1994 I S. 3084, 1995 I S. 156), von denen § <verweis norm="§ 65">65</verweis> Abs. 1 zuletzt durch Artikel <verweis norm="Art. 2">2</verweis> Abs. 9 des Gesetzes vom 12. März 2004 (BGBl. I S. 390) geändert worden ist, in Verbindung mit § <verweis norm="§ 1">1</verweis> Abs. 2 der DPMA-Verordnung vom 1. April 2004 (BGBl. I S. 514) verordnet das Deutsche Patent- und Markenamt:</text>
+    </norm>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Teil 1</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Verfahren in Markenangelegenheiten</titel>
+      <text>
+        <absatz zahl="(1)">Für die im Markengesetz geregelten Verfahren vor dem Deutschen Patent- und Markenamt (Markenangelegenheiten) gelten ergänzend zu den Bestimmungen des Markengesetzes und der DPMA-Verordnung die Bestimmungen dieser Verordnung.</absatz>
+        <absatz zahl="(2)">DIN-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth-Verlag GmbH, Berlin und Köln, erschienen und beim Deutschen Patent- und Markenamt archivmäßig gesichert niedergelegt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Teil 2</bezeichnung>
+      <titel>Verfahren bis zur Eintragung</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Anmeldungen</titel>
+    </gliederung>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Form der Anmeldung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Anmeldung kann schriftlich oder elektronisch eingereicht werden.</satz>
+          <satz zahl="2">Für die schriftliche Anmeldung ist das vom Deutschen Patent- und Markenamt herausgegebene Formblatt zu verwenden.</satz>
+          <satz zahl="3">Für die elektronische Einreichung ist die Verordnung über den elektronischen Rechtsverkehr beim Deutschen Patent- und Markenamt maßgebend.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für jede Marke ist eine gesonderte Anmeldung erforderlich.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Inhalt der Anmeldung</titel>
+      <text>
+        <absatz zahl="(1)">Die Anmeldung muss enthalten:
+          <nummer zahl="1.">Angaben zum Anmelder und gegebenenfalls zu seinem Vertreter nach § <verweis norm="§ 5">5</verweis>,</nummer>
+          <nummer zahl="2.">eine Angabe zur Form der Marke nach § <verweis norm="§ 6">6</verweis>, eine Darstellung der Marke nach den §§ <verweis norm="§ 7">7</verweis> bis <verweis norm="§ 12">12</verweis> sowie in den Fällen des § <verweis norm="§ 6b">6b</verweis> Absatz 2 eine Markenbeschreibung und</nummer>
+          <nummer zahl="3.">das Verzeichnis der Waren und Dienstleistungen, für die die Marke eingetragen werden soll, nach § <verweis norm="§ 20">20</verweis>.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Wird in der Anmeldung
+          <nummer zahl="1.">die Priorität einer früheren ausländischen Anmeldung in Anspruch genommen, so ist eine entsprechende Erklärung abzugeben sowie der Tag und der Staat dieser Anmeldung anzugeben,</nummer>
+          <nummer zahl="2.">eine Ausstellungspriorität in Anspruch genommen, so ist eine entsprechende Erklärung abzugeben sowie der Tag der erstmaligen Zurschaustellung und die Ausstellung anzugeben.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Anmeldung von Kollektiv- oder Gewährleistungsmarken</titel>
+      <text>
+        <absatz zahl="(1)">Falls die Eintragung als Kollektiv- oder Gewährleistungsmarke beantragt wird, muss eine entsprechende Erklärung bei der Anmeldung abgegeben werden.</absatz>
+        <absatz zahl="(2)">Kollektivmarken- oder Gewährleistungsmarkensatzungen in Papier sind ungebunden einzureichen.</absatz>
+        <absatz zahl="(3)">Im Fall von Änderungen von Kollektivmarken- oder Gewährleistungsmarkensatzungen ist jeweils eine aktuelle Fassung der Satzung einzureichen.</absatz>
+        <absatz zahl="(4)">Die Absätze 2 und 3 gelten auch für Satzungsänderungen nach Eintragung.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Angaben zum Anmelder und zu seinem Vertreter</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Anmeldung muss zum Anmelder folgende Angaben enthalten:
+            <nummer zahl="1.">wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes (Straße, Hausnummer, Postleitzahl, Ort),</nummer>
+            <nummer zahl="2.">wenn der Anmelder eine juristische Person oder eine Personengesellschaft ist:
+              <litera buchstabe="a)">Name oder Firma, Rechtsform sowie Anschrift (Straße, Hausnummer, Postleitzahl, Ort) des Sitzes der juristischen Person oder Personengesellschaft; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;</litera>
+              <litera buchstabe="b)">bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift (Straße, Hausnummer, Postleitzahl, Ort) mindestens eines vertretungsberechtigten Gesellschafters.</litera>
+            </nummer>
+Wenn der Anmelder seinen Wohnsitz oder Sitz im Ausland hat, so ist bei der Angabe der Anschrift nach Satz 1 außer dem Ortsnamen auch der Staat anzugeben.
+          </satz>
+          <satz zahl="2">Weitere Angaben zum Bezirk, zur Provinz oder zum Bundesstaat, in dem der Anmelder seinen Wohnsitz oder Sitz hat oder dessen Rechtsordnung er unterliegt, sind freiwillig.</satz>
+        </absatz>
+        <absatz zahl="(2)">In der Anmeldung können zusätzlich eine von der Anschrift des Anmelders abweichende Postanschrift, eine Postfachanschrift sowie Telefonnummern, Telefaxnummern und E-Mail-Adressen angegeben werden.</absatz>
+        <absatz zahl="(3)">Wird die Anmeldung von mehreren Personen oder Personengesellschaften eingereicht, so gelten die Absätze 1 und 2 für alle anmeldenden Personen oder Personengesellschaften.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ist ein Vertreter bestellt, so gelten hinsichtlich der Angaben zum Vertreter die Absätze 1 und 2 entsprechend.</satz>
+          <satz zahl="2">Hat das Deutsche Patent- und Markenamt dem Vertreter die Nummer einer allgemeinen Vollmacht zugeteilt, so soll diese zusätzlich angegeben werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Angaben zur Markenform</titel>
+      <text>In der Anmeldung ist anzugeben, ob die Marke als
+        <nummer zahl="1.">Wortmarke (§ <verweis norm="§ 7">7</verweis>),</nummer>
+        <nummer zahl="2.">Bildmarke (§ <verweis norm="§ 8">8</verweis>),</nummer>
+        <nummer zahl="3.">dreidimensionale Marke (§ <verweis norm="§ 9">9</verweis>),</nummer>
+        <nummer zahl="4.">Farbmarke (§ <verweis norm="§ 10">10</verweis>),</nummer>
+        <nummer zahl="5.">Klangmarke (§ <verweis norm="§ 11">11</verweis>),</nummer>
+        <nummer zahl="6.">Positionsmarke, Kennfadenmarke, Mustermarke, Bewegungsmarke, Multimediamarke, Hologrammmarke (§ <verweis norm="§ 12">12</verweis>) oder</nummer>
+        <nummer zahl="7.">sonstige Marke (§ <verweis norm="§ 12a">12a</verweis>)</nummer>
+in das Register eingetragen werden soll.
+      </text>
+    </norm>
+    <norm id="6a">
+      <bezeichnung>§ 6a</bezeichnung>
+      <titel>Markendarstellung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Marke bedarf einer Darstellung, die den Erfordernissen des § <verweis norm="§ 8">8</verweis> Absatz 1 des Markengesetzes genügt.</satz>
+          <satz zahl="2">Die Darstellung kann in Papierform oder auf einem Datenträger eingereicht werden.</satz>
+          <satz zahl="3">Der Datenträger muss vom Deutschen Patent- und Markenamt auslesbar sein.</satz>
+          <satz zahl="4">Die beim Deutschen Patent- und Markenamt lesbaren Datenträgertypen und Formatierungen werden auf der Internetseite www.dpma.de bekannt gegeben.</satz>
+          <satz zahl="5">Ist nach Maßgabe dieser Verordnung die Einreichung mehrerer Ansichten möglich, müssen alle Ansichten in einer einzigen Datei enthalten sein.</satz>
+          <satz zahl="6">Ist der Datenträger nicht lesbar, gilt die Darstellung als nicht eingereicht.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei sonstigen Marken, die sich nicht anderweitig darstellen lassen, ist eine Darstellung durch Text als alleiniges Darstellungsmittel möglich, wenn der Text den Gegenstand des Schutzes der Marke nach § <verweis norm="§ 8">8</verweis> Absatz 1 des Markengesetzes klar und eindeutig bestimmbar macht.</satz>
+          <satz zahl="2">Der Text darf bis zu 150 Wörter umfassen, muss fortlaufend sein und darf keine grafischen oder sonstigen Gestaltungselemente enthalten.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ist die Darstellung einer Markenform durch verschiedene Mittel möglich, entscheidet der Anmelder über die Art der Darstellung.</satz>
+          <satz zahl="2">Wird die gleiche Darstellung der Marke auf Papier und auf einem Datenträger eingereicht, ist die Darstellung auf einem Datenträger für den Schutzgegenstand maßgeblich.</satz>
+          <satz zahl="3">Für die Bestimmung des Anmeldetages ist in den Fällen des Satzes 2 das zuerst eingereichte Darstellungsmittel maßgeblich.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6b">
+      <bezeichnung>§ 6b</bezeichnung>
+      <titel>Markenbeschreibung</titel>
+      <text>
+        <absatz zahl="(1)">Für alle Markenformen außer Wortmarken im Sinne des § <verweis norm="§ 7">7</verweis> kann mit der Markenanmeldung zur Erläuterung der Markendarstellung eine Markenbeschreibung eingereicht werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Eine Markenbeschreibung muss mit der Markenanmeldung eingereicht werden, wenn der Gegenstand des Schutzes der Marke erst dadurch bestimmbar wird.</satz>
+          <satz zahl="2">Dies gilt insbesondere für die Markenformen nach § <verweis norm="§ 12">12</verweis> und für sonstige Markenformen nach § <verweis norm="§ 12a">12a</verweis>.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Markenbeschreibung muss den Gegenstand des Schutzes der Marke in objektiver Weise konkretisieren.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die Markenbeschreibung darf bis zu 150 Wörter enthalten und ist auf einem gesonderten Blatt im Format 21 x 29,7 Zentimeter (DIN A4) einzureichen.</satz>
+          <satz zahl="2">Sie muss aus einem fortlaufenden Text bestehen und darf keine grafischen oder sonstigen Gestaltungselemente enthalten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Wortmarken</titel>
+      <text>
+        <satz zahl="1">Wenn der Anmelder angibt, dass die Marke in der vom Deutschen Patent- und Markenamt verwendeten üblichen Druckschrift eingetragen werden soll, so ist die Marke in der Anmeldung in üblichen Schriftzeichen (Buchstaben, Zahlen oder sonstige Zeichen) wiederzugeben.</satz>
+        <satz zahl="2">Die beim Deutschen Patent- und Markenamt üblichen Schriftzeichen werden auf der Internetseite www.dpma.de bekannt gegeben.</satz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Bildmarken</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wenn der Anmelder angibt, dass die Marke als Wort-Bild-Marke oder reine Bildmarke eingetragen werden soll, so ist der Anmeldung eine grafische Darstellung der Marke beizufügen.</satz>
+          <satz zahl="2">Soll die Marke in Schwarz-Weiß eingetragen werden, so ist die grafische Darstellung in Schwarz-Weiß einzureichen.</satz>
+          <satz zahl="3">Soll die Marke in Farbe eingetragen werden, so ist die grafische Darstellung in Farbe einzureichen und die Farben sind in der Anmeldung zu bezeichnen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Darstellung der Marke muss auf Papier dauerhaft wiedergegeben und in Farbtönen und Ausführung so beschaffen sein, dass sie die Bestandteile der Marke in allen Einzelheiten deutlich erkennen lässt.</satz>
+          <satz zahl="2">Überklebungen, Durchstreichungen und mit nicht dauerhafter Farbe hergestellte Überdeckungen sind unzulässig.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Für die Darstellung der Marke soll das vom Deutschen Patent- und Markenamt herausgegebene Formblatt verwendet werden, auf das die Darstellung der Marke aufzudrucken oder aufzukleben ist.</satz>
+          <satz zahl="2">Die Darstellung der Marke darf nicht kleiner als 8 Zentimeter in der Breite oder 8 Zentimeter in der Höhe sein.</satz>
+          <satz zahl="3">In dem für die Darstellung der Marke vorgesehenen Feld dürfen sich lediglich die Markendarstellung und die Angaben nach Absatz 5 befinden.</satz>
+          <satz zahl="4">Sonstiger erläuternder Text, erläuternde Bezeichnungen, Symbole oder Bemaßungen dürfen in dem Wiedergabefeld nicht enthalten sein.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Wird für die Darstellung der Marke das Formblatt nach Absatz 3 nicht verwendet, so muss ein Blatt im Format 21 x 29,7 Zentimeter (DIN-A4) verwendet werden.</satz>
+          <satz zahl="2">Die für die Darstellung benutzte Fläche (Satzspiegel) darf nicht größer als 26,2 x 17 Zentimeter und nicht kleiner als 8 Zentimeter in der Breite oder 8 Zentimeter in der Höhe sein.</satz>
+          <satz zahl="3">Das Blatt ist nur einseitig zu bedrucken.</satz>
+          <satz zahl="4">Vom oberen und vom linken Seitenrand jedes Blattes ist ein Randabstand von mindestens 2,5 Zentimetern einzuhalten.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die richtige Stellung der Marke ist durch den Vermerk „oben“ abgesetzt oberhalb der Darstellung zu kennzeichnen, soweit sich dies nicht von selbst ergibt.</absatz>
+        <absatz zahl="(6)">§ <verweis norm="§ 6a">6a</verweis> bleibt unberührt.</absatz>
+      </text>
+      <fussnoten>(+++ § 8: Zur Anwendung vgl. §§ 12 Abs. 2, 12a Abs. 2 +++) (+++ § 8 Abs. 2 bis 6: Zur Anwendung vgl. §§ 9 Abs. 4, 10 Abs. 3, 11 Abs. 3 +++)</fussnoten>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Dreidimensionale Marken</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wenn der Anmelder angibt, dass die Marke als dreidimensionale Marke eingetragen werden soll, so ist der Anmeldung eine Darstellung der Marke beizufügen, die den Erfordernissen des § <verweis norm="§ 8">8</verweis> Absatz 1 des Markengesetzes genügt.</satz>
+          <satz zahl="2">Soll die Marke in Schwarz-Weiß eingetragen werden, so ist die Darstellung in Schwarz-Weiß einzureichen.</satz>
+          <satz zahl="3">Soll die Marke in Farbe eingetragen werden, so ist die Darstellung in Farbe einzureichen und die Farben sind in der Anmeldung zu bezeichnen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird der Anmeldung eine grafische Darstellung beigefügt, kann die Darstellung bis zu sechs verschiedene Ansichten enthalten und ist auf einem Blatt Papier in dem Format des § <verweis norm="§ 8">8</verweis> Absatz 3 oder Absatz 4 einzureichen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wird die grafische Darstellung mittels einer Strichzeichnung dargestellt, so muss diese in nicht verwischbaren und scharf begrenzten Linien ausgeführt sein.</satz>
+          <satz zahl="2">Sie kann Schraffuren und Schattierungen zur Darstellung plastischer Einzelheiten enthalten.</satz>
+        </absatz>
+        <absatz zahl="(4)">Für die Form der Darstellung gilt im Übrigen § <verweis norm="§ 8">8</verweis> Absatz 2 bis 6 entsprechend.</absatz>
+      </text>
+      <fussnoten>(+++ § 9: Zur Anwendung vgl. §§ 12 Abs. 2, 12a Abs. 2 +++)</fussnoten>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Farbmarken</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Wenn der Anmelder angibt, dass die Marke als Farbmarke eingetragen werden soll, so ist der Anmeldung einer einfarbigen abstrakten Farbmarke ein Farbmuster beizufügen.</satz>
+          <satz zahl="2">Die Farbe ist mit der Nummer eines international anerkannten Farbklassifikationssystems zu bezeichnen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Bei einer aus mehreren Farben bestehenden abstrakten Farbmarke muss die Anmeldung zusätzlich zu den Erfordernissen nach Absatz 1 die systematische Anordnung enthalten, in der die betreffenden Farben in festgelegter und beständiger Weise verbunden sind.</absatz>
+        <absatz zahl="(3)">Für die Form der Darstellung des Farbmusters gilt § <verweis norm="§ 8">8</verweis> Absatz 2 bis 6 entsprechend.</absatz>
+      </text>
+      <fussnoten>(+++ § 10: Zur Anwendung vgl. §§ 12 Abs. 2, 12a Abs. 2 +++)</fussnoten>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Klangmarken</titel>
+      <text>
+        <absatz zahl="(1)">Wenn der Anmelder angibt, dass die Marke als Klangmarke eingetragen werden soll, so ist der Anmeldung eine Darstellung auf einem Datenträger oder eine grafische Darstellung der Klangmarke beizufügen.</absatz>
+        <absatz zahl="(2)">Die grafische Darstellung hat in einer üblichen Notenschrift zu erfolgen.</absatz>
+        <absatz zahl="(3)">Für die Form der Darstellung gilt im Übrigen § <verweis norm="§ 8">8</verweis> Absatz 2 bis 6 entsprechend.</absatz>
+      </text>
+      <fussnoten>(+++ § 11: Zur Anwendung vgl. §§ 12 Abs. 2, 12a Abs. 2 +++)</fussnoten>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Positionsmarken, Kennfadenmarken, Mustermarken, Bewegungsmarken, Multimediamarken, Hologrammmarken</titel>
+      <text>
+        <absatz zahl="(1)">Wenn der Anmelder angibt, dass die Marke als Positionsmarke, Kennfadenmarke, Mustermarke, Bewegungsmarke, Multimediamarke oder als Hologrammmarke eingetragen werden soll, so ist der Anmeldung eine Darstellung der Marke beizufügen, die den Erfordernissen des § <verweis norm="§ 8">8</verweis> Absatz 1 des Markengesetzes genügt.</absatz>
+        <absatz zahl="(2)">Für die Form der Darstellung gelten die §§ <verweis norm="§ 8">8</verweis> bis <verweis norm="§ 11">11</verweis> entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="12a">
+      <bezeichnung>§ 12a</bezeichnung>
+      <titel>Sonstige Markenformen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Meldet der Anmelder eine Marke an, die nicht unter die Markenformen der §§ <verweis norm="§ 7">7</verweis> bis <verweis norm="§ 12">12</verweis> fällt, kann die Marke als sonstige Marke eingetragen werden.</satz>
+          <satz zahl="2">Der Anmeldung ist eine Darstellung der Marke beizufügen, die den Erfordernissen des § <verweis norm="§ 8">8</verweis> Absatz 1 des Markengesetzes genügt.</satz>
+          <satz zahl="3">Unter den Voraussetzungen des § <verweis norm="§ 6a">6a</verweis> Absatz 2 kann die Darstellung auch durch Text erfolgen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für die Form der Darstellung gelten im Übrigen die §§ <verweis norm="§ 8">8</verweis> bis <verweis norm="§ 11">11</verweis> entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Muster und Modelle</titel>
+      <text>Der Anmeldung dürfen keine Muster oder Modelle der mit der Marke versehenen Gegenstände oder der Marke selbst beigefügt werden.</text>
+    </norm>
+    <norm id="14" status="weggefallen">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Fremdsprachige Anmeldungen, Darstellungen mit nichtlateinischen Schriftzeichen</titel>
+      <text>
+        <absatz zahl="(1)">Anmeldungen, die in fremder Sprache eingereicht werden, wird ein Anmeldetag nach § <verweis norm="§ 33">33</verweis> Absatz 1 des Markengesetzes zuerkannt, sofern die Voraussetzungen des § <verweis norm="§ 32">32</verweis> Absatz 2 des Markengesetzes erfüllt sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Enthält die Darstellung der Marke nichtlateinische Schriftzeichen, ist eine deutsche Übersetzung, eine Transliteration und eine Transkription des nichtlateinischen Markentextes beizufügen.</satz>
+          <satz zahl="2">Das Deutsche Patent- und Markenamt kann den Anmelder unter Setzung einer angemessenen Frist auffordern, die Übersetzung, die Transliteration und die Transkription durch einen Rechtsanwalt oder Patentanwalt beglaubigen oder von einem öffentlich bestellten Übersetzer anfertigen zu lassen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Eine deutsche Übersetzung des sonstigen fremdsprachigen Inhalts der Anmeldung, insbesondere des Verzeichnisses der Waren und Dienstleistungen, ist abweichend von Absatz 2 innerhalb von drei Monaten ab Eingang der Anmeldung beim Deutschen Patent- und Markenamt einzureichen.</satz>
+          <satz zahl="2">Das Deutsche Patent- und Markenamt kann den Anmelder unter Setzung einer angemessenen Frist auffordern, die Übersetzung durch einen Rechtsanwalt oder Patentanwalt beglaubigen oder von einem öffentlich bestellten Übersetzer anfertigen zu lassen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Wird die Übersetzung nach Absatz 3 Satz 1 nicht fristgerecht eingereicht, so gilt die Anmeldung als zurückgenommen.</satz>
+          <satz zahl="2">Wird die Übersetzung, die Transliteration oder die Transkription nach Absatz 2 Satz 2 oder Absatz 3 Satz 2 nicht fristgerecht eingereicht, so wird die Anmeldung zurückgewiesen.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Prüfung der Anmeldung und alle weiteren Verfahren vor dem Deutschen Patent- und Markenamt finden auf Grundlage der deutschen Übersetzung statt.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Fremdsprachige Dokumente</titel>
+      <text>
+        <absatz zahl="(1)">Deutsche Übersetzungen von fremdsprachigen Dokumenten müssen von einem Rechtsanwalt oder Patentanwalt beglaubigt oder von einem öffentlich bestellten Übersetzer angefertigt sein.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Deutsche Übersetzungen von fremdsprachigen Prioritätsbelegen und Abschriften früherer Anmeldungen (§ <verweis norm="§ 34">34</verweis> Absatz 3 Satz 2 des Markengesetzes) sind nur auf Anforderung des Deutschen Patent- und Markenamts nachzureichen.</satz>
+          <satz zahl="2">Das Deutsche Patent- und Markenamt setzt für die Nachreichung eine angemessene Frist.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Deutsche Übersetzungen von sonstigen Dokumenten, die
+            <nummer zahl="1.">nicht zu den Unterlagen der Anmeldung zählen und</nummer>
+            <nummer zahl="2.">in englischer, französischer, italienischer oder spanischer Sprache eingereicht wurden,</nummer>
+sind nur auf Anforderung des Deutschen Patent- und Markenamts nachzureichen.
+          </satz>
+          <satz zahl="2">Das Deutsche Patent- und Markenamt setzt für die Nachreichung eine angemessene Frist.</satz>
+        </absatz>
+        <absatz zahl="(4)">Werden sonstige Dokumente, die nicht zu den Unterlagen der Anmeldung zählen, in anderen Sprachen eingereicht als in Absatz 3 Satz 1 Nummer 2 aufgeführt, so sind Übersetzungen in die deutsche Sprache innerhalb eines Monats nach Eingang der Dokumente nachzureichen.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Wird die Übersetzung im Sinne der Absätze 2 bis 4 nach Ablauf der Frist eingereicht, so gilt das fremdsprachige Dokument als zum Zeitpunkt des Eingangs der Übersetzung eingegangen.</satz>
+          <satz zahl="2">Wird keine Übersetzung eingereicht, so gilt das fremdsprachige Dokument als nicht eingegangen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Berufung auf eine im Ursprungsland eingetragene Marke</titel>
+      <text>
+        <absatz zahl="(1)">Beruft sich der Anmelder auf eine im Ursprungsland eingetragene Marke nach Artikel <verweis norm="Art. 6">6</verweis>quinquies der Pariser Verbandsübereinkunft, so kann die entsprechende Erklärung auch noch nach der Anmeldung abgegeben werden.</absatz>
+        <absatz zahl="(2)">Der Anmelder hat eine von der zuständigen Behörde ausgestellte Bescheinigung über die Eintragung im Ursprungsland vorzulegen.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Verschiebung des Zeitrangs bei Verkehrsdurchsetzung</titel>
+      <text>
+        <satz zahl="1">Ergibt sich bei der Prüfung, dass die Voraussetzungen für die Verschiebung des Zeitrangs nach § <verweis norm="§ 37">37</verweis> Abs. 2 des Markengesetzes gegeben sind, so unterrichtet das Deutsche Patent- und Markenamt den Anmelder entsprechend.</satz>
+        <satz zahl="2">In den Akten der Anmeldung wird der Tag vermerkt, der für die Bestimmung des Zeitrangs maßgeblich ist.</satz>
+        <satz zahl="3">Der Anmeldetag nach § <verweis norm="§ 33">33</verweis> Abs. 1 des Markengesetzes bleibt im Übrigen unberührt.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Klasseneinteilung von Waren und Dienstleistungen</titel>
+    </gliederung>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Klassifizierung</titel>
+      <text>Die Klassifizierung der Waren und Dienstleistungen richtet sich nach der vom Deutschen Patent- und Markenamt im Bundesanzeiger bekannt gemachten jeweils gültigen Fassung der Klasseneinteilung und der alphabetischen Listen der Waren und Dienstleistungen gemäß dem in der Genfer Fassung vom 13. Mai 1977 des Abkommens vom 15. Juni 1957 von Nizza über die internationale Klassifikation von Waren und Dienstleistungen für die Eintragung von Marken (BGBl. 1981 II S. 358, 359) festgelegten Klassifikationssystem (Nizza-Klassifikation).</text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Verzeichnis der Waren und Dienstleistungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Waren und Dienstleistungen sind so zu bezeichnen, dass die Klassifizierung jeder einzelnen Ware oder Dienstleistung in eine Klasse der Klasseneinteilung nach § <verweis norm="§ 19">19</verweis> möglich ist.</absatz>
+        <absatz zahl="(2)">Die Waren und Dienstleistungen, für die Markenschutz beantragt wird, sind vom Anmelder so klar und eindeutig anzugeben, dass die zuständigen Behörden und das Publikum allein auf dieser Grundlage den beantragten Schutzumfang bestimmen können.</absatz>
+        <absatz zahl="(3)">Für die Angaben nach Absatz 2 können die in den Klassenüberschriften der Nizza-Klassifikation enthaltenen Oberbegriffe oder andere allgemeine Begriffe verwendet werden, sofern sie klar und eindeutig sind.</absatz>
+        <absatz zahl="(4)">Die Waren und Dienstleistungen sind nach Klassen geordnet in der Reihenfolge der Klasseneinteilung anzugeben.</absatz>
+        <absatz zahl="(5)">Die Verwendung allgemeiner Begriffe schließt alle Waren oder Dienstleistungen ein, die eindeutig von der wörtlichen Bedeutung des Begriffs erfasst sind.</absatz>
+        <absatz zahl="(6)">Das Verzeichnis der Waren und Dienstleistungen ist bei der schriftlichen Anmeldung in Schriftgrad 11 Punkt und mit einem Zeilenabstand von eineinhalb Zeilen abzufassen.</absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Entscheidung über die Klassifizierung</titel>
+      <text>
+        <absatz zahl="(1)">Sind die Waren und Dienstleistungen in der Anmeldung nicht zutreffend klassifiziert, so entscheidet das Deutsche Patent- und Markenamt über die Klassifizierung.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Deutsche Patent- und Markenamt legt als Leitklasse die Klasse der Klasseneinteilung fest, auf der der Schwerpunkt der Anmeldung liegt.</satz>
+          <satz zahl="2">Es ist insoweit an eine Angabe des Anmelders über die Leitklasse nicht gebunden.</satz>
+          <satz zahl="3">Das Deutsche Patent- und Markenamt berücksichtigt eine vom Anmelder angegebene Leitklasse bei der Gebührenzahlung.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22" status="weggefallen">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <gliederung gliederungskennzahl="020030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Veröffentlichung der Anmeldung</titel>
+    </gliederung>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Veröffentlichungen zur Anmeldung</titel>
+      <text>
+        <absatz zahl="(1)">Die Veröffentlichung der Anmeldung einer Marke umfasst folgende Angaben:
+          <nummer zahl="1.">das Aktenzeichen der Anmeldung,</nummer>
+          <nummer zahl="2.">das Datum des Eingangs der Anmeldung,</nummer>
+          <nummer zahl="3.">Angaben über die Marke,</nummer>
+          <nummer zahl="4.">Angaben zu einer vom Anmelder beanspruchten ausländischen Priorität (§ <verweis norm="§ 34">34</verweis> des Markengesetzes), Ausstellungspriorität (§ <verweis norm="§ 35">35</verweis> des Markengesetzes) oder zu einem nach Artikel <verweis norm="Art. 35">35</verweis> der Verordnung (EG) Nr. 207/2009 des Rates vom 26. Februar 2009 über die Unionsmarke (ABl. L 78 vom 24.3.2009, S. 1), die durch die Verordnung (EU) 2015/2424 (ABl. L 341 vom 24.12.2015, S. 21) geändert worden ist, in Anspruch genommenen Zeitrang,</nummer>
+          <nummer zahl="5.">den Namen, gegebenenfalls die Rechtsform, den Wohnsitz oder Sitz des Anmelders,</nummer>
+          <nummer zahl="6.">wenn ein Vertreter bestellt ist, den Namen und Sitz des Vertreters,</nummer>
+          <nummer zahl="7.">die Anschrift mit einer Angabe zum Empfänger sowie</nummer>
+          <nummer zahl="8.">die Leitklasse und gegebenenfalls weitere Klassen des Verzeichnisses der Waren und Dienstleistungen.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Wird eine angemeldete Marke nicht in das Register eingetragen, so umfasst die Veröffentlichung zusätzlich folgende Angaben:
+          <nummer zahl="1.">bei vollständiger oder teilweiser Zurückweisung einer angemeldeten Marke eine entsprechende Angabe unter Bezeichnung des Zurückweisungsgrundes und der Waren und Dienstleistungen sowie der Klassen, auf die sich die Zurückweisung bezieht;</nummer>
+          <nummer zahl="2.">bei vollständiger oder teilweiser Rücknahme einer Markenanmeldung eine entsprechende Angabe unter Bezeichnung der Waren und Dienstleistungen sowie der Klassen, auf die sich die Rücknahme bezieht;</nummer>
+          <nummer zahl="3.">wenn eine Anmeldung wegen Nichtzahlung der Gebühr (§ <verweis norm="§ 6">6</verweis> Abs. 2 des Patentkostengesetzes) oder wegen fehlender Mindestvoraussetzungen für die Zuerkennung eines Anmeldetages (§ <verweis norm="§ 36">36</verweis> Abs. 2 Satz 1 in Verbindung mit § <verweis norm="§ 36">36</verweis> Abs. 1 Nr. 1, § <verweis norm="§ 33">33</verweis> Abs. 1 des Markengesetzes) als zurückgenommen gilt, eine entsprechende Angabe;</nummer>
+          <nummer zahl="4.">bei geschlossenen Mehrfachanmeldungen eine entsprechende Angabe.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Veröffentlichung kann in elektronischer Form erfolgen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Teil 3</bezeichnung>
+      <titel>Register, Urkunde, Veröffentlichung</titel>
+    </gliederung>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Ort und Form des Registers</titel>
+      <text>
+        <absatz zahl="(1)">Das Register wird beim Deutschen Patent- und Markenamt geführt.</absatz>
+        <absatz zahl="(2)">Seit dem 1. August 1999 wird das Register in Form einer elektronischen Datenbank betrieben.</absatz>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Inhalt des Registers</titel>
+      <text>In das Register werden eingetragen:
+        <nummer zahl="1.">die Registernummer der Marke,</nummer>
+        <nummer zahl="2.">das Aktenzeichen der Anmeldung, sofern es nicht mit der Registernummer übereinstimmt,</nummer>
+        <nummer zahl="3.">die Darstellung der Marke,</nummer>
+        <nummer zahl="4.">die Angabe der Markenform,</nummer>
+        <nummer zahl="5.">bei farbig eingetragenen Marken die entsprechende Angabe und die Bezeichnung der Farben,</nummer>
+        <nummer zahl="6.">gegebenenfalls eine Beschreibung der Marke,</nummer>
+        <nummer zahl="7.">bei Marken, die wegen nachgewiesener Verkehrsdurchsetzung (§ <verweis norm="§ 8">8</verweis> Abs. 3 des Markengesetzes) eingetragen sind, die entsprechende Angabe,</nummer>
+        <nummer zahl="8.">bei Marken, die auf Grund einer im Ursprungsland eingetragenen Marke gemäß Artikel <verweis norm="Art. 6">6</verweis> quinquies der Pariser Verbandsübereinkunft eingetragen sind, eine entsprechende Angabe,</nummer>
+        <nummer zahl="9.">gegebenenfalls die Angabe, dass es sich um eine Kollektiv- oder Gewährleistungsmarke handelt,</nummer>
+        <nummer zahl="10.">bei einer Marke, deren Zeitrang nach Artikel <verweis norm="Art. 34">34</verweis> oder Artikel <verweis norm="Art. 35">35</verweis> der Verordnung (EG) Nr. 207/2009 des Rates vom 26. Februar 2009 über die Unionsmarke (ABl. L 78 vom 24.3.2009, S. 1), die durch die Verordnung (EU) 2015/2424 (ABl. L 341 vom 24.12.2015, S. 21) geändert worden ist, für eine angemeldete oder eingetragene Unionsmarke in Anspruch genommen wurde, die Angabe des entsprechenden Aktenzeichens und im Fall der Löschung der Marke die Bezeichnung des Verfalls- oder Nichtigkeitsgrundes,</nummer>
+        <nummer zahl="11.">der Anmeldetag der Marke,</nummer>
+        <nummer zahl="12.">gegebenenfalls der Tag, der für die Bestimmung des Zeitrangs einer Marke nach § <verweis norm="§ 37">37</verweis> Abs. 2 des Markengesetzes maßgeblich ist,</nummer>
+        <nummer zahl="13.">der Tag, der Staat und das Aktenzeichen einer vom Markeninhaber beanspruchten ausländischen Priorität (§ <verweis norm="§ 34">34</verweis> des Markengesetzes),</nummer>
+        <nummer zahl="14.">Angaben zu einer vom Markeninhaber beanspruchten Ausstellungspriorität (§ <verweis norm="§ 35">35</verweis> des Markengesetzes),</nummer>
+        <nummer zahl="15.">der Name, gegebenenfalls die Rechtsform und der Wohnsitz oder Sitz des Inhabers der Marke; bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, auch der Name und Wohnsitz des benannten vertretungsberechtigten Gesellschafters,</nummer>
+        <nummer zahl="16.">wenn ein Vertreter bestellt ist, der Name und Sitz des Vertreters,</nummer>
+        <nummer zahl="17.">die Anschrift mit einer Angabe zum Empfänger,</nummer>
+        <nummer zahl="18.">das Verzeichnis der Waren und Dienstleistungen unter Angabe der Leitklasse und der weiteren Klassen in gruppierter Form,</nummer>
+        <nummer zahl="19.">der Tag der Eintragung in das Register,</nummer>
+        <nummer zahl="20.">der Tag der Veröffentlichung der Eintragung,</nummer>
+        <nummer zahl="20a.">der Beginn und das Ende der Benutzungsschonfrist nach den §§ <verweis norm="§ 26">26</verweis> und <verweis norm="§ 43">43</verweis> Absatz 1 des Markengesetzes,</nummer>
+        <nummer zahl="21.">wenn nach Ablauf der Widerspruchsfrist kein Widerspruch gegen die Eintragung der Marke erhoben worden ist, eine entsprechende Angabe,</nummer>
+        <nummer zahl="22.">wenn Widerspruch erhoben worden ist,
+          <litera buchstabe="a)">eine entsprechende Angabe,</litera>
+          <litera buchstabe="b)">Angaben zum Widerspruchszeichen, auf das der Widerspruch gestützt wird,</litera>
+          <litera buchstabe="c)">der Status des Widerspruchs,</litera>
+          <litera buchstabe="d)">der Tag des Abschlusses des Widerspruchsverfahrens,</litera>
+          <litera buchstabe="e)">bei vollständiger Löschung der Marke eine entsprechende Angabe,</litera>
+          <litera buchstabe="f)">bei teilweiser Löschung der Marke die Waren und Dienstleistungen, auf die sich die Löschung bezieht,</litera>
+        </nummer>
+        <nummer zahl="23.">die Verlängerung der Schutzdauer,</nummer>
+        <nummer zahl="24.">wenn ein Dritter Antrag auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke gestellt oder Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke erhoben hat,
+          <litera buchstabe="a)">im Fall eines Antrags auf Erklärung des Verfalls oder der Nichtigkeit nach den §§ <verweis norm="§ 49">49</verweis> bis <verweis norm="§ 51">51</verweis> des Markengesetzes eine entsprechende Angabe,</litera>
+          <litera buchstabe="b)">im Fall einer Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke der Tag der Erhebung,</litera>
+          <litera buchstabe="c)">im Fall eines Antrags auf Erklärung des Verfalls oder der Nichtigkeit nach den §§ <verweis norm="§ 49">49</verweis> bis <verweis norm="§ 51">51</verweis> des Markengesetzes der Abschluss des Verfalls- oder Nichtigkeitsverfahrens,</litera>
+          <litera buchstabe="d)">im Fall einer Klage auf Erklärung des Verfalls oder der Nichtigkeit einer eingetragenen Marke das Ergebnis des Verfahrens mit dem Datum der Rechtskraft,</litera>
+          <litera buchstabe="e)">bei vollständiger Verfalls- oder Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Verfalls- oder Nichtigkeitsgrundes,</litera>
+          <litera buchstabe="f)">bei teilweiser Verfalls- oder Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Verfalls- oder Nichtigkeitsgrundes und der Waren und Dienstleistungen, auf die sich die Löschung bezieht,</litera>
+        </nummer>
+        <nummer zahl="25.">wenn ein Nichtigkeitsverfahren von Amts wegen eingeleitet wird,
+          <litera buchstabe="a)">bei vollständiger Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Nichtigkeitsgrundes,</litera>
+          <litera buchstabe="b)">bei teilweiser Nichtigkeitserklärung und Löschung der Marke eine entsprechende Angabe unter Bezeichnung des Nichtigkeitsgrundes und die Waren und Dienstleistungen, auf die sich die Löschung bezieht,</litera>
+        </nummer>
+        <nummer zahl="26.">bei vollständiger oder teilweiser Löschung der Marke auf Grund einer entsprechenden Erklärung des Inhabers der Marke, wie insbesondere eines Antrags auf teilweise Verlängerung der Schutzdauer oder einem Teilverzicht, die entsprechende Angabe unter Bezeichnung des Löschungsgrundes und, soweit es sich um eine teilweise Löschung handelt, das Verzeichnis der Waren und Dienstleistungen in der Fassung, wie es sich nach dem Vollzug der Löschung ergibt,</nummer>
+        <nummer zahl="27.">Angaben über eine Eintragungsbewilligungsklage nach § <verweis norm="§ 44">44</verweis> des Markengesetzes, soweit sie dem Deutschen Patent- und Markenamt mitgeteilt worden sind,</nummer>
+        <nummer zahl="28.">der Tag des Eingangs einer Teilungserklärung,</nummer>
+        <nummer zahl="29.">bei der Stammeintragung der Hinweis auf die Registernummer der infolge einer Teilungserklärung abgetrennten Eintragung,</nummer>
+        <nummer zahl="30.">bei der infolge einer Teilungserklärung abgetrennten Eintragung die entsprechende Angabe und die Registernummer der Stammeintragung,</nummer>
+        <nummer zahl="31.">der Tag und die Nummer der internationalen Registrierung (§ <verweis norm="§ 110">110</verweis> Absatz 2 des Markengesetzes),</nummer>
+        <nummer zahl="32.">der Rechtsübergang einer Marke zusammen mit Angaben über den Rechtsnachfolger und gegebenenfalls seinen Vertreter gemäß den Nummern 15, 16 und 17,</nummer>
+        <nummer zahl="33.">bei einem Rechtsübergang der Marke für einen Teil der Waren und Dienstleistungen außerdem die Angaben nach den Nummern 29 und 30,</nummer>
+        <nummer zahl="34.">Angaben über dingliche Rechte (§ <verweis norm="§ 29">29</verweis> des Markengesetzes),</nummer>
+        <nummer zahl="34a.">Angaben über Lizenzen, einschließlich den Namen, die Rechtsform sowie die Anschrift des Wohnsitzes oder Sitzes des Lizenznehmers,</nummer>
+        <nummer zahl="34b.">Erklärungen über die Lizenz- oder Veräußerungsbereitschaft,</nummer>
+        <nummer zahl="34c.">Angaben über Markensatzungen von Kollektiv- oder Gewährleistungsmarken,</nummer>
+        <nummer zahl="35.">Angaben über Maßnahmen der Zwangsvollstreckung (§ <verweis norm="§ 29">29</verweis> Abs. 1 Nr. 2 des Markengesetzes) und die Erfassung der Marke durch ein Insolvenzverfahren (§ <verweis norm="§ 29">29</verweis> Abs. 3 des Markengesetzes),</nummer>
+        <nummer zahl="36.">Änderungen der in den Nummern 15, 16 und 17 aufgeführten Angaben und</nummer>
+        <nummer zahl="37.">Berichtigungen von Eintragungen im Register (§ <verweis norm="§ 45">45</verweis> Abs. 1 des Markengesetzes).</nummer>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Urkunde, Bescheinigungen</titel>
+      <text>
+        <satz zahl="1">Der Inhaber einer Marke erhält neben der Urkunde über die Eintragung der Marke in das Register nach § <verweis norm="§ 25">25</verweis> der DPMA-Verordnung eine Bescheinigung über die in das Register eingetragenen Angaben.</satz>
+        <satz zahl="2">Nicht grafische Markendarstellungen und Markensatzungen werden dabei durch einen Verweis auf das Markenregister ersetzt.</satz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Veröffentlichungen zu Eintragungen im Register</titel>
+      <text>
+        <absatz zahl="(1)">Eintragungen im Register gemäß § <verweis norm="§ 25">25</verweis> werden in regelmäßig erscheinenden Übersichten vom Deutschen Patent- und Markenamt veröffentlicht.</absatz>
+        <absatz zahl="(2)">Die Veröffentlichung kann in elektronischer Form erfolgen.</absatz>
+        <absatz zahl="(3)">Die Veröffentlichung der Eintragung umfasst alle in das Register eingetragenen Angaben mit Ausnahme der in § <verweis norm="§ 25">25</verweis> Nummer 20a, 22 Buchstabe b und c, Nummer 24 Buchstabe b und d, Nummer 31 und 34a bis 34c bezeichneten Angaben.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der erstmaligen Veröffentlichung einer eingetragenen Marke ist ein Hinweis auf die Möglichkeit des Widerspruchs (§ <verweis norm="§ 42">42</verweis> des Markengesetzes) beizufügen.</satz>
+          <satz zahl="2">Dieser Hinweis wird wiederholt, wenn die eingetragene Marke wegen erheblicher Mängel der Erstveröffentlichung erneut veröffentlicht wird.</satz>
+          <satz zahl="3">Der Hinweis kann für alle Marken, die nach den Sätzen 1 und 2 veröffentlicht werden, gemeinsam erfolgen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="28" status="weggefallen">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Teil 4</bezeichnung>
+      <titel>Einzelne Verfahren</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="040010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Widerspruchsverfahren</titel>
+    </gliederung>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Form des Widerspruchs</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für jede Marke, geschäftliche Bezeichnung, geschützte Ursprungsbezeichnung oder geografische Angabe, wegen der gegen die Eintragung einer Marke Widerspruch erhoben wird (Widerspruchskennzeichen), ist ein gesonderter Widerspruch erforderlich.</satz>
+          <satz zahl="2">Gehören alle Widerspruchskennzeichen demselben Inhaber, so liegt nur ein Widerspruch vor.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Widerspruch soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts eingereicht werden.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Inhalt des Widerspruchs</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Widerspruch muss Angaben enthalten, die es erlauben, die Identität der angegriffenen Marke, des Widerspruchskennzeichens sowie des oder der Widersprechenden festzustellen.</satz>
+          <satz zahl="2">Bei den weder angemeldeten noch eingetragenen Widerspruchskennzeichen sind zu deren Identifizierung die Art, die Darstellung, die Form, der Zeitrang, der Gegenstand sowie der Inhaber des geltend gemachten Kennzeichenrechts anzugeben.</satz>
+        </absatz>
+        <absatz zahl="(2)">In dem Widerspruch sollen, soweit nicht bereits zur Identitätsfeststellung nach Absatz 1 erforderlich, angegeben werden:
+          <nummer zahl="1.">die Registernummer der Marke, gegen deren Eintragung der Widerspruch sich richtet,</nummer>
+          <nummer zahl="2.">die Registriernummer der eingetragenen Widerspruchsmarke oder das Aktenzeichen der angemeldeten Widerspruchsmarke oder die Dossier-Nummer der geschützten Ursprungsbezeichnung oder der geografischen Angabe,</nummer>
+          <nummer zahl="3.">die Darstellung und die Bezeichnung der Form des Widerspruchskennzeichens,</nummer>
+          <nummer zahl="4.">falls es sich bei der Widerspruchsmarke um eine international registrierte Marke handelt, die Registernummer der Widerspruchsmarke sowie bei international registrierten Widerspruchsmarken, die vor dem 3. Oktober 1990 mit Wirkung sowohl für die Bundesrepublik Deutschland als auch für die Deutsche Demokratische Republik registriert worden sind, die Erklärung, auf welchen Länderteil der Widerspruch gestützt wird,</nummer>
+          <nummer zahl="5.">der Name und die Anschrift des Inhabers des Widerspruchskennzeichens,</nummer>
+          <nummer zahl="6.">falls der Widerspruch aus einer angemeldeten oder eingetragenen Marke von einer Person erhoben wird, die nicht als Anmelder in den Akten der Anmeldung vermerkt oder im Register als Inhaber eingetragen ist, der Name und die Anschrift des oder der Widersprechenden sowie der Zeitpunkt, zu dem ein Antrag auf Vermerk oder Eintragung des Rechtsübergangs gestellt worden ist,</nummer>
+          <nummer zahl="7.">falls der oder die Widersprechende einen Vertreter bestellt hat, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="8.">der Name des Inhabers der Marke, gegen deren Eintragung der Widerspruch sich richtet,</nummer>
+          <nummer zahl="9.">die Waren und Dienstleistungen, auf die der Widerspruch gestützt wird,</nummer>
+          <nummer zahl="10.">die Waren und Dienstleistungen, gegen die der Widerspruch sich richtet.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Gemeinsame Entscheidung über mehrere Widersprüche</titel>
+      <text>Über mehrere Widersprüche kann gemeinsam entschieden werden.</text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Aussetzung</titel>
+      <text>
+        <absatz zahl="(1)">Das Deutsche Patent- und Markenamt kann das Verfahren über einen Widerspruch außer in den in § <verweis norm="§ 43">43</verweis> Abs. 3 des Markengesetzes genannten Fällen auch dann aussetzen, wenn dies sachdienlich ist.</absatz>
+        <absatz zahl="(2)">Eine Aussetzung kommt insbesondere in Betracht, wenn dem Widerspruch voraussichtlich stattzugeben wäre und der Widerspruch auf eine angemeldete Marke gestützt worden ist oder vor dem Deutschen Patent- und Markenamt ein Verfalls- und Nichtigkeitsverfahren anhängig ist.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Teilübergang, Teilung von Anmeldungen
+und Eintragungen</titel>
+    </gliederung>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Teilübergang einer eingetragenen Marke</titel>
+      <text>
+        <absatz zahl="(1)">Betrifft der Übergang des durch die Eintragung einer Marke begründeten Rechts nur einen Teil der eingetragenen Waren und Dienstleistungen, so sind in dem Antrag auf Eintragung des Rechtsübergangs nach § <verweis norm="§ 28">28</verweis> der DPMA-Verordnung die Waren und Dienstleistungen anzugeben, auf die sich der Rechtsübergang bezieht.</absatz>
+        <absatz zahl="(2)">Im Übrigen ist § <verweis norm="§ 36">36</verweis> Absatz 1 bis 4 und 6 entsprechend anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <titel>Rechtsübergang, dingliche Rechte, Insolvenzverfahren und Maßnahmen der Zwangsvollstreckung bei Anmeldungen</titel>
+      <text>
+        <absatz zahl="(1)">Der Übergang von Rechten, dingliche Rechte, Maßnahmen der Zwangsvollstreckung oder Insolvenzverfahren werden in den Akten der Anmeldung vermerkt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Im Fall von Rechtsübergängen wird nur diejenige Person in das Register eingetragen, die zum Zeitpunkt der Eintragung Inhaberin der Marke ist.</satz>
+          <satz zahl="2">Ein zum Zeitpunkt der Eintragung bestehendes dingliches Recht, eine zu diesem Zeitpunkt bestehende Maßnahme der Zwangsvollstreckung oder ein zu diesem Zeitpunkt anhängiges Insolvenzverfahren wird auch in das Register eingetragen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Betrifft der Übergang des durch die Anmeldung einer Marke begründeten Rechts nur einen Teil der Waren und Dienstleistungen, für die die Marke angemeldet worden ist, so sind in dem Antrag auf Vermerk eines Teilübergangs die Waren und Dienstleistungen anzugeben, auf die sich der Rechtsübergang bezieht.</satz>
+          <satz zahl="2">Im Übrigen ist § <verweis norm="§ 35">35</verweis> Absatz 1 bis 4 und 6 entsprechend anzuwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <titel>Teilung von Anmeldungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Eine angemeldete Marke kann nach § <verweis norm="§ 40">40</verweis> Abs. 1 des Markengesetzes in zwei oder mehrere Anmeldungen geteilt werden.</satz>
+          <satz zahl="2">Für jeden abgetrennten Teil ist eine gesonderte Teilungserklärung erforderlich.</satz>
+          <satz zahl="3">Die Teilungserklärung soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts eingereicht werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">In der Teilungserklärung sind die Waren und Dienstleistungen anzugeben, die in die abgetrennte Anmeldung aufgenommen werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Verzeichnis der Waren und Dienstleistungen der verbleibenden Stammanmeldung und das Verzeichnis der Waren und Dienstleistungen der abgetrennten Anmeldung müssen insgesamt mit dem im Zeitpunkt des Zugangs der Teilungserklärung bestehenden Verzeichnis der Waren und Dienstleistungen der Ausgangsanmeldung deckungsgleich sein.</satz>
+          <satz zahl="2">Betrifft die Teilung Waren und Dienstleistungen, die unter einen Oberbegriff fallen, so ist der Oberbegriff sowohl in der Stammanmeldung als auch in der abgetrennten Anmeldung zu verwenden und durch entsprechende Zusätze so einzuschränken, dass sich keine Überschneidungen der Verzeichnisse der Waren und Dienstleistungen ergeben.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Das Deutsche Patent- und Markenamt fertigt eine vollständige Kopie der Akten der Ausgangsanmeldung.</satz>
+          <satz zahl="2">Diese Kopie wird zusammen mit der Teilungserklärung Bestandteil der Akten der abgetrennten Anmeldung.</satz>
+          <satz zahl="3">Die abgetrennte Anmeldung erhält ein neues Aktenzeichen.</satz>
+          <satz zahl="4">Eine Kopie der Teilungserklärung wird zu den Akten der Stammanmeldung genommen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein für die Ausgangsanmeldung benannter Vertreter des Anmelders gilt auch als Vertreter des Anmelders für die abgetrennte Anmeldung.</satz>
+          <satz zahl="2">Die Vorlage einer neuen Vollmacht ist nicht erforderlich.</satz>
+        </absatz>
+        <absatz zahl="(6)">In Bezug auf die ursprüngliche Anmeldung gestellte Anträge gelten auch für die abgetrennte Anmeldung fort.</absatz>
+      </text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Teilung von Eintragungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Eine eingetragene Marke kann nach § <verweis norm="§ 46">46</verweis> Abs. 1 des Markengesetzes in zwei oder mehrere Eintragungen geteilt werden.</satz>
+          <satz zahl="2">Für jeden abgetrennten Teil ist eine gesonderte Teilungserklärung einzureichen.</satz>
+          <satz zahl="3">Die Teilungserklärung soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts eingereicht werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">In der Teilungserklärung sind die Waren und Dienstleistungen anzugeben, die in die abgetrennte Eintragung aufgenommen werden.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Verzeichnis der Waren und Dienstleistungen der verbleibenden Stammeintragung und das Verzeichnis der Waren und Dienstleistungen der abgetrennten Eintragung müssen insgesamt mit dem im Zeitpunkt des Zugangs der Teilungserklärung bestehenden Verzeichnis der Waren und Dienstleistungen der Ausgangseintragung deckungsgleich sein.</satz>
+          <satz zahl="2">Betrifft die Teilung Waren und Dienstleistungen, die unter einen Oberbegriff fallen, so ist der Oberbegriff sowohl in der Stammeintragung als auch in der abgetrennten Eintragung zu verwenden und durch entsprechende Zusätze so einzuschränken, dass sich keine Überschneidungen der Verzeichnisse der Waren und Dienstleistungen ergeben.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Das Deutsche Patent- und Markenamt fertigt eine vollständige Kopie der Akten der Ausgangseintragung.</satz>
+          <satz zahl="2">Diese Kopie wird zusammen mit der Teilungserklärung Bestandteil der Akten der abgetrennten Eintragung.</satz>
+          <satz zahl="3">Die abgetrennte Eintragung erhält eine neue Registernummer.</satz>
+          <satz zahl="4">Eine Kopie der Teilungserklärung wird zu den Akten der Stammeintragung genommen.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Ein für die Ausgangseintragung benannter Vertreter des Inhabers der Marke gilt auch als Vertreter des Inhabers der Marke für die abgetrennte Eintragung.</satz>
+          <satz zahl="2">Die Vorlage einer neuen Vollmacht ist nicht erforderlich.</satz>
+        </absatz>
+        <absatz zahl="(6)">In Bezug auf die ursprüngliche Eintragung gestellte Anträge gelten auch für die abgetrennte Eintragung fort.</absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Ist gegen die Eintragung einer Marke, deren Teilung nach § <verweis norm="§ 46">46</verweis> des Markengesetzes erklärt worden ist, Widerspruch erhoben worden, so fordert das Deutsche Patent- und Markenamt den Widersprechenden zu einer Erklärung darüber auf, gegen welche Teile der ursprünglichen Eintragung der Widerspruch sich richtet.</satz>
+          <satz zahl="2">Der Inhaber der eingetragenen Marke kann auch von sich aus eine entsprechende Erklärung des Widersprechenden beibringen.</satz>
+          <satz zahl="3">Wird eine solche Erklärung nicht abgegeben, so wird die Teilungserklärung als unzulässig zurückgewiesen.</satz>
+        </absatz>
+      </text>
+      <fussnoten>(+++ § 36 Abs. 1 bis 4 u. 6: Zur Anwendung vgl. § 33 Abs. 2 +++)</fussnoten>
+    </norm>
+    <gliederung gliederungskennzahl="040030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Verlängerung</titel>
+    </gliederung>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Verlängerung durch Gebührenzahlung</titel>
+      <text>Bei der Zahlung der Verlängerungsgebühren nach § <verweis norm="§ 47">47</verweis> Abs. 3 des Markengesetzes sind die Registernummer und der Name des Inhabers der Marke sowie der Verwendungszweck anzugeben.</text>
+    </norm>
+    <norm id="38">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>Antrag auf teilweise Verlängerung</titel>
+      <text>
+        <absatz zahl="(1)">Soll die Verlängerung der Schutzdauer einer eingetragenen Marke nur für einen Teil der Waren und Dienstleistungen bewirkt werden, für die die Marke eingetragen ist, so kann der Inhaber der Marke einen entsprechenden Antrag stellen.</absatz>
+        <absatz zahl="(2)">In dem Antrag sind anzugeben:
+          <nummer zahl="1.">die Registernummer der Marke, deren Schutzdauer verlängert werden soll,</nummer>
+          <nummer zahl="2.">der Name und die Anschrift des Inhabers der Marke,</nummer>
+          <nummer zahl="3.">falls ein Vertreter bestellt ist, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="4.">die Waren und Dienstleistungen, für die die Schutzdauer verlängert werden soll.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040040">
+      <bezeichnung>Abschnitt 4</bezeichnung>
+      <titel>Verzicht</titel>
+    </gliederung>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Verzicht</titel>
+      <text>
+        <absatz zahl="(1)">Der Antrag auf vollständige oder teilweise Löschung einer Marke nach § <verweis norm="§ 48">48</verweis> Abs. 1 des Markengesetzes soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts gestellt werden.</absatz>
+        <absatz zahl="(2)">In dem Antrag sind anzugeben:
+          <nummer zahl="1.">die Registernummer der Marke, die ganz oder teilweise gelöscht werden soll,</nummer>
+          <nummer zahl="2.">der Name und die Anschrift des Inhabers der Marke,</nummer>
+          <nummer zahl="3.">falls ein Vertreter bestellt ist, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="4.">falls eine Teillöschung beantragt wird, entweder die Waren und Dienstleistungen, die gelöscht werden sollen, oder die Waren und Dienstleistungen, für die die Marke nicht gelöscht werden soll.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Zustimmung Dritter</titel>
+      <text>
+        <satz zahl="1">Für die nach § <verweis norm="§ 48">48</verweis> Abs. 2 des Markengesetzes erforderliche Zustimmung eines im Register eingetragenen Inhabers eines Rechts an der Marke reicht die Abgabe einer von dieser Person oder ihrem Vertreter unterschriebenen Zustimmungserklärung aus.</satz>
+        <satz zahl="2">Eine Beglaubigung der Erklärung oder der Unterschrift ist nicht erforderlich.</satz>
+        <satz zahl="3">Die Zustimmung kann auch auf andere Weise nachgewiesen werden.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040050">
+      <bezeichnung>Abschnitt 5</bezeichnung>
+      <titel>Löschung</titel>
+    </gliederung>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Verfall</titel>
+      <text>
+        <absatz zahl="(1)">Der Antrag auf Erklärung des Verfalls einer Marke nach § <verweis norm="§ 53">53</verweis> Absatz 1 des Markengesetzes soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts gestellt werden.</absatz>
+        <absatz zahl="(2)">In dem Antrag sind anzugeben:
+          <nummer zahl="1.">die Registernummer der Marke, deren Erklärung des Verfalls beantragt wird,</nummer>
+          <nummer zahl="2.">der Name und die Anschrift des Antragstellers,</nummer>
+          <nummer zahl="3.">falls der Antragsteller einen Vertreter bestellt hat, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="4.">falls die Erklärung des Verfalls nur für einen Teil der Waren und Dienstleistungen beantragt wird, für die die Marke eingetragen ist, entweder die Waren und Dienstleistungen, für die die Erklärung der Nichtigkeit beantragt wird, oder die Waren und Dienstleistungen, für die die Erklärung der Nichtigkeit nicht beantragt wird, und</nummer>
+          <nummer zahl="5.">der Verfallsgrund nach § <verweis norm="§ 49">49</verweis> des Markengesetzes.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="42">
+      <bezeichnung>§ 42</bezeichnung>
+      <titel>Nichtigkeit wegen absoluter Schutzhindernisse und älterer Rechte</titel>
+      <text>
+        <absatz zahl="(1)">Für den Antrag auf Nichtigkeit wegen absoluter Schutzhindernisse und älterer Rechte nach § <verweis norm="§ 53">53</verweis> Absatz 1 des Markengesetzes gilt § <verweis norm="§ 41">41</verweis> dieser Verordnung entsprechend.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zusätzlich zu den Angaben nach § <verweis norm="§ 41">41</verweis> Absatz 2 sind folgende Angaben zu machen:
+            <nummer zahl="1.">bei einem Antrag auf Nichtigkeit wegen älterer Rechte nach § <verweis norm="§ 53">53</verweis> Absatz 1 des Markengesetzes: Angaben, die es erlauben, die Identität des älteren Rechts festzustellen, und</nummer>
+            <nummer zahl="2.">bei einem Antrag nach § <verweis norm="§ 53">53</verweis> Absatz 3 des Markengesetzes: Angaben, die es erlauben, den Inhaber des älteren Rechts festzustellen.</nummer>
+          </satz>
+          <satz zahl="2">Bei weder angemeldeten noch eingetragenen älteren Rechten sind zumindest die Art, die Wiedergabe, die Form, der Zeitrang, der Gegenstand sowie der Inhaber anzugeben.</satz>
+        </absatz>
+        <absatz zahl="(3)">Für den Antrag auf Nichtigkeit wegen älterer Rechte nach § <verweis norm="§ 53">53</verweis> Absatz 1 des Markengesetzes sind des Weiteren die zur Begründung dienenden Tatsachen und Beweismittel anzugeben.</absatz>
+        <absatz zahl="(4)">Sofern nicht bereits zur Identitätsfeststellung des älteren Rechts nach Absatz 2 Satz 1 Nummer 1 oder zur Feststellung des Inhabers nach Absatz 2 Satz 1 Nummer 2 erforderlich, sind bei sämtlichen Anträgen anzugeben:
+          <nummer zahl="1.">die Registernummer einer eingetragenen älteren Marke, das Aktenzeichen einer angemeldeten älteren Marke oder die Dossier-Nummer der geschützten Ursprungsbezeichnung oder geografischen Angabe,</nummer>
+          <nummer zahl="2.">Angaben, die belegen, dass der Antragsteller, der nicht nach § <verweis norm="§ 53">53</verweis> Absatz 3 des Markengesetzes Inhaber des älteren Rechts ist, berechtigt ist, dieses im Nichtigkeitsverfahren geltend zu machen,</nummer>
+          <nummer zahl="3.">die Wiedergabe und die Bezeichnung der Form des älteren Rechts,</nummer>
+          <nummer zahl="4.">falls es sich bei dem älteren Recht um eine international registrierte Marke handelt, deren Registernummer sowie bei international registrierten älteren Marken, die vor dem 3. Oktober 1990 mit Wirkung sowohl für die Bundesrepublik Deutschland als auch für die Deutsche Demokratische Republik registriert worden sind, die Erklärung, auf welche dieser Registrierungen der Antrag gestützt wird,</nummer>
+          <nummer zahl="5.">der Name und die Anschrift des Inhabers des älteren Rechts.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040060">
+      <bezeichnung>Abschnitt 6</bezeichnung>
+      <titel>Lizenz</titel>
+    </gliederung>
+    <norm id="42a">
+      <bezeichnung>§ 42a</bezeichnung>
+      <titel>Eintragung einer Lizenz</titel>
+      <text>
+        <absatz zahl="(1)">Der Antrag auf Eintragung der Erteilung einer Lizenz nach § <verweis norm="§ 30">30</verweis> Absatz 6 Satz 1 des Markengesetzes soll unter Verwendung des vom Deutschen Patent- und Markenamt bereitgestellten Formblatts gestellt werden.</absatz>
+        <absatz zahl="(2)">In dem Antrag sind anzugeben:
+          <nummer zahl="1.">die Registernummer der Marke, bei der die Lizenz erfasst werden soll,</nummer>
+          <nummer zahl="2.">der Name des Markeninhabers,</nummer>
+          <nummer zahl="3.">Angaben zum Lizenznehmer entsprechend § <verweis norm="§ 5">5</verweis>,</nummer>
+          <nummer zahl="4.">Angaben, ob es sich um eine ausschließliche oder einfache Lizenz handelt,</nummer>
+          <nummer zahl="5.">Angaben, ob es sich um eine Unterlizenz des im Register eingetragenen Lizenznehmers handelt,</nummer>
+          <nummer zahl="6.">Angaben zu einer zeitlichen, räumlichen oder gegenständlichen Beschränkung; falls die Lizenz auf einen Teil der Waren und Dienstleistungen beschränkt wurde, die Waren und Dienstleistungen, für die die Lizenz gewährt wurde.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die nach § <verweis norm="§ 30">30</verweis> Absatz 6 des Markengesetzes erforderliche Zustimmung des Markeninhabers oder des Lizenznehmers bedarf der Schriftform.</absatz>
+      </text>
+    </norm>
+    <norm id="42b">
+      <bezeichnung>§ 42b</bezeichnung>
+      <titel>Änderung oder Löschung einer Lizenz</titel>
+      <text>Der Antrag auf Änderung oder Löschung einer nach § <verweis norm="§ 30">30</verweis> Absatz 6 des Markengesetzes eingetragenen Lizenz muss die Registernummer der Marke und die Bezeichnung der Lizenz, die geändert oder gelöscht werden soll, enthalten.</text>
+    </norm>
+    <norm id="42c">
+      <bezeichnung>§ 42c</bezeichnung>
+      <titel>Erklärung der Lizenzierungs- oder Veräußerungsbereitschaft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Anmelder oder der im Register eingetragene Markeninhaber kann gegenüber dem Deutschen Patent- und Markenamt seine unverbindliche Bereitschaft zur Vergabe von Lizenzen oder zur Veräußerung des Markenrechts schriftlich erklären.</satz>
+          <satz zahl="2">Die Erklärung wird in das Register eingetragen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Erklärung der Bereitschaft zur Vergabe von Lizenzen ist unzulässig, solange im Register ein Vermerk über die Einräumung einer ausschließlichen Lizenz eingetragen ist oder dem Deutschen Patent- und Markenamt ein Antrag auf Eintragung eines solchen Vermerks vorliegt.</absatz>
+        <absatz zahl="(3)">Erklärungen nach Absatz 1 können jederzeit gegenüber dem Deutschen Patent- und Markenamt schriftlich zurückgenommen werden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Teil 5</bezeichnung>
+      <titel>Internationale Registrierungen</titel>
+    </gliederung>
+    <norm id="43" status="weggefallen">
+      <bezeichnung>§ 43</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="44">
+      <bezeichnung>§ 44</bezeichnung>
+      <titel>Anträge und sonstige Mitteilungen im Verfahren der internationalen Registrierung nach dem Protokoll zum Madrider Markenabkommen</titel>
+      <text>Für Anträge und für sonstige Mitteilungen im Verfahren der internationalen Registrierung einer beim Deutschen Patent- und Markenamt angemeldeten oder in das Register eingetragenen Marke nach Artikel <verweis norm="Art. 3">3</verweis> des Protokolls zum Madrider Markenabkommen sind die vom Internationalen Büro der Weltorganisation für geistiges Eigentum herausgegebenen amtlichen Formblätter zu verwenden.</text>
+    </norm>
+    <norm id="45" status="weggefallen">
+      <bezeichnung>§ 45</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="46">
+      <bezeichnung>§ 46</bezeichnung>
+      <titel>Schutzverweigerung</titel>
+      <text>
+        <absatz zahl="(1)">Wird einer international registrierten Marke, deren Schutz nach Artikel <verweis norm="Art. 3">3</verweis>ter des Protokolls zum Madrider Markenabkommen auf das Gebiet der Bundesrepublik Deutschland erstreckt worden ist, der Schutz ganz oder teilweise verweigert und wird diese Schutzverweigerung dem Internationalen Büro der Weltorganisation für geistiges Eigentum zur Weiterleitung an den Inhaber der internationalen Registrierung übermittelt, so wird die Frist, innerhalb derer ein Inlandsvertreter bestellt werden muss, damit der Schutz nicht endgültig verweigert wird, auf vier Monate ab dem Tag der Absendung der Mitteilung der Schutzverweigerung durch das Internationale Büro der Weltorganisation für geistiges Eigentum festgesetzt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird die Schutzverweigerung endgültig, weil der Inhaber der international registrierten Marke keinen Inlandsvertreter bestellt hat, so ist eine gegen die Schutzverweigerung gegebene Erinnerung oder Beschwerde beim Deutschen Patent- und Markenamt innerhalb eines weiteren Monats nach Ablauf der in Absatz 1 genannten Frist einzulegen.</satz>
+          <satz zahl="2">Der Schutzverweigerung muss eine entsprechende Rechtsmittelbelehrung beigefügt sein. § <verweis norm="§ 61">61</verweis> Abs. 2 des Markengesetzes ist entsprechend anzuwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Teil 6</bezeichnung>
+      <titel>Verfahren nach der Verordnung (EU) 2024/1143</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="060010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Eintragungsverfahren</titel>
+    </gliederung>
+    <norm id="47">
+      <bezeichnung>§ 47</bezeichnung>
+      <titel>Eintragungsantrag</titel>
+      <text>
+        <absatz zahl="(1)">Der Antrag auf Eintragung einer geografischen Angabe oder einer Ursprungsbezeichnung nach Artikel <verweis norm="Art. 9">9</verweis> der Verordnung (EU) 2024/1143 des Europäischen Parlaments und des Rates vom 11. April 2024 über geografische Angaben für Wein, Spirituosen und landwirtschaftliche Erzeugnisse und über garantiert traditionelle Spezialitäten und fakultative Qualitätsangaben für landwirtschaftliche Erzeugnisse sowie zur Änderung der Verordnungen (EU) Nr. 1308/2013, (EU) 2019/787 und (EU) 2019/1753 und zur Aufhebung der Verordnung (EU) Nr. 1151/2012 (ABl. L, 2024/1143, 23.4.2024) in der jeweils geltenden Fassung muss unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts eingereicht werden.</absatz>
+        <absatz zahl="(2)">In dem Antrag sind anzugeben:
+          <nummer zahl="1.">der Name und die Anschrift des Antragstellers,</nummer>
+          <nummer zahl="2.">die Rechtsform, Größe und Zusammensetzung der den Antrag stellenden Vereinigung,</nummer>
+          <nummer zahl="3.">falls ein Vertreter bestellt worden ist, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="4.">der als geografische Angabe oder Ursprungsbezeichnung zu schützende Name,</nummer>
+          <nummer zahl="5.">die Art des Agrarerzeugnisses oder Lebensmittels,</nummer>
+          <nummer zahl="6.">die Spezifikation nach Artikel <verweis norm="Art. 49">49</verweis> Absatz 1 der Verordnung (EU) 2024/1143 gemäß Formblatt.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="48">
+      <bezeichnung>§ 48</bezeichnung>
+      <titel>Veröffentlichung des Antrags</titel>
+      <text>
+        <absatz zahl="(1)">In der Veröffentlichung des Antrags (§ <verweis norm="§ 130">130</verweis> Absatz 4 des Markengesetzes in der vor dem 16. Januar 2026 geltenden Fassung) sind mindestens anzugeben:
+          <nummer zahl="1.">der Name und die Anschrift des Antragstellers,</nummer>
+          <nummer zahl="2.">falls ein Vertreter bestellt worden ist, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="3.">der als geografische Angabe oder als Ursprungsbezeichnung zu schützende Name,</nummer>
+          <nummer zahl="4.">die Art des Agrarerzeugnisses oder Lebensmittels,</nummer>
+          <nummer zahl="5.">die Spezifikation nach Artikel <verweis norm="Art. 49">49</verweis> Absatz 1 der Verordnung (EU) 2024/1143.</nummer>
+        </absatz>
+        <absatz zahl="(2)">In der Veröffentlichung ist auf die Möglichkeit des Einspruchs nach § <verweis norm="§ 130">130</verweis> Absatz 4 des Markengesetzes in der vor dem 16. Januar 2026 geltenden Fassung in Verbindung mit Artikel <verweis norm="Art. 10">10</verweis> Absatz 4 der Verordnung (EU) 2024/1143 hinzuweisen.</absatz>
+      </text>
+    </norm>
+    <norm id="49">
+      <bezeichnung>§ 49</bezeichnung>
+      <titel>Nationaler Einspruch</titel>
+      <text>
+        <absatz zahl="(1)">Der Einspruch nach § <verweis norm="§ 130">130</verweis> Absatz 4 des Markengesetzes in der vor dem 16. Januar 2026 geltenden Fassung in Verbindung mit Artikel <verweis norm="Art. 10">10</verweis> Absatz 4 der Verordnung (EU) 2024/1143 soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts eingereicht werden.</absatz>
+        <absatz zahl="(2)">In der Einspruchsschrift sind anzugeben:
+          <nummer zahl="1.">die geografische Angabe oder Ursprungsbezeichnung, gegen deren Eintragung sich der Einspruch richtet,</nummer>
+          <nummer zahl="2.">der Name und die Anschrift des Einsprechenden,</nummer>
+          <nummer zahl="3.">falls ein Vertreter bestellt worden ist, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="4.">die Umstände, aus denen sich das berechtigte Interesse des Einsprechenden ergibt,</nummer>
+          <nummer zahl="5.">die Gründe, auf die sich der Einspruch stützt.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Zwischenstaatliches Einspruchsverfahren</titel>
+    </gliederung>
+    <norm id="50">
+      <bezeichnung>§ 50</bezeichnung>
+      <titel>Einspruch</titel>
+      <text>
+        <absatz zahl="(1)">Der Einspruch nach § <verweis norm="§ 131">131</verweis> des Markengesetzes in der vor dem 16. Januar 2026 geltenden Fassung in Verbindung mit Artikel <verweis norm="Art. 17">17</verweis> Absatz 2 der Verordnung (EU) 2024/1143 soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts eingereicht werden.</absatz>
+        <absatz zahl="(2)">In der Einspruchsschrift sind anzugeben:
+          <nummer zahl="1.">die geografische Angabe oder Ursprungsbezeichnung, gegen deren Eintragung sich der Einspruch richtet,</nummer>
+          <nummer zahl="2.">die EG-Nummer und das Datum der Veröffentlichung im Amtsblatt der Europäischen Union,</nummer>
+          <nummer zahl="3.">der Name und die Anschrift des Einsprechenden,</nummer>
+          <nummer zahl="4.">falls ein Vertreter bestellt worden ist, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="5.">die Umstände, aus denen sich das berechtigte Interesse des Einsprechenden ergibt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Einspruch ist innerhalb von zwei Monaten nach Einreichung zu begründen.</satz>
+          <satz zahl="2">Die Gründe nach Artikel <verweis norm="Art. 19">19</verweis> Absatz 1 der Verordnung (EU) 2024/1143, auf welche der Einspruch gestützt wird, sind anzugeben.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="51">
+      <bezeichnung>§ 51</bezeichnung>
+      <titel>Einspruchsverfahren</titel>
+      <text>
+        <satz zahl="1">Das Deutsche Patent- und Markenamt unterrichtet unverzüglich nach Ablauf der Einspruchsfrist das Bundesministerium der Justiz und für Verbraucherschutz über die eingegangenen Einsprüche durch Übersendung der Einsprüche mit den erforderlichen Unterlagen.</satz>
+        <satz zahl="2">Nachgereichte Einspruchsbegründungen werden unverzüglich weitergeleitet.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Änderungen der Spezifikation; Löschung; Akteneinsicht</titel>
+    </gliederung>
+    <norm id="52">
+      <bezeichnung>§ 52</bezeichnung>
+      <titel>Änderungen der Spezifikation</titel>
+      <text>
+        <absatz zahl="(1)">Der Antrag auf Änderung der Spezifikation gemäß Artikel <verweis norm="Art. 24">24</verweis> der Verordnung (EU) 2024/1143 soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts eingereicht werden.</absatz>
+        <absatz zahl="(2)">In dem Antrag sind anzugeben:
+          <nummer zahl="1.">die eingetragene geografische Angabe oder Ursprungsbezeichnung,</nummer>
+          <nummer zahl="2.">der Name und die Anschrift des Antragstellers,</nummer>
+          <nummer zahl="3.">Rechtsform, Größe und Zusammensetzung der den Antrag stellenden Vereinigung,</nummer>
+          <nummer zahl="4.">falls ein Vertreter bestellt worden ist, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="5.">Umstände, aus denen sich das berechtigte Interesse des Antragstellers ergibt,</nummer>
+          <nummer zahl="6.">die Rubriken der Spezifikation, auf die sich die Änderungen beziehen,</nummer>
+          <nummer zahl="7.">die beabsichtigten Änderungen und deren Begründung.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Für Anträge nach Artikel <verweis norm="Art. 24">24</verweis> Absatz 2 der Verordnung (EU) 2024/1143 gelten im Übrigen die §§ <verweis norm="§ 48">48</verweis> bis <verweis norm="§ 51">51</verweis> entsprechend.</absatz>
+      </text>
+    </norm>
+    <norm id="53">
+      <bezeichnung>§ 53</bezeichnung>
+      <titel>Löschungsantrag</titel>
+      <text>
+        <absatz zahl="(1)">Der Antrag auf Löschung einer eingetragenen geografischen Angabe oder Ursprungsbezeichnung nach Artikel <verweis norm="Art. 25">25</verweis> Absatz 1 und 2 der Verordnung (EU) 2024/1143 soll unter Verwendung des vom Deutschen Patent- und Markenamt herausgegebenen Formblatts eingereicht werden.</absatz>
+        <absatz zahl="(2)">In dem Antrag sind anzugeben:
+          <nummer zahl="1.">die geografische Angabe oder die Ursprungsbezeichnung, die gelöscht werden soll,</nummer>
+          <nummer zahl="2.">der Name und die Anschrift des Antragstellers,</nummer>
+          <nummer zahl="3.">falls ein Vertreter bestellt ist, der Name und die Anschrift des Vertreters,</nummer>
+          <nummer zahl="4.">Umstände, aus denen sich das berechtigte Interesse des Antragstellers ergibt,</nummer>
+          <nummer zahl="5.">Gründe für die Löschung.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="54">
+      <bezeichnung>§ 54</bezeichnung>
+      <titel>Akteneinsicht</titel>
+      <text>In den Verfahren nach der Verordnung (EU) 2024/1143 gewährt das Deutsche Patent- und Markenamt Einsicht in die Akten.</text>
+    </norm>
+    <norm id="55" status="weggefallen">
+      <bezeichnung>§ 55</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Teil 7</bezeichnung>
+      <titel>Schlussvorschriften</titel>
+    </gliederung>
+    <norm id="56">
+      <bezeichnung>§ 56</bezeichnung>
+      <titel>Übergangsregelung aus Anlass des Inkrafttretens dieser Verordnung</titel>
+      <text>Für Markenanmeldungen, die vor Inkrafttreten dieser Verordnung eingereicht worden sind, gelten die Vorschriften der Markenverordnung vom 30. November 1994 (BGBl. I S. 3555), zuletzt geändert durch die Verordnung vom 1. September 2003 (BGBl. I S. 1701).</text>
+    </norm>
+    <norm id="57">
+      <bezeichnung>§ 57</bezeichnung>
+      <titel>Übergangsregelung für künftige Änderungen</titel>
+      <text>Für Markenanmeldungen, die vor Inkrafttreten von Änderungen dieser Verordnung eingereicht worden sind, gelten die Vorschriften dieser Verordnung in ihrer bis dahin geltenden Fassung.</text>
+    </norm>
+    <norm id="57a" status="weggefallen">
+      <bezeichnung>§ 57a</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="58">
+      <bezeichnung>§ 58</bezeichnung>
+      <titel>Inkrafttreten, Außerkrafttreten</titel>
+      <text>Diese Verordnung tritt am 1. Juni 2004 in Kraft.</text>
+    </norm>
+  </inhalt>
+</gesetz>

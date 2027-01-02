@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über elektronische Wertpapiere</langtitel>
+    <kurztitel>eWpG</kurztitel>
+    <fundstelle>BGBl I 2021, 1423</fundstelle>
+    <ausfertigung>2021-06-03</ausfertigung>
+    <stand>
+      <aenderungsvermerk>zuletzt geändert durch Art. 26 G v. 4.2.2026 I Nr. 33</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-02T04:03:56Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Abschnitt 1</bezeichnung>
+      <titel>Allgemeine Bestimmungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Anwendungsbereich</titel>
+      <text>Dieses Gesetz ist anzuwenden auf
+        <nummer zahl="1.">Schuldverschreibungen auf den Inhaber,</nummer>
+        <nummer zahl="2.">Aktien, die auf den Namen lauten, und</nummer>
+        <nummer zahl="3.">Aktien, die auf den Inhaber lauten, wenn sie in einem zentralen Register eingetragen sind.</nummer>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Elektronisches Wertpapier</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Wertpapier kann auch als elektronisches Wertpapier begeben werden.</satz>
+          <satz zahl="2">Ein elektronisches Wertpapier wird dadurch begeben, dass der Emittent an Stelle der Ausstellung einer Wertpapierurkunde eine Eintragung in ein elektronisches Wertpapierregister (§ <verweis norm="§ 4">4</verweis> Absatz 1) bewirkt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Soweit dieses Gesetz nichts anderes bestimmt, entfaltet ein elektronisches Wertpapier dieselbe Rechtswirkung wie ein Wertpapier, das mittels Urkunde begeben worden ist.</absatz>
+        <absatz zahl="(3)">Ein elektronisches Wertpapier gilt als Sache im Sinne des § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 90">90</verweis> des Bürgerlichen Gesetzbuchs.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Inhaber und Berechtigter</titel>
+      <text>
+        <absatz zahl="(1)">Inhaber eines elektronischen Wertpapiers ist derjenige, der als Inhaber eines elektronischen Wertpapiers oder eines bestimmten Anteils an einer Gesamtemission in einem elektronischen Wertpapierregister eingetragen ist.</absatz>
+        <absatz zahl="(2)">Berechtigter im Sinne dieses Gesetzes ist, wer das Recht aus einem Wertpapier innehat.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Begriffsbestimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Elektronische Wertpapierregister sind
+          <nummer zahl="1.">zentrale Register gemäß § <verweis norm="§ 12">12</verweis> und</nummer>
+          <nummer zahl="2.">Kryptowertpapierregister gemäß § <verweis norm="§ 16">16</verweis>.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Ein Zentralregisterwertpapier ist ein elektronisches Wertpapier, das in ein zentrales Register eingetragen ist.</absatz>
+        <absatz zahl="(3)">Ein Kryptowertpapier ist ein elektronisches Wertpapier, das in ein Kryptowertpapierregister eingetragen ist.</absatz>
+        <absatz zahl="(4)">Eintragung eines elektronischen Wertpapiers ist die Aufnahme der für ein elektronisches Wertpapier nach § <verweis norm="§ 13">13</verweis> oder § <verweis norm="§ 17">17</verweis> erforderlichen Registerangaben in ein elektronisches Wertpapierregister unter eindeutiger und unmittelbar erkennbarer Bezugnahme auf die niedergelegten Emissionsbedingungen.</absatz>
+        <absatz zahl="(5)">Eine Wertpapiersammelbank ist eine nach Artikel <verweis gesetz="CSDR" normgeber="eu" norm="Art. 16">16</verweis> der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012 (ABl. L 257 vom 28.8.2014, S. 1; L 349 vom 21.12.2016, S. 5), die zuletzt durch die Delegierte Verordnung (EU) 2018/1229 (ABl. L 230 vom 13.9.2018, S. 1) geändert worden ist, als Zentralverwahrer zugelassene juristische Person, die in Abschnitt A des Anhangs zur Verordnung (EU) Nr. 909/2014 genannte Kerndienstleistungen im Inland erbringt.</absatz>
+        <absatz zahl="(6)">Verwahrer ist, wer über die Erlaubnis zum Betreiben des Depotgeschäfts im Inland verfügt.</absatz>
+        <absatz zahl="(7)">Emissionsbedingungen sind der niedergelegte Inhalt des Rechts, für das ein elektronisches Wertpapier eingetragen wird, einschließlich der Nebenbestimmungen.</absatz>
+        <absatz zahl="(8)">Umtragung ist die Ersetzung des Inhabers eines im elektronischen Wertpapierregister eingetragenen elektronischen Wertpapiers durch einen neuen Inhaber.</absatz>
+        <absatz zahl="(9)">Löschung ist die Kenntlichmachung eines eingetragenen elektronischen Wertpapiers und seiner niedergelegten Emissionsbedingungen als gegenstandslos.</absatz>
+        <absatz zahl="(10)">Registerführende Stellen sind die in § <verweis norm="§ 12">12</verweis> Absatz 2 und § <verweis norm="§ 16">16</verweis> Absatz 2 bezeichneten Stellen.</absatz>
+        <absatz zahl="(11)">Ein Aufzeichnungssystem ist ein dezentraler Zusammenschluss, in dem die Kontrollrechte zwischen den das jeweilige System betreibenden Einheiten nach einem im Vorhinein festgelegten Muster verteilt sind.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Niederlegung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Emittent hat vor der Eintragung des elektronischen Wertpapiers in einem elektronischen Wertpapierregister die Emissionsbedingungen bei der registerführenden Stelle als beständiges elektronisches Dokument jedermann zur beliebig wiederholbaren unmittelbaren Kenntnisnahme zugänglich zu machen (Niederlegung).</satz>
+          <satz zahl="2">Auf Veranlassung des Emittenten kann der Zugang zu den Emissionsbedingungen nach Maßgabe einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> oder § <verweis norm="§ 23">23</verweis> beschränkt werden.</satz>
+          <satz zahl="3">Wird das elektronische Wertpapier nicht spätestens drei Monate nach der Niederlegung eingetragen, so löscht die registerführende Stelle die niedergelegten Emissionsbedingungen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die registerführende Stelle stellt sicher, dass nur Änderungen an den niedergelegten Emissionsbedingungen auf folgenden Grundlagen erfolgen:
+            <nummer zahl="1.">durch Gesetz,</nummer>
+            <nummer zahl="2.">auf Grund eines Gesetzes,</nummer>
+            <nummer zahl="3.">auf Grund eines Rechtsgeschäfts,</nummer>
+            <nummer zahl="4.">auf Grund einer gerichtlichen Entscheidung oder</nummer>
+            <nummer zahl="5.">auf Grund eines vollstreckbaren Verwaltungsakts.</nummer>
+          </satz>
+          <satz zahl="2">Satz 1 gilt nicht für die Berichtigung offenbarer Unrichtigkeiten.</satz>
+        </absatz>
+        <absatz zahl="(3)">Änderungen von bereits niedergelegten Emissionsbedingungen bedürfen zu ihrer Wirksamkeit wiederum der Niederlegung.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Emittent hat geänderte Emissionsbedingungen niederzulegen.</satz>
+          <satz zahl="2">In den geänderten Emissionsbedingungen müssen die Änderungen nachvollziehbar sein.</satz>
+        </absatz>
+        <absatz zahl="(5)">Bei elektronischen Aktien ist die Satzung der Aktiengesellschaft nicht niederzulegen.</absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Verhältnis zu Wertpapierurkunden</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Anspruch auf Ausreichung einzelner Wertpapierurkunden besteht nicht.</satz>
+          <satz zahl="2">Das gilt nicht, wenn die Emissionsbedingungen des elektronischen Wertpapiers oder im Fall von elektronischen Aktien die Satzung der Aktiengesellschaft einen solchen Anspruch ausdrücklich vorsehen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Emittent kann ein elektronisches Wertpapier durch ein inhaltsgleiches mittels Urkunde begebenes Wertpapier ersetzen, wenn
+            <nummer zahl="1.">der Berechtigte zustimmt oder</nummer>
+            <nummer zahl="2.">die Emissionsbedingungen oder im Fall von elektronischen Aktien die Satzung der Aktiengesellschaft eine solche Ersetzung ohne Zustimmung des Berechtigten ausdrücklich zulassen.</nummer>
+          </satz>
+          <satz zahl="2">Das elektronische Wertpapier ist im Falle einer Ersetzung durch ein mittels Urkunde begebenes Wertpapier aus dem Register zu löschen.</satz>
+          <satz zahl="3">An die Stelle der Eintragung im Register tritt die Verkörperung des Rechts in der neu zu begebenden Urkunde, sobald die Löschung vollzogen und die Urkunde ausgestellt ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Emittent kann ein Wertpapier, das mittels Sammelurkunde begeben wurde oder mittels Einzelurkunden, die in Sammelverwahrung verwahrt werden, jederzeit und ohne Zustimmung der Berechtigten durch ein inhaltsgleiches Zentralregisterwertpapier ersetzen, wenn
+          <nummer zahl="1.">das Zentralregisterwertpapier in ein bei einer Wertpapiersammelbank geführtes zentrales Register eingetragen wird,</nummer>
+          <nummer zahl="2.">für das Zentralregisterwertpapier eine Wertpapiersammelbank als Inhaber eingetragen wird und</nummer>
+          <nummer zahl="3.">dies in den Emissionsbedingungen oder im Fall von elektronischen Aktien in der Satzung der Aktiengesellschaft
+            <litera buchstabe="a)">nicht ausgeschlossen ist oder</litera>
+            <litera buchstabe="b)">nicht von der Zustimmung der Berechtigten abhängig gemacht wird.</litera>
+          </nummer>
+Mit der Eintragung des Zentralregisterwertpapiers wird die Urkunde kraftlos.
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">In allen anderen als den in Absatz 3 geregelten Fällen setzt die Ersetzung eines mittels Urkunde begebenen Wertpapiers durch ein elektronisches Wertpapier die ausdrückliche Zustimmung des Berechtigten voraus.</satz>
+          <satz zahl="2">Mit der Eintragung des elektronischen Wertpapiers wird die Urkunde kraftlos.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Bei elektronischen Aktien setzt die Anwendung des Absatzes 2 voraus, dass die Satzung der Aktiengesellschaft die Verbriefung nicht ausschließt.</satz>
+          <satz zahl="2">Die Anwendung der Absätze 3 und 4 setzt voraus, dass die Satzung der Aktiengesellschaft die Verbriefung für solche Aktien ausschließt, die als elektronische Aktien in einem elektronischen Wertpapierregister eingetragen werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Registerführung; Schadenersatz</titel>
+      <text>
+        <absatz zahl="(1)">Die registerführende Stelle hat ein elektronisches Wertpapierregister so zu führen, dass Vertraulichkeit, Integrität und Authentizität der Daten gewährleistet sind.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die registerführende Stelle hat sicherzustellen, dass das elektronische Wertpapierregister jederzeit die bestehende Rechtslage zutreffend wiedergibt und Eintragungen sowie Umtragungen vollständig und ordnungsgemäß erfolgen.</satz>
+          <satz zahl="2">Sie ist dem Berechtigten zum Ersatz des Schadens verpflichtet, der durch eine Satz 1 nicht entsprechende Registerführung entsteht, es sei denn, sie hat den Fehler nicht zu vertreten.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die registerführende Stelle hat die erforderlichen technischen und organisatorischen Maßnahmen zu treffen, um einen Datenverlust oder eine unbefugte Datenveränderung über die gesamte Dauer, für die das elektronische Wertpapier eingetragen ist, zu verhindern.</satz>
+          <satz zahl="2">Trifft die registerführende Stelle nicht die nach Satz 1 erforderlichen Maßnahmen, so haftet sie dem Berechtigten für den Schaden, der auf Grund des Datenverlustes oder der unbefugten Datenveränderung entsteht.</satz>
+          <satz zahl="3">Die registerführende Stelle hat sicherzustellen, dass der Gesamtbestand der vom Emittenten jeweils elektronisch begebenen Wertpapiere durch Eintragungen und Umtragungen nicht verändert wird.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Registerführung als solche stellt keine Verwahrung im Sinne des Depotgesetzes dar.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Sammeleintragung; Einzeleintragung</titel>
+      <text>
+        <absatz zahl="(1)">Auf Veranlassung des Emittenten kann als Inhaber elektronischer Wertpapiere bis zur Höhe des Nennbetrages der jeweiligen Emission, bei Stückaktien bis zur Gesamtzahl der Stücke, eingetragen werden:
+          <nummer zahl="1.">eine Wertpapiersammelbank oder ein Verwahrer (Sammeleintragung) oder</nummer>
+          <nummer zahl="2.">eine natürliche oder juristische Person oder rechtsfähige Personengesellschaft, die das elektronische Wertpapier als Berechtigte hält (Einzeleintragung).</nummer>
+        </absatz>
+        <absatz zahl="(2)">Einzeleintragungen können auf Antrag des Inhabers in eine Sammeleintragung umgewandelt werden, sofern dies nicht in den Emissionsbedingungen, bei Aktien in der Satzung der Aktiengesellschaft ausgeschlossen ist.</absatz>
+      </text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Sondervorschrift für Sammeleintragungen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Elektronische Wertpapiere in Sammeleintragung gelten als Wertpapiersammelbestand.</satz>
+          <satz zahl="2">Die Berechtigten der eingetragenen inhaltsgleichen Rechte gelten als Miteigentümer nach Bruchteilen an dem eingetragenen elektronischen Wertpapier.</satz>
+          <satz zahl="3">Der jeweilige Anteil bestimmt sich nach dem Nennbetrag der für den Berechtigten in Sammeleintragung genommenen Rechte, bei Stückaktien nach deren Zahl.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Wertpapiersammelbank oder ein Verwahrer verwaltet die Sammeleintragung treuhänderisch für die Berechtigten, ohne selbst Berechtigter zu sein.</satz>
+          <satz zahl="2">Die Wertpapiersammelbank oder ein Verwahrer kann die Sammeleintragung für die Berechtigten gemeinsam mit eigenen Anteilen verwalten.</satz>
+        </absatz>
+        <absatz zahl="(3)">Besteht die Gesamtemission als Mischbestand teils aus einer Sammeleintragung und teils aus mittels Urkunde begebenen Wertpapieren oder Wertpapieren in Einzeleintragung im selben Register, so gelten diese Teile als ein einheitlicher Sammelbestand, wenn dies im Register zur Sammeleintragung vermerkt ist.</absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Publizität; Registergeheimnis</titel>
+      <text>
+        <absatz zahl="(1)">Die registerführende Stelle muss sicherstellen, dass die Teilnehmer des elektronischen Wertpapierregisters elektronische Einsicht in das Register nehmen können.</absatz>
+        <absatz zahl="(2)">Die registerführende Stelle hat jedem, der ein berechtigtes Interesse darlegt, die elektronische Einsicht in das elektronische Wertpapierregister zu gewähren.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Auskünfte, die über die Angaben im elektronischen Wertpapierregister zum eingetragenen Wertpapier hinausgehen, einschließlich der Auskunft über die Identität und die Adresse eines Inhabers, darf die registerführende Stelle nur erteilen, soweit
+            <nummer zahl="1.">derjenige, der Auskunft verlangt, ein besonderes berechtigtes Interesse darlegt,</nummer>
+            <nummer zahl="2.">die Erteilung der Auskunft für die Erfüllung des Interesses erforderlich ist und</nummer>
+            <nummer zahl="3.">die Interessen des Inhabers am Schutz seiner personenbezogenen Daten das Interesse desjenigen, der Auskunft verlangt, nicht überwiegen.</nummer>
+          </satz>
+          <satz zahl="2">Für den Inhaber eines elektronischen Wertpapiers besteht in Bezug auf ein für ihn eingetragenes Wertpapier stets ein besonderes berechtigtes Interesse.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Den zuständigen Aufsichts-, Ordnungs- und Strafverfolgungsbehörden ist gemäß Absatz 2 Einsicht in ein elektronisches Wertpapierregister zu gewähren und gemäß Absatz 3 Auskunft zu erteilen, soweit dies jeweils für die Erfüllung der gesetzlichen Aufgaben dieser Behörden erforderlich ist.</satz>
+          <satz zahl="2">Die registerführende Stelle hat stets vom Vorliegen dieser Voraussetzungen auszugehen, wenn sie von den in § <verweis gesetz="BMG" normgeber="de-bund" norm="§ 34">34</verweis> Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörden um Einsicht oder Auskunft ersucht wird.</satz>
+        </absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Die registerführende Stelle hat über die von ihr nach den Absätzen 2 bis 4 gewährten Einsichten und erteilten Auskünfte ein Protokoll zu führen.</satz>
+          <satz zahl="2">Einer Protokollierung bedarf es nicht bei Einsichtnahmen durch oder Auskunftserteilungen an einen Teilnehmer des Registers nach Absatz 1. Den Teilnehmern des Registers ist auf Verlangen Auskunft aus diesem Protokoll zu den sie betreffenden Einsichtnahmen oder Auskunftserteilungen zu geben, es sei denn, die Bekanntgabe würde den Erfolg strafrechtlicher Ermittlungen oder die Aufgabenwahrnehmung einer in § <verweis gesetz="BMG" normgeber="de-bund" norm="§ 34">34</verweis> Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörde gefährden.</satz>
+          <satz zahl="3">Protokolleinträge sind nach Ablauf von zwei Jahren ab dem Eintragungsdatum zu vernichten.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Aufsicht</titel>
+      <text>Die Bundesanstalt für Finanzdienstleistungsaufsicht überwacht als Aufsichtsbehörde die Führung eines elektronischen Wertpapierregisters nach diesem Gesetz.</text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Abschnitt 2</bezeichnung>
+      <titel>Zentrale Register</titel>
+    </gliederung>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Zentrale Register</titel>
+      <text>
+        <absatz zahl="(1)">Zentrale Register dienen der zentralen Eintragung und Publizität von Zentralregisterwertpapieren gemäß den nachfolgenden Bestimmungen.</absatz>
+        <absatz zahl="(2)">Zentrale Register können geführt werden von
+          <nummer zahl="1.">Wertpapiersammelbanken oder</nummer>
+          <nummer zahl="2.">einem Verwahrer, sofern der Emittent diesen ausdrücklich und in Textform dazu ermächtigt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Ein Zentralregisterwertpapier, das in ein durch eine Wertpapiersammelbank geführtes Register eingetragen wird und als dessen Inhaber eine Wertpapiersammelbank eingetragen wird, wird zur Abwicklung im Effektengiro bei einer Wertpapiersammelbank erfasst.</absatz>
+        <absatz zahl="(4)">Die registerführende Stelle hat der Aufsichtsbehörde die Einrichtung eines zentralen Registers vor Aufnahme der Eintragungstätigkeit anzuzeigen.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Registerangaben in zentralen Registern</titel>
+      <text>
+        <absatz zahl="(1)">Die registerführende Stelle hat sicherzustellen, dass das zentrale Register die folgenden Angaben über das eingetragene Wertpapier enthält:
+          <nummer zahl="1.">den wesentlichen Inhalt des Rechts einschließlich einer eindeutigen Wertpapierkennnummer,</nummer>
+          <nummer zahl="2.">das Emissionsvolumen,</nummer>
+          <nummer zahl="3.">den Nennbetrag, bei Stückaktien deren Zahl,</nummer>
+          <nummer zahl="4.">den Emittenten,</nummer>
+          <nummer zahl="5.">eine Kennzeichnung, ob es sich um eine Einzel- oder eine Sammeleintragung handelt,</nummer>
+          <nummer zahl="6.">den Inhaber,</nummer>
+          <nummer zahl="7.">Angaben zum Mischbestand nach § <verweis norm="§ 9">9</verweis> Absatz 3 sowie</nummer>
+          <nummer zahl="8.">bei Aktien zusätzlich Folgendes:
+            <litera buchstabe="a)">ob sie auf den Namen oder auf den Inhaber lauten,</litera>
+            <litera buchstabe="b)">im Fall von vor der vollen Leistung des Ausgabebetrags ausgegebenen Namensaktien den Betrag der Teilleistung,</litera>
+            <litera buchstabe="c)">ob sie als Nennbetragsaktien oder als Stückaktien begründet wurden,</litera>
+            <litera buchstabe="d)">die Gattung der Aktien, wenn mehrere Gattungen bestehen,</litera>
+            <litera buchstabe="e)">im Fall von Mehrstimmrechtsaktien die Zahl der auf sie entfallenden Stimmrechte,</litera>
+            <litera buchstabe="f)">ob sie als Aktien ohne Stimmrecht ausgegeben wurden und</litera>
+            <litera buchstabe="g)">ob die Satzung der Aktiengesellschaft die Übertragung an die Zustimmung der Gesellschaft bindet.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei einer Einzeleintragung hat die registerführende Stelle sicherzustellen, dass das zentrale Register neben den Angaben nach Absatz 1 auch die folgenden Angaben über das eingetragene Wertpapier enthält:
+            <nummer zahl="1.">Verfügungsbeschränkungen zugunsten einer bestimmten Person und</nummer>
+            <nummer zahl="2.">Rechte Dritter.</nummer>
+          </satz>
+          <satz zahl="2">Die Bezeichnung des Inhabers nach Absatz 1 Nummer 6 kann bei einer Einzeleintragung auch durch Zuordnung einer eindeutigen Kennung erfolgen.</satz>
+          <satz zahl="3">Die registerführende Stelle hat auf Weisung eines nach § <verweis norm="§ 14">14</verweis> Absatz 1 Satz 1 Nummer 1 oder Nummer 2 Weisungsberechtigten zusätzlich Angaben zu sonstigen Verfügungsbeschränkungen sowie zur Geschäftsfähigkeit des Inhabers aufzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die registerführende Stelle hat sicherzustellen, dass die Angaben nach den Absätzen 1 und 2 Satz 1 in einer Weise verknüpft sind, dass sie nur zusammen abgerufen werden können.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Änderungen des Registerinhalts</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die registerführende Stelle darf, soweit gesetzlich nicht anders bestimmt, Änderungen der Angaben nach § <verweis norm="§ 13">13</verweis> Absatz 1 und 2 sowie die Löschung des Wertpapiers und seiner niedergelegten Emissionsbedingungen nur vornehmen auf Grund einer Weisung
+            <nummer zahl="1.">des Inhabers, es sei denn, der registerführenden Stelle ist bekannt, dass dieser nicht berechtigt ist, oder</nummer>
+            <nummer zahl="2.">einer Person oder Stelle, die berechtigt ist
+              <litera buchstabe="a)">durch Gesetz,</litera>
+              <litera buchstabe="b)">auf Grund eines Gesetzes,</litera>
+              <litera buchstabe="c)">durch Rechtsgeschäft,</litera>
+              <litera buchstabe="d)">durch gerichtliche Entscheidung oder</litera>
+              <litera buchstabe="e)">durch vollstreckbaren Verwaltungsakt.</litera>
+            </nummer>
+Im Falle einer Verfügungsbeschränkung nach § <verweis norm="§ 13">13</verweis> Absatz 2 Satz 1 Nummer 1 hat der Inhaber über seine Weisung hinaus der registerführenden Stelle zu versichern, dass die Zustimmung der durch die Verfügungsbeschränkungen begünstigten Personen zu der Änderung vorliegt.
+          </satz>
+          <satz zahl="2">Im Falle des § <verweis norm="§ 13">13</verweis> Absatz 2 Satz 1 Nummer 2 tritt an die Stelle des Inhabers der eingetragene Dritte.</satz>
+          <satz zahl="3">Die registerführende Stelle versieht den Eingang der Weisungen mit einem Zeitstempel.</satz>
+          <satz zahl="4">Die registerführende Stelle darf von einer Weisung des Inhabers ausgehen, wenn die Weisung mittels eines geeigneten Authentifizierungsinstruments erteilt wurde.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die registerführende Stelle darf Änderungen der Angaben nach § <verweis norm="§ 13">13</verweis> Absatz 1 Nummer 1 bis 5, 7 und 8 sowie die Löschung einer Eintragung und ihrer niedergelegten Emissionsbedingungen, soweit gesetzlich nichts anderes bestimmt ist, nur mit Zustimmung des Emittenten vornehmen.</satz>
+          <satz zahl="2">Für die Eintragung des Erlöschens von nach § <verweis norm="§ 13">13</verweis> Absatz 1 Nummer 8 Buchstabe d eingetragenen Mehrstimmrechten ist auch der Emittent allein weisungsbefugt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die registerführende Stelle stellt sicher, dass Änderungen des Registerinhalts, insbesondere hinsichtlich des Inhabers, nur in der Reihenfolge vorgenommen werden, in der die diesbezüglichen Weisungen bei der registerführenden Stelle eingehen.</satz>
+          <satz zahl="2">Die registerführende Stelle versieht die Änderung des Registerinhalts mit einem Zeitstempel.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die registerführende Stelle muss sicherstellen, dass Umtragungen eindeutig sind, innerhalb einer angemessenen Zeit erfolgen und die Transaktion nicht wieder ungültig werden kann.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Hat die registerführende Stelle eine Änderung des Registerinhalts ohne eine Weisung nach Absatz 1 oder ohne die Zustimmung des Emittenten nach Absatz 2 vorgenommen, so muss sie die Änderung unverzüglich rückgängig machen.</satz>
+          <satz zahl="2">Die Rechte aus der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2), insbesondere Artikel <verweis gesetz="DSGVO" normgeber="eu" norm="Art. 17">17</verweis> der Verordnung (EU) 2016/679, bleiben unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Verordnungsermächtigung in Bezug auf zentrale Register</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesministerium der Justiz und für Verbraucherschutz und das Bundesministerium der Finanzen können für zentrale Register durch gemeinsame Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die näheren Bestimmungen treffen über
+            <nummer zahl="1.">die technischen Anforderungen an die Niederlegung der Emissionsbedingungen nach § <verweis norm="§ 5">5</verweis>, einschließlich der Darstellung von Änderungen und des Datenzugangs, sowie die Bedingungen für die Beschränkung des Zugangs zu den Emissionsbedingungen nach § <verweis norm="§ 5">5</verweis> Absatz 1 Satz 2,</nummer>
+            <nummer zahl="2.">das Verfahren zum Wechsel der Begebungsform oder der Auslieferung von Einzelurkunden nach § <verweis norm="§ 6">6</verweis>,</nummer>
+            <nummer zahl="3.">die Einrichtung und die Führung des Registers nach § <verweis norm="§ 7">7</verweis>, einschließlich der für die zentralen Register vorzusehenden Eintragungsarten nach § <verweis norm="§ 8">8</verweis> Absatz 1,</nummer>
+            <nummer zahl="4.">die Vorgaben zur Datenspeicherung und zur Datendarstellung nach § <verweis norm="§ 13">13</verweis>,</nummer>
+            <nummer zahl="5.">die Anforderungen an die Gewährleistung des Einsichtsrechts gemäß § <verweis norm="§ 10">10</verweis>, den Kreis der Einsichtsberechtigten, einschließlich des Umfangs der Einsichtnahme und des jeweiligen Teilnehmerkreises für die zentralen Register, und die Gründe, die ein berechtigtes oder ein besonderes berechtigtes Einsichtsinteresse begründen, sowie die Regelungen zur Darlegung des Interesses und zum Verfahren der Einsichtnahme,</nummer>
+            <nummer zahl="6.">den zu erwartenden Sorgfaltsmaßstab für die Abbildung der Rechtslage nach § <verweis norm="§ 7">7</verweis> Absatz 2,</nummer>
+            <nummer zahl="7.">die Anforderungen an die Vertraulichkeit, Integrität, Verfügbarkeit und Authentizität der Daten nach § <verweis norm="§ 7">7</verweis> Absatz 3,</nummer>
+            <nummer zahl="8.">die Anforderungen an die Zurechnung zu einem Mischbestand nach § <verweis norm="§ 9">9</verweis> Absatz 3,</nummer>
+            <nummer zahl="9.">die Anforderungen an die Identifizierung des Weisungsberechtigten und das Authentifizierungsinstrument nach § <verweis norm="§ 14">14</verweis> Absatz 1,</nummer>
+            <nummer zahl="10.">die Verfahrensanforderung zur Übermittlung und zur Vollziehung von Weisungen nach § <verweis norm="§ 14">14</verweis> Absatz 1 bis 4,</nummer>
+            <nummer zahl="11.">die Anforderungen an den angemessenen Zeitraum für Umtragungen und die Gültigkeit von Transaktionen nach § <verweis norm="§ 14">14</verweis> Absatz 4 und</nummer>
+            <nummer zahl="12.">die Modalitäten der Anzeige der Einrichtung eines zentralen Registers gegenüber der Aufsichtsbehörde nach § <verweis norm="§ 12">12</verweis> Absatz 4.</nummer>
+          </satz>
+          <satz zahl="2">Das Bundesamt für Sicherheit in der Informationstechnik ist anzuhören, soweit die Sicherheit informationstechnischer Systeme betroffen ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Bundesministerium der Justiz und für Verbraucherschutz und das Bundesministerium der Finanzen können die Ermächtigung nach Absatz 1 durch gemeinsame Rechtsverordnung auf die Bundesanstalt für Finanzdienstleistungsaufsicht übertragen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Abschnitt 3</bezeichnung>
+      <titel>Kryptowertpapierregister</titel>
+    </gliederung>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Kryptowertpapierregister</titel>
+      <text>
+        <absatz zahl="(1)">Ein Kryptowertpapierregister muss auf einem fälschungssicheren Aufzeichnungssystem geführt werden, in dem Daten in der Zeitfolge protokolliert und gegen unbefugte Löschung sowie nachträgliche Veränderung geschützt gespeichert werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Registerführende Stelle ist, wer vom Emittenten gegenüber dem Inhaber als solche benannt wird.</satz>
+          <satz zahl="2">Unterbleibt eine solche Benennung, gilt der Emittent als registerführende Stelle.</satz>
+          <satz zahl="3">Ein Wechsel der registerführenden Stelle durch den Emittenten ist ohne Zustimmung des Inhabers oder des Berechtigten zulässig, es sei denn, in den Emissionsbedingungen, bei Aktien in der Satzung der Aktiengesellschaft, ist etwas Abweichendes geregelt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Registerangaben im Kryptowertpapierregister</titel>
+      <text>
+        <absatz zahl="(1)">Die registerführende Stelle hat sicherzustellen, dass das Kryptowertpapierregister folgende Angaben über das eingetragene Kryptowertpapier enthält:
+          <nummer zahl="1.">den wesentlichen Inhalt des Rechts einschließlich einer eindeutigen Kennnummer und der Kennzeichnung als Wertpapier,</nummer>
+          <nummer zahl="2.">das Emissionsvolumen,</nummer>
+          <nummer zahl="3.">den Nennbetrag, bei Stückaktien deren Zahl,</nummer>
+          <nummer zahl="4.">den Emittenten,</nummer>
+          <nummer zahl="5.">eine Kennzeichnung, ob es sich um eine Einzel- oder eine Sammeleintragung handelt,</nummer>
+          <nummer zahl="6.">den Inhaber,</nummer>
+          <nummer zahl="7.">Angaben zum Mischbestand nach § <verweis norm="§ 9">9</verweis> Absatz 3 sowie</nummer>
+          <nummer zahl="8.">bei Aktien zusätzlich Folgendes:
+            <litera buchstabe="a)">dass sie auf den Namen lauten,</litera>
+            <litera buchstabe="b)">im Fall von vor der vollen Leistung des Ausgabebetrags ausgegebenen Aktien den Betrag der Teilleistung,</litera>
+            <litera buchstabe="c)">ob sie als Nennbetragsaktien oder als Stückaktien begründet wurden,</litera>
+            <litera buchstabe="d)">die Gattung der Aktien, wenn mehrere Gattungen bestehen,</litera>
+            <litera buchstabe="e)">im Fall von Mehrstimmrechtsaktien die Zahl der auf sie entfallenden Stimmrechte,</litera>
+            <litera buchstabe="f)">ob sie als Aktien ohne Stimmrecht ausgegeben wurden und</litera>
+            <litera buchstabe="g)">ob die Satzung der Aktiengesellschaft die Eigentumsübertragung an die Zustimmung der Gesellschaft bindet.</litera>
+          </nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei einer Einzeleintragung hat die registerführende Stelle sicherzustellen, dass das Kryptowertpapierregister neben den Angaben nach Absatz 1 auch die folgenden Angaben über das eingetragene Wertpapier enthält:
+            <nummer zahl="1.">Verfügungsbeschränkungen zugunsten einer bestimmten Person und</nummer>
+            <nummer zahl="2.">Rechte Dritter.</nummer>
+          </satz>
+          <satz zahl="2">Die Bezeichnung des Inhabers nach Absatz 1 Nummer 6 muss bei einer Einzeleintragung durch Zuordnung einer eindeutigen Kennung erfolgen.</satz>
+          <satz zahl="3">Die registerführende Stelle hat auf Weisung eines nach § <verweis norm="§ 18">18</verweis> Absatz 1 Satz 1 Nummer 1 oder Nummer 2 Weisungsberechtigten zusätzlich Angaben zu sonstigen Verfügungsbeschränkungen sowie zur Geschäftsfähigkeit des Inhabers aufzunehmen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die registerführende Stelle hat sicherzustellen, dass die Angaben nach den Absätzen 1 und 2 Satz 1 in einer Weise verknüpft sind, dass sie nur zusammen abgerufen werden können.</absatz>
+      </text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Änderungen des Registerinhalts</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die registerführende Stelle darf Änderungen der Angaben nach § <verweis norm="§ 17">17</verweis> Absatz 1 und 2 sowie die Löschung des Kryptowertpapiers und seiner niedergelegten Emissionsbedingungen nur vornehmen auf Grund einer Weisung
+            <nummer zahl="1.">des Inhabers, es sei denn, der registerführenden Stelle ist bekannt, dass dieser nicht berechtigt ist, oder</nummer>
+            <nummer zahl="2.">einer Person oder Stelle, die hierzu berechtigt ist
+              <litera buchstabe="a)">durch Gesetz,</litera>
+              <litera buchstabe="b)">auf Grund eines Gesetzes,</litera>
+              <litera buchstabe="c)">durch Rechtsgeschäft,</litera>
+              <litera buchstabe="d)">durch gerichtliche Entscheidung oder</litera>
+              <litera buchstabe="e)">durch vollstreckbaren Verwaltungsakt.</litera>
+            </nummer>
+Im Falle einer Verfügungsbeschränkung nach § <verweis norm="§ 17">17</verweis> Absatz 2 Satz 1 Nummer 1 hat der Inhaber über seine Weisung hinaus der registerführenden Stelle zu versichern, dass die Zustimmung der durch die Verfügungsbeschränkungen begünstigten Personen zu der Änderung vorliegt.
+          </satz>
+          <satz zahl="2">Im Falle des § <verweis norm="§ 17">17</verweis> Absatz 2 Satz 1 Nummer 2 tritt an die Stelle des Inhabers der eingetragene Dritte.</satz>
+          <satz zahl="3">Die registerführende Stelle versieht den Eingang der Weisungen mit einem Zeitstempel.</satz>
+          <satz zahl="4">Die registerführende Stelle darf von einer Weisung des Inhabers ausgehen, wenn die Weisung mittels eines geeigneten Authentifizierungsinstruments erteilt wurde.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die registerführende Stelle darf Änderungen der Angaben nach § <verweis norm="§ 17">17</verweis> Absatz 1 Nummer 1 bis 5, 7 und 8 sowie die Löschung einer Eintragung und ihrer niedergelegten Emissionsbedingungen nur mit Zustimmung des Emittenten vornehmen, soweit gesetzlich nichts anderes bestimmt ist.</satz>
+          <satz zahl="2">Für die Eintragung des Erlöschens von nach § <verweis norm="§ 17">17</verweis> Absatz 1 Nummer 8 Buchstabe d eingetragenen Mehrstimmrechten ist auch der Emittent allein weisungsbefugt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die registerführende Stelle stellt sicher, dass Änderungen des Registerinhalts, insbesondere hinsichtlich des Inhabers, nur in der Reihenfolge vorgenommen werden, in der die entsprechenden Weisungen bei der registerführenden Stelle eingehen.</satz>
+          <satz zahl="2">Die registerführende Stelle versieht die Änderung des Registerinhalts mit einem Zeitstempel.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die registerführende Stelle muss sicherstellen, dass Umtragungen eindeutig sind, innerhalb einer angemessenen Zeit erfolgen und die Transaktion auf dem Aufzeichnungssystem nicht wieder ungültig werden kann.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Hat die registerführende Stelle eine Änderung des Registerinhalts ohne eine Weisung nach Absatz 1 oder ohne die Zustimmung des Emittenten nach Absatz 2 vorgenommen, so muss sie die Änderung unverzüglich rückgängig machen.</satz>
+          <satz zahl="2">Die Rechte aus der Verordnung (EU) 2016/679, insbesondere deren Artikel <verweis norm="Art. 17">17</verweis>, bleiben unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Registerauszug</titel>
+      <text>
+        <absatz zahl="(1)">Die registerführende Stelle hat dem Inhaber eines einzeln eingetragenen Kryptowertpapiers auf Verlangen einen Registerauszug in Textform zur Verfügung zu stellen, sofern dies zur Wahrnehmung seiner Rechte erforderlich ist.</absatz>
+        <absatz zahl="(2)">Ist der Inhaber eines einzeln eingetragenen Kryptowertpapiers ein Verbraucher, so hat die registerführende Stelle dem Inhaber zu folgenden Zeitpunkten einen Registerauszug in Textform zur Verfügung zu stellen:
+          <nummer zahl="1.">nach Eintragung eines Kryptowertpapiers in das Register zugunsten des Inhabers,</nummer>
+          <nummer zahl="2.">bei jeder Veränderung des Registerinhalts, die den Inhaber betrifft, und</nummer>
+          <nummer zahl="3.">einmal jährlich.</nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="20" status="weggefallen">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Pflichten des Emittenten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Emittent trifft die erforderlichen technischen und organisatorischen Maßnahmen, um die Integrität und die Authentizität der Kryptowertpapiere für die gesamte Dauer, für die das Kryptowertpapier eingetragen ist, zu gewährleisten.</satz>
+          <satz zahl="2">Der Emittent haftet für einen durch die registerführende Stelle verursachten Schaden nur dann, wenn er bei der Auswahl der registerführenden Stelle die im Verkehr erforderliche Sorgfalt nicht angewendet hat, es sei denn, der Schaden würde auch bei Anwendung dieser Sorgfalt entstanden sein.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist die Erfüllung der nach diesem Gesetz für das Kryptowertpapierregister geltenden Anforderungen nicht mehr sichergestellt, hat der Emittent in angemessener Zeit Abhilfe zu schaffen.</satz>
+          <satz zahl="2">Schafft er keine Abhilfe, so kann die Aufsichtsbehörde vom Emittenten verlangen, das Kryptowertpapier in ein anderes elektronisches Wertpapierregister zu übertragen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Wechsel des Wertpapierregisters</titel>
+      <text>Will der Emittent ein Kryptowertpapier in ein anderes elektronisches Wertpapierregister übertragen, benötigt er hierfür die Zustimmung sämtlicher Inhaber des Kryptowertpapiers oder die Zustimmung der Aufsichtsbehörde.</text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Verordnungsermächtigung in Bezug auf Kryptowertpapierregister</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Bundesministerium der Justiz und für Verbraucherschutz und das Bundesministerium der Finanzen können für Kryptowertpapierregister durch gemeinsame Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen erlassen über
+            <nummer zahl="1.">das Verfahren und die Einzelheiten der Eintragung nach § <verweis norm="§ 4">4</verweis> Absatz 4,</nummer>
+            <nummer zahl="2.">die technischen Anforderungen an die Niederlegung der Emissionsbedingungen nach § <verweis norm="§ 5">5</verweis>, einschließlich der Darstellung von Änderungen und des Datenzugangs, sowie die Bedingungen für die Beschränkung des Zugangs zu den Emissionsbedingungen nach § <verweis norm="§ 5">5</verweis> Absatz 1 Satz 2,</nummer>
+            <nummer zahl="3.">das Verfahren zum Wechsel der Begebungsform oder der Auslieferung von Einzelurkunden nach § <verweis norm="§ 6">6</verweis>,</nummer>
+            <nummer zahl="4.">die Einrichtung und die Führung des Registers nach § <verweis norm="§ 7">7</verweis>, einschließlich der für die Kryptowertpapierregister vorzusehenden Eintragungsarten nach § <verweis norm="§ 8">8</verweis> Absatz 1,</nummer>
+            <nummer zahl="5.">den zu erwartenden Sorgfaltsmaßstab für die Abbildung der Rechtslage nach § <verweis norm="§ 7">7</verweis> Absatz 2 sowie die Regelungen zur Rückgängigmachung von Eintragungen nach § <verweis norm="§ 18">18</verweis> Absatz 5,</nummer>
+            <nummer zahl="6.">die Anforderungen an die Vertraulichkeit, Integrität, Verfügbarkeit und Authentizität der Daten nach § <verweis norm="§ 7">7</verweis> Absatz 3,</nummer>
+            <nummer zahl="7.">die Anforderungen für die Zurechnung zu einem Mischbestand nach § <verweis norm="§ 9">9</verweis> Absatz 3,</nummer>
+            <nummer zahl="8.">die Anforderungen an die Gewährleistung des Einsichtsrechts gemäß § <verweis norm="§ 10">10</verweis>, den Kreis der Einsichtsberechtigten, einschließlich des Umfangs der Einsichtnahme und des jeweiligen Teilnehmerkreises für die Kryptowertpapierregister, und die Gründe, die ein berechtigtes oder ein besonderes berechtigtes Einsichtsinteresse begründen, sowie die Regelungen zur Darlegung des Interesses und zum Verfahren der Einsichtnahme,</nummer>
+            <nummer zahl="9.">die Anforderungen an die Identifizierung des Weisungsberechtigten und an das Authentifizierungsinstrument nach § <verweis norm="§ 18">18</verweis> Absatz 1,</nummer>
+            <nummer zahl="10.">die Verfahrensanforderung zur Übermittlung und zur Vollziehung von Weisungen nach § <verweis norm="§ 18">18</verweis> Absatz 1 bis 4,</nummer>
+            <nummer zahl="11.">die Anforderungen an den angemessenen Zeitraum für Umtragungen und an die Gültigkeit von Transaktionen auf dem Aufzeichnungssystem nach § <verweis norm="§ 18">18</verweis> Absatz 4,</nummer>
+            <nummer zahl="12.">die Anforderungen an den Austausch von Informationen des Registers mit dritten Systemen oder Anwendungen und an die gegenseitige Nutzung ausgetauschter Informationen,</nummer>
+            <nummer zahl="13.">die Zugänglichkeit des verwendeten Quellcodes,</nummer>
+            <nummer zahl="14.">die verwendeten Steuerungsverfahren und Steuerungsmaßnahmen,</nummer>
+            <nummer zahl="15.">die Sicherstellung von Verantwortlichkeiten und Identifizierungsmerkmalen,</nummer>
+            <nummer zahl="16.">die Anforderungen an die technische Leistungsfähigkeit und die technische Skalierbarkeit,</nummer>
+            <nummer zahl="17.">die Berechtigungskonzepte zur Änderung und Fortschreibung der Daten auf dem Aufzeichnungssystem und der Inhalte des Registers,</nummer>
+            <nummer zahl="18.">die verwendeten kryptografischen Verfahren und alle Mittel und Methoden für die Transformation von Daten, um ihren semantischen Inhalt zu verbergen, ihre unbefugte Verwendung zu verhindern oder ihre unbemerkte Veränderung zu verhindern,</nummer>
+            <nummer zahl="19.">die Daten, die im Aufzeichnungssystem gespeichert werden müssen,</nummer>
+            <nummer zahl="20.">die Informationen, die die registerführende Stelle mit den Informationen im Aufzeichnungssystem abgleichen oder ergänzen muss und speichern muss,</nummer>
+            <nummer zahl="21.">die Kriterien für eine Teilnahme am Register, die einen fairen und offenen Zugang ermöglichen,</nummer>
+            <nummer zahl="22.">die Kommunikationsverfahren mit den Teilnehmern einschließlich der Schnittstellen, über die diese mit der registerführenden Stelle sowie dem Aufzeichnungssystem verbunden sind,</nummer>
+            <nummer zahl="23.">die Anforderungen an die erforderlichen technischen und organisatorischen Maßnahmen des Emittenten nach § <verweis norm="§ 21">21</verweis> Absatz 1,</nummer>
+            <nummer zahl="24.">die Details bezüglich des Verfahrens für den Wechsel des Wertpapierregisters nach § <verweis norm="§ 21">21</verweis> Absatz 2 und § <verweis norm="§ 22">22</verweis>,</nummer>
+            <nummer zahl="25.">die Dokumentation und die Beschreibung des Registers,</nummer>
+            <nummer zahl="26.">die Anforderungen an die Geschäftsorganisation bei der Führung des Registers und</nummer>
+            <nummer zahl="27.">die Art, das Format und den Inhalt des Registerauszugs gemäß § <verweis norm="§ 19">19</verweis>.</nummer>
+          </satz>
+          <satz zahl="2">Das Bundesamt für Sicherheit in der Informationstechnik ist anzuhören, soweit die Sicherheit informationstechnischer Systeme betroffen ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Bundesministerium der Justiz und für Verbraucherschutz und das Bundesministerium der Finanzen können die Ermächtigung nach Absatz 1 durch gemeinsame Rechtsverordnung auf die Bundesanstalt für Finanzdienstleistungsaufsicht übertragen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Abschnitt 4</bezeichnung>
+      <titel>Verfügungen über elektronische Wertpapiere in Einzeleintragung</titel>
+    </gliederung>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Verfügungstransparenz</titel>
+      <text>Folgende Verfügungen bedürfen vorbehaltlich der sonstigen gesetzlichen Anforderungen zu ihrer Wirksamkeit einer Eintragung oder Umtragung in dem elektronischen Wertpapierregister:
+        <nummer zahl="1.">Verfügungen über ein elektronisches Wertpapier,</nummer>
+        <nummer zahl="2.">Verfügungen über ein Recht aus einem elektronischen Wertpapier oder über ein Recht an einem solchen Recht oder</nummer>
+        <nummer zahl="3.">Verfügungen über ein Recht an einem elektronischen Wertpapier oder über ein Recht an einem solchen Recht.</nummer>
+      </text>
+    </norm>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Übereignung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zur Übertragung des Eigentums an einem elektronischen Wertpapier ist es erforderlich, dass das elektronische Wertpapier auf Weisung des Berechtigten auf den Erwerber umgetragen wird und beide sich darüber einig sind, dass das Eigentum übergehen soll.</satz>
+          <satz zahl="2">Bis zur Umtragung auf den Erwerber verliert der Berechtigte sein Eigentum nicht.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Recht aus dem Wertpapier wird mit der Übereignung des elektronischen Wertpapiers nach Absatz 1 übertragen. § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 67">67</verweis> Absatz 2 Satz 1 des Aktiengesetzes bleibt unberührt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Wenn bei elektronischen Aktien die Satzung der Aktiengesellschaft die Eigentumsübertragung an die Zustimmung der Gesellschaft bindet, darf die registerführende Stelle die Umtragung erst nach Zustimmung der Gesellschaft vornehmen.</satz>
+          <satz zahl="2">Eine Übertragung von elektronischen Namensaktien durch Indossament ist nicht möglich.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Gutgläubiger Erwerb</titel>
+      <text>
+        <satz zahl="1">Zugunsten desjenigen, der auf Grund eines Rechtsgeschäfts in ein elektronisches Wertpapierregister eingetragen wird, gilt der Inhalt des elektronischen Wertpapierregisters als vollständig und richtig sowie der Inhaber als Berechtigter, es sei denn, dass dem Erwerber zum Zeitpunkt seiner Eintragung etwas anderes bekannt oder infolge grober Fahrlässigkeit unbekannt ist.</satz>
+        <satz zahl="2">Eine Verfügungsbeschränkung im Sinne des § <verweis norm="§ 13">13</verweis> Absatz 2 Satz 1 Nummer 1 oder des § <verweis norm="§ 17">17</verweis> Absatz 2 Satz 1 Nummer 1 ist dem Erwerber gegenüber nur wirksam, wenn sie im elektronischen Wertpapierregister eingetragen ist oder dem Erwerber bekannt ist.</satz>
+        <satz zahl="3">Die Sätze 1 und 2 sind nicht anzuwenden auf die Angaben, die unter § <verweis norm="§ 13">13</verweis> Absatz 2 Satz 3 und § <verweis norm="§ 17">17</verweis> Absatz 2 Satz 3 fallen.</satz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Eigentumsvermutung für den Inhaber</titel>
+      <text>Sofern dieses Gesetz nichts anderes vorsieht, wird zugunsten des Inhabers eines elektronischen Wertpapiers vermutet, dass er für die Dauer seiner Eintragung als Inhaber Eigentümer des Wertpapiers ist.</text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Abschnitt 5</bezeichnung>
+      <titel>Sondervorschriften zu Buch 2 Abschnitt 8 Titel 24 des Bürgerlichen Gesetzbuchs</titel>
+    </gliederung>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Rechte aus der Schuldverschreibung; Einwendungen des Emittenten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Inhaber einer als elektronisches Wertpapier begebenen Schuldverschreibung kann vom Emittenten die in der Schuldverschreibung versprochene Leistung verlangen, es sei denn, dass er hierzu nicht berechtigt ist.</satz>
+          <satz zahl="2">Der Emittent wird auch durch die Leistung an den Inhaber befreit.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Emittent einer elektronisch begebenen Schuldverschreibung kann nur folgende Einwendungen erheben:
+          <nummer zahl="1.">Einwendungen, die sich aus der Eintragung ergeben,</nummer>
+          <nummer zahl="2.">Einwendungen, die die Gültigkeit der Eintragung betreffen,</nummer>
+          <nummer zahl="3.">Einwendungen, die sich aus den Anleihebedingungen ergeben, oder</nummer>
+          <nummer zahl="4.">Einwendungen, die ihm zustehen
+            <litera buchstabe="a)">im Fall einer Einzeleintragung unmittelbar gegen den Inhaber,</litera>
+            <litera buchstabe="b)">im Fall einer Sammeleintragung unmittelbar gegen denjenigen, der auf Grund einer Depotbescheinigung zur Rechtsausübung gemäß § <verweis norm="§ 6">6</verweis> Absatz 2 Satz 3 des Depotgesetzes als Inhaber gilt.</litera>
+          </nummer>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Leistungspflicht nur gegen Umtragung; Erlöschen</titel>
+      <text>
+        <absatz zahl="(1)">Der Emittent einer elektronisch begebenen Schuldverschreibung ist zur Leistung aus der Schuldverschreibung nur verpflichtet, wenn der Inhaber gegenüber der registerführenden Stelle eine Weisung zur Umtragung auf den Emittenten bei Zahlungsnachweis erteilt.</absatz>
+        <absatz zahl="(2)">Die Vorlegung einer elektronisch begebenen Schuldverschreibung im Sinne des § <verweis gesetz="BGB" normgeber="de-bund" norm="§ 801">801</verweis> des Bürgerlichen Gesetzbuchs erfolgt durch ausdrückliches Verlangen der Leistung unter Glaubhaftmachung der Berechtigung.</absatz>
+      </text>
+    </norm>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Außerordentliche Kündigung</titel>
+      <text>
+        <satz zahl="1">Der Inhaber einer in einem Kryptowertpapierregister eingetragenen Schuldverschreibung ist zur außerordentlichen Kündigung berechtigt, wenn er dem Emittenten erfolglos eine angemessene Frist zur Wiederherstellung der Funktionstüchtigkeit des Kryptowertpapierregisters gesetzt hat.</satz>
+        <satz zahl="2">Der Wiederherstellung der Funktionstüchtigkeit des Registers steht die Übertragung der Schuldverschreibung auf ein anderes Wertpapierregister nach § <verweis norm="§ 21">21</verweis> Absatz 2 und § <verweis norm="§ 22">22</verweis> gleich.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="060">
+      <bezeichnung>Abschnitt 6</bezeichnung>
+      <titel>Sondervorschriften für elektronische Aktien</titel>
+    </gliederung>
+    <norm id="30a">
+      <bezeichnung>§ 30a</bezeichnung>
+      <titel>Führung des Aktienregisters</titel>
+      <text>
+        <satz zahl="1">Der Emittent kann die registerführende Stelle auch mit der Führung des Aktienregisters nach § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 67">67</verweis> Absatz 1 Satz 1 des Aktiengesetzes beauftragen.</satz>
+        <satz zahl="2">Bei einem Wechsel des Wertpapierregisters kann der Emittent die Vereinbarung mit der bisherigen registerführenden Stelle über die Führung des Aktienregisters außerordentlich zum Zeitpunkt der Beendigung der Registerführung kündigen.</satz>
+      </text>
+    </norm>
+    <norm id="30b">
+      <bezeichnung>§ 30b</bezeichnung>
+      <titel>Umtragung bei Ausschluss säumiger Aktionäre</titel>
+      <text>
+        <satz zahl="1">Der Emittent ist berechtigt, die Aktien, die zugunsten eines nach § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 64">64</verweis> Absatz 3 des Aktiengesetzes ausgeschlossenen Aktionärs im elektronischen Wertpapierregister eingetragen sind, auf denjenigen Vormann umtragen zu lassen, der nach § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 65">65</verweis> Absatz 1 des Aktiengesetzes den rückständigen Betrag gezahlt hat.</satz>
+        <satz zahl="2">Der Emittent hat hierfür gegenüber der registerführenden Stelle den Ausschluss des Aktionärs durch Bekanntmachung in den Gesellschaftsblättern nach § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 64">64</verweis> Absatz 3 Satz 1 des Aktiengesetzes nachzuweisen. § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 64">64</verweis> Absatz 4 Satz 1 des Aktiengesetzes ist nicht anzuwenden.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="070">
+      <bezeichnung>Abschnitt 7</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+    </gliederung>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Bußgeldvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Ordnungswidrig handelt, wer einer vollziehbaren Anordnung nach § <verweis norm="§ 21">21</verweis> Absatz 2 Satz 2 zuwiderhandelt.</absatz>
+        <absatz zahl="(2)">Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
+          <nummer zahl="1.">entgegen § <verweis norm="§ 7">7</verweis> Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 3 oder § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 4, ein Register nicht oder nicht richtig führt,</nummer>
+          <nummer zahl="2.">entgegen § <verweis norm="§ 7">7</verweis> Absatz 2 Satz 1 in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 6 oder § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 5 nicht sicherstellt, dass eine Eintragung oder Umtragung in der dort genannten Weise erfolgt,</nummer>
+          <nummer zahl="3.">entgegen § <verweis norm="§ 7">7</verweis> Absatz 3 Satz 1 in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 7 oder § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 6 eine dort genannte Maßnahme nicht, nicht richtig oder nicht rechtzeitig trifft,</nummer>
+          <nummer zahl="4.">entgegen § <verweis norm="§ 7">7</verweis> Absatz 3 Satz 3, auch in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 7 oder § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 6 nicht sicherstellt, dass der dort genannte Gesamtbestand nicht verändert wird,</nummer>
+          <nummer zahl="5.">entgegen § <verweis norm="§ 10">10</verweis> Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 5 oder § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 8, nicht sicherstellt, dass die Teilnehmer Einsicht nehmen können,</nummer>
+          <nummer zahl="6.">entgegen § <verweis norm="§ 10">10</verweis> Absatz 2 in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 5 oder § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 8 Einsicht nicht oder nicht rechtzeitig gewährt,</nummer>
+          <nummer zahl="7.">entgegen § <verweis norm="§ 10">10</verweis> Absatz 3 Satz 1 in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 5 oder § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 8 eine Auskunft erteilt,</nummer>
+          <nummer zahl="8.">entgegen § <verweis norm="§ 12">12</verweis> Absatz 4 eine Anzeige nicht, nicht richtig oder nicht rechtzeitig erstattet,</nummer>
+          <nummer zahl="9.">entgegen § <verweis norm="§ 13">13</verweis> Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 4, oder entgegen § <verweis norm="§ 17">17</verweis> Absatz 1 nicht sicherstellt, dass ein dort genanntes Register die dort genannten Angaben enthält,</nummer>
+          <nummer zahl="10.">entgegen § <verweis norm="§ 13">13</verweis> Absatz 3, auch in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 4, oder entgegen § <verweis norm="§ 17">17</verweis> Absatz 3 nicht sicherstellt, dass die Angaben in der dort genannten Weise verknüpft sind,</nummer>
+          <nummer zahl="11.">entgegen § <verweis norm="§ 14">14</verweis> Absatz 1 oder 2 oder § <verweis norm="§ 18">18</verweis> Absatz 1 oder 2 eine Änderung oder Löschung vornimmt,</nummer>
+          <nummer zahl="12.">entgegen § <verweis norm="§ 14">14</verweis> Absatz 4 in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 15">15</verweis> Absatz 1 Satz 1 Nummer 11 oder entgegen § <verweis norm="§ 18">18</verweis> Absatz 4 in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 23">23</verweis> Absatz 1 Nummer 11 nicht sicherstellt, dass eine Umtragung oder Transaktion eine dort genannte Anforderung erfüllt,</nummer>
+          <nummer zahl="13.">entgegen § <verweis norm="§ 14">14</verweis> Absatz 5 Satz 1 oder entgegen § <verweis norm="§ 18">18</verweis> Absatz 5 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 5, eine Änderung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig rückgängig macht,</nummer>
+          <nummer zahl="14.">entgegen § <verweis norm="§ 16">16</verweis> Absatz 1 ein Kryptowertpapierregister nicht richtig führt oder</nummer>
+          <nummer zahl="15.">entgegen § <verweis norm="§ 19">19</verweis>, auch in Verbindung mit einer Rechtsverordnung nach § <verweis norm="§ 23">23</verweis> Absatz 1 Satz 1 Nummer 27, einen Registerauszug nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu einhunderttausend Euro geahndet werden.</absatz>
+        <absatz zahl="(4)">Verwaltungsbehörde im Sinne des § <verweis gesetz="OWiG" normgeber="de-bund" norm="§ 36">36</verweis> Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist die Bundesanstalt für Finanzdienstleistungsaufsicht.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="080">
+      <bezeichnung>Abschnitt 8</bezeichnung>
+      <titel>Schlussvorschriften</titel>
+    </gliederung>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Anwendbares Recht</titel>
+      <text>
+        <absatz zahl="(1)">Soweit nicht § <verweis norm="§ 17a">17a</verweis> des Depotgesetzes anzuwenden ist, unterliegen Rechte an einem elektronischen Wertpapier und Verfügungen über ein elektronisches Wertpapier dem Recht des Staates, unter dessen Aufsicht diejenige registerführende Stelle steht, in deren elektronischem Wertpapierregister das Wertpapier eingetragen ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Steht die registerführende Stelle nicht unter Aufsicht, so ist der Sitz der registerführenden Stelle maßgebend.</satz>
+          <satz zahl="2">Ist der Sitz der registerführenden Stelle nicht bestimmbar, so ist der Sitz des Emittenten des elektronischen Wertpapiers maßgebend.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Übergangsregelung</titel>
+      <text>
+        <satz zahl="1">§ <verweis norm="§ 6">6</verweis> Absatz 3 ist auch auf Schuldverschreibungen, die vor dem 10. Juni 2021 begeben wurden, sowie auf Aktien, die vor dem 15. Dezember 2023 begeben wurden und bei denen die Satzung der Aktiengesellschaft die Verbriefung ausschließt, anzuwenden.</satz>
+        <satz zahl="2">Ein nach den Emissionsbedingungen oder im Fall von elektronischen Aktien der Satzung der Aktiengesellschaft bestehender Anspruch auf Ausreichung einzelner Wertpapierurkunden bleibt von einer Ersetzung nach § <verweis norm="§ 6">6</verweis> Absatz 3 Satz 1 unberührt.</satz>
+      </text>
+    </norm>
+  </inhalt>
+</gesetz>

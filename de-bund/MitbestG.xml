@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Gesetz über die Mitbestimmung der Arbeitnehmer</langtitel>
+    <kurztitel>MitbestG</kurztitel>
+    <fundstelle>BGBl I 1976, 1153</fundstelle>
+    <ausfertigung>1976-05-04</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 17 G v. 7.8.2021 I 3311</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-02T04:03:56Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Erster Teil</bezeichnung>
+      <titel>Geltungsbereich</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Erfaßte Unternehmen</titel>
+      <text>
+        <absatz zahl="(1)">In Unternehmen, die
+          <nummer zahl="1.">in der Rechtsform einer Aktiengesellschaft, einer Kommanditgesellschaft auf Aktien, einer Gesellschaft mit beschränkter Haftung oder einer Genossenschaft betrieben werden und</nummer>
+          <nummer zahl="2.">in der Regel mehr als 2.000 Arbeitnehmer beschäftigen,</nummer>
+haben die Arbeitnehmer ein Mitbestimmungsrecht nach Maßgabe dieses Gesetzes.
+        </absatz>
+        <absatz zahl="(2)">Dieses Gesetz ist nicht anzuwenden auf die Mitbestimmung in Organen von Unternehmen, in denen die Arbeitnehmer nach
+          <nummer zahl="1.">dem Gesetz über die Mitbestimmung der Arbeitnehmer in den Aufsichtsräten und Vorständen der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie vom 21. Mai 1951 (Bundesgesetzbl. I S. 347) - Montan-Mitbestimmungsgesetz -, oder</nummer>
+          <nummer zahl="2.">dem Gesetz zur Ergänzung des Gesetzes über die Mitbestimmung der Arbeitnehmer in den Aufsichtsräten und Vorständen der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie vom 7. August 1956 (Bundesgesetzbl. I S. 707) - Mitbestimmungsergänzungsgesetz -</nummer>
+ein Mitbestimmungsrecht haben.
+        </absatz>
+        <absatz zahl="(3)">Die Vertretung der Arbeitnehmer in den Aufsichtsräten von Unternehmen, in denen die Arbeitnehmer nicht nach Absatz 1 oder nach den in Absatz 2 bezeichneten Gesetzen ein Mitbestimmungsrecht haben, bestimmt sich nach den Vorschriften des Drittelbeteiligungsgesetzes (BGBl. 2004 I S. 974).</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Dieses Gesetz ist nicht anzuwenden auf Unternehmen, die unmittelbar und überwiegend
+            <nummer zahl="1.">politischen, koalitionspolitischen, konfessionellen, karitativen, erzieherischen, wissenschaftlichen oder künstlerischen Bestimmungen oder</nummer>
+            <nummer zahl="2.">Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel <verweis gesetz="GG" normgeber="de-bund" norm="Art. 5">5</verweis> Abs. 1 Satz 2 des Grundgesetzes anzuwenden ist,</nummer>
+dienen.
+          </satz>
+          <satz zahl="2">Dieses Gesetz ist nicht anzuwenden auf Religionsgemeinschaften und ihre karitativen und erzieherischen Einrichtungen unbeschadet deren Rechtsform.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Anteilseigner</titel>
+      <text>Anteilseigner im Sinne dieses Gesetzes sind je nach der Rechtsform der in § <verweis norm="§ 1">1</verweis> Abs. 1 Nr. 1 bezeichneten Unternehmen Aktionäre, Gesellschafter oder Mitglieder einer Genossenschaft.</text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Arbeitnehmer und Betrieb</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Arbeitnehmer im Sinne dieses Gesetzes sind
+            <nummer zahl="1.">die in § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 5">5</verweis> Abs. 1 des Betriebsverfassungsgesetzes bezeichneten Personen mit Ausnahme der in § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 5">5</verweis> Abs. 3 des Betriebsverfassungsgesetzes bezeichneten leitenden Angestellten,</nummer>
+            <nummer zahl="2.">die in § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 5">5</verweis> Abs. 3 des Betriebsverfassungsgesetzes bezeichneten leitenden Angestellten.</nummer>
+          </satz>
+          <satz zahl="2">Keine Arbeitnehmer im Sinne dieses Gesetzes sind die in § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 5">5</verweis> Abs. 2 des Betriebsverfassungsgesetzes bezeichneten Personen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Betriebe im Sinne dieses Gesetzes sind solche des Betriebsverfassungsgesetzes. § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 4">4</verweis> Abs. 2 des Betriebsverfassungsgesetzes ist anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Kommanditgesellschaft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist ein in § <verweis norm="§ 1">1</verweis> Abs. 1 Nr. 1 bezeichnetes Unternehmen persönlich haftender Gesellschafter einer Kommanditgesellschaft und hat die Mehrheit der Kommanditisten dieser Kommanditgesellschaft, berechnet nach der Mehrheit der Anteile oder der Stimmen, die Mehrheit der Anteile oder der Stimmen in dem Unternehmen des persönlich haftenden Gesellschafters inne, so gelten für die Anwendung dieses Gesetzes auf den persönlich haftenden Gesellschafter die Arbeitnehmer der Kommanditgesellschaft als Arbeitnehmer des persönlich haftenden Gesellschafters, sofern nicht der persönlich haftende Gesellschafter einen eigenen Geschäftsbetrieb mit in der Regel mehr als 500 Arbeitnehmern hat.</satz>
+          <satz zahl="2">Ist die Kommanditgesellschaft persönlich haftender Gesellschafter einer anderen Kommanditgesellschaft, so gelten auch deren Arbeitnehmer als Arbeitnehmer des in § <verweis norm="§ 1">1</verweis> Abs. 1 Nr. 1 bezeichneten Unternehmens.</satz>
+          <satz zahl="3">Dies gilt entsprechend, wenn sich die Verbindung von Kommanditgesellschaften in dieser Weise fortsetzt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Unternehmen kann von der Führung der Geschäfte der Kommanditgesellschaft nicht ausgeschlossen werden.</absatz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Konzern</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist ein in § <verweis norm="§ 1">1</verweis> Abs. 1 Nr. 1 bezeichnetes Unternehmen herrschendes Unternehmen eines Konzerns (§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 18">18</verweis> Abs. 1 des Aktiengesetzes), so gelten für die Anwendung dieses Gesetzes auf das herrschende Unternehmen die Arbeitnehmer der Konzernunternehmen als Arbeitnehmer des herrschenden Unternehmens.</satz>
+          <satz zahl="2">Dies gilt auch für die Arbeitnehmer eines in § <verweis norm="§ 1">1</verweis> Abs. 1 Nr. 1 bezeichneten Unternehmens, das persönlich haftender Gesellschafter eines abhängigen Unternehmens (§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 18">18</verweis> Abs. 1 des Aktiengesetzes) in der Rechtsform einer Kommanditgesellschaft ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ist eine Kommanditgesellschaft, bei der für die Anwendung dieses Gesetzes auf den persönlich haftenden Gesellschafter die Arbeitnehmer der Kommanditgesellschaft nach § <verweis norm="§ 4">4</verweis> Abs. 1 als Arbeitnehmer des persönlich haftenden Gesellschafters gelten, herrschendes Unternehmen eines Konzerns (§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 18">18</verweis> Abs. 1 des Aktiengesetzes), so gelten für die Anwendung dieses Gesetzes auf den persönlich haftenden Gesellschafter der Kommanditgesellschaft die Arbeitnehmer der Konzernunternehmen als Arbeitnehmer des persönlich haftenden Gesellschafters.</satz>
+          <satz zahl="2">Absatz 1 Satz 2 sowie § <verweis norm="§ 4">4</verweis> Abs. 2 sind entsprechend anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(3)">Stehen in einem Konzern die Konzernunternehmen unter der einheitlichen Leitung eines anderen als eines in Absatz 1 oder 2 bezeichneten Unternehmens, beherrscht aber die Konzernleitung über ein in Absatz 1 oder 2 bezeichnetes Unternehmen oder über mehrere solcher Unternehmen andere Konzernunternehmen, so gelten die in Absatz 1 oder 2 bezeichneten und der Konzernleitung am nächsten stehenden Unternehmen, über die die Konzernleitung andere Konzernunternehmen beherrscht, für die Anwendung dieses Gesetzes als herrschende Unternehmen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Zweiter Teil</bezeichnung>
+      <titel>Aufsichtsrat</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020010">
+      <bezeichnung>Erster Abschnitt</bezeichnung>
+      <titel>Bildung und Zusammensetzung</titel>
+    </gliederung>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Grundsatz</titel>
+      <text>
+        <absatz zahl="(1)">Bei den in § <verweis norm="§ 1">1</verweis> Abs. 1 bezeichneten Unternehmen ist ein Aufsichtsrat zu bilden, soweit sich dies nicht schon aus anderen gesetzlichen Vorschriften ergibt.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Bildung und die Zusammensetzung des Aufsichtsrats sowie die Bestellung und die Abberufung seiner Mitglieder bestimmen sich nach den §§ <verweis norm="§ 7">7</verweis> bis <verweis norm="§ 24">24</verweis> dieses Gesetzes und, soweit sich dies nicht schon aus anderen gesetzlichen Vorschriften ergibt, nach § <verweis norm="§ 96">96</verweis> Absatz 4, den §§ <verweis norm="§ 97">97</verweis> bis <verweis norm="§ 101">101</verweis> Abs. 1 und <verweis norm="§ 3">3</verweis> und den §§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 102">102</verweis> bis <verweis gesetz="AktG" normgeber="de-bund" norm="§ 106">106</verweis> des Aktiengesetzes mit der Maßgabe, daß die Wählbarkeit eines Prokuristen als Aufsichtsratsmitglied der Arbeitnehmer nur ausgeschlossen ist, wenn dieser dem zur gesetzlichen Vertretung des Unternehmens befugten Organ unmittelbar unterstellt und zur Ausübung der Prokura für den gesamten Geschäftsbereich des Organs ermächtigt ist.</satz>
+          <satz zahl="2">Andere gesetzliche Vorschriften und Bestimmungen der Satzung (des Gesellschaftsvertrags, des Status) über die Zusammensetzung des Aufsichtsrats sowie über die Bestellung und die Abberufung seiner Mitglieder bleiben unberührt, soweit Vorschriften dieses Gesetzes dem nicht entgegenstehen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Auf Genossenschaften sind die §§ <verweis norm="§ 100">100</verweis>, <verweis norm="§ 101">101</verweis> Abs. 1 und <verweis norm="§ 3">3</verweis> und die §§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 103">103</verweis> und <verweis gesetz="AktG" normgeber="de-bund" norm="§ 106">106</verweis> des Aktiengesetzes nicht anzuwenden.</satz>
+          <satz zahl="2">Auf die Aufsichtsratsmitglieder der Arbeitnehmer ist § <verweis norm="§ 9">9</verweis> Abs. 2 des Genossenschaftsgesetzes nicht anzuwenden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Zusammensetzung des Aufsichtsrats</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Der Aufsichtsrat eines Unternehmens
+            <nummer zahl="1.">mit in der Regel nicht mehr als 10 000 Arbeitnehmern setzt sich zusammen aus je sechs Aufsichtsratsmitgliedern der Anteilseigner und der Arbeitnehmer;</nummer>
+            <nummer zahl="2.">mit in der Regel mehr als 10 000, jedoch nicht mehr als 20 000 Arbeitnehmern setzt sich zusammen aus je acht Aufsichtsratsmitgliedern der Anteilseigner und der Arbeitnehmer;</nummer>
+            <nummer zahl="3.">mit in der Regel mehr als 20 000 Arbeitnehmern setzt sich zusammen aus je zehn Aufsichtsratsmitgliedern der Anteilseigner und der Arbeitnehmer.</nummer>
+          </satz>
+          <satz zahl="2">Bei den in Satz 1 Nr. 1 bezeichneten Unternehmen kann die Satzung (der Gesellschaftsvertrag) bestimmen, daß Satz 1 Nr. 2 oder 3 anzuwenden ist.</satz>
+          <satz zahl="3">Bei den in Satz 1 Nr. 2 bezeichneten Unternehmen kann die Satzung (der Gesellschaftsvertrag) bestimmen, daß Satz 1 Nr. 3 anzuwenden ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Unter den Aufsichtsratsmitgliedern der Arbeitnehmer müssen sich befinden
+          <nummer zahl="1.">in einem Aufsichtsrat, dem sechs Aufsichtsratsmitglieder der Arbeitnehmer angehören, vier Arbeitnehmer des Unternehmens und zwei Vertreter von Gewerkschaften;</nummer>
+          <nummer zahl="2.">in einem Aufsichtsrat, dem acht Aufsichtsratsmitglieder der Arbeitnehmer angehören, sechs Arbeitnehmer des Unternehmens und zwei Vertreter von Gewerkschaften;</nummer>
+          <nummer zahl="3.">in einem Aufsichtsrat, dem zehn Aufsichtsratsmitglieder der Arbeitnehmer angehören, sieben Arbeitnehmer des Unternehmens und drei Vertreter von Gewerkschaften.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Unter den Aufsichtsratsmitgliedern der Arbeitnehmer eines in § <verweis norm="§ 1">1</verweis> Absatz 1 genannten, börsennotierten Unternehmens müssen im Fall des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 96">96</verweis> Absatz 2 Satz 3 des Aktiengesetzes Frauen und Männer jeweils mit einem Anteil von mindestens 30 Prozent vertreten sein.</satz>
+          <satz zahl="2">Satz 1 gilt auch für ein nicht börsennotiertes Unternehmen mit Mehrheitsbeteiligung des Bundes im Sinne des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 393a">393a</verweis> Absatz 1 des Aktiengesetzes oder des § <verweis gesetz="GmbHG" normgeber="de-bund" norm="§ 77a">77a</verweis> Absatz 1 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die in Absatz 2 bezeichneten Arbeitnehmer des Unternehmens müssen das 18. Lebensjahr vollendet haben und ein Jahr dem Unternehmen angehören.</satz>
+          <satz zahl="2">Auf die einjährige Unternehmensangehörigkeit werden Zeiten der Angehörigkeit zu einem anderen Unternehmen, dessen Arbeitnehmer nach diesem Gesetz an der Wahl von Aufsichtsratsmitgliedern des Unternehmens teilnehmen, angerechnet.</satz>
+          <satz zahl="3">Diese Zeiten müssen unmittelbar vor dem Zeitpunkt liegen, ab dem die Arbeitnehmer zur Wahl von Aufsichtsratsmitgliedern des Unternehmens berechtigt sind.</satz>
+          <satz zahl="4">Die weiteren Wählbarkeitsvoraussetzungen des § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 8">8</verweis> Abs. 1 des Betriebsverfassungsgesetzes müssen erfüllt sein.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die in Absatz 2 bezeichneten Gewerkschaften müssen in dem Unternehmen selbst oder in einem anderen Unternehmen vertreten sein, dessen Arbeitnehmer nach diesem Gesetz an der Wahl von Aufsichtsratsmitgliedern des Unternehmens teilnehmen.</absatz>
+      </text>
+      <fussnoten>§ 7 Abs. 1 u. 2: IVm § 31 mit dem GG vereinbar gem. BVerfGE v. 1.3.1979 I 354 - 1 BvR 532/77, 1 BvR 533/77, 1 BvR 419/78, 1 BvL 21/78 -</fussnoten>
+    </norm>
+    <gliederung gliederungskennzahl="020020">
+      <bezeichnung>Zweiter Abschnitt</bezeichnung>
+      <titel>Bestellung der Aufsichtsratsmitglieder</titel>
+    </gliederung>
+    <gliederung gliederungskennzahl="020020010">
+      <bezeichnung>Erster Unterabschnitt</bezeichnung>
+      <titel>Aufsichtsratsmitglieder
+der Anteilseigner</titel>
+    </gliederung>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Die Aufsichtsratsmitglieder der Anteilseigner werden durch das nach Gesetz, Satzung oder Gesellschaftsvertrag zur Wahl von Mitgliedern des Aufsichtsrats befugte Organ (Wahlorgan) und, soweit gesetzliche Vorschriften dem nicht entgegenstehen, nach Maßgabe der Satzung oder des Gesellschaftsvertrags bestellt.</absatz>
+        <absatz zahl="(2)">§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 101">101</verweis> Abs. 2 des Aktiengesetzes bleibt unberührt.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020020">
+      <bezeichnung>Zweiter Unterabschnitt</bezeichnung>
+      <titel>Aufsichtsratsmitglieder
+der Arbeitnehmer, Grundsatz</titel>
+    </gliederung>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Die Aufsichtsratsmitglieder der Arbeitnehmer (§ <verweis norm="§ 7">7</verweis> Abs. 2) eines Unternehmens mit in der Regel mehr als 8.000 Arbeitnehmern werden durch Delegierte gewählt, sofern nicht die wahlberechtigten Arbeitnehmer die unmittelbare Wahl beschließen.</absatz>
+        <absatz zahl="(2)">Die Aufsichtsratsmitglieder der Arbeitnehmer (§ <verweis norm="§ 7">7</verweis> Abs. 2) eines Unternehmens mit in der Regel nicht mehr als 8.000 Arbeitnehmern werden in unmittelbarer Wahl gewählt, sofern nicht die wahlberechtigten Arbeitnehmer die Wahl durch Delegierte beschließen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Zur Abstimmung darüber, ob die Wahl durch Delegierte oder unmittelbar erfolgen soll, bedarf es eines Antrags, der von einem Zwanzigstel der wahlberechtigten Arbeitnehmer des Unternehmens unterzeichnet sein muß.</satz>
+          <satz zahl="2">Die Abstimmung ist geheim.</satz>
+          <satz zahl="3">Ein Beschluß nach Absatz 1 oder 2 kann nur unter Beteiligung von mindestens der Hälfte der wahlberechtigten Arbeitnehmer und nur mit der Mehrheit der abgegebenen Stimmen gefaßt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020030">
+      <bezeichnung>Dritter Unterabschnitt</bezeichnung>
+      <titel>Wahl der
+Aufsichtsratsmitglieder der Arbeitnehmer durch Delegierte</titel>
+    </gliederung>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Wahl der Delegierten</titel>
+      <text>
+        <absatz zahl="(1)">In jedem Betrieb des Unternehmens wählen die Arbeitnehmer in geheimer Wahl und nach den Grundsätzen der Verhältniswahl Delegierte.</absatz>
+        <absatz zahl="(2)">Wahlberechtigt für die Wahl von Delegierten sind die Arbeitnehmer des Unternehmens, die das 18. Lebensjahr vollendet haben. § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 7">7</verweis> Satz 2 des Betriebsverfassungsgesetzes gilt entsprechend.</absatz>
+        <absatz zahl="(3)">Zu Delegierten wählbar sind die in Absatz 2 Satz 1 bezeichneten Arbeitnehmer, die die weiteren Wählbarkeitsvoraussetzungen des § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 8">8</verweis> des Betriebsverfassungsgesetzes erfüllen.</absatz>
+        <absatz zahl="(4)">Wird für einen Wahlgang nur ein Wahlvorschlag gemacht, so gelten die darin aufgeführten Arbeitnehmer in der angegebenen Reihenfolge als gewählt. § <verweis norm="§ 11">11</verweis> Abs. 2 ist anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Errechnung der Zahl der Delegierten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In jedem Betrieb entfällt auf je 90 wahlberechtigte Arbeitnehmer ein Delegierter.</satz>
+          <satz zahl="2">Ergibt die Errechnung nach Satz 1 in einem Betrieb mehr als
+            <nummer zahl="1.">25 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf die Hälfte; diese Delegierten erhalten je zwei Stimmen;</nummer>
+            <nummer zahl="2.">50 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Drittel; diese Delegierten erhalten je drei Stimmen;</nummer>
+            <nummer zahl="3.">75 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Viertel; diese Delegierten erhalten je vier Stimmen;</nummer>
+            <nummer zahl="4.">100 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Fünftel; diese Delegierten erhalten je fünf Stimmen;</nummer>
+            <nummer zahl="5.">125 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Sechstel; diese Delegierten erhalten je sechs Stimmen;</nummer>
+            <nummer zahl="6.">150 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Siebtel; diese Delegierten erhalten je sieben Stimmen.</nummer>
+          </satz>
+          <satz zahl="3">Bei der Errechnung der Zahl der Delegierten werden Teilzahlen voll gezählt, wenn sie mindestens die Hälfte der vollen Zahl betragen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Unter den Delegierten müssen in jedem Betrieb die in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 bezeichneten Arbeitnehmer und die leitenden Angestellten entsprechend ihrem zahlenmäßigen Verhältnis vertreten sein.</satz>
+          <satz zahl="2">Sind in einem Betrieb mindestens neun Delegierte zu wählen, so entfällt auf die in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 bezeichneten Arbeitnehmer und die leitenden Angestellten mindestens je ein Delegierter; dies gilt nicht, soweit in dem Betrieb nicht mehr als fünf in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 bezeichnete Arbeitnehmer oder leitende Angestellte wahlberechtigt sind.</satz>
+          <satz zahl="3">Soweit auf die in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 bezeichneten Arbeitnehmer und die leitenden Angestellten lediglich nach Satz 2 Delegierte entfallen, vermehrt sich die nach Absatz 1 errechnete Zahl der Delegierten des Betriebs entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Soweit nach Absatz 2 auf die in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 bezeichneten Arbeitnehmer und die leitenden Angestellten eines Betriebs nicht mindestens je ein Delegierter entfällt, gelten diese für die Wahl der Delegierten als Arbeitnehmer des Betriebs der Hauptniederlassung des Unternehmens.</satz>
+          <satz zahl="2">Soweit nach Absatz 2 und nach Satz 1 auf die in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 bezeichneten Arbeitnehmer und die leitenden Angestellten des Betriebs der Hauptniederlassung nicht mindestens je ein Delegierter entfällt, gelten diese für die Wahl der Delegierten als Arbeitnehmer des nach der Zahl der wahlberechtigten Arbeitnehmer größten Betriebs des Unternehmens.</satz>
+        </absatz>
+        <absatz zahl="(4)">Entfällt auf einen Betrieb oder auf ein Unternehmen, dessen Arbeitnehmer nach diesem Gesetz an der Wahl von Aufsichtsratsmitgliedern des Unternehmens teilnehmen, kein Delegierter, so ist Absatz 3 entsprechend anzuwenden.</absatz>
+        <absatz zahl="(5)">Die Eigenschaft eines Delegierten als Delegierter der Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 oder § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 2 bleibt bei einem Wechsel der Eigenschaft als Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 oder § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 2 erhalten.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Wahlvorschläge für Delegierte</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Zur Wahl der Delegierten können die wahlberechtigten Arbeitnehmer des Betriebs Wahlvorschläge machen.</satz>
+          <satz zahl="2">Jeder Wahlvorschlag muss von einem Zwanzigstel oder 50 der jeweils wahlberechtigten in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 bezeichneten Arbeitnehmer oder der leitenden Angestellten des Betriebs unterzeichnet sein.</satz>
+        </absatz>
+        <absatz zahl="(2)">Jeder Wahlvorschlag soll mindestens doppelt so viele Bewerber enthalten, wie in dem Wahlgang Delegierte zu wählen sind.</absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Amtszeit der Delegierten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Delegierten werden für eine Zeit gewählt, die der Amtszeit der von ihnen zu wählenden Aufsichtsratsmitglieder entspricht.</satz>
+          <satz zahl="2">Sie nehmen die ihnen nach den Vorschriften dieses Gesetzes zustehenden Aufgaben und Befugnisse bis zur Einleitung der Neuwahl der Aufsichtsratsmitglieder der Arbeitnehmer wahr.</satz>
+        </absatz>
+        <absatz zahl="(2)">In den Fällen des § <verweis norm="§ 9">9</verweis> Abs. 1 endet die Amtszeit der Delegierten, wenn
+          <nummer zahl="1.">die wahlberechtigten Arbeitnehmer nach § <verweis norm="§ 9">9</verweis> Abs. 1 die unmittelbare Wahl beschließen;</nummer>
+          <nummer zahl="2.">das Unternehmen nicht mehr die Voraussetzungen für die Anwendung des § <verweis norm="§ 9">9</verweis> Abs. 1 erfüllt, es sei denn, die wahlberechtigten Arbeitnehmer beschließen, daß die Amtszeit bis zu dem in Absatz 1 genannten Zeitpunkt fortdauern soll; § <verweis norm="§ 9">9</verweis> Abs. 3 ist entsprechend anzuwenden.</nummer>
+        </absatz>
+        <absatz zahl="(3)">In den Fällen des § <verweis norm="§ 9">9</verweis> Abs. 2 endet die Amtszeit der Delegierten, wenn die wahlberechtigten Arbeitnehmer die unmittelbare Wahl beschließen; § <verweis norm="§ 9">9</verweis> Abs. 3 ist anzuwenden.</absatz>
+        <absatz zahl="(4)">Abweichend von Absatz 1 endet die Amtszeit der Delegierten eines Betriebs, wenn nach Eintreten aller Ersatzdelegierten des Wahlvorschlags, dem die zu ersetzenden Delegierten angehören, die Gesamtzahl der Delegierten des Betriebs unter die im Zeitpunkt ihrer Wahl vorgeschriebene Zahl der auf den Betrieb entfallenden Delegierten gesunken ist.</absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Vorzeitige Beendigung der Amtszeit oder Verhinderung von
+Delegierten</titel>
+      <text>
+        <absatz zahl="(1)">Die Amtszeit eines Delegierten endet vor dem in § <verweis norm="§ 13">13</verweis> bezeichneten Zeitpunkt
+          <nummer zahl="1.">durch Niederlegung des Amtes,</nummer>
+          <nummer zahl="2.">durch Beendigung der Beschäftigung des Delegierten in dem Betrieb, dessen Delegierter er ist,</nummer>
+          <nummer zahl="3.">durch Verlust der Wählbarkeit.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Endet die Amtszeit eines Delegierten vorzeitig oder ist er verhindert, so tritt an seine Stelle ein Ersatzdelegierter.</satz>
+          <satz zahl="2">Die Ersatzdelegierten werden der Reihe nach aus den nicht gewählten Arbeitnehmern derjenigen Wahlvorschläge entnommen, denen die zu ersetzenden Delegierten angehören.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Wahl der unternehmensangehörigen Aufsichtsratsmitglieder
+der Arbeitnehmer</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Delegierten wählen die Aufsichtsratsmitglieder, die nach § <verweis norm="§ 7">7</verweis> Abs. 2 Arbeitnehmer des Unternehmens sein müssen, geheim und nach den Grundsätzen der Verhältniswahl für die Zeit, die im Gesetz oder in der Satzung (im Gesellschaftsvertrag) für die durch das Wahlorgan der Anteilseigner zu wählenden Mitglieder des Aufsichtsrats bestimmt ist.</satz>
+          <satz zahl="2">Dem Aufsichtsrat muss ein leitender Angestellter angehören.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Wahl erfolgt auf Grund von Wahlvorschlägen.</satz>
+          <satz zahl="2">Jeder Wahlvorschlag für
+            <nummer zahl="1.">Aufsichtsratsmitglieder der Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 muss von einem Fünftel oder 100 der wahlberechtigten Arbeitnehmer des Unternehmens unterzeichnet sein;</nummer>
+            <nummer zahl="2.">
+              <satz zahl="1">das Aufsichtsratsmitglied der leitenden Angestellten wird auf Grund von Abstimmungsvorschlägen durch Beschluß der wahlberechtigten leitenden Angestellten aufgestellt.</satz>
+              <satz zahl="2">Jeder Abstimmungsvorschlag muß von einem Zwanzigstel oder 50 der wahlberechtigten leitenden Angestellten unterzeichnet sein.</satz>
+              <satz zahl="3">Der Beschluß wird in geheimer Abstimmung gefaßt.</satz>
+              <satz zahl="4">Jeder leitende Angestellte hat so viele Stimmen, wie für den Wahlvorschlag nach Absatz 3 Satz 2 Bewerber zu benennen sind.</satz>
+              <satz zahl="5">In den Wahlvorschlag ist die nach Absatz 3 Satz 2 vorgeschriebene Anzahl von Bewerbern in der Reihenfolge der auf sie entfallenden Stimmenzahlen aufzunehmen.</satz>
+            </nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Abweichend von Absatz 1 findet Mehrheitswahl statt, soweit nur ein Wahlvorschlag gemacht wird.</satz>
+          <satz zahl="2">In diesem Fall muss der Wahlvorschlag doppelt so viele Bewerber enthalten, wie Aufsichtsratsmitglieder auf die Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 und auf die leitenden Angestellten entfallen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Wahl der Vertreter von Gewerkschaften in den Aufsichtsrat</titel>
+      <text>
+        <absatz zahl="(1)">Die Delegierten wählen die Aufsichtsratsmitglieder, die nach § <verweis norm="§ 7">7</verweis> Abs. 2 Vertreter von Gewerkschaften sind, in geheimer Wahl und nach den Grundsätzen der Verhältniswahl für die in § <verweis norm="§ 15">15</verweis> Abs. 1 bestimmte Zeit.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Wahl erfolgt auf Grund von Wahlvorschlägen der Gewerkschaften, die in dem Unternehmen selbst oder in einem anderen Unternehmen vertreten sind, dessen Arbeitnehmer nach diesem Gesetz an der Wahl von Aufsichtsratsmitgliedern des Unternehmens teilnehmen.</satz>
+          <satz zahl="2">Wird nur ein Wahlvorschlag gemacht, so findet abweichend von Absatz 1 Mehrheitswahl statt.</satz>
+          <satz zahl="3">In diesem Fall muß der Wahlvorschlag mindestens doppelt so viele Bewerber enthalten, wie Vertreter von Gewerkschaften in den Aufsichtsrat zu wählen sind.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Ersatzmitglieder</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">In jedem Wahlvorschlag kann zusammen mit jedem Bewerber für diesen ein Ersatzmitglied des Aufsichtsrats vorgeschlagen werden.</satz>
+          <satz zahl="2">Für einen Bewerber, der Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 ist, kann nur ein Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 und für einen leitenden Angestellten nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 2 nur ein leitender Angestellter als Ersatzmitglied vorgeschlagen werden.</satz>
+          <satz zahl="3">Ein Bewerber kann nicht zugleich als Ersatzmitglied vorgeschlagen werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird ein Bewerber als Aufsichtsratsmitglied gewählt, so ist auch das zusammen mit ihm vorgeschlagene Ersatzmitglied gewählt.</absatz>
+        <absatz zahl="(3)">Im Fall des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 96">96</verweis> Absatz 2 Satz 3 des Aktiengesetzes ist das Nachrücken eines Ersatzmitgliedes ausgeschlossen, wenn dadurch der Anteil von Frauen und Männern unter den Aufsichtsratsmitgliedern der Arbeitnehmer nicht mehr den Vorgaben des § <verweis norm="§ 7">7</verweis> Absatz 3 entspricht; § <verweis norm="§ 18a">18a</verweis> Absatz 2 Satz 2 gilt entsprechend.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020040">
+      <bezeichnung>Vierter Unterabschnitt</bezeichnung>
+      <titel>Unmittelbare Wahl der
+Aufsichtsratsmitglieder der Arbeitnehmer</titel>
+    </gliederung>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <text>
+        <satz zahl="1">Sind nach § <verweis norm="§ 9">9</verweis> die Aufsichtsratsmitglieder der Arbeitnehmer in unmittelbarer Wahl zu wählen, so sind die Arbeitnehmer des Unternehmens, die das 18. Lebensjahr vollendet haben, wahlberechtigt. § <verweis gesetz="BetrVG" normgeber="de-bund" norm="§ 7">7</verweis> Satz 2 des Betriebsverfassungsgesetzes gilt entsprechend.</satz>
+        <satz zahl="2">Für die Wahl sind die §§ <verweis norm="§ 15">15</verweis> bis <verweis norm="§ 17">17</verweis> mit der Maßgabe anzuwenden, daß an die Stelle der Delegierten die wahlberechtigten Arbeitnehmer des Unternehmens treten.</satz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020050">
+      <bezeichnung>Fünfter Unterabschnitt</bezeichnung>
+      <titel>Nichterreichen des Geschlechteranteils durch die Wahl</titel>
+    </gliederung>
+    <norm id="18a">
+      <bezeichnung>§ 18a</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Ergibt im Fall des § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 96">96</verweis> Absatz 2 Satz 3 des Aktiengesetzes die Auszählung der Stimmen und ihre Verteilung auf die Bewerber, dass die Vorgaben des § <verweis norm="§ 7">7</verweis> Absatz 3 nicht erreicht worden sind, ist folgendes Geschlechterverhältnis für die Aufsichtsratssitze der Arbeitnehmer herzustellen:
+          <nummer zahl="1.">in Aufsichtsräten nach § <verweis norm="§ 7">7</verweis> Absatz 2 Nummer 1 und 2 müssen unter den Aufsichtsratsmitgliedern der Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 1 jeweils mindestens eine Frau und mindestens ein Mann und unter den Aufsichtsratsmitgliedern der Gewerkschaften jeweils eine Frau und ein Mann vertreten sein;</nummer>
+          <nummer zahl="2.">in einem Aufsichtsrat nach § <verweis norm="§ 7">7</verweis> Absatz 2 Nummer 3 müssen unter den Aufsichtsratsmitgliedern der Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Absatz 1 Nummer 1 mindestens zwei Frauen und mindestens zwei Männer und unter den Aufsichtsratsmitgliedern der Gewerkschaften eine Frau und ein Mann vertreten sein.</nummer>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Um die Verteilung der Geschlechter nach Absatz 1 zu erreichen, ist die Wahl derjenigen Bewerber um einen Aufsichtsratssitz der Arbeitnehmer unwirksam, deren Geschlecht in dem jeweiligen Wahlgang nach der Verteilung der Stimmen auf die Bewerber mehrheitlich vertreten ist und die
+            <nummer zahl="1.">bei einer Mehrheitswahl in dem jeweiligen Wahlgang nach der Reihenfolge der auf die Bewerber entfallenden Stimmenzahlen die niedrigsten Stimmenzahlen erhalten haben oder</nummer>
+            <nummer zahl="2.">bei einer Verhältniswahl in dem jeweiligen Wahlgang nach der Reihenfolge der auf die Bewerber entfallenden Höchstzahlen die niedrigsten Höchstzahlen erhalten haben.</nummer>
+          </satz>
+          <satz zahl="2">Die durch unwirksame Wahl nach Satz 1 nicht besetzten Aufsichtsratssitze werden im Wege der gerichtlichen Ersatzbestellung nach § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 104">104</verweis> des Aktiengesetzes oder der Nachwahl besetzt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020020060">
+      <bezeichnung>Sechster Unterabschnitt</bezeichnung>
+      <titel>Weitere Vorschriften über das Wahlverfahren sowie über die Bestellung und Abberufung von Aufsichtsratsmitgliedern</titel>
+    </gliederung>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Bekanntmachung der Mitglieder des Aufsichtsrats</titel>
+      <text>
+        <satz zahl="1">Das zur gesetzlichen Vertretung des Unternehmens befugte Organ hat die Namen der Mitglieder und der Ersatzmitglieder des Aufsichtsrats unverzüglich nach ihrer Bestellung in den Betrieben des Unternehmens bekanntzumachen und im Bundesanzeiger zu veröffentlichen.</satz>
+        <satz zahl="2">Nehmen an der Wahl der Aufsichtsratsmitglieder des Unternehmens auch die Arbeitnehmer eines anderen Unternehmens teil, so ist daneben das zur gesetzlichen Vertretung des anderen Unternehmens befugte Organ zur Bekanntmachung in seinen Betrieben verpflichtet.</satz>
+      </text>
+    </norm>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Wahlschutz und Wahlkosten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Niemand darf die Wahlen nach den §§ <verweis norm="§ 10">10</verweis>, <verweis norm="§ 15">15</verweis>, <verweis norm="§ 16">16</verweis> und <verweis norm="§ 18">18</verweis> behindern.</satz>
+          <satz zahl="2">Insbesondere darf niemand in der Ausübung des aktiven und passiven Wahlrechts beschränkt werden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Niemand darf die Wahlen durch Zufügung oder Androhung von Nachteilen oder durch Gewährung oder Versprechen von Vorteilen beeinflussen.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Kosten der Wahlen trägt das Unternehmen.</satz>
+          <satz zahl="2">Versäumnis von Arbeitszeit, die zur Ausübung des Wahlrechts oder der Betätigung im Wahlvorstand erforderlich ist, berechtigt den Arbeitgeber nicht zur Minderung des Arbeitsentgelts.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="21">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>Anfechtung der Wahl von Delegierten</titel>
+      <text>
+        <absatz zahl="(1)">Die Wahl der Delegierten eines Betriebs kann beim Arbeitsgericht angefochten werden, wenn gegen wesentliche Vorschriften über das Wahlrecht, die Wählbarkeit oder das Wahlverfahren verstoßen worden und eine Berichtigung nicht erfolgt ist, es sei denn, daß durch den Verstoß das Wahlergebnis nicht geändert oder beeinflußt werden konnte.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zur Anfechtung berechtigt sind
+            <nummer zahl="1.">mindestens drei wahlberechtigte Arbeitnehmer des Betriebs,</nummer>
+            <nummer zahl="2.">der Betriebsrat,</nummer>
+            <nummer zahl="3.">der Sprecherausschuss,</nummer>
+            <nummer zahl="4.">das zur gesetzlichen Vertretung des Unternehmens befugte Organ.</nummer>
+          </satz>
+          <satz zahl="2">Die Anfechtung ist nur binnen einer Frist von zwei Wochen, vom Tag der Bekanntgabe des Wahlergebnisses an gerechnet, zulässig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Anfechtung der Wahl von Aufsichtsratsmitgliedern der Arbeitnehmer</titel>
+      <text>
+        <absatz zahl="(1)">Die Wahl eines Aufsichtsratsmitglieds oder eines Ersatzmitglieds der Arbeitnehmer kann beim Arbeitsgericht angefochten werden, wenn gegen wesentliche Vorschriften über das Wahlrecht, die Wählbarkeit oder das Wahlverfahren verstoßen worden und eine Berichtigung nicht erfolgt ist, es sei denn, daß durch den Verstoß das Wahlergebnis nicht geändert oder beeinflußt werden konnte.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zur Anfechtung berechtigt sind
+            <nummer zahl="1.">mindestens drei wahlberechtigte Arbeitnehmer des Unternehmens,</nummer>
+            <nummer zahl="2.">der Gesamtbetriebsrat des Unternehmens oder, wenn in dem Unternehmen nur ein Betriebsrat besteht, der Betriebsrat sowie, wenn das Unternehmen herrschendes Unternehmen eines Konzerns ist, der Konzernbetriebsrat, soweit ein solcher besteht,</nummer>
+            <nummer zahl="3.">der Gesamt- oder Unternehmenssprecherausschuss des Unternehmens oder, wenn in dem Unternehmen nur ein Sprecherausschuss besteht, der Sprecherausschuss sowie, wenn das Unternehmen herrschendes Unternehmen eines Konzerns ist, der Konzernsprecherausschuss, soweit ein solcher besteht,</nummer>
+            <nummer zahl="4.">der Gesamtbetriebsrat eines anderen Unternehmens, dessen Arbeitnehmer nach diesem Gesetz an der Wahl der Aufsichtsratsmitglieder des Unternehmens teilnehmen, oder, wenn in dem anderen Unternehmen nur ein Betriebsrat besteht, der Betriebsrat,</nummer>
+            <nummer zahl="5.">der Gesamt- oder Unternehmenssprecherausschuss eines anderen Unternehmens, dessen Arbeitnehmer nach diesem Gesetz an der Wahl der Aufsichtsratsmitglieder des Unternehmens teilnehmen, oder, wenn in dem anderen Unternehmen nur ein Sprecherausschuss besteht, der Sprecherausschuss,</nummer>
+            <nummer zahl="6.">jede nach § <verweis norm="§ 16">16</verweis> Abs. 2 vorschlagsberechtigte Gewerkschaft,</nummer>
+            <nummer zahl="7.">das zur gesetzlichen Vertretung des Unternehmens befugte Organ.</nummer>
+          </satz>
+          <satz zahl="2">Die Anfechtung ist nur binnen einer Frist von zwei Wochen, vom Tag der Veröffentlichung im Bundesanzeiger an gerechnet, zulässig.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="23">
+      <bezeichnung>§ 23</bezeichnung>
+      <titel>Abberufung von Aufsichtsratsmitgliedern der Arbeitnehmer</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ein Aufsichtsratsmitglied der Arbeitnehmer kann vor Ablauf der Amtszeit auf Antrag abberufen werden.</satz>
+          <satz zahl="2">Antragsberechtigt sind für die Abberufung eines
+            <nummer zahl="1.">Aufsichtsratsmitglieds der Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 drei Viertel der wahlberechtigten Arbeitnehmer nach § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1,</nummer>
+            <nummer zahl="2.">Aufsichtsratsmitglieds der leitenden Angestellten drei Viertel der wahlberechtigten leitenden Angestellten,</nummer>
+            <nummer zahl="3.">Aufsichtsratsmitglieds, das nach § <verweis norm="§ 7">7</verweis> Abs. 2 Vertreter einer Gewerkschaft ist, die Gewerkschaft, die das Mitglied vorgeschlagen hat.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ein durch Delegierte gewähltes Aufsichtsratsmitglied wird durch Beschluß der Delegierten abberufen.</satz>
+          <satz zahl="2">Dieser Beschluss wird in geheimer Abstimmung gefasst; er bedarf einer Mehrheit von drei Vierteln der abgegebenen Stimmen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Ein von den Arbeitnehmern unmittelbar gewähltes Aufsichtsratsmitglied wird durch Beschluß der wahlberechtigten Arbeitnehmer abberufen.</satz>
+          <satz zahl="2">Dieser Beschluss wird in geheimer, unmittelbarer Abstimmung gefasst; er bedarf einer Mehrheit von drei Vierteln der abgegebenen Stimmen.</satz>
+        </absatz>
+        <absatz zahl="(4)">Die Absätze 1 bis 3 sind für die Abberufung von Ersatzmitgliedern entsprechend anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="24">
+      <bezeichnung>§ 24</bezeichnung>
+      <titel>Verlust der Wählbarkeit und Änderung
+der Zuordnung unternehmensangehöriger
+Aufsichtsratsmitglieder</titel>
+      <text>
+        <absatz zahl="(1)">Verliert ein Aufsichtsratsmitglied, das nach § <verweis norm="§ 7">7</verweis> Abs. 2 Arbeitnehmer des Unternehmens sein muß, die Wählbarkeit, so erlischt sein Amt.</absatz>
+        <absatz zahl="(2)">Die Änderung der Zuordnung eines Aufsichtsratsmitglieds zu den in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 oder § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 2 genannten Arbeitnehmern führt nicht zum Erlöschen seines Amtes.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020030">
+      <bezeichnung>Dritter Abschnitt</bezeichnung>
+      <titel>Innere Ordnung, Rechte und
+Pflichten des Aufsichtsrats</titel>
+    </gliederung>
+    <norm id="25">
+      <bezeichnung>§ 25</bezeichnung>
+      <titel>Grundsatz</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die innere Ordnung, die Beschlußfassung sowie die Rechte und Pflichten des Aufsichtsrats bestimmen sich nach den §§ <verweis norm="§ 27">27</verweis> bis <verweis norm="§ 29">29</verweis>, den §§ <verweis norm="§ 31">31</verweis> und <verweis norm="§ 32">32</verweis> und, soweit diese Vorschriften dem nicht entgegenstehen,
+            <nummer zahl="1.">für Aktiengesellschaften und Kommanditgesellschaften auf Aktien nach dem Aktiengesetz,</nummer>
+            <nummer zahl="2.">für Gesellschaften mit beschränkter Haftung nach § <verweis norm="§ 90">90</verweis> Abs. 3, 4 und 5 Satz 1 und 2, den §§ <verweis norm="§ 107">107</verweis> bis <verweis norm="§ 116">116</verweis>, <verweis norm="§ 118">118</verweis> Abs. 3, § <verweis norm="§ 125">125</verweis> Abs. 3 und 4 und den §§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 170">170</verweis>, <verweis gesetz="AktG" normgeber="de-bund" norm="§ 171">171</verweis> und <verweis gesetz="AktG" normgeber="de-bund" norm="§ 268">268</verweis> Abs. 2 des Aktiengesetzes,</nummer>
+            <nummer zahl="3.">für Genossenschaften nach dem Genossenschaftsgesetz.</nummer>
+          </satz>
+          <satz zahl="2">§ <verweis gesetz="VWGmbHÜG" normgeber="de-bund" norm="§ 4">4</verweis> Abs. 2 des Gesetzes über die Überführung der Anteilsrechte an der Volkswagenwerk Gesellschaft mit beschränkter Haftung in private Hand vom 21. Juli 1960 (Bundesgesetzbl. I S. 585), zuletzt geändert durch das Zweite Gesetz zur Änderung des Gesetzes über die Überführung der Anteilsrechte an der Volkswagenwerk Gesellschaft mit beschränkter Haftung in private Hand vom 31. Juli 1970 (Bundesgesetzbl. I S. 1149), bleibt unberührt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Andere gesetzliche Vorschriften und Bestimmungen der Satzung (des Gesellschaftsvertrags) oder der Geschäftsordnung des Aufsichtsrats über die innere Ordnung, die Beschlußfassung sowie die Rechte und Pflichten des Aufsichtsrats bleiben unberührt, soweit Absatz 1 dem nicht entgegensteht.</absatz>
+      </text>
+    </norm>
+    <norm id="26">
+      <bezeichnung>§ 26</bezeichnung>
+      <titel>Schutz von Aufsichtsratsmitgliedern vor Benachteiligung</titel>
+      <text>
+        <satz zahl="1">Aufsichtsratsmitglieder der Arbeitnehmer dürfen in der Ausübung ihrer Tätigkeit nicht gestört oder behindert werden.</satz>
+        <satz zahl="2">Sie dürfen wegen ihrer Tätigkeit im Aufsichtsrat eines Unternehmens, dessen Arbeitnehmer sie sind oder als dessen Arbeitnehmer sie nach § <verweis norm="§ 4">4</verweis> oder § <verweis norm="§ 5">5</verweis> gelten, nicht benachteiligt werden.</satz>
+        <satz zahl="3">Dies gilt auch für ihre berufliche Entwicklung.</satz>
+      </text>
+    </norm>
+    <norm id="27">
+      <bezeichnung>§ 27</bezeichnung>
+      <titel>Vorsitz im Aufsichtsrat</titel>
+      <text>
+        <absatz zahl="(1)">Der Aufsichtsrat wählt mit einer Mehrheit von zwei Dritteln der Mitglieder, aus denen er insgesamt zu bestehen hat, aus seiner Mitte einen Aufsichtsratsvorsitzenden und einen Stellvertreter.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Wird bei der Wahl des Aufsichtsratsvorsitzenden oder seines Stellvertreters die nach Absatz 1 erforderliche Mehrheit nicht erreicht, so findet für die Wahl des Aufsichtsratsvorsitzenden und seines Stellvertreters ein zweiter Wahlgang statt.</satz>
+          <satz zahl="2">In diesem Wahlgang wählen die Aufsichtsratsmitglieder der Anteilseigner den Aufsichtsratsvorsitzenden und die Aufsichtsratsmitglieder der Arbeitnehmer den Stellvertreter jeweils mit der Mehrheit der abgegebenen Stimmen.</satz>
+        </absatz>
+        <absatz zahl="(3)">Unmittelbar nach der Wahl des Aufsichtsratsvorsitzenden und seines Stellvertreters bildet der Aufsichtsrat zur Wahrnehmung der in § <verweis norm="§ 31">31</verweis> Abs. 3 Satz 1 bezeichneten Aufgabe einen Ausschuß, dem der Aufsichtsratsvorsitzende, sein Stellvertreter sowie je ein von den Aufsichtsratsmitgliedern der Arbeitnehmer und von den Aufsichtsratsmitgliedern der Anteilseigner mit der Mehrheit der abgegebenen Stimmen gewähltes Mitglied angehören.</absatz>
+      </text>
+    </norm>
+    <norm id="28">
+      <bezeichnung>§ 28</bezeichnung>
+      <titel>Beschlußfähigkeit</titel>
+      <text>Der Aufsichtsrat ist nur beschlußfähig, wenn mindestens die Hälfte der Mitglieder, aus denen er insgesamt zu bestehen hat, an der Beschlußfassung teilnimmt. § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 108">108</verweis> Abs. 2 Satz 4 des Aktiengesetzes ist anzuwenden.</text>
+    </norm>
+    <norm id="29">
+      <bezeichnung>§ 29</bezeichnung>
+      <titel>Abstimmungen</titel>
+      <text>
+        <absatz zahl="(1)">Beschlüsse des Aufsichtsrats bedürfen der Mehrheit der abgegebenen Stimmen, soweit nicht in Absatz 2 und in den §§ <verweis norm="§ 27">27</verweis>, <verweis norm="§ 31">31</verweis> und <verweis norm="§ 32">32</verweis> etwas anderes bestimmt ist.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Ergibt eine Abstimmung im Aufsichtsrat Stimmengleichheit, so hat bei einer erneuten Abstimmung über denselben Gegenstand, wenn auch sie Stimmengleichheit ergibt, der Aufsichtsratsvorsitzende zwei Stimmen. § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 108">108</verweis> Abs. 3 des Aktiengesetzes ist auch auf die Abgabe der zweiten Stimme anzuwenden.</satz>
+          <satz zahl="2">Dem Stellvertreter steht die zweite Stimme nicht zu.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Dritter Teil</bezeichnung>
+      <titel>Gesetzliches Vertretungsorgan</titel>
+    </gliederung>
+    <norm id="30">
+      <bezeichnung>§ 30</bezeichnung>
+      <titel>Grundsatz</titel>
+      <text>Die Zusammensetzung, die Rechte und Pflichten des zur gesetzlichen Vertretung des Unternehmens befugten Organs sowie die Bestellung seiner Mitglieder bestimmen sich nach den für die Rechtsform des Unternehmens geltenden Vorschriften, soweit sich aus den §§ <verweis norm="§ 31">31</verweis> bis <verweis norm="§ 33">33</verweis> nichts anderes ergibt.</text>
+    </norm>
+    <norm id="31">
+      <bezeichnung>§ 31</bezeichnung>
+      <titel>Bestellung und Widerruf</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Bestellung der Mitglieder des zur gesetzlichen Vertretung des Unternehmens befugten Organs und der Widerruf der Bestellung bestimmen sich nach den §§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 84">84</verweis> und <verweis gesetz="AktG" normgeber="de-bund" norm="§ 85">85</verweis> des Aktiengesetzes, soweit sich nicht aus den Absätzen 2 bis 5 etwas anderes ergibt.</satz>
+          <satz zahl="2">Dies gilt nicht für Kommanditgesellschaften auf Aktien.</satz>
+        </absatz>
+        <absatz zahl="(2)">Der Aufsichtsrat bestellt die Mitglieder des zur gesetzlichen Vertretung des Unternehmens befugten Organs mit einer Mehrheit, die mindestens zwei Drittel der Stimmen seiner Mitglieder umfaßt.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Kommt eine Bestellung nach Absatz 2 nicht zustande, so hat der in § <verweis norm="§ 27">27</verweis> Abs. 3 bezeichnete Ausschuß des Aufsichtsrats innerhalb eines Monats nach der Abstimmung, in der die in Absatz 2 vorgeschriebene Mehrheit nicht erreicht worden ist, dem Aufsichtsrat einen Vorschlag für die Bestellung zu machen; dieser Vorschlag schließt andere Vorschläge nicht aus.</satz>
+          <satz zahl="2">Der Aufsichtsrat bestellt die Mitglieder des zur gesetzlichen Vertretung des Unternehmens befugten Organs mit der Mehrheit der Stimmen seiner Mitglieder.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Kommt eine Bestellung nach Absatz 3 nicht zustande, so hat bei einer erneuten Abstimmung der Aufsichtsratsvorsitzende zwei Stimmen; Absatz 3 Satz 2 ist anzuwenden.</satz>
+          <satz zahl="2">Auf die Abgabe der zweiten Stimme ist § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 108">108</verweis> Abs. 3 des Aktiengesetzes anzuwenden.</satz>
+          <satz zahl="3">Dem Stellvertreter steht die zweite Stimme nicht zu.</satz>
+        </absatz>
+        <absatz zahl="(5)">Die Absätze 2 bis 4 sind für den Widerruf der Bestellung eines Mitglieds des zur gesetzlichen Vertretung des Unternehmens befugten Organs entsprechend anzuwenden.</absatz>
+      </text>
+    </norm>
+    <norm id="32">
+      <bezeichnung>§ 32</bezeichnung>
+      <titel>Ausübung von Beteiligungsrechten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die einem Unternehmen, in dem die Arbeitnehmer nach diesem Gesetz ein Mitbestimmungsrecht haben, auf Grund von Beteiligungen an einem anderen Unternehmen, in dem die Arbeitnehmer nach diesem Gesetz ein Mitbestimmungsrecht haben, zustehenden Rechte bei der Bestellung, dem Widerruf der Bestellung oder der Entlastung von Verwaltungsträgern sowie bei der Beschlußfassung über die Auflösung oder Umwandlung des anderen Unternehmens, den Abschluß von Unternehmensverträgen (§§ <verweis gesetz="AktG" normgeber="de-bund" norm="§ 291">291</verweis>, <verweis gesetz="AktG" normgeber="de-bund" norm="§ 292">292</verweis> des Aktiengesetzes) mit dem anderen Unternehmen, über dessen Fortsetzung nach seiner Auflösung oder über die Übertragung seines Vermögens können durch das zur gesetzlichen Vertretung des Unternehmens befugte Organ nur auf Grund von Beschlüssen des Aufsichtsrats ausgeübt werden.</satz>
+          <satz zahl="2">Diese Beschlüsse bedürfen nur der Mehrheit der Stimmen der Aufsichtsratsmitglieder der Anteilseigner; sie sind für das zur gesetzlichen Vertretung des Unternehmens befugte Organ verbindlich.</satz>
+        </absatz>
+        <absatz zahl="(2)">Absatz 1 ist nicht anzuwenden, wenn die Beteiligung des Unternehmens an dem anderen Unternehmen weniger als ein Viertel beträgt.</absatz>
+      </text>
+    </norm>
+    <norm id="33">
+      <bezeichnung>§ 33</bezeichnung>
+      <titel>Arbeitsdirektor</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Als gleichberechtigtes Mitglied des zur gesetzlichen Vertretung des Unternehmens befugten Organs wird ein Arbeitsdirektor bestellt.</satz>
+          <satz zahl="2">Dies gilt nicht für Kommanditgesellschaften auf Aktien.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Der Arbeitsdirektor hat wie die übrigen Mitglieder des zur gesetzlichen Vertretung des Unternehmens befugten Organs seine Aufgaben im engsten Einvernehmen mit dem Gesamtorgan auszuüben.</satz>
+          <satz zahl="2">Das Nähere bestimmt die Geschäftsordnung.</satz>
+        </absatz>
+        <absatz zahl="(3)">Bei Genossenschaften ist auf den Arbeitsdirektor § <verweis norm="§ 9">9</verweis> Abs. 2 des Genossenschaftsgesetzes nicht anzuwenden.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Vierter Teil</bezeichnung>
+      <titel>Seeschiffahrt</titel>
+    </gliederung>
+    <norm id="34">
+      <bezeichnung>§ 34</bezeichnung>
+      <text>
+        <absatz zahl="(1)">Die Gesamtheit der Schiffe eines Unternehmens gilt für die Anwendung dieses Gesetzes als ein Betrieb.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Schiffe im Sinne dieses Gesetzes sind Kauffahrteischiffe, die nach dem Flaggenrechtsgesetz die Bundesflagge führen.</satz>
+          <satz zahl="2">Schiffe, die in der Regel binnen 48 Stunden nach dem Auslaufen an den Sitz eines Landbetriebs zurückkehren, gelten als Teil dieses Landbetriebs.</satz>
+        </absatz>
+        <absatz zahl="(3)">Leitende Angestellte im Sinne des § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 2 dieses Gesetzes sind in einem in Absatz 1 bezeichneten Betrieb nur die Kapitäne.</absatz>
+        <absatz zahl="(4)">Die Arbeitnehmer eines in Absatz 1 bezeichneten Betriebs nehmen an einer Abstimmung nach § <verweis norm="§ 9">9</verweis> nicht teil und bleiben für die Errechnung der für die Antragstellung und für die Beschlußfassung erforderlichen Zahl von Arbeitnehmern außer Betracht.</absatz>
+        <absatz zahl="(5)">
+          <satz zahl="1">Werden die Aufsichtsratsmitglieder der Arbeitnehmer durch Delegierte gewählt, so werden abweichend von § <verweis norm="§ 10">10</verweis> in einem in Absatz 1 bezeichneten Betrieb keine Delegierten gewählt.</satz>
+          <satz zahl="2">Abweichend von § <verweis norm="§ 15">15</verweis> Abs. 1 nehmen die Arbeitnehmer dieses Betriebs unmittelbar an der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer teil mit der Maßgabe, daß die Stimme eines dieser Arbeitnehmer als ein Neunzigstel der Stimme eines Delegierten zu zählen ist; § <verweis norm="§ 11">11</verweis> Abs. 1 Satz 3 ist entsprechend anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(6)">(weggefallen)</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="050">
+      <bezeichnung>Fünfter Teil</bezeichnung>
+      <titel>Übergangs- und Schlußvorschriften</titel>
+    </gliederung>
+    <norm id="35">
+      <bezeichnung>§ 35</bezeichnung>
+      <text>-</text>
+    </norm>
+    <norm id="36">
+      <bezeichnung>§ 36</bezeichnung>
+      <titel>Verweisungen</titel>
+      <text>
+        <absatz zahl="(1)">Soweit in anderen Vorschriften auf Vorschriften des Betriebsverfassungsgesetzes 1952 über die Vertretung der Arbeitnehmer in den Aufsichtsräten von Unternehmen verwiesen wird, gelten diese Verweisungen für die in § <verweis norm="§ 1">1</verweis> Abs. 1 dieses Gesetzes bezeichneten Unternehmen als Verweisungen auf dieses Gesetz.</absatz>
+        <absatz zahl="(2)">Soweit in anderen Vorschriften für das Gesetz über die Mitbestimmung der Arbeitnehmer in den Aufsichtsräten und Vorständen der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie vom 21. Mai 1951 (Bundesgesetzbl. I S. 347) die Bezeichnung &quot;Mitbestimmungsgesetz&quot; verwendet wird, tritt an ihre Stelle die Bezeichnung &quot;Montan-Mitbestimmungsgesetz&quot;.</absatz>
+      </text>
+    </norm>
+    <norm id="37">
+      <bezeichnung>§ 37</bezeichnung>
+      <titel>Erstmalige Anwendung des Gesetzes auf ein Unternehmen</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Andere als die in § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 97">97</verweis> Abs. 2 Satz 2 des Aktiengesetzes bezeichneten Bestimmungen der Satzung (des Gesellschaftsvertrags), die mit den Vorschriften dieses Gesetzes nicht vereinbar sind, treten mit dem in § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 97">97</verweis> Abs. 2 Satz 2 des Aktiengesetzes bezeichneten Zeitpunkt oder, im Fall einer gerichtlichen Entscheidung, mit dem in § <verweis gesetz="AktG" normgeber="de-bund" norm="§ 98">98</verweis> Abs. 4 Satz 2 des Aktiengesetzes bezeichneten Zeitpunkt außer Kraft.</satz>
+          <satz zahl="2">Eine Hauptversammlung (Gesellschafterversammlung, Generalversammlung), die bis zu diesem Zeitpunkt stattfindet, kann an Stelle der außer Kraft tretenden Satzungsbestimmungen mit einfacher Mehrheit neue Satzungsbestimmungen beschließen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die §§ <verweis norm="§ 25">25</verweis> bis <verweis norm="§ 29">29</verweis>, <verweis norm="§ 31">31</verweis> bis <verweis norm="§ 33">33</verweis> sind erstmalig anzuwenden, wenn der Aufsichtsrat nach den Vorschriften dieses Gesetzes zusammengesetzt ist.</absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Bestellung eines vor dem Inkrafttreten dieses Gesetzes bestellten Mitglieds des zur gesetzlichen Vertretung befugten Organs eines Unternehmens, auf das dieses Gesetz bereits bei seinem Inkrafttreten anzuwenden ist, kann, sofern die Amtszeit dieses Mitglieds nicht aus anderen Gründen früher endet, nach Ablauf von fünf Jahren seit dem Inkrafttreten dieses Gesetzes von dem nach diesem Gesetz gebildeten Aufsichtsrat jederzeit widerrufen werden.</satz>
+          <satz zahl="2">Für den Widerruf bedarf es der Mehrheit der abgegebenen Stimmen der Aufsichtsratsmitglieder, aller Stimmen der Aufsichtsratsmitglieder der Anteilseigner oder aller Stimmen der Aufsichtsratsmitglieder der Arbeitnehmer.</satz>
+          <satz zahl="3">Für die Ansprüche aus dem Anstellungsvertrag gelten die allgemeinen Vorschriften.</satz>
+          <satz zahl="4">Bis zum Widerruf bleiben für diese Mitglieder Satzungsbestimmungen über die Amtszeit abweichend von Absatz 1 Satz 1 in Kraft.</satz>
+          <satz zahl="5">Diese Vorschriften sind entsprechend anzuwenden, wenn dieses Gesetzes auf ein Unternehmen erst nach dem Zeitpunkt des Inkrafttretens dieses Gesetzes erstmalig anzuwenden ist.</satz>
+        </absatz>
+        <absatz zahl="(4)">Absatz 3 gilt nicht für persönlich haftende Gesellschafter einer Kommanditgesellschaft auf Aktien.</absatz>
+      </text>
+    </norm>
+    <norm id="38" status="weggefallen">
+      <bezeichnung>§ 38</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="39">
+      <bezeichnung>§ 39</bezeichnung>
+      <titel>Ermächtigung zum Erlaß von Rechtsverordnungen</titel>
+      <text>Die Bundesregierung wird ermächtigt, durch Rechtsverordnung Vorschriften über das Verfahren für die Wahl und die Abberufung von Aufsichtsratsmitgliedern der Arbeitnehmer zu erlassen, insbesondere über
+        <nummer zahl="1.">die Vorbereitung der Wahl oder Abstimmung, die Bestellung der Wahlvorstände und Abstimmungsvorstände sowie die Aufstellung der Wählerlisten,</nummer>
+        <nummer zahl="2.">die Abstimmungen darüber, ob die Wahl der Aufsichtsratsmitglieder in unmittelbarer Wahl oder durch Delegierte erfolgen soll,</nummer>
+        <nummer zahl="3.">die Frist für die Einsichtnahme in die Wählerlisten und die Erhebung von Einsprüchen,</nummer>
+        <nummer zahl="4.">die Errechnung der Zahl der Aufsichtsratsmitglieder der Arbeitnehmer sowie ihre Verteilung auf die in § <verweis norm="§ 3">3</verweis> Abs. 1 Nr. 1 bezeichneten Arbeitnehmer, die leitenden Angestellten und die Gewerkschaftsvertreter sowie das Verfahren zur Berücksichtigung der Geschlechter,</nummer>
+        <nummer zahl="5.">die Errechnung der Zahl der Delegierten,</nummer>
+        <nummer zahl="6.">die Wahlvorschläge und die Frist für ihre Einreichung,</nummer>
+        <nummer zahl="7.">die Ausschreibung der Wahl oder der Abstimmung und die Fristen für die Bekanntmachung des Ausschreibens,</nummer>
+        <nummer zahl="8.">die Teilnahme von Arbeitnehmern eines in § <verweis norm="§ 34">34</verweis> Abs. 1 bezeichneten Betriebs an Wahlen und Abstimmungen,</nummer>
+        <nummer zahl="9.">die Stimmabgabe,</nummer>
+        <nummer zahl="10.">die Feststellung des Ergebnisses der Wahl oder der Abstimmung und die Fristen für seine Bekanntmachung,</nummer>
+        <nummer zahl="11.">die Aufbewahrung der Wahlakten und der Abstimmungsakten.</nummer>
+      </text>
+    </norm>
+    <norm id="40">
+      <bezeichnung>§ 40</bezeichnung>
+      <titel>Übergangsregelung</titel>
+      <text>
+        <absatz zahl="(1)">Auf Wahlen von Aufsichtsratsmitgliedern der Arbeitnehmer, die bis einschließlich 31. März 2022 abgeschlossen sind, ist dieses Gesetz in der bis zum 11. August 2021 geltenden Fassung anzuwenden.</absatz>
+        <absatz zahl="(2)">Eine Wahl von Aufsichtsratsmitgliedern der Arbeitnehmer gilt als abgeschlossen, wenn die Bekanntmachung der Mitglieder des Aufsichtsrates nach § <verweis norm="§ 19">19</verweis> Satz 1 durch das zur gesetzlichen Vertretung des Unternehmens befugte Organ erfolgt ist.</absatz>
+      </text>
+    </norm>
+    <norm id="41">
+      <bezeichnung>§ 41</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Dieses Gesetz tritt am 1. Juli 1976 in Kraft.</text>
+    </norm>
+  </inhalt>
+</gesetz>

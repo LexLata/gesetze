@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verwaltungs-Vollstreckungsgesetz</langtitel>
+    <kurztitel>VwVG</kurztitel>
+    <fundstelle>BGBl I 1953, 157</fundstelle>
+    <ausfertigung>1953-04-27</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 5 G v. 10.8.2021 I 3436</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-02T04:03:56Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <gliederung gliederungskennzahl="010">
+      <bezeichnung>Erster Abschnitt</bezeichnung>
+      <titel>Vollstreckung wegen Geldforderungen</titel>
+    </gliederung>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Vollstreckbare Geldforderungen</titel>
+      <text>
+        <absatz zahl="(1)">Die öffentlich-rechtlichen Geldforderungen des Bundes und der bundesunmittelbaren juristischen Personen des öffentlichen Rechts werden nach den Bestimmungen dieses Gesetzes im Verwaltungswege vollstreckt.</absatz>
+        <absatz zahl="(2)">Ausgenommen sind solche öffentlich-rechtlichen Geldforderungen, die im Wege des Parteistreites vor den Verwaltungsgerichten verfolgt werden oder für die ein anderer Rechtsweg als der Verwaltungsrechtsweg begründet ist.</absatz>
+        <absatz zahl="(3)">Die Vorschriften der Abgabenordnung des Sozialversicherungsrechts einschließlich der Arbeitslosenversicherung und des Justizbeitreibungsgesetzes bleiben unberührt.</absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Vollstreckungsschuldner</titel>
+      <text>
+        <absatz zahl="(1)">Als Vollstreckungsschuldner kann in Anspruch genommen werden,
+          <litera buchstabe="a)">wer eine Leistung als Selbstschuldner schuldet;</litera>
+          <litera buchstabe="b)">wer für die Leistung, die ein anderer schuldet, persönlich haftet.</litera>
+        </absatz>
+        <absatz zahl="(2)">Wer zur Duldung der Zwangsvollstreckung verpflichtet ist, wird dem Vollstreckungsschuldner gleichgestellt, soweit die Duldungspflicht reicht.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Vollstreckungsanordnung</titel>
+      <text>
+        <absatz zahl="(1)">Die Vollstreckung wird gegen den Vollstreckungsschuldner durch Vollstreckungsanordnung eingeleitet; eines vollstreckbaren Titels bedarf es nicht.</absatz>
+        <absatz zahl="(2)">Voraussetzungen für die Einleitung der Vollstreckung sind:
+          <litera buchstabe="a)">der Leistungsbescheid, durch den der Schuldner zur Leistung aufgefordert worden ist;</litera>
+          <litera buchstabe="b)">die Fälligkeit der Leistung;</litera>
+          <litera buchstabe="c)">der Ablauf einer Frist von einer Woche seit Bekanntgabe des Leistungsbescheides oder, wenn die Leistung erst danach fällig wird, der Ablauf einer Frist von einer Woche nach Eintritt der Fälligkeit.</litera>
+        </absatz>
+        <absatz zahl="(3)">Vor Anordnung der Vollstreckung soll der Schuldner ferner mit einer Zahlungsfrist von einer weiteren Woche besonders gemahnt werden.</absatz>
+        <absatz zahl="(4)">Die Vollstreckungsanordnung wird von der Behörde erlassen, die den Anspruch geltend machen darf.</absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Vollstreckungsbehörden</titel>
+      <text>Vollstreckungsbehörden sind:
+        <litera buchstabe="a)">die von einer obersten Bundesbehörde im Einvernehmen mit dem Bundesminister des Innern, für Bau und Heimat bestimmten Behörden des betreffenden Verwaltungszweiges;</litera>
+        <litera buchstabe="b)">die Vollstreckungsbehörden der Bundesfinanzverwaltung, wenn eine Bestimmung nach Buchstabe a nicht getroffen worden ist.</litera>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Anzuwendende Vollstreckungsvorschriften</titel>
+      <text>
+        <absatz zahl="(1)">Das Verwaltungszwangsverfahren und der Vollstreckungsschutz richten sich im Falle des § <verweis norm="§ 4">4</verweis> nach den Vorschriften der Abgabenordnung (§§ <verweis norm="§ 77">77</verweis>, <verweis norm="§ 249">249</verweis> bis <verweis norm="§ 258">258</verweis>, <verweis norm="§ 260">260</verweis>, <verweis norm="§ 262">262</verweis> bis <verweis norm="§ 267">267</verweis>, <verweis norm="§ 281">281</verweis> bis <verweis norm="§ 317">317</verweis>, <verweis norm="§ 318">318</verweis> Abs. 1 bis <verweis norm="§ 4">4</verweis>, §§ <verweis norm="§ 319">319</verweis> bis <verweis norm="§ 327">327</verweis>).</absatz>
+        <absatz zahl="(2)">Wird die Vollstreckung im Wege der Amtshilfe von Organen der Länder vorgenommen, so ist sie nach landesrechtlichen Bestimmungen durchzuführen.</absatz>
+      </text>
+    </norm>
+    <norm id="5a">
+      <bezeichnung>§ 5a</bezeichnung>
+      <titel>Ermittlung des Aufenthaltsorts des Vollstreckungsschuldners</titel>
+      <text>
+        <absatz zahl="(1)">Ist der Wohnsitz oder der gewöhnliche Aufenthaltsort des Vollstreckungsschuldners nicht durch Anfrage bei der Meldebehörde zu ermitteln, so darf die Vollstreckungsbehörde folgende Angaben erheben:
+          <nummer zahl="1.">beim Ausländerzentralregister die Angaben zur aktenführenden Ausländerbehörde und die Angaben zum Zuzug oder Fortzug des Vollstreckungsschuldners und bei der Ausländerbehörde, die nach der Auskunft aus dem Ausländerzentralregister aktenführend ist, den Aufenthaltsort des Vollstreckungsschuldners,</nummer>
+          <nummer zahl="2.">bei den Trägern der gesetzlichen Rentenversicherung und bei einer berufsständischen Versorgungseinrichtung im Sinne des § <verweis norm="§ 6">6</verweis> Absatz 1 Satz 1 Nummer 1 des Sechsten Buches Sozialgesetzbuch die dort bekannte derzeitige Anschrift und den derzeitigen oder zukünftigen Aufenthaltsort des Vollstreckungsschuldners sowie</nummer>
+          <nummer zahl="3.">beim Kraftfahrt-Bundesamt die Halterdaten nach § <verweis gesetz="StVG" normgeber="de-bund" norm="§ 35">35</verweis> Absatz 4c Nummer 2 des Straßenverkehrsgesetzes.</nummer>
+        </absatz>
+        <absatz zahl="(2)">Die Vollstreckungsbehörde darf die gegenwärtigen Anschriften, den Ort der Hauptniederlassung oder den Sitz des Vollstreckungsschuldners erheben
+          <nummer zahl="1.">durch Einsicht in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts-, Unternehmens- oder Vereinsregister oder</nummer>
+          <nummer zahl="2.">durch Einholung der Anschrift bei den nach Landesrecht für die Durchführung der Aufgaben nach § <verweis gesetz="GewO" normgeber="de-bund" norm="§ 14">14</verweis> Absatz 1 der Gewerbeordnung zuständigen Behörden.</nummer>
+        </absatz>
+        <absatz zahl="(3)">Nach Absatz 1 Nummer 2 und Absatz 2 erhobene Daten, die innerhalb der letzten drei Monate bei der Vollstreckungsbehörde eingegangen sind, dürfen von der Vollstreckungsbehörde auch einer weiteren Vollstreckungsbehörde übermittelt werden, wenn die Voraussetzungen für die Datenerhebung auch bei der weiteren Vollstreckungsbehörde vorliegen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Ist der Vollstreckungsschuldner Unionsbürger, so darf die Vollstreckungsbehörde die Daten nach Absatz 1 Nummer 1 nur erheben, wenn ihr tatsächliche Anhaltspunkte für die Vermutung vorliegen, dass bei der betroffenen Person das Nichtbestehen oder der Verlust des Freizügigkeitsrechts festgestellt worden ist.</satz>
+          <satz zahl="2">Eine Übermittlung der Daten nach Absatz 1 Nummer 1 an die Vollstreckungsbehörde ist ausgeschlossen, wenn der Vollstreckungsschuldner ein Unionsbürger ist, für den eine Feststellung des Nichtbestehens oder des Verlusts des Freizügigkeitsrechts nicht vorliegt.</satz>
+          <satz zahl="3">Die Erhebung nach Absatz 1 Nummer 2 bei einer berufsständischen Versorgungseinrichtung darf die Vollstreckungsbehörde nur durchführen, wenn tatsächliche Anhaltspunkte nahelegen, dass der Vollstreckungsschuldner Mitglied dieser berufsständischen Versorgungseinrichtung ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="5b">
+      <bezeichnung>§ 5b</bezeichnung>
+      <titel>Auskunftsrechte der Vollstreckungsbehörde</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Vollstreckungsbehörde darf vorbehaltlich der Sätze 2 und 3 folgende Maßnahmen durchführen:
+            <nummer zahl="1.">Erhebung des Namens und der Vornamen oder der Firma sowie der Anschrift der derzeitigen Arbeitgeber des Vollstreckungsschuldners bei den Trägern der gesetzlichen Rentenversicherung und bei einer berufsständischen Versorgungseinrichtung im Sinne des § <verweis norm="§ 6">6</verweis> Absatz 1 Satz 1 Nummer 1 des Sechsten Buches Sozialgesetzbuch;</nummer>
+            <nummer zahl="2.">Erhebung der Fahrzeug- und Halterdaten nach § <verweis gesetz="StVG" normgeber="de-bund" norm="§ 33">33</verweis> Absatz 1 des Straßenverkehrsgesetzes beim Kraftfahrt-Bundesamt zu einem Fahrzeug, als dessen Halter der Vollstreckungsschuldner eingetragen ist.</nummer>
+          </satz>
+          <satz zahl="2">Maßnahmen nach Satz 1 sind nur zulässig, wenn
+            <nummer zahl="1.">die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Vollstreckungsschuldner nicht zustellbar ist und
+              <litera buchstabe="a)">die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 755">755</verweis> Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder</litera>
+              <litera buchstabe="b)">die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist, oder</litera>
+              <litera buchstabe="c)">die Meldebehörde innerhalb von drei Monaten vor Erlass der Vollstreckungsanordnung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist;</litera>
+            </nummer>
+            <nummer zahl="2.">der Vollstreckungsschuldner seiner Pflicht zur Abgabe der Vermögensauskunft in dem der Maßnahme nach Satz 1 zugrundeliegenden Vollstreckungsverfahren nicht nachkommt oder</nummer>
+            <nummer zahl="3.">bei einer Vollstreckung in die in der Vermögensauskunft aufgeführten Vermögensgegenstände eine vollständige Befriedigung der Forderung nicht zu erwarten ist.</nummer>
+          </satz>
+          <satz zahl="3">Die Erhebung nach Satz 1 Nummer 1 bei einer berufsständischen Versorgungseinrichtung ist zusätzlich zu den Voraussetzungen des Satzes 2 nur zulässig, wenn tatsächliche Anhaltspunkte nahelegen, dass der Vollstreckungsschuldner Mitglied dieser berufsständischen Versorgungseinrichtung ist.</satz>
+        </absatz>
+        <absatz zahl="(2)">Nach Absatz 1 erhobene Daten, die innerhalb der letzten drei Monate bei der Vollstreckungsbehörde eingegangen sind, dürfen von der Vollstreckungsbehörde auch einer weiteren Vollstreckungsbehörde übermittelt werden, wenn die Voraussetzungen für die Datenerhebung auch bei der weiteren Vollstreckungsbehörde vorliegen.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="020">
+      <bezeichnung>Zweiter Abschnitt</bezeichnung>
+      <titel>Erzwingung von Handlungen,
+Duldungen oder Unterlassungen</titel>
+    </gliederung>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Zulässigkeit des Verwaltungszwanges</titel>
+      <text>
+        <absatz zahl="(1)">Der Verwaltungsakt, der auf die Herausgabe einer Sache oder auf die Vornahme einer Handlung oder auf Duldung oder Unterlassung gerichtet ist, kann mit den Zwangsmitteln nach § <verweis norm="§ 9">9</verweis> durchgesetzt werden, wenn er unanfechtbar ist oder wenn sein sofortiger Vollzug angeordnet oder wenn dem Rechtsmittel keine aufschiebende Wirkung beigelegt ist.</absatz>
+        <absatz zahl="(2)">Der Verwaltungszwang kann ohne vorausgehenden Verwaltungsakt angewendet werden, wenn der sofortige Vollzug zur Verhinderung einer rechtswidrigen Tat, die einen Straf- oder Bußgeldtatbestand verwirklicht, oder zur Abwendung einer drohenden Gefahr notwendig ist und die Behörde hierbei innerhalb ihrer gesetzlichen Befugnisse handelt.</absatz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Vollzugsbehörden</titel>
+      <text>
+        <absatz zahl="(1)">Ein Verwaltungsakt wird von der Behörde vollzogen, die ihn erlassen hat; sie vollzieht auch Beschwerdeentscheidungen.</absatz>
+        <absatz zahl="(2)">Die Behörde der unteren Verwaltungsstufe kann für den Einzelfall oder allgemein mit dem Vollzug beauftragt werden.</absatz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Örtliche Zuständigkeit</titel>
+      <text>Muß eine Zwangsmaßnahme außerhalb des Bezirks der Vollzugsbehörde ausgeführt werden, so hat die entsprechende Bundesbehörde des Bezirks, in dem sie ausgeführt werden soll, auf Ersuchen der Vollzugsbehörde den Verwaltungszwang durchzuführen.</text>
+    </norm>
+    <norm id="9">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>Zwangsmittel</titel>
+      <text>
+        <absatz zahl="(1)">Zwangsmittel sind:
+          <litera buchstabe="a)">Ersatzvornahme (§ <verweis norm="§ 10">10</verweis>),</litera>
+          <litera buchstabe="b)">Zwangsgeld (§ <verweis norm="§ 11">11</verweis>),</litera>
+          <litera buchstabe="c)">unmittelbarer Zwang (§ <verweis norm="§ 12">12</verweis>).</litera>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Zwangsmittel muß in einem angemessenen Verhältnis zu seinem Zweck stehen.</satz>
+          <satz zahl="2">Dabei ist das Zwangsmittel möglichst so zu bestimmen, daß der Betroffene und die Allgemeinheit am wenigsten beeinträchtigt werden.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Ersatzvornahme</titel>
+      <text>Wird die Verpflichtung, eine Handlung vorzunehmen, deren Vornahme durch einen anderen möglich ist (vertretbare Handlung), nicht erfüllt, so kann die Vollzugsbehörde einen anderen mit der Vornahme der Handlung auf Kosten des Pflichtigen beauftragen.</text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Zwangsgeld</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Kann eine Handlung durch einen anderen nicht vorgenommen werden und hängt sie nur vom Willen des Pflichtigen ab, so kann der Pflichtige zur Vornahme der Handlung durch ein Zwangsgeld angehalten werden.</satz>
+          <satz zahl="2">Bei vertretbaren Handlungen kann es verhängt werden, wenn die Ersatzvornahme untunlich ist, besonders, wenn der Pflichtige außerstande ist, die Kosten zu tragen, die aus der Ausführung durch einen anderen entstehen.</satz>
+        </absatz>
+        <absatz zahl="(2)">Das Zwangsgeld ist auch zulässig, wenn der Pflichtige der Verpflichtung zuwiderhandelt, eine Handlung zu dulden oder zu unterlassen.</absatz>
+        <absatz zahl="(3)">Die Höhe des Zwangsgeldes beträgt bis zu 25 000 Euro.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Unmittelbarer Zwang</titel>
+      <text>Führt die Ersatzvornahme oder das Zwangsgeld nicht zum Ziel oder sind sie untunlich, so kann die Vollzugsbehörde den Pflichtigen zur Handlung, Duldung oder Unterlassung zwingen oder die Handlung selbst vornehmen.</text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Androhung der Zwangsmittel</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die Zwangsmittel müssen, wenn sie nicht sofort angewendet werden können (§ <verweis norm="§ 6">6</verweis> Abs. 2), schriftlich angedroht werden.</satz>
+          <satz zahl="2">Hierbei ist für die Erfüllung der Verpflichtung eine Frist zu bestimmen, innerhalb der der Vollzug dem Pflichtigen billigerweise zugemutet werden kann.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Androhung kann mit dem Verwaltungsakt verbunden werden, durch den die Handlung, Duldung oder Unterlassung aufgegeben wird.</satz>
+          <satz zahl="2">Sie soll mit ihm verbunden werden, wenn der sofortige Vollzug angeordnet oder den Rechtsmitteln keine aufschiebende Wirkung beigelegt ist.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Androhung muß sich auf ein bestimmtes Zwangsmittel beziehen.</satz>
+          <satz zahl="2">Unzulässig ist die gleichzeitige Androhung mehrerer Zwangsmittel und die Androhung, mit der sich die Vollzugsbehörde die Wahl zwischen mehreren Zwangsmitteln vorbehält.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Soll die Handlung auf Kosten des Pflichtigen (Ersatzvornahme) ausgeführt werden, so ist in der Androhung der Kostenbetrag vorläufig zu veranschlagen.</satz>
+          <satz zahl="2">Das Recht auf Nachforderung bleibt unberührt, wenn die Ersatzvornahme einen höheren Kostenaufwand verursacht.</satz>
+        </absatz>
+        <absatz zahl="(5)">Der Betrag des Zwangsgeldes ist in bestimmter Höhe anzudrohen.</absatz>
+        <absatz zahl="(6)">
+          <satz zahl="1">Die Zwangsmittel können auch neben einer Strafe oder Geldbuße angedroht und so oft wiederholt und hierbei jeweils erhöht oder gewechselt werden, bis die Verpflichtung erfüllt ist.</satz>
+          <satz zahl="2">Eine neue Androhung ist erst dann zulässig, wenn das zunächst angedrohte Zwangsmittel erfolglos ist.</satz>
+        </absatz>
+        <absatz zahl="(7)">
+          <satz zahl="1">Die Androhung ist zuzustellen.</satz>
+          <satz zahl="2">Dies gilt auch dann, wenn sie mit dem zugrunde liegenden Verwaltungsakt verbunden ist und für ihn keine Zustellung vorgeschrieben ist.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Festsetzung der Zwangsmittel</titel>
+      <text>
+        <satz zahl="1">Wird die Verpflichtung innerhalb der Frist, die in der Androhung bestimmt ist, nicht erfüllt, so setzt die Vollzugsbehörde das Zwangsmittel fest.</satz>
+        <satz zahl="2">Bei sofortigem Vollzug (§ <verweis norm="§ 6">6</verweis> Abs. 2) fällt die Festsetzung weg.</satz>
+      </text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Anwendung der Zwangsmittel</titel>
+      <text>
+        <absatz zahl="(1)">Das Zwangsmittel wird der Festsetzung gemäß angewendet.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Leistet der Pflichtige bei der Ersatzvornahme oder bei unmittelbarem Zwang Widerstand, so kann dieser mit Gewalt gebrochen werden.</satz>
+          <satz zahl="2">Die Polizei hat auf Verlangen der Vollzugsbehörde Amtshilfe zu leisten.</satz>
+        </absatz>
+        <absatz zahl="(3)">Der Vollzug ist einzustellen, sobald sein Zweck erreicht ist.</absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Ersatzzwangshaft</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Ist das Zwangsgeld uneinbringlich, so kann das Verwaltungsgericht auf Antrag der Vollzugsbehörde nach Anhörung des Pflichtigen durch Beschluß Ersatzzwangshaft anordnen, wenn bei Androhung des Zwangsgeldes hierauf hingewiesen worden ist.</satz>
+          <satz zahl="2">Das Grundrecht des Artikels <verweis gesetz="GG" normgeber="de-bund" norm="Art. 2">2</verweis> Abs. 2 Satz 2 des Grundgesetzes wird insoweit eingeschränkt.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Ersatzzwangshaft beträgt mindestens einen Tag, höchstens zwei Wochen.</absatz>
+        <absatz zahl="(3)">Die Ersatzzwangshaft ist auf Antrag der Vollzugsbehörde von der Justizverwaltung nach den Bestimmungen der §§ <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802g">802g</verweis>, <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802h">802h</verweis> und <verweis gesetz="ZPO" normgeber="de-bund" norm="§ 802j">802j</verweis> Abs. 2 der Zivilprozeßordnung zu vollstrecken.</absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Vollzug gegen Behörden</titel>
+      <text>Gegen Behörden und juristische Personen des öffentlichen Rechts sind Zwangsmittel unzulässig, soweit nicht etwas anderes bestimmt ist.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Rechtsmittel</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Gegen die Androhung eines Zwangsmittels sind die Rechtsmittel gegeben, die gegen den Verwaltungsakt zulässig sind, dessen Durchsetzung erzwungen werden soll.</satz>
+          <satz zahl="2">Ist die Androhung mit dem zugrunde liegenden Verwaltungsakt verbunden, so erstreckt sich das Rechtsmittel zugleich auf den Verwaltungsakt, soweit er nicht bereits Gegenstand eines Rechtsmittel- oder gerichtlichen Verfahrens ist.</satz>
+          <satz zahl="3">Ist die Androhung nicht mit dem zugrunde liegenden Verwaltungsakt verbunden und ist dieser unanfechtbar geworden, so kann die Androhung nur insoweit angefochten werden, als eine Rechtsverletzung durch die Androhung selbst behauptet wird.</satz>
+        </absatz>
+        <absatz zahl="(2)">Wird ein Zwangsmittel ohne vorausgehenden Verwaltungsakt angewendet (§ <verweis norm="§ 6">6</verweis> Abs. 2), so sind hiergegen die Rechtsmittel zulässig, die gegen Verwaltungsakte allgemein gegeben sind.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="030">
+      <bezeichnung>Dritter Abschnitt</bezeichnung>
+      <titel>Kosten</titel>
+    </gliederung>
+    <norm id="19">
+      <bezeichnung>§ 19</bezeichnung>
+      <titel>Kosten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für Amtshandlungen nach diesem Gesetz werden Kosten (Gebühren und Auslagen) gemäß § <verweis norm="§ 337">337</verweis> Abs. 1, §§ <verweis gesetz="AO" normgeber="de-bund" norm="§ 338">338</verweis> bis <verweis gesetz="AO" normgeber="de-bund" norm="§ 346">346</verweis> der Abgabenordnung erhoben.</satz>
+          <satz zahl="2">Für die Gewährung einer Entschädigung an Auskunftspflichtige, Sachverständige und Treuhänder gelten §§ <verweis gesetz="AO" normgeber="de-bund" norm="§ 107">107</verweis> und <verweis gesetz="AO" normgeber="de-bund" norm="§ 318">318</verweis> Abs. 5 der Abgabenordnung.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Für die Mahnung nach § <verweis norm="§ 3">3</verweis> Abs. 3 wird eine Mahngebühr erhoben.</satz>
+          <satz zahl="2">Sie beträgt ein halbes Prozent des Mahnbetrages, mindestens jedoch 5 Euro und höchstens 150 Euro.</satz>
+          <satz zahl="3">Die Mahngebühr wird auf volle Euro aufgerundet.</satz>
+        </absatz>
+        <absatz zahl="(3)">Soweit die Bundespolizei nach diesem Gesetz tätig wird, werden Gebühren und Auslagen nach dem Bundesgebührengesetz erhoben.</absatz>
+      </text>
+    </norm>
+    <norm id="19a">
+      <bezeichnung>§ 19a</bezeichnung>
+      <titel>Vollstreckungspauschale, Verordnungsermächtigung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Bundesunmittelbare Körperschaften und Anstalten des öffentlichen Rechts, die den Vollstreckungsbehörden der Bundesfinanzverwaltung nach § <verweis norm="§ 4">4</verweis> Buchstabe b Vollstreckungsanordnungen übermitteln, sind verpflichtet, für jede ab dem 1. Juli 2014 übermittelte Vollstreckungsanordnung einen Pauschalbetrag für bei den Vollstreckungsschuldnern uneinbringliche Gebühren und Auslagen (Vollstreckungspauschale) zu zahlen.</satz>
+          <satz zahl="2">Dies gilt nicht für Vollstreckungsanordnungen wegen Geldforderungen nach dem Bundeskindergeldgesetz.</satz>
+        </absatz>
+        <absatz zahl="(2)">Die Vollstreckungspauschale bemisst sich nach dem Gesamtbetrag der im Berechnungszeitraum auf Grund von Vollstreckungsanordnungen der juristischen Personen nach Absatz 1 festgesetzten Gebühren und Auslagen, die bei den Vollstreckungsschuldnern nicht beigetrieben werden konnten, geteilt durch die Anzahl aller in diesem Zeitraum von diesen Anordnungsbehörden übermittelten Vollstreckungsanordnungen.</absatz>
+        <absatz zahl="(3)">Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales und dem Bundesministerium für Gesundheit durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Höhe der Vollstreckungspauschale zu bestimmen sowie den Berechnungszeitraum, die Entstehung und die Fälligkeit der Vollstreckungspauschale, den Abrechnungszeitraum, das Abrechnungsverfahren und die abrechnende Stelle zu regeln.</absatz>
+        <absatz zahl="(4)">Die Höhe der Vollstreckungspauschale ist durch das Bundesministerium der Finanzen nach Maßgabe des Absatzes 2 alle drei Jahre zu überprüfen und durch Rechtsverordnung nach Absatz 3 anzupassen, wenn die nach Maßgabe des Absatzes 2 berechnete Vollstreckungspauschale um mehr als 20 Prozent von der Vollstreckungspauschale in der geltenden Fassung abweicht.</absatz>
+        <absatz zahl="(5)">Die juristischen Personen nach Absatz 1 sind nicht berechtigt, den Vollstreckungsschuldner mit der Vollstreckungspauschale zu belasten.</absatz>
+      </text>
+    </norm>
+    <gliederung gliederungskennzahl="040">
+      <bezeichnung>Vierter Abschnitt</bezeichnung>
+      <titel>Übergangs- und Schlußvorschriften</titel>
+    </gliederung>
+    <norm id="20">
+      <bezeichnung>§ 20</bezeichnung>
+      <titel>Außerkrafttreten früherer Bestimmungen</titel>
+      <text>Soweit die Vollstreckung in Bundesgesetzen abweichend von diesem Gesetz geregelt ist, sind für Bundesbehörden und bundesunmittelbare juristische Personen des öffentlichen Rechts die Bestimmungen dieses Gesetzes anzuwenden; § <verweis norm="§ 1">1</verweis> Abs. 3 bleibt unberührt.</text>
+    </norm>
+    <norm id="21" status="weggefallen">
+      <bezeichnung>§ 21</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="22">
+      <bezeichnung>§ 22</bezeichnung>
+      <titel>Inkrafttreten</titel>
+      <text>Dieses Gesetz tritt am 1. Mai 1953 in Kraft.</text>
+    </norm>
+  </inhalt>
+</gesetz>

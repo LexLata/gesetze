@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gesetz version="1">
+  <infos>
+    <langtitel>Verordnung über das Unternehmensregister</langtitel>
+    <kurztitel>URV</kurztitel>
+    <fundstelle>BGBl I 2007, 217</fundstelle>
+    <ausfertigung>2007-02-26</ausfertigung>
+    <stand>
+      <aenderungsvermerk>Zuletzt geändert durch Art. 1 V v. 8.10.2024 I Nr. 303</aenderungsvermerk>
+    </stand>
+    <datenquelle name="Gesetze im Internet"/>
+    <normgeber>de-bund</normgeber><letzteNeuerung>2027-01-02T04:03:56Z</letzteNeuerung>
+  </infos>
+  <inhalt>
+    <norm id="Eingangsformel">
+      <bezeichnung>Eingangsformel</bezeichnung>
+      <text>Auf Grund des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 9a">9a</verweis> Abs. 2 und 3 des Handelsgesetzbuchs in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4100-1, veröffentlichten bereinigten Fassung, der durch Artikel <verweis norm="Art. 1">1</verweis> Nr. 2 des Gesetzes vom 10. November 2006 (BGBl. I S. 2553) neu gefasst worden ist, und des § <verweis gesetz="InsO" normgeber="de-bund" norm="§ 9">9</verweis> Abs. 2 Satz 2 der Insolvenzordnung vom 5. Oktober 1994 (BGBl. I S. 2866), der zuletzt durch Artikel <verweis norm="Art. 12">12</verweis> Abs. 2 des Gesetzes vom 10. November 2006 (BGBl. I S. 2553) geändert worden ist, verordnet das Bundesministerium der Justiz im Einvernehmen mit dem Bundesministerium der Finanzen:</text>
+    </norm>
+    <norm id="1">
+      <bezeichnung>§ 1</bezeichnung>
+      <titel>Allgemeines</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Im Unternehmensregister werden die nach § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Abs. 3 Satz 1 des Handelsgesetzbuchs zur Einstellung übermittelten Daten, mit Ausnahme der der zur dauerhaften Hinterlegung eingestellten Unterlagen, im Internet unmittelbar zugänglich gemacht.</satz>
+          <satz zahl="2">Die Daten werden wie folgt gespeichert:
+            <nummer zahl="1.">strukturiert in Form der Extensible Markup Language (XML),</nummer>
+            <nummer zahl="2.">in einem nach dem Stand der Technik vergleichbaren Format oder</nummer>
+            <nummer zahl="3.">bei Datenübermittlungen gemäß § <verweis norm="§ 11">11</verweis> Absatz 2 Satz 1 Nummer 1 bis 3 in dem vorgeschriebenen Datenübermittlungsformat.</nummer>
+          </satz>
+          <satz zahl="3">Eine Speicherung in einem reinen Binärformat ist nur zulässig, soweit eine Umwandlung in Text nicht oder nur mit unvertretbarem Aufwand möglich ist.</satz>
+          <satz zahl="4">Das Unternehmensregister muss erkennen lassen, in welcher Sprache die Daten im Sinn des Satzes 1 im Unternehmensregister gespeichert sind.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Unternehmensregister vermittelt über die nach § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Abs. 3 Satz 2 des Handelsgesetzbuchs übermittelten Daten (Indexdaten) den Zugang zu den Eintragungen im Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister, den Registerbekanntmachungen, den zu den Registern eingereichten Dokumenten und den Zugang zu den Bekanntmachungen der Insolvenzgerichte im Sinn des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Abs. 2 Nr. 11 des Handelsgesetzbuchs.</satz>
+          <satz zahl="2">Die Indexdaten dienen nur der Zugangsvermittlung und sind nicht zugänglich zu machen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Das Unternehmensregister ist zumindest über die Adresse www.unternehmensregister.de erreichbar.</satz>
+          <satz zahl="2">Zugangsstörungen, insbesondere aufgrund von Wartungs- oder Verbesserungsarbeiten, sind soweit möglich rechtzeitig anzukündigen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="2">
+      <bezeichnung>§ 2</bezeichnung>
+      <titel>Sicherheit</titel>
+      <text>
+        <absatz zahl="(1)">Kommt es während einer Datenübermittlung zu Störungen oder Unterbrechungen, soll dies der übermittelnden Stelle angezeigt und im Falle einer Datenübermittlung an das Unternehmensregister eine erneute Übermittlung verlangt werden.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Fehlgeschlagene Anmeldungen sowie alle Abrufe dürfen dokumentiert werden, um missbräuchliche Zugriffe auf das Unternehmensregister erkennen und unterbinden zu können.</satz>
+          <satz zahl="2">Abrufe dürfen ferner dokumentiert werden, sofern dies für die Zwecke der Abrechnung von Kosten erforderlich ist.</satz>
+          <satz zahl="3">Die dabei erhobenen Daten dürfen nur für die in Satz 1 und 2 genannten Zwecke verwendet werden und sind für eine Verwendung für andere Zwecke zu sperren.</satz>
+          <satz zahl="4">Sie sind nach Ablauf von sechs Monaten zu löschen, es sei denn, sie sind für die Zwecke der Kostenabrechnung noch erforderlich.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die das Unternehmensregister führende Stelle (registerführende Stelle) erstellt im Einvernehmen mit dem Bundesamt für Sicherheit in der Informationstechnik ein Sicherheitskonzept für das Unternehmensregister.</absatz>
+      </text>
+    </norm>
+    <norm id="3">
+      <bezeichnung>§ 3</bezeichnung>
+      <titel>Registrierung der Nutzer</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Soweit nach § <verweis norm="§ 11">11</verweis> Absatz 1 Satz 4, auch in Verbindung mit Absatz 2 Satz 4, § <verweis norm="§ 13">13</verweis> Absatz 4, § <verweis norm="§ 15">15</verweis> Abs. 1 Satz 2 oder Abs. 2 Satz 2 eine Registrierung beim Unternehmensregister erforderlich ist, erfolgt diese ausschließlich über eine nach dem Stand der Technik gesicherte Internetverbindung.</satz>
+          <satz zahl="2">Dabei sind folgende Mindestangaben zu machen:
+            <nummer zahl="1.">Firma oder Name des Nutzers,</nummer>
+            <nummer zahl="2.">Anschrift des Wohnsitzes oder des Sitzes,</nummer>
+            <nummer zahl="3.">elektronische Postadresse,</nummer>
+            <nummer zahl="4.">Rufnummer.</nummer>
+          </satz>
+          <satz zahl="3">Im Fall einer Registrierung, die nach § <verweis norm="§ 13">13</verweis> Absatz 4 erforderlich ist, ist Satz 2 Nummer 4 nicht anzuwenden.</satz>
+        </absatz>
+        <absatz zahl="(2)">Für die Registrierung zur Datenübermittlung nach § <verweis norm="§ 11">11</verweis> Absatz 2 Satz 1 für in das Handels- oder Genossenschaftsregister eingetragene Unternehmen sind zusätzlich zu den Angaben nach Absatz 1 noch folgende Mindestangaben erforderlich:
+          <nummer zahl="1.">Firma oder Name des Unternehmens,</nummer>
+          <nummer zahl="2.">Registergericht,</nummer>
+          <nummer zahl="3.">Registerart,</nummer>
+          <nummer zahl="4.">Registernummer.</nummer>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Der Nutzer bestimmt, sofern er Veröffentlichungen für sich selbst oder als Beauftragter für Dritte vornehmen möchte, bei seiner Registrierung eine Kennung und ein Passwort, durch die er sich als Nutzungsberechtigter des Unternehmensregisters authentifiziert.</satz>
+          <satz zahl="2">Es können andere Authentifizierungsverfahren verwendet werden, soweit diese nach dem Stand der Technik einen vergleichbaren Sicherheitsstandard gewährleisten.</satz>
+          <satz zahl="3">Nutzer als Kunden von Datenverarbeitern, die über eine Großkundenschnittstelle angebunden sind, können durch den entsprechenden Datenverarbeiter ohne Vergabe von Kennung und Passwort registriert werden, wenn die registerführende Stelle dies bei einer Anbindung vorsieht.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="3a">
+      <bezeichnung>§ 3a</bezeichnung>
+      <titel>Identifikation der Nutzer</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Für eine Registrierung nach § <verweis norm="§ 3">3</verweis> Absatz 2 hat eine elektronische Identifikation des Nutzers zu erfolgen.</satz>
+          <satz zahl="2">Nutzer ist diejenige natürliche Person, die eine Datenübermittlung nach § <verweis norm="§ 11">11</verweis> Absatz 2 für Veröffentlichungs- und Offenlegungspflichtige tatsächlich vornehmen soll.</satz>
+          <satz zahl="3">Die elektronische Identifikation erfolgt anhand
+            <nummer zahl="1.">eines elektronischen Identitätsnachweises nach § <verweis norm="§ 18">18</verweis> des Personalausweisgesetzes, nach § <verweis norm="§ 12">12</verweis> des eID-Karte- Gesetzes oder nach § <verweis norm="§ 78">78</verweis> Absatz 5 des Aufenthaltsgesetzes,</nummer>
+            <nummer zahl="2.">eines elektronischen Identifizierungsmittels, das von einem anderen Mitgliedstaat der Europäischen Union ausgestellt wurde und das
+              <litera buchstabe="a)">für die Zwecke der grenzüberschreitenden Authentifizierung nach Artikel <verweis gesetz="eIDAS-VO" normgeber="eu" norm="Art. 6">6</verweis> der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44), die durch die Richtlinie (EU) 2022/2555 (ABl. L 333 vom 27.12.2022, S. 80) geändert worden ist, anerkannt wird und</litera>
+              <litera buchstabe="b)">dem Sicherheitsniveau „hoch“ im Sinne des Artikels <verweis norm="Art. 8">8</verweis> Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 entspricht, oder</litera>
+            </nummer>
+            <nummer zahl="3.">einer von der registerführenden Stelle zur Verfügung gestellten Identifizierungsmethode im Sinne des Artikels <verweis norm="Art. 24">24</verweis> Absatz 1 Unterabsatz 2 Buchstabe d Satz 1 der Verordnung (EU) Nr. 910/2014.</nummer>
+          </satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Bei erfolgreicher Identifikation werden der Prozessnachweis, der Familienname und die Vornamen des Nutzers im Nutzerkonto gespeichert.</satz>
+          <satz zahl="2">Die folgenden Identifizierungsdaten werden im Unternehmensregister gespeichert und sind acht Jahre nach der letzten Datenübermittlung zu löschen:
+            <nummer zahl="1.">Titel,</nummer>
+            <nummer zahl="2.">Tag der Geburt,</nummer>
+            <nummer zahl="3.">Anschrift,</nummer>
+            <nummer zahl="4.">Dokumentenart des Ausweisdokuments,</nummer>
+            <nummer zahl="5.">Zeitstempel.</nummer>
+          </satz>
+          <satz zahl="3">Sofern keine Datenübermittlung erfolgt ist, sind die in Satz 2 genannten Daten acht Jahre nach Abschluss des Identifikationsvorganges zu löschen.</satz>
+          <satz zahl="4">Weitere im Rahmen der Identifizierung erhobene Daten sind drei Monate nach Abschluss des Identifikationsvorganges zu löschen.</satz>
+          <satz zahl="5">Bei erfolgloser Identifikation werden der Prozessnachweis, der Familienname und die Vornamen des Nutzers zusammen mit den Daten nach Satz 3 gelöscht.</satz>
+        </absatz>
+        <absatz zahl="(3)">Hat die registerführende Stelle im Rahmen der Registrierung oder der Datenübermittlung nach § <verweis norm="§ 11">11</verweis> Absatz 2 Satz 1 ernstliche Zweifel an der Rechtsfähigkeit oder Geschäftsfähigkeit eines Nutzers oder an seiner Berechtigung zur Datenübermittlung, so kann die registerführende Stelle von ihm oder dem für ihn handelnden Berechtigten die Übermittlung geeigneter Nachweise oder eine erneute Identifikation verlangen.</absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Die registerführende Stelle ist befugt, nach ihren technischen Vorgaben eine Schnittstelle zur Steuerberaterplattform nach § <verweis gesetz="StBerG" normgeber="de-bund" norm="§ 86c">86c</verweis> des Steuerberatungsgesetzes einzurichten.</satz>
+          <satz zahl="2">Ist eine solche Schnittstelle eingerichtet, so müssen sich Nutzer, die bereits über die Steuerberaterplattform identifiziert sind, für die Registrierung nach § <verweis norm="§ 3">3</verweis> nicht nach Absatz 1 identifizieren.</satz>
+          <satz zahl="3">In diesen Fällen kann die registerführende Stelle vom Betreiber der Steuerberaterplattform verlangen, ihr die dort erhobenen Identifizierungsdaten über die Schnittstelle zu übermitteln.</satz>
+          <satz zahl="4">Die registerführende Stelle ist befugt, die übermittelten Identifizierungsdaten und die Daten der SAFE-Visitenkarte zu verarbeiten.</satz>
+          <satz zahl="5">Absatz 2 Satz 1 bis 3 gilt entsprechend.</satz>
+          <satz zahl="6">Die registerführende Stelle ist berechtigt, sich auf die Richtigkeit und Vollständigkeit der ihr übermittelten Daten zu verlassen, es sei denn, an deren Richtigkeit oder Vollständigkeit bestehen ernstliche Zweifel; in diesem Fall ist sie verpflichtet, vom Betreiber der Steuerberaterplattform die erforderlichen Nachweise über eine erfolgte Identifizierung zu verlangen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="4">
+      <bezeichnung>§ 4</bezeichnung>
+      <titel>Art der Datenübermittlung</titel>
+      <text>
+        <satz zahl="1">Daten werden dem Unternehmensregister im Wege der Datenfernübertragung übermittelt.</satz>
+        <satz zahl="2">Die Landesjustizverwaltungen können mit der registerführenden Stelle eine andere Art der Datenbereitstellung vereinbaren.</satz>
+      </text>
+    </norm>
+    <norm id="5">
+      <bezeichnung>§ 5</bezeichnung>
+      <titel>Datenübermittlung durch die Landesjustizverwaltungen</titel>
+      <text>
+        <absatz zahl="(1)">Die Landesjustizverwaltungen übermitteln dem Unternehmensregister die Indexdaten (§ <verweis norm="§ 1">1</verweis> Abs. 2) über eine nach dem Stand der Technik gesicherte, zwischen der registerführenden Stelle und den Landesjustizverwaltungen vereinbarte Verbindung.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die Indexdaten sind in einem mit den Landesjustizverwaltungen vereinbarten strukturierten Format zu übermitteln.</satz>
+          <satz zahl="2">Die Landesjustizverwaltungen stellen sicher, dass die übermittelten Indexdaten ohne Aufbereitung oder Veränderung den Zugang zu den Originaldaten und eine Suche im Unternehmensregister ermöglichen.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Die Landesjustizverwaltungen übermitteln Änderungen der Indexdaten zu Eintragungen im Handels-, Genossenschafts-, Gesellschafts- oder Partnerschaftsregister (§ <verweis norm="§ 6">6</verweis>) unverzüglich.</satz>
+          <satz zahl="2">Die Indexdaten zu Registerbekanntmachungen aus dem Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister (§ <verweis norm="§ 7">7</verweis>) sowie die Indexdaten zu Insolvenzbekanntmachungen (§ <verweis norm="§ 8">8</verweis>) sind täglich zu aktualisieren.</satz>
+          <satz zahl="3">Die Landesjustizverwaltungen können in Absprache mit der registerführenden Stelle eine häufigere Aktualisierung oder eine vollständige Neuübermittlung vornehmen, wenn dadurch der Betrieb des Unternehmensregisters nicht beeinträchtigt wird.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="6">
+      <bezeichnung>§ 6</bezeichnung>
+      <titel>Übermittlung von Indexdaten zu Eintragungen im Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister</titel>
+      <text>
+        <satz zahl="1">Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Eintragungen im Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister:
+          <nummer zahl="1.">Registerart, Registergericht, Registernummer, die einheitliche europäische Kennung (EUID) sowie ein Ortskennzeichen, soweit vorhanden,</nummer>
+          <nummer zahl="2.">Firma oder Name des Unternehmens, bei Zweigniederlassungen die betreffenden Daten der Zweigniederlassung,</nummer>
+          <nummer zahl="3.">Rechtsform des Unternehmens,</nummer>
+          <nummer zahl="4.">Sitz und Anschrift des Unternehmens, bei Zweigniederlassungen die betreffenden Daten der Zweigniederlassung,</nummer>
+          <nummer zahl="5.">Kennzeichnung, ob es sich um eine Neueintragung, eine Veränderung oder eine Löschung handelt,</nummer>
+          <nummer zahl="6.">Verfügbarkeit der Dokumentenarten &quot;Aktueller Ausdruck (AD)&quot;, &quot;Chronologischer Ausdruck (CD)&quot;, &quot;Historischer Ausdruck (HD)&quot;, &quot;Unternehmensträgerdaten (UT)&quot;, &quot;Dokumentenansicht (DK)&quot; und „strukturierter Registerinhalt (SI)“ sowie gegebenenfalls weitere von der Landesjustizverwaltung bestimmten Dokumentarten zu dem jeweiligen Unternehmen,</nummer>
+          <nummer zahl="7.">Kennzeichnung eines Sitzwechsels und einer Rechtsnachfolge einschließlich der neuen Registerart, des Registergerichts, der Registernummer, der einheitlichen europäischen Kennung (EUID) sowie des neuen Ortskennzeichens, soweit vorhanden,</nummer>
+          <nummer zahl="8.">Kennzeichnung einer Eröffnung, Einstellung oder Aufhebung eines Insolvenzverfahrens sowie der Aufhebung eines Eröffnungsbeschlusses, soweit vorhanden, und</nummer>
+          <nummer zahl="9.">Kennzeichnung einer Auflösung, Fortsetzung oder Nichtigkeit des Unternehmens, soweit vorhanden.</nummer>
+        </satz>
+        <satz zahl="2">Wenn durch die Landesjustizverwaltungen für ein länderübergreifendes, zentrales elektronisches Informations- und Kommunikationssystem (§ <verweis gesetz="HGB" normgeber="de-bund" norm="§ 9">9</verweis> Abs. 1 Satz 4 des Handelsgesetzbuchs) weitere Indexdaten, insbesondere die Gerichtskennung, bereitgestellt werden, sind dem Unternehmensregister auch diese zu übermitteln.</satz>
+      </text>
+    </norm>
+    <norm id="7">
+      <bezeichnung>§ 7</bezeichnung>
+      <titel>Übermittlung von Indexdaten zu Registerbekanntmachungen aus dem Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister</titel>
+      <text>
+        <satz zahl="1">Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Registerbekanntmachungen aus dem Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister:
+          <nummer zahl="1.">Registerart, Registergericht, Registernummer sowie ein Ortskennzeichen, soweit vorhanden,</nummer>
+          <nummer zahl="2.">Firma oder Name des Unternehmens,</nummer>
+          <nummer zahl="3.">Rechtsform des Unternehmens,</nummer>
+          <nummer zahl="4.">Sitz des Unternehmens,</nummer>
+          <nummer zahl="5.">Gegenstand der Registerbekanntmachung,</nummer>
+          <nummer zahl="6.">elektronische Verknüpfung zu der Registerbekanntmachung,</nummer>
+          <nummer zahl="7.">Tag der Registerbekanntmachung,</nummer>
+          <nummer zahl="8.">Tag der Eintragung oder Anordnung.</nummer>
+        </satz>
+        <satz zahl="2">§ <verweis norm="§ 6">6</verweis> Satz 2 gilt entsprechend.</satz>
+        <satz zahl="3">Werden keine Indexdaten nach § <verweis norm="§ 6">6</verweis> Satz 1 Nummer 7 bis 9 übermittelt, so sind dem Unternehmensregister diese Informationen als Indexdaten zu Registerbekanntmachungen, als Bekanntmachungsdokument oder als Eintragungsmitteilung zu übermitteln.</satz>
+      </text>
+    </norm>
+    <norm id="8">
+      <bezeichnung>§ 8</bezeichnung>
+      <titel>Übermittlung von Indexdaten zu Insolvenzbekanntmachungen</titel>
+      <text>
+        <satz zahl="1">Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Bekanntmachungen der Insolvenzgerichte im Sinn des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Abs. 2 Nr. 11 des Handelsgesetzbuchs:
+          <nummer zahl="1.">Aktenzeichen und Sitz des Insolvenzgerichts,</nummer>
+          <nummer zahl="2.">Name oder Firma des Schuldners,</nummer>
+          <nummer zahl="3.">Sitz oder Wohnsitz des Schuldners einschließlich einer vorhandenen Postleitzahl,</nummer>
+          <nummer zahl="4.">Gegenstand der Bekanntmachung,</nummer>
+          <nummer zahl="5.">elektronische Verknüpfung zu der Bekanntmachung,</nummer>
+          <nummer zahl="6.">Tag der Bekanntmachung,</nummer>
+          <nummer zahl="7.">Registernummer des Schuldners einschließlich eines Ortskennzeichens, soweit vorhanden, Registerart und zuständiges Registergericht.</nummer>
+        </satz>
+        <satz zahl="2">§ <verweis norm="§ 6">6</verweis> Satz 2 gilt entsprechend.</satz>
+      </text>
+    </norm>
+    <norm id="9" status="weggefallen">
+      <bezeichnung>§ 9</bezeichnung>
+      <titel>(weggefallen)</titel>
+    </norm>
+    <norm id="10">
+      <bezeichnung>§ 10</bezeichnung>
+      <titel>Datenübermittlung durch den Betreiber des Bundesanzeigers</titel>
+      <text>
+        <satz zahl="1">Der Betreiber des Bundesanzeigers übermittelt dem Unternehmensregister die Daten im Sinn des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Abs. 3 Satz 1 Nr. 1 des Handelsgesetzbuchs unverzüglich nach ihrer Veröffentlichung, spätestens bis zum Ablauf des auf die Veröffentlichung folgenden Arbeitstages.</satz>
+        <satz zahl="2">Die Daten sind unter Verwendung einer von der registerführenden Stelle bestimmten, nach dem Stand der Technik gesicherten Verbindung sowie in einem von der registerführenden Stelle bestimmten, in Wirtschaftskreisen verbreiteten strukturierten Format, zum Beispiel in Form der Extensible Markup Language (XML), zu übermitteln.</satz>
+        <satz zahl="3">Der Eingang übermittelter Daten ist mit einem Zeitstempel unter Verwendung einer fortgeschrittenen elektronischen Signatur zu dokumentieren.</satz>
+      </text>
+    </norm>
+    <norm id="11">
+      <bezeichnung>§ 11</bezeichnung>
+      <titel>Datenübermittlung durch Veröffentlichungs- und Offenlegungspflichtige, durch mit der Veranlassung der Veröffentlichung oder Offenlegung beauftragte Dritte oder durch die Bundesanstalt für Finanzdienstleistungsaufsicht</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Daten im Sinn des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Abs. 2 Nr. 9 des Handelsgesetzbuchs sind dem Unternehmensregister unverzüglich nach der Veröffentlichung sowie Daten im Sinn des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Abs. 2 Nr. 10 des Handelsgesetzbuchs unverzüglich nach der Mitteilung zu übermitteln. § <verweis norm="§ 10">10</verweis> Satz 2 und 3 gilt entsprechend.</satz>
+          <satz zahl="2">Den Veröffentlichungspflichtigen und den von diesen mit der Veranlassung der Veröffentlichung beauftragten Dritten kann auch die Übermittlung über Formulare im Internet ermöglicht werden.</satz>
+          <satz zahl="3">Für die Übermittlung ist eine Registrierung des Veröffentlichungspflichtigen oder des mit der Veranlassung der Veröffentlichung beauftragten Dritten nach § <verweis norm="§ 3">3</verweis> erforderlich.</satz>
+          <satz zahl="4">Der Erfolg der Übermittlung wird elektronisch angezeigt.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Daten im Sinne des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Absatz 2 Nummer 4 des Handelsgesetzbuchs sowie die Unterlagen, die dauerhaft hinterlegt werden sollen, sind dem Unternehmensregister unter Verwendung einer von der registerführenden Stelle bestimmten, nach dem Stand der Technik gesicherten Internetverbindung wie folgt elektronisch zu übermitteln:
+            <nummer zahl="1.">Jahresfinanzberichte (§ <verweis norm="§ 114">114</verweis> des Wertpapierhandelsgesetzes) oder die in § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 328">328</verweis> Absatz 1 Satz 1 des Handelsgesetzbuchs bezeichneten Rechnungslegungsunterlagen eines Unternehmens, das als Inlandsemittent (§ <verweis norm="§ 2">2</verweis> Absatz 14 des Wertpapierhandelsgesetzes) Wertpapiere (§ <verweis norm="§ 2">2</verweis> Absatz 1 des Wertpapierhandelsgesetzes) begibt: in dem einheitlichen elektronischen Berichtsformat nach Maßgabe der Delegierten Verordnung (EU) 2019/815 der Kommission vom 17. Dezember 2018 zur Ergänzung der Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards für die Spezifikation eines einheitlichen elektronischen Berichtsformats (ABl. L 143 vom 29.5.2019, S. 1; L 145 vom 4.6.2019, S. 85), die zuletzt durch die Delegierte Verordnung (EU) 2022/352 (ABl. L 77 vom 7.3.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung,</nummer>
+            <nummer zahl="2.">Unterlagen der Rechnungslegung einer Kapitalgesellschaft mit Sitz in einem anderen Staat (§ <verweis gesetz="HGB" normgeber="de-bund" norm="§ 325a">325a</verweis> des Handelsgesetzbuchs): im nach dem Recht der Hauptniederlassung maßgeblichen Offenlegungsformat,</nummer>
+            <nummer zahl="3.">Ertragsteuerinformationsberichte (§ <verweis gesetz="HGB" normgeber="de-bund" norm="§ 342m">342m</verweis> des Handelsgesetzbuchs): im Erstellungsformat (§ <verweis gesetz="HGB" normgeber="de-bund" norm="§ 342l">342l</verweis> Absatz 2 des Handelsgesetzbuchs) und</nummer>
+            <nummer zahl="4.">Daten, die nicht von den Nummern 1 bis 3 erfasst werden: im strukturierten Format Extensible Markup Language (XML).</nummer>
+          </satz>
+          <satz zahl="2">Abweichend von Satz 1 Nummer 4 dürfen bei Unternehmen im Sinne des Satzes 1 Nummer 1 alle nach gesetzlichen Vorschriften offenzulegenden Rechnungslegungsunterlagen in dem einheitlichen elektronischen Berichtsformat im Sinne des Satzes 1 Nummer 1 übermittelt werden.</satz>
+          <satz zahl="3">Die Übermittlung der Daten nach Satz 1 oder Satz 2 erfolgt unter Verwendung eines Vertrauensdienstes nach der Verordnung (EU) Nr. 910/2014.</satz>
+          <satz zahl="4">Im Übrigen gelten Absatz 1 Satz 3 bis 5 und § <verweis norm="§ 10">10</verweis> Satz 3 entsprechend.</satz>
+        </absatz>
+        <absatz zahl="(3)">Die Bundesanstalt für Finanzdienstleistungsaufsicht übermittelt die Daten im Sinne des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Absatz 2 Nummer 13 des Handelsgesetzbuchs an das Unternehmensregister elektronisch über eine nach dem Stand der Technik gesicherte Internetverbindung.</absatz>
+      </text>
+    </norm>
+    <norm id="12">
+      <bezeichnung>§ 12</bezeichnung>
+      <titel>Prüfung, Zugänglichkeit, Berichtigung und Löschung von Daten</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die nach den §§ <verweis norm="§ 10">10</verweis> und <verweis norm="§ 11">11</verweis> Absatz 1 übermittelten Daten werden unverzüglich nach ihrer Übermittlung, spätestens bis zum Ablauf des auf die Übermittlung folgenden Arbeitstages im Unternehmensregister unmittelbar zugänglich gemacht.</satz>
+          <satz zahl="2">Die nach § <verweis norm="§ 11">11</verweis> Absatz 2 übermittelten Daten werden unverzüglich nach Maßgabe des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 329">329</verweis> Absatz 1 bis 3 des Handelsgesetzbuchs geprüft, soweit eine solche Prüfung gesetzlich vorgeschrieben ist.</satz>
+          <satz zahl="3">Die nach § <verweis norm="§ 11">11</verweis> Absatz 2 übermittelten Daten mit Ausnahme der zur dauerhaften Hinterlegung eingestellten Unterlagen werden unverzüglich nach ihrer Prüfung oder, falls eine Prüfung gesetzlich nicht vorgeschrieben ist, unverzüglich nach ihrer Übermittlung im Unternehmensregister unmittelbar zugänglich gemacht.</satz>
+          <satz zahl="4">Werden die übermittelten Unterlagen durch die registerführende Stelle fehlerhaft eingestellt, so wird dies auf Verlangen des Veröffentlichungs- oder Offenlegungspflichtigen durch die registerführende Stelle berichtigt.</satz>
+          <satz zahl="5">Berichtigungen zugänglich gemachter Daten sind als solche zu kennzeichnen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Die nach § <verweis norm="§ 10">10</verweis> übermittelten Daten werden gelöscht, wenn die Originaldaten nicht mehr im Bundesanzeiger zugänglich sind.</satz>
+          <satz zahl="2">Nach § <verweis norm="§ 11">11</verweis> Absatz 1 und 3 an das Unternehmensregister übermittelte Daten sind für zehn Jahre zugänglich zu halten und anschließend zu löschen.</satz>
+          <satz zahl="3">Gesetzliche Löschungsregelungen bleiben unberührt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="13">
+      <bezeichnung>§ 13</bezeichnung>
+      <titel>Einsichtnahme in das Unternehmensregister</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Das Unternehmensregister ist ausschließlich über das Internet zugänglich.</satz>
+          <satz zahl="2">Eine vorherige Registrierung ist für die Einsichtnahme in die im Unternehmensregister unmittelbar zugänglich gemachten Daten im Sinn des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Abs. 3 Satz 1 des Handelsgesetzbuchs sowie eine über das Unternehmensregister erfolgende Einsichtnahme in Bekanntmachungen im Sinn des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Absatz 2 Nummer 11 und 12 des Handelsgesetzbuchs nicht erforderlich.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Das Unternehmensregister vermittelt den Zugang zu den Originaldaten im Sinn des § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 8b">8b</verweis> Absatz 2 Nummer 1 bis 3, 11 und 12 des Handelsgesetzbuchs über die Ergebnisse einer Suche.</satz>
+          <satz zahl="2">Die Landesjustizverwaltungen eröffnen den hierzu erforderlichen Zugang.</satz>
+          <satz zahl="3">Die Darstellung erfolgt einheitlich und hat deutlich zu machen, dass es sich um einen Datenabruf aus dem Originalbestand der Register handelt.</satz>
+        </absatz>
+        <absatz zahl="(3)">
+          <satz zahl="1">Dem Unternehmensregister unmittelbar zugänglich gemachte Daten können vom Nutzer durch Ausdruck oder als elektronische Datei kopiert werden.</satz>
+          <satz zahl="2">Derartige Vervielfältigungen sind mit dem Herkunftsvermerk &quot;Auszug aus dem Unternehmensregister&quot; und dem Tag der Erstellung zu kennzeichnen.</satz>
+        </absatz>
+        <absatz zahl="(4)">
+          <satz zahl="1">Der Antrag auf Übermittlung einer Kopie von lediglich zur dauerhaften Hinterlegung eingestellten Unterlagen an das Unternehmensregister ist nur nach vorheriger Registrierung möglich.</satz>
+          <satz zahl="2">Die Übermittlung erfolgt in elektronischer Form.</satz>
+          <satz zahl="3">Die Kopie ist mit dem Herkunftsvermerk „Auszug aus dem Unternehmensregister“ und dem Datum, zu dem die Unterlage im Unternehmensregister hinterlegt worden ist, zu versehen.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="14">
+      <bezeichnung>§ 14</bezeichnung>
+      <titel>Suche im Register</titel>
+      <text>Das Unternehmensregister erlaubt die Suche nach allen eingestellten Daten sowie über Indexdaten.</text>
+    </norm>
+    <norm id="15">
+      <bezeichnung>§ 15</bezeichnung>
+      <titel>Dienstleistungen; Zahlungen und Rechnungsstellung</titel>
+      <text>
+        <absatz zahl="(1)">
+          <satz zahl="1">Die mit der Führung des Unternehmensregisters nach § <verweis gesetz="HGB" normgeber="de-bund" norm="§ 9a">9a</verweis> Absatz 1 des Handelsgesetzbuchs beliehene Stelle kann mit den Daten im Sinn des § <verweis norm="§ 1">1</verweis> Absatz 1 Satz 1 mit Ausnahme der zur dauerhaften Hinterlegung eingestellten Unterlagen über diese Verordnung hinausgehende weitere entgeltliche Auskunftsdienstleistungen anbieten; insbesondere kann er eine automatisierte Unterrichtung über neu zugänglich gemachte Daten vorsehen.</satz>
+          <satz zahl="2">Die mit der Führung des Unternehmensregisters beliehene Stelle darf den Veröffentlichungs- oder Offenlegungspflichtigen eine Konvertierungsleistung in das nach § <verweis norm="§ 11">11</verweis> Absatz 2 Satz 1 festgelegte Format sowie grafische und gestalterische Dienstleistungen anbieten.</satz>
+          <satz zahl="3">Die mit der Führung des Unternehmensregisters beliehene Stelle kann vor der Nutzung von Auskunftsdienstleistungen eine Registrierung nach § <verweis norm="§ 3">3</verweis> verlangen.</satz>
+        </absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Zahlungen können über Kreditkarte, elektronisches Lastschriftverfahren oder einen vergleichbaren vereinbarten Zahlungsweg erfolgen.</satz>
+          <satz zahl="2">Der Zahlungsweg kann von einer Registrierung nach § <verweis norm="§ 3">3</verweis> abhängig gemacht werden.</satz>
+          <satz zahl="3">Rechnungen oder Quittungen werden in Textform (§ <verweis gesetz="BGB" normgeber="de-bund" norm="§ 126b">126b</verweis> des Bürgerlichen Gesetzbuchs) übermittelt oder elektronisch angezeigt.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="16">
+      <bezeichnung>§ 16</bezeichnung>
+      <titel>Befugnisse der Bundesanstalt für Finanzdienstleistungsaufsicht</titel>
+      <text>
+        <absatz zahl="(1)">Im Hinblick auf kapitalmarktrechtliche Daten überwacht die Bundesanstalt für Finanzdienstleistungsaufsicht gegenüber der registerführenden Stelle die Einhaltung von Mindestqualitätsnormen in Bezug auf Datensicherheit, Herkunftsgewissheit, Zeitaufzeichnung und leichten Zugang der Endnutzer zu den Daten sowie die Zusammenarbeit mit amtlich bestellten Speicherungssystemen anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum im Rahmen des Aufbaus eines europaweiten Netzwerks zwischen den Speicherungssystemen.</absatz>
+        <absatz zahl="(2)">
+          <satz zahl="1">Soweit dies für die Überwachung nach Absatz 1 erforderlich ist, kann die Bundesanstalt für Finanzdienstleistungsaufsicht von der registerführenden Stelle Auskünfte, die Vorlage von Unterlagen und die Überlassung von Kopien verlangen.</satz>
+          <satz zahl="2">Gesetzliche Auskunfts- oder Aussageverweigerungsrechte sowie gesetzliche Verschwiegenheitspflichten bleiben unberührt.</satz>
+          <satz zahl="3">Sollte die registerführende Stelle berechtigten Verlangen der Bundesanstalt für Finanzdienstleistungsaufsicht nicht nachkommen, kann diese gegenüber dem Bundesministerium der Justiz und für Verbraucherschutz als der Kontroll- und Aufsichtsbehörde über das Unternehmensregister auf die Erfüllung der bestehenden Pflichten durch die registerführende Stelle und die Beseitigung von Missständen hinwirken.</satz>
+        </absatz>
+      </text>
+    </norm>
+    <norm id="17">
+      <bezeichnung>§ 17</bezeichnung>
+      <titel>Erstmalige Übermittlung der Indexdaten</titel>
+      <text>Die Landesjustizverwaltungen übermitteln die Indexdaten (§§ <verweis norm="§ 6">6</verweis> bis <verweis norm="§ 8">8</verweis>) erstmalig zum 1. Januar 2007.</text>
+    </norm>
+    <norm id="18">
+      <bezeichnung>§ 18</bezeichnung>
+      <titel>Übergangsvorschrift zum Gesetz zur Umsetzung der Digitalisierungsrichtlinie</titel>
+      <text>
+        <satz zahl="1">Die §§ <verweis norm="§ 1">1</verweis> bis <verweis norm="§ 4">4</verweis>, <verweis norm="§ 10">10</verweis> bis <verweis norm="§ 13">13</verweis> und <verweis norm="§ 15">15</verweis> in der ab dem 1. August 2022 geltenden Fassung sind erstmals auf Rechnungslegungsunterlagen und Unternehmensberichte für das nach dem 31. Dezember 2021 beginnende Geschäftsjahr anzuwenden.</satz>
+        <satz zahl="2">Die in Satz 1 bezeichneten Vorschriften in der bis einschließlich 31. Juli 2022 geltenden Fassung sind letztmals anzuwenden auf Rechnungslegungsunterlagen und Unternehmensberichte für das vor dem 1. Januar 2022 beginnende Geschäftsjahr.</satz>
+      </text>
+    </norm>
+    <norm id="Schlussformel">
+      <bezeichnung>Schlussformel</bezeichnung>
+      <text>Der Bundesrat hat zugestimmt.</text>
+    </norm>
+  </inhalt>
+</gesetz>
